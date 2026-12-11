@@ -21,6 +21,9 @@ def shrink():
     """Volta ao conteudo real (remove os clones) para medir a escada do menor ao maior."""
     conn.execute("set session_replication_role = replica")
     conn.execute("delete from questions where prompt like 'clone:%'")
+    # com triggers/FKs desligados o ON DELETE CASCADE nao roda: remover os orfaos explicitamente
+    for t in ("question_categories", "question_translations", "question_provenance", "question_quality_flags"):
+        conn.execute(f"delete from {t} where question_id not in (select id from questions)")
     conn.execute("set session_replication_role = origin")
     conn.execute("delete from user_question_progress")
     for t in ("questions", "question_categories", "question_translations", "question_provenance"):

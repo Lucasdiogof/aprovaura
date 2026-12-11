@@ -1,6 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/utils/id_generator.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
@@ -18,10 +19,19 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
     this.difficulty,
     this.trackProgress = true,
     this.attemptIdGenerator = generateAttemptId,
-  }) : super(const MultipleChoiceLoading()) {
+    ConnectionMonitor? monitor,
+    this.now = DateTime.now,
+  }) : // a private field cannot be a named parameter
+       // ignore: prefer_initializing_formals
+       _monitor = monitor,
+       super(const MultipleChoiceLoading()) {
+    _monitor?.addListener(_onConnectionChanged);
     load();
   }
 
+  final ConnectionMonitor? _monitor;
+  // Overridable so tests can move the clock past the retry pause.
+  final DateTime Function() now;
   final QuestionRepository _repository;
   final ProgressRepository _progressRepository;
   final FavoritesRepository _favoritesRepository;
@@ -46,7 +56,27 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   static const pageSize = 20;
   static const prefetchAhead = 5;
 
+  /// After a failed background block, wait this long before trying again on
+  /// their own (tapping "next" at the end of the loaded questions still asks).
+  static const prefetchRetryPause = Duration(seconds: 6);
+
   QuestionCursor? _next;
+  DateTime? _lastPrefetchFailure;
+
+  // Back online: the block that could not be prefetched is asked again.
+  void _onConnectionChanged() {
+    if (isClosed || !(_monitor?.isOnline ?? true)) return;
+    _lastPrefetchFailure = null;
+    _maybePrefetch();
+  }
+
+  @override
+  Future<void> close() {
+    _monitor?.removeListener(_onConnectionChanged);
+    _epoch++; // blocks still in flight are dropped when they arrive
+    return super.close();
+  }
+
   Future<void>? _inflight;
   int _epoch = 0;
 
@@ -235,6 +265,11 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   void _maybePrefetch() {
     final s = state;
     if (_next == null || s is! MultipleChoicePlaying) return;
+    // Background work never competes with a person who is offline, and a
+    // failed block is not hammered on every tap.
+    if (!(_monitor?.isOnline ?? true)) return;
+    final failed = _lastPrefetchFailure;
+    if (failed != null && now().difference(failed) < prefetchRetryPause) return;
     if (s.questions.length - s.currentIndex <= prefetchAhead) {
       _fetchNext();
     }
@@ -256,10 +291,25 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
       limit: pageSize,
     );
     if (isClosed || epoch != _epoch) return;
-    if (result is! Success<QuestionPage>) return; // keeps _next: retried later
+    if (result is! Success<QuestionPage>) {
+      _lastPrefetchFailure = now(); // keeps _next: retried later
+      return;
+    }
+    _lastPrefetchFailure = null;
     final page = result.data;
     _next = page.next;
-    final more = page.questions.map(_withShuffledOptions).toList();
+    // A question that moved (reordered) or was repeated is never shown twice.
+    final known = {
+      for (final q
+          in (state is MultipleChoicePlaying
+              ? (state as MultipleChoicePlaying).questions
+              : const <Question>[]))
+        q.id,
+    };
+    final more = [
+      for (final q in page.questions)
+        if (!known.contains(q.id)) _withShuffledOptions(q),
+    ];
     final favoriteIds = trackProgress && more.isNotEmpty
         ? await _loadFavoriteIds(more)
         : const <String>{};
@@ -273,7 +323,7 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
         favoriteQuestionIds: {...s.favoriteQuestionIds, ...favoriteIds},
         // The end of the deck is where the server stopped, whatever the
         // count said (a question may have left the deck meanwhile).
-        totalCount: page.hasMore ? s.totalCount : all.length,
+        totalCount: page.hasMore ? page.totalCount : all.length,
       ),
     );
   }

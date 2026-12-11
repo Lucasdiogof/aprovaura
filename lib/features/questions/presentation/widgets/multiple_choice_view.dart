@@ -1,3 +1,4 @@
+import 'package:aura/core/network/connection_monitor.dart';
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -110,6 +111,9 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
         catalogNodeId: widget.catalogNodeId,
         difficulty: widget.difficulty,
         trackProgress: widget.trackProgress,
+        monitor: sl.isRegistered<ConnectionMonitor>()
+            ? sl<ConnectionMonitor>()
+            : null,
       ),
       child: Builder(
         builder: (context) {

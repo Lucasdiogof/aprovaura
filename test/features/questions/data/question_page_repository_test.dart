@@ -97,29 +97,61 @@ void main() {
   });
 
   test(
-    'once the last block arrives the complete deck is saved for offline',
+    'each block read is kept for offline, by cursor, without reaching the end',
     () async {
       net.body = (p) =>
-          p['p_after_order'] == null ? _rows(0, 20, 25) : _rows(20, 25, 25);
+          p['p_after_order'] == null ? _rows(0, 20, 500) : _rows(20, 40, 500);
       await repo.getQuestionPage('n');
       await repo.getQuestionPage('n', after: const QuestionCursor(19, 'q19'));
       net.offline = true;
-      final r = await repo.getQuestionPage('n') as Success<QuestionPage>;
-      expect(r.data.questions.length, 25); // whole deck from the cache
-      expect(r.data.next, isNull);
+      final first = await repo.getQuestionPage('n') as Success<QuestionPage>;
+      expect(first.data.questions.length, 20);
+      expect(first.data.totalCount, 500);
+      expect(first.data.next!.id, 'q19');
+      final second =
+          await repo.getQuestionPage('n', after: first.data.next)
+              as Success<QuestionPage>;
+      expect(second.data.questions.first.id, 'q20');
+      expect(second.data.next!.id, 'q39');
     },
   );
 
   test(
-    'a topic never fully read is not saved as if it were complete',
+    'offline, a block never read is an error, not an invented empty block',
     () async {
-      net.body = (p) => _rows(0, 20, 45);
+      net.body = (p) => _rows(0, 20, 500);
       await repo.getQuestionPage('n');
       net.offline = true;
-      final r = await repo.getQuestionPage('n');
+      final r = await repo.getQuestionPage(
+        'n',
+        after: const QuestionCursor(19, 'q19'),
+      );
       expect(r, isA<Error<QuestionPage>>());
     },
   );
+
+  test(
+    'online the saved block is never served: the server answer wins',
+    () async {
+      net.body = (p) => _rows(0, 20, 500);
+      await repo.getQuestionPage('n');
+      net.body = (p) => _rows(0, 3, 480);
+      final r = await repo.getQuestionPage('n') as Success<QuestionPage>;
+      expect(r.data.questions.length, 3);
+      expect(r.data.totalCount, 480);
+    },
+  );
+
+  test('saved blocks are bounded: the oldest are evicted', () async {
+    net.body = (p) => _rows(0, 20, 5000);
+    for (var i = 0; i < QuestionRepositoryImpl.maxCachedPages + 10; i++) {
+      await repo.getQuestionPage('n$i');
+    }
+    expect(
+      cache.keysWithPrefix(cache.publicKey('qpages.')).length,
+      lessThanOrEqualTo(QuestionRepositoryImpl.maxCachedPages),
+    );
+  });
 
   test(
     'function not deployed (PGRST202): null once, then no more requests',

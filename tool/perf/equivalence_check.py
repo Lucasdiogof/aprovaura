@@ -50,6 +50,7 @@ def seed_users():
             for r in rows:
                 cp.write_row(r)
     conn.execute("set session_replication_role = origin")
+    conn.execute("analyze public.user_question_progress")
     return users
 
 

@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
@@ -16,6 +17,8 @@ class _MockProgress extends Mock implements ProgressRepository {}
 
 class _MockFavorites extends Mock implements FavoritesRepository {}
 
+class _MockMonitor extends Mock implements ConnectionMonitor {}
+
 /// A topic of [total] questions served in blocks, like the server does.
 class _PagedRepo implements QuestionRepository {
   _PagedRepo(this.total);
@@ -26,6 +29,8 @@ class _PagedRepo implements QuestionRepository {
   int failuresLeft = 0;
   int inflight = 0;
   int maxInflight = 0;
+  String? repeatIdOnSecondPage; // a question that moved from page 1 into page 2
+  int? totalOnLaterPages; // the server total changes while the person plays
 
   @override
   Future<Result<List<Question>>> getQuestions(
@@ -61,10 +66,20 @@ class _PagedRepo implements QuestionRepository {
           ),
       ];
       final more = end < total && qs.length == limit;
+      if (after != null && repeatIdOnSecondPage != null && qs.isNotEmpty) {
+        qs[0] = Question(
+          id: repeatIdOnSecondPage!,
+          prompt: 'moved',
+          options: const ['a', 'b', 'c', 'd'],
+          correctIndex: 0,
+        );
+      }
       return Success(
         QuestionPage(
           questions: qs,
-          totalCount: total,
+          totalCount: after != null && totalOnLaterPages != null
+              ? totalOnLaterPages!
+              : total,
           next: more ? QuestionCursor(end - 1, 'q${end - 1}') : null,
         ),
       );
@@ -232,5 +247,122 @@ void main() {
     expect(s.questions.every((q) => q.options.length == 4), isTrue);
     expect(s.questions.every((q) => q.options[q.correctIndex] == 'a'), isTrue);
     await c.close();
+  });
+
+  group('smart prefetch', () {
+    late _MockMonitor monitor;
+    late void Function() onChange;
+    var online = true;
+    var clock = DateTime(2026, 1, 1);
+
+    MultipleChoiceCubit withMonitor(_PagedRepo repo) {
+      monitor = _MockMonitor();
+      online = true;
+      when(() => monitor.isOnline).thenAnswer((_) => online);
+      when(() => monitor.addListener(any())).thenAnswer(
+        (i) => onChange = i.positionalArguments.first as void Function(),
+      );
+      when(() => monitor.removeListener(any())).thenReturn(null);
+      return MultipleChoiceCubit(
+        repo,
+        progress,
+        favorites,
+        catalogNodeId: 'n',
+        attemptIdGenerator: () => 'attempt',
+        monitor: monitor,
+        now: () => clock,
+      );
+    }
+
+    test(
+      'offline: no background block is requested; back online it is',
+      () async {
+        final repo = _PagedRepo(100);
+        final c = withMonitor(repo);
+        await playing(c);
+        online = false;
+        for (var i = 0; i < 16; i++) {
+          await answerAndNext(c);
+        }
+        expect(repo.calls, [null]);
+        online = true;
+        onChange();
+        await Future<void>.delayed(const Duration(milliseconds: 10));
+        expect(repo.calls, [null, 19]);
+        await c.close();
+      },
+    );
+
+    test('a failed background block is not retried on every tap', () async {
+      final repo = _PagedRepo(100)..failuresLeft = 1000;
+      final c = withMonitor(repo);
+      await playing(c);
+      for (var i = 0; i < 18; i++) {
+        await answerAndNext(c);
+      }
+      expect(
+        repo.calls.where((a) => a == 19).length,
+        1,
+      ); // one try, then paused
+      clock = clock.add(const Duration(seconds: 7));
+      await answerAndNext(c);
+      expect(repo.calls.where((a) => a == 19).length, 2);
+      await c.close();
+    });
+
+    test('a block that arrives after the screen closed is dropped', () async {
+      final repo = _PagedRepo(100)..gate = Completer<void>();
+      final c = withMonitor(repo);
+      await playing(c);
+      for (var i = 0; i < 15; i++) {
+        await answerAndNext(c);
+      }
+      await c.close();
+      repo.gate!.complete();
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+      expect(c.isClosed, isTrue); // no emit after close (would throw)
+    });
+  });
+
+  group('deck changing during the session', () {
+    test(
+      'a question that moved into a later block is not shown twice',
+      () async {
+        final repo = _PagedRepo(60)..repeatIdOnSecondPage = 'q3';
+        final c = build(repo);
+        await playing(c);
+        for (var i = 0; i < 16; i++) {
+          await answerAndNext(c);
+        }
+        await Future<void>.delayed(const Duration(milliseconds: 10));
+        final ids = (c.state as MultipleChoicePlaying).questions
+            .map((q) => q.id)
+            .toList();
+        expect(ids.toSet().length, ids.length);
+        await c.close();
+      },
+    );
+
+    test(
+      'the total follows the server while there are more blocks, and the real end wins',
+      () async {
+        final repo = _PagedRepo(60)
+          ..totalOnLaterPages = 58; // two questions left the deck
+        final c = build(repo);
+        await playing(c);
+        for (var i = 0; i < 16; i++) {
+          await answerAndNext(c);
+        }
+        await Future<void>.delayed(const Duration(milliseconds: 10));
+        expect((c.state as MultipleChoicePlaying).total, 58);
+        for (var i = 0; i < 60; i++) {
+          if (c.state is MultipleChoiceFinished) break;
+          await answerAndNext(c);
+          await Future<void>.delayed(Duration.zero);
+        }
+        expect(c.state, isA<MultipleChoiceFinished>());
+        await c.close();
+      },
+    );
   });
 }
