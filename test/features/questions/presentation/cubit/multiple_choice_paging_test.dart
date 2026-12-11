@@ -31,6 +31,7 @@ class _PagedRepo implements QuestionRepository {
   int maxInflight = 0;
   String? repeatIdOnSecondPage; // a question that moved from page 1 into page 2
   int? totalOnLaterPages; // the server total changes while the person plays
+  int? shrunkTo; // questions left the deck after the first block was served
 
   @override
   Future<Result<List<Question>>> getQuestions(
@@ -55,7 +56,10 @@ class _PagedRepo implements QuestionRepository {
         return Error(ServerFailure('boom'));
       }
       final start = after == null ? 0 : after.orderIndex + 1;
-      final end = (start + limit).clamp(0, total);
+      final actual = after != null && shrunkTo != null ? shrunkTo! : total;
+      final end = (start + limit).clamp(0, actual);
+      if (start > end)
+        return Success(QuestionPage(questions: const [], totalCount: actual));
       final qs = [
         for (var i = start; i < end; i++)
           Question(
@@ -65,7 +69,7 @@ class _PagedRepo implements QuestionRepository {
             correctIndex: 0,
           ),
       ];
-      final more = end < total && qs.length == limit;
+      final more = end < actual && qs.length == limit;
       if (after != null && repeatIdOnSecondPage != null && qs.isNotEmpty) {
         qs[0] = Question(
           id: repeatIdOnSecondPage!,
@@ -361,6 +365,41 @@ void main() {
           await Future<void>.delayed(Duration.zero);
         }
         expect(c.state, isA<MultipleChoiceFinished>());
+        await c.close();
+      },
+    );
+  });
+  group('session coherence', () {
+    test(
+      'a stale small total never ends the session while more blocks exist',
+      () async {
+        final repo = _PagedRepo(60)
+          ..totalOnLaterPages = 10; // questions were added
+        final c = build(repo);
+        await playing(c);
+        for (var i = 0; i < 20; i++) {
+          await answerAndNext(c);
+          await Future<void>.delayed(const Duration(milliseconds: 5));
+        }
+        expect(c.state, isA<MultipleChoicePlaying>());
+        expect((c.state as MultipleChoicePlaying).currentIndex, 20);
+        await c.close();
+      },
+    );
+
+    test(
+      'questions removed after the first block: ends with only what was shown',
+      () async {
+        final repo = _PagedRepo(60)
+          ..shrunkTo = 20; // later blocks come back empty
+        final c = build(repo);
+        await playing(c);
+        for (var i = 0; i < 20; i++) {
+          await answerAndNext(c);
+          await Future<void>.delayed(const Duration(milliseconds: 5));
+        }
+        final done = c.state as MultipleChoiceFinished;
+        expect(done.totalCount, 20); // never counts questions never presented
         await c.close();
       },
     );

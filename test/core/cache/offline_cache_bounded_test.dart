@@ -34,7 +34,7 @@ void main() {
         big,
         prefix: prefix,
         max: 40,
-        maxChars: 11000,
+        maxBytes: 11000,
       );
     }
     // Room for two decks of ~5.2k chars under 11k.
@@ -46,7 +46,7 @@ void main() {
       '${prefix}huge',
       List.filled(5000, 'y' * 10),
       prefix: prefix,
-      maxChars: 10000,
+      maxBytes: 10000,
     );
     expect(cache.keysWithPrefix(prefix), ['${prefix}huge']);
   });

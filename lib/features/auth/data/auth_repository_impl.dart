@@ -322,6 +322,7 @@ class AuthRepositoryImpl implements AuthRepository {
       await _queue?.flush().timeout(const Duration(seconds: 5));
     } catch (_) {}
     await _cache?.clearUserData();
+    await _cache?.clearProtectedContent();
     await _client.auth.signOut();
   }
 
@@ -335,6 +336,7 @@ class AuthRepositoryImpl implements AuthRepository {
       await _client.functions.invoke('delete-account');
       await _queue?.clearForCurrentUser();
       await _cache?.clearUserData();
+      await _cache?.clearProtectedContent();
       await _client.auth.signOut();
       return const Success(null);
     } on FunctionException catch (e) {

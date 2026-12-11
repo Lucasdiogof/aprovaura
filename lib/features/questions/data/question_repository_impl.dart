@@ -95,7 +95,7 @@ class QuestionRepositoryImpl implements QuestionRepository {
   /// ~12 KB, so this holds a few thousand questions in total, and the least
   /// recently written blocks go first.
   static const maxCachedPages = 150;
-  static const maxCachedPageChars = 2500000;
+  static const maxCachedPageBytes = 2500000;
 
   String _pageKey(
     String nodeId,
@@ -173,7 +173,7 @@ class QuestionRepositoryImpl implements QuestionRepository {
           {'rows': rows, 'total': total},
           prefix: _cache.publicKey('qpages.'),
           max: maxCachedPages,
-          maxChars: maxCachedPageChars,
+          maxBytes: maxCachedPageBytes,
         );
       }
       return Success(_toPage(rows, total, limit));

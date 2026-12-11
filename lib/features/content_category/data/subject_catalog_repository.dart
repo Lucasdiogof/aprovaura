@@ -271,6 +271,7 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
         await _cache.write(_key(c), keys);
       }
       contentVersion = (data['version'] as num?)?.toInt();
+      await _cache.syncContentVersion(contentVersion);
       final activity = ((data['activity'] as Map?)?[category.dbValue]) as List?;
       return {
         for (final r in activity ?? const [])

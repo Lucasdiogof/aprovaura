@@ -109,7 +109,9 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
             currentIndex: 0,
             correctCount: 0,
             favoriteQuestionIds: favoriteIds,
-            totalCount: data.hasMore ? data.totalCount : null,
+            totalCount: data.hasMore
+                ? _totalWhileMore(data.totalCount, questions.length)
+                : null,
           ),
         );
         _maybePrefetch();
@@ -256,6 +258,16 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
     if (s.currentIndex + 1 < s.questions.length) {
       emit(s.copyWith(currentIndex: s.currentIndex + 1, isLoadingMore: false));
       _maybePrefetch();
+    } else if (_next == null && s.isLastQuestion) {
+      // The next block came back empty (questions left the deck meanwhile):
+      // the session ends here, counting only what was presented.
+      emit(
+        MultipleChoiceFinished(
+          correctCount: s.correctCount,
+          totalCount: s.total,
+          attemptId: _attemptId,
+        ),
+      );
     } else {
       // Fetch failed: leave the button usable so a tap retries.
       emit(s.copyWith(isLoadingMore: false));
@@ -323,10 +335,18 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
         favoriteQuestionIds: {...s.favoriteQuestionIds, ...favoriteIds},
         // The end of the deck is where the server stopped, whatever the
         // count said (a question may have left the deck meanwhile).
-        totalCount: page.hasMore ? page.totalCount : all.length,
+        totalCount: page.hasMore
+            ? _totalWhileMore(page.totalCount, all.length)
+            : all.length,
       ),
     );
   }
+
+  // While the server says more is coming, the deck never claims to end at (or
+  // before) the last loaded question, whatever its count was when it was read
+  // (a question added meanwhile must not end the session early).
+  int _totalWhileMore(int serverTotal, int loaded) =>
+      serverTotal > loaded ? serverTotal : loaded + 1;
 
   void previous() {
     final current = state;

@@ -53,7 +53,7 @@ class OfflineCache {
 
   /// [write] for entries that pile up (one per topic opened): keeps only the
   /// [max] most recently written keys under [prefix], and no more than
-  /// [maxChars] characters in total (a deck of 3,000 questions weighs far more
+  /// [maxBytes] UTF-8 bytes of stored text in total (a deck of 3,000 questions weighs far more
   /// than one of 30), removing the oldest first. The entry just written is
   /// never evicted, so a single huge deck still works for its own topic.
   Future<void> writeBounded(
@@ -61,7 +61,7 @@ class OfflineCache {
     Object value, {
     required String prefix,
     int max = 40,
-    int maxChars = 3000000,
+    int maxBytes = 3000000,
   }) async {
     await write(fullKey, value);
     try {
@@ -72,17 +72,53 @@ class OfflineCache {
         ),
         fullKey,
       ];
-      var chars = 0;
+      var bytes = 0;
       for (final k in order) {
-        chars += _prefs.getString(k)?.length ?? 0;
+        bytes += _byteLength(_prefs.getString(k));
       }
-      while (order.length > 1 && (order.length > max || chars > maxChars)) {
+      while (order.length > 1 && (order.length > max || bytes > maxBytes)) {
         final oldest = order.removeAt(0);
-        chars -= _prefs.getString(oldest)?.length ?? 0;
+        bytes -= _byteLength(_prefs.getString(oldest));
         await _prefs.remove(oldest);
       }
       await _prefs.setStringList(indexKey, order);
     } catch (_) {}
+  }
+
+  // UTF-8 size of the stored text (what the limit means). The platform may
+  // store it with some overhead of its own (escaping), so the file on disk can
+  // be somewhat larger than this.
+  static int _byteLength(String? text) =>
+      text == null ? 0 : utf8.encode(text).length;
+
+  static const _protectedPrefixes = ['questions.', 'qpages.'];
+  static const _contentVersionKey = 'offline.v$version.contentversion';
+
+  /// Removes the saved question text (old whole decks and 20-question
+  /// blocks). It is public content, but it is what a person could keep using
+  /// offline: it is dropped when the account leaves (sign-out, deletion) or
+  /// the server confirms access was lost, so it never outlives the right to
+  /// read it. Online, it is simply downloaded again when a topic is opened.
+  Future<void> clearProtectedContent() async {
+    final prefixes = [for (final p in _protectedPrefixes) publicKey(p)];
+    for (final key in _prefs.getKeys().toList()) {
+      if (prefixes.any(key.startsWith) ||
+          prefixes.any((p) => key == '$_indexPrefix$p')) {
+        await _prefs.remove(key);
+      }
+    }
+  }
+
+  /// Saved questions belong to one content version of the server (it moves
+  /// when questions are published, removed, quarantined or changed). When the
+  /// server reports another one, what was saved may include a question that
+  /// no longer exists, so it is dropped; the first version seen only records.
+  Future<void> syncContentVersion(int? serverVersion) async {
+    if (serverVersion == null) return;
+    final known = _prefs.getInt(_contentVersionKey);
+    if (known == serverVersion) return;
+    if (known != null) await clearProtectedContent();
+    await _prefs.setInt(_contentVersionKey, serverVersion);
   }
 
   /// Removes every personal entry (all accounts). Public content stays.

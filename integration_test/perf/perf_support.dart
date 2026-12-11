@@ -38,7 +38,7 @@ class FakeBackend extends http.BaseClient {
 
   /// False = a server without the navigation RPCs (migration 20270111000200):
   /// they answer 404 PGRST202 and the app uses the older calls.
-  bool hasNavigationRpcs = false;
+  bool hasNavigationRpcs = const bool.fromEnvironment('NAV_RPCS');
   static const _navigationRpcs = {
     'practice_overview',
     'catalog_children_overview',
@@ -95,6 +95,47 @@ class FakeBackend extends http.BaseClient {
         ContentCategory.fromDb(p['p_category'] as String?) ??
         ContentCategory.enem;
     switch (name) {
+      case 'practice_overview':
+        return {
+          'version': 1,
+          'subjects': {
+            for (final c in ContentCategory.values)
+              c.dbValue: [
+                for (final k in _keys(c))
+                  {'subject': k, 'count': totalQuestions ~/ _keys(c).length},
+              ],
+          },
+          'activity': {
+            for (final c in ContentCategory.values)
+              c.dbValue: [
+                for (final k in _keys(c).take(6))
+                  {
+                    'subject': k,
+                    'answered': 20,
+                    'last': DateTime.now().toIso8601String(),
+                  },
+              ],
+          },
+        };
+      case 'catalog_children_overview':
+        final s = p['p_subject'] ?? 'x';
+        return [
+          for (var i = 0; i < 12; i++)
+            {
+              'id': 'node-$s-${p['p_parent'] ?? 'root'}-$i',
+              'subject': s,
+              'parent_id': p['p_parent'],
+              'title': 'Tópico $i de $s',
+              'description': 'Descrição do tópico $i',
+              'icon': null,
+              'order_index': i,
+              'created_at': '2026-01-01T00:00:00Z',
+              'manual_difficulty': null,
+              'total': 10,
+              'completed': 3,
+              'content_version': 1,
+            },
+        ];
       case 'content_category_subjects':
         final keys = _keys(cat);
         return [
