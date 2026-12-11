@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-marketing-0011",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular por tópico.",
+  "ficha": {
+    "slug": "marketing-crm-fidelizacao-valor-cliente",
+    "subject": "marketing",
+    "title": "CRM, fidelização e valor do cliente",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "a367f308-7f66-ce13-c573-45e2973b51c0",
+    "body_md_arquivo": "N6-marketing-0011.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Principles of Marketing, seção 1.6 — Customer Relationship Management (CRM).",
+        "url": "https://openstax.org/books/principles-marketing/pages/1-6-customer-relationship-management-crm",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da página institucional; texto e exemplo originais.",
+          "nota": "Conferida a distinção entre CRM operacional e analítico e o conceito de valor ao longo do relacionamento."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original com exemplo próprio e consulta bibliográfica."
+    }
+  ]
+}

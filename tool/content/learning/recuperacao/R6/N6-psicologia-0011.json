@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0011",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular por tópico.",
+  "ficha": {
+    "slug": "psicologia-escolas-metodos-pesquisa",
+    "subject": "psicologia",
+    "title": "Introdução à psicologia: escolas e métodos de pesquisa",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "13a20ce6-9bd4-ddda-3be5-b81e6037d97d",
+    "body_md_arquivo": "N6-psicologia-0011.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 1.2 — History of Psychology.",
+        "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da página institucional; texto e exemplo originais.",
+          "nota": "Conferidas as principais correntes históricas e a distinção entre seus objetos de estudo."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 2.2 — Approaches to Research.",
+        "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da página institucional; texto e exemplo originais.",
+          "nota": "Conferidas as distinções entre pesquisa observacional, correlacional, longitudinal e experimental."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original com exemplo próprio e consulta bibliográfica."
+    }
+  ]
+}
