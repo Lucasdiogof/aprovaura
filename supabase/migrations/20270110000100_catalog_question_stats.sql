@@ -204,7 +204,6 @@ as $$
 $$;
 revoke all on function public.catalog_stats_verify() from public, anon, authenticated;
 grant execute on function public.catalog_stats_verify() to service_role;
-revoke all on function app_private.catalog_stats_rebuild_all() from public, anon, authenticated;
 
 -- 3. Marcacao (triggers de comando com tabela de transicao: 1 por evento) ---------------------------------------------------
 -- questions
@@ -335,6 +334,17 @@ drop trigger if exists catalog_stats_cn_upd on public.catalog_nodes;
 create trigger catalog_stats_cn_upd after update on public.catalog_nodes referencing old table as oldtab new table as newtab for each statement execute function app_private.catalog_stats_cn_upd();
 drop trigger if exists catalog_stats_cn_del on public.catalog_nodes;
 create trigger catalog_stats_cn_del after delete on public.catalog_nodes referencing old table as oldtab for each statement execute function app_private.catalog_stats_cn_del();
+
+-- 3b. Nenhuma funcao de manutencao e executavel por clientes (o padrao do Postgres concede EXECUTE a PUBLIC).
+-- Triggers nao precisam de EXECUTE no disparo; so o dono da migration as chama.
+do $$
+declare f record;
+begin
+  for f in select p.oid::regprocedure as sig from pg_proc p
+           where p.pronamespace = 'app_private'::regnamespace and p.proname like 'catalog\_stats\_%' loop
+    execute format('revoke all on function %s from public, anon, authenticated', f.sig);
+  end loop;
+end $$;
 
 -- 4. Carga inicial ----------------------------------------------------------------------------------------------------------
 select app_private.catalog_stats_rebuild_all();

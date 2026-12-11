@@ -167,7 +167,9 @@ check("recuperacao: proxima mudanca recontagem e limpa erro", drift() == 0 and o
 # acesso: anon/authenticated nao escrevem nos agregados nem leem a fila privada
 conn.execute("set role authenticated")
 for sql in ("delete from catalog_node_question_stats", "update catalog_stats_meta set version=0", "select 1 from app_private.catalog_stats_dirty",
-            "select app_private.catalog_stats_rebuild_all()", "select * from catalog_stats_verify()"):
+            "select app_private.catalog_stats_rebuild_all()", "select * from catalog_stats_verify()",
+            "select app_private.catalog_stats_rebuild_nodes(array[]::uuid[])", "select app_private.catalog_stats_refresh_dirty()",
+            "select * from app_private.catalog_stats_expected(null)", "insert into catalog_node_question_stats values (gen_random_uuid(),'x','',false,'infinity',1)"):
     try:
         conn.execute(sql); denied = False
     except psycopg.errors.Error:
