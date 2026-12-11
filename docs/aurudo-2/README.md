@@ -70,3 +70,17 @@ Documento: [08-D4_DIRECAO_DE_ARTE.md](08-D4_DIRECAO_DE_ARTE.md). Quatro proposta
 ## Fase 5: animar a arte original (E1, E2, E3)
 
 Documento: [09-FASE5_ARTE_ORIGINAL_E_ANIMACAO.md](09-FASE5_ARTE_ORIGINAL_E_ANIMACAO.md). O E1 é um rig 2.5D com malha deformável sobre o master 1254 (`tool/aurudo2/e/e1_rig.py`, 60 fps nativos). O E2 é image-to-video local com Wan 2.2 TI2V-5B (Apache-2.0), ancorado no 1º e no último quadro (`e2_wan_i2v.py`, 24 fps nativos), com alfa por `e2_matte.py`. Galeria dos originais em `fase5/originais-*.png`; clipes e comparativos em `fase5/revisao/` (não versionados). Nada integrado ao app.
+
+## Fase 6: animação híbrida, image-to-video e atuação
+
+Documento: [10-FASE6_ANIMACAO_HIBRIDA.md](10-FASE6_ANIMACAO_HIBRIDA.md).
+
+- **FPS de revisão:** corrigido em `encode.sh` e validado por ffprobe.
+- **Pose neutra:** quatro propostas em `fase6/revisao/poses-neutras/`; a A é a provisória.
+- **E2.1:** gerações em lote reproduzível com `e2_wan_i2v.py --jobs`, triadas por `score_clips.py`.
+- **Pós-processamento** (`post.sh`): proteção facial (`face_lock.py`) e alfa BiRefNet (`matte_pro.py`).
+- **E1 refinado:** sobre a pose neutra (`e1n_rig.py`).
+- **Outras ferramentas:** RIFE (`interp.py`) e teste do FLF2V-14B GGUF (`e2_flf2v.py`).
+- **Interação:** laboratório em `lab/index.html` e demo gravada com `demo_interacao.py`.
+
+Revisão em `fase6/revisao/` (vídeos não versionados; o pacote vai em ZIP). Nada integrado ao app.

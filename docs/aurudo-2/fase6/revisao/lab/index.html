@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurudo — laboratório de interação (fase 6, experimental)</title>
+<style>
+  :root { --bg:#F4F2FA; --card:#fff; --ink:#1d1830; --mut:#6b6485; --pri:#7c4dff; --ok:#1fb874; --bad:#e5484d; }
+  .dark { --bg:#121020; --card:#1d1934; --ink:#efeaff; --mut:#a59fc2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.4 system-ui, sans-serif; background:var(--bg); color:var(--ink); transition:background .3s; }
+  header { display:flex; gap:12px; flex-wrap:wrap; align-items:center; padding:12px 16px; border-bottom:1px solid #8882; }
+  header b { margin-right:auto; }
+  select, button { font:inherit; border-radius:10px; border:1px solid #8885; padding:6px 10px; background:var(--card); color:var(--ink); cursor:pointer; }
+  main { max-width:760px; margin:24px auto; padding:0 16px; }
+  .quiz { position:relative; background:var(--card); border-radius:20px; padding:24px 24px 24px; box-shadow:0 8px 30px #0002; min-height:360px; }
+  .q { font-weight:600; font-size:18px; margin:0 0 16px; padding-right:var(--mascot); }
+  .opts { display:grid; gap:10px; padding-right:calc(var(--mascot) * .45); }
+  .opts button { text-align:left; padding:12px 14px; }
+  .opts button.ok { border-color:var(--ok); background:color-mix(in srgb, var(--ok) 15%, var(--card)); }
+  .opts button.bad { border-color:var(--bad); background:color-mix(in srgb, var(--bad) 15%, var(--card)); }
+  .streak { margin-top:16px; color:var(--mut); }
+  .mascot { position:absolute; right:12px; top:12px; width:var(--mascot); height:var(--mascot); pointer-events:none; }
+  .mascot video { position:absolute; inset:0; width:100%; height:100%; opacity:0; transition:opacity var(--xf) linear; }
+  .mascot video.on { opacity:1; }
+  .fx { position:absolute; inset:0; pointer-events:none; overflow:visible; }
+  .log { margin-top:16px; font:12px/1.5 ui-monospace, monospace; color:var(--mut); white-space:pre-wrap; max-height:180px; overflow:auto; }
+  .ev { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; }
+</style>
+</head>
+<body>
+<header>
+  <b>Aurudo · laboratório (experimental, fora do app)</b>
+  <label>Tamanho <select id="size"><option>96</option><option selected>140</option><option>200</option></select></label>
+  <label>Idle <select id="idleTech"><option value="e1">E1 (malha, 60 fps)</option><option value="e2">E2 (Wan, 24 fps)</option></select></label>
+  <label>Troca <select id="xf"><option value="120">crossfade 120 ms</option><option value="0">corte seco</option><option value="250">crossfade 250 ms</option></select></label>
+  <button id="theme">Tema claro/escuro</button>
+</header>
+<main>
+  <div class="quiz" id="quiz">
+    <div class="mascot" id="mascot"><video id="vA" muted playsinline></video><video id="vB" muted playsinline></video><canvas class="fx" id="fx"></canvas></div>
+    <p class="q" id="q"></p>
+    <div class="opts" id="opts"></div>
+    <div class="streak" id="streak"></div>
+  </div>
+  <div class="ev">
+    <button data-ev="entrada">Entrada</button><button data-ev="acerto">Acerto</button><button data-ev="erro">Erro</button>
+    <button data-ev="comemora">Comemoração</button><button data-ev="farm">Farmando aura</button><button data-ev="aceno">Aceno</button>
+    <button data-ev="idle">Voltar ao idle</button>
+  </div>
+  <div class="log" id="log"></div>
+</main>
+<script>
+// Todos os clipes começam e terminam na MESMA pose neutra (E2 ancorado no 1º/último quadro; E1 parte dela),
+// então trocar de clipe ou de tecnologia na fronteira não mostra salto. Eventos novos interrompem o clipe atual
+// com um crossfade curto: o estudo nunca espera a animação acabar.
+const C = '../clipes/';
+const CLIPS = {
+  idle_e1: { src: C + 'e1-idle.webm', loop: true },
+  idle_e2: { src: C + 'e2-idle.webm', loop: true },
+  entrada: { src: C + 'e2-entrada-lateral.webm' },
+  aceno: { src: C + 'e2-aceno.webm' },
+  acerto: { src: C + 'e1-acerto.webm' },
+  erro: { src: C + 'e2-acolhe.webm' },
+  comemora: { src: C + 'e2-comemora.webm', fx: 'confete' },
+  farm: { src: C + 'e2-farm-NAO-APROVADO.webm', fx: 'aura' },
+};
+const $ = (id) => document.getElementById(id);
+const vids = [$('vA'), $('vB')];
+let cur = 0, streak = 0, current = null, qi = 0;
+const log = (m) => { $('log').textContent = `${(performance.now() / 1000).toFixed(2)}s  ${m}\n` + $('log').textContent; };
+
+function idleKey() { return 'idle_' + $('idleTech').value; }
+
+function play(key) {
+  const clip = CLIPS[key];
+  const next = vids[1 - cur], prev = vids[cur];
+  if (current && current !== key && !CLIPS[current].loop) log(`interrompe ${current} -> ${key}`);
+  current = key;
+  next.loop = !!clip.loop;
+  next.src = clip.src;
+  next.currentTime = 0;
+  next.onended = clip.loop ? null : () => { if (current === key) play(idleKey()); };
+  next.play().then(() => {
+    next.classList.add('on'); prev.classList.remove('on');
+    setTimeout(() => { if (vids[cur] !== prev) prev.pause(); }, +$('xf').value + 50);
+  }).catch((e) => log('erro de vídeo: ' + e.message));
+  cur = 1 - cur;
+  if (clip.fx) fx(clip.fx);
+  log('toca ' + key + (clip.loop ? ' (loop)' : ''));
+}
+
+// Efeitos fora do vídeo (Flutter faria o mesmo): confete e aura não sujam o alfa do personagem.
+function fx(kind) {
+  const cv = $('fx'), s = cv.clientWidth * 3;
+  cv.width = cv.height = s;
+  const g = cv.getContext('2d');
+  const ps = Array.from({ length: kind === 'confete' ? 60 : 26 }, () => ({
+    x: s / 2 + (Math.random() - .5) * s * .3, y: s * .55, vx: (Math.random() - .5) * s * .02,
+    vy: -Math.random() * s * .03 - s * .01, c: ['#7c4dff', '#00d0e0', '#ffcc33', '#ff5fa2'][Math.random() * 4 | 0], r: Math.random() * 6 + 3,
+  }));
+  const t0 = performance.now();
+  (function tick(t) {
+    const k = (t - t0) / 1600;
+    g.clearRect(0, 0, s, s);
+    if (k > 1) return;
+    for (const p of ps) {
+      if (kind === 'confete') { p.vy += s * .0012; p.x += p.vx; p.y += p.vy; g.fillStyle = p.c; g.fillRect(p.x, p.y, p.r, p.r * .6); }
+      else { const a = p.x / s * 6.28 + k * 6; g.globalAlpha = (1 - k) * .8; g.fillStyle = '#9b7bff';
+        g.beginPath(); g.arc(s / 2 + Math.cos(a) * s * .32, s * .55 - k * s * .25 + Math.sin(a) * s * .08, p.r * .7, 0, 7); g.fill(); g.globalAlpha = 1; }
+    }
+    requestAnimationFrame(tick);
+  })(t0);
+}
+
+const QS = [
+  ['Qual é a capital da Austrália?', ['Sydney', 'Canberra', 'Melbourne', 'Perth'], 1],
+  ['Quanto é 7 × 8?', ['54', '56', '58', '64'], 1],
+  ['Qual organela produz ATP?', ['Ribossomo', 'Lisossomo', 'Mitocôndria', 'Golgi'], 2],
+];
+function question() {
+  const [q, os, right] = QS[qi++ % QS.length];
+  $('q').textContent = q;
+  $('opts').innerHTML = '';
+  os.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.textContent = o;
+    b.onclick = () => {
+      const ok = i === right;
+      b.classList.add(ok ? 'ok' : 'bad');
+      streak = ok ? streak + 1 : 0;
+      $('streak').textContent = streak ? `Sequência: ${streak} acerto(s)` : '';
+      play(!ok ? 'erro' : streak % 3 === 0 ? 'comemora' : 'acerto');
+      setTimeout(question, 700); // o estudo segue sem esperar a animação
+    };
+    $('opts').append(b);
+  });
+}
+
+function size() { $('quiz').style.setProperty('--mascot', $('size').value + 'px'); }
+$('size').onchange = size;
+$('xf').onchange = () => document.documentElement.style.setProperty('--xf', $('xf').value + 'ms');
+$('theme').onclick = () => document.body.classList.toggle('dark');
+$('idleTech').onchange = () => { if (CLIPS[current]?.loop) play(idleKey()); };
+document.querySelectorAll('[data-ev]').forEach((b) => b.onclick = () => play(b.dataset.ev === 'idle' ? idleKey() : b.dataset.ev));
+document.documentElement.style.setProperty('--xf', '120ms');
+size(); question(); play('entrada');
+</script>
+</body>
+</html>

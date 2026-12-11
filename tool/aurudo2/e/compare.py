@@ -1,7 +1,7 @@
 """Comparativo lado a lado sincronizado, fundo claro e escuro, mesma escala aparente (altura do personagem).
 
 Fontes (label=tipo:caminho[@início_s][#recorte]):
-  frames:<pasta de PNG RGBA a 60 fps>   frames24:<pasta a 24 fps nativos>   sufixo * no caminho = repete em loop   webp:<WebP animado RGBA>   img:<imagem estática RGBA>
+  frames:<pasta de PNG RGBA a 60 fps>   frames24:<pasta a 24 fps nativos>   frames16:<pasta a 16 fps (Wan 2.1)>   sufixo * no caminho = repete em loop   webp:<WebP animado RGBA>   img:<imagem estática RGBA>
   mp4:<vídeo opaco>#x,y,w,h,linha_escura  (já tem o próprio fundo; recorte claro, e o escuro deslocado em y)
 Uso: python compare.py <saida.mp4> <duração_s> <fonte> [<fonte> ...] [--sizes]
 --sizes: em vez de grande, mostra cada proposta a 96/140/200 px lógicos (2x físicos).
@@ -43,8 +43,8 @@ class Src:
             self.t0 = float(t0)
         self.loop = path.endswith('*')
         path = path.rstrip('*')
-        self.fps = 24 if kind == 'frames24' else FPS
-        kind = 'frames' if kind == 'frames24' else kind
+        self.fps = {'frames24': 24, 'frames16': 16}.get(kind, FPS)
+        kind = 'frames' if kind in ('frames24', 'frames16') else kind
         self.kind = kind
         self.fixed_h = None
         if kind == 'frames':
