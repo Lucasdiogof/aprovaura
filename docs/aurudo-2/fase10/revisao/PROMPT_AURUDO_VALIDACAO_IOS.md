@@ -16,7 +16,7 @@ Não afirme que funciona no iOS sem ter visto rodar num aparelho.
 
 - Repositório: o mesmo do AprovAura (remoto `origin`).
 - Branch: `feat/aurudo-2-fase5`.
-- Commit da fase 10: o topo da branch (`git log -1` mostra "fase 10"). A fase 9 é `be115d57`.
+- Commits: código da fase 10 em `2778c7f2`, seguido de um commit só de documentação; use o topo da branch. A fase 9 é `be115d57`.
 
 Se a branch ainda não estiver no remoto, peça ao Lucas que a envie do PC Windows (o worktree está em `C:\Users\lucas\AndroidStudioProjects\aura-fase5`) ou que traga um bundle: `git bundle create aurudo.bundle feat/aurudo-2-fase5`. Não recrie nada à mão.
 

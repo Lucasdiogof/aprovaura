@@ -111,7 +111,7 @@ Se um dia for preciso desligar sem lançar versão, aí sim seria preciso uma fl
 ## 7. Android físico
 
 - APK: `C:\Users\lucas\OneDrive\Desktop\Aurudo_Lab_Fase10_ARM64.apk`.
-  - Verificado pelo manifesto e pelo conteúdo, não pelo comando: `com.lucasdiogof.aprovaura.aurudolab`, "Aurudo Lab", `1.5.1-aurudolab-f10`, arm64, 46,7 MB, `AURUDO2_LAB=true` no binário, só os assets de produção, sem acesso a dados reais.
+  - Verificado pelo manifesto e pelo conteúdo, não pelo comando: `com.lucasdiogof.aprovaura.aurudolab`, "Aurudo Lab", `1.5.1-aurudolab-f10`, arm64, 42,3 MB (compilado de um checkout limpo do commit `2778c7f2`), `AURUDO2_LAB=true` no binário, só os assets de produção, sem acesso a dados reais.
   - Detalhes em `APK_IDENTIFICACAO.md`, que também explica o APK errado da fase 9.
 - Não havia celular conectado: o APK e o roteiro de avaliação (`INSTRUCOES_ANDROID.md`) ficaram prontos. Nenhuma hora extra de emulador foi gasta.
 
@@ -134,8 +134,15 @@ Futuro (não feito): um player HTML com o mesmo alfa empilhado em canvas, ou Web
 
 ## 10. Commit e verificação de checkout limpo
 
-- Commit isolado desta fase na branch, sem push e sem atribuição de IA. O hash está em `COMMIT.txt` no ZIP e na mensagem de entrega.
-- Checkout limpo: `git archive` do commit numa pasta nova, seguido de `flutter pub get`, os testes do Aurudo e o build do lab ARM64. Resultado na mensagem de entrega.
+- Commits desta fase na branch, sem push e sem atribuição de IA:
+  - `2778c7f2`: código, assets e documentos;
+  - um commit seguinte, só de documentação, com os números do APK final.
+- **Checkout limpo verificado.** `git archive 2778c7f2` numa pasta nova, sem `build/`, sem `.dart_tool` e sem arquivos ignorados. Depois:
+  - `flutter pub get`: ok;
+  - `flutter test test/features/aurudo_character`: 47 passaram, 1 pulado;
+  - `flutter build apk --profile` do lab ARM64: ok, com só os 10 arquivos de produção no bundle.
+
+  Nenhum arquivo temporário, peso de IA ou quadro foi necessário. O APK entregue é esse build.
 
 ## 11. Pendências
 
