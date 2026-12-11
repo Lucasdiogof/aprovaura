@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurudo — player H.264 alfa empilhado × VP9 alfa</title>
+<style>
+  body { margin: 0; font: 13px system-ui, sans-serif; background: #1b1530; color: #eee; }
+  .row { display: flex; }
+  .cell { flex: 1; height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          background: linear-gradient(90deg, #f6f3fc 50%, #141022 50%); position: relative; }
+  .cell b { position: absolute; top: 6px; left: 8px; color: #6b21a8; background: #fffd; padding: 2px 6px; border-radius: 4px; }
+  canvas, video { width: 320px; height: 320px; }
+  #ctl { padding: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+  button { padding: 6px 10px; }
+  pre { margin: 0 10px 10px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="cell"><b>H.264 empilhado + shader</b><canvas id="gl" width="360" height="360"></canvas></div>
+  <div class="cell"><b>VP9 com alfa (nativo)</b><video id="vp9" muted playsinline></video></div>
+</div>
+<div id="ctl"></div>
+<pre id="out">abra via http (ex.: python -m http.server na pasta tool/aurudo2/_frames/_formats) e passe ?dir=…</pre>
+<script>
+// Uso: stacked_player.html?dir=<pasta com <clipe>.stacked.mp4 e <clipe>.vp9a.webm>
+const dir = new URLSearchParams(location.search).get('dir') || '.';
+const CLIPS = ['idle', 'entrance', 'celebrate', 'celebrate_big', 'comfort', 'farm_in', 'farm_loop', 'farm_out'];
+const out = document.getElementById('out');
+const canvas = document.getElementById('gl');
+const gl = canvas.getContext('webgl', { premultipliedAlpha: true, alpha: true });
+
+// Cor no topo, alfa (em cinza) embaixo; a cor foi gravada premultiplicada.
+const vs = `attribute vec2 p; varying vec2 uv; void main(){ uv = vec2((p.x+1.)/2., (1.-p.y)/2.); gl_Position = vec4(p,0,1); }`;
+const fs = `precision mediump float; varying vec2 uv; uniform sampler2D t;
+void main(){ vec3 c = texture2D(t, vec2(uv.x, uv.y*0.5)).rgb; float a = texture2D(t, vec2(uv.x, 0.5+uv.y*0.5)).r;
+  gl_FragColor = vec4(min(c, vec3(a)), a); }`;
+function sh(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+const prog = gl.createProgram();
+gl.attachShader(prog, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, fs));
+gl.linkProgram(prog); gl.useProgram(prog);
+gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+const loc = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+
+const h264 = document.createElement('video'); h264.muted = true; h264.playsInline = true; h264.crossOrigin = 'anonymous';
+const vp9 = document.getElementById('vp9');
+const stats = { h264: {}, vp9: {} };
+
+function draw() {
+  if (h264.readyState >= 2) {
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, h264);
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+  if (h264.requestVideoFrameCallback) h264.requestVideoFrameCallback(draw); else requestAnimationFrame(draw);
+}
+
+function frameCounter(v, s) {
+  s.frames = 0; s.t0 = performance.now();
+  const tick = () => { s.frames++; v.requestVideoFrameCallback(tick); };
+  v.requestVideoFrameCallback(tick);
+}
+
+async function play(clip) {
+  const loop = clip === 'idle' || clip === 'farm_loop';
+  for (const [v, ext, key] of [[h264, 'stacked.mp4', 'h264'], [vp9, 'vp9a.webm', 'vp9']]) {
+    const s = stats[key] = { clip };
+    const t = performance.now();
+    v.loop = loop; v.src = `${dir}/${clip}.${ext}`;
+    await new Promise(r => v.addEventListener('loadeddata', r, { once: true }));
+    s.startMs = performance.now() - t;
+    s.q0 = v.getVideoPlaybackQuality();
+    await v.play();
+    frameCounter(v, s);
+    v.addEventListener('ended', () => { s.tEnd = performance.now(); }, { once: true });
+  }
+}
+
+function report() {
+  const lines = [];
+  for (const [key, v] of [['h264', h264], ['vp9', vp9]]) {
+    const s = stats[key]; if (!s.clip || s.t0 === undefined) continue;
+    const q = v.getVideoPlaybackQuality();
+    const secs = ((s.tEnd || performance.now()) - s.t0) / 1000;
+    lines.push(`${key.padEnd(5)} ${s.clip.padEnd(13)} início ${s.startMs.toFixed(0)} ms · ${(s.frames / secs).toFixed(1)} quadros/s ` +
+      `· perdidos ${q.droppedVideoFrames - s.q0.droppedVideoFrames}/${q.totalVideoFrames - s.q0.totalVideoFrames}`);
+  }
+  if (performance.memory) lines.push(`heap JS ${(performance.memory.usedJSHeapSize / 2 ** 20).toFixed(1)} MB`);
+  out.textContent = lines.join('\n');
+  window.aurudoStats = { stats, text: out.textContent };
+}
+
+const ctl = document.getElementById('ctl');
+for (const c of CLIPS) { const b = document.createElement('button'); b.textContent = c; b.onclick = () => play(c); ctl.appendChild(b); }
+const seq = document.createElement('button'); seq.textContent = 'troca rápida (estresse)';
+seq.onclick = async () => { for (const c of CLIPS) { play(c); await new Promise(r => setTimeout(r, 120)); } };
+ctl.appendChild(seq);
+draw();
+setInterval(report, 500);
+play('idle');
+</script>
+</body>
+</html>

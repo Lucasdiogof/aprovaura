@@ -91,7 +91,7 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
 
   final _cc = AurudoClipController();
   final _dc = AurudoClipController(
-    restClip: AurudoDClip.idle,
+    restClip: AurudoDClip.d.idle,
     idleVariations: const [],
   );
   final _stats = AurudoPlayerStats();
@@ -111,7 +111,7 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
   void initState() {
     super.initState();
     unawaited(precacheAurudoClips());
-    unawaited(precacheAurudoClips(AurudoDClip.all));
+    unawaited(precacheAurudoClips(AurudoDClip.d.all));
     _appear(AurudoEntrance.below);
   }
 
@@ -130,7 +130,7 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
     });
     if (_useD) {
       _enter.value = 1;
-      _c.play(AurudoDClip.entrance);
+      _c.play(AurudoDClip.d.entrance);
       return;
     }
     _enter.forward(from: 0);
@@ -143,14 +143,14 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
     if (_useD) {
       _streak = i == 2 ? _streak + 1 : 0;
       if (i != 2) {
-        _c.play(AurudoDClip.comfort);
+        _c.play(AurudoDClip.d.comfort);
       } else if (_streak >= 3) {
         _c.play(
-          AurudoDClip.celebrateBig,
-          then: [AurudoDClip.farmIn, AurudoDClip.farmLoop],
+          AurudoDClip.d.celebrateBig,
+          then: [AurudoDClip.d.farmIn, AurudoDClip.d.farmLoop],
         );
       } else {
-        _c.play(AurudoDClip.celebrate);
+        _c.play(AurudoDClip.d.celebrate);
       }
       return;
     }

@@ -30,6 +30,16 @@ class AurudoClip {
 
   String get asset => 'lib/assets/mascot/$set/$name.webp';
 
+  @override
+  bool operator ==(Object other) =>
+      other is AurudoClip &&
+      other.name == name &&
+      other.set == set &&
+      other.loop == loop;
+
+  @override
+  int get hashCode => Object.hash(name, set, loop);
+
   static const idle = AurudoClip('idle', loop: true);
   static const idleLook = AurudoClip('idle_look');
   static const idleTilt = AurudoClip('idle_tilt');
@@ -56,32 +66,46 @@ class AurudoClip {
   ];
 }
 
-/// Clipes da proposta D: Aurudo 3D articulado (Blender), renderizado a 60 fps.
+/// Clipes dos modelos 3D (Blender) renderizados a 60 fps: D, D2 e D3 usam o mesmo rig e as mesmas animações.
 ///
 /// O idle já varia sozinho (respiração, peso, olhar, piscadas) em 6 s de loop.
 class AurudoDClip {
-  static const _set = 'aurudo2_d';
-  static const _rest = Rect.fromLTRB(0.236, 0.261, 0.778, 0.808);
+  const AurudoDClip(this.label, this.set, this.rest);
 
-  static const idle = AurudoClip('idle', loop: true, set: _set, rest: _rest);
-  static const entrance = AurudoClip('entrance', set: _set, rest: _rest);
-  static const celebrate = AurudoClip('celebrate', set: _set, rest: _rest);
-  static const celebrateBig = AurudoClip(
-    'celebrate_big',
-    set: _set,
-    rest: _rest,
+  /// Contorno da pose de repouso medido pelo `pack_d.py` (`rest_rect`).
+  static const d = AurudoDClip(
+    'D',
+    'aurudo2_d',
+    Rect.fromLTRB(0.236, 0.261, 0.778, 0.808),
   );
-  static const comfort = AurudoClip('comfort', set: _set, rest: _rest);
-  static const farmIn = AurudoClip('farm_in', set: _set, rest: _rest);
-  static const farmLoop = AurudoClip(
-    'farm_loop',
-    loop: true,
-    set: _set,
-    rest: _rest,
+  static const d2 = AurudoDClip(
+    'D2',
+    'aurudo2_d2',
+    Rect.fromLTRB(0.214, 0.224, 0.803, 0.806),
   );
-  static const farmOut = AurudoClip('farm_out', set: _set, rest: _rest);
+  static const d3 = AurudoDClip(
+    'D3',
+    'aurudo2_d3',
+    Rect.fromLTRB(0.214, 0.224, 0.803, 0.806),
+  );
+  static const models = [d, d2, d3];
 
-  static const all = [
+  final String label;
+  final String set;
+  final Rect rest;
+
+  AurudoClip _clip(String name, {bool loop = false}) =>
+      AurudoClip(name, loop: loop, set: set, rest: rest);
+  AurudoClip get idle => _clip('idle', loop: true);
+  AurudoClip get entrance => _clip('entrance');
+  AurudoClip get celebrate => _clip('celebrate');
+  AurudoClip get celebrateBig => _clip('celebrate_big');
+  AurudoClip get comfort => _clip('comfort');
+  AurudoClip get farmIn => _clip('farm_in');
+  AurudoClip get farmLoop => _clip('farm_loop', loop: true);
+  AurudoClip get farmOut => _clip('farm_out');
+
+  List<AurudoClip> get all => [
     idle,
     entrance,
     celebrate,

@@ -3,6 +3,7 @@ import 'dart:ui' show FramePhase, FrameTiming;
 
 import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/features/aurudo_lab/aurudo_character_view.dart';
 import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
 import 'package:aura/features/aurudo_lab/aurudo_interaction_demo.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
@@ -18,20 +19,25 @@ class AurudoLabPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
-      length: 2,
+      length: 3,
       child: Scaffold(
         appBar: AppBar(
           title: const Text('Aurudo Lab'),
           bottom: const TabBar(
             tabs: [
-              Tab(text: 'Comparar A × C × D'),
+              Tab(text: 'Comparar A × C × D × D2 × D3'),
               Tab(text: 'Entrada e interação'),
+              Tab(text: 'Personagem'),
             ],
           ),
         ),
         body: const TabBarView(
           physics: NeverScrollableScrollPhysics(),
-          children: [_CompareTab(), AurudoInteractionDemo()],
+          children: [
+            _CompareTab(),
+            AurudoInteractionDemo(),
+            AurudoCharacterView(),
+          ],
         ),
       ),
     );
@@ -55,6 +61,8 @@ extension on _Action {
 
 enum _Bg { light, dark, checker }
 
+const _modelNames = ['3D articulado', 'fidelidade', 'híbrido IA'];
+
 class _CompareTab extends StatefulWidget {
   const _CompareTab();
 
@@ -65,11 +73,22 @@ class _CompareTab extends StatefulWidget {
 class _CompareTabState extends State<_CompareTab> {
   final _c = AurudoClipController();
   final _stats = AurudoPlayerStats();
-  final _d = AurudoClipController(
-    restClip: AurudoDClip.idle,
-    idleVariations: const [],
-  );
-  final _dStats = AurudoPlayerStats();
+  final _ds = [
+    for (final m in AurudoDClip.models)
+      AurudoClipController(restClip: m.idle, idleVariations: const []),
+  ];
+  final _dStats = [for (final _ in AurudoDClip.models) AurudoPlayerStats()];
+
+  void _playD(
+    AurudoClip Function(AurudoDClip m) first, [
+    List<AurudoClip> Function(AurudoDClip m)? then,
+  ]) {
+    for (var i = 0; i < _ds.length; i++) {
+      final m = AurudoDClip.models[i];
+      _ds[i].play(first(m), then: then?.call(m) ?? const []);
+    }
+  }
+
   final _fps = _FpsMeter();
   _Action _action = _Action.idle;
   int _replay = 0;
@@ -83,7 +102,9 @@ class _CompareTabState extends State<_CompareTab> {
   void initState() {
     super.initState();
     unawaited(precacheAurudoClips());
-    unawaited(precacheAurudoClips(AurudoDClip.all));
+    for (final m in AurudoDClip.models) {
+      unawaited(precacheAurudoClips(m.all));
+    }
     _fps.start();
     _ui = Timer.periodic(const Duration(milliseconds: 500), (_) {
       if (mounted) setState(() {});
@@ -96,7 +117,9 @@ class _CompareTabState extends State<_CompareTab> {
     _fps.stop();
     timeDilation = 1;
     _c.dispose();
-    _d.dispose();
+    for (final d in _ds) {
+      d.dispose();
+    }
     super.dispose();
   }
 
@@ -108,25 +131,25 @@ class _CompareTabState extends State<_CompareTab> {
     switch (a) {
       case _Action.idle:
         _c.play(AurudoClip.idle);
-        _d.play(AurudoDClip.idle);
+        _playD((m) => m.idle);
       case _Action.greet:
         _c.play(AurudoClip.greet);
-        _d.play(AurudoDClip.entrance);
+        _playD((m) => m.entrance);
       case _Action.correct:
         _c.play(AurudoClip.correct);
-        _d.play(AurudoDClip.celebrate);
+        _playD((m) => m.celebrate);
       case _Action.special:
         _c.play(AurudoClip.correct);
-        _d.play(AurudoDClip.celebrateBig);
+        _playD((m) => m.celebrateBig);
       case _Action.wrong:
         _c.play(AurudoClip.wrong);
-        _d.play(AurudoDClip.comfort);
+        _playD((m) => m.comfort);
       case _Action.farm:
         _c.play(AurudoClip.farmIn, then: [AurudoClip.farmLoop]);
-        _d.play(AurudoDClip.farmIn, then: [AurudoDClip.farmLoop]);
+        _playD((m) => m.farmIn, (m) => [m.farmLoop]);
       case _Action.farmStop:
         _c.play(AurudoClip.farmOut);
-        _d.play(AurudoDClip.farmOut);
+        _playD((m) => m.farmOut);
       case _Action.sequence:
         _c.play(
           AurudoClip.greet,
@@ -137,15 +160,9 @@ class _CompareTabState extends State<_CompareTab> {
             AurudoClip.farmLoop,
           ],
         );
-        _d.play(
-          AurudoDClip.entrance,
-          then: [
-            AurudoDClip.celebrate,
-            AurudoDClip.comfort,
-            AurudoDClip.celebrateBig,
-            AurudoDClip.farmIn,
-            AurudoDClip.farmLoop,
-          ],
+        _playD(
+          (m) => m.entrance,
+          (m) => [m.celebrate, m.comfort, m.celebrateBig, m.farmIn, m.farmLoop],
         );
     }
   }
@@ -226,10 +243,9 @@ class _CompareTabState extends State<_CompareTab> {
         'raster ${_fps.rasterMs.toStringAsFixed(1)} ms\n'
         'C: ${_stats.clip} · espera ${_stats.avgDecodeMs.toStringAsFixed(2)} ms/quadro · '
         'quadros ${_stats.framesShown} · pulados ${_stats.framesSkipped}\n'
-        'D: ${_dStats.clip} · espera ${_dStats.avgDecodeMs.toStringAsFixed(2)} ms/quadro · '
-        'quadros ${_dStats.framesShown} · pulados ${_dStats.framesSkipped}'
+        '${[for (var i = 0; i < _ds.length; i++) '${AurudoDClip.models[i].label}: ${_dStats[i].clip} · espera ${_dStats[i].avgDecodeMs.toStringAsFixed(2)} ms · pulados ${_dStats[i].framesSkipped}${_dStats[i].lastError.isEmpty ? '' : ' (indisponível)'}'].join('  |  ')}'
         '${_stats.lastError.isEmpty ? '' : '\nerro C: ${_stats.lastError}'}'
-        '${_dStats.lastError.isEmpty ? '' : '\nerro D: ${_dStats.lastError}'}';
+        '';
     return Column(
       children: [
         Expanded(
@@ -245,11 +261,16 @@ class _CompareTabState extends State<_CompareTab> {
                 'WebP alfa 60 fps, fila + fade 100 ms',
                 AurudoClipPlayer(controller: _c, size: _size, stats: _stats),
               ),
-              _panel(
-                'D · Aurudo 3D articulado',
-                'Blender, rig completo, 60 fps',
-                AurudoClipPlayer(controller: _d, size: _size, stats: _dStats),
-              ),
+              for (var i = 0; i < _ds.length; i++)
+                _panel(
+                  '${AurudoDClip.models[i].label} · ${_modelNames[i]}',
+                  'Blender, mesmo rig, 60 fps',
+                  AurudoClipPlayer(
+                    controller: _ds[i],
+                    size: _size,
+                    stats: _dStats[i],
+                  ),
+                ),
             ],
           ),
         ),
@@ -281,7 +302,9 @@ class _CompareTabState extends State<_CompareTab> {
                       onPressed: () {
                         setState(() => _paused = !_paused);
                         _c.setPaused(_paused);
-                        _d.setPaused(_paused);
+                        for (final d in _ds) {
+                          d.setPaused(_paused);
+                        }
                       },
                     ),
                     IconButton(
@@ -294,7 +317,9 @@ class _CompareTabState extends State<_CompareTab> {
                       value: _c.repeat,
                       onChanged: (v) => setState(() {
                         _c.repeat = v;
-                        _d.repeat = v;
+                        for (final d in _ds) {
+                          d.repeat = v;
+                        }
                       }),
                     ),
                     const Spacer(),

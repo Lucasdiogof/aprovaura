@@ -58,3 +58,7 @@ Documento: [05-PROPOSTA_D_AURUDO_ARTICULADO.md](05-PROPOSTA_D_AURUDO_ARTICULADO.
 ## D2: fidelidade visual
 
 Documento: [06-D2_FIDELIDADE_VISUAL.md](06-D2_FIDELIDADE_VISUAL.md). Gerar: `blender -b --python tool/aurudo2/d/aurudo_model_d2.py -- aurudo_d2.blend logo.png` (dentro de `tool/aurudo2/d`), depois `MODEL=aurudo_d2 sh render_all.sh` e `python -I tool/aurudo2/d/pack_d.py --model d2`.
+
+## Fase 3: image-to-3D, D3 e modelo mestre
+
+Documento: [07-D3_IMAGE_TO_3D_E_MODELO_MESTRE.md](07-D3_IMAGE_TO_3D_E_MODELO_MESTRE.md). Comparação de vistas: `vistas/original-D-D2-D3.png` (e `-escuro`), malhas da IA em `vistas/malhas-ia.png`, biblioteca de poses em `poses/`. Lab: comparação A × C × D × D2 × D3 e aba "Personagem" (um modelo por vez, grande ou no tamanho do app, fundo claro/escuro). Player H.264 alfa: `tool/aurudo2/player/stacked_player.html`.

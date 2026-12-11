@@ -19,10 +19,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TOOL = os.path.dirname(HERE)
 ROOT = os.path.dirname(os.path.dirname(TOOL))
 FRAMES = os.path.join(TOOL, '_frames')
-# --model d2: lê _frames/aurudo_d2_<clipe>, grava em aurudo2_d2/ e vídeos d2-*
-D2 = '--model' in sys.argv and sys.argv[sys.argv.index('--model') + 1] == 'd2'
-SRC, TAG = ('aurudo_d2_', 'd2') if D2 else ('d_', 'd')
-OUT = os.path.join(ROOT, 'lib', 'assets', 'mascot', 'aurudo2_d2' if D2 else 'aurudo2_d')
+# --model d2|d3: lê _frames/aurudo_<m>_<clipe>, grava em aurudo2_<m>/ e vídeos <m>-*
+MODEL = sys.argv[sys.argv.index('--model') + 1] if '--model' in sys.argv else 'd'
+SRC, TAG = ('d_', 'd') if MODEL == 'd' else (f'aurudo_{MODEL}_', MODEL)
+OUT = os.path.join(ROOT, 'lib', 'assets', 'mascot', f'aurudo2_{MODEL}')
 PREV = os.path.join(ROOT, 'docs', 'aurudo-2', 'videos')
 FMT = os.path.join(FRAMES, '_formats')
 FPS = 60
