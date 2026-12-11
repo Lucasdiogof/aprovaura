@@ -89,6 +89,121 @@ class QuestionRepositoryImpl implements QuestionRepository {
     }
   }
 
+  bool _pagingSupported = true;
+
+  // Rows of the deck being paged, to save the complete deck for offline use
+  // once its last block arrives (same key and format as [getQuestions]).
+  String? _accKey;
+  final _acc = <Map<String, dynamic>>[];
+
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async {
+    if (!_pagingSupported) return null;
+    try {
+      final params = {
+        'p_catalog_node_id': catalogNodeId,
+        'p_difficulty': difficulty?.dbValue,
+        'p_locale': _localeCubit.state.databaseLocale,
+        'p_category': _categorySource()?.dbValue,
+        'p_after_order': after?.orderIndex,
+        'p_after_id': after?.id,
+        'p_limit': limit,
+      };
+      final rows =
+          (await _client
+                  .rpc<List<dynamic>>(
+                    'get_catalog_questions_page',
+                    params: params,
+                  )
+                  .withRequestTimeout(const Duration(seconds: 8)))
+              .cast<Map<String, dynamic>>();
+      final total = rows.isEmpty
+          ? 0
+          : (rows.first['total_count'] as num).toInt();
+      final last = rows.isEmpty ? null : rows.last;
+      final next = rows.length < limit || last == null
+          ? null
+          : QuestionCursor(
+              (last['order_index'] as num).toInt(),
+              last['id'] as String,
+            );
+      await _remember(
+        catalogNodeId,
+        difficulty,
+        after == null,
+        rows,
+        next == null,
+      );
+      return Success(
+        QuestionPage(
+          questions: rows.map(_fromJson).toList(growable: false),
+          totalCount: total,
+          next: next,
+        ),
+      );
+    } on PostgrestException catch (e) {
+      // PGRST202 / 42883: not deployed yet -> whole-deck path.
+      if (e.code == 'PGRST202' || e.code == '42883') {
+        _pagingSupported = false;
+        return null;
+      }
+      return _pageFailure(e, catalogNodeId, difficulty, after);
+    } catch (error) {
+      return _pageFailure(error, catalogNodeId, difficulty, after);
+    }
+  }
+
+  Result<QuestionPage> _pageFailure(
+    Object error,
+    String nodeId,
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+  ) {
+    final failure = failureFromError(error);
+    // Offline on the first block: the full deck saved earlier is still valid.
+    if (after == null && isConnectionFailure(failure)) {
+      final cached = _readCached(nodeId, difficulty);
+      if (cached != null) {
+        return Success(
+          QuestionPage(questions: cached, totalCount: cached.length),
+        );
+      }
+    }
+    return Error(failure);
+  }
+
+  Future<void> _remember(
+    String nodeId,
+    QuestionDifficulty? difficulty,
+    bool first,
+    List<Map<String, dynamic>> rows,
+    bool last,
+  ) async {
+    final key = _cacheKey(nodeId, difficulty);
+    if (first || _accKey != key) {
+      _accKey = key;
+      _acc.clear();
+    }
+    _acc.addAll(rows);
+    if (!last) return;
+    // Complete deck: same bounded entry the whole-deck path writes.
+    if (_acc.isNotEmpty) {
+      await _cache.writeBounded(
+        key,
+        List<Map<String, dynamic>>.of(_acc),
+        prefix: _cache.publicKey('questions.'),
+        max: maxCachedDecks,
+      );
+    }
+    _acc.clear();
+    _accKey = null;
+  }
+
   Question _fromJson(Map<String, dynamic> json) => Question(
     id: json['id'] as String,
     prompt: json['prompt'] as String,

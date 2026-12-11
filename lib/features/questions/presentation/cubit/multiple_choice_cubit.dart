@@ -41,9 +41,55 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   // treats each attempt as its own idempotency key.
   String _attemptId = '';
 
+  /// Questions per block and how many must remain before the next block is
+  /// requested (so it is already here when the person gets to it).
+  static const pageSize = 20;
+  static const prefetchAhead = 5;
+
+  QuestionCursor? _next;
+  Future<void>? _inflight;
+  int _epoch = 0;
+
   Future<void> load() async {
     _attemptId = attemptIdGenerator();
     emit(const MultipleChoiceLoading());
+    _next = null;
+    _epoch++;
+    final paged = await _repository.getQuestionPage(
+      catalogNodeId,
+      difficulty: difficulty,
+      limit: pageSize,
+    );
+    if (isClosed) return;
+    switch (paged) {
+      case Success<QuestionPage>(:final data):
+        if (data.questions.isEmpty) {
+          emit(const MultipleChoiceEmpty());
+          return;
+        }
+        final questions = data.questions.map(_withShuffledOptions).toList();
+        final favoriteIds = trackProgress
+            ? await _loadFavoriteIds(questions)
+            : const <String>{};
+        if (isClosed) return;
+        _next = data.next;
+        emit(
+          MultipleChoicePlaying(
+            questions: questions,
+            currentIndex: 0,
+            correctCount: 0,
+            favoriteQuestionIds: favoriteIds,
+            totalCount: data.hasMore ? data.totalCount : null,
+          ),
+        );
+        _maybePrefetch();
+        return;
+      case Error<QuestionPage>(:final failure):
+        emit(MultipleChoiceError(failure.message));
+        return;
+      case null:
+        break; // server without paging: whole deck below
+    }
     final result = await _repository.getQuestions(
       catalogNodeId,
       difficulty: difficulty,
@@ -155,13 +201,81 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
       emit(
         MultipleChoiceFinished(
           correctCount: current.correctCount,
-          totalCount: current.questions.length,
+          totalCount: current.total,
           attemptId: _attemptId,
         ),
       );
       return;
     }
+    if (current.currentIndex + 1 >= current.questions.length) {
+      // Next block not here yet: wait for it (rare, only on a slow network).
+      if (current.isLoadingMore) return;
+      emit(current.copyWith(isLoadingMore: true));
+      _advanceWhenLoaded();
+      return;
+    }
     emit(current.copyWith(currentIndex: current.currentIndex + 1));
+    _maybePrefetch();
+  }
+
+  Future<void> _advanceWhenLoaded() async {
+    await _fetchNext();
+    if (isClosed) return;
+    final s = state;
+    if (s is! MultipleChoicePlaying) return;
+    if (s.currentIndex + 1 < s.questions.length) {
+      emit(s.copyWith(currentIndex: s.currentIndex + 1, isLoadingMore: false));
+      _maybePrefetch();
+    } else {
+      // Fetch failed: leave the button usable so a tap retries.
+      emit(s.copyWith(isLoadingMore: false));
+    }
+  }
+
+  void _maybePrefetch() {
+    final s = state;
+    if (_next == null || s is! MultipleChoicePlaying) return;
+    if (s.questions.length - s.currentIndex <= prefetchAhead) {
+      _fetchNext();
+    }
+  }
+
+  // One block in flight at a time; callers share it.
+  Future<void> _fetchNext() => _inflight ??= _loadNext().whenComplete(() {
+    _inflight = null;
+  });
+
+  Future<void> _loadNext() async {
+    final cursor = _next;
+    if (cursor == null) return;
+    final epoch = _epoch;
+    final result = await _repository.getQuestionPage(
+      catalogNodeId,
+      difficulty: difficulty,
+      after: cursor,
+      limit: pageSize,
+    );
+    if (isClosed || epoch != _epoch) return;
+    if (result is! Success<QuestionPage>) return; // keeps _next: retried later
+    final page = result.data;
+    _next = page.next;
+    final more = page.questions.map(_withShuffledOptions).toList();
+    final favoriteIds = trackProgress && more.isNotEmpty
+        ? await _loadFavoriteIds(more)
+        : const <String>{};
+    if (isClosed || epoch != _epoch) return;
+    final s = state;
+    if (s is! MultipleChoicePlaying) return;
+    final all = [...s.questions, ...more];
+    emit(
+      s.copyWith(
+        questions: all,
+        favoriteQuestionIds: {...s.favoriteQuestionIds, ...favoriteIds},
+        // The end of the deck is where the server stopped, whatever the
+        // count said (a question may have left the deck meanwhile).
+        totalCount: page.hasMore ? s.totalCount : all.length,
+      ),
+    );
   }
 
   void previous() {

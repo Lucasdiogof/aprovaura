@@ -13,6 +13,15 @@ import 'package:aura/features/questions/domain/repositories/question_repository.
 // questions for that topic, not its full bank. difficulty is accepted to
 // satisfy the interface but unused: review sessions aren't filtered by it.
 class ReviewQuestionRepositoryImpl implements QuestionRepository {
+  // These sources are small, fixed decks: no paging.
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async => null;
+
   ReviewQuestionRepositoryImpl(
     this._client,
     this._localeCubit,

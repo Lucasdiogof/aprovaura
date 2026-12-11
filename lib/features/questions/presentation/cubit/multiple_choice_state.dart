@@ -35,9 +35,17 @@ class MultipleChoicePlaying extends MultipleChoiceState {
     this.isPersisting = false,
     this.unsavedAnswerCount = 0,
     this.queuedAnswerCount = 0,
+    this.totalCount,
+    this.isLoadingMore = false,
   });
 
   final List<Question> questions;
+  // Questions in the whole deck when only a first block was downloaded (the
+  // rest arrives while the person answers); null = [questions] is the deck.
+  final int? totalCount;
+  // The next block is still on its way and the person asked for it.
+  final bool isLoadingMore;
+  int get total => totalCount ?? questions.length;
   final int currentIndex;
   final int correctCount;
   // Question index -> selected option index, so navigating back to an
@@ -62,11 +70,14 @@ class MultipleChoicePlaying extends MultipleChoiceState {
   int? get selectedIndex => answers[currentIndex];
   bool get hasAnswered => selectedIndex != null;
   bool get isFirstQuestion => currentIndex == 0;
-  bool get isLastQuestion => currentIndex == questions.length - 1;
+  bool get isLastQuestion => currentIndex == total - 1;
   bool get isCurrentFavorited =>
       favoriteQuestionIds.contains(currentQuestion.id);
 
   MultipleChoicePlaying copyWith({
+    List<Question>? questions,
+    int? totalCount,
+    bool? isLoadingMore,
     int? currentIndex,
     int? correctCount,
     Map<int, int>? answers,
@@ -75,7 +86,9 @@ class MultipleChoicePlaying extends MultipleChoiceState {
     int? unsavedAnswerCount,
     int? queuedAnswerCount,
   }) => MultipleChoicePlaying(
-    questions: questions,
+    questions: questions ?? this.questions,
+    totalCount: totalCount ?? this.totalCount,
+    isLoadingMore: isLoadingMore ?? this.isLoadingMore,
     currentIndex: currentIndex ?? this.currentIndex,
     correctCount: correctCount ?? this.correctCount,
     answers: answers ?? this.answers,
@@ -88,6 +101,8 @@ class MultipleChoicePlaying extends MultipleChoiceState {
   @override
   List<Object?> get props => [
     questions,
+    totalCount,
+    isLoadingMore,
     currentIndex,
     correctCount,
     answers,

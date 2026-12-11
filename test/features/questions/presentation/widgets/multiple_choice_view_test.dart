@@ -78,6 +78,15 @@ void main() {
       prefs = await SharedPreferences.getInstance();
 
       questionRepository = _MockQuestionRepository();
+      // Server without paging: the cubit loads the whole deck.
+      when(
+        () => questionRepository.getQuestionPage(
+          any(),
+          difficulty: any(named: 'difficulty'),
+          after: any(named: 'after'),
+          limit: any(named: 'limit'),
+        ),
+      ).thenAnswer((_) async => null);
       progressRepository = _MockProgressRepository();
       favoritesRepository = _MockFavoritesRepository();
       dailyGoalRepository = _MockDailyGoalRepository();

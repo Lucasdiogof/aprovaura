@@ -252,7 +252,7 @@ class _QuestionView extends StatelessWidget {
                     child: QuizProgress(
                       strings: strings,
                       currentIndex: state.currentIndex,
-                      totalCount: state.questions.length,
+                      totalCount: state.total,
                     ),
                   ),
                   IconButton(
@@ -345,7 +345,7 @@ class _QuestionView extends StatelessWidget {
                     : strings.nextButton,
                 // Disabled (with a spinner) until the answer just given is
                 // confirmed persisted -- see MultipleChoiceCubit.next().
-                isLoading: state.isPersisting,
+                isLoading: state.isPersisting || state.isLoadingMore,
                 onPressed: () => context.read<MultipleChoiceCubit>().next(),
               ),
             ),
