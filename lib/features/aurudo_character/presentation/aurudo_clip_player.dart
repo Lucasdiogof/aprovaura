@@ -41,7 +41,7 @@ class AurudoClip {
   /// enquadra essa pose e o salto ou os braços erguidos podem sair da caixa.
   final Rect rest;
 
-  String get asset => 'lib/assets/mascot/$set/$name.webp';
+  String get asset => 'lib/assets/mascot/$set/webp/$name.webp';
 
   /// H.264 com alfa empilhado (cor em cima, máscara embaixo) na resolução [px].
   String videoAsset(int px) => 'lib/assets/mascot/$set/$px/$name.mp4';

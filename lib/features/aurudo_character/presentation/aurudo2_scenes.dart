@@ -154,7 +154,12 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
   @override
   void didUpdateWidget(Aurudo2Reaction old) {
     super.didUpdateWidget(old);
-    if (old.type != widget.type || old.essayTier != widget.essayTier) _act();
+    if (old.type != widget.type || old.essayTier != widget.essayTier) {
+      _act();
+    } else if (widget.instant && !old.instant) {
+      // pediram o estado final no meio da reação: corta para o repouso, sem reencenar depois
+      AurudoCatalog.play(_c, AurudoMove.rest, interrupt: true);
+    }
   }
 
   void _act() {
@@ -180,6 +185,8 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
   Widget build(BuildContext context) => Aurudo2AuraPulse(
     key: _pulse,
     size: widget.size,
-    child: AurudoCharacter(controller: _c, size: widget.size),
+    // orçamento fixo: o gesto na frente e só o repouso carregado atrás (no máximo 3 decoders
+    // na troca, 1 parado no repouso); nada é carregado antes de o palco existir
+    child: AurudoCharacter(controller: _c, size: widget.size, maxReady: 1),
   );
 }

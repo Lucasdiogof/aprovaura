@@ -132,9 +132,10 @@ flutter:
     - lib/assets/mascot/studying_tap/
     - lib/assets/mascot/thinking_tap/
     - lib/assets/mascot/frustrated/
-    # Aurudo 2.0 (fase 9): só o set do piloto, versionado (MP4 360/480, still, manifesto). Os
-    # sets experimentais (aurudo2, _d, _d2, _d3, _e) não entram no bundle; para rodar os labs
-    # antigos (main_aurudo_lab, main_aurudo_e_lab) recoloque a linha do set aqui, sem commitar.
+    # Aurudo 2.0 (fase 10): só o set de produção (idle, correct, comfort, celebrate em 360/480,
+    # still, manifesto; ~2,2 MB). Fora do bundle: aurudo2_lab (entradas, aceno, farm) e os sets
+    # experimentais (aurudo2, _d, _d2, _d3, _e). Para os labs que os usam, recoloque aqui, sem
+    # commitar, as linhas do set (ex.: lib/assets/mascot/aurudo2_lab/360/ e .../480/).
     - lib/assets/mascot/aurudo2_pilot/
     - lib/assets/mascot/aurudo2_pilot/360/
     - lib/assets/mascot/aurudo2_pilot/480/

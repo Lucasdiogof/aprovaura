@@ -6,21 +6,27 @@ import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.d
 /// E2 24 fps), família de saída (farm) e entrada com corte. Uma animação nova entra aqui e em
 /// [AurudoCatalog.forMove]; as telas só falam em [AurudoMove].
 ///
-/// Assets em `lib/assets/mascot/aurudo2_pilot/` (gerados por `tool/aurudo2/e/pack_pilot.sh`):
-/// `<px>/<nome>.mp4` (H.264 alfa empilhado), `<nome>.webp` (fallback) e `still.webp`.
+/// Assets gerados por `tool/aurudo2/e/pack_pilot.sh`: `<set>/<px>/<nome>.mp4` (H.264 alfa
+/// empilhado), `<set>/webp/<nome>.webp` (fora do git) e `aurudo2_pilot/still.webp`.
+///
+/// Fase 10: só os clipes de [production] vão no app (`aurudo2_pilot`, ~2,2 MB nas duas
+/// resoluções). Os outros ficam em `aurudo2_lab`, versionados mas fora do pubspec: as telas
+/// não os usam (onboarding e questões sem o 2.0, farm desligado). Os labs que precisam deles
+/// recolocam as linhas do `aurudo2_lab` no pubspec, sem commitar (doc 14).
 abstract final class AurudoCatalog {
   static const set = 'aurudo2_pilot';
+  static const labSet = 'aurudo2_lab';
   static const _rest = Rect.fromLTRB(0.142, 0.148, 0.855, 0.9);
 
   static const idle = AurudoClip('idle', loop: true, set: set, rest: _rest);
   static const idleE2 = AurudoClip(
     'idle_e2',
     loop: true,
-    set: set,
+    set: labSet,
     rest: _rest,
     fps: 24,
   );
-  static const greet = AurudoClip('greet', set: set, rest: _rest, fps: 24);
+  static const greet = AurudoClip('greet', set: labSet, rest: _rest, fps: 24);
   static const correct = AurudoClip('correct', set: set, rest: _rest);
   static const comfort = AurudoClip('comfort', set: set, rest: _rest, fps: 24);
   static const celebrate = AurudoClip(
@@ -29,36 +35,39 @@ abstract final class AurudoCatalog {
     rest: _rest,
     fps: 24,
   );
-  static const farmOut = AurudoClip('farm_out', set: set, rest: _rest);
+  static const farmOut = AurudoClip('farm_out', set: labSet, rest: _rest);
   static const farmIn = AurudoClip(
     'farm_in',
-    set: set,
+    set: labSet,
     rest: _rest,
     exit: farmOut,
   );
   static const farmLoop = AurudoClip(
     'farm_loop',
     loop: true,
-    set: set,
+    set: labSet,
     rest: _rest,
     exit: farmOut,
   );
   static const entranceSide = AurudoClip(
     'entrance_side',
-    set: set,
+    set: labSet,
     rest: _rest,
     fps: 24,
     cut: true,
   );
   static const entranceBottom = AurudoClip(
     'entrance_bottom',
-    set: set,
+    set: labSet,
     rest: _rest,
     fps: 24,
     cut: true,
   );
 
   static const still = 'lib/assets/mascot/$set/still.webp';
+
+  /// O que o app usa e distribui (palco de resultado e conquistas): repouso e as três reações.
+  static const production = [idle, correct, comfort, celebrate];
 
   static const all = [
     idle,

@@ -1,0 +1,70 @@
+# Fase 10 — 2026-12-11 19:27 — flutter test
+Flutter 3.47.4 • channel stable • https://github.com/flutter/flutter.git
+
+$ dart analyze lib/features/aurudo_character lib/features/aurudo_lab lib/features/aurudo_reaction lib/main_aurudo_fase9.dart
+No issues found!
+
+$ flutter test test/features/aurudo_character test/features/aurudo_reaction test/features/questions test/features/onboarding --reporter json
+Total: 263 passaram, 1 pulado (pré-existente, aurudo_clip_player_test), 0 falhas
+## Por arquivo (aurudo_character, aurudo_reaction, questions, onboarding)
+aurudo_character/aurudo2_integration_test.dart: {'success': 9}
+aurudo_character/aurudo_clip_player_test.dart: {'success': 1, 'pulado': 1}
+aurudo_character/aurudo_player_audit_test.dart: {'success': 10}
+aurudo_character/aurudo_reaction_policy_test.dart: {'success': 4}
+aurudo_character/aurudo_video_player_test.dart: {'success': 23}
+aurudo_reaction/data/aurudo_reaction_ledger_test.dart: {'success': 11}
+aurudo_reaction/domain/aurudo_reaction_resolver_test.dart: {'success': 21}
+aurudo_reaction/domain/essay_reaction_tier_test.dart: {'success': 4}
+aurudo_reaction/presentation/aura_particles_test.dart: {'success': 5}
+aurudo_reaction/presentation/aurudo_achievement_badge_test.dart: {'success': 2}
+aurudo_reaction/presentation/aurudo_activity_completion_test.dart: {'success': 3}
+aurudo_reaction/presentation/aurudo_celebrating_animation_test.dart: {'success': 16}
+aurudo_reaction/presentation/aurudo_daily_goal_effect_test.dart: {'success': 16}
+aurudo_reaction/presentation/aurudo_farm_hands_animation_test.dart: {'success': 14}
+aurudo_reaction/presentation/aurudo_level_up_effect_test.dart: {'success': 17}
+aurudo_reaction/presentation/aurudo_mascot_view_test.dart: {'success': 21}
+aurudo_reaction/presentation/aurudo_reaction_sequence_test.dart: {'success': 4}
+aurudo_reaction/presentation/aurudo_reaction_stage_test.dart: {'success': 19}
+aurudo_reaction/presentation/aurudo_streak_effect_test.dart: {'success': 14}
+onboarding/presentation/cubit/onboarding_cubit_test.dart: {'success': 8}
+questions/presentation/cubit/multiple_choice_cubit_test.dart: {'success': 24}
+questions/presentation/question_meta_label_test.dart: {'success': 3}
+questions/presentation/quiz_result_tier_test.dart: {'success': 5}
+questions/presentation/widgets/multiple_choice_view_test.dart: {'success': 9}
+
+## Testes do Aurudo 2.0 (player, palco, assets)
+[success] aurudo2_integration_test.dart: flag build sem AURUDO2_LAB: indisponível mesmo ligando o interruptor
+[success] aurudo2_integration_test.dart: flag Aurudo2Switch fora do laboratório só monta o atual
+[success] aurudo2_integration_test.dart: escada de formatos só desce para o que está empacotado
+[success] aurudo2_integration_test.dart: o halo de aura não muda o tamanho do mascote (não empurra o texto)
+[success] aurudo2_integration_test.dart: reações nas telas cada reação resolvida vira um gesto, sem regra nova
+[success] aurudo2_integration_test.dart: assets de produção (fase 10) o manifesto lista só os 4 clipes de produção nas 2 resoluções e o still
+[success] aurudo2_integration_test.dart: assets de produção (fase 10) cada arquivo bate em tamanho e sha256 com o manifesto
+[success] aurudo2_integration_test.dart: assets de produção (fase 10) toda reação das telas cai num clipe de produção
+[success] aurudo2_integration_test.dart: assets de produção (fase 10) o pubspec empacota só o set de produção
+[success] aurudo_video_player_test.dart: pausa e retoma o clipe da frente
+[success] aurudo_video_player_test.dart: velocidade e pausa dadas antes da carga valem no clipe novo
+[success] aurudo_video_player_test.dart: comando dado antes do player existir entra sem passar pelo repouso
+[success] aurudo_video_player_test.dart: falha do repouso avisa uma vez e não repete pedidos
+[success] aurudo_video_player_test.dart: erro do decoder no meio do repouso desce um degrau, sem laço
+[success] aurudo_video_player_test.dart: falha de uma reação volta ao repouso sem avisar falha
+[success] aurudo_video_player_test.dart: troca rápida cancela a carga anterior na hora
+[success] aurudo_video_player_test.dart: descartar durante a carga não deixa decoder nem timer
+[success] aurudo_video_player_test.dart: preload: o clipe avisado sai do decoder já carregado
+[success] aurudo_video_player_test.dart: orçamento: nunca mais que frente + fundo + maxReady
+[success] aurudo_video_player_test.dart: fora da tela: pausa e libera os carregados
+[success] aurudo_video_player_test.dart: repouso parado: reação toca e volta a parar no repouso
+[success] aurudo_video_player_test.dart: cues que o timer do plugin não viu disparam no fim do clipe
+[success] aurudo_video_player_test.dart: controller ponto seguro: pedido no meio de uma reação espera o fim
+[success] aurudo_video_player_test.dart: controller interromper corta na hora; repouso em loop nunca adia
+[success] aurudo_video_player_test.dart: controller farm em loop sai pelo farm_out mesmo esperando ponto seguro
+[success] aurudo_video_player_test.dart: política de transição entradas e farm cortam; mesma família funde; E1↔E2 é corte suave
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) toca a reação uma vez e volta ao repouso; reconstruir não reencena
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) instant ligado no meio da reação, mesmo tipo: corta para o repouso
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) já visto (instant) e depois instant desligado: não reencena
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) movimento reduzido: nenhuma reação toca, repouso parado
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) movimento reduzido ligado no meio da reação: para na hora
+[success] aurudo_video_player_test.dart: Aurudo2Reaction (palco de resultado e conquistas) sair da tela no meio da reação descarta todos os decoders
+
+$ python tool/aurudo2/e/manifest.py check
+ok: 23 arquivos conferidos

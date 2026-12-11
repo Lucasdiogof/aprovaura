@@ -173,7 +173,9 @@ class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final reduce = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    if (reduce && !_reduceMotion && _started) _stopForReducedMotion();
+    _reduceMotion = reduce;
     final active = TickerMode.valuesOf(context).enabled;
     if (active != _active) {
       _active = active;
@@ -187,6 +189,21 @@ class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
       // comando dado antes de o player existir entra direto, sem passar pelo repouso
       unawaited(_start(_c.take() ?? AurudoRequest(_c.restClip, const {})));
     }
+  }
+
+  /// Movimento reduzido ligado no meio: a reação para na hora e o repouso fica parado.
+  void _stopForReducedMotion() {
+    while (_c.take() != null) {}
+    final f = _front;
+    if (f != null && f.clip == _c.restClip && _loading == null) {
+      unawaited(f.video.pause());
+    } else {
+      // o _start lê _reduceMotion já ligado: carrega o repouso e para no quadro 0
+      scheduleMicrotask(() {
+        if (mounted) unawaited(_start(AurudoRequest(_c.restClip, const {})));
+      });
+    }
+    _releaseReady();
   }
 
   @override

@@ -1,19 +1,23 @@
 #!/usr/bin/env bash
-# Fase 8/9: assets do piloto (lib/assets/mascot/aurudo2_pilot/).
+# Fases 8-10: assets do Aurudo 2.0 em dois sets (lib/assets/mascot/):
+#   aurudo2_pilot/  produção (no app): idle, correct, comfort, celebrate + still.webp
+#   aurudo2_lab/    laboratório (versionado, fora do pubspec): entradas, aceno, farm, idle_e2
+# Em cada set:
 #   <px>/<clipe>.mp4  H.264 com alfa empilhado (cor em cima, máscara embaixo), 360 e 480 px, sem áudio
-#   still.webp        quadro 0 do idle, 480 px (último recurso)
-#   manifest.json     tamanhos, quadros e sha256 (manifest.py)
 #   webp/<clipe>.webp WebP animado 360 px: fora do git e do bundle (laboratório, estudo da web)
-# Versionados desde a fase 9: MP4, still e manifesto. Um checkout limpo compila sem este script;
+#   manifest.json     tamanhos, quadros e sha256 (manifest.py)
+# still.webp: quadro 0 do idle, 480 px (último recurso). Versionados desde a fase 9: MP4, still e
+# manifestos. Um checkout limpo compila sem este script;
 # ele só é preciso para refazer os clipes a partir dos quadros RGBA das fases 6-8.
 # Fora da máscara a cor vira preto (o RGB lixo dos pixels transparentes custava bitrate); na
 # borda semitransparente a cor fica sem pré-multiplicar, porque o player multiplica pela máscara.
 # Uso: pack_pilot.sh <rascunho_f6> <rascunho_f7> <rascunho_f8>
 set -euo pipefail
 F6="$1"; F7="$2"; F8="$3"
-OUT="$(cd "$(dirname "$0")/../../.." && pwd)/lib/assets/mascot/aurudo2_pilot"
-mkdir -p "$OUT/360" "$OUT/480" "$OUT/webp"
+MASCOT="$(cd "$(dirname "$0")/../../.." && pwd)/lib/assets/mascot"
+for set in aurudo2_pilot aurudo2_lab; do mkdir -p "$MASCOT/$set/360" "$MASCOT/$set/480" "$MASCOT/$set/webp"; done
 pack() { name=$1; src=$2; fps=$3
+  case $name in idle|correct|comfort|celebrate) OUT="$MASCOT/aurudo2_pilot";; *) OUT="$MASCOT/aurudo2_lab";; esac
   for px in 360 480; do
     ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -filter_complex \
       "[0:v]scale=$px:$px:flags=area,format=rgba,split=3[c][m][k];[c]format=rgb24,split[rgb][z];[z]lutrgb=r=0:g=0:b=0[black];[k]alphaextract,lut=c0='if(gt(val,0),255,0)',format=rgb24[bin];[black][rgb][bin]maskedmerge[col];[m]alphaextract,format=gray,format=rgb24[mask];[col][mask]vstack,format=yuv420p" \
@@ -33,5 +37,5 @@ pack farm_loop "$F8/farmc/farm-loop" 60
 pack farm_out "$F8/farmc/farm-out" 60
 pack entrance_side "$F7/rgba_lateral_fim" 24
 pack entrance_bottom "$F7/rgba_baixo_fim" 24
-ffmpeg -v error -y -i "$F6/e1n_idle/0000.png" -vf "scale=480:480:flags=area" -c:v libwebp -quality 85 "$OUT/still.webp"
+ffmpeg -v error -y -i "$F6/e1n_idle/0000.png" -vf "scale=480:480:flags=area" -c:v libwebp -quality 85 "$MASCOT/aurudo2_pilot/still.webp"
 python "$(dirname "$0")/manifest.py" write

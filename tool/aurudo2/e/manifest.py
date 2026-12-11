@@ -1,16 +1,22 @@
-"""Manifesto dos assets do Aurudo 2.0 (lib/assets/mascot/aurudo2_pilot/manifest.json).
+"""Manifestos dos assets do Aurudo 2.0, um por set:
+
+  aurudo2_pilot/manifest.json  produção: idle, correct, comfort, celebrate (360/480) + still
+  aurudo2_lab/manifest.json    laboratório: os demais clipes, versionados mas fora do pubspec
 
   python tool/aurudo2/e/manifest.py write   # depois de pack_pilot.sh
   python tool/aurudo2/e/manifest.py check   # confere tamanho e sha256 de cada arquivo (sai 1 se divergir)
 
-Lista só o que vai no bundle (MP4 360/480 e still); a biblioteca WebP fica fora.
+A biblioteca WebP (webp/) fica fora dos dois.
 """
 import hashlib, json, subprocess, sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3] / 'lib/assets/mascot/aurudo2_pilot'
-CLIPS = ['idle', 'idle_e2', 'greet', 'correct', 'comfort', 'celebrate',
-         'farm_in', 'farm_loop', 'farm_out', 'entrance_side', 'entrance_bottom']
+MASCOT = Path(__file__).resolve().parents[3] / 'lib/assets/mascot'
+SETS = {
+    'aurudo2_pilot': ['idle', 'correct', 'comfort', 'celebrate'],
+    'aurudo2_lab': ['idle_e2', 'greet', 'farm_in', 'farm_loop', 'farm_out',
+                    'entrance_side', 'entrance_bottom'],
+}
 
 
 def sha(p):
@@ -29,39 +35,54 @@ def probe(p):
             'fps': num / den, 'frames': frames, 'seconds': round(frames * den / num, 3)}
 
 
-def build():
-    files = {}
+def build(name):
+    root, files = MASCOT / name, {}
     for px in (360, 480):
-        for c in CLIPS:
-            p = ROOT / str(px) / f'{c}.mp4'
+        for c in SETS[name]:
+            p = root / str(px) / f'{c}.mp4'
             files[f'{px}/{c}.mp4'] = {'bytes': p.stat().st_size, 'sha256': sha(p), **probe(p)}
-    s = ROOT / 'still.webp'
-    files['still.webp'] = {'bytes': s.stat().st_size, 'sha256': sha(s)}
     total = {str(px): sum(v['bytes'] for k, v in files.items() if k.startswith(f'{px}/'))
              for px in (360, 480)}
-    return {'set': 'aurudo2_pilot', 'layout': 'stacked-alpha: cor em cima, máscara (cinza) embaixo',
-            'bytes_total': {**total, 'still': files['still.webp']['bytes']}, 'files': files}
+    if name == 'aurudo2_pilot':
+        s = root / 'still.webp'
+        files['still.webp'] = {'bytes': s.stat().st_size, 'sha256': sha(s)}
+        total['still'] = files['still.webp']['bytes']
+    return {'set': name, 'no_app': name == 'aurudo2_pilot', 'clips': SETS[name],
+            'layout': 'stacked-alpha: cor em cima, máscara (cinza) embaixo',
+            'bytes_total': {**total, 'tudo': sum(v['bytes'] for v in files.values())},
+            'files': files}
+
+
+def check(name):
+    root = MASCOT / name
+    want = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))['files']
+    bad = []
+    for rel, meta in want.items():
+        p = root / rel
+        if not p.exists():
+            bad.append(f'{name} ausente: {rel}')
+        elif p.stat().st_size != meta['bytes'] or sha(p) != meta['sha256']:
+            bad.append(f'{name} diferente: {rel}')
+    extra = [str(p.relative_to(root)).replace('\\', '/') for d in ('360', '480')
+             for p in (root / d).glob('*') if str(p.relative_to(root)).replace('\\', '/') not in want]
+    bad += [f'{name} fora do manifesto: {e}' for e in extra]
+    return bad, len(want)
 
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'check'
-    path = ROOT / 'manifest.json'
     if cmd == 'write':
-        path.write_text(json.dumps(build(), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-        print('manifest.json escrito')
+        for name in SETS:
+            (MASCOT / name / 'manifest.json').write_text(
+                json.dumps(build(name), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        print('manifestos escritos:', ', '.join(SETS))
         return
-    want = json.loads(path.read_text(encoding='utf-8'))['files']
-    bad = []
-    for rel, meta in want.items():
-        p = ROOT / rel
-        if not p.exists():
-            bad.append(f'ausente: {rel}')
-        elif p.stat().st_size != meta['bytes'] or sha(p) != meta['sha256']:
-            bad.append(f'diferente: {rel}')
-    extra = [str(p.relative_to(ROOT)).replace('\\', '/') for d in ('360', '480')
-             for p in (ROOT / d).glob('*') if str(p.relative_to(ROOT)).replace('\\', '/') not in want]
-    bad += [f'fora do manifesto: {e}' for e in extra]
-    print('\n'.join(bad) or f'ok: {len(want)} arquivos conferidos')
+    bad, n = [], 0
+    for name in SETS:
+        b, k = check(name)
+        bad += b
+        n += k
+    print('\n'.join(bad) or f'ok: {n} arquivos conferidos')
     sys.exit(1 if bad else 0)
 
 

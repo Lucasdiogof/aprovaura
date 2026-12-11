@@ -481,8 +481,6 @@ class _BenchPageState extends State<_BenchPage> {
     AurudoMove.correct,
     AurudoMove.celebrate,
     AurudoMove.comfort,
-    AurudoMove.greet,
-    AurudoMove.farm,
     AurudoMove.rest,
   ];
 
@@ -509,9 +507,7 @@ class _BenchPageState extends State<_BenchPage> {
         if (preload) AurudoCatalog.prepare(c, m);
         await Future<void>.delayed(const Duration(milliseconds: 900));
         AurudoCatalog.play(c, m, interrupt: true);
-        await Future<void>.delayed(
-          Duration(milliseconds: m == AurudoMove.farm ? 2500 : 3400),
-        );
+        await Future<void>.delayed(const Duration(milliseconds: 3400));
       }
     }
     for (var i = 0; i < 12; i++) {

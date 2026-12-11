@@ -5,7 +5,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:video_player_platform_interface/video_player_platform_interface.dart';
 import 'package:aura/features/aurudo_character/domain/aurudo_reaction_policy.dart';
+import 'package:aura/core/theme/app_theme.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo2_scenes.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_catalog.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_character.dart';
+import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_video_player.dart';
 
@@ -41,6 +45,7 @@ class _FakeVideo extends VideoPlayerPlatform {
     position[id] = Duration.zero;
     // onCancel próprio: sem ele o cancel() devolve um future da zona raiz, que o fake async do
     // testWidgets não processa (o descarte só aconteceria no fim do teste)
+    // ignore: close_sinks, fechado no dispose(playerId)
     final ev = events[id] = StreamController<VideoEvent>(onCancel: () async {});
     if (failing.contains(clip)) {
       scheduleMicrotask(
@@ -445,5 +450,113 @@ void main() {
         );
       },
     );
+  });
+
+  group('Aurudo2Reaction (palco de resultado e conquistas)', () {
+    setUp(AurudoFormats.reset);
+
+    Widget stage({
+      AurudoReactionType type = AurudoReactionType.great,
+      bool instant = false,
+      bool reduce = false,
+    }) => MaterialApp(
+      theme: AppTheme.light,
+      home: MediaQuery(
+        data: MediaQueryData(disableAnimations: reduce),
+        child: Center(
+          child: Aurudo2Reaction(type: type, instant: instant),
+        ),
+      ),
+    );
+
+    bool playing(String clip) =>
+        fake.created.values.contains(clip) &&
+        (fake.playing[fake.idOf(clip)] ?? false) &&
+        !fake.disposed.contains(fake.idOf(clip));
+
+    Future<void> boot(WidgetTester tester, Widget w) async {
+      // o AssetManifest é lido de verdade: espera a escada de formatos escolher o vídeo
+      await tester.runAsync(() => AurudoFormats.available());
+      await tester.pumpWidget(w);
+      // o `then` do futuro lido fora do relógio falso só roda numa volta real
+      await tester.runAsync(() => Future<void>.delayed(Duration.zero));
+      await settle(tester);
+    }
+
+    Future<void> leave(WidgetTester tester) async {
+      await tester.pumpWidget(const SizedBox());
+      await settle(tester, 220);
+    }
+
+    testWidgets('toca a reação uma vez e volta ao repouso; reconstruir não '
+        'reencena', (tester) async {
+      await boot(tester, stage());
+      expect(fake.created.values.first, 'celebrate');
+      expect(fake.alive, 2, reason: 'o gesto e o repouso já carregado');
+      fake.complete('celebrate');
+      await settle(tester);
+      expect(playing('idle'), isTrue);
+      expect(fake.createdOf('idle'), 1, reason: 'o repouso veio pré-carregado');
+      expect(fake.alive, 1, reason: 'em repouso sobra um decoder só');
+      await tester.pumpWidget(stage());
+      await settle(tester);
+      expect(fake.createdOf('celebrate'), 1);
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('instant ligado no meio da reação, mesmo tipo: corta para o '
+        'repouso', (tester) async {
+      await boot(tester, stage());
+      expect(playing('celebrate'), isTrue);
+      await tester.pumpWidget(stage(instant: true));
+      await settle(tester);
+      expect(playing('celebrate'), isFalse);
+      expect(fake.created.values, contains('idle'));
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('já visto (instant) e depois instant desligado: não reencena', (
+      tester,
+    ) async {
+      await boot(tester, stage(instant: true));
+      await tester.pumpWidget(stage());
+      await settle(tester);
+      expect(fake.created.values, isNot(contains('celebrate')));
+      await leave(tester);
+    });
+
+    testWidgets('movimento reduzido: nenhuma reação toca, repouso parado', (
+      tester,
+    ) async {
+      await boot(tester, stage(reduce: true, instant: true));
+      expect(fake.created.values, isNot(contains('celebrate')));
+      expect(playing('idle'), isFalse);
+      await leave(tester);
+    });
+
+    testWidgets('movimento reduzido ligado no meio da reação: para na hora', (
+      tester,
+    ) async {
+      await boot(tester, stage());
+      expect(playing('celebrate'), isTrue);
+      await tester.pumpWidget(stage(reduce: true, instant: true));
+      await settle(tester);
+      expect(playing('celebrate'), isFalse);
+      expect(playing('idle'), isFalse);
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('sair da tela no meio da reação descarta todos os decoders', (
+      tester,
+    ) async {
+      await boot(tester, stage());
+      expect(playing('celebrate'), isTrue);
+      await leave(tester);
+      expect(fake.alive, 0);
+      expect(AurudoLiveResources.videoControllers, 0);
+    });
   });
 }

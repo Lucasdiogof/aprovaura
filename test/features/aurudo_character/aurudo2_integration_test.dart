@@ -1,9 +1,14 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 import 'package:aura/features/aurudo_character/domain/aurudo_reaction_policy.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo2_scenes.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_catalog.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_character.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/essay_reaction_tier.dart';
@@ -111,6 +116,81 @@ void main() {
         AurudoMove.comfort,
         reason: 'a nota baixa acolhe, nunca envergonha',
       );
+    });
+  });
+
+  group('assets de produção (fase 10)', () {
+    const root = 'lib/assets/mascot/aurudo2_pilot';
+    final manifest =
+        jsonDecode(File('$root/manifest.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final files = (manifest['files'] as Map)
+        .cast<String, Map<String, dynamic>>();
+
+    test('o manifesto lista só os 4 clipes de produção nas 2 resoluções e o '
+        'still', () {
+      expect(AurudoCatalog.production.map((c) => c.name), [
+        'idle',
+        'correct',
+        'comfort',
+        'celebrate',
+      ]);
+      expect(files.keys.toSet(), {
+        for (final px in [360, 480])
+          for (final c in AurudoCatalog.production) '$px/${c.name}.mp4',
+        'still.webp',
+      });
+      for (final c in AurudoCatalog.production) {
+        expect(c.set, AurudoCatalog.set);
+        expect(c.videoAsset(360), startsWith('$root/'));
+      }
+    });
+
+    test('cada arquivo bate em tamanho e sha256 com o manifesto', () {
+      for (final MapEntry(:key, :value) in files.entries) {
+        final f = File('$root/$key');
+        expect(f.existsSync(), isTrue, reason: key);
+        final bytes = f.readAsBytesSync();
+        expect(bytes.length, value['bytes'], reason: key);
+        expect(sha256.convert(bytes).toString(), value['sha256'], reason: key);
+      }
+      final extra = [
+        for (final px in ['360', '480'])
+          ...Directory(
+            '$root/$px',
+          ).listSync().map((e) => '$px/${e.uri.pathSegments.last}'),
+      ].where((k) => !files.containsKey(k));
+      expect(extra, isEmpty);
+    });
+
+    test('toda reação das telas cai num clipe de produção', () {
+      for (final type in AurudoReactionType.values) {
+        final tiers = type == AurudoReactionType.correctionReady
+            ? [null, ...EssayReactionTier.values]
+            : [null];
+        for (final tier in tiers) {
+          final (clip, then) = AurudoCatalog.forMove(
+            aurudo2MoveFor(type, tier: tier),
+          );
+          expect(
+            [clip, ...then].every(AurudoCatalog.production.contains),
+            isTrue,
+            reason: '$type/$tier',
+          );
+        }
+      }
+    });
+
+    test('o pubspec empacota só o set de produção', () {
+      final lines = File('pubspec.yaml')
+          .readAsLinesSync()
+          .map((l) => l.trim())
+          .where((l) => l.startsWith('- lib/assets/mascot/aurudo2'));
+      expect(lines.toSet(), {
+        '- lib/assets/mascot/aurudo2_pilot/',
+        '- lib/assets/mascot/aurudo2_pilot/360/',
+        '- lib/assets/mascot/aurudo2_pilot/480/',
+      });
     });
   });
 }
