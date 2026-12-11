@@ -109,17 +109,29 @@ class ProgressRepositoryImpl implements ProgressRepository {
             total: row['total'] as int,
           ),
       };
-      final key = _progressKey(catalogNodeIds, difficulty);
-      if (key != null) {
-        await _cache.write(key, {
-          for (final e in progress.entries)
-            e.key: {'completed': e.value.completed, 'total': e.value.total},
-        });
-      }
+      await storeBatchProgress(
+        catalogNodeIds,
+        progress,
+        difficulty: difficulty,
+      );
       return Success(progress);
     } catch (error) {
       return Error(failureFromError(error));
     }
+  }
+
+  @override
+  Future<void> storeBatchProgress(
+    List<String> catalogNodeIds,
+    Map<String, TopicProgress> progress, {
+    QuestionDifficulty? difficulty,
+  }) async {
+    final key = _progressKey(catalogNodeIds, difficulty);
+    if (key == null) return;
+    await _cache.write(key, {
+      for (final e in progress.entries)
+        e.key: {'completed': e.value.completed, 'total': e.value.total},
+    });
   }
 
   // Offline, the answer is kept on the device and sent later (see

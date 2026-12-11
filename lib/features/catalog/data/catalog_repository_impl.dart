@@ -7,6 +7,7 @@ import 'package:aura/features/content_category/data/category_rpc.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/catalog/domain/entities/catalog_node.dart';
 import 'package:aura/features/catalog/domain/repositories/catalog_repository.dart';
+import 'package:aura/features/progress/domain/entities/topic_progress.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 
 class CatalogRepositoryImpl implements CatalogRepository {
@@ -81,6 +82,66 @@ class CatalogRepositoryImpl implements CatalogRepository {
         await _cache.write(_cacheKey(subject, parentId, difficulty), rows);
       }
       return Success(nodes);
+    } catch (error) {
+      return Error(failureFromError(error));
+    }
+  }
+
+  bool _overviewSupported = true;
+
+  @override
+  Future<Result<CatalogOverview>?> getOverview({
+    required String subject,
+    String? parentId,
+    QuestionDifficulty? difficulty,
+  }) async {
+    if (!_overviewSupported) return null;
+    try {
+      final category = _categorySource();
+      final rows =
+          (await _client
+                  .rpc<List<dynamic>>(
+                    'catalog_children_overview',
+                    params: {
+                      'p_subject': subject,
+                      'p_parent': parentId,
+                      'p_locale': _localeCubit.state.databaseLocale,
+                      'p_category': category?.dbValue,
+                      'p_difficulty': difficulty?.dbValue,
+                    },
+                  )
+                  .withRequestTimeout())
+              .cast<Map<String, dynamic>>();
+      final nodes = rows.map(CatalogNode.fromJson).toList(growable: false);
+      // Only the public part is cached here; progress is personal data and
+      // is stored by the progress repository under the user's own key.
+      if (rows.isNotEmpty) {
+        await _cache.write(_cacheKey(subject, parentId, difficulty), [
+          for (final r in rows)
+            {
+              'id': r['id'],
+              'title': r['title'],
+              'description': r['description'],
+              'icon': r['icon'],
+            },
+        ]);
+      }
+      return Success(
+        CatalogOverview(nodes, {
+          for (final r in rows)
+            r['id'] as String: TopicProgress(
+              completed: (r['completed'] as num).toInt(),
+              total: (r['total'] as num).toInt(),
+            ),
+        }),
+      );
+    } on PostgrestException catch (e) {
+      // PGRST202 / 42883: function not deployed yet -> legacy two-step path.
+      if (e.code == 'PGRST202' || e.code == '42883') {
+        _overviewSupported = false;
+        return null;
+      }
+      return Error(failureFromError(e));
     } catch (error) {
       return Error(failureFromError(error));
     }

@@ -40,6 +40,14 @@ void main() {
           difficulty: any(named: 'difficulty'),
         ),
       ).thenAnswer((_) async => null);
+      // Older server: no one-request overview, the cubit uses the two calls.
+      when(
+        () => catalogRepository.getOverview(
+          subject: any(named: 'subject'),
+          parentId: any(named: 'parentId'),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => null);
       when(
         () => progressRepository.cachedBatchProgress(
           any(),
@@ -303,6 +311,73 @@ void main() {
         await pumpEventQueue();
         expect((cubit.state as CatalogLoaded).nodes.single.id, 'hard');
       });
+    });
+
+    group('one-request overview', () {
+      test(
+        'list and progress come from a single call; legacy calls unused',
+        () async {
+          when(
+            () => catalogRepository.getOverview(
+              subject: any(named: 'subject'),
+              parentId: any(named: 'parentId'),
+              difficulty: any(named: 'difficulty'),
+            ),
+          ).thenAnswer(
+            (_) async => const Success(CatalogOverview(nodes, progress)),
+          );
+          when(
+            () => progressRepository.storeBatchProgress(
+              any(),
+              any(),
+              difficulty: any(named: 'difficulty'),
+            ),
+          ).thenAnswer((_) async {});
+
+          final cubit = buildCubit();
+          await cubit.stream.firstWhere((s) => s is CatalogLoaded);
+          expect((cubit.state as CatalogLoaded).progressByNodeId, progress);
+          verifyNever(
+            () => catalogRepository.getChildren(
+              subject: any(named: 'subject'),
+              parentId: any(named: 'parentId'),
+              difficulty: any(named: 'difficulty'),
+            ),
+          );
+          verifyNever(
+            () => progressRepository.getBatchProgress(
+              any(),
+              difficulty: any(named: 'difficulty'),
+            ),
+          );
+          verify(
+            () => progressRepository.storeBatchProgress(
+              ['n1', 'n2'],
+              progress,
+              difficulty: null,
+            ),
+          ).called(1);
+          await cubit.close();
+        },
+      );
+
+      test(
+        'overview error keeps the error handling of the legacy path',
+        () async {
+          when(
+            () => catalogRepository.getOverview(
+              subject: any(named: 'subject'),
+              parentId: any(named: 'parentId'),
+              difficulty: any(named: 'difficulty'),
+            ),
+          ).thenAnswer((_) async => Error(ServerFailure('sem rede')));
+
+          final cubit = buildCubit();
+          final s = await cubit.stream.firstWhere((s) => s is CatalogError);
+          expect(s, isA<CatalogError>());
+          await cubit.close();
+        },
+      );
     });
   });
 }

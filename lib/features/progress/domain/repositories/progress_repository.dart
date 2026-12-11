@@ -16,6 +16,14 @@ abstract class ProgressRepository {
     QuestionDifficulty? difficulty,
   }) async => null;
 
+  /// Saves [progress] (already fetched with the node list) under the
+  /// account's own cache key, so the next offline open can show it.
+  Future<void> storeBatchProgress(
+    List<String> catalogNodeIds,
+    Map<String, TopicProgress> progress, {
+    QuestionDifficulty? difficulty,
+  }) async {}
+
   Future<Result<void>> registerQuestionAnswered({
     required String questionId,
     required bool isCorrect,

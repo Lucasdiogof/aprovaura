@@ -235,10 +235,75 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
     return run.whenComplete(() => _inflight.remove(category));
   }
 
+  /// `practice_overview` answers the three objectives and the person's
+  /// activity in one request; false once the server turned out not to have it
+  /// (older deployment), so the legacy calls below are used without retrying.
+  bool _overviewSupported = true;
+
+  /// Content version of the last overview; it moves when questions change.
+  int? contentVersion;
+
+  /// Fills subjects/counts of all objectives from one `practice_overview`
+  /// call and returns the activity of [category]; null when unusable.
+  Future<Map<String, SubjectActivity>?> _overview(
+    ContentCategory category,
+  ) async {
+    if (!_overviewSupported) return null;
+    try {
+      final data = await _client
+          .rpc<dynamic>('practice_overview')
+          .withRequestTimeout();
+      if (data is! Map) {
+        _overviewSupported = false;
+        return null;
+      }
+      final subjects = (data['subjects'] as Map?) ?? const {};
+      for (final c in ContentCategory.values) {
+        final rows = subjects[c.dbValue];
+        if (rows is! List || rows.isEmpty) continue;
+        final keys = [for (final r in rows) (r as Map)['subject'] as String];
+        _counts[c] = {
+          for (final r in rows)
+            (r as Map)['subject'] as String: ((r['count'] ?? 0) as num).toInt(),
+        };
+        _raw[c] = keys;
+        _rawAt[c] = DateTime.now();
+        await _cache.write(_key(c), keys);
+      }
+      contentVersion = (data['version'] as num?)?.toInt();
+      final activity = ((data['activity'] as Map?)?[category.dbValue]) as List?;
+      return {
+        for (final r in activity ?? const [])
+          (r as Map)['subject'] as String: (
+            answered: ((r['answered'] ?? 0) as num).toInt(),
+            last: DateTime.tryParse('${r['last']}'),
+          ),
+      };
+    } on PostgrestException catch (e) {
+      // PGRST202 / 42883: function not deployed yet.
+      if (e.code == 'PGRST202' || e.code == '42883') _overviewSupported = false;
+      return null;
+    } catch (_) {
+      return null; // offline or slow: the legacy path falls back to the cache
+    }
+  }
+
   Future<List<String>> _compute(
     ContentCategory category, {
     required bool force,
   }) async {
+    final activity = await _overview(category);
+    if (activity != null) {
+      for (final c in ContentCategory.values) {
+        final k = _raw[c];
+        if (k != null) _known[c] = k.toSet();
+      }
+      final keys = _raw[category];
+      if (keys == null) return fallback(category);
+      final result = _rank(category, keys, activity);
+      _ordered[category] = (keys: result, at: DateTime.now());
+      return result;
+    }
     final results = await Future.wait([
       for (final c in ContentCategory.values)
         _load(c, force: force && c == category),
