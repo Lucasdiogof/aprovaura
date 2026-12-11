@@ -145,6 +145,57 @@ begin
 end;
 $$;
 
+
+-- 2b. Saude e autocorrecao ---------------------------------------------------------------------------------------------------
+-- Deteccao: catalog_stats_health() (service_role) mostra versao, ultimo erro, nos pendentes e a idade do mais antigo.
+-- Recuperacao SEM intervencao: (1) toda transacao que altera conteudo recontagem tambem os nos que ficaram pendentes por falha
+-- anterior (a fila e consumida inteira); (2) catalog_stats_heal() reaplica a fila e, com p_full, recontagem os nos divergentes.
+-- Agendar a heal (pg_cron ou rotina externa) e opcional e exige autorizacao: ver docs/perf/PRATICAR_ESCALA.md.
+create or replace function app_private.catalog_stats_heal(p_full boolean default false)
+returns integer language plpgsql security definer set search_path = pg_catalog, public
+as $$
+declare
+  v_bad uuid[];
+  v_pending integer;
+begin
+  perform pg_advisory_xact_lock(727001);
+  select count(*) into v_pending from app_private.catalog_stats_dirty;
+  if p_full then
+    select coalesce(array_agg(distinct d.node_id), '{}') into v_bad from (
+      select coalesce(l.node_id, s.node_id) node_id
+      from app_private.catalog_stats_expected(null) l
+      full join public.catalog_node_question_stats s
+        on s.node_id = l.node_id and s.category = l.category and s.difficulty = l.difficulty
+       and s.five_options = l.five_options and s.expires_on = l.expires_on
+      where l.question_count is distinct from s.question_count) d;
+    insert into app_private.catalog_stats_dirty (kind, key)
+      select 'node', unnest(v_bad)::text on conflict do nothing;
+    insert into app_private.catalog_stats_dirty (kind, key)
+      select 'subject', subject from public.catalog_nodes where id = any(v_bad) group by subject on conflict do nothing;
+    v_pending := v_pending + cardinality(v_bad);
+  end if;
+  perform app_private.catalog_stats_refresh_dirty();
+  return v_pending;
+end;
+$$;
+
+create or replace function public.catalog_stats_heal(p_full boolean default false)
+returns integer language sql security definer set search_path = pg_catalog, public
+as $$ select app_private.catalog_stats_heal(p_full); $$;
+
+create or replace function public.catalog_stats_health()
+returns table (version bigint, refreshed_at timestamptz, last_error text, last_error_at timestamptz,
+               dirty_nodes bigint, dirty_subjects bigint)
+language sql stable security definer set search_path = pg_catalog, public
+as $$
+  select m.version, m.refreshed_at, m.last_error, m.last_error_at,
+         (select count(*) from app_private.catalog_stats_dirty where kind = 'node'),
+         (select count(*) from app_private.catalog_stats_dirty where kind = 'subject')
+  from public.catalog_stats_meta m;
+$$;
+revoke all on function public.catalog_stats_heal(boolean), public.catalog_stats_health() from public, anon, authenticated;
+grant execute on function public.catalog_stats_heal(boolean), public.catalog_stats_health() to service_role;
+
 -- Gatilho adiado: roda no COMMIT, uma vez por transacao na pratica (os demais eventos encontram a fila vazia).
 create or replace function app_private.catalog_stats_deferred()
 returns trigger language plpgsql security definer set search_path = pg_catalog, public
