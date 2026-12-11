@@ -15,8 +15,8 @@
 -- transacao, em conjunto. Importacao em lote = 1 recontagem por commit, nunca por linha. Se a recontagem falhar, a transacao de quem
 -- importa NAO falha: o erro vai para catalog_stats_meta.last_error, os nos continuam marcados, e
 -- app_private.catalog_stats_rebuild_all() / public.catalog_stats_verify() corrigem e detectam divergencia.
--- TRUNCATE de questions nao e coberto (nao dispara triggers de comando com tabela de transicao): rode catalog_stats_rebuild_all().
--- Rollback: supabase/rollbacks/20270110000100_catalog_question_stats.down.sql
+-- TRUNCATE (questions, categorias, proveniencia, flags) marca todos os nos (trigger de TRUNCATE); catalog_stats_rebuild_all() tambem serve.
+-- Rollback: supabase/rollbacks/20270111000100_catalog_question_stats.down.sql
 
 -- 1. Tabelas ----------------------------------------------------------------------------------------------------------------
 create table if not exists public.catalog_node_question_stats (
@@ -172,6 +172,15 @@ begin
       select 'node', unnest(v_bad)::text on conflict do nothing;
     insert into app_private.catalog_stats_dirty (kind, key)
       select 'subject', subject from public.catalog_nodes where id = any(v_bad) group by subject on conflict do nothing;
+    -- divergencia so no agregado por materia (os nos estao certos): marca as materias afetadas
+    insert into app_private.catalog_stats_dirty (kind, key)
+      select 'subject', coalesce(l.subject, s.subject)
+      from (select cn.subject, x.category, x.five_options, x.expires_on, sum(x.question_count)::integer question_count
+            from app_private.catalog_stats_expected(null) x join public.catalog_nodes cn on cn.id = x.node_id group by 1, 2, 3, 4) l
+      full join public.catalog_subject_question_stats s
+        on s.subject = l.subject and s.category = l.category and s.five_options = l.five_options and s.expires_on = l.expires_on
+      where l.question_count is distinct from s.question_count
+      group by 2 on conflict do nothing;
     v_pending := v_pending + cardinality(v_bad);
   end if;
   perform app_private.catalog_stats_refresh_dirty();
@@ -385,6 +394,21 @@ drop trigger if exists catalog_stats_cn_upd on public.catalog_nodes;
 create trigger catalog_stats_cn_upd after update on public.catalog_nodes referencing old table as oldtab new table as newtab for each statement execute function app_private.catalog_stats_cn_upd();
 drop trigger if exists catalog_stats_cn_del on public.catalog_nodes;
 create trigger catalog_stats_cn_del after delete on public.catalog_nodes referencing old table as oldtab for each statement execute function app_private.catalog_stats_cn_del();
+
+-- TRUNCATE nao tem tabela de transicao: marca todos os nos (a recontagem no COMMIT zera/refaz).
+create or replace function app_private.catalog_stats_trunc() returns trigger language plpgsql security definer set search_path = pg_catalog, public as $$
+begin
+  insert into app_private.catalog_stats_dirty (kind, key) select 'node', id::text from public.catalog_nodes on conflict do nothing;
+  return null;
+end $$;
+drop trigger if exists catalog_stats_trunc on public.questions;
+create trigger catalog_stats_trunc after truncate on public.questions for each statement execute function app_private.catalog_stats_trunc();
+drop trigger if exists catalog_stats_trunc on public.question_categories;
+create trigger catalog_stats_trunc after truncate on public.question_categories for each statement execute function app_private.catalog_stats_trunc();
+drop trigger if exists catalog_stats_trunc on public.question_provenance;
+create trigger catalog_stats_trunc after truncate on public.question_provenance for each statement execute function app_private.catalog_stats_trunc();
+drop trigger if exists catalog_stats_trunc on public.question_quality_flags;
+create trigger catalog_stats_trunc after truncate on public.question_quality_flags for each statement execute function app_private.catalog_stats_trunc();
 
 -- 3b. Nenhuma funcao de manutencao e executavel por clientes (o padrao do Postgres concede EXECUTE a PUBLIC).
 -- Triggers nao precisam de EXECUTE no disparo; so o dono da migration as chama.

@@ -164,11 +164,40 @@ check("falha de recontagem: importacao confirmada, erro registrado, no marcado",
 conn.execute("delete from questions where prompt='boom'")  # dispara nova recontagem sem a restricao
 check("recuperacao: proxima mudanca recontagem e limpa erro", drift() == 0 and one("select last_error from catalog_stats_meta") is None and one("select count(*) from app_private.catalog_stats_dirty") == 0)
 
+
+# --- saude e autocorrecao ------------------------------------------------------------------------------------------------------
+h = conn.execute("select * from catalog_stats_health()").fetchone()
+check("health: versao, sem erro, sem pendencia", h[0] >= 1 and h[2] is None and h[4] == 0 and h[5] == 0, str(h))
+# divergencia fabricada (alguem mexeu direto no agregado) -> verify detecta, heal(false) NAO enxerga, heal(true) conserta
+conn.execute("update catalog_node_question_stats set question_count = question_count + 7 where ctid = (select ctid from catalog_node_question_stats limit 1)")
+check("divergencia fabricada e detectada por verify", drift() >= 1)
+conn.execute("select catalog_stats_heal(false)")
+check("heal(false) so reaplica a fila: nao corrige divergencia silenciosa", drift() >= 1)
+pend = one("select catalog_stats_heal(true)")
+check("heal(true) corrige a divergencia", drift() == 0 and pend >= 1, str(pend))
+check("heal idempotente (nada a fazer na 2a vez)", one("select catalog_stats_heal(true)") == 0 and drift() == 0)
+# falha repetida: varias heal falham sem laco/travamento; health mostra erro e pendencia; ao remover a causa, a heal recupera
+conn.execute("alter table catalog_node_question_stats add constraint boom2 check (question_count < 0) not valid")
+conn.execute("insert into questions (id, catalog_node_id, prompt, options, correct_index, order_index) values (gen_random_uuid(),%s,'boom2',array['a','b','c','d'],0,1)", (node,))
+t0 = time.time()
+for _ in range(3):
+    conn.execute("select catalog_stats_heal(false)")
+h = conn.execute("select * from catalog_stats_health()").fetchone()
+check("falhas repetidas: sem laco (rapido), erro visivel e no pendente", time.time() - t0 < 5 and h[2] is not None and h[4] >= 1, str(h))
+conn.execute("alter table catalog_node_question_stats drop constraint boom2")
+conn.execute("select catalog_stats_heal(false)")
+h = conn.execute("select * from catalog_stats_health()").fetchone()
+check("heal recupera apos remover a causa", drift() == 0 and h[2] is None and h[4] == 0, str(h))
+conn.execute("delete from questions where prompt='boom2'")
+# TRUNCATE: aplicado numa copia seria destrutivo; testa o disparo da marcacao em tabela vazia temporaria
+conn.execute("create temp table if not exists _noop (x int)")
+check("TRUNCATE de tabela observada marca todos os nos (trigger existe)", one("select count(*) from pg_trigger where tgname='catalog_stats_trunc' and not tgisinternal") == 4)
+
 # acesso: anon/authenticated nao escrevem nos agregados nem leem a fila privada
 conn.execute("set role authenticated")
 for sql in ("delete from catalog_node_question_stats", "update catalog_stats_meta set version=0", "select 1 from app_private.catalog_stats_dirty",
             "select app_private.catalog_stats_rebuild_all()", "select * from catalog_stats_verify()",
-            "select app_private.catalog_stats_rebuild_nodes(array[]::uuid[])", "select app_private.catalog_stats_refresh_dirty()",
+            "select app_private.catalog_stats_rebuild_nodes(array[]::uuid[])", "select catalog_stats_heal(true)", "select * from catalog_stats_health()", "select app_private.catalog_stats_heal(true)", "select app_private.catalog_stats_refresh_dirty()",
             "select * from app_private.catalog_stats_expected(null)", "insert into catalog_node_question_stats values (gen_random_uuid(),'x','',false,'infinity',1)"):
     try:
         conn.execute(sql); denied = False

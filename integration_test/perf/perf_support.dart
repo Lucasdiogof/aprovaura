@@ -36,7 +36,7 @@ class FakeBackend extends http.BaseClient {
   /// Lets a test answer RPCs itself (stateful scenarios); null = default data.
   Object? Function(String name, Map<String, dynamic> params)? hook;
 
-  /// False = a server without the navigation RPCs (migration 20270110000200):
+  /// False = a server without the navigation RPCs (migration 20270111000200):
   /// they answer 404 PGRST202 and the app uses the older calls.
   bool hasNavigationRpcs = false;
   static const _navigationRpcs = {

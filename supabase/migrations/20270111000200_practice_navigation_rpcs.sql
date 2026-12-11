@@ -1,11 +1,11 @@
 -- RPCs de navegacao do Praticar (leitura), VERSIONADAS e aditivas: as RPCs antigas continuam intactas para apps ja publicados.
--- Dependem de 20270110000100_catalog_question_stats.sql. Todas SECURITY INVOKER, search_path fixo, sem receber user_id:
+-- Dependem de 20270111000100_catalog_question_stats.sql. Todas SECURITY INVOKER, search_path fixo, sem receber user_id:
 -- o usuario vem de auth.uid() (como as RPCs de hoje) e o acesso a conteudo, de content_access_ok() via policy/view.
 --
 --   practice_overview()           -> tela Praticar: materias (3 objetivos) + atividade do aluno + versao do conteudo, 1 chamada.
 --   catalog_children_overview()   -> tela de materia/subtema: filhos + total + concluidas, 1 chamada (sem N+1, sem 2a ida ao servidor).
 --   get_catalog_questions_page()  -> resolucao: bloco de questoes por cursor (order_index, id) + total vindo dos contadores.
--- Rollback: supabase/rollbacks/20270110000200_practice_navigation_rpcs.down.sql
+-- Rollback: supabase/rollbacks/20270111000200_practice_navigation_rpcs.down.sql
 
 -- Chave de desempate do cursor; o indice existente (catalog_node_id, order_index) nao cobre o id (ha order_index repetido).
 create index if not exists questions_node_order_id_idx on public.questions (catalog_node_id, order_index, id);

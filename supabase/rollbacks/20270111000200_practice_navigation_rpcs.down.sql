@@ -1,4 +1,4 @@
--- Reverte 20270110000200. As RPCs antigas nunca foram alteradas, entao apps antigos seguem funcionando.
+-- Reverte 20270111000200. As RPCs antigas nunca foram alteradas, entao apps antigos seguem funcionando.
 drop function if exists public.practice_overview();
 drop function if exists public.catalog_children_overview(text, uuid, text, text, text);
 drop function if exists public.get_catalog_questions_page(uuid, text, text, text, integer, uuid, integer);
