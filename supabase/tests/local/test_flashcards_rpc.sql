@@ -130,6 +130,10 @@ begin
  assert (public.get_flashcard_stats('enem')->>'studied')::int=0;
  assert jsonb_array_length(public.get_flashcard_history())=0;
  assert jsonb_array_length(public.get_flashcard_session(p_limit=>5,p_new_limit=>5,p_mode=>'new'))=5;
+ -- Disponibilidade por tópico: só publicados; tópico sem cartões = 0, não erro.
+ assert (public.get_flashcard_node_availability('fc200001-0000-0000-0000-000000000001'::uuid)->>'published')::int>0;
+ assert (public.get_flashcard_node_availability(gen_random_uuid())->>'published')::int=0;
+ assert not has_function_privilege('anon','public.get_flashcard_node_availability(uuid)','EXECUTE');
 end $$;
 reset role;
 update commercial_config set enforcement_enabled=true,launch_marker=now()-interval '1 day';
@@ -139,6 +143,8 @@ begin
  begin perform public.get_flashcard_session(); raise exception 'Premium gate bypass';
  exception when sqlstate 'PT402' then null; end;
  begin perform public.get_flashcard_stats(); raise exception 'Premium gate bypass';
+ exception when sqlstate 'PT402' then null; end;
+ begin perform public.get_flashcard_node_availability(gen_random_uuid()); raise exception 'Premium gate bypass';
  exception when sqlstate 'PT402' then null; end;
  begin perform public.validate_flashcard_session('[]'); raise exception 'Premium gate bypass';
  exception when sqlstate 'PT402' then null; end;

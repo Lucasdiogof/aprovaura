@@ -18,11 +18,15 @@ class TheoryReaderPage extends StatelessWidget {
     required this.onOpenSheet,
     super.key,
     this.onPractice,
+    this.memorizeAvailable,
+    this.onMemorize,
   });
 
   /// Anterior/próxima: quem navega cria o cubit do novo slug.
   final ValueChanged<String> onOpenSheet;
   final ValueChanged<String>? onPractice;
+  final Future<bool> Function(String nodeId)? memorizeAvailable;
+  final void Function(String nodeId, String title)? onMemorize;
 
   @override
   Widget build(BuildContext context) {
@@ -45,6 +49,8 @@ class TheoryReaderPage extends StatelessWidget {
           onMarkStudied: cubit.markRead,
           onOpenSheet: onOpenSheet,
           onPractice: onPractice,
+          memorizeAvailable: memorizeAvailable,
+          onMemorize: onMemorize,
         ),
         _ => Scaffold(
           backgroundColor: context.colors.background,

@@ -246,4 +246,35 @@ void main() {
       );
     });
   });
+
+  group('memorizar com flashcards', () {
+    for (final has in [true, false]) {
+      testWidgets(has ? 'aparece com cartoes publicados' : 'some sem cartoes', (
+        t,
+      ) async {
+        String? opened;
+        await t.pumpApp(
+          TheoryReaderView(
+            sheet: _sheet(),
+            t: _pt,
+            onToggleFavorite: () {},
+            onMarkStudied: () {},
+            onOpenSheet: (_) {},
+            now: DateTime(2026, 6, 1),
+            memorizeAvailable: (_) async => has,
+            onMemorize: (id, _) => opened = id,
+          ),
+        );
+        await t.pumpAndSettle();
+        final b = find.text(_pt.memorize);
+        if (!has) {
+          expect(b, findsNothing);
+          return;
+        }
+        await t.ensureVisible(b);
+        await t.tap(b);
+        expect(opened, isNotNull);
+      });
+    }
+  });
 }

@@ -3,6 +3,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
+import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_history_page.dart';
@@ -29,6 +30,15 @@ class FlashcardNavigation {
         ),
       ),
     );
+  }
+
+  /// Botão "Memorizar" da teoria: só existe se o tópico tem cartões publicados
+  /// (uma contagem, sem baixar cartões). Falha de rede/plano => sem botão; o
+  /// hub explica o motivo.
+  static Future<bool> nodeHasCards(String nodeId) async {
+    final r = await sl<FlashcardRepository>().nodeAvailability(nodeId);
+    return r is Success<Map<String, dynamic>> &&
+        ((r.data['published'] as num?)?.toInt() ?? 0) > 0;
   }
 
   static Future<void> openSession(

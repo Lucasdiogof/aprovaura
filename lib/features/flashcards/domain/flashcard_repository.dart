@@ -20,6 +20,9 @@ abstract interface class FlashcardRepository {
   /// Next topic of a flashcards trail step, null when nothing to study now.
   Future<Result<String?>> nextStepNode(String stepId);
   Future<Result<Map<String, dynamic>>> dueSummary({String? category});
+
+  /// Só contagens de UM tópico (`published`, `due`); nunca baixa cartões.
+  Future<Result<Map<String, dynamic>>> nodeAvailability(String nodeId);
   Future<Result<List<Map<String, dynamic>>>> history({
     DateTime? before,
     String? beforeId,

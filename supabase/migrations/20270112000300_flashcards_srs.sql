@@ -375,6 +375,17 @@ begin
  return result;
 end $$;
 
+-- Disponibilidade barata de UM tópico (botão "Memorizar" na teoria): só contagem, sem cartões.
+create function public.get_flashcard_node_availability(p_node uuid) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
+declare u uuid:=app_private.flashcard_require_access(); result jsonb;
+begin
+ select jsonb_build_object('published',count(*),'due',count(*) filter(where s.due_at<=now() and not s.suspended)) into result
+ from public.flashcards f left join public.user_flashcard_state s on s.flashcard_id=f.id and s.user_id=u
+ where f.catalog_node_id=p_node and f.published;
+ return result;
+end $$;
+
 -- Compact overview, no Markdown; counts per exact curriculum node.
 create function public.get_flashcard_overview(p_category text default null,p_locale text default 'pt-BR') returns jsonb
 language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
@@ -481,8 +492,8 @@ end $$;
 revoke all on function app_private.flashcard_require_access(), app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz), app_private.flashcard_replay(uuid,text), app_private.flashcard_advance(uuid,text,uuid[]) from public,anon,authenticated,service_role;
 revoke all on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) from public,anon,authenticated,service_role;
 grant execute on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) to service_role;
-revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;
-grant execute on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) to authenticated;
+revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_node_availability(uuid), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;
+grant execute on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_node_availability(uuid), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) to authenticated;
 
 -- Validate exact cached content on reconnect; no text or unapproved metadata.
 -- Missing/unpublished/version-mismatched entries are omitted/false.

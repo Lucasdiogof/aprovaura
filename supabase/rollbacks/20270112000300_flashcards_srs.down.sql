@@ -33,6 +33,7 @@ drop function public.set_flashcard_suspended(text,boolean);
 drop function public.get_flashcard_session(uuid,text,text,text,integer,integer,text);
 drop function public.get_flashcard_overview(text,text);
 drop function public.get_due_summary(text);
+drop function public.get_flashcard_node_availability(uuid);
 drop function public.content_review_flashcard(text,integer,uuid,boolean);
 drop function public.content_upsert_flashcard(jsonb);
 drop function public.content_review_flashcard_translation(text,text,int,int,uuid,boolean);

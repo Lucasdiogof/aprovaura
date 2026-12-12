@@ -120,6 +120,10 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
   }
 
   @override
+  Future<Result<Map<String, dynamic>>> nodeAvailability(String nodeId) =>
+      _call('get_flashcard_node_availability', {'p_node': nodeId}, _map);
+
+  @override
   Future<Result<Map<String, dynamic>>> dueSummary({String? category}) =>
       _call('get_due_summary', {'p_category': category}, _map);
 

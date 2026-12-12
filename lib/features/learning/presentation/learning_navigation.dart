@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:aura/core/di/injection_container.dart';
@@ -6,6 +7,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
+import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
@@ -38,6 +40,14 @@ class LearningNavigation {
           builder: (ctx) => TheoryReaderPage(
             onOpenSheet: (next) => openSheet(ctx, next, replace: true),
             onPractice: (nodeId) => openPractice(ctx, [nodeId]),
+            memorizeAvailable: FlashcardNavigation.nodeHasCards,
+            onMemorize: (nodeId, title) => unawaited(
+              FlashcardNavigation.openSession(
+                ctx,
+                FlashcardScope(nodeId: nodeId),
+                title: title,
+              ),
+            ),
           ),
         ),
       ),
