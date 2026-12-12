@@ -14,7 +14,15 @@ import 'package:aura/features/learning/l10n/theory_strings.dart';
 /// confirmação; imagens só https; fórmulas `$..$` e `$$..$$` via flutter_math.
 /// Não rola sozinho: vai dentro da rolagem da página.
 class TheoryMarkdown extends StatelessWidget {
-  const TheoryMarkdown({required this.data, super.key, this.onOpenLink});
+  const TheoryMarkdown({
+    required this.data,
+    super.key,
+    this.onOpenLink,
+    this.scale = 1,
+  });
+
+  /// Multiplica os tamanhos de fonte (fórmulas incluídas); padrão 1.
+  final double scale;
 
   final String data;
 
@@ -31,7 +39,7 @@ class TheoryMarkdown extends StatelessWidget {
       textTheme: const m.TextTheme(bodyMedium: TextStyle(fontSize: 16)),
     );
     final body = TextStyle(
-      fontSize: 16,
+      fontSize: 16 * scale,
       height: 1.55,
       color: colors.textPrimary,
     );

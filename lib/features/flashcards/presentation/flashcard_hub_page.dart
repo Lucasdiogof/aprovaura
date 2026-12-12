@@ -1,3 +1,5 @@
+import 'package:go_router/go_router.dart';
+import 'dart:async';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -83,6 +85,64 @@ class FlashcardHubPage extends StatelessWidget {
                 }
                 final stat = s.stats;
                 final colors = context.colors;
+                final perf = <Widget>[
+                  if (stat.isNotEmpty) ...[
+                    Text(
+                      t.performance,
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    _Panel(
+                      children: [
+                        _Cols(
+                          children: [
+                            for (final entry in [
+                              (t.studied, 'studied'),
+                              (t.learned, 'learned'),
+                              (t.overdue, 'overdue'),
+                              (t.today, 'reviews_today'),
+                            ])
+                              _Stat(
+                                label: entry.$1,
+                                value: (stat[entry.$2] as num?)?.toInt() ?? 0,
+                              ),
+                          ],
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          t.learnedExplanation,
+                          style: TextStyle(
+                            color: colors.textSecondary,
+                            fontSize: 13,
+                          ),
+                        ),
+                        const Divider(height: 24),
+                        _Cols(
+                          children: [
+                            for (final (i, g) in FlashcardGrade.values.indexed)
+                              _Stat(
+                                label: t.grade(g),
+                                value:
+                                    ((stat['grades_today'] as Map?)?['${i + 1}']
+                                            as num?)
+                                        ?.toInt() ??
+                                    0,
+                              ),
+                          ],
+                        ),
+                        TextButton(
+                          onPressed: () =>
+                              FlashcardNavigation.openHistory(context),
+                          child: Text(t.history),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 20),
+                  ],
+                ];
                 final header = <Widget>[
                   if (s.resumeScope != null) ...[
                     AppButton(
@@ -102,7 +162,15 @@ class FlashcardHubPage extends StatelessWidget {
                       Text(t.onlineRequired),
                     ],
                     const SizedBox(height: 12),
-                    AppButton(label: t.retry, onPressed: cubit.load),
+                    if (s.failure is PremiumRequiredFailure) ...[
+                      // Fluxo de assinatura existente; tentar de novo fica secundário.
+                      AppButton(
+                        label: t.seePlans,
+                        onPressed: () => unawaited(context.push('/assinatura')),
+                      ),
+                      TextButton(onPressed: cubit.load, child: Text(t.retry)),
+                    ] else
+                      AppButton(label: t.retry, onPressed: cubit.load),
                     const SizedBox(height: 16),
                   ],
                   if (s.pending > 0 || s.rejections.isNotEmpty)
@@ -133,11 +201,12 @@ class FlashcardHubPage extends StatelessWidget {
                     const SizedBox(height: 24),
                   ],
                   if (s.rows.isNotEmpty) ...[
-                    _Panel(
+                    _Cols(
                       children: [
-                        _Metric(label: t.due, value: s.due),
-                        AppButton(
-                          label: t.startReview,
+                        _ActionTile(
+                          label: t.due,
+                          value: s.due,
+                          button: t.startReview,
                           onPressed: s.due == 0
                               ? null
                               : () => open(
@@ -149,10 +218,10 @@ class FlashcardHubPage extends StatelessWidget {
                                   ),
                                 ),
                         ),
-                        const SizedBox(height: 12),
-                        _Metric(label: t.newCards, value: s.newAvailable),
-                        AppButton(
-                          label: t.startNew,
+                        _ActionTile(
+                          label: t.newCards,
+                          value: s.newAvailable,
+                          button: t.startNew,
                           onPressed: s.newAvailable == 0
                               ? null
                               : () => open(
@@ -168,51 +237,8 @@ class FlashcardHubPage extends StatelessWidget {
                     ),
                     const SizedBox(height: 20),
                   ],
-                  if (stat.isNotEmpty) ...[
-                    Text(
-                      t.performance,
-                      style: const TextStyle(
-                        fontSize: 20,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const SizedBox(height: 12),
-                    _Panel(
-                      children: [
-                        for (final entry in [
-                          (t.studied, 'studied'),
-                          (t.learned, 'learned'),
-                          (t.overdue, 'overdue'),
-                          (t.today, 'reviews_today'),
-                        ])
-                          _Metric(
-                            label: entry.$1,
-                            value: (stat[entry.$2] as num?)?.toInt() ?? 0,
-                          ),
-                        Text(
-                          t.learnedExplanation,
-                          style: TextStyle(color: colors.textSecondary),
-                        ),
-                        const SizedBox(height: 8),
-                        for (final (i, g) in FlashcardGrade.values.indexed)
-                          _Metric(
-                            label: t.grade(g),
-                            value:
-                                ((stat['grades_today'] as Map?)?['${i + 1}']
-                                        as num?)
-                                    ?.toInt() ??
-                                0,
-                          ),
-                        TextButton(
-                          onPressed: () =>
-                              FlashcardNavigation.openHistory(context),
-                          child: Text(t.history),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 20),
-                  ],
-                  if (groups.isNotEmpty)
+                  ...perf,
+                  if (groups.isNotEmpty) ...[
                     Text(
                       t.bySubject,
                       style: const TextStyle(
@@ -220,6 +246,7 @@ class FlashcardHubPage extends StatelessWidget {
                         fontWeight: FontWeight.w700,
                       ),
                     ),
+                  ],
                 ];
                 final subjects = groups.entries.toList(growable: false);
                 return ListView.builder(
@@ -449,6 +476,69 @@ class _Stepper extends StatelessWidget {
             ? () => onChanged((value + step).clamp(min, max))
             : null,
       ),
+    ],
+  );
+}
+
+/// Duas colunas quando cabe (largura e fonte normais); uma coluna caso contrário.
+class _Cols extends StatelessWidget {
+  const _Cols({required this.children});
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final big = MediaQuery.textScalerOf(context).scale(10) > 13;
+      final cols = box.maxWidth < 280 || big ? 1 : 2;
+      final w = (box.maxWidth - 12 * (cols - 1)) / cols;
+      return Wrap(
+        spacing: 12,
+        runSpacing: 12,
+        children: [for (final c in children) SizedBox(width: w, child: c)],
+      );
+    },
+  );
+}
+
+class _Stat extends StatelessWidget {
+  const _Stat({required this.label, required this.value});
+  final String label;
+  final int value;
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Text(
+        '$value',
+        style: TextStyle(
+          fontSize: 22,
+          fontWeight: FontWeight.w800,
+          color: context.colors.textPrimary,
+        ),
+      ),
+      Text(
+        label,
+        style: TextStyle(fontSize: 13, color: context.colors.textSecondary),
+      ),
+    ],
+  );
+}
+
+class _ActionTile extends StatelessWidget {
+  const _ActionTile({
+    required this.label,
+    required this.value,
+    required this.button,
+    required this.onPressed,
+  });
+  final String label, button;
+  final int value;
+  final VoidCallback? onPressed;
+  @override
+  Widget build(BuildContext context) => _Panel(
+    children: [
+      _Stat(label: label, value: value),
+      const SizedBox(height: 12),
+      AppButton(label: button, onPressed: onPressed),
     ],
   );
 }

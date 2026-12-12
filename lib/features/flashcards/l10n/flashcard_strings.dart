@@ -101,6 +101,8 @@ class FlashcardStrings {
     'Connect to refresh the catalog and statistics.',
     'Conéctate para actualizar el catálogo y las estadísticas.',
   );
+  String get seePlans =>
+      _t('Ver assinatura', 'See subscription', 'Ver suscripción');
   String get noContent => _t(
     'Ainda não há flashcards publicados.',
     'No flashcards published yet.',
