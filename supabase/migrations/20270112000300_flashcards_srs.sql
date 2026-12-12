@@ -402,23 +402,24 @@ end $$;
 
 -- Due first; fill remaining slots with stable ordered new cards. Daily new
 -- budget is a soft queue-selection budget (not a write rejection for offline).
-create function public.get_flashcard_session(p_node_id uuid default null,p_subject text default null,p_category text default null,p_locale text default 'pt-BR',p_limit integer default 20,p_new_limit integer default 10) returns jsonb
+create function public.get_flashcard_session(p_node_id uuid default null,p_subject text default null,p_category text default null,p_locale text default 'pt-BR',p_limit integer default 20,p_new_limit integer default 10,p_mode text default 'mixed') returns jsonb
 language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb; lim integer:=least(100,greatest(1,coalesce(p_limit,20))); fresh integer;
 begin
+ if p_mode is null or p_mode not in ('mixed','due','new') then raise sqlstate 'PT400' using message='invalid_session_mode'; end if;
  select greatest(0,greatest(0,coalesce(p_new_limit,10))-count(*)::integer) into fresh
  from public.user_flashcard_state s where s.user_id=u and
  s.first_reviewed_at >= (date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo');
  with due as materialized (
  select f.id,s.due_at,0 as priority
  from public.user_flashcard_state s join public.flashcards f on f.id=s.flashcard_id
- where s.user_id=u and not s.suspended and s.due_at<=now() and f.published
+ where p_mode<>'new' and s.user_id=u and not s.suspended and s.due_at<=now() and f.published
  and (p_node_id is null or f.catalog_node_id=p_node_id) and (p_subject is null or f.subject=p_subject)
  and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
  order by s.due_at,f.id limit lim
  ), fresh_cards as (
  select f.id,null::timestamptz as due_at,1 as priority from public.flashcards f
- where f.published and (p_node_id is null or f.catalog_node_id=p_node_id) and (p_subject is null or f.subject=p_subject)
+ where p_mode<>'due' and f.published and (p_node_id is null or f.catalog_node_id=p_node_id) and (p_subject is null or f.subject=p_subject)
  and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
  and not exists(select 1 from public.user_flashcard_state s where s.user_id=u and s.flashcard_id=f.id)
  order by f.id limit (select least(fresh,lim-count(*)::integer) from due)
@@ -465,8 +466,8 @@ end $$;
 revoke all on function app_private.flashcard_require_access(), app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz), app_private.flashcard_replay(uuid,text), app_private.flashcard_advance(uuid,text,uuid[]) from public,anon,authenticated,service_role;
 revoke all on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) from public,anon,authenticated,service_role;
 grant execute on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) to service_role;
-revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;
-grant execute on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) to authenticated;
+revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;
+grant execute on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer,text), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) to authenticated;
 
 -- Validate exact cached content on reconnect; no text or unapproved metadata.
 -- Missing/unpublished/version-mismatched entries are omitted/false.

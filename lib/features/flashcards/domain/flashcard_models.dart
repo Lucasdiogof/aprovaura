@@ -64,14 +64,16 @@ class FlashcardScope {
     this.category,
     this.limit = 20,
     this.newLimit = 10,
+    this.mode = 'mixed',
   });
 
   final String? nodeId, subject, category;
   final int limit, newLimit;
+  final String mode;
 
-  Map<String, dynamic> toJson() => {'node': nodeId, 'subject': subject, 'category': category, 'limit': limit, 'new_limit': newLimit};
-  factory FlashcardScope.fromJson(Map<String, dynamic> j) => FlashcardScope(nodeId:j['node'] as String?,subject:j['subject'] as String?,category:j['category'] as String?,limit:j['limit'] as int,newLimit:j['new_limit'] as int);
-  bool matches(FlashcardScope other) => nodeId==other.nodeId && subject==other.subject && category==other.category && limit==other.limit && newLimit==other.newLimit;
+  Map<String, dynamic> toJson() => {'node': nodeId, 'subject': subject, 'category': category, 'limit': limit, 'new_limit': newLimit, 'mode':mode};
+  factory FlashcardScope.fromJson(Map<String, dynamic> j) => FlashcardScope(nodeId:j['node'] as String?,subject:j['subject'] as String?,category:j['category'] as String?,limit:j['limit'] as int,newLimit:j['new_limit'] as int,mode:j['mode'] as String? ?? 'mixed');
+  bool matches(FlashcardScope other) => nodeId==other.nodeId && subject==other.subject && category==other.category && limit==other.limit && newLimit==other.newLimit && mode==other.mode;
 }
 
 class FlashcardNodeOverview {

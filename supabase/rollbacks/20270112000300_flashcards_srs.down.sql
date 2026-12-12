@@ -11,7 +11,7 @@ drop function public.validate_flashcard_session(jsonb,text);
 drop function public.get_flashcard_stats(text);
 drop function public.get_flashcard_history(timestamptz,uuid,integer);
 drop function public.set_flashcard_suspended(text,boolean);
-drop function public.get_flashcard_session(uuid,text,text,text,integer,integer);
+drop function public.get_flashcard_session(uuid,text,text,text,integer,integer,text);
 drop function public.get_flashcard_overview(text,text);
 drop function public.get_due_summary(text);
 drop function public.content_review_flashcard(text,integer,uuid,boolean);
