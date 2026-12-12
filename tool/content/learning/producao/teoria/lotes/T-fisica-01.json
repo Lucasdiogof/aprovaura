@@ -886,6 +886,314 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0018",
+   "slug": "fisica-leis-de-kepler-e-gravitacao-universal",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Leis de Kepler e lei da gravitação universal",
+   "body_md": "## Ideia central\n\nJohannes Kepler descreveu, a partir de observações precisas, **como** os planetas se movem: em elipses, varrendo áreas iguais em tempos iguais, com períodos ligados ao tamanho das órbitas. Isaac Newton explicou **por que**: todos os corpos com massa se atraem com uma força proporcional ao produto das massas e inversamente proporcional ao quadrado da distância, a **lei da gravitação universal**. A mesma força que faz uma maçã cair mantém a Lua em órbita.\n\n## Explicação\n\n### Primeira lei de Kepler: órbitas elípticas\n\nCada planeta descreve uma **elipse**, com o Sol em um dos **focos**. O ponto mais próximo do Sol é o **periélio**; o mais distante, o **afélio**. As órbitas dos planetas do Sistema Solar são elipses pouco achatadas, quase circulares; a da Terra, por exemplo, varia apenas alguns por cento em distância. Por isso as **estações do ano não são causadas** pela variação da distância ao Sol, e sim pela inclinação do eixo terrestre.\n\n### Segunda lei de Kepler: lei das áreas\n\nA reta que liga o Sol ao planeta varre **áreas iguais em intervalos de tempo iguais**. Consequência: o planeta anda **mais rápido perto do periélio** e mais devagar perto do afélio.\n\n### Terceira lei de Kepler: lei dos períodos\n\nPara corpos que orbitam o **mesmo** astro central, o quadrado do período é proporcional ao cubo do semieixo maior $a$ da órbita (o raio, se a órbita for circular):\n\n$$\\frac{T^{2}}{a^{3}} = \\text{constante}$$\n\nA constante depende da massa do astro central; ela é a mesma para todos os planetas do Sol, mas diferente para as luas de Júpiter.\n\n### Lei da gravitação universal\n\nDuas massas $M$ e $m$, separadas pela distância $d$ entre seus centros, se atraem com força\n\n$$F = G \\cdot \\frac{M \\cdot m}{d^{2}}$$\n\ncom $G \\approx 6{,}67 \\times 10^{-11}\\ \\mathrm{N \\cdot m^{2}/kg^{2}}$, a **constante da gravitação universal**, medida pela primeira vez em laboratório por Henry Cavendish, no fim do século XVIII. Características:\n\n- É sempre **atrativa**.\n- Atua ao longo da reta que une os centros.\n- Forma um par de ação e reação: a Terra puxa a Lua com a mesma força com que a Lua puxa a Terra.\n- Por ser $G$ tão pequeno, a atração entre objetos comuns é imperceptível; ela só se torna importante quando pelo menos uma das massas é astronômica.\n\n### Campo gravitacional e altitude\n\nA aceleração da gravidade criada por um astro esférico de massa $M$ a uma distância $r$ do seu centro é\n\n$$g(r) = \\frac{GM}{r^{2}}$$\n\nNa superfície ($r = R$), $g_{0} = GM/R^{2}$. A uma altitude $h$:\n\n$$g = g_{0}\\left(\\frac{R}{R + h}\\right)^{2}$$\n\nDobrar a distância **ao centro** reduz $g$ a um quarto.\n\n### Kepler a partir de Newton\n\nPara uma órbita circular, a força gravitacional é a resultante centrípeta. Combinando $F = GMm/r^{2}$ com $v = 2\\pi r/T$, obtém-se\n\n$$\\frac{T^{2}}{r^{3}} = \\frac{4\\pi^{2}}{GM}$$\n\nque é a terceira lei de Kepler, agora com a constante calculada. Isso permite \"pesar\" o Sol ou um planeta a partir do período e do raio da órbita de um corpo ao seu redor.\n\n### Condições de validade\n\n- A fórmula $F = GMm/d^{2}$ vale exatamente para **massas puntiformes** e para corpos com **simetria esférica** (com $d$ medida entre os centros e o ponto de interesse fora do corpo). Para corpos irregulares próximos, ela é uma aproximação.\n- Dentro de um planeta, $g$ **não** segue $GM/r^{2}$ com a massa total; ele diminui em direção ao centro.\n- As leis de Kepler valem na aproximação em que o astro central tem massa muito maior que o corpo em órbita e a atração entre os planetas é desprezada; pequenas perturbações entre planetas existem e foram usadas, por exemplo, na descoberta de Netuno.\n- Em campos gravitacionais muito intensos (perto de buracos negros) ou em medições de altíssima precisão, a relatividade geral substitui a gravitação newtoniana.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Gravitação universal | $F = GMm/d^{2}$ |\n| Constante | $G \\approx 6{,}67 \\times 10^{-11}\\ \\mathrm{N \\cdot m^{2}/kg^{2}}$ |\n| Gravidade a uma distância $r$ | $g = GM/r^{2}$ |\n| Com altitude | $g = g_{0}\\,(R/(R+h))^{2}$ |\n| Terceira lei de Kepler | $T^{2}/a^{3}$ constante; circular: $T^{2}/r^{3} = 4\\pi^{2}/(GM)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: atração Terra–Lua\n\nCom $M_{T} \\approx 6{,}0 \\times 10^{24}\\ \\mathrm{kg}$, $m_{L} \\approx 7{,}35 \\times 10^{22}\\ \\mathrm{kg}$ e $d \\approx 3{,}84 \\times 10^{8}\\ \\mathrm{m}$:\n\n$$F = \\frac{6{,}67 \\times 10^{-11} \\cdot 6{,}0 \\times 10^{24} \\cdot 7{,}35 \\times 10^{22}}{(3{,}84 \\times 10^{8})^{2}} \\approx 2{,}0 \\times 10^{20}\\ \\mathrm{N}$$\n\n### Exemplo 2: atração entre objetos comuns\n\nDuas massas de $1000\\ \\mathrm{kg}$ a $1\\ \\mathrm{m}$ uma da outra (centros):\n\n$$F = 6{,}67 \\times 10^{-11} \\cdot \\frac{10^{6}}{1} \\approx 6{,}7 \\times 10^{-5}\\ \\mathrm{N}$$\n\nMenos que o peso de um grão de areia pequeno.\n\n### Exemplo 3: proporcionalidades\n\nSe a distância entre duas massas triplica e uma das massas dobra, a força fica multiplicada por $\\dfrac{2}{9}$.\n\n### Exemplo 4: período de Marte\n\nO semieixo maior da órbita de Marte é cerca de $1{,}52$ vez o da Terra. Pela terceira lei:\n\n$$T_{M} = T_{T} \\cdot (1{,}52)^{3/2} \\approx 1 \\cdot 1{,}87 \\approx 1{,}9\\ \\text{ano}$$\n\n### Exemplo 5: onde $g$ vale um quarto\n\n$g = g_{0}/4$ exige $(R/(R+h))^{2} = 1/4$, ou seja, $R + h = 2R$: a uma altitude igual ao raio da Terra, cerca de $6400\\ \\mathrm{km}$.\n\n## Aplicações práticas\n\n- Cálculo de órbitas de satélites, sondas e da Estação Espacial.\n- Descoberta de exoplanetas e determinação de massas de estrelas e galáxias a partir de órbitas.\n- Previsão de eclipses e de retornos de cometas (como o Halley, com período próximo de 76 anos).\n- Medidas de variações de $g$ ajudam a mapear o interior da Terra (gravimetria).\n\n## Erros comuns\n\n- Achar que as estações do ano se devem ao periélio e ao afélio.\n- Usar a distância entre as superfícies, e não entre os centros.\n- Aplicar a terceira lei comparando corpos que orbitam astros diferentes.\n- Pensar que a gravidade \"acaba\" fora da atmosfera.\n- Esquecer que a força gravitacional é recíproca (par de ação e reação).\n\n## Pontos importantes para provas\n\n- Lei das áreas: mais rápido no periélio.\n- Inverso do quadrado: dobrar a distância divide a força por quatro.\n- Terceira lei: $T^{2} \\propto a^{3}$ para o mesmo astro central.\n- $g = GM/R^{2}$ compara gravidades de planetas.\n\n## Em resumo\n\n- Kepler: órbitas elípticas com o Sol num foco; áreas iguais em tempos iguais; $T^{2}/a^{3}$ constante.\n- Newton: $F = GMm/d^{2}$, sempre atrativa, com $G \\approx 6{,}67 \\times 10^{-11}$.\n- $g = GM/r^{2}$ diminui com a distância ao centro.\n- A lei de Newton explica as de Kepler e permite medir massas de astros.\n- Validade: corpos esféricos ou puntiformes, fora deles, e campos não extremos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.6: Satellites and Kepler's Laws: An Argument for Simplicity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
+   "topic_key": "fisica.mecanica.gravitacao.kepler_newton",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0019",
+   "slug": "fisica-satelites-orbitas-e-imponderabilidade",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Satélites e órbitas: velocidade orbital, período e imponderabilidade",
+   "body_md": "## Ideia central\n\nUm satélite em órbita está **caindo o tempo todo** em direção ao planeta, mas tem velocidade horizontal suficiente para que a superfície \"fuja\" na mesma medida em que ele cai. Em órbita circular, a força gravitacional é exatamente a **resultante centrípeta**. Daí saem a velocidade orbital, o período, a órbita geoestacionária e a explicação para a \"flutuação\" dos astronautas.\n\n## Explicação\n\n### A ideia do canhão de Newton\n\nImagine um canhão no alto de uma montanha disparando projéteis horizontalmente, cada vez mais rápido. Os projéteis caem cada vez mais longe. Com velocidade suficiente, a curvatura da Terra acompanha a queda: o projétil cai continuamente, mas nunca chega ao chão. Isso é uma órbita.\n\n### Órbita circular\n\nIgualando a força gravitacional à resultante centrípeta:\n\n$$\\frac{GMm}{r^{2}} = \\frac{mv^{2}}{r}$$\n\n$$v = \\sqrt{\\frac{GM}{r}} \\qquad T = \\frac{2\\pi r}{v} = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}$$\n\nem que $r$ é o raio da órbita, medido a partir do **centro** do planeta (raio do planeta mais a altitude). Observações:\n\n- A massa $m$ do satélite **se cancela**: uma estação espacial e um parafuso solto na mesma órbita andam juntos.\n- Órbitas mais altas têm velocidade **menor** e período **maior**.\n- Para a Terra, $GM \\approx 3{,}99 \\times 10^{14}\\ \\mathrm{m^{3}/s^{2}}$.\n\n### Órbita geoestacionária\n\nUm satélite que gira no plano do **equador**, no mesmo sentido da rotação da Terra e com período igual ao da rotação terrestre (um dia sideral, cerca de $23\\ \\mathrm{h}\\ 56\\ \\mathrm{min}$), fica parado em relação ao solo. Pela fórmula do período, isso só acontece a cerca de $42\\,200\\ \\mathrm{km}$ do centro da Terra, ou cerca de $35\\,800\\ \\mathrm{km}$ de altitude. São usados em telecomunicações e meteorologia, porque as antenas em terra podem ficar fixas.\n\n### Imponderabilidade\n\nAstronautas na Estação Espacial Internacional (a cerca de $400\\ \\mathrm{km}$ de altitude) estão submetidos a uma gravidade de quase 90% da sentida na superfície. Eles flutuam porque eles e a estação estão em **queda livre juntos**, com a mesma aceleração: o piso não precisa empurrá-los, e a normal é zero. O termo \"gravidade zero\" é popular, mas fisicamente incorreto; o correto é **imponderabilidade** ou microgravidade aparente.\n\n### Velocidade de escape\n\nÉ a velocidade mínima com que um corpo lançado da superfície (sem propulsão posterior e sem resistência do ar) consegue se afastar indefinidamente do planeta:\n\n$$v_{esc} = \\sqrt{\\frac{2GM}{R}}$$\n\nPara a Terra, cerca de $11{,}2\\ \\mathrm{km/s}$; vale $\\sqrt{2}$ vezes a velocidade de uma órbita rasante. Na Lua, cerca de $2{,}4\\ \\mathrm{km/s}$, o que ajuda a explicar por que ela praticamente não tem atmosfera.\n\n### Condições de validade\n\n- Fórmulas de órbita **circular**; órbitas elípticas têm velocidade variável (maior no ponto mais próximo).\n- Planeta esférico e massa do satélite desprezível diante da do planeta.\n- Sem resistência do ar: órbitas muito baixas sofrem arrasto da alta atmosfera e decaem com o tempo, exigindo correções periódicas (a Estação Espacial é reimpulsionada de tempos em tempos).\n- A velocidade de escape desconsidera a atmosfera, a rotação da Terra e a atração do Sol e de outros corpos.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão |\n|---|---|\n| Velocidade orbital | $v = \\sqrt{GM/r}$ |\n| Período | $T = 2\\pi\\sqrt{r^{3}/(GM)}$ |\n| Velocidade de escape | $v_{esc} = \\sqrt{2GM/R}$ |\n| Raio da órbita | $r = R + h$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: Estação Espacial Internacional\n\nÓrbita a cerca de $400\\ \\mathrm{km}$ de altitude: $r \\approx 6370 + 400 = 6770\\ \\mathrm{km} = 6{,}77 \\times 10^{6}\\ \\mathrm{m}$.\n\n1. $v = \\sqrt{\\dfrac{3{,}99 \\times 10^{14}}{6{,}77 \\times 10^{6}}} \\approx 7{,}7 \\times 10^{3}\\ \\mathrm{m/s}$ (cerca de $27\\,700\\ \\mathrm{km/h}$).\n2. $T = \\dfrac{2\\pi \\cdot 6{,}77 \\times 10^{6}}{7{,}7 \\times 10^{3}} \\approx 5{,}5 \\times 10^{3}\\ \\mathrm{s}$, cerca de $92\\ \\mathrm{min}$: aproximadamente 15 voltas por dia.\n\n### Exemplo 2: raio da órbita geoestacionária\n\nCom $T \\approx 86\\,164\\ \\mathrm{s}$ (dia sideral):\n\n$$r = \\left(\\frac{GM\\,T^{2}}{4\\pi^{2}}\\right)^{1/3} = \\left(\\frac{3{,}99 \\times 10^{14} \\cdot (8{,}62 \\times 10^{4})^{2}}{39{,}5}\\right)^{1/3} \\approx 4{,}2 \\times 10^{7}\\ \\mathrm{m}$$\n\nAltitude: $42\\,200 - 6370 \\approx 35\\,800\\ \\mathrm{km}$.\n\n### Exemplo 3: comparando órbitas\n\nUm satélite A orbita com raio $r$ e outro B com raio $4r$, ao redor do mesmo planeta.\n\n- Velocidades: $v_{B} = v_{A}/\\sqrt{4} = v_{A}/2$.\n- Períodos: $T_{B} = T_{A} \\cdot 4^{3/2} = 8\\,T_{A}$.\n\n### Exemplo 4: período da Lua\n\nCom $r \\approx 3{,}84 \\times 10^{8}\\ \\mathrm{m}$:\n\n$$T = 2\\pi\\sqrt{\\frac{(3{,}84 \\times 10^{8})^{3}}{3{,}99 \\times 10^{14}}} \\approx 2{,}37 \\times 10^{6}\\ \\mathrm{s} \\approx 27{,}4\\ \\text{dias}$$\n\nMuito próximo do período sideral observado da Lua (cerca de 27,3 dias).\n\n## Aplicações práticas\n\n- **Satélites geoestacionários**: TV por assinatura, comunicações e meteorologia.\n- **Satélites de órbita baixa**: observação da Terra, internet por constelações de satélites, Estação Espacial.\n- **GPS** e sistemas semelhantes, em órbitas médias (cerca de $20\\,000\\ \\mathrm{km}$ de altitude).\n- **Lançamentos** perto do equador aproveitam a velocidade de rotação da Terra; por isso o Centro de Lançamento de Alcântara, no Maranhão, tem posição vantajosa.\n\n## Erros comuns\n\n- Dizer que não há gravidade na órbita da Estação Espacial.\n- Achar que satélites mais pesados precisam de mais velocidade para a mesma órbita.\n- Usar a altitude no lugar do raio da órbita.\n- Supor que satélites mais altos andam mais rápido.\n- Pensar que um geoestacionário pode ficar parado sobre qualquer ponto, inclusive fora do equador.\n\n## Pontos importantes para provas\n\n- Gravidade é a resultante centrípeta: $GM/r^{2} = v^{2}/r$.\n- Órbita mais alta: velocidade menor, período maior.\n- Imponderabilidade é queda livre, não ausência de gravidade.\n- Geoestacionário: plano do equador, período igual à rotação da Terra.\n\n## Em resumo\n\n- Satélite em órbita está em queda livre contínua.\n- $v = \\sqrt{GM/r}$ e $T = 2\\pi\\sqrt{r^{3}/(GM)}$, independentes da massa do satélite.\n- Geoestacionário a cerca de 35 800 km de altitude, sobre o equador.\n- Astronautas flutuam porque caem junto com a nave.\n- Velocidade de escape da Terra: cerca de 11,2 km/s.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.6: Satellites and Kepler's Laws: An Argument for Simplicity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.2: Centripetal Acceleration.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-2-centripetal-acceleration",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
+   "topic_key": "fisica.mecanica.gravitacao.satelites",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0020",
+   "slug": "fisica-termometria-dilatacao-calorimetria-e-propagacao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Temperatura, dilatação, calorimetria, mudanças de estado e propagação do calor",
+   "body_md": "## Ideia central\n\n**Temperatura** mede o grau de agitação das partículas de um corpo; **calor** é a energia que passa de um corpo para outro **por causa** de uma diferença de temperatura. Ao receber ou perder calor, um corpo pode mudar de temperatura (calor **sensível**), mudar de estado físico (calor **latente**) e mudar de tamanho (**dilatação**). O calor se propaga por **condução**, **convecção** e **radiação**.\n\n## Explicação\n\n### Temperatura, calor e equilíbrio térmico\n\n- Calor flui espontaneamente do corpo de **maior** temperatura para o de **menor** temperatura, até o **equilíbrio térmico** (temperaturas iguais).\n- Um corpo não \"tem calor\": tem energia interna; calor é energia **em trânsito**.\n- **Lei zero da termodinâmica**: se A está em equilíbrio térmico com C, e B também, então A e B estão em equilíbrio entre si. É ela que permite usar termômetros.\n\n### Escalas termométricas\n\n| Ponto | Celsius | Fahrenheit | Kelvin |\n|---|---|---|---|\n| Fusão do gelo (1 atm) | 0 °C | 32 °F | 273 K |\n| Ebulição da água (1 atm) | 100 °C | 212 °F | 373 K |\n\nConversão entre leituras:\n\n$$\\frac{T_{C}}{5} = \\frac{T_{F} - 32}{9} = \\frac{T_{K} - 273}{5}$$\n\nPara **variações** de temperatura: $\\Delta T_{C} = \\Delta T_{K}$ e $\\Delta T_{F} = 1{,}8\\,\\Delta T_{C}$. O **zero absoluto** (0 K, cerca de $-273{,}15\\ ^\\circ\\mathrm{C}$) é o limite inferior de temperatura. A escala Kelvin é a do SI e não usa o símbolo de grau. (O valor exato da conversão é $T_{K} = T_{C} + 273{,}15$; o 273 é um arredondamento usual.)\n\n### Dilatação térmica\n\nNa maioria dos materiais, o aumento de temperatura afasta as partículas e o corpo se expande:\n\n$$\\Delta L = L_{0}\\,\\alpha\\,\\Delta T \\qquad \\Delta A = A_{0}\\,\\beta\\,\\Delta T \\qquad \\Delta V = V_{0}\\,\\gamma\\,\\Delta T$$\n\ncom $\\beta \\approx 2\\alpha$ e $\\gamma \\approx 3\\alpha$ para sólidos isotrópicos. Para ferro ou aço, $\\alpha \\approx 12 \\times 10^{-6}\\ ^\\circ\\mathrm{C}^{-1}$. Furos em placas **aumentam** com o aquecimento, como se fossem do próprio material.\n\nEm líquidos, o recipiente também dilata; o que se observa ao transbordar é a **dilatação aparente** (a do líquido menos a do recipiente).\n\n**Comportamento anômalo da água**: entre $0\\ ^\\circ\\mathrm{C}$ e $4\\ ^\\circ\\mathrm{C}$, a água **contrai** ao ser aquecida; sua densidade é máxima perto de $4\\ ^\\circ\\mathrm{C}$. Por isso lagos congelam de cima para baixo, e a água no fundo fica líquida, a cerca de $4\\ ^\\circ\\mathrm{C}$, permitindo a vida aquática.\n\n### Calor sensível\n\n$$Q = m\\,c\\,\\Delta T$$\n\n- $c$: **calor específico**, característico da substância (água: cerca de $1\\ \\mathrm{cal/(g \\cdot ^\\circ C)}$ ou $4186\\ \\mathrm{J/(kg \\cdot ^\\circ C)}$, um dos maiores entre substâncias comuns).\n- $C = mc$: **capacidade térmica** do corpo.\n- $1\\ \\mathrm{cal} \\approx 4{,}19\\ \\mathrm{J}$.\n\nO alto calor específico da água explica por que regiões litorâneas têm temperaturas mais amenas que regiões continentais.\n\n### Calor latente e mudanças de estado\n\nDurante uma mudança de estado, sob pressão constante, a temperatura **não varia**: toda a energia vai para a mudança.\n\n$$Q = m\\,L$$\n\nPara a água a 1 atm: fusão $L_{f} \\approx 334\\ \\mathrm{kJ/kg}$ (cerca de $80\\ \\mathrm{cal/g}$); vaporização $L_{v} \\approx 2256\\ \\mathrm{kJ/kg}$ (cerca de $540\\ \\mathrm{cal/g}$). $L$ é positivo para fusão e vaporização (absorve calor) e as mudanças inversas liberam a mesma quantidade.\n\nAs temperaturas de mudança dependem da **pressão**: na panela de pressão, a água ferve acima de $100\\ ^\\circ\\mathrm{C}$ e cozinha mais rápido; em altitudes elevadas, ferve abaixo de $100\\ ^\\circ\\mathrm{C}$.\n\n### Trocas de calor\n\nEm um sistema **isolado** (calorímetro ideal), a soma dos calores trocados é zero:\n\n$$\\sum Q = 0$$\n\ncom calor recebido positivo e cedido negativo.\n\n### Propagação do calor\n\n| Processo | Como ocorre | Exemplos |\n|---|---|---|\n| Condução | de partícula a partícula, sem transporte de matéria; predomina em sólidos | cabo de panela metálica esquenta; metal \"parece\" mais frio que madeira à mesma temperatura |\n| Convecção | movimento do próprio fluido (quente sobe, frio desce) | congelador no alto da geladeira; ar-condicionado no alto da parede; brisas marítima e terrestre |\n| Radiação | ondas eletromagnéticas (principalmente infravermelho); ocorre até no vácuo | calor do Sol; estufas; garrafa térmica com paredes espelhadas |\n\nA garrafa térmica combate os três: vácuo entre as paredes (condução e convecção) e superfícies espelhadas (radiação).\n\n### Condições de validade\n\n- $Q = mc\\Delta T$ supõe $c$ constante no intervalo de temperatura e **nenhuma** mudança de estado nesse intervalo; quando há mudança de estado, calcule por etapas.\n- As fórmulas de dilatação são lineares e valem para variações de temperatura moderadas; $\\beta \\approx 2\\alpha$ e $\\gamma \\approx 3\\alpha$ são aproximações para dilatações pequenas em materiais isotrópicos.\n- \"Sistema isolado\" é uma idealização: calorímetros reais trocam algum calor com o ambiente e também absorvem calor (têm capacidade térmica própria).\n- Os valores de $L$ citados valem a 1 atm.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Conversão | $T_{C}/5 = (T_{F} - 32)/9 = (T_{K} - 273)/5$ | |\n| Dilatação linear | $\\Delta L = L_{0}\\alpha\\Delta T$ | m |\n| Calor sensível | $Q = mc\\Delta T$ | J ou cal |\n| Calor latente | $Q = mL$ | J ou cal |\n| Trocas em sistema isolado | $\\sum Q = 0$ | |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversão\n\nUm termômetro marca $104\\ ^\\circ\\mathrm{F}$. Em Celsius: $\\dfrac{T_{C}}{5} = \\dfrac{104 - 32}{9} = 8$, logo $T_{C} = 40\\ ^\\circ\\mathrm{C}$ (febre alta). Em kelvin: $313\\ \\mathrm{K}$.\n\n### Exemplo 2: trilho de aço\n\nUm trilho de $30\\ \\mathrm{m}$ sofre aumento de temperatura de $40\\ ^\\circ\\mathrm{C}$ ($\\alpha = 12 \\times 10^{-6}\\ ^\\circ\\mathrm{C}^{-1}$):\n\n$$\\Delta L = 30 \\cdot 12 \\times 10^{-6} \\cdot 40 = 0{,}0144\\ \\mathrm{m} = 14{,}4\\ \\mathrm{mm}$$\n\nPor isso há folgas entre trilhos e juntas de dilatação em pontes.\n\n### Exemplo 3: aquecendo água\n\nQuanto calor para levar $2\\ \\mathrm{kg}$ de água de $20\\ ^\\circ\\mathrm{C}$ a $100\\ ^\\circ\\mathrm{C}$ (sem ferver)?\n\n$$Q = 2 \\cdot 4186 \\cdot 80 \\approx 6{,}7 \\times 10^{5}\\ \\mathrm{J}$$\n\nPara vaporizar toda essa água a $100\\ ^\\circ\\mathrm{C}$, seriam necessários mais $2 \\cdot 2256 = 4512\\ \\mathrm{kJ}$, quase sete vezes mais.\n\n### Exemplo 4: mistura de águas\n\nMisturam-se $200\\ \\mathrm{g}$ de água a $80\\ ^\\circ\\mathrm{C}$ com $300\\ \\mathrm{g}$ a $20\\ ^\\circ\\mathrm{C}$, num recipiente isolado de capacidade térmica desprezível.\n\n$$200 \\cdot 1 \\cdot (T - 80) + 300 \\cdot 1 \\cdot (T - 20) = 0 \\Rightarrow 500T = 22\\,000 \\Rightarrow T = 44\\ ^\\circ\\mathrm{C}$$\n\n### Exemplo 5: gelo derretendo\n\nPara derreter $100\\ \\mathrm{g}$ de gelo a $0\\ ^\\circ\\mathrm{C}$: $Q = 100 \\cdot 80 = 8000\\ \\mathrm{cal}$ (cerca de $33{,}4\\ \\mathrm{kJ}$). Se esse gelo for colocado em $200\\ \\mathrm{g}$ de água a $30\\ ^\\circ\\mathrm{C}$, a água pode ceder no máximo $200 \\cdot 30 = 6000\\ \\mathrm{cal}$ até chegar a $0\\ ^\\circ\\mathrm{C}$: não basta. O equilíbrio é $0\\ ^\\circ\\mathrm{C}$, com $\\dfrac{6000}{80} = 75\\ \\mathrm{g}$ de gelo derretidos e $25\\ \\mathrm{g}$ restantes.\n\n## Aplicações práticas\n\n- Juntas de dilatação em pontes, calçadas e trilhos; lâminas bimetálicas em termostatos e disjuntores.\n- Panelas de pressão; cozimento em altitudes elevadas.\n- Isolamento térmico de casas, garrafas térmicas e roupas de frio.\n- Brisas marítimas e terrestres, clima de regiões litorâneas.\n- Suor: a evaporação retira calor latente da pele.\n\n## Erros comuns\n\n- Confundir calor com temperatura.\n- Achar que a temperatura sobe durante a fusão ou a ebulição a pressão constante.\n- Dizer que um furo numa placa diminui com o aquecimento.\n- Converter variações de temperatura com a fórmula de leituras (somando 32 ou 273).\n- Supor que o metal \"está mais frio\" que a madeira no mesmo ambiente; ele só conduz calor mais rápido para fora da mão.\n- Resolver misturas com gelo sem verificar se há calor suficiente para derretê-lo todo.\n\n## Pontos importantes para provas\n\n- Alto calor específico da água: clima litorâneo, uso em radiadores e bolsas térmicas.\n- Anomalia da água: lagos congelam por cima; garrafas de vidro cheias estouram no congelador.\n- Processos de propagação em geladeiras, estufas, garrafas térmicas e brisas.\n- Trocas de calor: some os calores e iguale a zero; trate mudanças de estado por etapas.\n\n## Em resumo\n\n- Calor é energia em trânsito por diferença de temperatura; equilíbrio térmico iguala temperaturas.\n- $T_{C}/5 = (T_{F} - 32)/9 = (T_{K} - 273)/5$.\n- Dilatação: $\\Delta L = L_{0}\\alpha\\Delta T$; água é anômala entre 0 °C e 4 °C.\n- $Q = mc\\Delta T$ (sensível) e $Q = mL$ (latente); $\\sum Q = 0$ em sistema isolado.\n- Condução, convecção e radiação.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.1: Temperature.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-1-temperature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.2: Thermal Expansion of Solids and Liquids.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.2: Temperature Change and Heat Capacity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.3: Phase Change and Latent Heat.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.5: Conduction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-5-conduction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+   "topic_key": "fisica.termologia.calor",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0021",
+   "slug": "fisica-gases-ideais-e-leis-da-termodinamica",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gases ideais e leis da Termodinâmica: trabalho, energia interna e máquinas térmicas",
+   "body_md": "## Ideia central\n\nUm **gás ideal** é descrito por três variáveis de estado, pressão, volume e temperatura absoluta, ligadas pela equação de Clapeyron $pV = nRT$. A **Termodinâmica** estuda as trocas de energia desse gás: pela **primeira lei**, o calor recebido se divide entre aumento de energia interna e trabalho realizado ($\\Delta U = Q - W$); pela **segunda lei**, nenhuma máquina térmica transforma todo o calor recebido em trabalho, e o rendimento máximo possível é o da máquina de **Carnot**.\n\n## Explicação\n\n### Variáveis de estado e equação de Clapeyron\n\n$$p \\cdot V = n \\cdot R \\cdot T$$\n\n- $p$: pressão (Pa); $V$: volume ($\\mathrm{m^{3}}$); $n$: número de mols; $T$: temperatura **absoluta** (K).\n- $R \\approx 8{,}31\\ \\mathrm{J/(mol \\cdot K)}$ (ou $0{,}082\\ \\mathrm{atm \\cdot L/(mol \\cdot K)}$).\n\nPara uma quantidade fixa de gás:\n\n$$\\frac{p_{1}V_{1}}{T_{1}} = \\frac{p_{2}V_{2}}{T_{2}}$$\n\n### Transformações gasosas\n\n| Transformação | Constante | Relação | Gráfico $p \\times V$ |\n|---|---|---|---|\n| Isotérmica (Boyle) | $T$ | $pV$ = constante | hipérbole |\n| Isobárica (Charles e Gay-Lussac) | $p$ | $V/T$ = constante | segmento horizontal |\n| Isocórica ou isovolumétrica | $V$ | $p/T$ = constante | segmento vertical |\n| Adiabática | sem troca de calor | $p$, $V$ e $T$ variam | curva mais inclinada que a isotérmica |\n\n### Trabalho de um gás\n\nQuando o gás se expande, empurra as paredes e **realiza** trabalho. Na transformação isobárica:\n\n$$W = p \\cdot \\Delta V$$\n\nEm geral, o trabalho é a **área sob a curva** no diagrama $p \\times V$. Expansão: $W > 0$ (o gás realiza trabalho); compressão: $W < 0$ (o trabalho é realizado sobre o gás); volume constante: $W = 0$. Em um **ciclo**, o trabalho total é a área interna do ciclo.\n\n### Energia interna\n\nA energia interna de um gás ideal depende **só da temperatura**. Para gás ideal **monoatômico**:\n\n$$U = \\frac{3}{2}\\,n\\,R\\,T$$\n\nLogo, em uma transformação isotérmica, $\\Delta U = 0$.\n\n### Primeira lei da Termodinâmica\n\n$$\\Delta U = Q - W$$\n\ncom a convenção: $Q > 0$ quando o gás **recebe** calor; $W > 0$ quando o gás **realiza** trabalho. É a conservação da energia aplicada a sistemas térmicos. Casos particulares:\n\n| Transformação | Consequência |\n|---|---|\n| Isotérmica | $\\Delta U = 0 \\Rightarrow Q = W$ |\n| Isocórica | $W = 0 \\Rightarrow \\Delta U = Q$ |\n| Adiabática | $Q = 0 \\Rightarrow \\Delta U = -W$: expansão esfria, compressão aquece |\n| Ciclo completo | $\\Delta U = 0 \\Rightarrow Q_{total} = W_{total}$ |\n\nAlguns livros usam a convenção oposta para o trabalho ($W$ realizado **sobre** o gás), escrevendo $\\Delta U = Q + W$; o importante é manter uma só convenção em todo o problema.\n\n### Segunda lei e máquinas térmicas\n\n**Enunciado de Clausius**: o calor não passa espontaneamente de um corpo frio para um corpo quente; geladeiras e aparelhos de ar-condicionado precisam de trabalho externo para isso.\n\n**Enunciado de Kelvin-Planck**: nenhuma máquina operando em ciclos transforma integralmente calor em trabalho; parte do calor recebido da fonte quente precisa ser rejeitada para uma fonte fria.\n\nPara uma máquina térmica que recebe $Q_{q}$ da fonte quente e rejeita $Q_{f}$ para a fria (em módulo):\n\n$$W = Q_{q} - Q_{f} \\qquad \\eta = \\frac{W}{Q_{q}} = 1 - \\frac{Q_{f}}{Q_{q}}$$\n\n### Ciclo de Carnot\n\nÉ o ciclo ideal, reversível, formado por duas isotérmicas e duas adiabáticas. Seu rendimento é o **máximo possível** entre duas fontes de temperaturas $T_{q}$ e $T_{f}$ (em kelvin):\n\n$$\\eta_{Carnot} = 1 - \\frac{T_{f}}{T_{q}}$$\n\nNenhuma máquina real atinge esse valor (há atrito, perdas de calor e processos irreversíveis), e ele nunca chega a 100%, pois isso exigiria $T_{f} = 0\\ \\mathrm{K}$.\n\n### Condições de validade\n\n- **Gás ideal**: boa aproximação para gases reais em pressões baixas e temperaturas bem acima da liquefação; falha perto da condensação e em pressões muito altas.\n- **Temperatura sempre em kelvin** nas equações dos gases e no rendimento de Carnot.\n- $W = p\\Delta V$ só para pressão constante; nos demais casos, use a área do gráfico.\n- As fórmulas de transformação supõem processos lentos (quase estáticos), em que o gás passa por estados de equilíbrio.\n- $U = \\frac{3}{2}nRT$ é para gás monoatômico; para moléculas diatômicas, o fator é maior.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Clapeyron | $pV = nRT$, $R \\approx 8{,}31\\ \\mathrm{J/(mol \\cdot K)}$ |\n| Gás com quantidade fixa | $p_{1}V_{1}/T_{1} = p_{2}V_{2}/T_{2}$ |\n| Trabalho isobárico | $W = p\\Delta V$ |\n| Primeira lei | $\\Delta U = Q - W$ |\n| Rendimento | $\\eta = W/Q_{q} = 1 - Q_{f}/Q_{q}$ |\n| Carnot | $\\eta = 1 - T_{f}/T_{q}$ (kelvin) |\n\n## Exemplo resolvido\n\n### Exemplo 1: pneu aquecido\n\nUm pneu tem pressão **absoluta** de $3{,}0\\ \\mathrm{atm}$ a $27\\ ^\\circ\\mathrm{C}$ e, após rodar, chega a $57\\ ^\\circ\\mathrm{C}$, com volume praticamente constante.\n\n1. Temperaturas absolutas: $300\\ \\mathrm{K}$ e $330\\ \\mathrm{K}$.\n2. Isocórica: $\\dfrac{p_{2}}{330} = \\dfrac{3{,}0}{300}$, então $p_{2} = 3{,}3\\ \\mathrm{atm}$.\n3. Atenção: calibradores de posto medem a pressão **manométrica** (acima da atmosférica). Para usar as leis dos gases, some a pressão atmosférica antes de calcular.\n\n### Exemplo 2: volume de um mol\n\nUm mol de gás ideal a $273\\ \\mathrm{K}$ e $1\\ \\mathrm{atm}$:\n\n$$V = \\frac{nRT}{p} = \\frac{1 \\cdot 0{,}082 \\cdot 273}{1} \\approx 22{,}4\\ \\mathrm{L}$$\n\n### Exemplo 3: primeira lei\n\nUm gás recebe $1500\\ \\mathrm{J}$ de calor e se expande a pressão constante de $2 \\times 10^{5}\\ \\mathrm{Pa}$, aumentando o volume em $3 \\times 10^{-3}\\ \\mathrm{m^{3}}$.\n\n1. $W = 2 \\times 10^{5} \\cdot 3 \\times 10^{-3} = 600\\ \\mathrm{J}$.\n2. $\\Delta U = 1500 - 600 = 900\\ \\mathrm{J}$: a temperatura do gás aumentou.\n\n### Exemplo 4: compressão adiabática\n\nAo encher um pneu de bicicleta rapidamente, realiza-se $200\\ \\mathrm{J}$ de trabalho sobre o ar ($W = -200\\ \\mathrm{J}$) sem tempo para trocar calor ($Q = 0$). Então $\\Delta U = 0 - (-200) = +200\\ \\mathrm{J}$: o ar e a bomba esquentam.\n\n### Exemplo 5: rendimento de uma máquina\n\nUma máquina recebe $1000\\ \\mathrm{J}$ por ciclo e rejeita $700\\ \\mathrm{J}$.\n\n1. $W = 300\\ \\mathrm{J}$; $\\eta = 30\\%$.\n2. Se as fontes estão a $527\\ ^\\circ\\mathrm{C}$ ($800\\ \\mathrm{K}$) e $27\\ ^\\circ\\mathrm{C}$ ($300\\ \\mathrm{K}$), o limite de Carnot é $1 - \\dfrac{300}{800} = 62{,}5\\%$.\n3. Um inventor que afirme obter $70\\%$ entre essas fontes está propondo algo impossível.\n\n## Aplicações práticas\n\n- Motores de carro, usinas termelétricas e nucleares são máquinas térmicas limitadas pela segunda lei.\n- Geladeiras e ar-condicionado usam trabalho para retirar calor do ambiente frio.\n- Pneus e botijões: pressão sobe com a temperatura a volume constante.\n- Aerossóis esfriam ao serem usados (expansão rápida, aproximadamente adiabática).\n- Nuvens se formam quando o ar sobe, se expande e esfria.\n\n## Erros comuns\n\n- Usar temperatura em graus Celsius em $pV = nRT$ ou no rendimento de Carnot.\n- Achar que em uma isotérmica não há troca de calor (há; o que não muda é a energia interna).\n- Confundir adiabática (sem troca de calor) com isotérmica.\n- Misturar convenções de sinal do trabalho.\n- Pensar que uma máquina perfeita poderia ter rendimento de 100%.\n- Usar pressão manométrica nas leis dos gases.\n\n## Pontos importantes para provas\n\n- Diagramas $p \\times V$: área é trabalho; ciclo horário é motor.\n- Primeira lei em cada transformação típica (tabela acima).\n- Carnot: limite teórico, sempre menor que 1, com temperaturas em kelvin.\n- O ENEM explora rendimento de motores, usinas e geladeiras com contexto energético.\n\n## Em resumo\n\n- $pV = nRT$, com $T$ em kelvin; $p_{1}V_{1}/T_{1} = p_{2}V_{2}/T_{2}$.\n- Trabalho do gás: área sob a curva $p \\times V$; isobárica: $W = p\\Delta V$.\n- Energia interna do gás ideal depende só de $T$.\n- Primeira lei: $\\Delta U = Q - W$.\n- Segunda lei: calor não vai sozinho do frio para o quente; $\\eta \\leq 1 - T_{f}/T_{q}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.3: The Ideal Gas Law.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.1: The First Law of Thermodynamics.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.2: The First Law of Thermodynamics and Some Simple Processes.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.4: Carnot's Perfect Heat Engine: The Second Law of Thermodynamics Restated.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+   "topic_key": "fisica.termologia.termodinamica",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }

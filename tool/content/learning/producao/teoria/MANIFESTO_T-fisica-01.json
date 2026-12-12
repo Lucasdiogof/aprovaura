@@ -1,7 +1,7 @@
 {
  "batch_id": "T-fisica-01",
  "planejadas": 21,
- "produzidas": 17,
+ "produzidas": 21,
  "itens": [
   {
    "source_id": "TF01-fisica-0001",
@@ -369,7 +369,20 @@
    "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
    "no": "gravitacao",
    "rodada": "C",
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 913,
+   "read_minutes": 7,
+   "referencias": 3,
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: INEP — Matrizes de Referência do ENEM"
+   ]
   },
   {
    "source_id": "TF01-fisica-0019",
@@ -378,7 +391,19 @@
    "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
    "no": "gravitacao",
    "rodada": "C",
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 758,
+   "read_minutes": 6,
+   "referencias": 3,
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo"
+   ]
   },
   {
    "source_id": "TF01-fisica-0020",
@@ -387,7 +412,20 @@
    "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
    "no": "termo",
    "rodada": "C",
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 1054,
+   "read_minutes": 8,
+   "referencias": 6,
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: INEP — Matrizes de Referência do ENEM"
+   ]
   },
   {
    "source_id": "TF01-fisica-0021",
@@ -396,7 +434,44 @@
    "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
    "no": "termo",
    "rodada": "C",
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 949,
+   "read_minutes": 7,
+   "referencias": 5,
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: INEP — Matrizes de Referência do ENEM"
+   ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 (dados reais: catalogo, 250 fichas existentes, trilhas) e o do repositorio",
+  "registros": 21,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-fisica-01/relatorio_validacao.md"
+ },
+ "lote_pacote": "pacote/work/lotes/teoria_T-fisica-01.json (congelado; 18 nos, alvo 21)",
+ "conferencias": {
+  "contas": "todos os exemplos numericos recalculados por script em 2026-12-12; sem divergencias",
+  "similaridade_max_com_T-fisica-02_e_intra": 0.035,
+  "validacao_conjunta_dos_dois_lotes": "48 registros, 0 erros, 0 avisos",
+  "tabela_de_atrito": "valores conferidos na Tabela 5.1 da OpenStax College Physics 2e"
+ },
+ "pendencias_do_lote": [
+  "revisao humana de conteudo antes de qualquer aprovacao",
+  "referencias com verified=parcial (INEP, Inmetro): localizadas por busca, leitura integral nao feita",
+  "no Dinamica e no Cinematica tem Questoes complementares (nos_complementares) sem texto proprio; cobertos pelos textos dos nos-pai",
+  "estatica (torque e equilibrio de corpos extensos) nao tem no proprio no catalogo e nao foi tratada alem do centro de gravidade em TF01-fisica-0014"
  ]
 }
