@@ -424,6 +424,435 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0009",
+   "slug": "matematica-geometria-angulos-paralelas-e-poligonos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria: ângulos, retas paralelas e polígonos",
+   "body_md": "## Ideia central\n\nA geometria plana se apoia em poucas relações entre **ângulos**: ângulos opostos pelo vértice são iguais, retas paralelas cortadas por uma transversal formam pares de ângulos iguais ou suplementares, e a soma dos ângulos internos de um triângulo é $180^\\circ$. A partir daí obtêm-se as somas de ângulos de qualquer **polígono** convexo e o número de diagonais.\n\n## Explicação\n\n### Ângulos e suas relações\n\n- **Complementares**: somam $90^\\circ$. **Suplementares**: somam $180^\\circ$.\n- **Opostos pelo vértice** (formados por duas retas que se cruzam): são **iguais**.\n- **Adjacentes** que formam uma reta: somam $180^\\circ$.\n\n### Paralelas cortadas por uma transversal\n\nQuando duas retas **paralelas** são cortadas por uma transversal:\n\n| Par de ângulos | Relação |\n|---|---|\n| Correspondentes | iguais |\n| Alternos internos | iguais |\n| Alternos externos | iguais |\n| Colaterais internos (ou externos) | suplementares |\n\nAs recíprocas também valem: se os alternos internos são iguais, as retas são paralelas. Essas relações **dependem do paralelismo**; com retas não paralelas, não valem.\n\n### Soma dos ângulos internos de um triângulo\n\n**Demonstração**: pelo vértice A de um triângulo ABC, trace a reta paralela a BC. Os dois ângulos que ela forma com os lados AB e AC são alternos internos aos ângulos B e C, logo iguais a eles. Junto com o ângulo A, os três formam um ângulo raso:\n\n$$\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$$\n\nConsequência: o **ângulo externo** de um triângulo é igual à soma dos dois internos não adjacentes a ele.\n\nEsse resultado vale na geometria euclidiana (plana). Em superfícies curvas, como a esfera, a soma é diferente.\n\n### Classificação de triângulos\n\n- Pelos lados: **equilátero** (três iguais), **isósceles** (pelo menos dois iguais; ângulos da base iguais), **escaleno** (todos diferentes).\n- Pelos ângulos: **acutângulo**, **retângulo** (um ângulo de $90^\\circ$), **obtusângulo**.\n- **Desigualdade triangular**: cada lado é menor que a soma dos outros dois (e maior que a diferença). Sem isso, o triângulo não existe.\n\n### Polígonos convexos\n\nPara um polígono convexo de $n$ lados ($n \\geq 3$):\n\n$$S_{i} = (n - 2) \\cdot 180^\\circ \\qquad S_{e} = 360^\\circ \\qquad d = \\frac{n(n - 3)}{2}$$\n\n- $S_{i}$ vem de dividir o polígono em $n - 2$ triângulos a partir de um vértice.\n- A soma dos ângulos **externos** (um em cada vértice) é sempre $360^\\circ$.\n- $d$ é o número de diagonais: cada vértice se liga a $n - 3$ outros por diagonais, e cada diagonal é contada duas vezes.\n\nNum polígono **regular** (lados e ângulos iguais), cada ângulo interno mede $\\dfrac{(n - 2) \\cdot 180^\\circ}{n}$ e cada externo, $\\dfrac{360^\\circ}{n}$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Ângulos iguais/suplementares na transversal | retas paralelas |\n| $\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$ | geometria plana |\n| $S_{i} = (n-2)180^\\circ$, $d = n(n-3)/2$ | polígono convexo, $n \\geq 3$ |\n| Ângulo interno $= (n-2)180^\\circ/n$ | polígono regular |\n| Existência do triângulo | $\\lvert b - c\\rvert < a < b + c$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: paralelas\n\nDuas paralelas são cortadas por uma transversal, formando colaterais internos de medidas $3x + 10^\\circ$ e $2x + 20^\\circ$. Como somam $180^\\circ$: $5x + 30^\\circ = 180^\\circ$, logo $x = 30^\\circ$; os ângulos medem $100^\\circ$ e $80^\\circ$.\n\n### Exemplo 2: ângulo externo\n\nNum triângulo, dois ângulos internos medem $50^\\circ$ e $65^\\circ$. O ângulo externo junto ao terceiro vértice mede $50^\\circ + 65^\\circ = 115^\\circ$, e o terceiro ângulo interno, $65^\\circ$.\n\n### Exemplo 3: polígono\n\nQuanto mede cada ângulo interno de um hexágono regular? $S_{i} = 4 \\cdot 180^\\circ = 720^\\circ$; cada ângulo: $120^\\circ$. Diagonais: $\\dfrac{6 \\cdot 3}{2} = 9$.\n\n### Exemplo 4: descobrindo $n$\n\nUm polígono regular tem ângulo externo de $24^\\circ$. Então $n = \\dfrac{360}{24} = 15$ lados, e cada interno mede $156^\\circ$.\n\n### Exemplo 5: existência\n\nExiste triângulo de lados 3, 4 e 8? Não, porque $8 > 3 + 4$. E de lados 5, 7 e 10? Sim: $10 < 12$, $7 < 15$ e $5 < 17$.\n\n## Aplicações práticas\n\n- Ladrilhamentos: só triângulos, quadrados e hexágonos regulares cobrem o plano sozinhos, porque seus ângulos internos dividem $360^\\circ$.\n- Engenharia e marcenaria usam paralelismo e ângulos de corte.\n- Treliças triangulares dão rigidez a estruturas.\n\n## Erros comuns\n\n- Aplicar relações de ângulos alternos a retas não paralelas.\n- Usar $S_{i} = (n - 2) \\cdot 180^\\circ$ para achar um ângulo de polígono **não** regular, dividindo por $n$.\n- Esquecer a desigualdade triangular.\n- Contar diagonais como $n(n - 3)$, sem dividir por 2.\n\n## Pontos importantes para provas\n\n- Monte equações com as relações de ângulos (opostos, suplementares, alternos).\n- Soma dos externos é sempre $360^\\circ$, o que resolve rápido problemas de polígonos regulares.\n- Triângulo isósceles: ângulos da base iguais.\n\n## Em resumo\n\n- Opostos pelo vértice são iguais; paralelas geram ângulos iguais ou suplementares.\n- Triângulo: soma $180^\\circ$; externo = soma dos internos não adjacentes.\n- Polígono convexo: $S_{i} = (n-2)180^\\circ$, externos somam $360^\\circ$, $d = n(n-3)/2$.\n- Desigualdade triangular garante a existência do triângulo.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 10.3: Triangles.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 10.4: Polygons, Perimeter, and Circumference.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1ddc8f51-6638-4415-8bca-f39c11f95524",
+   "topic_key": "matematica.geometria.fundamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0010",
+   "slug": "matematica-geometria-semelhanca-tales-e-relacoes-metricas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria: semelhança, teorema de Tales e relações métricas no triângulo retângulo",
+   "body_md": "## Ideia central\n\nDuas figuras são **semelhantes** quando uma é uma ampliação ou redução da outra: mesmos ângulos e lados proporcionais. Em triângulos, a semelhança é reconhecida por critérios simples e leva ao **teorema de Tales** e às **relações métricas no triângulo retângulo**, entre elas o teorema de Pitágoras. Com elas se medem alturas inacessíveis, distâncias e escalas.\n\n## Explicação\n\n### Semelhança de triângulos\n\nDois triângulos são semelhantes quando têm ângulos correspondentes iguais e lados correspondentes proporcionais. A razão entre lados correspondentes é a **razão de semelhança** $k$. Critérios suficientes:\n\n- **AA**: dois ângulos iguais (o terceiro também será).\n- **LAL**: dois lados proporcionais e o ângulo entre eles igual.\n- **LLL**: três lados proporcionais.\n\nSe a razão de semelhança é $k$:\n\n- perímetros, alturas e quaisquer comprimentos correspondentes ficam na razão $k$;\n- **áreas** ficam na razão $k^{2}$;\n- **volumes** de sólidos semelhantes ficam na razão $k^{3}$.\n\n### Teorema de Tales\n\nUm feixe de retas **paralelas** cortado por duas transversais determina segmentos proporcionais:\n\n$$\\frac{AB}{BC} = \\frac{A'B'}{B'C'}$$\n\nConsequência num triângulo: uma reta paralela a um lado divide os outros dois lados na mesma proporção e forma um triângulo menor semelhante ao original. A hipótese de paralelismo é essencial.\n\n### Relações métricas no triângulo retângulo\n\nNum triângulo retângulo de catetos $b$ e $c$, hipotenusa $a$ e altura $h$ relativa à hipotenusa, que a divide nas projeções $m$ (de $b$) e $n$ (de $c$):\n\n$$a^{2} = b^{2} + c^{2} \\quad \\text{(Pitágoras)}$$\n\n$$b^{2} = a\\,m \\qquad c^{2} = a\\,n \\qquad h^{2} = m\\,n \\qquad b\\,c = a\\,h$$\n\nTodas vêm da semelhança entre o triângulo inteiro e os dois triângulos menores formados pela altura.\n\n**Demonstração de Pitágoras pelas relações**: somando $b^{2} = am$ e $c^{2} = an$, obtém-se $b^{2} + c^{2} = a(m + n) = a \\cdot a = a^{2}$.\n\nA recíproca também vale: se $a^{2} = b^{2} + c^{2}$, o triângulo é retângulo (ângulo reto oposto a $a$). Se $a^{2} > b^{2} + c^{2}$, com $a$ o maior lado, o triângulo é obtusângulo; se $a^{2} < b^{2} + c^{2}$, acutângulo.\n\n### Ternas pitagóricas\n\nTernas inteiras como (3, 4, 5), (5, 12, 13), (8, 15, 17) e seus múltiplos (6, 8, 10) aparecem muito em provas.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Comprimentos na razão $k$, áreas $k^{2}$, volumes $k^{3}$ | figuras semelhantes |\n| Tales | retas paralelas cortadas por transversais |\n| $a^{2} = b^{2} + c^{2}$ | triângulo retângulo, $a$ hipotenusa |\n| $h^{2} = mn$, $bc = ah$ | altura relativa à hipotenusa |\n\n## Exemplo resolvido\n\n### Exemplo 1: altura pela sombra\n\nUma pessoa de $1{,}80\\ \\mathrm{m}$ projeta sombra de $1{,}20\\ \\mathrm{m}$ no mesmo instante em que uma árvore projeta sombra de $8\\ \\mathrm{m}$. Os raios do Sol são paralelos, e os triângulos são semelhantes (AA):\n\n$$\\frac{H}{8} = \\frac{1{,}80}{1{,}20} \\Rightarrow H = 12\\ \\mathrm{m}$$\n\n### Exemplo 2: Tales\n\nTrês paralelas cortam uma transversal em segmentos de 4 cm e 6 cm. Na outra transversal, o primeiro segmento mede 6 cm. O segundo mede $x$: $\\dfrac{4}{6} = \\dfrac{6}{x}$, logo $x = 9$ cm.\n\n### Exemplo 3: relações métricas\n\nUm triângulo retângulo tem catetos 6 e 8.\n\n1. Hipotenusa: $a = \\sqrt{36 + 64} = 10$.\n2. Altura relativa à hipotenusa: $h = \\dfrac{bc}{a} = \\dfrac{48}{10} = 4{,}8$.\n3. Projeções: $m = \\dfrac{36}{10} = 3{,}6$ e $n = \\dfrac{64}{10} = 6{,}4$; conferindo, $mn = 23{,}04 = 4{,}8^{2}$.\n\n### Exemplo 4: áreas de figuras semelhantes\n\nUma planta de casa está na escala 1:50. Um cômodo que ocupa $48\\ \\mathrm{cm^{2}}$ na planta tem área real $48 \\cdot 50^{2} = 120\\,000\\ \\mathrm{cm^{2}} = 12\\ \\mathrm{m^{2}}$.\n\n### Exemplo 5: classificando pelo maior lado\n\nLados 7, 8 e 12: $12^{2} = 144 > 7^{2} + 8^{2} = 113$, logo o triângulo é obtusângulo.\n\n## Aplicações práticas\n\n- Medir alturas de prédios e árvores pela sombra; tamanho de imagens em câmeras escuras.\n- Mapas, plantas e maquetes (escalas).\n- Rampas, escadas e telhados (Pitágoras).\n\n## Erros comuns\n\n- Aplicar a razão $k$ às áreas, em vez de $k^{2}$.\n- Usar Tales sem retas paralelas.\n- Montar a proporção com lados que não se correspondem.\n- Aplicar Pitágoras a triângulos que não são retângulos.\n\n## Pontos importantes para provas\n\n- Identifique os ângulos iguais para garantir a semelhança antes de montar a proporção.\n- Escalas: comprimento por $k$, área por $k^{2}$, volume por $k^{3}$.\n- Ternas pitagóricas economizam tempo.\n\n## Em resumo\n\n- Semelhança: ângulos iguais e lados proporcionais; critérios AA, LAL, LLL.\n- Tales: paralelas determinam segmentos proporcionais.\n- Triângulo retângulo: $a^{2} = b^{2} + c^{2}$, $b^{2} = am$, $c^{2} = an$, $h^{2} = mn$, $bc = ah$.\n- Razão $k$: comprimentos $k$, áreas $k^{2}$, volumes $k^{3}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 10.3: Triangles.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1ddc8f51-6638-4415-8bca-f39c11f95524",
+   "topic_key": "matematica.geometria.semelhanca",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0011",
+   "slug": "matematica-geometria-plana-areas-e-perimetros",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria plana: perímetros e áreas de polígonos e do círculo",
+   "body_md": "## Ideia central\n\n**Perímetro** é o comprimento do contorno de uma figura; **área** é a medida da região que ela ocupa, em unidades quadradas. As áreas de quase todas as figuras planas derivam da área do retângulo: o paralelogramo é um retângulo \"inclinado\", o triângulo é metade de um paralelogramo, o trapézio é a soma de dois triângulos. O círculo tem fórmulas próprias, com o número $\\pi$.\n\n## Explicação\n\n### Fórmulas principais\n\n| Figura | Área |\n|---|---|\n| Retângulo de lados $b$ e $h$ | $b \\cdot h$ |\n| Quadrado de lado $\\ell$ | $\\ell^{2}$ |\n| Paralelogramo (base $b$, altura $h$) | $b \\cdot h$ |\n| Triângulo (base $b$, altura $h$) | $\\dfrac{b \\cdot h}{2}$ |\n| Trapézio (bases $B$ e $b$, altura $h$) | $\\dfrac{(B + b)h}{2}$ |\n| Losango (diagonais $D$ e $d$) | $\\dfrac{D \\cdot d}{2}$ |\n| Círculo de raio $r$ | $\\pi r^{2}$ |\n\nA **altura** é sempre **perpendicular** à base escolhida, não o lado inclinado.\n\n### Outras fórmulas para o triângulo\n\n- **Equilátero** de lado $\\ell$: altura $\\dfrac{\\ell\\sqrt{3}}{2}$ e área $\\dfrac{\\ell^{2}\\sqrt{3}}{4}$.\n- **Dois lados e o ângulo entre eles**: $A = \\dfrac{1}{2}ab\\sin\\theta$.\n- **Fórmula de Heron** (três lados $a$, $b$, $c$ e semiperímetro $p = \\frac{a+b+c}{2}$): $A = \\sqrt{p(p-a)(p-b)(p-c)}$.\n\n### Círculo e suas partes\n\n- Comprimento da circunferência: $C = 2\\pi r$.\n- Área do círculo: $A = \\pi r^{2}$.\n- **Setor circular** de ângulo central $\\alpha$ (em graus): área $\\dfrac{\\alpha}{360^\\circ}\\pi r^{2}$ e arco $\\dfrac{\\alpha}{360^\\circ}2\\pi r$.\n- **Coroa circular** (entre raios $R$ e $r$): $\\pi(R^{2} - r^{2})$.\n\n$\\pi$ é irracional; $3{,}14$ ou $3$ são **aproximações** que o enunciado precisa indicar.\n\n### Polígono regular\n\nÁrea $= \\dfrac{\\text{perímetro} \\cdot \\text{apótema}}{2}$, em que o apótema é a distância do centro ao meio de um lado. O hexágono regular de lado $\\ell$ é formado por 6 triângulos equiláteros: área $6 \\cdot \\dfrac{\\ell^{2}\\sqrt{3}}{4}$.\n\n### Unidades\n\nÁreas usam unidades ao quadrado: $1\\ \\mathrm{m^{2}} = 10\\,000\\ \\mathrm{cm^{2}}$, $1\\ \\mathrm{km^{2}} = 10^{6}\\ \\mathrm{m^{2}}$ e $1\\ \\mathrm{ha} = 10\\,000\\ \\mathrm{m^{2}}$ (hectare). Converta todos os comprimentos para a mesma unidade antes de multiplicar.\n\n### Figuras compostas\n\nDivida em figuras conhecidas e **some** áreas, ou calcule uma figura maior e **subtraia** as partes vazadas.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Área $= bh$ ou $bh/2$ | $h$ perpendicular à base |\n| Heron | três lados que formam um triângulo |\n| Setor $\\frac{\\alpha}{360}\\pi r^{2}$ | $\\alpha$ em graus |\n| Valor de $\\pi$ | usar a aproximação indicada no enunciado |\n\n## Exemplo resolvido\n\n### Exemplo 1: trapézio\n\nUm terreno em forma de trapézio tem bases de 20 m e 12 m e altura de 10 m. Área: $\\dfrac{(20 + 12) \\cdot 10}{2} = 160\\ \\mathrm{m^{2}}$.\n\n### Exemplo 2: Heron\n\nTriângulo de lados 13, 14 e 15: $p = 21$, e $A = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = \\sqrt{7056} = 84$.\n\n### Exemplo 3: dois lados e o ângulo\n\nLados 6 e 10 com ângulo de $30^\\circ$ entre eles: $A = \\frac{1}{2} \\cdot 6 \\cdot 10 \\cdot \\frac{1}{2} = 15$.\n\n### Exemplo 4: figura composta\n\nUma praça retangular de $30\\ \\mathrm{m} \\times 20\\ \\mathrm{m}$ tem no centro um canteiro circular de raio 5 m. Área pavimentada (use $\\pi \\approx 3{,}14$): $600 - 3{,}14 \\cdot 25 = 600 - 78{,}5 = 521{,}5\\ \\mathrm{m^{2}}$.\n\n### Exemplo 5: setor\n\nUma pizza de 40 cm de diâmetro é cortada em 8 fatias iguais. Cada fatia é um setor de $45^\\circ$: área $\\frac{1}{8}\\pi \\cdot 20^{2} = 50\\pi \\approx 157\\ \\mathrm{cm^{2}}$.\n\n### Exemplo 6: o que acontece ao dobrar\n\nDobrando o raio de um círculo, o comprimento dobra e a área quadruplica. Por isso uma pizza de 40 cm de diâmetro tem quatro vezes a área de uma de 20 cm.\n\n## Aplicações práticas\n\n- Cálculo de pisos, tintas, terrenos (em hectares) e telhados.\n- Comparação de preço por área (pizzas, chapas, tecidos).\n- Projetos de jardins e praças com figuras compostas.\n\n## Erros comuns\n\n- Usar o lado inclinado como altura.\n- Esquecer de dividir por 2 no triângulo e no trapézio.\n- Misturar cm e m antes de multiplicar.\n- Confundir comprimento da circunferência ($2\\pi r$) com área ($\\pi r^{2}$).\n- Usar diâmetro no lugar do raio.\n\n## Pontos importantes para provas\n\n- ENEM traz problemas de pisos, terrenos e embalagens; atenção às unidades e às aproximações de $\\pi$.\n- Área depende do quadrado das dimensões lineares.\n- Figuras compostas: some ou subtraia áreas conhecidas.\n\n## Em resumo\n\n- Perímetro: contorno; área: região, em unidades quadradas.\n- Retângulo $bh$, triângulo $bh/2$, trapézio $(B+b)h/2$, losango $Dd/2$, círculo $\\pi r^{2}$.\n- Altura perpendicular à base.\n- Heron e $\\frac{1}{2}ab\\sin\\theta$ para triângulos sem altura conhecida.\n- Converta unidades antes de calcular.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 10.4: Polygons, Perimeter, and Circumference.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "799c0dbd-3ee8-449b-a2e9-cc6b9ffe673c",
+   "topic_key": "matematica.geometria.plana",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0012",
+   "slug": "matematica-geometria-espacial-volumes-e-areas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria espacial: prismas, cilindros, pirâmides, cones e esfera",
+   "body_md": "## Ideia central\n\nA **geometria espacial** mede sólidos: **área total** (quanto material cobre a superfície) e **volume** (quanto espaço ocupam). Prismas e cilindros têm volume igual a **área da base vezes altura**; pirâmides e cones têm **um terço** disso; a esfera tem fórmula própria. As conversões entre $\\mathrm{m^{3}}$, $\\mathrm{dm^{3}}$ e litros são indispensáveis.\n\n## Explicação\n\n### Prismas e cilindros\n\nSólidos com duas bases iguais e paralelas:\n\n$$V = A_{base} \\cdot h$$\n\n- Paralelepípedo retângulo de dimensões $a$, $b$, $c$: $V = abc$; diagonal $\\sqrt{a^{2} + b^{2} + c^{2}}$.\n- Cubo de aresta $a$: $V = a^{3}$; área total $6a^{2}$; diagonal $a\\sqrt{3}$.\n- Cilindro de raio $r$ e altura $h$: $V = \\pi r^{2}h$; área lateral $2\\pi rh$; área total $2\\pi rh + 2\\pi r^{2}$.\n\n### Pirâmides e cones\n\nSólidos com uma base e um vértice:\n\n$$V = \\frac{1}{3}A_{base} \\cdot h$$\n\n- Cone de raio $r$, altura $h$ e geratriz $g$: $g^{2} = r^{2} + h^{2}$ (cone reto); $V = \\frac{1}{3}\\pi r^{2}h$; área lateral $\\pi r g$.\n- Pirâmide regular: área lateral é a soma das áreas dos triângulos das faces, com o **apótema da pirâmide** como altura de cada face.\n\nO fator $\\frac{1}{3}$ vale para qualquer pirâmide ou cone com a altura medida **perpendicularmente** à base.\n\n### Esfera\n\n$$V = \\frac{4}{3}\\pi r^{3} \\qquad A = 4\\pi r^{2}$$\n\n### Poliedros e relação de Euler\n\nPara poliedros **convexos**, vértices ($V$), arestas ($A$) e faces ($F$) satisfazem\n\n$$V - A + F = 2$$\n\nA relação vale para todo poliedro convexo, mas não para qualquer poliedro (alguns não convexos, como os que têm \"furos\", a violam). Útil para contar arestas: se cada face tem um número conhecido de lados, $2A$ é a soma dos lados de todas as faces.\n\n### Unidades de volume e capacidade\n\n$$1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L} \\qquad 1\\ \\mathrm{m^{3}} = 1000\\ \\mathrm{L} \\qquad 1\\ \\mathrm{cm^{3}} = 1\\ \\mathrm{mL}$$\n\nCada unidade de comprimento multiplicada por 10 multiplica o volume por 1000.\n\n### Semelhança de sólidos\n\nSólidos semelhantes com razão linear $k$ têm áreas na razão $k^{2}$ e volumes na razão $k^{3}$. Um cone cortado por um plano paralelo à base gera um cone menor semelhante e um **tronco**.\n\n## Fórmulas e condições\n\n| Sólido | Volume |\n|---|---|\n| Prisma, cilindro | $A_{base}\\,h$ |\n| Pirâmide, cone | $\\frac{1}{3}A_{base}\\,h$ |\n| Esfera | $\\frac{4}{3}\\pi r^{3}$ |\n| Euler | $V - A + F = 2$ (poliedro convexo) |\n\n## Exemplo resolvido\n\n### Exemplo 1: caixa-d'água\n\nUma caixa cúbica com aresta interna de 1,2 m comporta $1{,}2^{3} = 1{,}728\\ \\mathrm{m^{3}} = 1728\\ \\mathrm{L}$.\n\n### Exemplo 2: lata cilíndrica\n\nRaio 3 cm, altura 12 cm ($\\pi \\approx 3{,}14$): $V = 3{,}14 \\cdot 9 \\cdot 12 \\approx 339\\ \\mathrm{cm^{3}} \\approx 339\\ \\mathrm{mL}$. Material da lata (área total): $2\\pi rh + 2\\pi r^{2} = 72\\pi + 18\\pi = 90\\pi \\approx 283\\ \\mathrm{cm^{2}}$.\n\n### Exemplo 3: casquinha de sorvete\n\nCone com raio 3 cm e altura 4 cm: geratriz $g = 5$ cm; volume $\\frac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi \\approx 37{,}7\\ \\mathrm{cm^{3}}$; área lateral $\\pi \\cdot 3 \\cdot 5 = 15\\pi$.\n\n### Exemplo 4: esfera e cilindro\n\nUma bola de raio 6 cm cabe exatamente num cilindro de raio 6 cm e altura 12 cm. Volume da bola: $288\\pi$; do cilindro: $432\\pi$. A razão é $\\frac{2}{3}$, resultado conhecido desde Arquimedes.\n\n### Exemplo 5: Euler\n\nUm poliedro convexo tem 12 faces pentagonais. Arestas: $\\dfrac{12 \\cdot 5}{2} = 30$. Vértices: $V = 2 + 30 - 12 = 20$ (é o dodecaedro).\n\n### Exemplo 6: maquete\n\nUma maquete na escala 1:100 de um reservatório tem volume de $2\\ \\mathrm{L}$. O real tem $2 \\cdot 100^{3} = 2\\,000\\,000\\ \\mathrm{L} = 2000\\ \\mathrm{m^{3}}$.\n\n## Aplicações práticas\n\n- Embalagens, latas, caixas-d'água e piscinas.\n- Cálculo de concreto, terra e areia em obras.\n- Comparar embalagens pelo volume por preço.\n\n## Erros comuns\n\n- Esquecer o $\\frac{1}{3}$ em pirâmides e cones.\n- Usar a geratriz como altura do cone.\n- Converter $\\mathrm{m^{3}}$ para litros multiplicando por 100.\n- Confundir área lateral com área total.\n- Aplicar a escala linear diretamente ao volume.\n\n## Pontos importantes para provas\n\n- ENEM explora capacidades em litros e comparação de embalagens.\n- Volume com razão de semelhança $k^{3}$.\n- Euler ajuda a contar vértices ou arestas.\n\n## Em resumo\n\n- Prisma e cilindro: $V = A_{base}h$; pirâmide e cone: um terço disso.\n- Esfera: $V = \\frac{4}{3}\\pi r^{3}$ e $A = 4\\pi r^{2}$.\n- $1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L}$; $1\\ \\mathrm{m^{3}} = 1000\\ \\mathrm{L}$.\n- Euler: $V - A + F = 2$ para poliedros convexos.\n- Sólidos semelhantes: áreas por $k^{2}$, volumes por $k^{3}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 10.7: Volume and Surface Area.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "b219eae9-446c-4831-aae9-357f67cb8a75",
+   "topic_key": "matematica.geometria.espacial",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0013",
+   "slug": "matematica-geometria-analitica-ponto-e-reta",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria analítica: ponto, distância e equações da reta",
+   "body_md": "## Ideia central\n\nA **geometria analítica** descreve figuras com coordenadas e equações. Pontos viram pares $(x, y)$; distâncias saem do teorema de Pitágoras; e cada reta não vertical tem uma **inclinação** (coeficiente angular) que decide se ela é paralela ou perpendicular a outra. Problemas geométricos passam a ser resolvidos com álgebra.\n\n## Explicação\n\n### Distância e ponto médio\n\nPara $A(x_{1}, y_{1})$ e $B(x_{2}, y_{2})$:\n\n$$d_{AB} = \\sqrt{(x_{2} - x_{1})^{2} + (y_{2} - y_{1})^{2}}$$\n\n$$M = \\left(\\frac{x_{1} + x_{2}}{2}, \\frac{y_{1} + y_{2}}{2}\\right)$$\n\nO **baricentro** de um triângulo é a média das coordenadas dos três vértices.\n\n### Coeficiente angular\n\nA reta que passa por $A$ e $B$, com $x_{1} \\neq x_{2}$, tem coeficiente angular\n\n$$m = \\frac{y_{2} - y_{1}}{x_{2} - x_{1}} = \\tan\\alpha$$\n\nem que $\\alpha$ é o ângulo da reta com o eixo $x$. Retas **verticais** ($x_{1} = x_{2}$) **não têm** coeficiente angular: a equação delas é $x = k$.\n\n### Equações da reta\n\n- **Reduzida**: $y = mx + n$ ($n$ é onde a reta corta o eixo $y$). Não existe para retas verticais.\n- **Ponto e inclinação**: $y - y_{0} = m(x - x_{0})$.\n- **Geral**: $ax + by + c = 0$, com $a$ e $b$ não ambos nulos. Vale para **todas** as retas, inclusive verticais. Se $b \\neq 0$, $m = -\\frac{a}{b}$.\n\n### Posições relativas\n\nPara retas não verticais de inclinações $m_{1}$ e $m_{2}$:\n\n| Situação | Condição |\n|---|---|\n| Paralelas distintas | $m_{1} = m_{2}$ e coeficientes lineares diferentes |\n| Coincidentes | mesma equação |\n| Concorrentes | $m_{1} \\neq m_{2}$ |\n| Perpendiculares | $m_{1} \\cdot m_{2} = -1$ |\n\nA condição $m_{1}m_{2} = -1$ não se aplica quando uma das retas é vertical: uma reta vertical é perpendicular a qualquer reta horizontal ($m = 0$).\n\nO **ponto de interseção** de duas retas concorrentes é a solução do sistema formado pelas duas equações.\n\n### Distância de ponto a reta\n\nPara $P(x_{0}, y_{0})$ e a reta $ax + by + c = 0$:\n\n$$d = \\frac{\\lvert ax_{0} + by_{0} + c\\rvert}{\\sqrt{a^{2} + b^{2}}}$$\n\n### Alinhamento de três pontos\n\nTrês pontos estão alinhados se as inclinações entre pares coincidem (ou se o determinante formado pelas coordenadas e uma coluna de 1 é zero).\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $m = \\Delta y/\\Delta x$ | $\\Delta x \\neq 0$ (reta não vertical) |\n| $y = mx + n$ | reta não vertical |\n| Perpendiculares: $m_{1}m_{2} = -1$ | nenhuma das duas vertical |\n| Distância ponto-reta | reta na forma geral |\n\n## Exemplo resolvido\n\n### Exemplo 1: distância e ponto médio\n\n$A(1, 2)$ e $B(7, 10)$: $d = \\sqrt{36 + 64} = 10$; $M = (4, 6)$.\n\n### Exemplo 2: equação da reta por dois pontos\n\nPor $A(1, 2)$ e $B(3, 8)$: $m = \\dfrac{6}{2} = 3$; $y - 2 = 3(x - 1)$, ou $y = 3x - 1$. Forma geral: $3x - y - 1 = 0$.\n\n### Exemplo 3: perpendicular por um ponto\n\nReta perpendicular a $y = 2x + 1$ passando por $P(4, 3)$: $m = -\\frac{1}{2}$; $y - 3 = -\\frac{1}{2}(x - 4)$, ou $y = -\\frac{1}{2}x + 5$.\n\n### Exemplo 4: interseção\n\n$y = 2x + 1$ e $y = -x + 7$: $2x + 1 = -x + 7$, $x = 2$, $y = 5$. Ponto $(2, 5)$.\n\n### Exemplo 5: distância de ponto a reta\n\nDe $P(2, 3)$ à reta $3x + 4y - 8 = 0$: $d = \\dfrac{\\lvert 6 + 12 - 8\\rvert}{5} = 2$.\n\n### Exemplo 6: custo como reta\n\nUma corrida de aplicativo custa 5 reais fixos mais 2 reais por km. O custo é $C = 2k + 5$: coeficiente angular 2 (reais por km) e coeficiente linear 5 (tarifa fixa).\n\n## Aplicações práticas\n\n- Mapas, GPS e plantas usam coordenadas.\n- Modelos lineares de custo, tarifa e consumo.\n- Computação gráfica desenha retas e calcula distâncias na tela.\n\n## Erros comuns\n\n- Inverter a ordem na fórmula do coeficiente angular (subtrair $y$ numa ordem e $x$ na outra).\n- Atribuir coeficiente angular a reta vertical.\n- Usar $m_{1} = -m_{2}$ como condição de perpendicularidade (o correto é o inverso com sinal trocado).\n- Esquecer o módulo na distância ponto-reta.\n\n## Pontos importantes para provas\n\n- O ENEM interpreta coeficiente angular como taxa de variação (preço por km, consumo por hora).\n- Paralelas: mesma inclinação; perpendiculares: produto $-1$.\n- Interseção = sistema de equações.\n\n## Em resumo\n\n- $d = \\sqrt{\\Delta x^{2} + \\Delta y^{2}}$; ponto médio = média das coordenadas.\n- $m = \\Delta y/\\Delta x$, inexistente para retas verticais.\n- Reduzida $y = mx + n$; geral $ax + by + c = 0$ vale sempre.\n- Paralelas $m_{1} = m_{2}$; perpendiculares $m_{1}m_{2} = -1$.\n- Distância ponto-reta: $\\lvert ax_{0} + by_{0} + c\\rvert/\\sqrt{a^{2} + b^{2}}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.1: The Rectangular Coordinate Systems and Graphs.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 4.1: Linear Functions.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "834539eb-c22c-4c35-acff-24cbf082d4e2",
+   "topic_key": "matematica.geometria.analitica.reta",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0014",
+   "slug": "matematica-geometria-analitica-circunferencia-e-conicas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria analítica: circunferência e noções de cônicas",
+   "body_md": "## Ideia central\n\nA **circunferência** é o conjunto dos pontos do plano que estão a uma distância fixa (o raio) de um ponto fixo (o centro). Pela fórmula da distância, isso vira a equação $(x - a)^{2} + (y - b)^{2} = r^{2}$. Comparando distâncias ao centro com o raio, decide-se se um ponto ou uma reta está dentro, sobre ou fora. **Elipse**, **hipérbole** e **parábola** completam a família das cônicas.\n\n## Explicação\n\n### Equação reduzida\n\nCentro $C(a, b)$ e raio $r > 0$:\n\n$$(x - a)^{2} + (y - b)^{2} = r^{2}$$\n\n### Equação geral e como reconhecê-la\n\nDesenvolvendo, obtém-se $x^{2} + y^{2} + Dx + Ey + F = 0$. Para achar centro e raio, **complete quadrados**. A equação só representa uma circunferência se:\n\n- os coeficientes de $x^{2}$ e $y^{2}$ forem **iguais** (e não nulos);\n- **não** houver termo em $xy$;\n- o valor de $r^{2}$ obtido for **positivo**.\n\nSe der $r^{2} = 0$, a equação representa um único ponto; se $r^{2} < 0$, nenhum ponto real.\n\n### Posição de um ponto\n\nSeja $d$ a distância do ponto $P$ ao centro: $d < r$ (interior), $d = r$ (sobre), $d > r$ (exterior).\n\n### Posição de uma reta\n\nSeja $d$ a distância do centro à reta:\n\n| Situação | Condição |\n|---|---|\n| Secante (corta em 2 pontos) | $d < r$ |\n| Tangente (1 ponto) | $d = r$ |\n| Externa (nenhum ponto) | $d > r$ |\n\nA reta tangente é **perpendicular ao raio** no ponto de tangência.\n\n### Noções de cônicas\n\n- **Elipse**: soma das distâncias a dois focos é constante ($2a$). Centro na origem e eixo maior horizontal: $\\dfrac{x^{2}}{a^{2}} + \\dfrac{y^{2}}{b^{2}} = 1$, com $a > b > 0$ e $a^{2} = b^{2} + c^{2}$ ($c$ é a distância do centro a cada foco). Órbitas planetárias são elipses.\n- **Hipérbole**: diferença (em módulo) das distâncias aos focos é constante. Forma $\\dfrac{x^{2}}{a^{2}} - \\dfrac{y^{2}}{b^{2}} = 1$, com $c^{2} = a^{2} + b^{2}$.\n- **Parábola**: pontos equidistantes de um foco e de uma reta (diretriz). Exemplo: $y = \\dfrac{x^{2}}{4p}$, com foco a $p$ unidades do vértice. Antenas parabólicas e faróis aproveitam a propriedade de reflexão no foco.\n\nAtenção à diferença entre as relações de $a$, $b$, $c$ na elipse ($a^{2} = b^{2} + c^{2}$) e na hipérbole ($c^{2} = a^{2} + b^{2}$).\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $(x-a)^{2} + (y-b)^{2} = r^{2}$ | $r > 0$ |\n| Equação geral é circunferência | coeficientes de $x^{2}$ e $y^{2}$ iguais, sem $xy$, $r^{2} > 0$ |\n| Reta tangente | distância centro-reta igual a $r$ |\n| Elipse $a^{2} = b^{2} + c^{2}$ | $a$ semieixo maior |\n\n## Exemplo resolvido\n\n### Exemplo 1: equação a partir do centro e raio\n\nCentro $(2, -3)$ e raio 4: $(x - 2)^{2} + (y + 3)^{2} = 16$.\n\n### Exemplo 2: completando quadrados\n\n$x^{2} + y^{2} - 6x + 4y - 12 = 0$:\n\n1. $(x^{2} - 6x + 9) + (y^{2} + 4y + 4) = 12 + 9 + 4$.\n2. $(x - 3)^{2} + (y + 2)^{2} = 25$: centro $(3, -2)$, raio 5.\n\n### Exemplo 3: não é circunferência\n\n$x^{2} + y^{2} + 2x + 4y + 10 = 0$ dá $(x + 1)^{2} + (y + 2)^{2} = -5$: nenhum ponto real satisfaz.\n\n### Exemplo 4: posição de uma reta\n\nCircunferência $x^{2} + y^{2} = 25$ e reta $3x + 4y - 25 = 0$: distância do centro $(0, 0)$ à reta $= \\dfrac{25}{5} = 5 = r$. A reta é tangente (no ponto $(3, 4)$).\n\n### Exemplo 5: elipse\n\n$\\dfrac{x^{2}}{25} + \\dfrac{y^{2}}{9} = 1$: $a = 5$, $b = 3$, $c = \\sqrt{25 - 9} = 4$. Focos em $(\\pm 4, 0)$; eixo maior mede 10.\n\n## Aplicações práticas\n\n- Raio de alcance de antenas e sinais: pontos dentro de uma circunferência.\n- Engrenagens, rodas e rotatórias.\n- Cônicas em órbitas, faróis, antenas e arcos de pontes.\n\n## Erros comuns\n\n- Trocar o sinal das coordenadas do centro: $(x + 3)^{2}$ indica $a = -3$.\n- Esquecer que o lado direito é $r^{2}$, não $r$.\n- Aceitar como circunferência uma equação com $r^{2} \\leq 0$.\n- Confundir as relações entre $a$, $b$ e $c$ na elipse e na hipérbole.\n\n## Pontos importantes para provas\n\n- Completar quadrados é o passo central para identificar centro e raio.\n- Tangência: distância do centro à reta igual ao raio.\n- Questões de alcance (antena, sirene, raio de entrega) usam posição de ponto.\n\n## Em resumo\n\n- Circunferência: $(x - a)^{2} + (y - b)^{2} = r^{2}$.\n- Equação geral: complete quadrados; só é circunferência se $r^{2} > 0$.\n- Posições de pontos e retas: compare distância ao centro com $r$.\n- Tangente é perpendicular ao raio no ponto de contato.\n- Elipse, hipérbole e parábola são as demais cônicas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.1: The Rectangular Coordinate Systems and Graphs.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 8.1: The Ellipse.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/8-1-the-ellipse",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "834539eb-c22c-4c35-acff-24cbf082d4e2",
+   "topic_key": "matematica.geometria.analitica.circunferencia",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0015",
+   "slug": "matematica-trigonometria-no-triangulo",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Trigonometria no triângulo: razões, ângulos notáveis, leis dos senos e dos cossenos",
+   "body_md": "## Ideia central\n\nNum triângulo retângulo, **seno**, **cosseno** e **tangente** de um ângulo agudo são razões entre lados que dependem só do ângulo. Elas permitem calcular distâncias e alturas inacessíveis. Para triângulos **quaisquer**, a **lei dos senos** e a **lei dos cossenos** fazem o mesmo papel.\n\n## Explicação\n\n### Razões trigonométricas\n\nPara um ângulo agudo $\\theta$ num triângulo retângulo:\n\n$$\\sin\\theta = \\frac{\\text{cateto oposto}}{\\text{hipotenusa}} \\qquad \\cos\\theta = \\frac{\\text{cateto adjacente}}{\\text{hipotenusa}} \\qquad \\tan\\theta = \\frac{\\text{oposto}}{\\text{adjacente}}$$\n\nConsequências:\n\n- $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$ e $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$.\n- Se $\\alpha + \\beta = 90^\\circ$ (ângulos complementares), $\\sin\\alpha = \\cos\\beta$.\n- Para ângulos agudos, seno e cosseno ficam entre 0 e 1; a tangente pode ser qualquer valor positivo.\n\n### Ângulos notáveis\n\n| Ângulo | seno | cosseno | tangente |\n|---|---|---|---|\n| $30^\\circ$ | $\\frac{1}{2}$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{\\sqrt{3}}{3}$ |\n| $45^\\circ$ | $\\frac{\\sqrt{2}}{2}$ | $\\frac{\\sqrt{2}}{2}$ | $1$ |\n| $60^\\circ$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{1}{2}$ | $\\sqrt{3}$ |\n\nEles vêm do triângulo equilátero cortado ao meio ($30^\\circ$ e $60^\\circ$) e do quadrado cortado pela diagonal ($45^\\circ$).\n\n### Lei dos senos\n\nEm qualquer triângulo, com lados $a$, $b$, $c$ opostos aos ângulos $A$, $B$, $C$ e $R$ o raio da circunferência circunscrita:\n\n$$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$$\n\nUse quando conhecer **dois ângulos e um lado**, ou **dois lados e o ângulo oposto a um deles**. No segundo caso pode haver duas soluções, uma ou nenhuma (caso ambíguo), porque $\\sin\\theta = \\sin(180^\\circ - \\theta)$.\n\n### Lei dos cossenos\n\n$$a^{2} = b^{2} + c^{2} - 2bc\\cos A$$\n\nUse quando conhecer **dois lados e o ângulo entre eles**, ou **os três lados**. Com $A = 90^\\circ$, $\\cos A = 0$ e a fórmula vira o teorema de Pitágoras. Se $A$ é obtuso, $\\cos A < 0$ e o termo $-2bc\\cos A$ fica positivo.\n\n## Fórmulas e condições\n\n| Resultado | Quando usar |\n|---|---|\n| $\\sin$, $\\cos$, $\\tan$ como razões | triângulo retângulo, ângulo agudo |\n| Lei dos senos | dois ângulos e um lado; dois lados e ângulo oposto (atenção à ambiguidade) |\n| Lei dos cossenos | dois lados e ângulo entre eles; três lados |\n| Área $\\frac{1}{2}bc\\sin A$ | dois lados e o ângulo entre eles |\n\n## Exemplo resolvido\n\n### Exemplo 1: altura inacessível\n\nDe um ponto a 30 m da base de um prédio, vê-se o topo sob ângulo de $60^\\circ$ (desconsidere a altura do observador). Altura: $h = 30\\tan 60^\\circ = 30\\sqrt{3} \\approx 52\\ \\mathrm{m}$.\n\n### Exemplo 2: rampa\n\nUma rampa de 5 m de comprimento forma $30^\\circ$ com o chão. Altura alcançada: $5\\sin 30^\\circ = 2{,}5$ m; avanço horizontal: $5\\cos 30^\\circ \\approx 4{,}33$ m.\n\n### Exemplo 3: lei dos senos\n\nNum triângulo, $A = 45^\\circ$, $B = 60^\\circ$ e $a = 10$. Então\n\n$$b = \\frac{10 \\sin 60^\\circ}{\\sin 45^\\circ} = \\frac{10 \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}} = 5\\sqrt{6} \\approx 12{,}2$$\n\n### Exemplo 4: lei dos cossenos\n\nDois lados medem 7 e 8 e formam $60^\\circ$. Terceiro lado: $a^{2} = 49 + 64 - 2 \\cdot 7 \\cdot 8 \\cdot \\frac{1}{2} = 57$, logo $a = \\sqrt{57} \\approx 7{,}55$.\n\n### Exemplo 5: ângulo a partir dos lados\n\nTriângulo de lados 3, 5 e 7. Ângulo oposto ao lado 7: $49 = 9 + 25 - 30\\cos C$, então $\\cos C = -\\frac{1}{2}$ e $C = 120^\\circ$.\n\n## Aplicações práticas\n\n- Topografia, navegação e engenharia: distâncias e alturas inacessíveis.\n- Inclinação de rampas de acessibilidade e telhados.\n- Triangulação em GPS e em localização de sinais.\n\n## Erros comuns\n\n- Usar as razões do triângulo retângulo em triângulo qualquer.\n- Confundir cateto oposto e adjacente em relação ao ângulo escolhido.\n- Calculadora em radianos quando o ângulo está em graus.\n- Ignorar o caso ambíguo da lei dos senos.\n- Esquecer o sinal negativo de $\\cos$ para ângulos obtusos.\n\n## Pontos importantes para provas\n\n- Tabela de ângulos notáveis é cobrada diretamente.\n- Escolha a lei pelo tipo de dado: lado-ângulo-lado ou três lados pedem cossenos.\n- Contextos de rampas, escadas, prédios, rios e navegação.\n\n## Em resumo\n\n- No triângulo retângulo: $\\sin = \\text{op}/\\text{hip}$, $\\cos = \\text{adj}/\\text{hip}$, $\\tan = \\text{op}/\\text{adj}$.\n- $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$; complementares trocam seno e cosseno.\n- Ângulos de $30^\\circ$, $45^\\circ$ e $60^\\circ$ têm valores exatos.\n- Lei dos senos: $a/\\sin A = 2R$; lei dos cossenos: $a^{2} = b^{2} + c^{2} - 2bc\\cos A$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Algebra and Trigonometry 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 10.1: Non-right Triangles: Law of Sines.",
+     "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-1-non-right-triangles-law-of-sines",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Algebra and Trigonometry 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 10.2: Non-right Triangles: Law of Cosines.",
+     "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-2-non-right-triangles-law-of-cosines",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1d9499bd-c3f9-4228-9deb-81951feb605c",
+   "topic_key": "matematica.geometria.trigonometria.triangulo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0016",
+   "slug": "matematica-trigonometria-ciclo-e-funcoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Trigonometria no ciclo: radianos, funções seno, cosseno e tangente, identidades",
+   "body_md": "## Ideia central\n\nNo **ciclo trigonométrico** (circunferência de raio 1 centrada na origem), cada ângulo corresponde a um ponto $(\\cos\\theta, \\sin\\theta)$. Isso estende seno e cosseno para **qualquer ângulo**, inclusive obtusos, negativos e maiores que uma volta. Medindo ângulos em **radianos**, seno e cosseno viram funções periódicas que modelam fenômenos que se repetem: marés, ondas, estações e corrente alternada.\n\n## Explicação\n\n### Radianos\n\nUm radiano é o ângulo central que corresponde a um arco de comprimento igual ao raio. Uma volta completa tem $2\\pi$ radianos:\n\n$$180^\\circ = \\pi\\ \\mathrm{rad}$$\n\nPara converter, use regra de três: $60^\\circ = \\frac{\\pi}{3}$, $90^\\circ = \\frac{\\pi}{2}$, $270^\\circ = \\frac{3\\pi}{2}$. Num círculo de raio $r$, o comprimento de um arco de $\\theta$ radianos é $r\\theta$.\n\n### Seno, cosseno e tangente no ciclo\n\nO ponto do ciclo associado ao ângulo $\\theta$ tem abscissa $\\cos\\theta$ e ordenada $\\sin\\theta$. Assim:\n\n- $-1 \\leq \\sin\\theta \\leq 1$ e $-1 \\leq \\cos\\theta \\leq 1$.\n- $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ para todo $\\theta$.\n- $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, definida **só quando** $\\cos\\theta \\neq 0$, ou seja, $\\theta \\neq \\frac{\\pi}{2} + k\\pi$.\n\n### Sinais por quadrante\n\n| Quadrante | seno | cosseno | tangente |\n|---|---|---|---|\n| 1º ($0$ a $\\frac{\\pi}{2}$) | + | + | + |\n| 2º | + | − | − |\n| 3º | − | − | + |\n| 4º | − | + | − |\n\n### Redução ao 1º quadrante\n\nÂngulos simétricos têm valores iguais em módulo:\n\n- $\\sin(\\pi - \\theta) = \\sin\\theta$ e $\\cos(\\pi - \\theta) = -\\cos\\theta$;\n- $\\sin(\\pi + \\theta) = -\\sin\\theta$ e $\\cos(\\pi + \\theta) = -\\cos\\theta$;\n- $\\sin(-\\theta) = -\\sin\\theta$ e $\\cos(-\\theta) = \\cos\\theta$.\n\n### Funções trigonométricas\n\n- $f(x) = \\sin x$ e $g(x) = \\cos x$: domínio $\\mathbb{R}$, imagem $[-1, 1]$, período $2\\pi$.\n- $h(x) = \\tan x$: domínio $x \\neq \\frac{\\pi}{2} + k\\pi$, imagem $\\mathbb{R}$, período $\\pi$.\n- Para $f(x) = a + b\\sin(cx + d)$, com $b \\neq 0$ e $c \\neq 0$: imagem $[a - \\lvert b\\rvert, a + \\lvert b\\rvert]$ e período $\\dfrac{2\\pi}{\\lvert c\\rvert}$.\n\n### Equações trigonométricas\n\nComo as funções são periódicas, equações costumam ter **infinitas soluções**. Exemplo: $\\sin x = \\frac{1}{2}$ tem soluções $x = \\frac{\\pi}{6} + 2k\\pi$ ou $x = \\frac{5\\pi}{6} + 2k\\pi$, com $k$ inteiro. Se o enunciado restringe o intervalo (por exemplo, $[0, 2\\pi)$), listam-se só as que estão nele. Lembre-se de que $\\sin x = 2$ não tem solução real.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ | qualquer $\\theta$ |\n| $\\tan\\theta = \\sin\\theta/\\cos\\theta$ | $\\cos\\theta \\neq 0$ |\n| Período de $a + b\\sin(cx + d)$ | $2\\pi/\\lvert c\\rvert$, $c \\neq 0$ |\n| $\\sin x = k$ tem solução | só se $-1 \\leq k \\leq 1$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversão\n\n$150^\\circ = 150 \\cdot \\frac{\\pi}{180} = \\frac{5\\pi}{6}$ rad; $\\frac{7\\pi}{4}$ rad $= 315^\\circ$.\n\n### Exemplo 2: valores fora do 1º quadrante\n\n$\\sin 150^\\circ = \\sin 30^\\circ = \\frac{1}{2}$; $\\cos 150^\\circ = -\\cos 30^\\circ = -\\frac{\\sqrt{3}}{2}$; $\\cos 240^\\circ = -\\cos 60^\\circ = -\\frac{1}{2}$.\n\n### Exemplo 3: identidade\n\nSe $\\sin\\theta = \\frac{3}{5}$ e $\\theta$ está no 2º quadrante, então $\\cos^{2}\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$, e como o cosseno é negativo no 2º quadrante, $\\cos\\theta = -\\frac{4}{5}$; $\\tan\\theta = -\\frac{3}{4}$.\n\n### Exemplo 4: maré\n\nA altura da maré num porto é $h(t) = 2 + 1{,}5\\cos\\left(\\frac{\\pi}{6}t\\right)$ metros, com $t$ em horas.\n\n1. Período: $\\dfrac{2\\pi}{\\pi/6} = 12$ horas.\n2. Altura máxima: $3{,}5$ m; mínima: $0{,}5$ m.\n3. Em $t = 6$: $\\cos\\pi = -1$, maré baixa de $0{,}5$ m.\n\n### Exemplo 5: equação num intervalo\n\nResolva $2\\cos x - 1 = 0$ em $[0, 2\\pi)$: $\\cos x = \\frac{1}{2}$, logo $x = \\frac{\\pi}{3}$ ou $x = \\frac{5\\pi}{3}$.\n\n## Aplicações práticas\n\n- Marés, temperatura média ao longo do ano e horas de luz solar seguem padrões senoidais.\n- Corrente alternada, som e ondas eletromagnéticas.\n- Rodas-gigantes e engrenagens: altura de um ponto em rotação.\n\n## Erros comuns\n\n- Calculadora em graus quando o problema está em radianos (ou o contrário).\n- Esquecer os sinais dos quadrantes.\n- Escrever $\\tan\\frac{\\pi}{2}$ como se existisse.\n- Dar uma única solução para uma equação trigonométrica sem intervalo restrito.\n- Período de $\\sin(cx)$ igual a $2\\pi c$ (o correto é $2\\pi/\\lvert c\\rvert$).\n\n## Pontos importantes para provas\n\n- O ENEM modela fenômenos periódicos com $a + b\\cos(cx)$: leia máximo, mínimo e período.\n- Redução ao 1º quadrante resolve a maioria dos cálculos de valores.\n- Use $\\sin^{2} + \\cos^{2} = 1$ junto com o sinal do quadrante.\n\n## Em resumo\n\n- $\\pi$ rad $= 180^\\circ$; arco $= r\\theta$.\n- No ciclo: $(\\cos\\theta, \\sin\\theta)$; valores entre $-1$ e $1$.\n- Sinais por quadrante e redução ao 1º quadrante.\n- $\\sin$ e $\\cos$ têm período $2\\pi$; $\\tan$, período $\\pi$ e não existe em $\\frac{\\pi}{2} + k\\pi$.\n- $a + b\\sin(cx + d)$: imagem $[a - \\lvert b\\rvert, a + \\lvert b\\rvert]$, período $2\\pi/\\lvert c\\rvert$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Precalculus 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.2: Unit Circle: Sine and Cosine Functions.",
+     "url": "https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Precalculus 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.1: Simplifying and Verifying Trigonometric Identities.",
+     "url": "https://openstax.org/books/precalculus-2e/pages/7-1-solving-trigonometric-equations-with-identities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1d9499bd-c3f9-4228-9deb-81951feb605c",
+   "topic_key": "matematica.geometria.trigonometria.ciclo",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
