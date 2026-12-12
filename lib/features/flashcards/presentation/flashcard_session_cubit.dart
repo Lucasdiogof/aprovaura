@@ -60,6 +60,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   bool _busy=false;
   bool _invalidated=false;
   bool _checking=false;
+  bool _refreshPending=false;
 
   bool get _same => !isClosed && !_invalidated && _store!=null &&
     runtime.repository.userId==_store.owner && runtime.repository.locale==_locale;
@@ -75,7 +76,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     if(!_same) return;
     // Hide immediately until the signed grant / current server content has
     // been checked. The persisted cursor survives the refresh.
-    if(_checking || _busy) return;
+    if(_checking || _busy) {_refreshPending=true;return;}
     unawaited(load());
   }
 
@@ -93,6 +94,8 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       }
       if(!_same || generation!=_generation) return;
       final saved=await _store.readSession(_locale,scope:scope);
+      final uncertain=_uncertain;
+      if(uncertain!=null && (saved==null || saved.ratings.any((r)=>r.id==uncertain.id) || saved.cards[saved.index].id!=uncertain.cardId)) _uncertain=null;
       if(!_same || generation!=_generation) return;
       if(saved!=null) {
         if(!runtime.monitor.isOnline && _allowed) {_session=saved;_show();return;}
@@ -129,6 +132,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       if(_same && generation==_generation) emit(FlashcardSessionError(UnexpectedFailure()));
     } finally {
       _checking=false;
+      if(_refreshPending && _same) {_refreshPending=false;unawaited(load());}
     }
   }
 
@@ -138,7 +142,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     if(s==null) return;
     if(s.index>=s.cards.length) {
       _session=null;
-      unawaited(_store!.complete(s));
+      unawaited(_store!.complete(s).catchError((Object _) {}));
       emit(FlashcardSessionFinished(s.index));
       return;
     }
@@ -154,7 +158,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       if(_allowed) {_session=s.cursor(s.index,true); _show();}
     } catch (_) {
       if(_allowed) _show(failure:UnexpectedFailure());
-    } finally {_busy=false; if(_same && !_allowed) unawaited(load());}
+    } finally {_busy=false; if(_same && (_refreshPending || !_allowed)) {_refreshPending=false;unawaited(load());}}
   }
 
   Future<void> grade(FlashcardGrade grade) async {
@@ -186,7 +190,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       }
     } finally {
       _busy=false;
-      if(_same && !_allowed) unawaited(load());
+      if(_same && (_refreshPending || !_allowed)) {_refreshPending=false;unawaited(load());}
     }
   }
 

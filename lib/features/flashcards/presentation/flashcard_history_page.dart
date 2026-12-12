@@ -12,6 +12,7 @@ import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter/material.dart' as material show MaterialLocalizations, TimeOfDay;
 import 'package:material_ui/material_ui.dart';
 
 class FlashcardHistoryPage extends StatefulWidget {
@@ -35,7 +36,7 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
     _owner=widget.runtime.repository.userId;
     _account=widget.runtime.repository.accountChanges.listen((uid){if(uid!=_owner)_invalidate();});
     _access=widget.runtime.access.stream.listen((s){
-      if(!s.loading && _owner!=null && !widget.runtime.allowed(_owner!)) _invalidate();
+      if(!_busy && !s.loading && _owner!=null && !widget.runtime.allowed(_owner!)) _invalidate();
     });
     unawaited(_load());
   }
@@ -54,6 +55,7 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
         before:last==null?null:DateTime.parse(last['reviewed_at'] as String),
         beforeId:last?['id'] as String?,limit:50);
       if(!mounted || _revoked || widget.runtime.repository.userId!=_owner)return;
+      if(!widget.runtime.allowed(_owner!)) {_invalidate();return;}
       setState((){
         switch(result) {
           case Success(:final data):
@@ -81,8 +83,8 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
         itemBuilder:(ctx,i){
           if(i<_rows.length) {
             final r=_rows[i],at=DateTime.parse(_rows[i]['reviewed_at'] as String).toLocal();
-            final date=MaterialLocalizations.of(context).formatMediumDate(at);
-            final time=MaterialLocalizations.of(context).formatTimeOfDay(TimeOfDay.fromDateTime(at));
+            final date=material.MaterialLocalizations.of(context).formatMediumDate(at);
+            final time=material.MaterialLocalizations.of(context).formatTimeOfDay(material.TimeOfDay.fromDateTime(at));
             return ListTile(title:Text(t.grade(FlashcardGrade.values[(r['grade'] as int)-1])),subtitle:Text('$date · $time'),leading:const Icon(Icons.history));
           }
           if(_busy)return const Center(child:AppAuraLoader.medium());
