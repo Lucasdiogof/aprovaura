@@ -5,6 +5,10 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
+import 'package:aura/features/flashcards/domain/flashcard_models.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
+import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/l10n/learning_strings.dart';
 import 'package:aura/features/learning/presentation/cubit/theory_reader_cubit.dart';
@@ -81,6 +85,25 @@ class LearningNavigation {
           onOpenSheet: (ctx, s) => openSheet(ctx, s),
           onPractice: (ctx, nodes, stepId) =>
               openPractice(ctx, nodes, stepId: stepId),
+          onOpenResource: (ctx, step) {
+            if (step.kind == StepKind.errorReview) {
+              Navigator.of(ctx).push(
+                MaterialPageRoute<void>(
+                  settings: const RouteSettings(name: 'error-review'),
+                  builder: (_) => const ErrorReviewListPage(),
+                ),
+              );
+            } else if (step.nodeIds.isEmpty) {
+              FlashcardNavigation.openHub(ctx);
+            } else {
+              // shortcut: etapa com varios topicos abre so o primeiro; trocar por rodizio como a pratica se virar necessidade.
+              FlashcardNavigation.openSession(
+                ctx,
+                FlashcardScope(nodeId: step.nodeIds.first),
+                title: step.title,
+              );
+            }
+          },
         ),
       ),
     );

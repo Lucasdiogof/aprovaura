@@ -24,6 +24,7 @@ Future<void> showTrailStepSheet(
   required ValueChanged<String> onOpenSheet,
   required void Function(List<String> nodeIds, String stepId) onPractice,
   required RecordStepEvent onRecord,
+  void Function(TrackStep step)? onOpenResource,
   String? Function()? failureText,
 }) {
   return AppSheetFrame.show(
@@ -34,6 +35,7 @@ Future<void> showTrailStepSheet(
       onOpenSheet: onOpenSheet,
       onPractice: onPractice,
       onRecord: onRecord,
+      onOpenResource: onOpenResource,
       failureText: failureText,
     ),
   );
@@ -45,6 +47,7 @@ class TrailStepSheetContent extends StatefulWidget {
     required this.language,
     required this.onOpenSheet,
     required this.onPractice,
+    this.onOpenResource,
     required this.onRecord,
     this.failureText,
     super.key,
@@ -54,6 +57,7 @@ class TrailStepSheetContent extends StatefulWidget {
   final AppLanguage language;
   final ValueChanged<String> onOpenSheet;
   final void Function(List<String> nodeIds, String stepId) onPractice;
+  final void Function(TrackStep step)? onOpenResource;
   final RecordStepEvent onRecord;
 
   /// Texto da recusa quando [onRecord] falha; null = mensagem genérica.
@@ -174,6 +178,24 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
         ] else if (s.kind == StepKind.theory) ...[
           const SizedBox(height: AppSpacing.lg),
           Text(t.noSheets, style: TextStyle(color: colors.textSecondary)),
+        ],
+        if ((s.kind == StepKind.flashcards || s.kind == StepKind.errorReview) &&
+            widget.onOpenResource != null) ...[
+          const SizedBox(height: AppSpacing.xl),
+          AppButton(
+            label: s.kind == StepKind.flashcards
+                ? t.openFlashcards
+                : t.openErrorReview,
+            onPressed: () => widget.onOpenResource!(s),
+          ),
+          if (s.state != StepState.completed) ...[
+            const SizedBox(height: AppSpacing.sm),
+            _SheetAction(
+              icon: Icons.task_alt,
+              label: t.markStepDone,
+              onTap: _busy ? null : () => _mark('theory_done'),
+            ),
+          ],
         ],
         if (s.hasPractice) ...[
           const SizedBox(height: AppSpacing.xl),

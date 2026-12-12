@@ -7,7 +7,9 @@ enum StepKind {
   mixed,
   review,
   assessment,
-  mock;
+  mock,
+  flashcards,
+  errorReview;
 
   static StepKind fromWire(String? v) => switch (v) {
     'theory' => theory,
@@ -15,6 +17,8 @@ enum StepKind {
     'review' => review,
     'assessment' => assessment,
     'mock' => mock,
+    'flashcards' => flashcards,
+    'error_review' => errorReview,
     _ => mixed,
   };
 }

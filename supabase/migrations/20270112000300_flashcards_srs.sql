@@ -575,4 +575,10 @@ revoke all on function public.admin_list_flashcard_reviews(text,integer),public.
 grant execute on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
  public.admin_review_flashcard_translation(text,text,integer,integer,boolean) to authenticated;
 
+-- Etapas de trilha com flashcards e revisao de erros. Sem fichas nem questoes alvo, a etapa conclui pelo evento 'theory_done'
+-- ja existente (etapa sem fichas), entao nenhuma regra de progresso nova.
+alter table public.learning_track_steps drop constraint if exists learning_track_steps_kind_check;
+alter table public.learning_track_steps add constraint learning_track_steps_kind_check
+  check (kind in ('theory','practice','mixed','review','assessment','mock','flashcards','error_review'));
+
 notify pgrst,'reload schema';

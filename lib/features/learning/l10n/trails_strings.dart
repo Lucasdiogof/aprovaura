@@ -209,6 +209,32 @@ class TrailsStrings {
       AppLanguage.english => 'Mock exam',
       AppLanguage.spanish => 'Simulacro',
     },
+    StepKind.flashcards => switch (language) {
+      AppLanguage.portuguese => 'Flashcards',
+      AppLanguage.english => 'Flashcards',
+      AppLanguage.spanish => 'Tarjetas',
+    },
+    StepKind.errorReview => switch (language) {
+      AppLanguage.portuguese => 'Revisão de erros',
+      AppLanguage.english => 'Error review',
+      AppLanguage.spanish => 'Repaso de errores',
+    },
+  };
+
+  String get openFlashcards => switch (language) {
+    AppLanguage.portuguese => 'Estudar flashcards',
+    AppLanguage.english => 'Study flashcards',
+    AppLanguage.spanish => 'Estudiar tarjetas',
+  };
+  String get openErrorReview => switch (language) {
+    AppLanguage.portuguese => 'Revisar erros',
+    AppLanguage.english => 'Review mistakes',
+    AppLanguage.spanish => 'Repasar errores',
+  };
+  String get markStepDone => switch (language) {
+    AppLanguage.portuguese => 'Marcar etapa como concluída',
+    AppLanguage.english => 'Mark step as done',
+    AppLanguage.spanish => 'Marcar etapa como completada',
   };
 
   String stateLabel(StepState state) => switch (state) {

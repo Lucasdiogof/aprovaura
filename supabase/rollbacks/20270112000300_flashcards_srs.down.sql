@@ -7,6 +7,14 @@ begin
   raise exception 'flashcards rollback refused: preserve content and review history';
  end if;
 end $$;
+do $$ begin
+ if exists(select 1 from public.learning_track_steps where kind in ('flashcards','error_review')) then
+  raise exception 'flashcards rollback refused: trail steps use flashcards/error_review';
+ end if;
+end $$;
+alter table public.learning_track_steps drop constraint learning_track_steps_kind_check;
+alter table public.learning_track_steps add constraint learning_track_steps_kind_check
+  check (kind in ('theory','practice','mixed','review','assessment','mock'));
 drop function public.admin_review_flashcard_translation(text,text,integer,integer,boolean);
 drop function public.admin_review_flashcard(text,integer,boolean);
 drop function public.admin_list_flashcard_reviews(text,integer);
