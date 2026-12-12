@@ -59,6 +59,7 @@ create table public.user_flashcard_state (
   lapses integer not null default 0 check(lapses>=0),
   first_reviewed_at timestamptz,
   last_reviewed_at timestamptz,
+  last_review_id uuid,
   suspended boolean not null default false,
   primary key(user_id,flashcard_id)
 );
@@ -145,25 +146,54 @@ end $$;
 -- Full ordered replay for late events; caller holds per-user transaction lock.
 create function app_private.flashcard_replay(p_user uuid,p_card text) returns jsonb
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
-declare v jsonb:='{"state":"learning","interval_days":0,"ease_hundredths":250,"reps":0,"lapses":0}'::jsonb; ev record; first_at timestamptz; last_at timestamptz;
+declare v jsonb:='{"state":"learning","interval_days":0,"ease_hundredths":250,"reps":0,"lapses":0}'::jsonb; ev record; first_at timestamptz; last_at timestamptz; last_id uuid;
 begin
  for ev in select * from public.user_flashcard_reviews
    where user_id=p_user and flashcard_id=p_card order by reviewed_at,id loop
    v:=app_private.flashcard_sm2(p_card,v->>'state',(v->>'interval_days')::int,(v->>'ease_hundredths')::int,(v->>'reps')::int,(v->>'lapses')::int,ev.grade,ev.reviewed_at);
    first_at:=coalesce(first_at,ev.reviewed_at);
-   last_at:=ev.reviewed_at;
+   last_at:=ev.reviewed_at; last_id:=ev.id;
  end loop;
  if last_at is null then return null; end if;
- insert into public.user_flashcard_state(user_id,flashcard_id,state,due_at,interval_days,ease,reps,lapses,first_reviewed_at,last_reviewed_at)
- values(p_user,p_card,v->>'state',(v->>'due_at')::timestamptz,(v->>'interval_days')::int,(v->>'ease_hundredths')::numeric/100,(v->>'reps')::int,(v->>'lapses')::int,first_at,last_at)
- on conflict(user_id,flashcard_id) do update set state=excluded.state,due_at=excluded.due_at,interval_days=excluded.interval_days,ease=excluded.ease,reps=excluded.reps,lapses=excluded.lapses,first_reviewed_at=excluded.first_reviewed_at,last_reviewed_at=excluded.last_reviewed_at;
+ insert into public.user_flashcard_state(user_id,flashcard_id,state,due_at,interval_days,ease,reps,lapses,first_reviewed_at,last_reviewed_at,last_review_id)
+ values(p_user,p_card,v->>'state',(v->>'due_at')::timestamptz,(v->>'interval_days')::int,(v->>'ease_hundredths')::numeric/100,(v->>'reps')::int,(v->>'lapses')::int,first_at,last_at,last_id)
+ on conflict(user_id,flashcard_id) do update set state=excluded.state,due_at=excluded.due_at,interval_days=excluded.interval_days,ease=excluded.ease,reps=excluded.reps,lapses=excluded.lapses,first_reviewed_at=excluded.first_reviewed_at,last_reviewed_at=excluded.last_reviewed_at,last_review_id=excluded.last_review_id;
  return v||jsonb_build_object('flashcard_id',p_card);
 end $$;
+
+-- Caller holds the same per-user lock as replay and suspension.
+-- A batch is inserted first; fold only the suffix if no accepted event
+-- precedes the stored watermark (timestamp + UUID, not receive order).
+create function app_private.flashcard_advance(p_user uuid,p_card text,p_ids uuid[]) returns jsonb
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $
+declare st public.user_flashcard_state%rowtype; ev record;
+ v jsonb; first_at timestamptz; last_at timestamptz; last_id uuid;
+begin
+ select * into st from public.user_flashcard_state where user_id=p_user and flashcard_id=p_card;
+ if st.last_reviewed_at is null or st.last_review_id is null or exists(
+   select 1 from public.user_flashcard_reviews r where r.user_id=p_user and r.flashcard_id=p_card
+   and r.id=any(p_ids) and (r.reviewed_at,r.id)<=(st.last_reviewed_at,st.last_review_id)
+ ) then return app_private.flashcard_replay(p_user,p_card); end if;
+ v:=jsonb_build_object('state',st.state,'interval_days',st.interval_days,'ease_hundredths',(st.ease*100)::int,'reps',st.reps,'lapses',st.lapses);
+ first_at:=st.first_reviewed_at;
+ for ev in select * from public.user_flashcard_reviews
+   where user_id=p_user and flashcard_id=p_card and (reviewed_at,id)>(st.last_reviewed_at,st.last_review_id)
+   order by reviewed_at,id loop
+   v:=app_private.flashcard_sm2(p_card,v->>'state',(v->>'interval_days')::int,(v->>'ease_hundredths')::int,(v->>'reps')::int,(v->>'lapses')::int,ev.grade,ev.reviewed_at);
+   last_at:=ev.reviewed_at; last_id:=ev.id;
+ end loop;
+ if last_id is null then return null; end if;
+ update public.user_flashcard_state set state=v->>'state',due_at=(v->>'due_at')::timestamptz,
+ interval_days=(v->>'interval_days')::int,ease=(v->>'ease_hundredths')::numeric/100,
+ reps=(v->>'reps')::int,lapses=(v->>'lapses')::int,first_reviewed_at=first_at,
+ last_reviewed_at=last_at,last_review_id=last_id where user_id=p_user and flashcard_id=p_card;
+ return v||jsonb_build_object('flashcard_id',p_card);
+end $;
 
 create function public.submit_flashcard_reviews(p_reviews jsonb) returns jsonb
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
 declare u uuid:=app_private.flashcard_require_access(); item jsonb; eid uuid; card text; g integer; t timestamptz; ms integer;
- existing public.user_flashcard_reviews%rowtype; affected text[]:='{}'; accepted jsonb:='[]'; duplicates jsonb:='[]'; rejected jsonb:='[]'; due jsonb:='[]'; n timestamptz:=clock_timestamp(); result jsonb;
+ existing public.user_flashcard_reviews%rowtype; affected text[]:='{}'; accepted_ids uuid[]:='{}'; accepted jsonb:='[]'; duplicates jsonb:='[]'; rejected jsonb:='[]'; due jsonb:='[]'; n timestamptz:=clock_timestamp(); result jsonb;
 begin
  if jsonb_typeof(p_reviews) is distinct from 'array' then raise sqlstate 'PT400' using message='invalid_review_batch'; end if;
  if jsonb_array_length(p_reviews)>200 then raise sqlstate 'PT400' using message='invalid_review_batch'; end if;
@@ -188,14 +218,14 @@ begin
    perform 1 from public.flashcards where id=card and published for share;
    if not found then raise exception 'flashcard_unavailable' using errcode='22023'; end if;
    insert into public.user_flashcard_reviews(user_id,id,flashcard_id,grade,reviewed_at,duration_ms) values(u,eid,card,g,t,ms);
-   accepted:=accepted||jsonb_build_array(eid);
+   accepted:=accepted||jsonb_build_array(eid); accepted_ids:=array_append(accepted_ids,eid);
    if not card=any(affected) then affected:=array_append(affected,card); end if;
   exception when data_exception or check_violation then
     rejected:=rejected||jsonb_build_array(jsonb_build_object('id',item->>'id','reason',case when sqlstate='22023' then sqlerrm else 'invalid_review' end));
   end;
  end loop;
  foreach card in array affected loop
-   result:=app_private.flashcard_replay(u,card);
+   result:=app_private.flashcard_advance(u,card,accepted_ids);
    due:=due||jsonb_build_array(result);
  end loop;
  return jsonb_build_object('accepted',accepted,'duplicates',duplicates,'rejected',rejected,'next_due',due);
@@ -298,7 +328,7 @@ create function public.get_flashcard_session(p_node_id uuid default null,p_subje
 language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb; lim integer:=least(100,greatest(1,coalesce(p_limit,20))); fresh integer;
 begin
- select greatest(0,least(lim,greatest(0,coalesce(p_new_limit,10)),100)-count(*)::integer) into fresh
+ select greatest(0,greatest(0,coalesce(p_new_limit,10))-count(*)::integer) into fresh
  from public.user_flashcard_state s where s.user_id=u and
  s.first_reviewed_at >= (date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo');
  with due as materialized (
@@ -354,7 +384,7 @@ begin
  return result;
 end $$;
 
-revoke all on function app_private.flashcard_require_access(), app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz), app_private.flashcard_replay(uuid,text) from public,anon,authenticated,service_role;
+revoke all on function app_private.flashcard_require_access(), app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz), app_private.flashcard_replay(uuid,text), app_private.flashcard_advance(uuid,text,uuid[]) from public,anon,authenticated,service_role;
 revoke all on function public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) from public,anon,authenticated,service_role;
 grant execute on function public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) to service_role;
 revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;

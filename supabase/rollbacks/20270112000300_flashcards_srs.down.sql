@@ -15,6 +15,7 @@ drop function public.get_due_summary(text);
 drop function public.content_review_flashcard(text,integer,uuid,boolean);
 drop function public.content_upsert_flashcard(jsonb);
 drop function public.submit_flashcard_reviews(jsonb);
+drop function app_private.flashcard_advance(uuid,text,uuid[]);
 drop function app_private.flashcard_replay(uuid,text);
 drop function app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz);
 drop function app_private.flashcard_require_access();
