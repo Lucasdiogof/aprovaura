@@ -96,7 +96,8 @@ class TrailsListPage extends StatelessWidget {
 typedef OpenTrail = Future<void> Function(BuildContext context, String slug);
 typedef OpenSheet = void Function(BuildContext context, String slug);
 typedef StudyStatus = Future<Map<String, dynamic>?> Function(TrackStep step);
-typedef OpenResource = void Function(BuildContext context, TrackStep step);
+typedef OpenResource =
+    Future<void> Function(BuildContext context, TrackStep step);
 typedef StartPractice =
     void Function(BuildContext context, List<String> nodeIds, String stepId);
 

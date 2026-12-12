@@ -56,6 +56,9 @@ def importa(nome, records, perm_atualizacao=False, extra_existentes=()):
     """Envelope -> validate_batch -> batch_to_seed -> importadores. So grava; NUNCA publica nem aprova."""
     d = os.path.join(WORK, nome); os.makedirs(d, exist_ok=True)
     env = os.path.join(d, "lote.json"); json.dump(gf.lote(records, bid="HML-" + nome.upper()), open(env, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    import glob
+    # fichas ja importadas em fases anteriores contam como "existentes" (o validador so conhece os seeds do repo + estes)
+    extra_existentes = list(extra_existentes) + [x for x in sorted(glob.glob(os.path.join(WORK, "*", "fichas_seed.json"))) if os.path.dirname(x) != d]
     v = ["contratos/validate_batch.py", env, "--relatorio-dir", "-"] + (["--permitir-atualizacao"] if perm_atualizacao else [])
     for e in extra_existentes: v += ["--existentes", e]
     run(*v); run("contratos/batch_to_seed.py", env, "--saida", d, *(["--permitir-atualizacao"] if perm_atualizacao else []), *sum((["--existentes", e] for e in extra_existentes), []))
@@ -176,6 +179,14 @@ def p5():
     f = ficha("HML1-matematica-0001", "hml-mat-funcoes", "matematica", m1, "hmlmatum", "Funções: ideia central (HML) — revisada")
     f["body_md"] += "\n\n## Atualização\n\nConteúdo ATUALIZADO na versão 2 (homologação dinâmica)."
     importa("p5", [f], perm_atualizacao=True, extra_existentes=[os.path.join(WORK, "mat_base", "fichas_seed.json")])
+
+
+def p5b():
+    # traducao da versao 2 (a ficha PT mudou: traducao antiga fica 'stale' ate ser reenviada)
+    seed = os.path.join(WORK, "mat_base", "fichas_seed.json")
+    t = [gf.trad_ficha("HML1-matematica-0001", "en", "hmlmatumen", 2)]
+    t[0]["body_md"] += "\n\n## Update\n\nCONTENT UPDATED in version 2 (dynamic homologation)."
+    importa("p5b", t, extra_existentes=[os.path.join(WORK, "p5", "fichas_seed.json")])
 
 
 def p6():

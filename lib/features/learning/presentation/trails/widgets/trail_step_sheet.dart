@@ -24,7 +24,7 @@ Future<void> showTrailStepSheet(
   required ValueChanged<String> onOpenSheet,
   required void Function(List<String> nodeIds, String stepId) onPractice,
   required RecordStepEvent onRecord,
-  void Function(TrackStep step)? onOpenResource,
+  Future<void> Function(TrackStep step)? onOpenResource,
   Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus,
   String? Function()? failureText,
 }) {
@@ -60,7 +60,7 @@ class TrailStepSheetContent extends StatefulWidget {
   final AppLanguage language;
   final ValueChanged<String> onOpenSheet;
   final void Function(List<String> nodeIds, String stepId) onPractice;
-  final void Function(TrackStep step)? onOpenResource;
+  final Future<void> Function(TrackStep step)? onOpenResource;
   final Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus;
   final RecordStepEvent onRecord;
 
@@ -209,7 +209,14 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
             label: s.kind == StepKind.flashcards
                 ? t.openFlashcards
                 : t.openErrorReview,
-            onPressed: () => widget.onOpenResource!(s),
+            onPressed: () async {
+              await widget.onOpenResource!(s);
+              // Voltando da sessao: o criterio mudou no servidor.
+              if (mounted) {
+                setState(() => _error = null);
+                await _loadStudy();
+              }
+            },
           ),
           if (s.state != StepState.completed && _study != null) ...[
             const SizedBox(height: AppSpacing.md),

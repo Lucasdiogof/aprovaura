@@ -97,16 +97,16 @@ class LearningNavigation {
               openPractice(ctx, nodes, stepId: stepId),
           onOpenResource: (ctx, step) {
             if (step.kind == StepKind.errorReview) {
-              Navigator.of(ctx).push(
+              return Navigator.of(ctx).push(
                 MaterialPageRoute<void>(
                   settings: const RouteSettings(name: 'error-review'),
                   builder: (_) => const ErrorReviewListPage(),
                 ),
               );
             } else if (step.nodeIds.isEmpty) {
-              FlashcardNavigation.openHub(ctx);
+              return FlashcardNavigation.openHub(ctx);
             } else {
-              FlashcardNavigation.openStepSession(
+              return FlashcardNavigation.openStepSession(
                 ctx,
                 step.id,
                 step.nodeIds,
