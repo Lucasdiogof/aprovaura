@@ -35,3 +35,7 @@ Arquivos compartilhados alterados de forma pontual após conferir a frente de te
 ## Testes e restrições
 
 Escritos SQL SM-2, incremental/replay, RPCs/limites/grants/Premium/traduções/paginação, concorrência Python, benchmark, importador e Dart scheduler/repository/store/cubit/widget. Ainda não executados. Sem SDK Flutter, PostgreSQL ou emulador nesta sessão. Sem capturas de tela; não inventar resultados. Rollback vazio e recusa com dados devem ser verificados; não há rollback destrutivo/arquivo histórico de produção. Validar colisões de migrations ao integrar, executar analyze e suites, QA de autorização real e persistência em dispositivo, depois integrar CTAs. O roteiro detalhado é obrigatório antes de qualquer promoção.
+
+## Atualização 12/12/2026 — homologação técnica
+
+Base de infra integrada; analyze limpo; `flutter test` 1625 ok; SQL 27 grupos ok; benchmark com `overview` otimizado (500k: 2,8 s -> 0,38 s); multi-abas Web corrigido; testes offline ampliados; RPCs administrativas de revisão; preferências; etapas de trilha `flashcards`/`error_review`; entrada na Home. Migração única `20270112000300_flashcards_srs.sql` (rollback seguro). Detalhes e pendências em `FLASHCARDS_HOMOLOGACAO_LOCAL.md` seção 0. Não aplicado em produção.

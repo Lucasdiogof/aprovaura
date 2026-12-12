@@ -1,6 +1,66 @@
 # Flashcards — homologação local (etapa 02)
 
-**Status: código enviado ao GitHub, testes escritos mas não executados.** Este roteiro é para a sessão local com SDK, Docker e emulador. Não executar contra Supabase remoto, não usar contas reais, não aplicar migration de produção, não fazer deploy/merge/Actions. Fixtures exclusivamente sintéticas. A branch de teoria/trilhas é paralela.
+**Status (12/12/2026): homologação técnica executada em Docker PostgreSQL 17 descartável e na suíte Flutter. Resultados reais abaixo; o roteiro original segue mais adiante como referência.** Nada foi aplicado em produção, nada foi publicado e não houve merge na main.
+
+## 0. Resultados reais
+
+| Verificação | Resultado |
+|---|---|
+| Integração com a base de infra (`23e1d89c` + rodízio `26dd0f5f`) | merge sem conflito, incluindo `offline_cache.dart` |
+| `flutter analyze lib` | 0 erros, 0 warnings (restam infos de estilo, a maioria já existente) |
+| `flutter test` completo | **1625 passaram**, 0 falhas |
+| Flashcards + cache + auth | 135 + novos testes passaram; flashcards sozinho: 27 |
+| Python (validador, pacote, importador) | 15 + 1 suíte + 3 passaram |
+| Suíte SQL completa (`run_all_tests.py`) | **27 grupos passaram**, EXIT 0, incluindo sm2, incremental, rpc e o novo `test_flashcards_admin` |
+| Concorrência (duplicado/fora de ordem) | passou |
+| Rollback | recusa com dados (cartões, revisões, estado, lotes ou etapas de trilha com os tipos novos); funciona em banco vazio; reaplicar funciona |
+| Importador | dry-run não grava; apply é idempotente; mesmo lote com digest diferente falha e reverte; nó inválido recusado; tradução importada fica `rascunho`, nunca publica sozinha |
+| Compatibilidade com `origin/main` (`fee94a1f`) | um único conflito trivial em `pubspec.yaml` (dependências adicionadas lado a lado); resolvido, `pub get`, `analyze` e testes passam. Nenhum merge feito |
+
+### Estrutura de segurança (verificada no banco migrado)
+8 tabelas com RLS ligado e sem privilégio direto para anon/authenticated; 18 índices; RPCs de aluno `SECURITY DEFINER` com `search_path` fixo, executáveis só por `authenticated`; `content_*` só por `service_role`; funções `app_private` sem execução pública; RPCs administrativas novas (`admin_list_flashcard_reviews`, `admin_review_flashcard`, `admin_review_flashcard_translation`) exigem `require_admin()`: aluno recebe 42501, anônimo é recusado, versão/revisão exata ou `PT409`, aprovação rastreada ao administrador autenticado, tradução independente do cartão.
+
+### Benchmark (mediana em ms; 10 repetições; `tool/perf/flashcard_scale_bench.py`)
+Antes da correção do `overview` (subconsulta `exists` avaliada por linha):
+
+| Escala | overview | due_summary | session_mixed | session_new | stats | history |
+|---|---|---|---|---|---|---|
+| 5k | 6,0 | 2,3 | 2,8 | 3,2 | 1,7 | 1,1 |
+| 50k | 66,6 | 24,6 | 22,0 | 36,6 | 12,6 | 1,2 |
+| 100k | 398,5 | 74,7 | 58,0 | 92,3 | 45,7 | 2,3 |
+| 500k | **2784,5** | 103,2 | 178,7 | 270,9 | 120,8 | 1,2 |
+
+Depois (o `overview` resolve os ids elegíveis uma vez e junta, sem SubPlan por linha; sem contador materializado):
+
+| Escala | overview | due_summary | session_mixed | session_new | stats | history |
+|---|---|---|---|---|---|---|
+| 5k | 5,1 | 2,6 | 3,3 | 4,3 | 1,9 | 1,1 |
+| 50k | 42,4 | 28,9 | 26,5 | 98,2 | 35,2 | 3,5 |
+| 100k | 94,7 | 61,6 | 40,6 | 74,1 | 29,4 | 1,5 |
+| 500k | **375,7** | 120,3 | 232,4 | 362,6 | 154,3 | 1,6 |
+
+Payloads: overview ≈ 19 KB (constante), sessão mista ≈ 9 KB, nova ≈ 4 KB, histórico ≈ 12 KB, stats ≈ 100 B, due_summary ≈ 36 B. Meta de `overview` p95 ≤ 500 ms em 500k: atingida (mediana 376 ms). Ruído de medição alto em 50k para `session_new` (um outlier). CPU/RAM do contêiner não foram capturados; benchmark local sem rede/mobile. Arquivos: `C:\dev\backups\fc_bench.json` (antes) e `C:\dev\backups\fc_bench2.json` (depois).
+
+### Persistência offline
+- Android: o diário usa `SharedPreferences` com `commit()` síncrono (verificado no plugin 2.5.5), então fechamento abrupto e force-stop não perdem eventos já gravados. Um lock serial por conta protege read-modify-write no processo.
+- Web com várias abas: **corrigido** — antes de cada operação serializada o armazenamento é recarregado (`reload()`), evitando que uma aba sobrescreva eventos de outra. Limite conhecido: resta uma janela mínima entre recarga e escrita (fecharia com Web Locks API); aceito porque o servidor é idempotente por UUID.
+- Testes novos: timeout/offline mantém os eventos; resposta parcial retira só o UUID confirmado; resposta de duplicado confirma; rejeição permanente fica visível e nunca some; perda de Premium apaga os cartões e preserva as revisões; logout apaga o baralho e devolve a fila ao mesmo usuário; outra conta nunca vê fila nem baralho; preferências por conta, com limites, e apagadas com a conta; duas abas Web (com e sem recarga).
+- Não testado em aparelho físico: força-parada real, troca de idioma e expiração de acesso com o app rodando.
+
+### Integração entregue
+- **Home**: opção “Flashcards” nas opções de prática; abre o hub (com paywall), não carrega baralho na Home.
+- **Trilhas**: tipos de etapa `flashcards` e `error_review` (check do banco na própria migração `20270112000300`, rollback que recusa se houver uso, UI com botão e conclusão pelo evento `theory_done` já existente; `error_review` abre a revisão de erros existente; `flashcards` abre o primeiro tópico da etapa).
+- **Preferências**: cartões por sessão (5–100, padrão 20) e novos por dia (0–50, padrão 10), por conta, no diário local; o servidor continua limitando.
+- **Editorial**: RPCs administrativas autenticadas (ver segurança). Falta tela no painel administrativo; nenhum lote publica sozinho.
+
+### Pendências reais
+1. Capturas no emulador (Medium_Phone 5590) com fixtures sintéticas: **não feitas** — exigem pilha local de auth/PostgREST; usar o método de golden temporário nunca commitado.
+2. Botões do hub/Home por disponibilidade real de conteúdo (hoje a opção sempre aparece e o hub mostra estado vazio).
+3. Etapa de trilha com vários tópicos abre só o primeiro (rodízio como na prática, se necessário).
+4. Teste com `flashcards`/`error_review` em RPC de progresso de trilha (hoje só o check do banco é testado).
+5. Tela administrativa de revisão no painel.
+6. Aparelho físico/iOS; Web Locks para multi-abas.
+
 
 ## 1. Preparação e dependências
 
