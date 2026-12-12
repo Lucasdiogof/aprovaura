@@ -120,6 +120,7 @@ class _AurudoMascotViewState extends State<AurudoMascotView> {
   int _index = 0;
   Timer? _timer;
   bool _reduced = false;
+  bool _aurudo2Failed = false;
 
   @override
   void initState() {
@@ -165,16 +166,19 @@ class _AurudoMascotViewState extends State<AurudoMascotView> {
 
   @override
   Widget build(BuildContext context) =>
-      Aurudo2Switch(legacy: _legacy, next: _aurudo2);
+      Aurudo2Switch(legacy: _legacy, next: _aurudo2Failed ? _legacy : _aurudo2);
 
-  /// Aurudo 2.0 (experimental, só em builds de teste): o mesmo palco e os mesmos efeitos em
-  /// volta, com o personagem animado no lugar das poses.
+  /// Aurudo 2.0: o mesmo palco e os mesmos efeitos em volta, com o personagem animado no lugar
+  /// das poses. Se o vídeo não servir no aparelho, volta ao mascote anterior.
   Widget _aurudo2(BuildContext context) {
     final character = Aurudo2Reaction(
       type: widget.type,
       essayTier: widget.essayTier,
       size: widget.size,
       instant: _reduced,
+      onUnavailable: () {
+        if (mounted && !_aurudo2Failed) setState(() => _aurudo2Failed = true);
+      },
     );
     return switch (widget.type) {
       AurudoReactionType.levelUp => AurudoLevelUpEffect(

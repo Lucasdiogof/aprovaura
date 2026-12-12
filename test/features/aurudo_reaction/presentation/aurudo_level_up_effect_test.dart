@@ -11,6 +11,7 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_mascot_view.da
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
 
 import '../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 double _lift(WidgetTester tester) => tester
     .widget<Transform>(find.byKey(AurudoLevelUpEffect.liftKey))
@@ -19,6 +20,10 @@ double _lift(WidgetTester tester) => tester
     .y;
 
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   group('which renderer each reaction gets', () {
     testWidgets('levelUp: the level-up scene around the celebrating mascot', (
       tester,

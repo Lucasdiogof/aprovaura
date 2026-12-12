@@ -7,11 +7,16 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_mascot_view.da
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 import '../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 /// The opacities of the two poses at one instant of a crossfade.
 typedef _Sample = ({int ms, double out, double inn});
 
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   group(AurudoMascotView, () {
     test('perfectFarmAura is farmingAura, a single pose', () {
       expect(aurudoPoseSequence(AurudoReactionType.perfectFarmAura), [

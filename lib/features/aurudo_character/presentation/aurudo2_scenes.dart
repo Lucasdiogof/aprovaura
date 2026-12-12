@@ -129,6 +129,7 @@ class Aurudo2Reaction extends StatefulWidget {
     this.essayTier,
     this.size = 160,
     this.instant = false,
+    this.onUnavailable,
     super.key,
   });
 
@@ -137,12 +138,22 @@ class Aurudo2Reaction extends StatefulWidget {
   final double size;
   final bool instant;
 
+  /// O vídeo não serve neste aparelho (sem o clipe ou o decoder falhou): o palco volta ao
+  /// mascote anterior em vez de ficar só na imagem parada.
+  final VoidCallback? onUnavailable;
+
   @override
   State<Aurudo2Reaction> createState() => _Aurudo2ReactionState();
 }
 
-class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
+class _Aurudo2ReactionState extends State<Aurudo2Reaction>
+    with SingleTickerProviderStateMixin {
   final _c = AurudoCatalog.newController();
+  // o idle mexe só ~2% da altura: a flutuação mantém o Aurudo vivo depois do gesto, sem fim
+  late final _float = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 2800),
+  );
   final _pulse = GlobalKey<Aurudo2AuraPulseState>();
 
   @override
@@ -162,6 +173,16 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
     }
   }
 
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.maybeDisableAnimationsOf(context) ?? false) {
+      _float.value = 0.5;
+    } else if (!_float.isAnimating) {
+      _float.repeat(reverse: true);
+    }
+  }
+
   void _act() {
     final move = aurudo2MoveFor(widget.type, tier: widget.essayTier);
     if (widget.instant) return;
@@ -177,6 +198,7 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
 
   @override
   void dispose() {
+    _float.dispose();
     _c.dispose();
     super.dispose();
   }
@@ -187,6 +209,23 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction> {
     size: widget.size,
     // orçamento fixo: o gesto na frente e só o repouso carregado atrás (no máximo 3 decoders
     // na troca, 1 parado no repouso); nada é carregado antes de o palco existir
-    child: AurudoCharacter(controller: _c, size: widget.size, maxReady: 1),
+    child: AnimatedBuilder(
+      animation: _float,
+      builder: (context, child) {
+        final t = Curves.easeInOut.transform(_float.value) * 2 - 1;
+        return Transform.translate(
+          offset: Offset(0, t * widget.size * 0.025),
+          child: Transform.rotate(angle: t * 0.02, child: child),
+        );
+      },
+      child: AurudoCharacter(
+        controller: _c,
+        size: widget.size,
+        maxReady: 1,
+        onBackend: (b) {
+          if (b != AurudoBackend.stackedVideo) widget.onUnavailable?.call();
+        },
+      ),
+    ),
   );
 }

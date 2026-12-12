@@ -30,6 +30,7 @@ import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 import '../../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 class _MockMockExamRepository extends Mock implements MockExamRepository {}
 
@@ -98,6 +99,10 @@ MockExamItem _item(int position) => MockExamItem(
 /// finish_mock_exam() already did, server-side -- so these tests are
 /// about what the screen reads and shows.
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   late MockExamRepository repository;
   late AuthRepository authRepository;
   late XpRepository xpRepository;

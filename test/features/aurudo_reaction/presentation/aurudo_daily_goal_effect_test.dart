@@ -14,8 +14,13 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_streak_effect.
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 import '../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   group('which renderer each reaction gets', () {
     testWidgets('dailyGoalComplete: the still farm-Aura pose in its ring', (
       tester,

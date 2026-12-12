@@ -154,7 +154,8 @@ class _Slot {
   }
 }
 
-class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
+class _AurudoVideoPlayerState extends State<AurudoVideoPlayer>
+    with WidgetsBindingObserver {
   _Slot? _front, _back, _loading;
   final List<_Slot> _ready = [];
   int _token = 0;
@@ -162,11 +163,19 @@ class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
   Duration _fade = Duration.zero;
   Timer? _fadeTimer;
 
+  /// Fora do primeiro plano o vídeo sai da tela e os decoders são liberados depois de um quadro
+  /// sem ele. Risco conhecido: no Impeller GLES do emulador, ir para o segundo plano no meio do
+  /// gesto derruba o raster em ~1 de 4 tentativas (o `toImageSync` do AnimatedSampler sobre a
+  /// textura de vídeo; sem o sampler, 0 em 8). Isto reduz a janela, mas não elimina.
+  bool _backgrounded = false;
+  Timer? _resumeTimer;
+
   AurudoClipController get _c => widget.controller;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _c.addListener(_onCommand);
   }
 
@@ -492,14 +501,52 @@ class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
   }
 
   @override
-  void dispose() {
-    _c.removeListener(_onCommand);
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    _resumeTimer?.cancel();
+    if (state == AppLifecycleState.resumed) {
+      if (!_backgrounded) return;
+      // a superfície volta antes do vídeo: alguns quadros só com a imagem parada
+      _resumeTimer = Timer(const Duration(milliseconds: 400), () {
+        if (!mounted || !_backgrounded) return;
+        _releaseAll();
+        setState(() => _backgrounded = false);
+        unawaited(_start(AurudoRequest(_c.restClip, const {})));
+      });
+    } else if (!_backgrounded) {
+      // tira o vídeo da tela e só libera os decoders depois de um quadro sem ele: soltar a
+      // superfície com a textura ainda na última árvore derruba o raster (Impeller GLES)
+      _backgrounded = true;
+      while (_c.take() != null) {}
+      final token = ++_token;
+      setState(() {});
+      unawaited(
+        WidgetsBinding.instance.endOfFrame
+            .then(
+              (_) => Future<void>.delayed(const Duration(milliseconds: 120)),
+            )
+            .then((_) {
+              if (mounted && _backgrounded && token == _token) _releaseAll();
+            }),
+      );
+    }
+  }
+
+  void _releaseAll() {
     _token++;
     _fadeTimer?.cancel();
     for (final s in {_front, _back, _loading, ..._ready}) {
       unawaited(s?.dispose());
     }
+    _front = _back = _loading = null;
     _ready.clear();
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _resumeTimer?.cancel();
+    _c.removeListener(_onCommand);
+    _releaseAll();
     super.dispose();
   }
 
@@ -542,7 +589,8 @@ class _AurudoVideoPlayerState extends State<AurudoVideoPlayer> {
 
   @override
   Widget build(BuildContext context) {
-    final front = _front, back = _back;
+    final front = _backgrounded ? null : _front;
+    final back = _backgrounded ? null : _back;
     return SizedBox.square(
       dimension: widget.size,
       child: Stack(

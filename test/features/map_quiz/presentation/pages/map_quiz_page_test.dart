@@ -32,6 +32,7 @@ import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 import '../../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 class _MockMapQuizRepository extends Mock implements MapQuizRepository {}
 
@@ -61,6 +62,10 @@ Streak _streak(int days) => Streak(
 /// real page and the real cubit, and assert on what the reaction produced
 /// -- never on a threshold reimplemented here.
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   late MapQuizRepository mapRepository;
   late ProgressRepository progressRepository;
   late DailyGoalRepository dailyGoalRepository;

@@ -7,8 +7,13 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_farm_hands_ani
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_sequence.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   Future<void> pump(
     WidgetTester tester,
     Widget child, {

@@ -10,6 +10,8 @@ import 'package:aura/features/aurudo_character/presentation/aurudo2_scenes.dart'
 import 'package:aura/features/aurudo_character/presentation/aurudo_catalog.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_character.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
+import 'package:aura/features/aurudo_reaction/presentation/aurudo_celebrating_animation.dart';
+import 'package:aura/features/aurudo_reaction/presentation/aurudo_mascot_view.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_video_player.dart';
 
@@ -545,6 +547,76 @@ void main() {
       await settle(tester);
       expect(playing('celebrate'), isFalse);
       expect(playing('idle'), isFalse);
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('palco real (AurudoMascotView): 100% comemora com o Aurudo 2.0 '
+        'por padrão', (tester) async {
+      await boot(
+        tester,
+        MaterialApp(
+          theme: AppTheme.light,
+          home: const Center(
+            child: AurudoMascotView(type: AurudoReactionType.perfectFarmAura),
+          ),
+        ),
+      );
+      expect(find.byType(Aurudo2Reaction), findsOneWidget);
+      expect(fake.created.values.first, 'celebrate');
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('vídeo indisponível no aparelho: o palco volta ao mascote '
+        'anterior', (tester) async {
+      fake.failing.addAll({'celebrate', 'idle'});
+      await boot(
+        tester,
+        MaterialApp(
+          theme: AppTheme.light,
+          home: const Center(
+            child: AurudoMascotView(type: AurudoReactionType.great),
+          ),
+        ),
+      );
+      await settle(tester);
+      expect(find.byType(Aurudo2Reaction), findsNothing);
+      expect(find.byType(AurudoCelebratingAnimation), findsOneWidget);
+      await leave(tester);
+      expect(fake.alive, 0);
+    });
+
+    testWidgets('segundo plano no meio do gesto libera os decoders; na volta '
+        'só o repouso, sem reencenar', (tester) async {
+      await boot(tester, stage());
+      expect(fake.alive, 2);
+      for (final st in [
+        AppLifecycleState.inactive,
+        AppLifecycleState.hidden,
+        AppLifecycleState.paused,
+      ]) {
+        tester.binding.handleAppLifecycleStateChanged(st);
+      }
+      await settle(tester);
+      expect(fake.alive, 0, reason: 'nenhuma textura registrada fora do app');
+      for (final st in [
+        AppLifecycleState.hidden,
+        AppLifecycleState.inactive,
+        AppLifecycleState.resumed,
+      ]) {
+        tester.binding.handleAppLifecycleStateChanged(st);
+      }
+      await tester.pump();
+      expect(fake.alive, 0, reason: 'o primeiro quadro na volta é sem vídeo');
+      await tester.pump(const Duration(milliseconds: 450));
+      await settle(tester);
+      expect(playing('idle'), isTrue);
+      expect(
+        fake.created.values.where((c) => c == 'celebrate').length,
+        1,
+        reason: 'o gesto não volta a tocar',
+      );
       await leave(tester);
       expect(fake.alive, 0);
     });

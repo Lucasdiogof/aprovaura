@@ -8,8 +8,7 @@ import 'package:aura/features/aurudo_lab/aurudo_fase9_lab.dart';
 /// Laboratório da fase 9: as telas reais (recepção, questões, conquistas, farm) com o Aurudo 2.0
 /// atrás da flag, sobre repositórios falsos (sem Supabase, conta, pagamento ou dado de usuário).
 ///
-/// `flutter run -t lib/main_aurudo_fase9.dart --dart-define=AURUDO2_LAB=true
-///   --android-project-arg aurudoLab=true`
+/// `flutter run -t lib/main_aurudo_fase9.dart --android-project-arg aurudoLab=true`
 /// (instala como "Aurudo Lab", com.lucasdiogof.aprovaura.aurudolab, ao lado do AprovAura).
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

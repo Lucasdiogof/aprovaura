@@ -4,7 +4,7 @@
 
 ## Contexto
 
-O AprovAura (Flutter) tem um mascote novo, o **Aurudo 2.0**, atrás de uma flag de build. Ele foi validado no Android (emulador) e **nunca rodou no iOS**. A sua tarefa é só **validar e reportar**:
+O AprovAura (Flutter) tem um mascote novo, o **Aurudo 2.0**, já **ligado por padrão na `main`**. Ele aparece nos resultados de bloco e nas conquistas; na web e com `--dart-define=AURUDO2=false` volta o Aurudo anterior. Foi testado no app real no emulador Android e **nunca rodou no iOS**. A sua tarefa é só **validar e reportar**:
 - sem mudar o design;
 - sem regerar clipes;
 - sem merge, push, deploy ou publicação;
@@ -15,14 +15,12 @@ Não afirme que funciona no iOS sem ter visto rodar num aparelho.
 ## Recuperar o trabalho
 
 - Repositório: o mesmo do AprovAura (remoto `origin`).
-- Branch: `feat/aurudo-2-fase5`.
-- Commits: código da fase 10 em `2778c7f2`, seguido de um commit só de documentação; use o topo da branch. A fase 9 é `be115d57`.
-
-Se a branch ainda não estiver no remoto, peça ao Lucas que a envie do PC Windows (o worktree está em `C:\Users\lucas\AndroidStudioProjects\aura-fase5`) ou que traga um bundle: `git bundle create aurudo.bundle feat/aurudo-2-fase5`. Não recrie nada à mão.
+- Branch: `main` (integração definitiva em 12/12; use o topo).
 
 ```
-git fetch origin feat/aurudo-2-fase5
-git switch feat/aurudo-2-fase5
+git fetch origin main
+git switch main
+git pull --ff-only
 flutter --version   # o PC usou Flutter 3.47.4 stable
 flutter pub get
 ```
@@ -63,11 +61,16 @@ Depois:
 2. Rode com o iPhone conectado:
 
 ```
-flutter run --profile -t lib/main_aurudo_fase9.dart --dart-define=AURUDO2_LAB=true -d <id do iPhone>
+flutter run --profile -t lib/main_aurudo_fase9.dart -d <id do iPhone>
 ```
 
-- O profile não roda no simulador. No simulador, use `flutter run -t lib/main_aurudo_fase9.dart --dart-define=AURUDO2_LAB=true` (debug) só para checagem funcional, nunca para desempenho.
-- Sem `--dart-define=AURUDO2_LAB=true` aparece só o Aurudo atual. O rodapé da home do lab diz "Dados de exemplo; nada é gravado fora do aparelho." quando a flag está ativa.
+Depois do lab, valide também o **app real** (o mesmo bundle id trocado, para não sobrescrever o AprovAura instalado): `flutter run --profile --dart-define-from-file=env.json -d <id>`. O `env.json` não está no git: peça ao Lucas. Faça login com a conta dele e termine um bloco de questões. Confira:
+- o resultado com erros;
+- o de 100%, que deve comemorar;
+- ir para o segundo plano no meio do gesto e voltar.
+
+- O profile não roda no simulador. No simulador, use `flutter run -t lib/main_aurudo_fase9.dart` (debug) só para checagem funcional, nunca para desempenho.
+- No Android (Impeller GLES do emulador), ir para o segundo plano no meio do gesto derruba o app em cerca de 1 de 4 tentativas. A causa é o `toImageSync` do `AnimatedSampler` sobre a textura de vídeo. No iOS (Metal), repita esse teste 5 vezes e reporte qualquer crash com o log do Xcode. Não troque a técnica de composição sem pedido.
 - Ao terminar: `git checkout -- ios/Runner.xcodeproj/project.pbxproj ios/Runner/Info.plist` (desfaz só a sua troca local).
 
 ## O que validar

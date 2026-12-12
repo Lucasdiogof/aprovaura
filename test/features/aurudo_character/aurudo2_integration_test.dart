@@ -15,17 +15,15 @@ import 'package:aura/features/aurudo_reaction/domain/entities/essay_reaction_tie
 
 void main() {
   group('flag', () {
-    test('build sem AURUDO2_LAB: indisponível mesmo ligando o interruptor', () {
-      expect(Aurudo2Flag.available, isFalse);
-      Aurudo2Flag.enabled.value = true;
-      expect(Aurudo2Flag.on, isFalse);
-      Aurudo2Flag.enabled.value = false;
+    test('build normal (sem define): Aurudo 2.0 ligado fora da web', () {
+      expect(Aurudo2Flag.available, isTrue);
+      expect(Aurudo2Flag.enabled.value, isTrue);
+      expect(Aurudo2Flag.on, isTrue);
     });
 
-    testWidgets('Aurudo2Switch fora do laboratório só monta o atual', (
+    testWidgets('Aurudo2Switch segue o interruptor (rollback na hora)', (
       tester,
     ) async {
-      Aurudo2Flag.enabled.value = true;
       await tester.pumpWidget(
         Directionality(
           textDirection: TextDirection.ltr,
@@ -35,9 +33,12 @@ void main() {
           ),
         ),
       );
+      expect(find.text('2.0'), findsOneWidget);
+      Aurudo2Flag.enabled.value = false;
+      await tester.pump();
       expect(find.text('atual'), findsOneWidget);
       expect(find.text('2.0'), findsNothing);
-      Aurudo2Flag.enabled.value = false;
+      Aurudo2Flag.enabled.value = true;
     });
   });
 

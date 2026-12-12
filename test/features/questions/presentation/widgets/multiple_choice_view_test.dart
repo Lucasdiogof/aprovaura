@@ -27,6 +27,7 @@ import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 import '../../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 class _MockQuestionRepository extends Mock implements QuestionRepository {}
 
@@ -46,6 +47,10 @@ class _MockXpRepository extends Mock implements XpRepository {}
 class _MockStreakRepository extends Mock implements StreakRepository {}
 
 void main() {
+  // Estes testes conferem o mascote anterior (o fallback do Aurudo 2.0): desligam o 2.0.
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   group(MultipleChoiceView, () {
     late QuestionRepository questionRepository;
     late ProgressRepository progressRepository;

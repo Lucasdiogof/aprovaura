@@ -91,22 +91,22 @@ Testes: **263 passaram, 1 pulado** (pré-existente), 0 falhas. 6 testes novos do
 
 ## 6. Estratégia de ativação
 
-**Hoje (confirmado no código e no binário):**
-- `Aurudo2Flag.available = bool.fromEnvironment('AURUDO2_LAB')`. Nenhum script de build ou release do repositório passa esse define. Num build de produção ele é a constante `false`: o compilador remove o ramo do 2.0 e o `Aurudo2Switch` devolve o Aurudo atual. **Nenhum usuário muda de experiência.**
-- O 2.0 só existe no laboratório (`main_aurudo_fase9.dart` + define). Mesmo lá começa ligado só porque o lab liga, e o interruptor volta ao atual na hora.
-
-**Como ativar no futuro (sem infraestrutura remota nem migration):**
-1. Validar no aparelho físico: Android (roteiro em `INSTRUCOES_ANDROID.md`) e iOS (`PROMPT_AURUDO_VALIDACAO_IOS.md`).
-2. Num commit próprio:
-   - trocar `available` por um define de release (por exemplo `AURUDO2`);
-   - deixar `enabled` começar em `true`;
-   - passar o define no build de release.
-   O Aurudo atual continua no código como `legacy`.
-3. Publicar como uma versão normal. A ativação é a própria atualização do app, sem servidor.
-4. **Rollback:** a versão seguinte sai sem o define, o que devolve o Aurudo atual. O `legacy` fica no código pelo menos uma versão depois da ativação, antes de qualquer limpeza.
-5. Só depois de estável: remover o `legacy` e os assets do mascote antigo que só ele usa.
-
-Se um dia for preciso desligar sem lançar versão, aí sim seria preciso uma flag remota. Ela não foi criada (fora do escopo, por pedido).
+**Atualização (integração definitiva, 12/12):** o 2.0 está **ligado por padrão** no build normal do app, sem define. Este é o estado atual e substitui o plano de ativação futura que estava aqui.
+- `Aurudo2Flag.available = !kIsWeb && bool.fromEnvironment('AURUDO2', defaultValue: true)`:
+  - Android e iOS: Aurudo 2.0 nos palcos de resultado e conquistas;
+  - web: o Aurudo anterior, sempre.
+- Fallback: se o vídeo não servir no aparelho, o palco volta sozinho ao Aurudo anterior. Isso vale para clipe ausente ou falha do decoder; o `AurudoMascotView` usa o `legacy`.
+- Rollback de versão: `--dart-define=AURUDO2=false` no build volta ao Aurudo anterior no app inteiro.
+- Correções desta integração:
+  - **cores do vídeo:** o `pack_pilot.sh` convertia para YUV depois de o `maskedmerge` negociar YUV, e o vídeo saía escuro e dessaturado (azul médio 193 → 154). Os clipes foram refeitos com `format=rgb24` antes do `yuv420p`;
+  - **repouso vivo:** flutuação contínua e suave no palco (±2,5% da altura, leve inclinação), desligada com movimento reduzido;
+  - **segundo plano:** o player tira o vídeo da tela ao sair do primeiro plano, libera os decoders depois de um quadro sem ele e, na volta, mostra só o repouso.
+- **Risco aberto (Android, Impeller GLES):** no emulador, ir para o segundo plano no meio do gesto derruba o app (SIGSEGV no raster) em cerca de 1 de 4 tentativas.
+  - Sem o `AnimatedSampler` foram 0 crashes em 8, e com o mascote anterior 0 em 6. A causa é o `Scene.toImageSync` da camada com a textura de vídeo.
+  - A mitigação reduz a janela, mas não elimina o crash.
+  - Aparelhos com Impeller Vulkan (a maioria dos Android 10+) usam outro caminho, ainda não verificado.
+  - **Validar no celular físico** (ir para a tela inicial durante a comemoração, 5 vezes) antes de enviar o AAB.
+  - Se travar, a opção imediata é gerar o AAB com `--dart-define=AURUDO2=false`. A correção definitiva é compor com `ImageFilter.shader`, sem snapshot.
 
 ## 7. Android físico
 

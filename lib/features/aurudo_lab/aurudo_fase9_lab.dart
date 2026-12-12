@@ -298,7 +298,7 @@ class _LabHome extends StatelessWidget {
           Text(
             Aurudo2Flag.available
                 ? 'Dados de exemplo; nada é gravado fora do aparelho.'
-                : 'Build sem AURUDO2_LAB: só o Aurudo atual.',
+                : 'Build com AURUDO2=false (ou web): só o Aurudo anterior.',
             textAlign: TextAlign.center,
             style: TextStyle(color: context.colors.textSecondary),
           ),

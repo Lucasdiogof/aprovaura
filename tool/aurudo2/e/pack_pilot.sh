@@ -11,6 +11,8 @@
 # ele só é preciso para refazer os clipes a partir dos quadros RGBA das fases 6-8.
 # Fora da máscara a cor vira preto (o RGB lixo dos pixels transparentes custava bitrate); na
 # borda semitransparente a cor fica sem pré-multiplicar, porque o player multiplica pela máscara.
+# O format=rgb24 antes do yuv420p é obrigatório: sem ele o maskedmerge negocia YUV e a conversão
+# sai escura e dessaturada (azul médio 193 -> 154 no idle; corrigido na integração).
 # Uso: pack_pilot.sh <rascunho_f6> <rascunho_f7> <rascunho_f8>
 set -euo pipefail
 F6="$1"; F7="$2"; F8="$3"
@@ -20,7 +22,7 @@ pack() { name=$1; src=$2; fps=$3
   case $name in idle|correct|comfort|celebrate) OUT="$MASCOT/aurudo2_pilot";; *) OUT="$MASCOT/aurudo2_lab";; esac
   for px in 360 480; do
     ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -filter_complex \
-      "[0:v]scale=$px:$px:flags=area,format=rgba,split=3[c][m][k];[c]format=rgb24,split[rgb][z];[z]lutrgb=r=0:g=0:b=0[black];[k]alphaextract,lut=c0='if(gt(val,0),255,0)',format=rgb24[bin];[black][rgb][bin]maskedmerge[col];[m]alphaextract,format=gray,format=rgb24[mask];[col][mask]vstack,format=yuv420p" \
+      "[0:v]scale=$px:$px:flags=area,format=rgba,split=3[c][m][k];[c]format=rgb24,split[rgb][z];[z]lutrgb=r=0:g=0:b=0[black];[k]alphaextract,lut=c0='if(gt(val,0),255,0)',format=rgb24[bin];[black][rgb][bin]maskedmerge[col];[m]alphaextract,format=gray,format=rgb24[mask];[col][mask]vstack,format=rgb24,format=yuv420p" \
       -an -c:v libx264 -profile:v main -crf 23 -preset slow -movflags +faststart "$OUT/$px/$name.mp4"
   done
   ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -vf "scale=360:360:flags=area" \

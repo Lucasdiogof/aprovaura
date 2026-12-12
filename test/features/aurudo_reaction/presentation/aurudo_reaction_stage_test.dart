@@ -7,6 +7,7 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_seque
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
 
 import '../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 /// `_Reveal` keeps its child in the tree at all times and only ever
 /// changes its opacity -- so `find.text(...)` always finds it, faded out
@@ -22,6 +23,10 @@ double _opacityOf(WidgetTester tester, String text) => tester
     .opacity;
 
 void main() {
+  // Testes de layout da tela: usam o mascote anterior (a flutuação sem fim do 2.0 não "assenta").
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   group(AurudoReactionStage, () {
     const reaction = AurudoReaction(type: AurudoReactionType.perfectFarmAura);
 

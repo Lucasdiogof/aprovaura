@@ -18,6 +18,7 @@ import 'package:aura/features/mock_exam/presentation/pages/mock_exam_review_page
 import 'package:aura/features/mock_exam/presentation/pages/mock_exam_setup_page.dart';
 
 import '../../../../helpers/pump_app.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
 
 class _MockMockExamRepository extends Mock implements MockExamRepository {}
 
@@ -118,6 +119,10 @@ MockExamResult _single({required int correct, required double accuracy}) =>
     );
 
 void main() {
+  // Testes de layout da tela: usam o mascote anterior (a flutuação sem fim do 2.0 não "assenta").
+  setUp(() => Aurudo2Flag.enabled.value = false);
+  tearDown(() => Aurudo2Flag.enabled.value = true);
+
   late MockExamRepository repository;
 
   setUp(() async {
