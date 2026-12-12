@@ -746,6 +746,309 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0016",
+   "slug": "matematica-expressoes-algebricas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Expressões algébricas: termos, valor numérico, operações e simplificação",
+   "body_md": "## Ideia central\n\nUma **expressão algébrica** combina números e **letras** (variáveis) com operações. As letras representam valores que podem variar, o que permite escrever regras gerais: o perímetro de um retângulo de lados $x$ e $y$ é $2x + 2y$, qualquer que seja o retângulo. Trabalhar com expressões é calcular seu valor, somar termos semelhantes, multiplicar e simplificar, sempre respeitando os valores que as letras **não podem** assumir.\n\n## Explicação\n\n### Vocabulário\n\n- **Termo** (monômio): produto de um número (**coeficiente**) por letras com expoentes naturais, como $-3x^{2}y$.\n- **Termos semelhantes**: mesma parte literal (mesmas letras com os mesmos expoentes): $5x^{2}y$ e $-2x^{2}y$ são semelhantes; $x^{2}y$ e $xy^{2}$ não são.\n- **Polinômio**: soma de monômios.\n- **Grau** de um monômio: soma dos expoentes das letras.\n\n### Valor numérico\n\nSubstitua cada letra pelo valor dado, **entre parênteses**, e siga a ordem das operações. Os parênteses evitam erros de sinal: para $x = -3$, $x^{2} = (-3)^{2} = 9$, enquanto $-x^{2} = -9$.\n\n### Operações\n\n- **Soma e subtração**: só se somam coeficientes de termos **semelhantes**. $3x + 5x = 8x$, mas $3x + 5x^{2}$ não se simplifica.\n- **Multiplicação**: multiplique coeficientes e some expoentes da mesma letra: $(2x^{2}y)(-3xy^{3}) = -6x^{3}y^{4}$.\n- **Distributiva**: $a(b + c) = ab + ac$. Um sinal de menos antes de parênteses troca o sinal de **todos** os termos de dentro: $-(x - 4) = -x + 4$.\n- **Divisão por monômio**: divida cada termo, quando possível: $\\dfrac{6x^{3} - 9x^{2}}{3x} = 2x^{2} - 3x$, válido para $x \\neq 0$.\n\n### Expressões com letras no denominador\n\nUma expressão como $\\dfrac{x + 1}{x - 2}$ só está definida para $x \\neq 2$. Ao simplificar frações algébricas, a condição continua valendo, mesmo que o fator suma: $\\dfrac{x(x - 2)}{x - 2} = x$ **para** $x \\neq 2$.\n\n### Traduzindo enunciados\n\n| Enunciado | Expressão |\n|---|---|\n| o dobro de um número mais 5 | $2x + 5$ |\n| o dobro da soma de um número com 5 | $2(x + 5)$ |\n| o quadrado de um número menos 3 | $x^{2} - 3$ |\n| dois números consecutivos | $n$ e $n + 1$ |\n| um número par qualquer | $2k$, com $k$ inteiro |\n\n## Fórmulas e condições\n\n| Regra | Condição |\n|---|---|\n| Somar coeficientes | termos semelhantes |\n| $x^{m} \\cdot x^{n} = x^{m + n}$ | mesma base |\n| Dividir por $x$ | $x \\neq 0$ |\n| Simplificar fração algébrica | manter as restrições originais |\n\n## Exemplo resolvido\n\n### Exemplo 1: valor numérico\n\n$E = 2x^{2} - 3xy + y$ para $x = -2$ e $y = 3$: $2(-2)^{2} - 3(-2)(3) + 3 = 8 + 18 + 3 = 29$.\n\n### Exemplo 2: reduzindo termos semelhantes\n\n$4a^{2} - 3ab + 2a^{2} + 5ab - a = 6a^{2} + 2ab - a$.\n\n### Exemplo 3: sinal antes de parênteses\n\n$(3x^{2} - 2x + 1) - (x^{2} - 5x + 4) = 3x^{2} - 2x + 1 - x^{2} + 5x - 4 = 2x^{2} + 3x - 3$.\n\n### Exemplo 4: multiplicação de polinômios\n\n$(2x - 3)(x + 4) = 2x^{2} + 8x - 3x - 12 = 2x^{2} + 5x - 12$. Conferência com $x = 1$: $(-1)(5) = -5$ e $2 + 5 - 12 = -5$.\n\n### Exemplo 5: modelagem\n\nUma empresa cobra 40 reais fixos mais 15 reais por hora. O custo de $h$ horas é $C = 40 + 15h$; para 6 horas, $C = 130$ reais.\n\n## Aplicações práticas\n\n- Fórmulas de área, perímetro, custo e lucro.\n- Planilhas: cada fórmula é uma expressão nas células.\n- Generalização de padrões numéricos.\n\n## Erros comuns\n\n- Somar termos não semelhantes ($2x + 3y = 5xy$).\n- Esquecer de trocar todos os sinais após um menos antes de parênteses.\n- Substituir negativos sem parênteses.\n- Multiplicar expoentes em vez de somá-los no produto de potências.\n- Perder a restrição de denominador após simplificar.\n\n## Pontos importantes para provas\n\n- Confira uma simplificação substituindo um valor simples.\n- Enunciados com \"dobro da soma\" e \"soma do dobro\" são diferentes.\n- Expressões com letras modelam problemas do ENEM de custo e tarifa.\n\n## Em resumo\n\n- Expressão algébrica: números, letras e operações.\n- Só termos semelhantes se somam.\n- Substitua valores entre parênteses.\n- Menos antes de parênteses troca todos os sinais.\n- Denominadores impõem restrições que permanecem após simplificar.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.4: Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-4-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "b6cba9af-45d2-456f-96d6-912a5d468261",
+   "topic_key": "matematica.algebra.expressoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0017",
+   "slug": "matematica-produtos-notaveis",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Produtos notáveis",
+   "body_md": "## Ideia central\n\n**Produtos notáveis** são multiplicações de binômios que aparecem tanto que vale memorizar o resultado. Os principais são o quadrado da soma, o quadrado da diferença e o produto da soma pela diferença. Eles agilizam cálculos, simplificações e são a base da fatoração. O erro clássico é achar que $(a + b)^{2} = a^{2} + b^{2}$.\n\n## Explicação\n\n### Os três principais\n\n$$(a + b)^{2} = a^{2} + 2ab + b^{2}$$\n\n$$(a - b)^{2} = a^{2} - 2ab + b^{2}$$\n\n$$(a + b)(a - b) = a^{2} - b^{2}$$\n\nValem para quaisquer números reais (ou expressões) $a$ e $b$.\n\n### Por que $(a + b)^{2} \\neq a^{2} + b^{2}$\n\nGeometricamente: um quadrado de lado $a + b$ se divide em um quadrado $a^{2}$, um quadrado $b^{2}$ e **dois retângulos** $ab$. O termo $2ab$ é a área desses retângulos. Numericamente: $(3 + 4)^{2} = 49$, mas $3^{2} + 4^{2} = 25$.\n\n### Cubos\n\n$$(a + b)^{3} = a^{3} + 3a^{2}b + 3ab^{2} + b^{3}$$\n\n$$(a - b)^{3} = a^{3} - 3a^{2}b + 3ab^{2} - b^{3}$$\n\n### Outros úteis\n\n$$(x + p)(x + q) = x^{2} + (p + q)x + pq$$\n\n$$(a + b + c)^{2} = a^{2} + b^{2} + c^{2} + 2ab + 2ac + 2bc$$\n\n### Cálculo mental\n\n- $41^{2} = (40 + 1)^{2} = 1600 + 80 + 1 = 1681$.\n- $98 \\cdot 102 = (100 - 2)(100 + 2) = 10\\,000 - 4 = 9996$.\n\n## Fórmulas e condições\n\n| Produto | Resultado |\n|---|---|\n| $(a + b)^{2}$ | $a^{2} + 2ab + b^{2}$ |\n| $(a - b)^{2}$ | $a^{2} - 2ab + b^{2}$ |\n| $(a + b)(a - b)$ | $a^{2} - b^{2}$ |\n| $(a + b)^{3}$ | $a^{3} + 3a^{2}b + 3ab^{2} + b^{3}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: quadrado da soma\n\n$(2x + 3)^{2} = 4x^{2} + 12x + 9$.\n\n### Exemplo 2: quadrado da diferença com frações\n\n$\\left(x - \\frac{1}{2}\\right)^{2} = x^{2} - x + \\frac{1}{4}$.\n\n### Exemplo 3: soma pela diferença\n\n$(3a + 5b)(3a - 5b) = 9a^{2} - 25b^{2}$.\n\n### Exemplo 4: usando uma identidade\n\nSe $x + y = 7$ e $xy = 10$, quanto vale $x^{2} + y^{2}$? Como $(x + y)^{2} = x^{2} + y^{2} + 2xy$: $49 = x^{2} + y^{2} + 20$, logo $x^{2} + y^{2} = 29$.\n\n### Exemplo 5: inverso\n\nSe $x + \\frac{1}{x} = 3$ (com $x \\neq 0$), então $x^{2} + \\frac{1}{x^{2}} = 3^{2} - 2 = 7$.\n\n### Exemplo 6: cubo\n\n$(x - 2)^{3} = x^{3} - 6x^{2} + 12x - 8$. Conferência com $x = 3$: $1$ e $27 - 54 + 36 - 8 = 1$.\n\n## Aplicações práticas\n\n- Cálculo mental de quadrados e produtos próximos de números redondos.\n- Completar quadrados para resolver equações do 2º grau e achar vértices.\n- Simplificação de expressões em Física e Geometria.\n\n## Erros comuns\n\n- $(a + b)^{2} = a^{2} + b^{2}$ (falta $2ab$).\n- $(a - b)^{2} = a^{2} - b^{2}$ (confusão com o produto da soma pela diferença).\n- Esquecer de elevar o coeficiente: $(2x)^{2} = 4x^{2}$, não $2x^{2}$.\n- Errar o sinal do termo do meio em $(a - b)^{2}$.\n\n## Pontos importantes para provas\n\n- Identidades com $x + y$ e $xy$ dados aparecem em vestibulares.\n- $x^{2} + \\frac{1}{x^{2}}$ a partir de $x + \\frac{1}{x}$.\n- Teste sempre com um valor numérico.\n\n## Em resumo\n\n- $(a \\pm b)^{2} = a^{2} \\pm 2ab + b^{2}$.\n- $(a + b)(a - b) = a^{2} - b^{2}$.\n- $(a + b)^{2} \\neq a^{2} + b^{2}$.\n- Cubos têm coeficientes 1, 3, 3, 1.\n- Produtos notáveis são a fatoração lida ao contrário.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.4: Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-4-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.5: Factoring Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-5-factoring-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 2,
+   "catalog_node_id": "a1f647ec-40c6-4b93-b102-cded53c50431",
+   "topic_key": "matematica.algebra.produtos_notaveis",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0018",
+   "slug": "matematica-fatoracao-algebrica",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fatoração de expressões algébricas",
+   "body_md": "## Ideia central\n\n**Fatorar** é escrever uma expressão como **produto**. É o caminho inverso dos produtos notáveis e da distributiva. Fatorar simplifica frações algébricas, resolve equações (um produto é zero quando algum fator é zero) e facilita cálculos. A ordem prática: primeiro o fator comum, depois os padrões conhecidos.\n\n## Explicação\n\n### Casos de fatoração\n\n| Caso | Forma |\n|---|---|\n| Fator comum | $ax + ay = a(x + y)$ |\n| Agrupamento | $ax + ay + bx + by = (a + b)(x + y)$ |\n| Diferença de quadrados | $a^{2} - b^{2} = (a + b)(a - b)$ |\n| Trinômio quadrado perfeito | $a^{2} \\pm 2ab + b^{2} = (a \\pm b)^{2}$ |\n| Trinômio do 2º grau | $x^{2} + Sx + P = (x + p)(x + q)$, com $p + q = S$ e $pq = P$ |\n| Soma e diferença de cubos | $a^{3} \\pm b^{3} = (a \\pm b)(a^{2} \\mp ab + b^{2})$ |\n\n### Estratégia\n\n1. Coloque em evidência o **fator comum** (inclusive numérico).\n2. Conte os termos: dois termos, procure diferença de quadrados ou de cubos; três termos, trinômio quadrado perfeito ou soma e produto; quatro, agrupamento.\n3. Verifique se algum fator ainda pode ser fatorado.\n4. Confira multiplicando de volta.\n\n### Reconhecendo o trinômio quadrado perfeito\n\n$a^{2} + 2ab + b^{2}$: os extremos são quadrados ($a^{2}$ e $b^{2}$) e o termo do meio é **o dobro** do produto das raízes. $x^{2} + 6x + 9$: raízes $x$ e 3; $2 \\cdot x \\cdot 3 = 6x$. É $(x + 3)^{2}$. Já $x^{2} + 6x + 4$ não é quadrado perfeito.\n\n### O que não se fatora nos reais\n\n$a^{2} + b^{2}$ (soma de quadrados) **não** se fatora com coeficientes reais. $x^{2} + 4$, por exemplo, não tem fatores reais do 1º grau.\n\n### Simplificação de frações algébricas\n\nFatore numerador e denominador e cancele **fatores** (nunca parcelas), anotando as restrições do denominador original:\n\n$$\\frac{x^{2} - 9}{x^{2} + 3x} = \\frac{(x + 3)(x - 3)}{x(x + 3)} = \\frac{x - 3}{x}$$\n\nválido para $x \\neq 0$ e $x \\neq -3$.\n\n## Fórmulas e condições\n\n| Regra | Condição |\n|---|---|\n| Cancelar fatores | só fatores, nunca termos somados |\n| Restrições | valores que anulam o denominador original |\n| $a^{2} + b^{2}$ | não fatorável nos reais |\n\n## Exemplo resolvido\n\n### Exemplo 1: fator comum\n\n$12x^{3} - 18x^{2} = 6x^{2}(2x - 3)$.\n\n### Exemplo 2: agrupamento\n\n$xy + 3x + 2y + 6 = x(y + 3) + 2(y + 3) = (x + 2)(y + 3)$.\n\n### Exemplo 3: em etapas\n\n$2x^{3} - 50x = 2x(x^{2} - 25) = 2x(x + 5)(x - 5)$.\n\n### Exemplo 4: soma e produto\n\n$x^{2} - 7x + 12$: procuram-se dois números de soma $-7$ e produto 12: $-3$ e $-4$. Resultado: $(x - 3)(x - 4)$.\n\n### Exemplo 5: cálculo com fatoração\n\n$1001^{2} - 999^{2} = (1001 + 999)(1001 - 999) = 2000 \\cdot 2 = 4000$.\n\n### Exemplo 6: simplificando\n\n$\\dfrac{x^{2} - 4x + 4}{x^{2} - 4} = \\dfrac{(x - 2)^{2}}{(x + 2)(x - 2)} = \\dfrac{x - 2}{x + 2}$, para $x \\neq 2$ e $x \\neq -2$.\n\n## Aplicações práticas\n\n- Resolver equações por produto nulo.\n- Simplificar expressões antes de calcular.\n- Cálculos rápidos com diferença de quadrados.\n\n## Erros comuns\n\n- Cancelar termos de somas: $\\dfrac{x + 3}{x} \\neq 3$.\n- Parar a fatoração antes do fim ($x^{2} - 25$ ainda se fatora).\n- Fatorar $a^{2} + b^{2}$ como $(a + b)^{2}$.\n- Esquecer as restrições do denominador original.\n\n## Pontos importantes para provas\n\n- Sempre comece pelo fator comum.\n- Diferença de quadrados aparece em cálculos numéricos disfarçados.\n- Questões de simplificação exigem as condições de existência.\n\n## Em resumo\n\n- Fatorar é transformar soma em produto.\n- Ordem: fator comum, depois padrões (diferença de quadrados, trinômios, agrupamento, cubos).\n- Cancela-se fator, nunca parcela.\n- $a^{2} + b^{2}$ não se fatora nos reais.\n- Confira multiplicando de volta.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.5: Factoring Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-5-factoring-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "34da53ba-be37-4cb3-b1cb-ebdcae782991",
+   "topic_key": "matematica.algebra.fatoracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0019",
+   "slug": "matematica-equacoes-conceitos-e-conjunto-solucao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Equações: conjunto universo, equivalência, verificação e soluções estranhas",
+   "body_md": "## Ideia central\n\nUma **equação** é uma igualdade com incógnita; resolvê-la é encontrar **todos** os valores, dentro de um **conjunto universo**, que a tornam verdadeira. As operações usadas na resolução devem produzir equações **equivalentes** (com as mesmas soluções). Algumas operações, como elevar ao quadrado ou multiplicar por expressões com a incógnita, podem criar **soluções estranhas** ou perder soluções, e por isso a verificação faz parte da resolução.\n\n## Explicação\n\n### Conjunto universo e conjunto solução\n\nO **conjunto universo** $U$ diz onde se procuram as soluções. A mesma equação muda de resposta conforme $U$:\n\n- $2x = 3$: em $\\mathbb{Z}$, $S = \\varnothing$; em $\\mathbb{Q}$, $S = \\{\\frac{3}{2}\\}$.\n- $x^{2} = 2$: em $\\mathbb{Q}$, $S = \\varnothing$; em $\\mathbb{R}$, $S = \\{-\\sqrt{2}, \\sqrt{2}\\}$.\n\nO **domínio** (ou condição de existência) restringe ainda mais: denominadores não nulos, radicandos de índice par não negativos, logaritmandos positivos.\n\n### Equações equivalentes\n\nMantêm as soluções:\n\n- Somar ou subtrair o mesmo número ou expressão (definida em todo o domínio) dos dois lados.\n- Multiplicar ou dividir os dois lados pelo mesmo número **diferente de zero**.\n\nPodem alterar as soluções:\n\n- **Dividir por uma expressão com a incógnita**: pode **perder** soluções. Em $x^{2} = 3x$, dividir por $x$ dá $x = 3$ e perde $x = 0$. O correto é $x^{2} - 3x = 0 \\Rightarrow x(x - 3) = 0$.\n- **Multiplicar por uma expressão com a incógnita**: pode **criar** soluções (as que anulam a expressão).\n- **Elevar ao quadrado**: pode **criar** soluções, porque $A = B$ e $A = -B$ dão o mesmo $A^{2} = B^{2}$.\n\n### Princípio do produto nulo\n\n$A \\cdot B = 0 \\iff A = 0$ ou $B = 0$ (nos reais). Funciona **só para zero**: $A \\cdot B = 6$ não permite concluir nada sobre cada fator isoladamente.\n\n### Tipos de resposta\n\n- **Única solução**, **várias soluções**, **nenhuma** ($S = \\varnothing$) ou **infinitas** (identidade, como $2(x + 1) = 2x + 2$).\n\n### Equações irracionais\n\nPara $\\sqrt{A} = B$: exige-se $A \\geq 0$ e, como a raiz é não negativa, $B \\geq 0$. Eleva-se ao quadrado e **verificam-se** as soluções.\n\n## Fórmulas e condições\n\n| Operação | Efeito |\n|---|---|\n| Somar/subtrair nos dois lados | equivalente |\n| Multiplicar/dividir por número $\\neq 0$ | equivalente |\n| Dividir por expressão com $x$ | pode perder soluções |\n| Elevar ao quadrado | pode criar soluções |\n| $AB = 0$ | $A = 0$ ou $B = 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: não dividir pela incógnita\n\n$x^{3} = 4x$: $x^{3} - 4x = 0 \\Rightarrow x(x - 2)(x + 2) = 0$. $S = \\{-2, 0, 2\\}$. Dividindo por $x$, perderíamos o zero.\n\n### Exemplo 2: equação irracional com raiz estranha\n\n$\\sqrt{x + 6} = x$.\n\n1. Condições: $x + 6 \\geq 0$ e $x \\geq 0$.\n2. Elevando: $x + 6 = x^{2} \\Rightarrow x^{2} - x - 6 = 0 \\Rightarrow x = 3$ ou $x = -2$.\n3. $x = -2$ viola $x \\geq 0$ (e de fato $\\sqrt{4} = 2 \\neq -2$). $S = \\{3\\}$.\n\n### Exemplo 3: conjunto universo\n\n$3x - 1 = 4$ em $\\mathbb{N}$: $x = \\frac{5}{3}$ não é natural, logo $S = \\varnothing$. Em $\\mathbb{R}$, $S = \\{\\frac{5}{3}\\}$.\n\n### Exemplo 4: identidade e impossível\n\n- $3(x - 2) = 3x - 6$: vale para todo real; $S = \\mathbb{R}$.\n- $3(x - 2) = 3x + 1$: leva a $-6 = 1$; $S = \\varnothing$.\n\n### Exemplo 5: produto nulo\n\n$(2x - 1)(x + 4) = 0$: $x = \\frac{1}{2}$ ou $x = -4$.\n\n## Aplicações práticas\n\n- Modelar e resolver problemas com uma grandeza desconhecida.\n- Interpretar se a resposta faz sentido no contexto (número de pessoas não pode ser fracionário nem negativo).\n- Base para equações do 1º e 2º grau, fracionárias, exponenciais e logarítmicas.\n\n## Erros comuns\n\n- Dividir os dois lados pela incógnita e perder soluções.\n- Elevar ao quadrado e não verificar.\n- Aplicar \"produto nulo\" a produto igual a número diferente de zero.\n- Ignorar o conjunto universo pedido no enunciado.\n- Aceitar resposta sem sentido no contexto.\n\n## Pontos importantes para provas\n\n- Verificar as soluções na equação original é parte da resposta.\n- Atenção a \"em $\\mathbb{N}$\", \"inteiro\", \"positivo\" no enunciado.\n- Equações irracionais são campo fértil para raízes estranhas.\n\n## Em resumo\n\n- Solução depende do conjunto universo e do domínio.\n- Operações equivalentes preservam soluções; dividir por $x$ pode perder, elevar ao quadrado pode criar.\n- $AB = 0$ exige $A = 0$ ou $B = 0$.\n- Há equações sem solução e com infinitas soluções.\n- Verifique sempre na equação original.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.2: Linear Equations in One Variable.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.6: Other Types of Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-6-other-types-of-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "27847cf7-2de7-4ada-8db3-4b7792dbd794",
+   "topic_key": "matematica.algebra.equacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0020",
+   "slug": "matematica-equacao-do-primeiro-grau",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equação do 1º grau: resolução, casos especiais e problemas",
+   "body_md": "## Ideia central\n\nA **equação do 1º grau** tem a forma $ax + b = 0$, com $a \\neq 0$, e solução única $x = -\\frac{b}{a}$. Ela modela situações com taxa constante: custo fixo mais custo por unidade, idades, misturas, distâncias. A resolução consiste em isolar a incógnita com operações equivalentes; a parte mais delicada costuma ser **montar** a equação a partir do texto.\n\n## Explicação\n\n### Forma e solução\n\n$$ax + b = 0, \\quad a \\neq 0 \\quad \\Rightarrow \\quad x = -\\frac{b}{a}$$\n\nSe $a = 0$, a equação deixa de ser do 1º grau:\n\n- $0x + b = 0$ com $b \\neq 0$: **impossível**, $S = \\varnothing$.\n- $0x + 0 = 0$: **indeterminada**, todo número é solução.\n\n### Procedimento\n\n1. Elimine parênteses (distributiva, cuidado com sinais).\n2. Elimine denominadores multiplicando **todos** os termos pelo MMC.\n3. Passe termos com $x$ para um lado e números para o outro (somando ou subtraindo nos dois lados).\n4. Divida pelo coeficiente de $x$ (diferente de zero).\n5. Verifique.\n\n### Montando equações a partir de problemas\n\n1. Diga o que $x$ representa (com unidade).\n2. Escreva as outras quantidades em função de $x$.\n3. Encontre no texto a igualdade.\n4. Resolva e responda **a pergunta feita**, conferindo se faz sentido.\n\n### Função afim associada\n\nA equação $ax + b = 0$ corresponde a encontrar onde a reta $y = ax + b$ corta o eixo $x$ (a **raiz** da função afim).\n\n## Fórmulas e condições\n\n| Caso | Conjunto solução |\n|---|---|\n| $a \\neq 0$ | $\\left\\{-\\frac{b}{a}\\right\\}$ |\n| $a = 0$, $b \\neq 0$ | $\\varnothing$ |\n| $a = 0$, $b = 0$ | todos os reais |\n\n## Exemplo resolvido\n\n### Exemplo 1: com parênteses\n\n$3(x - 2) - 2(x + 1) = 5$: $3x - 6 - 2x - 2 = 5 \\Rightarrow x - 8 = 5 \\Rightarrow x = 13$.\n\n### Exemplo 2: com frações\n\n$\\dfrac{x}{3} + \\dfrac{x - 1}{4} = 3$. MMC 12: $4x + 3(x - 1) = 36 \\Rightarrow 7x = 39 \\Rightarrow x = \\dfrac{39}{7}$.\n\n### Exemplo 3: planos de celular\n\nO plano A cobra 50 reais mais 0,20 real por minuto; o plano B, 30 reais mais 0,40 real por minuto. Para quantos minutos custam o mesmo? $50 + 0{,}2m = 30 + 0{,}4m \\Rightarrow 20 = 0{,}2m \\Rightarrow m = 100$ minutos (custo de 70 reais). Acima disso, A é mais barato.\n\n### Exemplo 4: idades\n\nHoje, a mãe tem o triplo da idade do filho. Daqui a 12 anos terá o dobro. Com $f$ = idade atual do filho: $3f + 12 = 2(f + 12) \\Rightarrow f = 12$. Filho 12 anos, mãe 36.\n\n### Exemplo 5: consecutivos\n\nTrês inteiros consecutivos somam 192: $n + (n + 1) + (n + 2) = 192 \\Rightarrow 3n = 189 \\Rightarrow n = 63$. Números: 63, 64, 65.\n\n### Exemplo 6: sem solução\n\n$2(x + 3) = 2x + 5$ leva a $6 = 5$: $S = \\varnothing$.\n\n## Aplicações práticas\n\n- Comparar planos, tarifas e orçamentos (ponto de equilíbrio).\n- Problemas de idades, misturas, velocidades e divisões.\n- Conversões lineares, como Celsius e Fahrenheit: $F = 1{,}8C + 32$.\n\n## Erros comuns\n\n- Multiplicar só alguns termos pelo MMC.\n- Errar sinais ao distribuir um menos.\n- \"Passar para o outro lado\" trocando a operação errada (dividir vira multiplicar, não subtrair).\n- Responder o valor de $x$ quando a pergunta era outra grandeza.\n- Dividir por coeficiente zero.\n\n## Pontos importantes para provas\n\n- Comparação de planos é clássica no ENEM.\n- Defina a incógnita com unidade antes de montar a equação.\n- Confira se a resposta faz sentido (idade positiva, quantidade inteira).\n\n## Em resumo\n\n- $ax + b = 0$ com $a \\neq 0$: $x = -b/a$.\n- Com $a = 0$: impossível ou indeterminada.\n- Elimine parênteses e denominadores, isole $x$, verifique.\n- Problemas: defina $x$, escreva as relações, encontre a igualdade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.2: Linear Equations in One Variable.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "9a31b7e7-652e-490f-a9db-d7ffbb634774",
+   "topic_key": "matematica.algebra.equacoes.primeiro_grau",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0021",
+   "slug": "matematica-equacao-do-segundo-grau",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equação do 2º grau: discriminante, fórmula resolutiva, soma e produto",
+   "body_md": "## Ideia central\n\nA **equação do 2º grau** tem a forma $ax^{2} + bx + c = 0$, com $a \\neq 0$. Ela pode ter duas, uma ou nenhuma raiz real, e quem decide é o **discriminante** $\\Delta = b^{2} - 4ac$. A fórmula resolutiva sempre funciona, mas equações incompletas, fatoração e soma e produto costumam ser mais rápidas.\n\n## Explicação\n\n### Discriminante e número de raízes reais\n\n$$\\Delta = b^{2} - 4ac$$\n\n| $\\Delta$ | Raízes reais |\n|---|---|\n| $\\Delta > 0$ | duas distintas |\n| $\\Delta = 0$ | uma (raiz dupla) |\n| $\\Delta < 0$ | nenhuma |\n\n### Fórmula resolutiva\n\n$$x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}$$\n\nválida para $a \\neq 0$ e, nos reais, $\\Delta \\geq 0$.\n\n### De onde vem (completando quadrados)\n\nDividindo $ax^{2} + bx + c = 0$ por $a$ e somando $\\frac{b^{2}}{4a^{2}}$ aos dois lados:\n\n$$\\left(x + \\frac{b}{2a}\\right)^{2} = \\frac{b^{2} - 4ac}{4a^{2}}$$\n\nSe $\\Delta \\geq 0$, extrai-se a raiz dos dois lados (lembrando o $\\pm$), chegando à fórmula.\n\n### Equações incompletas\n\n- $c = 0$: $ax^{2} + bx = 0 \\Rightarrow x(ax + b) = 0$, raízes $0$ e $-\\frac{b}{a}$.\n- $b = 0$: $ax^{2} + c = 0 \\Rightarrow x^{2} = -\\frac{c}{a}$; há raízes reais só se $-\\frac{c}{a} \\geq 0$.\n\nEm $x^{2} = 9$, as raízes são $\\pm 3$; esquecer a negativa é erro comum.\n\n### Soma e produto (relações de Girard)\n\nSe $x_{1}$ e $x_{2}$ são as raízes:\n\n$$x_{1} + x_{2} = -\\frac{b}{a} \\qquad x_{1} \\cdot x_{2} = \\frac{c}{a}$$\n\nAs relações valem também quando $\\Delta < 0$ (raízes complexas), mas, para encontrar **raízes reais** por tentativa, é preciso $\\Delta \\geq 0$.\n\n### Forma fatorada\n\n$ax^{2} + bx + c = a(x - x_{1})(x - x_{2})$, quando há raízes reais.\n\n### Equações biquadradas\n\n$ax^{4} + bx^{2} + c = 0$: substitua $y = x^{2}$, resolva em $y$ e volte, descartando valores de $y$ negativos (pois $x^{2} \\geq 0$).\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Fórmula resolutiva | $a \\neq 0$; raízes reais se $\\Delta \\geq 0$ |\n| Soma $-b/a$, produto $c/a$ | $a \\neq 0$ |\n| $x^{2} = k$: $x = \\pm\\sqrt{k}$ | $k \\geq 0$ |\n| Biquadrada | $y = x^{2} \\geq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: fórmula\n\n$2x^{2} - 3x - 2 = 0$: $\\Delta = 9 + 16 = 25$; $x = \\dfrac{3 \\pm 5}{4}$, logo $x = 2$ ou $x = -\\dfrac{1}{2}$.\n\n### Exemplo 2: soma e produto\n\n$x^{2} - 5x + 6 = 0$: soma 5, produto 6. Raízes 2 e 3.\n\n### Exemplo 3: sem raízes reais\n\n$x^{2} + 2x + 5 = 0$: $\\Delta = 4 - 20 = -16 < 0$. Não há raízes reais.\n\n### Exemplo 4: parâmetro\n\nPara que valores de $k$ a equação $x^{2} - 6x + k = 0$ tem raiz dupla? $\\Delta = 36 - 4k = 0 \\Rightarrow k = 9$ (raiz 3).\n\n### Exemplo 5: problema de área\n\nUm terreno retangular tem um lado 4 m maior que o outro e área de 96 m². $x(x + 4) = 96 \\Rightarrow x^{2} + 4x - 96 = 0 \\Rightarrow x = 8$ ou $x = -12$. Como medida é positiva, os lados são 8 m e 12 m.\n\n### Exemplo 6: biquadrada\n\n$x^{4} - 5x^{2} + 4 = 0$: com $y = x^{2}$, $y^{2} - 5y + 4 = 0$, $y = 1$ ou $y = 4$. Logo $x \\in \\{-2, -1, 1, 2\\}$.\n\n## Aplicações práticas\n\n- Áreas, lançamentos (altura em função do tempo), lucro máximo.\n- Problemas de otimização com funções quadráticas.\n- Engenharia e Física: trajetórias e movimento uniformemente variado.\n\n## Erros comuns\n\n- Calcular $\\Delta$ com sinal errado de $b$ ou de $c$ (em $b^{2}$, o quadrado é sempre positivo).\n- Esquecer o $\\pm$ ou o $2a$ inteiro no denominador.\n- Em $x^{2} = 9$, dar só $x = 3$.\n- Dividir por $x$ em $ax^{2} + bx = 0$ e perder a raiz 0.\n- Aceitar raízes negativas para medidas.\n\n## Pontos importantes para provas\n\n- Soma e produto resolvem muitas questões sem a fórmula.\n- Discriminante decide a quantidade de raízes; parâmetros aparecem em vestibulares.\n- No contexto, descarte raízes sem sentido físico.\n\n## Em resumo\n\n- $ax^{2} + bx + c = 0$, $a \\neq 0$.\n- $\\Delta = b^{2} - 4ac$ decide: duas, uma ou nenhuma raiz real.\n- $x = (-b \\pm \\sqrt{\\Delta})/(2a)$.\n- Soma $-b/a$; produto $c/a$.\n- Incompletas e biquadradas têm atalhos próprios.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.5: Quadratic Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "db814794-c73b-483b-8aa9-78927f551afd",
+   "topic_key": "matematica.algebra.equacoes.segundo_grau",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0022",
+   "slug": "matematica-equacoes-fracionarias",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Equações fracionárias: valores proibidos e verificação",
+   "body_md": "## Ideia central\n\nUma **equação fracionária** tem a incógnita no **denominador**, como $\\frac{3}{x - 1} = 2$. Antes de resolver, é preciso anotar os **valores proibidos**, que anulam algum denominador. Depois de multiplicar pelo MMC e resolver, toda solução que coincida com um valor proibido é **descartada**. Esquecer essa etapa é o erro mais frequente nesse tipo de equação.\n\n## Explicação\n\n### Procedimento\n\n1. **Condição de existência**: cada denominador diferente de zero. Liste os valores proibidos.\n2. **Fatore** os denominadores e encontre o MMC.\n3. **Multiplique todos os termos** pelo MMC (o que elimina os denominadores).\n4. **Resolva** a equação resultante (1º ou 2º grau, em geral).\n5. **Descarte** as raízes proibidas e verifique as restantes na equação original.\n\n### Por que surgem soluções estranhas\n\nMultiplicar pelo MMC, que contém a incógnita, é multiplicar por uma expressão que pode valer zero. A equação nova aceita valores que anulam o MMC, mas que tornam a original sem sentido. Por isso a nova equação pode ter mais soluções que a original.\n\n### Proporção com incógnita\n\n$\\dfrac{A}{B} = \\dfrac{C}{D}$ pode ser resolvida por $AD = BC$, **desde que** $B \\neq 0$ e $D \\neq 0$ sejam garantidos e verificados.\n\n### Problemas de trabalho e velocidade\n\nSituações com \"tempo para fazer um serviço\" geram equações fracionárias: se alguém faz um serviço em $t$ horas, faz $\\frac{1}{t}$ do serviço por hora. Trabalhando juntos, as frações por hora se somam.\n\n## Fórmulas e condições\n\n| Etapa | Cuidado |\n|---|---|\n| Domínio | todos os denominadores $\\neq 0$ |\n| Multiplicar pelo MMC | pode criar soluções estranhas |\n| Proporção $A/B = C/D$ | $B, D \\neq 0$ |\n| Trabalho conjunto | $\\frac{1}{t_{1}} + \\frac{1}{t_{2}} = \\frac{1}{T}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: simples\n\n$\\dfrac{5}{x - 2} = 3$, com $x \\neq 2$: $5 = 3(x - 2) \\Rightarrow 3x = 11 \\Rightarrow x = \\dfrac{11}{3}$. Permitido. $S = \\left\\{\\dfrac{11}{3}\\right\\}$.\n\n### Exemplo 2: raiz descartada\n\n$\\dfrac{x}{x - 3} = \\dfrac{3}{x - 3} + 2$, com $x \\neq 3$.\n\n1. Multiplicando por $x - 3$: $x = 3 + 2(x - 3) \\Rightarrow x = 2x - 3 \\Rightarrow x = 3$.\n2. $x = 3$ é proibido. $S = \\varnothing$.\n\n### Exemplo 3: com MMC e 2º grau\n\n$\\dfrac{2}{x} + \\dfrac{3}{x + 1} = 2$, com $x \\neq 0$ e $x \\neq -1$.\n\n1. MMC $x(x + 1)$: $2(x + 1) + 3x = 2x(x + 1)$.\n2. $5x + 2 = 2x^{2} + 2x \\Rightarrow 2x^{2} - 3x - 2 = 0$.\n3. $x = 2$ ou $x = -\\dfrac{1}{2}$. Ambos permitidos. $S = \\left\\{-\\dfrac{1}{2}, 2\\right\\}$.\n\n### Exemplo 4: denominador fatorável\n\n$\\dfrac{1}{x - 1} + \\dfrac{2}{x + 1} = \\dfrac{4}{x^{2} - 1}$, com $x \\neq \\pm 1$. MMC $(x - 1)(x + 1)$: $(x + 1) + 2(x - 1) = 4 \\Rightarrow 3x - 1 = 4 \\Rightarrow x = \\dfrac{5}{3}$. Permitido.\n\n### Exemplo 5: trabalho conjunto\n\nUma torneira enche um tanque em 6 h; outra, em 3 h. Juntas: $\\dfrac{1}{6} + \\dfrac{1}{3} = \\dfrac{1}{T} \\Rightarrow \\dfrac{1}{2} = \\dfrac{1}{T} \\Rightarrow T = 2$ h.\n\n## Aplicações práticas\n\n- Trabalho conjunto (torneiras, máquinas, equipes).\n- Velocidade média em trechos, com tempo $= \\frac{d}{v}$.\n- Associação de resistores em paralelo em Física: $\\frac{1}{R} = \\frac{1}{R_{1}} + \\frac{1}{R_{2}}$.\n\n## Erros comuns\n\n- Não anotar os valores proibidos antes de resolver.\n- Multiplicar só um lado (ou só alguns termos) pelo MMC.\n- Aceitar a raiz que anula um denominador.\n- Somar tempos em vez de somar as frações do serviço por hora.\n- Cancelar termos em vez de fatores.\n\n## Pontos importantes para provas\n\n- Alternativas com a raiz proibida são armadilha frequente.\n- \"Conjunto vazio\" é resposta possível e comum.\n- Trabalho conjunto: some taxas, não tempos.\n\n## Em resumo\n\n- Incógnita no denominador exige condição de existência.\n- Multiplique todos os termos pelo MMC.\n- Descarte raízes que anulam denominadores e verifique.\n- Trabalho conjunto: $\\frac{1}{t_{1}} + \\frac{1}{t_{2}} = \\frac{1}{T}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.2: Linear Equations in One Variable.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "815e802e-a4dd-4f2c-ab27-c1715a433bf2",
+   "topic_key": "matematica.algebra.equacoes.fracionarias",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
