@@ -140,3 +140,23 @@ Emulador isolado `Medium_Phone` (porta 5590, x86_64, GPU **swiftshader por softw
 6. **Só depois** de 24–48 h estáveis: ativar os jobs de `supabase/ops/catalog_stats_heal_cron.sql` (autorização própria).
 7. **Monitoramento:** `catalog_stats_health()` (alerta: `dirty_nodes > 0` por > 2 execuções ou `last_error`), `catalog_stats_verify()` diário, `cron.job_run_details`, `pg_stat_statements` das 3 RPCs novas, latência p95 das RPCs no painel.
 8. **Rollback:** app → reverter a versão (nada no banco); banco → `20270111000200.down.sql` e depois `20270111000100.down.sql` (testado em `tool/perf/rollback_check.py`, inclusive app novo + backend revertido); desativar os jobs antes (`cron.unschedule`).
+
+## 13. Estado real em produção e QA no backend real (11/12/2026)
+
+**Migrations aplicadas em produção** (projeto `cesuqfgrtcitatxvokez`, via conector Supabase; **não reaplicar**). O histórico registra versões geradas na hora da aplicação, diferentes dos nomes dos arquivos:
+
+| Arquivo no repositório | Versão no histórico do Supabase |
+|---|---|
+| `20270111000100_catalog_question_stats.sql` | `20261211235542` — catalog_question_stats |
+| `20270111000200_practice_navigation_rpcs.sql` | `20261211235604` — practice_navigation_rpcs |
+
+Antes disso foi feito backup lógico em `C:\dev\backups\aprovaura\20261211_192329\` (restauração validada em banco descartável). Produção não tinha `supabase_migrations.schema_migrations` antes; qualquer `db push` futuro tentaria reaplicar estes arquivos pelos nomes: usar só `db query`/conector, ou alinhar o ledger antes. Jobs de recuperação periódica **não ativados**.
+
+**Verificações no banco (feitas pelo ChatGPT):** 17.021 questões, 16.577 serváveis, 6.957 agregados por conteúdo e 394 por matéria, 19 triggers, zero divergências; comparação antigo×novo sem diferenças (ENEM 23, vestibulares 21, concursos 81 matérias; Artes 27 nós); paginação de Eletricidade (555 questões, pt/en/es) sem duplicidade.
+
+**QA no app (APK profile, emulador Android, Supabase real, instrumentação de rede temporária não versionada):**
+- Praticar usa `practice_overview` (≈10 KB, 196–258 ms); alternar objetivo reutiliza o cache (ENEM→outro→ENEM sem nova chamada); sem fallback para as RPCs antigas.
+- Matérias/conteúdos usam `catalog_children_overview` (0,9–2,7 KB, 190–260 ms); Artes → Movimentos brasileiros → Barroco e Física → Eletricidade com progresso individual.
+- Questões usam `get_catalog_questions_page`: 1º bloco 7–14 KB; prefetch do 2º bloco com cursor (`after_order`/`after_id`) ao chegar perto do fim do 1º (181 ms, sem espera visível); o tópico inteiro não é baixado. Total exibido (“Question N of 71”), acerto/erro com explicação, `register_question_answered`, favoritar/desfavoritar.
+- Offline (modo avião): continuar nos blocos já carregados, responder com explicação; ao voltar a rede as respostas pendentes foram enviadas na próxima ação (a fila não reage sozinha à reconexão).
+- Logout: o cache `qpages.*` e todo `usr.*` foram removidos; ficam só metadados públicos (títulos/contagens de catálogo e categorias).
