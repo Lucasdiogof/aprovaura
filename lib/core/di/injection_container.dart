@@ -6,6 +6,9 @@ import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/cache/offline_cache.dart';
+import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
+import 'package:aura/features/flashcards/data/flashcard_repository_impl.dart';
+import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
@@ -79,6 +82,8 @@ void registerSupabaseDependencies() {
     () => SubjectCatalogRepositoryImpl(sl(), sl<OfflineCache>()),
   );
   sl.registerLazySingleton<OfflineCache>(() => OfflineCache(sl()));
+  sl.registerLazySingleton<FlashcardRepository>(() => FlashcardRepositoryImpl(sl(),sl()));
+  sl.registerLazySingleton<FlashcardRuntime>(() => FlashcardRuntime(sl(),sl(),sl(),sl()));
   sl.registerLazySingleton<ConnectionMonitor>(() => ConnectionMonitor(sl()));
   sl.registerLazySingleton<PendingSyncQueue>(
     () => PendingSyncQueue(sl(), sl()),
@@ -328,6 +333,7 @@ void wireOfflineSupport() {
   onRequestFailure = monitor.reportFailure;
   onRequestSuccess = monitor.reportSuccess;
   monitor.onReconnect(queue.flush);
+  sl<FlashcardRuntime>().wire();
   queue.onFlushed((synced) {
     if (synced.contains(PendingKind.xp) && sl.isRegistered<XpCubit>()) {
       sl<XpCubit>().load();

@@ -3,180 +3,190 @@ import 'dart:async';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/utils/id_generator.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
+import 'package:aura/features/flashcards/data/flashcard_offline_store.dart';
+import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
-import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-sealed class FlashcardSessionState {
-  const FlashcardSessionState();
-}
-
-class FlashcardSessionLoading extends FlashcardSessionState {
-  const FlashcardSessionLoading();
-}
-
+sealed class FlashcardSessionState { const FlashcardSessionState(); }
+class FlashcardSessionLoading extends FlashcardSessionState { const FlashcardSessionLoading(); }
 class FlashcardSessionError extends FlashcardSessionState {
   const FlashcardSessionError(this.failure);
   final Failure failure;
 }
-
 class FlashcardSessionFinished extends FlashcardSessionState {
   const FlashcardSessionFinished(this.reviewed);
   final int reviewed;
 }
-
 class FlashcardSessionActive extends FlashcardSessionState {
-  const FlashcardSessionActive({
-    required this.card,
-    required this.index,
-    required this.total,
-    this.revealed = false,
-    this.saving = false,
-    this.pendingGrade,
-    this.failure,
-  });
-
+  const FlashcardSessionActive({required this.card,required this.index,required this.total,
+    this.revealed=false,this.saving=false,this.pendingGrade,this.failure});
   final Flashcard card;
-  final int index, total;
-  final bool revealed, saving;
+  final int index,total;
+  final bool revealed,saving;
   final FlashcardGrade? pendingGrade;
   final Failure? failure;
 }
 
-/// Isolated online flow. Holds one bounded deck; retries the same UUID after
-/// an ambiguous network failure. Persistence/offline replay are not enabled.
+/// Route-scoped, persistent cursor + idempotent journal. Never advances the
+/// view until storage confirms the event. Scheduling previews are advisory.
 class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
-  FlashcardSessionCubit(this._repository, this.scope, {
-    DateTime Function()? clock,
-    String Function()? eventId,
-  }) : _clock = clock ?? DateTime.now,
-       _eventId = eventId ?? generateAttemptId,
-       _owner = _repository.userId,
-       super(const FlashcardSessionLoading()) {
-    _accountSubscription = _repository.accountChanges.listen((uid) {
-      if (uid != _owner) invalidate(AuthFailure());
+  FlashcardSessionCubit(this.runtime,this.scope,{DateTime Function()? clock,String Function()? eventId})
+    : _clock=clock??DateTime.now,_eventId=eventId??generateAttemptId,
+      _store=runtime.storeForCurrentUser(),_locale=runtime.repository.locale,
+      super(const FlashcardSessionLoading()) {
+    _account=runtime.repository.accountChanges.listen((uid){
+      if(uid!=_store?.owner) invalidate(AuthFailure());
     });
+    _access=runtime.access.stream.listen(_accessChanged);
+    runtime.monitor.addListener(_connectionChanged);
   }
-
-  final FlashcardRepository _repository;
+  final FlashcardRuntime runtime;
   final FlashcardScope scope;
+  final FlashcardOfflineStore? _store;
+  final String _locale;
   final DateTime Function() _clock;
   final String Function() _eventId;
-  final String? _owner;
-  late final StreamSubscription<String?> _accountSubscription;
-  List<Flashcard> _deck = const [];
-  int _index = 0;
-  int _generation = 0;
-  bool _invalidated = false;
-  FlashcardReviewEvent? _pending;
+  late final StreamSubscription<String?> _account;
+  late final StreamSubscription<AccessState> _access;
+  FlashcardSavedSession? _session;
+  int _generation=0;
+  bool _busy=false;
+  bool _invalidated=false;
+  bool _checking=false;
 
-  bool get _valid =>
-      !isClosed && !_invalidated && _owner != null && _repository.userId == _owner;
+  bool get _same => !isClosed && !_invalidated && _store!=null &&
+    runtime.repository.userId==_store.owner && runtime.repository.locale==_locale;
+  bool get _allowed => _same && runtime.allowed(_store!.owner,offline:!runtime.monitor.isOnline);
+  void _accessChanged(AccessState s) {
+    if(!_same) {invalidate(AuthFailure()); return;}
+    if(_checking || s.loading) return;
+    if(!runtime.allowed(_store!.owner,offline:!runtime.monitor.isOnline)) {
+      invalidate(PremiumRequiredFailure());
+    }
+  }
+  void _connectionChanged() {
+    if(!_same) return;
+    // Hide immediately until the signed grant / current server content has
+    // been checked. The persisted cursor survives the refresh.
+    if(_checking || _busy) return;
+    unawaited(load());
+  }
 
   Future<void> load() async {
-    if (!_valid) {
-      invalidate(AuthFailure());
-      return;
-    }
-    final generation = ++_generation;
-    _deck = const [];
-    _index = 0;
-    _pending = null;
+    if(_busy || _checking || isClosed) return;
+    if(!_same) {invalidate(AuthFailure()); return;}
+    final generation=++_generation;
+    _checking=true;
+    _session=null;
     emit(const FlashcardSessionLoading());
-    final result = await _repository.session(scope);
-    if (!_valid || generation != _generation) return;
-    switch (result) {
-      case Success(:final data):
-        _deck = data;
-        _showCurrent();
-      case Error(:final failure):
-        if (_accessFailure(failure)) {
-          invalidate(failure);
-        } else {
-          emit(FlashcardSessionError(failure));
+    try {
+      if(!await runtime.authorize(_store!.owner,offline:!runtime.monitor.isOnline)) {
+        if(_same) invalidate(PremiumRequiredFailure());
+        return;
+      }
+      if(!_same || generation!=_generation) return;
+      final saved=await _store.readSession(_locale,scope:scope);
+      if(!_same || generation!=_generation) return;
+      if(saved!=null) {
+        final check=await runtime.repository.validateSession(saved.cards);
+        if(!_same || generation!=_generation) return;
+        switch(check) {
+          case Success(:final data):
+            if(data) {_session=saved; _show(); unawaited(runtime.sync()); return;}
+            await _store.clearDeck();
+          case Error(:final failure):
+            if(isConnectionFailure(failure) &&
+                await runtime.authorize(_store.owner,offline:true) && _same) {
+              _session=saved; _show(); return;
+            }
+            if(_same) _fail(failure);
+            return;
         }
+      }
+      await runtime.sync();
+      if(!_same || generation!=_generation) return;
+      final result=await runtime.repository.session(scope);
+      if(!_same || generation!=_generation) return;
+      switch(result) {
+        case Success(:final data):
+          if(!_allowed) {invalidate(PremiumRequiredFailure());return;}
+          if(data.isEmpty) {emit(const FlashcardSessionFinished(0));return;}
+          final next=FlashcardSavedSession(id:_eventId(),locale:_locale,scope:scope,cards:data,createdAt:_clock());
+          await _store.start(next,allowed:()=>_allowed && generation==_generation);
+          if(!_allowed || generation!=_generation) return;
+          _session=next; _show();
+        case Error(:final failure): _fail(failure);
+      }
+    } catch (_) {
+      if(_same && generation==_generation) emit(FlashcardSessionError(UnexpectedFailure()));
+    } finally {
+      _checking=false;
     }
   }
 
-  void _showCurrent() {
-    if (_index >= _deck.length) {
-      _deck = const [];
-      emit(FlashcardSessionFinished(_index));
+  void _show({Failure? failure}) {
+    if(!_allowed) {invalidate(PremiumRequiredFailure());return;}
+    final s=_session;
+    if(s==null) return;
+    if(s.index>=s.cards.length) {
+      _session=null;
+      emit(FlashcardSessionFinished(s.index));
       return;
     }
-    emit(FlashcardSessionActive(
-      card: _deck[_index], index: _index, total: _deck.length,
-    ));
+    emit(FlashcardSessionActive(card:s.cards[s.index],index:s.index,total:s.cards.length,revealed:s.revealed,failure:failure));
   }
 
-  void reveal() {
-    final s = state;
-    if (!_valid || s is! FlashcardSessionActive || s.saving || s.revealed) return;
-    emit(FlashcardSessionActive(
-      card: s.card, index: s.index, total: s.total, revealed: true,
-    ));
+  Future<void> reveal() async {
+    if(_busy || !_allowed || _session==null || _session!.revealed) return;
+    final s=_session!;
+    _busy=true;
+    try {
+      await _store!.reveal(s);
+      if(_allowed) {_session=s.cursor(s.index,true); _show();}
+    } catch (_) {
+      if(_allowed) _show(failure:UnexpectedFailure());
+    } finally {_busy=false;}
   }
 
   Future<void> grade(FlashcardGrade grade) async {
-    final s = state;
-    if (!_valid || s is! FlashcardSessionActive || !s.revealed || s.saving) return;
-    if (_pending != null && _pending!.grade != grade) return;
-    final event = _pending ??= FlashcardReviewEvent(
-      id: _eventId(), cardId: s.card.id, grade: grade, reviewedAt: _clock(),
-    );
-    final generation = _generation;
-    emit(FlashcardSessionActive(
-      card: s.card, index: s.index, total: s.total, revealed: true,
-      saving: true, pendingGrade: grade,
-    ));
-    final result = await _repository.submit([event]);
-    if (!_valid || generation != _generation) return;
-    switch (result) {
-      case Success(:final data):
-        if (data.acknowledged(event.id)) {
-          _pending = null;
-          _index++;
-          _showCurrent();
-        } else {
-          // Permanent rejection or malformed receipt: hide the deck and reload
-          // instead of repeatedly submitting an unavailable card.
-          _pending = null;
-          _deck = const [];
-          emit(FlashcardSessionError(ServerFailure()));
-        }
-      case Error(:final failure):
-        if (_accessFailure(failure)) {
-          invalidate(failure);
-        } else {
-          emit(FlashcardSessionActive(
-            card: s.card, index: s.index, total: s.total, revealed: true,
-            pendingGrade: grade, failure: failure,
-          ));
-        }
+    if(_busy || !_allowed || _session==null || !_session!.revealed) return;
+    final s=_session!,card=s.cards[s.index];
+    _busy=true;
+    emit(FlashcardSessionActive(card:card,index:s.index,total:s.cards.length,revealed:true,saving:true,pendingGrade:grade));
+    try {
+      final event=FlashcardReviewEvent(id:_eventId(),cardId:card.id,grade:grade,reviewedAt:_clock(),
+        contentVersion:card.version,ownerId:_store!.owner);
+      await _store.record(s,event,allowed:()=>_allowed);
+      if(!_allowed) return;
+      _session=s.cursor(s.index+1,false);
+      _show();
+      unawaited(runtime.sync());
+    } catch (_) {
+      if(_allowed) _show(failure:UnexpectedFailure());
+    } finally {
+      _busy=false;
+      if(_same && !_allowed) invalidate(PremiumRequiredFailure());
     }
   }
 
-  static bool _accessFailure(Failure f) =>
-      f is PremiumRequiredFailure || f is EmailUnverifiedFailure || f is AuthFailure;
-
-  /// Must also be called by the shared entitlement lifecycle before routing
-  /// this feature in production, including expiration while a page is open.
-  void invalidate(Failure failure) {
-    _invalidated = true;
-    _generation++;
-    _pending = null;
-    _deck = const [];
-    if (!isClosed) emit(FlashcardSessionError(failure));
+  void _fail(Failure f) {
+    if(f is PremiumRequiredFailure || f is EmailUnverifiedFailure || f is AuthFailure) {
+      invalidate(f);
+    } else if(!isClosed) {emit(FlashcardSessionError(f));}
   }
-
+  void invalidate(Failure failure) {
+    _invalidated=true; _generation++; _session=null;
+    if(!isClosed) emit(FlashcardSessionError(failure));
+    final store=_store;
+    if(store!=null) unawaited(store.clearDeck());
+  }
   @override
   Future<void> close() async {
-    _invalidated = true;
-    _generation++;
-    _pending = null;
-    _deck = const [];
-    await _accountSubscription.cancel();
-    await super.close();
+    _invalidated=true;_generation++;_session=null;
+    runtime.monitor.removeListener(_connectionChanged);
+    await _account.cancel(); await _access.cancel(); await super.close();
   }
 }

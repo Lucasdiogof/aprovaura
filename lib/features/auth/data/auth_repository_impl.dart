@@ -328,6 +328,7 @@ class AuthRepositoryImpl implements AuthRepository {
 
   @override
   Future<Result<void>> deleteAccount() async {
+    final deletingUid = _client.auth.currentUser?.id;
     try {
       // Only throws on a non-2xx response (see FunctionException below) --
       // reaching the next line means the server already deleted the
@@ -335,6 +336,7 @@ class AuthRepositoryImpl implements AuthRepository {
       // from this same call's JWT.
       await _client.functions.invoke('delete-account');
       await _queue?.clearForCurrentUser();
+      if (deletingUid != null) await _cache?.clearFlashcardJournal(deletingUid);
       await _cache?.clearUserData();
       await _cache?.clearProtectedContent();
       await _client.auth.signOut();
