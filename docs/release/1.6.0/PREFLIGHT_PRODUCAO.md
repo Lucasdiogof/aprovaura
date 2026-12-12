@@ -31,3 +31,11 @@ Execução recomendada (após autorização): cada arquivo embrulhado em `begin;
 
 ## 5. Versão
 Atual 1.5.1+18 (Play: produção = versionCode 18; bundles enviados: 10, 14–18). Apple: sem credencial de App Store Connect no cofre; confirmar no painel. Recomendado **1.6.0+19** (maior que qualquer build usado no Play; na Apple, 1.6.0 é versão nova e 19 > 18).
+
+## 6. Implantação em produção (12/12/2026)
+Aplicadas, cada uma em transação própria (`begin; …; commit;`) via `supabase db query -f --yes` (autorização expressa do dono), na ordem M1 → M3, sem `db push`:
+| Arquivo do repositório | Registro em `supabase_migrations.schema_migrations` |
+|---|---|
+| `20270110000100_learning_theory_tracks.sql` | `20270110000100 learning_theory_tracks` |
+| `20270112000300_flashcards_srs.sql` | `20270112000300 flashcards_srs` |
+Pós: 115 tabelas em `public`, 0 sem RLS, 34 funções novas sem EXECUTE para anon/PUBLIC, 0 SECURITY DEFINER sem search_path, 0 grants de tabela a anon; questões 17.021 (md5 idêntico), traduções 33.300, usuários 19, entitlements 11, progresso 589, perfis 17, stats `all` 16.577, fila dirty 0; teoria/flashcards/trilhas com 0 linhas (sem conteúdo sintético). Backup pré-implantação: `C:\dev\backups\aprovaura\20261212_181145\`.
