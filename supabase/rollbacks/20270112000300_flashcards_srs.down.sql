@@ -1,0 +1,22 @@
+-- Safe rollback for development only. Refuse to destroy any stored content or progress.
+-- If data exists, design an archive/restore migration instead; do not truncate.
+do $$
+begin
+ if exists(select 1 from public.flashcards) or exists(select 1 from public.user_flashcard_reviews)
+ or exists(select 1 from public.user_flashcard_state) then
+  raise exception 'flashcards rollback refused: preserve content and review history';
+ end if;
+end $$;
+drop function public.get_flashcard_history(timestamptz,uuid,integer);
+drop function public.set_flashcard_suspended(text,boolean);
+drop function public.get_flashcard_session(uuid,text,text,text,integer,integer);
+drop function public.get_flashcard_overview(text,text);
+drop function public.get_due_summary(text);
+drop function public.content_review_flashcard(text,integer,uuid,boolean);
+drop function public.content_upsert_flashcard(jsonb);
+drop function public.submit_flashcard_reviews(jsonb);
+drop function app_private.flashcard_replay(uuid,text);
+drop function app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz);
+drop function app_private.flashcard_require_access();
+drop table public.user_flashcard_reviews,public.user_flashcard_state,public.flashcard_versions,public.flashcard_translations,public.flashcard_categories,public.flashcards;
+notify pgrst,'reload schema';
