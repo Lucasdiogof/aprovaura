@@ -853,6 +853,503 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0017",
+   "slug": "matematica-progressoes-aritmetica-e-geometrica",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sequências: progressão aritmética e progressão geométrica",
+   "body_md": "## Ideia central\n\nUma **progressão aritmética (PA)** cresce ou decresce somando sempre a mesma **razão**; uma **progressão geométrica (PG)** multiplica sempre pela mesma razão. A PA modela crescimentos lineares (economia fixa por mês, fileiras de cadeiras); a PG modela crescimentos exponenciais (juros compostos, populações, depreciação). Cada uma tem fórmulas para o termo geral e para a soma dos termos.\n\n## Explicação\n\n### Progressão aritmética\n\nSequência em que $a_{n+1} - a_{n} = r$ (constante).\n\n$$a_{n} = a_{1} + (n - 1)r \\qquad S_{n} = \\frac{(a_{1} + a_{n})\\,n}{2}$$\n\n- $r > 0$: crescente; $r < 0$: decrescente; $r = 0$: constante.\n- Cada termo (exceto os extremos) é a **média aritmética** dos vizinhos.\n- Três termos em PA podem ser escritos como $x - r$, $x$, $x + r$, o que simplifica problemas.\n\n**Demonstração da soma**: escrevendo $S_{n}$ na ordem normal e na ordem inversa e somando termo a termo, cada par dá $a_{1} + a_{n}$; há $n$ pares, logo $2S_{n} = n(a_{1} + a_{n})$.\n\n### Progressão geométrica\n\nSequência em que $\\dfrac{a_{n+1}}{a_{n}} = q$ (constante), com termos não nulos.\n\n$$a_{n} = a_{1}\\,q^{n-1} \\qquad S_{n} = \\frac{a_{1}(q^{n} - 1)}{q - 1} \\quad (q \\neq 1)$$\n\n- Se $q = 1$, todos os termos são iguais e $S_{n} = n\\,a_{1}$; a fórmula acima não se aplica (divisão por zero).\n- Cada termo (exceto os extremos) tem módulo igual à **média geométrica** dos vizinhos: $a_{n}^{2} = a_{n-1}a_{n+1}$.\n- $q > 1$ com $a_{1} > 0$: crescente; $0 < q < 1$ com $a_{1} > 0$: decrescente; $q < 0$: os sinais alternam (oscilante).\n\n### Soma infinita de uma PG\n\nSe $\\lvert q\\rvert < 1$, os termos tendem a zero e a soma de infinitos termos converge:\n\n$$S_{\\infty} = \\frac{a_{1}}{1 - q}$$\n\nSe $\\lvert q\\rvert \\geq 1$ (e $a_{1} \\neq 0$), a soma infinita **não existe** como número. É um erro clássico aplicar a fórmula com $q = 2$.\n\n### Ligação com outras áreas\n\n- Juros simples geram montantes em PA; juros compostos, em PG.\n- Dízimas periódicas podem ser vistas como somas infinitas de PG: $0{,}333\\dots = \\frac{3}{10} + \\frac{3}{100} + \\dots = \\frac{3/10}{1 - 1/10} = \\frac{1}{3}$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $a_{n} = a_{1} + (n-1)r$ | PA |\n| $S_{n} = (a_{1} + a_{n})n/2$ | PA |\n| $a_{n} = a_{1}q^{n-1}$ | PG |\n| $S_{n} = a_{1}(q^{n} - 1)/(q - 1)$ | PG com $q \\neq 1$ |\n| $S_{\\infty} = a_{1}/(1 - q)$ | PG com $\\lvert q\\rvert < 1$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: termo geral da PA\n\nNa PA $(5, 9, 13, \\dots)$: $r = 4$ e $a_{20} = 5 + 19 \\cdot 4 = 81$.\n\n### Exemplo 2: soma de Gauss\n\nSoma dos inteiros de 1 a 100: $\\dfrac{(1 + 100) \\cdot 100}{2} = 5050$.\n\n### Exemplo 3: economia mensal\n\nUma pessoa guarda 50 reais no 1º mês e aumenta 10 reais a cada mês. Em 12 meses: $a_{12} = 50 + 11 \\cdot 10 = 160$; total $\\dfrac{(50 + 160) \\cdot 12}{2} = 1260$ reais.\n\n### Exemplo 4: PG\n\nNa PG $(3, 6, 12, \\dots)$: $a_{8} = 3 \\cdot 2^{7} = 384$; $S_{8} = \\dfrac{3(2^{8} - 1)}{2 - 1} = 765$.\n\n### Exemplo 5: soma infinita\n\n$1 + \\frac{1}{2} + \\frac{1}{4} + \\dots$ tem $a_{1} = 1$ e $q = \\frac{1}{2}$: $S_{\\infty} = \\dfrac{1}{1 - 1/2} = 2$.\n\n### Exemplo 6: três termos em PA\n\nTrês números em PA somam 15 e têm produto 80. Com $x - r$, $x$, $x + r$: $3x = 15$, então $x = 5$; $(5 - r) \\cdot 5 \\cdot (5 + r) = 80$, ou $25 - r^{2} = 16$, logo $r = \\pm 3$. Os números são 2, 5 e 8 (em uma ordem ou na outra).\n\n## Aplicações práticas\n\n- Planejamento de economias com aumento fixo (PA) e juros compostos (PG).\n- Disposição de assentos em teatros e estádios (PA).\n- Crescimento de bactérias, depreciação de bens e meia-vida (PG).\n\n## Erros comuns\n\n- Usar $a_{1} + nr$ em vez de $a_{1} + (n - 1)r$.\n- Aplicar a soma infinita com $\\lvert q\\rvert \\geq 1$.\n- Usar a fórmula da soma da PG com $q = 1$.\n- Confundir PA com PG ao ler \"aumenta 10%\" (isso é multiplicar por 1,1: PG).\n\n## Pontos importantes para provas\n\n- \"Aumenta x unidades\" indica PA; \"aumenta x%\" indica PG.\n- Termos simétricos facilitam problemas de três ou cinco termos.\n- A soma infinita aparece em problemas de figuras que se repetem (quadrados dentro de quadrados) e de dízimas.\n\n## Em resumo\n\n- PA: soma a razão; $a_{n} = a_{1} + (n-1)r$; $S_{n} = (a_{1} + a_{n})n/2$.\n- PG: multiplica a razão; $a_{n} = a_{1}q^{n-1}$; $S_{n} = a_{1}(q^{n} - 1)/(q - 1)$, se $q \\neq 1$.\n- Soma infinita da PG só existe se $\\lvert q\\rvert < 1$: $a_{1}/(1 - q)$.\n- Termos do meio: média aritmética (PA) ou geométrica (PG).",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.2: Arithmetic Sequences.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.3: Geometric Sequences.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-3-geometric-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.4: Series and Their Notations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-4-series-and-their-notations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "eaf55158-60df-41a1-a5e4-06a810df3d53",
+   "topic_key": "matematica.sequencias.progressoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0018",
+   "slug": "matematica-contagem-principio-fundamental-e-permutacoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória: princípio fundamental da contagem, fatorial e permutações",
+   "body_md": "## Ideia central\n\nA **análise combinatória** conta possibilidades sem listar uma a uma. A ferramenta básica é o **princípio fundamental da contagem**: se uma escolha é feita em etapas independentes, o total é o **produto** das opções de cada etapa. Quando se trata de **ordenar** todos os elementos de um grupo, o produto vira um **fatorial**: são as **permutações**.\n\n## Explicação\n\n### Princípio multiplicativo\n\nSe uma tarefa tem uma etapa com $m$ opções e, para cada uma, outra etapa com $n$ opções, o total é $m \\cdot n$. Vale para qualquer número de etapas.\n\n### Princípio aditivo\n\nSe as possibilidades se dividem em casos **que não se sobrepõem**, o total é a **soma** dos casos. Exemplo: ir de ônibus (3 linhas) **ou** de metrô (2 linhas) dá $3 + 2 = 5$ maneiras.\n\nRegra prática: \"e\" (etapas sucessivas) multiplica; \"ou\" (casos separados) soma.\n\n### Fatorial\n\n$$n! = n \\cdot (n - 1) \\cdot (n - 2) \\cdots 2 \\cdot 1 \\qquad 0! = 1$$\n\nA convenção $0! = 1$ mantém as fórmulas coerentes (existe exatamente uma maneira de ordenar zero objetos). Simplifique antes de multiplicar: $\\dfrac{10!}{8!} = 10 \\cdot 9 = 90$.\n\n### Permutação simples\n\nNúmero de maneiras de ordenar $n$ elementos **distintos**:\n\n$$P_{n} = n!$$\n\n### Permutação com repetição\n\nSe há $n$ elementos com um tipo repetido $a$ vezes, outro $b$ vezes etc.:\n\n$$P_{n}^{a, b, \\dots} = \\frac{n!}{a!\\,b!\\cdots}$$\n\nDivide-se porque trocar entre si elementos iguais não gera arranjo novo. É a fórmula para **anagramas** de palavras com letras repetidas.\n\n### Permutação circular\n\nPara dispor $n$ pessoas **ao redor de uma mesa redonda**, quando só importa a posição relativa:\n\n$$PC_{n} = (n - 1)!$$\n\nFixa-se uma pessoa e permutam-se as demais, porque girar todos juntos não cria disposição nova.\n\n### Restrições\n\n- **Elementos juntos**: trate o bloco como um único elemento e depois permute dentro do bloco.\n- **Elementos separados**: total menos os casos em que estão juntos (contagem pelo complementar).\n- **Posições fixas**: preencha primeiro as posições restritas.\n\n## Fórmulas e condições\n\n| Situação | Fórmula |\n|---|---|\n| Etapas sucessivas | produto das opções |\n| Casos disjuntos | soma dos casos |\n| Ordenar $n$ distintos | $n!$ |\n| Com repetições | $n!/(a!\\,b!\\cdots)$ |\n| Em círculo (só posição relativa) | $(n-1)!$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: senhas\n\nUma senha tem 2 letras (26 opções cada) seguidas de 3 algarismos (10 opções cada), com repetição permitida: $26^{2} \\cdot 10^{3} = 676\\,000$ senhas. Sem repetir letras nem algarismos: $26 \\cdot 25 \\cdot 10 \\cdot 9 \\cdot 8 = 468\\,000$.\n\n### Exemplo 2: números com restrição\n\nQuantos números de 3 algarismos distintos podem ser formados com 1, 2, 3, 4 e 5? $5 \\cdot 4 \\cdot 3 = 60$. Quantos são pares? O último algarismo é 2 ou 4 (2 opções); depois, $4 \\cdot 3$ para os outros: $2 \\cdot 4 \\cdot 3 = 24$.\n\n### Exemplo 3: anagramas\n\nA palavra AMOR tem $4! = 24$ anagramas. ARARA (A três vezes, R duas): $\\dfrac{5!}{3!\\,2!} = 10$.\n\n### Exemplo 4: juntos e separados\n\nCinco pessoas numa fila, com Ana e Bia **juntas**: bloco (Ana-Bia) mais 3 pessoas são 4 elementos: $4! \\cdot 2! = 48$. Com Ana e Bia **separadas**: $5! - 48 = 72$.\n\n### Exemplo 5: mesa redonda\n\nSeis amigos numa mesa redonda: $(6 - 1)! = 120$ disposições.\n\n### Exemplo 6: \"ou\"\n\nUm restaurante oferece 3 entradas e 4 pratos principais, ou um menu executivo com 5 combinações prontas. Total de refeições: $3 \\cdot 4 + 5 = 17$.\n\n## Aplicações práticas\n\n- Placas de veículos, senhas e códigos de segurança.\n- Organização de filas, escalas e tabelas de jogos.\n- Base para calcular probabilidades em casos equiprováveis.\n\n## Erros comuns\n\n- Somar quando deveria multiplicar (e vice-versa).\n- Esquecer de dividir pelos fatoriais das repetições.\n- Tratar disposição em círculo como fila.\n- Ignorar a restrição de \"algarismos distintos\" ou do primeiro algarismo não poder ser zero.\n- Contar duas vezes casos que se sobrepõem no princípio aditivo.\n\n## Pontos importantes para provas\n\n- Comece pelas posições com restrição.\n- \"Pelo menos um\" ou \"separados\" costumam ser mais fáceis pelo complementar.\n- Placas e senhas: atenção à repetição permitida ou não.\n\n## Em resumo\n\n- Etapas: multiplique; casos disjuntos: some.\n- $n!$ ordena $n$ objetos distintos; $0! = 1$.\n- Repetições: divida por $a!\\,b!\\cdots$.\n- Círculo: $(n-1)!$.\n- Juntos: bloco; separados: total menos juntos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.5: Counting Principles.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 7.2: Permutations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "17a0936f-4a79-47a2-9d8d-7b40c17c46bb",
+   "topic_key": "matematica.combinatoria.contagem_permutacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0019",
+   "slug": "matematica-arranjos-combinacoes-e-binomio",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória: arranjos, combinações e binômio de Newton",
+   "body_md": "## Ideia central\n\nAo escolher $p$ elementos de um grupo de $n$, a pergunta decisiva é: **a ordem importa?** Se importa (pódio, cargos diferentes, senhas), contam-se **arranjos**; se não importa (comissões, grupos, apostas), contam-se **combinações**. As combinações também aparecem como coeficientes no **binômio de Newton** e no **triângulo de Pascal**.\n\n## Explicação\n\n### Arranjos simples\n\nEscolher e ordenar $p$ elementos distintos entre $n$ (com $0 \\leq p \\leq n$):\n\n$$A_{n,p} = \\frac{n!}{(n - p)!} = n(n - 1)\\cdots(n - p + 1)$$\n\nÉ o princípio multiplicativo com $p$ etapas e opções diminuindo.\n\n### Combinações simples\n\nEscolher $p$ elementos entre $n$, **sem** importar a ordem:\n\n$$C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!\\,(n - p)!}$$\n\nRelação com arranjos: cada grupo de $p$ elementos pode ser ordenado de $p!$ maneiras, então $C_{n,p} = \\dfrac{A_{n,p}}{p!}$.\n\n**Teste prático**: troque a ordem de dois elementos escolhidos. Se o resultado muda (presidente e vice trocados), é arranjo; se não muda (a mesma comissão), é combinação.\n\n### Propriedades das combinações\n\n- $\\binom{n}{0} = \\binom{n}{n} = 1$ e $\\binom{n}{1} = n$.\n- **Complementares**: $\\binom{n}{p} = \\binom{n}{n - p}$ (escolher quem entra equivale a escolher quem fica de fora).\n- **Relação de Stifel**: $\\binom{n}{p} + \\binom{n}{p+1} = \\binom{n+1}{p+1}$, base do triângulo de Pascal.\n- Soma de uma linha: $\\binom{n}{0} + \\binom{n}{1} + \\dots + \\binom{n}{n} = 2^{n}$ (número de subconjuntos de um conjunto com $n$ elementos).\n\n### Binômio de Newton\n\n$$(a + b)^{n} = \\sum_{k=0}^{n}\\binom{n}{k}a^{n-k}b^{k}$$\n\nO **termo geral** é $T_{k+1} = \\binom{n}{k}a^{n-k}b^{k}$. A expansão tem $n + 1$ termos. Para $(a - b)^{n}$, os sinais alternam.\n\n### Triângulo de Pascal\n\nLinhas $n = 0, 1, 2, \\dots$ com os valores $\\binom{n}{p}$; cada número é a soma dos dois acima dele (Stifel):\n\n| $n$ | coeficientes |\n|---|---|\n| 0 | 1 |\n| 1 | 1 1 |\n| 2 | 1 2 1 |\n| 3 | 1 3 3 1 |\n| 4 | 1 4 6 4 1 |\n\n### Combinações com restrições\n\n- \"Pelo menos um\" de certo tipo: total menos os casos com nenhum.\n- Grupos com composição definida (2 homens e 3 mulheres): multiplique as combinações de cada parte.\n\n## Fórmulas e condições\n\n| Situação | Fórmula |\n|---|---|\n| Ordem importa | $A_{n,p} = n!/(n-p)!$ |\n| Ordem não importa | $C_{n,p} = n!/(p!(n-p)!)$ |\n| Complementares | $\\binom{n}{p} = \\binom{n}{n-p}$ |\n| Termo geral do binômio | $\\binom{n}{k}a^{n-k}b^{k}$ |\n\nTodas para $0 \\leq p \\leq n$ inteiros, com elementos distintos e sem repetição.\n\n## Exemplo resolvido\n\n### Exemplo 1: pódio e comissão\n\nEntre 10 atletas:\n\n- pódio (ouro, prata, bronze): $A_{10,3} = 10 \\cdot 9 \\cdot 8 = 720$;\n- comissão de 3 representantes iguais: $C_{10,3} = \\dfrac{720}{3!} = 120$.\n\n### Exemplo 2: composição definida\n\nUma comissão de 4 pessoas deve ter 2 professores (entre 5) e 2 alunos (entre 8): $\\binom{5}{2}\\binom{8}{2} = 10 \\cdot 28 = 280$.\n\n### Exemplo 3: pelo menos um\n\nDe 6 homens e 4 mulheres, quantas comissões de 3 têm pelo menos uma mulher? Total: $\\binom{10}{3} = 120$. Sem mulheres: $\\binom{6}{3} = 20$. Resposta: $100$.\n\n### Exemplo 4: aposta\n\nNuma loteria em que se escolhem 6 números entre 60, o número de apostas simples possíveis é $\\binom{60}{6} = 50\\,063\\,860$.\n\n### Exemplo 5: binômio\n\nCoeficiente de $x^{3}$ em $(x + 2)^{5}$: termo com $a = x$, $b = 2$ e $n - k = 3$, logo $k = 2$: $\\binom{5}{2} \\cdot 2^{2} = 10 \\cdot 4 = 40$.\n\n### Exemplo 6: apertos de mão\n\nNuma reunião com 12 pessoas, cada par se cumprimenta uma vez: $\\binom{12}{2} = 66$ apertos de mão.\n\n## Aplicações práticas\n\n- Loterias, formação de equipes e escolha de cardápios.\n- Probabilidade em casos equiprováveis: número de casos favoráveis sobre total.\n- Genética e química (combinações de alelos e de átomos).\n\n## Erros comuns\n\n- Usar arranjo quando a ordem não importa (resultado $p!$ vezes maior).\n- Somar combinações de partes que deveriam ser multiplicadas.\n- Esquecer que \"pelo menos\" é mais fácil pelo complementar.\n- No binômio, contar o termo de posição $k + 1$ como $k$.\n\n## Pontos importantes para provas\n\n- Pergunta-chave: trocar a ordem muda o resultado?\n- $\\binom{n}{2} = \\frac{n(n-1)}{2}$ aparece em apertos de mão, jogos entre times e segmentos entre pontos.\n- Loterias são contexto frequente para combinações e probabilidade.\n\n## Em resumo\n\n- Ordem importa: arranjo $n!/(n-p)!$.\n- Ordem não importa: combinação $n!/(p!(n-p)!)$.\n- $\\binom{n}{p} = \\binom{n}{n-p}$; soma da linha $n$ é $2^{n}$.\n- Binômio: termo geral $\\binom{n}{k}a^{n-k}b^{k}$; coeficientes no triângulo de Pascal.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.5: Counting Principles.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 7.3: Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.6: Binomial Theorem.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-6-binomial-theorem",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "17a0936f-4a79-47a2-9d8d-7b40c17c46bb",
+   "topic_key": "matematica.combinatoria.arranjos_combinacoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0020",
+   "slug": "matematica-estatistica-medidas-de-tendencia-e-dispersao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Estatística: média, mediana, moda e medidas de dispersão",
+   "body_md": "## Ideia central\n\nA **estatística descritiva** resume conjuntos de dados com poucos números. As **medidas de tendência central** (média, mediana, moda) dizem em torno de que valor os dados se concentram; as **medidas de dispersão** (amplitude, variância, desvio padrão) dizem o quanto eles se espalham. Escolher a medida certa depende do tipo de dado e da presença de valores extremos.\n\n## Explicação\n\n### Tipos de variável\n\n- **Qualitativas**: categorias (cor preferida, cidade). Faz sentido falar em moda, mas não em média.\n- **Quantitativas**: números (altura, idade, nota). Admitem média, mediana e dispersão.\n\n### Medidas de tendência central\n\n- **Média aritmética**: soma dos valores dividida pela quantidade, $\\bar{x} = \\dfrac{x_{1} + \\dots + x_{n}}{n}$.\n- **Média ponderada**: $\\bar{x} = \\dfrac{\\sum p_{i}x_{i}}{\\sum p_{i}}$, quando os valores têm pesos (ou frequências) diferentes.\n- **Mediana**: valor central dos dados **ordenados**. Com $n$ ímpar, é o termo de posição $\\frac{n+1}{2}$; com $n$ par, é a média dos dois termos centrais.\n- **Moda**: valor mais frequente. Pode não existir (todos com a mesma frequência) ou haver mais de uma.\n\nA média é **sensível a valores extremos**; a mediana, não. Em salários e preços de imóveis, em que há poucos valores muito altos, a mediana costuma representar melhor o \"típico\".\n\n### Medidas de dispersão\n\n- **Amplitude**: maior valor menos o menor.\n- **Variância** (populacional): média dos quadrados dos desvios em relação à média,\n\n$$\\sigma^{2} = \\frac{\\sum (x_{i} - \\bar{x})^{2}}{n}$$\n\n- **Desvio padrão**: $\\sigma = \\sqrt{\\sigma^{2}}$, na mesma unidade dos dados.\n\nQuando os dados são uma **amostra** usada para estimar uma população, divide-se por $n - 1$ em vez de $n$ (variância amostral). O enunciado deve indicar qual usar; no ensino médio e no ENEM, a forma com $n$ é a mais comum.\n\nDesvio padrão pequeno indica dados homogêneos, próximos da média. O **coeficiente de variação** $\\frac{\\sigma}{\\bar{x}}$ compara a dispersão de conjuntos com médias diferentes.\n\n### Efeito de transformações\n\nSe todos os valores forem somados de uma constante $c$, a média aumenta $c$ e o desvio padrão **não muda**. Se todos forem multiplicados por $k$, a média fica multiplicada por $k$ e o desvio padrão por $\\lvert k\\rvert$.\n\n### Gráficos e tabelas\n\nTabelas de frequência, gráficos de barras, de setores (pizza), histogramas e gráficos de linha. No gráfico de setores, cada fatia corresponde a $\\frac{\\text{frequência}}{\\text{total}} \\cdot 360^\\circ$.\n\n## Fórmulas e condições\n\n| Medida | Expressão ou regra |\n|---|---|\n| Média | $\\sum x_{i}/n$ |\n| Ponderada | $\\sum p_{i}x_{i}/\\sum p_{i}$ |\n| Mediana | termo central com dados ordenados |\n| Variância populacional | $\\sum (x_{i} - \\bar{x})^{2}/n$ |\n| Desvio padrão | raiz da variância |\n\n## Exemplo resolvido\n\n### Exemplo 1: média, mediana e moda\n\nNotas: 4, 7, 7, 8, 9.\n\n1. Média: $\\frac{35}{5} = 7$.\n2. Mediana: 7 (terceiro termo).\n3. Moda: 7.\n\n### Exemplo 2: efeito de um valor extremo\n\nSalários (mil reais) de 6 funcionários: 2, 2, 3, 3, 4, 22.\n\n1. Média: $\\frac{36}{6} = 6$.\n2. Mediana: $\\frac{3 + 3}{2} = 3$.\n3. A média é puxada pelo salário de 22; a mediana descreve melhor o salário típico.\n\n### Exemplo 3: média ponderada\n\nUma prova tem peso 2, um trabalho peso 1 e um seminário peso 3. Notas 6, 9 e 8: $\\bar{x} = \\dfrac{12 + 9 + 24}{6} = 7{,}5$.\n\n### Exemplo 4: desvio padrão\n\nDados: 2, 4, 4, 4, 5, 5, 7, 9 (população).\n\n1. Média: $\\frac{40}{8} = 5$.\n2. Desvios ao quadrado: 9, 1, 1, 1, 0, 0, 4, 16; soma 32.\n3. Variância: $\\frac{32}{8} = 4$; desvio padrão: 2.\n\n### Exemplo 5: qual turma é mais regular?\n\nTurma A: média 7, desvio padrão 0,5. Turma B: média 7, desvio padrão 2. Mesma média, mas A é mais homogênea.\n\n### Exemplo 6: nota necessária\n\nUm aluno tem notas 6, 7 e 8 e quer média 7,5 em quatro provas. Precisa de $4 \\cdot 7{,}5 - 21 = 9$ na quarta prova.\n\n## Aplicações práticas\n\n- Indicadores sociais (renda mediana, IDH), pesquisas eleitorais e de opinião.\n- Controle de qualidade (variação de peso de produtos).\n- Notas, médias escolares e critérios de aprovação.\n\n## Erros comuns\n\n- Calcular a mediana sem ordenar os dados.\n- Usar média para variáveis qualitativas.\n- Esquecer os pesos na média ponderada.\n- Confundir desvio padrão com variância (unidades diferentes).\n- Achar que somar uma constante altera o desvio padrão.\n\n## Pontos importantes para provas\n\n- ENEM: leitura de tabelas e gráficos, mediana com número par de dados e comparação de regularidade por desvio padrão.\n- Média \"necessária\" em provas: total desejado menos o que já se tem.\n- Valores extremos afetam a média, não a mediana.\n\n## Em resumo\n\n- Média, mediana e moda descrevem o centro; mediana resiste a extremos.\n- Variância e desvio padrão medem o espalhamento; população usa $n$, amostra usa $n - 1$.\n- Somar constante muda a média, não o desvio; multiplicar muda os dois.\n- Escolha a medida conforme o tipo de dado e a presença de valores extremos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 8.3: Mean, Median and Mode.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-3-mean-median-and-mode",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 8.4: Range and Standard Deviation.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-4-range-and-standard-deviation",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "847f1a39-37fd-46ae-9005-51f6fd129221",
+   "topic_key": "matematica.estatistica.medidas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0021",
+   "slug": "matematica-financeira-juros-simples-e-compostos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Matemática financeira: juros simples, juros compostos e taxas equivalentes",
+   "body_md": "## Ideia central\n\n**Juros** são a remuneração pelo uso do dinheiro ao longo do tempo. No regime **simples**, os juros de cada período são calculados sobre o capital inicial e o montante cresce em progressão aritmética. No regime **composto**, os juros de cada período entram no saldo e passam a render juros (\"juros sobre juros\"), e o montante cresce em progressão geométrica. Quase todas as operações financeiras reais usam juros compostos.\n\n## Explicação\n\n### Termos básicos\n\n- **Capital** ($C$): valor aplicado ou emprestado no início.\n- **Taxa** ($i$): percentual por período, usado na forma decimal ($5\\% = 0{,}05$).\n- **Tempo** ($t$ ou $n$): número de períodos, **na mesma unidade da taxa**.\n- **Juros** ($J$) e **montante** ($M = C + J$).\n\n### Juros simples\n\n$$J = C \\cdot i \\cdot t \\qquad M = C(1 + i\\,t)$$\n\nO montante cresce linearmente com o tempo (gráfico em reta). Taxas **proporcionais** são equivalentes em juros simples: 2% ao mês correspondem a 24% ao ano.\n\n### Juros compostos\n\n$$M = C(1 + i)^{n} \\qquad J = M - C$$\n\nO montante cresce exponencialmente. O fator $(1 + i)$ é o **fator de correção** de cada período.\n\n### Taxas equivalentes (compostos)\n\nEm juros compostos, taxas **não** se convertem dividindo ou multiplicando. Duas taxas são equivalentes quando produzem o mesmo montante no mesmo prazo:\n\n$$1 + i_{a} = (1 + i_{m})^{12}$$\n\nPor exemplo, 1% ao mês equivale a cerca de 12,68% ao ano, e não a 12%.\n\n### Comparação\n\n| Prazo | Simples × compostos (mesma taxa) |\n|---|---|\n| Menos de 1 período | simples rende mais |\n| Exatamente 1 período | iguais |\n| Mais de 1 período | compostos rendem mais |\n\n### Descontos e parcelamentos (noções)\n\n- **Valor presente**: quanto vale hoje uma quantia futura: $C = \\dfrac{M}{(1 + i)^{n}}$.\n- Comparar \"à vista com desconto\" e \"parcelado\" exige trazer as parcelas ao mesmo instante (valor presente) com a taxa de juros que se poderia obter.\n\n### Inflação e juros reais\n\nSe uma aplicação rende taxa nominal $i$ e a inflação no período é $\\pi$, o ganho real $r$ satisfaz\n\n$$1 + r = \\frac{1 + i}{1 + \\pi}$$\n\nA subtração $i - \\pi$ é só uma aproximação, razoável para taxas pequenas.\n\n### Condições e convenções\n\n- Taxa e tempo na mesma unidade (mês com mês, ano com ano).\n- As fórmulas supõem taxa constante e nenhum depósito ou retirada no meio do prazo.\n- Tributos e tarifas, quando existem, reduzem o rendimento líquido e não estão nas fórmulas.\n- Arredonde valores em reais só no final, com duas casas.\n\n## Fórmulas e condições\n\n| Resultado | Fórmula |\n|---|---|\n| Juros simples | $M = C(1 + it)$ |\n| Juros compostos | $M = C(1 + i)^{n}$ |\n| Equivalência mensal-anual | $1 + i_{a} = (1 + i_{m})^{12}$ |\n| Valor presente | $C = M/(1 + i)^{n}$ |\n| Taxa real | $1 + r = (1 + i)/(1 + \\pi)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: juros simples\n\nCapital de 2 000 reais a 3% ao mês por 5 meses: $J = 2000 \\cdot 0{,}03 \\cdot 5 = 300$ reais; $M = 2300$ reais.\n\n### Exemplo 2: juros compostos\n\nMesmo capital, taxa e prazo em juros compostos:\n\n$$M = 2000 \\cdot 1{,}03^{5} \\approx 2000 \\cdot 1{,}159274 \\approx 2318{,}55\\ \\text{reais}$$\n\nJuros de cerca de 318,55 reais, mais que no regime simples.\n\n### Exemplo 3: taxa equivalente\n\n$1{,}01^{12} \\approx 1{,}126825$: 1% ao mês equivale a cerca de 12,68% ao ano.\n\n### Exemplo 4: à vista ou a prazo?\n\nUma loja oferece um produto por 1 000 reais à vista ou em duas parcelas de 520 reais (uma no ato e outra em 1 mês). Quem tem o dinheiro aplicado a 2% ao mês: valor presente da opção a prazo $= 520 + \\dfrac{520}{1{,}02} \\approx 520 + 509{,}80 = 1029{,}80$. Como é maior que 1 000, a compra à vista é mais vantajosa.\n\n### Exemplo 5: ganho real\n\nUma aplicação rendeu 10% num ano com inflação de 4%. Ganho real: $\\dfrac{1{,}10}{1{,}04} - 1 \\approx 5{,}77\\%$ (a subtração simples daria 6%).\n\n### Exemplo 6: dobrar o capital\n\nEm quantos meses um capital dobra a 2% ao mês (compostos)? $1{,}02^{n} = 2$, logo $n = \\dfrac{\\log 2}{\\log 1{,}02} \\approx 35$ meses.\n\n## Aplicações práticas\n\n- Poupança, CDB, financiamentos, cartão de crédito e cheque especial (juros compostos).\n- Comparar ofertas de parcelamento.\n- Entender o efeito da inflação sobre o poder de compra.\n\n## Erros comuns\n\n- Usar taxa anual com tempo em meses.\n- Converter taxas compostas dividindo por 12.\n- Usar a taxa em porcentagem (3) em vez de decimal (0,03).\n- Achar que juros compostos rendem sempre mais, mesmo em prazo menor que um período.\n- Calcular ganho real subtraindo taxas sem saber que é uma aproximação.\n\n## Pontos importantes para provas\n\n- ENEM traz decisões de compra, financiamento e comparação de investimentos.\n- Muitas questões fornecem potências prontas, como $1{,}02^{12} \\approx 1{,}27$.\n- Juros simples: reta; compostos: curva exponencial.\n\n## Em resumo\n\n- Simples: $M = C(1 + it)$; compostos: $M = C(1 + i)^{n}$.\n- Taxa e tempo na mesma unidade.\n- Taxas compostas equivalentes: $(1 + i_{m})^{12} = 1 + i_{a}$.\n- Valor presente compara pagamentos em datas diferentes.\n- Juros reais descontam a inflação por divisão de fatores.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 6.3: Simple Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 6.4: Compound Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "47f9a514-4c99-4d8b-acb4-f9a8f8740916",
+   "topic_key": "matematica.financeira.juros",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0022",
+   "slug": "matematica-conjuntos-operacoes-e-diagramas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Conjuntos: notação, subconjuntos, operações e diagramas de Venn",
+   "body_md": "## Ideia central\n\nUm **conjunto** é uma coleção bem definida de elementos. A linguagem dos conjuntos (pertinência, inclusão, união, interseção, diferença e complementar) organiza raciocínios de classificação e contagem. Com **diagramas de Venn** e a fórmula da união, resolvem-se problemas de pesquisa do tipo \"quantos gostam de A, de B, de ambos ou de nenhum\".\n\n## Explicação\n\n### Notação\n\n- **Pertinência** (entre elemento e conjunto): $2 \\in \\{1, 2, 3\\}$ e $5 \\notin \\{1, 2, 3\\}$.\n- **Inclusão** (entre conjuntos): $A \\subset B$ quando todo elemento de $A$ está em $B$.\n- **Conjunto vazio** $\\varnothing$: não tem elementos e está contido em qualquer conjunto.\n- Dois conjuntos são **iguais** quando têm os mesmos elementos; ordem e repetição não importam: $\\{1, 2, 2\\} = \\{2, 1\\}$.\n\nAtenção à diferença entre $\\in$ e $\\subset$: $\\{1\\} \\subset \\{1, 2\\}$, mas $\\{1\\} \\notin \\{1, 2\\}$ (a menos que o conjunto $\\{1\\}$ seja ele mesmo um elemento).\n\n### Subconjuntos e conjunto das partes\n\nUm conjunto com $n$ elementos tem $2^{n}$ subconjuntos (cada elemento entra ou não), incluindo $\\varnothing$ e o próprio conjunto. O conjunto de todos eles é o **conjunto das partes**, $\\mathcal{P}(A)$.\n\n### Operações\n\n| Operação | Símbolo | Elementos |\n|---|---|---|\n| União | $A \\cup B$ | que estão em $A$ **ou** em $B$ (ou em ambos) |\n| Interseção | $A \\cap B$ | que estão em $A$ **e** em $B$ |\n| Diferença | $A - B$ | que estão em $A$ e **não** em $B$ |\n| Complementar | $A^{c}$ ou $\\overline{A}$ | do universo $U$ que não estão em $A$ |\n\nConjuntos com $A \\cap B = \\varnothing$ são **disjuntos**. Em geral, $A - B \\neq B - A$.\n\n**Leis de De Morgan**: $(A \\cup B)^{c} = A^{c} \\cap B^{c}$ e $(A \\cap B)^{c} = A^{c} \\cup B^{c}$.\n\n### Número de elementos da união\n\n$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$\n\nSubtrai-se a interseção porque ela foi contada duas vezes. Só se pode somar diretamente quando os conjuntos são disjuntos.\n\n### Estratégia com diagramas\n\nPreencha o diagrama de Venn **de dentro para fora**: primeiro a interseção, depois \"só A\" e \"só B\", por fim quem está fora de todos. \"Gosta de A\" inclui quem gosta de A e de B; \"gosta só de A\" não.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ | conjuntos finitos |\n| Número de subconjuntos $2^{n}$ | conjunto com $n$ elementos |\n| De Morgan | complementos em relação ao mesmo universo |\n\n## Exemplo resolvido\n\n### Exemplo 1: operações\n\n$A = \\{1, 2, 3, 4\\}$ e $B = \\{3, 4, 5\\}$: $A \\cup B = \\{1, 2, 3, 4, 5\\}$; $A \\cap B = \\{3, 4\\}$; $A - B = \\{1, 2\\}$; $B - A = \\{5\\}$.\n\n### Exemplo 2: pesquisa\n\nNuma turma de 40 alunos, 25 gostam de futebol, 18 de vôlei e 8 de ambos.\n\n1. Pelo menos um: $25 + 18 - 8 = 35$.\n2. Nenhum: $40 - 35 = 5$.\n3. Só futebol: $25 - 8 = 17$; só vôlei: $18 - 8 = 10$.\n\n### Exemplo 3: subconjuntos\n\n$A = \\{a, b, c\\}$ tem $2^{3} = 8$ subconjuntos: $\\varnothing$, $\\{a\\}$, $\\{b\\}$, $\\{c\\}$, $\\{a, b\\}$, $\\{a, c\\}$, $\\{b, c\\}$ e $\\{a, b, c\\}$.\n\n### Exemplo 4: descobrindo a interseção\n\nNuma pesquisa com 200 pessoas, 120 leem jornal, 90 leem revista e 30 não leem nenhum. Leitores de pelo menos um: $170$. Então $120 + 90 - x = 170$, e $x = 40$ leem os dois.\n\n### Exemplo 5: De Morgan em palavras\n\n\"Não é verdade que o aluno estuda Física ou Química\" equivale a \"o aluno não estuda Física **e** não estuda Química\": o complementar da união é a interseção dos complementares.\n\n## Aplicações práticas\n\n- Pesquisas de mercado e de opinião.\n- Filtros de busca e bancos de dados (consultas com \"e\", \"ou\" e \"não\").\n- Classificação de dados em categorias que se sobrepõem.\n\n## Erros comuns\n\n- Somar $n(A) + n(B)$ sem descontar a interseção.\n- Confundir \"gosta de A\" com \"gosta só de A\".\n- Usar $\\in$ entre conjuntos e $\\subset$ entre elemento e conjunto.\n- Esquecer as pessoas fora de todos os conjuntos.\n- Esquecer o vazio e o próprio conjunto ao contar subconjuntos.\n\n## Pontos importantes para provas\n\n- Diagramas preenchidos do centro para fora resolvem quase todas as questões.\n- A fórmula da união também serve para descobrir a interseção.\n- Concursos cobram notação ($\\in$, $\\subset$, complementar) e De Morgan.\n\n## Em resumo\n\n- Pertinência ($\\in$) liga elemento a conjunto; inclusão ($\\subset$), conjunto a conjunto.\n- União: \"ou\"; interseção: \"e\"; diferença: \"está em A e não em B\".\n- $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.\n- $n$ elementos geram $2^{n}$ subconjuntos.\n- De Morgan transforma complementar de união em interseção de complementares.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 1.4: Set Operations with Two Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e60b341c-e9bd-4e61-8d78-7710a0b79d34",
+   "topic_key": "matematica.conjuntos.operacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0023",
+   "slug": "matematica-conjuntos-tres-conjuntos-e-intervalos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Conjuntos: problemas com três conjuntos e intervalos reais",
+   "body_md": "## Ideia central\n\nCom **três conjuntos**, o diagrama de Venn tem oito regiões, e a contagem exige o **princípio da inclusão-exclusão**: somam-se os conjuntos, subtraem-se as interseções duas a duas e soma-se de volta a interseção tripla. Os **intervalos reais** são conjuntos infinitos de números descritos por seus extremos; operar com eles (união, interseção, diferença) é a linguagem usada em domínios de funções e soluções de inequações.\n\n## Explicação\n\n### Inclusão-exclusão para três conjuntos\n\n$$n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C)$$\n\nPor que somar a tripla de volta? Um elemento que está nos três é contado 3 vezes nas somas simples e descontado 3 vezes nas interseções duplas; sem a última parcela, ele não seria contado.\n\n### Preenchendo o diagrama de três conjuntos\n\n1. Comece pela interseção tripla.\n2. Para cada interseção dupla, desconte a tripla: \"só A e B\" $= n(A \\cap B) - n(A \\cap B \\cap C)$.\n3. Para cada conjunto, desconte as partes já preenchidas: \"só A\" $= n(A) -$ (só A e B) $-$ (só A e C) $-$ (os três).\n4. Fora de todos: total menos a soma das sete regiões.\n\nSe algum valor calculado for **negativo**, os dados são inconsistentes.\n\n### Intervalos reais\n\nPara números reais $a < b$:\n\n| Notação | Significado |\n|---|---|\n| $[a, b]$ | $a \\leq x \\leq b$ (fechado) |\n| $(a, b)$ ou $]a, b[$ | $a < x < b$ (aberto) |\n| $[a, b)$ | $a \\leq x < b$ |\n| $(a, +\\infty)$ | $x > a$ |\n| $(-\\infty, b]$ | $x \\leq b$ |\n\nO infinito nunca é incluído: o colchete junto a $\\pm\\infty$ é sempre aberto. Um intervalo com $a < b$ tem **infinitos** elementos, mesmo sendo \"curto\".\n\n### Operações com intervalos\n\nRepresente os intervalos na reta real, um embaixo do outro:\n\n- **Interseção**: a parte comum a todos.\n- **União**: tudo o que está em pelo menos um (pode resultar em dois pedaços).\n- **Diferença** $A - B$: o que está em $A$ e não em $B$; extremos de $B$ que eram fechados passam a abertos em $A - B$ e vice-versa.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Inclusão-exclusão (3 conjuntos) | conjuntos finitos |\n| Regiões não negativas | dados consistentes |\n| Extremo infinito sempre aberto | intervalos ilimitados |\n\n## Exemplo resolvido\n\n### Exemplo 1: três idiomas\n\nNum grupo de 100 pessoas: 50 falam inglês (I), 40 espanhol (E), 30 francês (F); 15 falam I e E, 10 falam I e F, 8 falam E e F; 4 falam os três.\n\n1. $n(I \\cup E \\cup F) = 50 + 40 + 30 - 15 - 10 - 8 + 4 = 91$.\n2. Nenhum dos três: $100 - 91 = 9$.\n3. Só inglês: $50 - (15 - 4) - (10 - 4) - 4 = 50 - 11 - 6 - 4 = 29$.\n\n### Exemplo 2: exatamente dois\n\nNo mesmo grupo, falam exatamente dois idiomas: $(15 - 4) + (10 - 4) + (8 - 4) = 11 + 6 + 4 = 21$.\n\n### Exemplo 3: interseção e união de intervalos\n\n$A = [-2, 5)$ e $B = (1, 7]$: $A \\cap B = (1, 5)$; $A \\cup B = [-2, 7]$.\n\n### Exemplo 4: diferença\n\n$A = [0, 10]$ e $B = (3, 6]$: $A - B = [0, 3] \\cup (6, 10]$. O 3 entra (não pertence a $B$); o 6 sai (pertence a $B$).\n\n### Exemplo 5: dados inconsistentes\n\nUma pesquisa diz que 20 pessoas gostam de A, 15 de B, e 25 de ambos. Impossível: a interseção não pode ser maior que cada conjunto.\n\n## Aplicações práticas\n\n- Pesquisas com várias opções de resposta simultâneas.\n- Domínios de funções e soluções de inequações escritos como intervalos.\n- Faixas de tolerância em medidas (por exemplo, $[9{,}8; 10{,}2]$ cm).\n\n## Erros comuns\n\n- Esquecer de somar a interseção tripla.\n- Usar os valores das interseções duplas como se fossem \"só A e B\".\n- Fechar o colchete em $+\\infty$.\n- Errar a troca de aberto e fechado nos extremos de uma diferença.\n\n## Pontos importantes para provas\n\n- Monte o diagrama do centro para fora.\n- \"Exatamente dois\" e \"só um\" exigem descontar a interseção tripla.\n- Na reta real, desenhe cada intervalo antes de operar.\n\n## Em resumo\n\n- Três conjuntos: some os simples, subtraia as duplas, some a tripla.\n- Preencha o diagrama a partir da interseção tripla; regiões negativas indicam erro nos dados.\n- Intervalos: colchete fechado inclui o extremo; infinito sempre aberto.\n- Operações com intervalos são feitas na reta real.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 1.5: Set Operations with Three Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-5-set-operations-with-three-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e60b341c-e9bd-4e61-8d78-7710a0b79d34",
+   "topic_key": "matematica.conjuntos.problemas_intervalos",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0024",
+   "slug": "matematica-raciocinio-logico-proposicoes-e-conectivos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Raciocínio lógico: proposições, conectivos, tabelas-verdade e negações",
+   "body_md": "## Ideia central\n\nO **raciocínio lógico** formal trabalha com **proposições**: frases declarativas que são verdadeiras ou falsas, nunca as duas coisas. Ligando proposições com **conectivos** (não, e, ou, se...então, se e somente se), formam-se proposições compostas cujo valor depende só dos valores das partes, o que se organiza numa **tabela-verdade**. As **negações** e as **equivalências** são o que mais aparece em provas de concursos.\n\n## Explicação\n\n### Proposições\n\n- \"Brasília é a capital do Brasil\" é proposição (verdadeira).\n- \"$2 + 2 = 5$\" é proposição (falsa).\n- Perguntas, ordens, exclamações e sentenças abertas como \"$x > 3$\" (sem valor definido para $x$) **não** são proposições.\n\n### Conectivos\n\n| Conectivo | Símbolo | É falsa quando |\n|---|---|---|\n| Negação \"não $p$\" | $\\neg p$ | $p$ é verdadeira |\n| Conjunção \"$p$ e $q$\" | $p \\wedge q$ | pelo menos uma é falsa |\n| Disjunção \"$p$ ou $q$\" | $p \\vee q$ | as duas são falsas |\n| Condicional \"se $p$, então $q$\" | $p \\to q$ | $p$ verdadeira e $q$ falsa |\n| Bicondicional \"$p$ se e somente se $q$\" | $p \\leftrightarrow q$ | $p$ e $q$ têm valores diferentes |\n\nObservações:\n\n- O \"ou\" lógico é **inclusivo**: \"$p \\vee q$\" é verdadeira também quando ambas são verdadeiras. O \"ou exclusivo\" (\"ou... ou...\", só uma) é outro conectivo.\n- A condicional com antecedente falso é **verdadeira**: \"se chover, levo guarda-chuva\" não é desmentida num dia sem chuva.\n\n### Tabela-verdade\n\nCom $n$ proposições simples, a tabela tem $2^{n}$ linhas. Para $p \\to q$:\n\n| $p$ | $q$ | $p \\to q$ |\n|---|---|---|\n| V | V | V |\n| V | F | F |\n| F | V | V |\n| F | F | V |\n\nUma proposição sempre verdadeira é **tautologia**; sempre falsa, **contradição**.\n\n### Negações importantes\n\n| Proposição | Negação |\n|---|---|\n| $p \\wedge q$ | $\\neg p \\vee \\neg q$ |\n| $p \\vee q$ | $\\neg p \\wedge \\neg q$ |\n| $p \\to q$ | $p \\wedge \\neg q$ |\n| \"Todo A é B\" | \"Algum A não é B\" |\n| \"Algum A é B\" | \"Nenhum A é B\" |\n\nAs duas primeiras são as **leis de De Morgan**. A negação de uma condicional **não** é outra condicional.\n\n### Equivalências da condicional\n\n$$p \\to q \\ \\equiv\\ \\neg q \\to \\neg p \\ \\equiv\\ \\neg p \\vee q$$\n\nA **contrapositiva** ($\\neg q \\to \\neg p$) é equivalente. Já a **recíproca** ($q \\to p$) e a **inversa** ($\\neg p \\to \\neg q$) **não** são equivalentes à original.\n\n### Quantificadores\n\n\"Todo\", \"algum\", \"nenhum\" quantificam elementos de um conjunto. Para negar \"todo\", basta um contraexemplo (\"algum não\"); para negar \"algum\", é preciso que nenhum satisfaça.\n\n## Fórmulas e condições\n\n| Resultado | Observação |\n|---|---|\n| $2^{n}$ linhas na tabela | $n$ proposições simples |\n| $\\neg(p \\to q) \\equiv p \\wedge \\neg q$ | não é condicional |\n| $p \\to q \\equiv \\neg q \\to \\neg p$ | contrapositiva |\n| $q \\to p$ | não equivale a $p \\to q$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: valor de uma composta\n\nSendo $p$ verdadeira e $q$ falsa: $p \\wedge q$ é F; $p \\vee q$ é V; $p \\to q$ é F; $q \\to p$ é V; $p \\leftrightarrow q$ é F.\n\n### Exemplo 2: negar uma condicional\n\nNegação de \"Se estudo, então passo\": \"Estudo **e** não passo\".\n\n### Exemplo 3: De Morgan\n\nNegação de \"Ana fala inglês e espanhol\": \"Ana não fala inglês **ou** não fala espanhol\".\n\n### Exemplo 4: contrapositiva\n\n\"Se é carioca, então é brasileiro\" equivale a \"Se não é brasileiro, então não é carioca\". A recíproca, \"Se é brasileiro, então é carioca\", é falsa.\n\n### Exemplo 5: quantificador\n\nNegação de \"Todos os alunos foram aprovados\": \"Pelo menos um aluno não foi aprovado\" (e não \"Nenhum aluno foi aprovado\").\n\n### Exemplo 6: tautologia\n\n$p \\vee \\neg p$ é sempre verdadeira, qualquer que seja $p$: é uma tautologia. $p \\wedge \\neg p$ é sempre falsa: contradição.\n\n## Aplicações práticas\n\n- Interpretação de regras, contratos e editais (\"se... então\", \"e\", \"ou\").\n- Programação: condições em \"if\", operadores lógicos e filtros.\n- Argumentação: identificar conclusões que não decorrem das premissas.\n\n## Erros comuns\n\n- Negar \"$p \\to q$\" como \"$\\neg p \\to \\neg q$\".\n- Achar que a recíproca de uma condicional verdadeira é verdadeira.\n- Negar \"todo\" com \"nenhum\".\n- Tratar o \"ou\" como exclusivo.\n- Considerar sentenças abertas como proposições.\n\n## Pontos importantes para provas\n\n- Concursos cobram muito negação da condicional, De Morgan e quantificadores.\n- Contrapositiva é a equivalência mais pedida.\n- Condicional só é falsa em \"V então F\".\n\n## Em resumo\n\n- Proposição: frase declarativa com valor V ou F.\n- Conectivos: não, e, ou (inclusivo), se...então, se e somente se.\n- $p \\to q$ só é falsa quando $p$ é V e $q$ é F.\n- Negações: De Morgan; $\\neg(p \\to q) \\equiv p \\wedge \\neg q$; \"todo\" vira \"algum não\".\n- $p \\to q$ equivale à contrapositiva, não à recíproca.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 2.2: Compound Statements.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-2-compound-statements",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 2.3: Constructing Truth Tables.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "0b735557-66a3-42f2-baa2-69fb5e66e7e6",
+   "topic_key": "matematica.logica.proposicional",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
