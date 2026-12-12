@@ -85,6 +85,7 @@ create table public.user_flashcard_reviews (
   id uuid not null,
   flashcard_id text not null references public.flashcards(id) on delete restrict,
   grade smallint not null check(grade between 1 and 4),
+  content_version integer not null default 1 check(content_version>=1),
   reviewed_at timestamptz not null,
   duration_ms integer check(duration_ms between 0 and 86400000),
   algo text not null default 'sm2' check(algo='sm2'),
@@ -206,7 +207,7 @@ end $;
 
 create function public.submit_flashcard_reviews(p_reviews jsonb) returns jsonb
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
-declare u uuid:=app_private.flashcard_require_access(); item jsonb; eid uuid; card text; g integer; t timestamptz; ms integer;
+declare u uuid:=app_private.flashcard_require_access(); item jsonb; eid uuid; card text; g integer; t timestamptz; ms integer; ver integer; actual_version integer;
  existing public.user_flashcard_reviews%rowtype; affected text[]:='{}'; accepted_ids uuid[]:='{}'; accepted jsonb:='[]'; duplicates jsonb:='[]'; rejected jsonb:='[]'; due jsonb:='[]'; n timestamptz:=clock_timestamp(); result jsonb;
 begin
  if jsonb_typeof(p_reviews) is distinct from 'array' then raise sqlstate 'PT400' using message='invalid_review_batch'; end if;
@@ -215,7 +216,8 @@ begin
  for item in select value from jsonb_array_elements(p_reviews) loop
   begin
    eid:=(item->>'id')::uuid; card:=item->>'flashcard_id'; g:=(item->>'grade')::int;
-   t:=(item->>'reviewed_at')::timestamptz; ms:=(item->>'duration_ms')::int;
+   t:=(item->>'reviewed_at')::timestamptz; ms:=(item->>'duration_ms')::int; ver:=(item->>'content_version')::int;
+   if item ? 'owner_id' and (item->>'owner_id') is distinct from u::text then raise exception 'wrong_account' using errcode='22023'; end if;
    if eid is null or card is null or g is null or g not between 1 and 4 or t is null or not isfinite(t)
       or coalesce(item->>'reviewed_at','') !~ '(Z|[+-][0-9]{2}:[0-9]{2})$'
       or (ms is not null and ms not between 0 and 86400000) then
@@ -223,15 +225,16 @@ begin
    end if;
    select * into existing from public.user_flashcard_reviews where user_id=u and id=eid;
    if found then
-     if existing.flashcard_id=card and existing.grade=g and existing.reviewed_at=t and existing.duration_ms is not distinct from ms then
+     if existing.flashcard_id=card and existing.grade=g and existing.reviewed_at=t and existing.duration_ms is not distinct from ms and (ver is null or existing.content_version=ver) then
        duplicates:=duplicates||jsonb_build_array(eid); continue;
      end if;
      raise exception 'event_id_conflict' using errcode='22023';
    end if;
    if t>n+interval '5 minutes' or t<n-interval '90 days' then raise exception 'invalid_review_time' using errcode='22023'; end if;
-   perform 1 from public.flashcards where id=card and published for share;
+   select version into actual_version from public.flashcards where id=card and published for share;
    if not found then raise exception 'flashcard_unavailable' using errcode='22023'; end if;
-   insert into public.user_flashcard_reviews(user_id,id,flashcard_id,grade,reviewed_at,duration_ms) values(u,eid,card,g,t,ms);
+   if ver is not null and ver<>actual_version then raise exception 'flashcard_version_changed' using errcode='22023'; end if;
+   insert into public.user_flashcard_reviews(user_id,id,flashcard_id,grade,reviewed_at,duration_ms,content_version) values(u,eid,card,g,t,ms,actual_version);
    accepted:=accepted||jsonb_build_array(eid); accepted_ids:=array_append(accepted_ids,eid);
    if not card=any(affected) then affected:=array_append(affected,card); end if;
   exception when data_exception or check_violation then
@@ -436,7 +439,7 @@ declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
  if (p_before is null)<>(p_before_id is null) then raise sqlstate 'PT400' using message='invalid_cursor'; end if;
  select coalesce(jsonb_agg(to_jsonb(q) order by q.reviewed_at desc,q.id desc),'[]') into result from (
- select r.id,r.flashcard_id,r.grade,r.reviewed_at,r.duration_ms,r.algo,r.algo_version from public.user_flashcard_reviews r
+ select r.id,r.flashcard_id,r.grade,r.reviewed_at,r.duration_ms,r.content_version,r.algo,r.algo_version from public.user_flashcard_reviews r
  join public.flashcards f on f.id=r.flashcard_id and f.published
  where r.user_id=u and (p_before is null or (r.reviewed_at,r.id)<(p_before,p_before_id))
  order by r.reviewed_at desc,r.id desc limit least(100,greatest(1,coalesce(p_limit,50)))) q;

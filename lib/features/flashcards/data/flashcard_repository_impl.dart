@@ -14,6 +14,24 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
   final LocaleCubit _locale;
 
   @override
+  String get locale => _locale.state.databaseLocale;
+
+  @override
+  Future<Result<bool>> validateSession(List<Flashcard> cards) => _call(
+    'validate_flashcard_session',
+    {'p_cards': cards.map((c)=>c.identity).toList(), 'p_locale': locale},
+    (raw) {
+      final byId = {for(final row in _rows(raw)) row['id']:row};
+      return cards.every((c)=>byId[c.id]?['version']==c.version &&
+          byId[c.id]?['translation_revision']==c.translationRevision);
+    },
+  );
+
+  @override
+  Future<Result<Map<String,dynamic>>> stats({String? category}) =>
+      _call('get_flashcard_stats', {'p_category':category}, _map);
+
+  @override
   String? get userId => _client.auth.currentUser?.id;
 
   @override
@@ -65,12 +83,17 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
   );
 
   @override
-  Future<Result<FlashcardReviewReceipt>> submit(List<FlashcardReviewEvent> events) =>
-      _call(
+  Future<Result<FlashcardReviewReceipt>> submit(List<FlashcardReviewEvent> events) {
+    final owner = userId;
+    if (owner == null || events.any((e)=>e.ownerId!=null && e.ownerId!=owner)) {
+      return Future.value(Error(AuthFailure()));
+    }
+    return _call(
         'submit_flashcard_reviews',
         {'p_reviews': events.map((e) => e.toJson()).toList(growable: false)},
         (raw) => FlashcardReviewReceipt.fromJson(_map(raw)),
       );
+  }
 
   @override
   Future<Result<Map<String, dynamic>>> dueSummary({String? category}) =>

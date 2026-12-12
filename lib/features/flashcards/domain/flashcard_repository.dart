@@ -4,6 +4,9 @@ import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 abstract interface class FlashcardRepository {
   String? get userId;
   Stream<String?> get accountChanges;
+  String get locale;
+  Future<Result<bool>> validateSession(List<Flashcard> cards);
+  Future<Result<Map<String,dynamic>>> stats({String? category});
   Future<Result<List<Flashcard>>> session(FlashcardScope scope);
   Future<Result<List<FlashcardNodeOverview>>> overview({String? category});
   Future<Result<FlashcardReviewReceipt>> submit(List<FlashcardReviewEvent> events);
