@@ -1,0 +1,304 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-fisica-02",
+ "frente": "teoria-fisica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0001",
+   "slug": "fisica-carga-eletrica-eletrizacao-e-lei-de-coulomb",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Carga elétrica, processos de eletrização e Lei de Coulomb",
+   "body_md": "## Ideia central\n\nA carga elétrica é uma propriedade da matéria que faz os corpos se atraírem ou se repelirem. Cargas de mesmo sinal se repelem e cargas de sinais opostos se atraem. Um corpo fica eletrizado quando ganha ou perde elétrons, e a força entre dois corpos eletrizados pequenos é dada pela **Lei de Coulomb**: ela cresce com o produto das cargas e diminui com o quadrado da distância.\n\n## Explicação\n\n### Carga elementar e quantização\n\nToda carga observada em um corpo é um múltiplo inteiro da **carga elementar** $e$, que é o módulo da carga do elétron (e do próton):\n\n$$Q = n \\cdot e \\qquad e = 1{,}6 \\times 10^{-19}\\ \\mathrm{C}$$\n\nAqui $n$ é o número de elétrons em excesso (corpo negativo) ou em falta (corpo positivo). Desde a revisão do SI de 2019, o valor de $e$ é fixado exatamente em $1{,}602176634 \\times 10^{-19}\\ \\mathrm{C}$; em provas, usa-se $1{,}6 \\times 10^{-19}\\ \\mathrm{C}$.\n\nPonto importante: nos sólidos, quem se move são os **elétrons**. Um corpo fica positivo porque **perdeu elétrons**, e não porque \"ganhou prótons\".\n\n### Conservação da carga\n\nEm um sistema isolado, a soma algébrica das cargas permanece constante. A eletrização não cria carga: ela apenas a transfere de um corpo para outro. Se um bastão fica com $-2\\ \\mu\\mathrm{C}$ ao ser atritado, o tecido fica com $+2\\ \\mu\\mathrm{C}$.\n\n### Condutores e isolantes\n\n- **Condutores** (metais, grafite, soluções iônicas, corpo humano) têm portadores de carga livres; a carga recebida se espalha pela superfície externa.\n- **Isolantes** ou dielétricos (borracha, vidro seco, plásticos, ar seco) mantêm a carga onde ela foi depositada.\n\n### Processos de eletrização\n\n| Processo | Como ocorre | Sinais finais |\n|---|---|---|\n| Atrito | Dois materiais diferentes são esfregados; um cede elétrons ao outro | Opostos e de mesmo módulo |\n| Contato | Um condutor eletrizado toca outro condutor | Mesmo sinal (a carga se redistribui) |\n| Indução | Um corpo eletrizado (indutor) se aproxima sem tocar; o induzido é ligado à terra e depois desligado | Induzido fica com sinal oposto ao do indutor |\n\nNo **contato entre duas esferas condutoras idênticas**, a carga total se divide igualmente:\n\n$$Q_{final} = \\frac{Q_{A} + Q_{B}}{2}$$\n\nSe as esferas tiverem tamanhos diferentes, a maior fica com mais carga (a divisão é proporcional aos raios, porque no equilíbrio elas atingem o mesmo potencial).\n\nNa **indução**, a aproximação do indutor apenas separa as cargas do induzido (polarização). Para que o induzido fique realmente eletrizado, é preciso ligá-lo à terra, desfazer a ligação **antes** de afastar o indutor e só então afastá-lo. Um corpo neutro também é atraído por um corpo eletrizado, porque o lado mais próximo fica com carga de sinal oposto.\n\nO **eletroscópio** (de folhas ou pêndulo) detecta se um corpo está eletrizado: as folhas se abrem por repulsão quando recebem carga de mesmo sinal.\n\n### Lei de Coulomb\n\nPara duas cargas puntiformes $q_{1}$ e $q_{2}$ separadas pela distância $d$, a força elétrica tem:\n\n- **direção** da reta que une as cargas;\n- **sentido** de repulsão (mesmo sinal) ou de atração (sinais opostos);\n- **módulo**\n\n$$F = k \\cdot \\frac{|q_{1}| \\cdot |q_{2}|}{d^{2}}$$\n\nNo vácuo, $k_{0} = \\dfrac{1}{4\\pi\\varepsilon_{0}} \\approx 9 \\times 10^{9}\\ \\mathrm{N \\cdot m^{2}/C^{2}}$. Em outro meio, a constante fica menor (o meio \"enfraquece\" a interação), dividida pela constante dielétrica do meio.\n\nAs forças sobre as duas cargas formam um **par ação e reação**: têm o mesmo módulo, mesmo que as cargas sejam diferentes.\n\n### Proporcionalidades\n\nComo $F$ é proporcional ao produto das cargas e ao inverso do quadrado da distância:\n\n| Mudança | Efeito na força |\n|---|---|\n| Dobrar uma das cargas | $F$ dobra |\n| Dobrar as duas cargas | $F$ fica 4 vezes maior |\n| Dobrar a distância | $F$ cai para 1/4 |\n| Reduzir a distância à metade | $F$ fica 4 vezes maior |\n| Triplicar a distância | $F$ cai para 1/9 |\n\n### Várias cargas: superposição\n\nQuando há três ou mais cargas, calcula-se a força de cada par separadamente e soma-se **vetorialmente**. Em cargas alinhadas, basta somar com sinais (para a direita positivo, por exemplo). Em cargas nos vértices de um triângulo retângulo, usa-se o teorema de Pitágoras.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade no SI |\n|---|---|---|\n| Carga | $Q = n e$ | coulomb (C) |\n| Carga elementar | $e = 1{,}6 \\times 10^{-19}$ | C |\n| Força elétrica | $F = k\\,\\lvert q_{1} q_{2}\\rvert / d^{2}$ | newton (N) |\n| Constante eletrostática no vácuo | $k_{0} \\approx 9 \\times 10^{9}$ | $\\mathrm{N \\cdot m^{2}/C^{2}}$ |\n\nPrefixos usados o tempo todo: $1\\ \\mathrm{mC} = 10^{-3}\\ \\mathrm{C}$, $1\\ \\mu\\mathrm{C} = 10^{-6}\\ \\mathrm{C}$, $1\\ \\mathrm{nC} = 10^{-9}\\ \\mathrm{C}$, $1\\ \\mathrm{pC} = 10^{-12}\\ \\mathrm{C}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: contando elétrons\n\nUma esfera tem carga $Q = -3{,}2\\ \\mu\\mathrm{C}$. Quantos elétrons ela tem em excesso?\n\n1. Converta: $3{,}2\\ \\mu\\mathrm{C} = 3{,}2 \\times 10^{-6}\\ \\mathrm{C}$.\n2. Use $n = Q/e$: $n = \\dfrac{3{,}2 \\times 10^{-6}}{1{,}6 \\times 10^{-19}} = 2 \\times 10^{13}$.\n3. Como a carga é negativa, são $2 \\times 10^{13}$ elétrons **em excesso**.\n\n### Exemplo 2: contato e força antes e depois\n\nDuas esferas metálicas idênticas, A com $+8\\ \\mu\\mathrm{C}$ e B com $-2\\ \\mu\\mathrm{C}$, estão a $30\\ \\mathrm{cm}$ uma da outra no vácuo.\n\n1. Força antes do contato: $F = 9 \\times 10^{9} \\cdot \\dfrac{(8 \\times 10^{-6})(2 \\times 10^{-6})}{(0{,}3)^{2}} = \\dfrac{0{,}144}{0{,}09} = 1{,}6\\ \\mathrm{N}$, de **atração**.\n2. Elas se tocam: cada uma fica com $\\dfrac{8 + (-2)}{2} = +3\\ \\mu\\mathrm{C}$.\n3. Recolocadas a $30\\ \\mathrm{cm}$: $F' = 9 \\times 10^{9} \\cdot \\dfrac{(3 \\times 10^{-6})^{2}}{0{,}09} = 0{,}9\\ \\mathrm{N}$, agora de **repulsão**.\n\n### Exemplo 3: proporcionalidade sem números\n\nDuas cargas se atraem com força $F$. Uma delas é dobrada e a distância é triplicada. A nova força é\n\n$$F' = F \\cdot \\frac{2}{3^{2}} = \\frac{2F}{9}$$\n\n### Exemplo 4: ponto de equilíbrio\n\nAs cargas $q_{1} = +4\\ \\mu\\mathrm{C}$ (em $x = 0$) e $q_{2} = +1\\ \\mu\\mathrm{C}$ (em $x = 0{,}3\\ \\mathrm{m}$) estão fixas. Onde uma terceira carga fica em equilíbrio?\n\n1. Entre duas cargas de mesmo sinal, as forças sobre a terceira têm sentidos opostos; o equilíbrio fica entre elas, mais perto da menor.\n2. Igualando os módulos: $\\dfrac{4}{x^{2}} = \\dfrac{1}{(0{,}3 - x)^{2}}$.\n3. Tirando a raiz: $\\dfrac{2}{x} = \\dfrac{1}{0{,}3 - x}$, então $0{,}6 - 2x = x$ e $x = 0{,}2\\ \\mathrm{m}$.\n4. O resultado não depende do valor nem do sinal da terceira carga.\n\n## Aplicações práticas\n\n- **Pintura eletrostática**: a tinta em pó é eletrizada e atraída pela peça metálica aterrada, o que reduz desperdício.\n- **Impressoras a laser e fotocopiadoras**: um cilindro fotossensível é eletrizado; a luz descarrega regiões e o toner adere só onde ficou carga.\n- **Filtros eletrostáticos** em chaminés industriais eletrizam partículas de fuligem e as recolhem em placas.\n- **Caminhões-tanque e abastecimento de aviões** usam aterramento para evitar faíscas causadas pela eletrização por atrito.\n- O \"choque\" ao tocar a maçaneta em dia seco é a descarga de carga acumulada por atrito; em dias úmidos, a umidade do ar facilita a perda gradual de carga.\n\n## Erros comuns\n\n- Dizer que um corpo positivo \"ganhou prótons\". Nos sólidos, só os elétrons se transferem.\n- Esquecer de elevar a distância ao quadrado ou não converter centímetros para metros.\n- Usar o sinal das cargas na fórmula do módulo. O sinal só define se a força é de atração ou repulsão.\n- Achar que a carga maior exerce força maior sobre a menor. As forças do par têm o mesmo módulo.\n- Na indução, afastar o indutor antes de desligar o fio terra: as cargas voltam e o corpo fica neutro.\n- Dividir igualmente a carga no contato entre esferas de tamanhos diferentes.\n\n## Pontos importantes para provas\n\n- Questões de contato pedem a soma algébrica das cargas: $+8$ e $-2$ resultam em $+6$, que se divide em $+3$ e $+3$.\n- Na série triboelétrica, o material que fica acima tende a ficar positivo ao ser atritado com o que está abaixo.\n- Corpos neutros são atraídos por corpos eletrizados (indução); por isso a atração não prova que os dois estão carregados, mas a **repulsão** prova.\n- Gráficos de $F$ em função de $d$ são curvas decrescentes do tipo $1/d^{2}$, não retas.\n- Situações do cotidiano (pente atraindo papel, choque em carro, raios) são cobradas para identificar o processo de eletrização.\n\n## Em resumo\n\n- Carga é quantizada ($Q = ne$) e conservada.\n- Atrito gera sinais opostos; contato gera mesmo sinal; indução gera sinal oposto ao do indutor.\n- Esferas idênticas em contato dividem a carga total igualmente.\n- Lei de Coulomb: $F = k\\,\\lvert q_{1} q_{2}\\rvert/d^{2}$, com $k_{0} \\approx 9 \\times 10^{9}\\ \\mathrm{N \\cdot m^{2}/C^{2}}$.\n- Dobrar a distância reduz a força a um quarto; forças com várias cargas somam-se como vetores.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 18.1: Static Electricity and Charge: Conservation of Charge.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 18.3: Coulomb's Law.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "89939da9-3bec-40f4-826d-514c063a9351",
+   "topic_key": "fisica.eletricidade.carga_e_coulomb",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0002",
+   "slug": "fisica-campo-eletrico-potencial-e-capacitores",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Campo elétrico, potencial elétrico e capacitores",
+   "body_md": "## Ideia central\n\nUma carga elétrica modifica o espaço ao seu redor: cria um **campo elétrico**, que exerce força sobre qualquer outra carga colocada ali. A cada ponto desse espaço também se associa um **potencial elétrico**, que mede a energia por unidade de carga. A diferença de potencial (ddp ou tensão) entre dois pontos é o que \"empurra\" cargas e permite armazenar energia em **capacitores**.\n\n## Explicação\n\n### Campo elétrico\n\nO vetor campo elétrico em um ponto é a força por unidade de carga que uma carga de prova sentiria ali:\n\n$$\\vec{E} = \\frac{\\vec{F}}{q} \\quad\\Longrightarrow\\quad \\vec{F} = q\\,\\vec{E}$$\n\n- Se $q > 0$, a força tem o **mesmo sentido** do campo.\n- Se $q < 0$ (um elétron, por exemplo), a força tem **sentido oposto** ao do campo.\n\nPara uma carga puntiforme $Q$, o módulo do campo a uma distância $d$ é\n\n$$E = k \\cdot \\frac{|Q|}{d^{2}}$$\n\nO campo **se afasta** de cargas positivas e **aponta para** cargas negativas. Note que $E$ depende só da carga que cria o campo, e não da carga de prova.\n\n### Linhas de campo\n\nAs linhas de força são desenhadas tangentes ao vetor campo em cada ponto. Elas nascem nas cargas positivas, terminam nas negativas, nunca se cruzam, e ficam mais próximas onde o campo é mais intenso. Entre duas placas planas e paralelas com cargas opostas, as linhas são paralelas e igualmente espaçadas: é o **campo elétrico uniforme**.\n\n### Potencial elétrico e energia potencial\n\nA energia potencial elétrica de duas cargas puntiformes é\n\n$$E_{p} = k \\cdot \\frac{Q \\cdot q}{d}$$\n\ncom sinais incluídos. O **potencial** em um ponto é a energia por unidade de carga:\n\n$$V = \\frac{E_{p}}{q} = k \\cdot \\frac{Q}{d}$$\n\nO potencial é uma grandeza **escalar**, com sinal: positivo perto de cargas positivas e negativo perto de cargas negativas (tomando o potencial nulo no infinito). Com várias cargas, os potenciais se somam algebricamente, o que é bem mais simples do que somar campos.\n\n### Diferença de potencial e trabalho\n\nA tensão entre A e B é $U_{AB} = V_{A} - V_{B}$. O trabalho da força elétrica para levar uma carga $q$ de A até B vale\n\n$$W_{AB} = q\\,(V_{A} - V_{B})$$\n\nEsse trabalho **não depende da trajetória** (a força elétrica é conservativa). Cargas positivas, soltas, vão espontaneamente para potenciais menores; cargas negativas vão para potenciais maiores. Nos dois casos, a energia potencial diminui e se converte em energia cinética.\n\nNo campo uniforme, entre duas placas separadas pela distância $d$:\n\n$$U = E \\cdot d$$\n\nIsso mostra que $\\mathrm{N/C}$ e $\\mathrm{V/m}$ são a mesma unidade.\n\n### Superfícies equipotenciais\n\nSão regiões onde o potencial tem o mesmo valor. Elas são sempre **perpendiculares** às linhas de campo, e mover uma carga sobre uma delas não exige trabalho. Em uma carga puntiforme, são esferas concêntricas; no campo uniforme, planos paralelos às placas. O potencial **diminui** no sentido das linhas de campo.\n\n### Condutores em equilíbrio eletrostático\n\n- O campo elétrico no **interior** de um condutor em equilíbrio é nulo.\n- O excesso de carga fica na **superfície externa**.\n- Todo o condutor tem o mesmo potencial.\n- A carga se concentra nas regiões pontiagudas (**poder das pontas**), onde o campo fica mais intenso e pode ionizar o ar.\n\nDaí vêm a **blindagem eletrostática** (gaiola de Faraday: dentro de um carro ou de um avião metálico, o campo externo não penetra) e o funcionamento do **para-raios**, que oferece um caminho preferencial para a descarga.\n\n### Capacitores\n\nUm capacitor é formado por dois condutores (armaduras) separados por um isolante. Ao ser ligado a uma tensão $U$, ele armazena cargas $+Q$ e $-Q$ nas armaduras. A **capacitância** é\n\n$$C = \\frac{Q}{U}$$\n\nPara o capacitor plano, $C = \\dfrac{\\varepsilon \\cdot A}{d}$: cresce com a área das placas e com o dielétrico, e diminui com a distância entre elas. A energia armazenada é\n\n$$E = \\frac{Q \\cdot U}{2} = \\frac{C \\cdot U^{2}}{2}$$\n\nEm associação **paralela**, as capacitâncias se somam; em **série**, somam-se os inversos (o contrário do que ocorre com resistores).\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade no SI |\n|---|---|---|\n| Campo elétrico | $E = F/q$; $E = k\\lvert Q\\rvert/d^{2}$ | $\\mathrm{N/C}$ ou $\\mathrm{V/m}$ |\n| Potencial | $V = kQ/d$ | volt (V) $= \\mathrm{J/C}$ |\n| Energia potencial | $E_{p} = kQq/d$ | joule (J) |\n| Trabalho | $W_{AB} = q(V_{A} - V_{B})$ | J |\n| Campo uniforme | $U = E d$ | V |\n| Capacitância | $C = Q/U$ | farad (F) $= \\mathrm{C/V}$ |\n| Energia no capacitor | $CU^{2}/2$ | J |\n\nO **elétron-volt** é a energia ganha por uma carga elementar acelerada por $1\\ \\mathrm{V}$: $1\\ \\mathrm{eV} = 1{,}6 \\times 10^{-19}\\ \\mathrm{J}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: campo, potencial e força\n\nUma carga $Q = +2\\ \\mu\\mathrm{C}$ está fixa no vácuo. Considere o ponto P a $0{,}3\\ \\mathrm{m}$ dela.\n\n1. Campo: $E = 9 \\times 10^{9} \\cdot \\dfrac{2 \\times 10^{-6}}{(0{,}3)^{2}} = \\dfrac{1{,}8 \\times 10^{4}}{0{,}09} = 2 \\times 10^{5}\\ \\mathrm{N/C}$, apontando para fora de Q.\n2. Potencial: $V = 9 \\times 10^{9} \\cdot \\dfrac{2 \\times 10^{-6}}{0{,}3} = 6 \\times 10^{4}\\ \\mathrm{V}$.\n3. Uma carga $q = -1\\ \\mathrm{nC}$ colocada em P sofre $F = |q|E = 10^{-9} \\cdot 2 \\times 10^{5} = 2 \\times 10^{-4}\\ \\mathrm{N}$, dirigida para Q (atração), porque $q$ é negativa.\n\n### Exemplo 2: campo uniforme\n\nDuas placas paralelas separadas por $4\\ \\mathrm{mm}$ estão ligadas a $12\\ \\mathrm{V}$.\n\n1. $E = \\dfrac{U}{d} = \\dfrac{12}{4 \\times 10^{-3}} = 3000\\ \\mathrm{V/m}$.\n2. Um elétron que parte do repouso na placa negativa e chega à positiva ganha $12\\ \\mathrm{eV}$, ou seja, $12 \\cdot 1{,}6 \\times 10^{-19} = 1{,}92 \\times 10^{-18}\\ \\mathrm{J}$ de energia cinética.\n\n### Exemplo 3: trabalho entre dois pontos\n\nUma carga $q = 3\\ \\mu\\mathrm{C}$ vai de A ($V_{A} = 500\\ \\mathrm{V}$) até B ($V_{B} = 200\\ \\mathrm{V}$).\n\n$$W_{AB} = 3 \\times 10^{-6} \\cdot (500 - 200) = 9 \\times 10^{-4}\\ \\mathrm{J}$$\n\nO trabalho é positivo: o movimento é espontâneo para essa carga positiva, e o valor seria o mesmo por qualquer caminho.\n\n### Exemplo 4: capacitor\n\nUm capacitor de $10\\ \\mu\\mathrm{F}$ é ligado a uma bateria de $9\\ \\mathrm{V}$.\n\n1. Carga: $Q = CU = 10 \\times 10^{-6} \\cdot 9 = 9 \\times 10^{-5}\\ \\mathrm{C} = 90\\ \\mu\\mathrm{C}$.\n2. Energia: $E = \\dfrac{CU^{2}}{2} = \\dfrac{10 \\times 10^{-6} \\cdot 81}{2} = 4{,}05 \\times 10^{-4}\\ \\mathrm{J}$.\n\n## Aplicações práticas\n\n- **Flash de câmera e desfibrilador**: um capacitor acumula energia lentamente e a libera em um intervalo muito curto.\n- **Teclados e telas sensíveis ao toque**: o dedo altera a capacitância de um pequeno capacitor, e o circuito detecta a mudança.\n- **Gaiola de Faraday**: cabines de aparelhos sensíveis e o interior de carros protegem contra campos externos e descargas.\n- **Para-raios**: hastes pontiagudas no alto de prédios aproveitam o poder das pontas e conduzem a descarga até o solo.\n- **Tubos de raios catódicos e aceleradores**: elétrons são acelerados por diferenças de potencial.\n\n## Erros comuns\n\n- Somar potenciais como vetores ou somar campos como números. Potencial é escalar; campo é vetor.\n- Esquecer que a força sobre um elétron tem sentido **oposto** ao do campo.\n- Usar $d^{2}$ no potencial: no potencial a distância aparece elevada a 1; no campo, ao quadrado.\n- Achar que o campo no interior de um condutor eletrizado é máximo. Em equilíbrio, ele é nulo.\n- Confundir capacitância com carga: $C$ depende só da geometria e do dielétrico, não da tensão aplicada.\n- Ignorar o sinal no trabalho $W = q(V_{A} - V_{B})$.\n\n## Pontos importantes para provas\n\n- Gráficos: o campo de uma carga puntiforme cai com $1/d^{2}$; o potencial, com $1/d$.\n- Perguntas sobre \"ficar dentro do carro durante uma tempestade\" exploram blindagem eletrostática.\n- No campo uniforme, uma partícula carregada lançada perpendicularmente às linhas descreve uma parábola, como um lançamento horizontal.\n- Equipotenciais perpendiculares às linhas e potencial decrescente ao longo delas são cobrados em interpretação de figuras.\n- Em capacitores, a energia depende do quadrado da tensão: dobrar $U$ quadruplica a energia.\n\n## Em resumo\n\n- $\\vec{F} = q\\vec{E}$; para carga puntiforme $E = k\\lvert Q\\rvert/d^{2}$.\n- Potencial $V = kQ/d$ é escalar e com sinal; ddp é $V_{A} - V_{B}$.\n- $W_{AB} = q(V_{A} - V_{B})$, independente do caminho; no campo uniforme $U = Ed$.\n- Condutor em equilíbrio: campo interno nulo, carga na superfície, mais carga nas pontas.\n- Capacitor: $C = Q/U$ e energia $CU^{2}/2$.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 19.1: Electric Potential Energy: Potential Difference.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 19.5: Capacitors and Dielectrics.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "89939da9-3bec-40f4-826d-514c063a9351",
+   "topic_key": "fisica.eletricidade.campo_e_potencial",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0003",
+   "slug": "fisica-corrente-eletrica-resistencia-e-leis-de-ohm",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Corrente elétrica, resistência e leis de Ohm",
+   "body_md": "## Ideia central\n\n**Corrente elétrica** é o movimento ordenado de cargas, provocado por uma diferença de potencial. A **resistência elétrica** mede o quanto um componente dificulta esse movimento. As **leis de Ohm** ligam essas grandezas: a primeira relaciona tensão, corrente e resistência; a segunda mostra como a resistência depende do material e da forma do fio.\n\n## Explicação\n\n### Intensidade da corrente\n\nA corrente média é a carga que atravessa uma seção do condutor por unidade de tempo:\n\n$$i = \\frac{\\Delta Q}{\\Delta t} = \\frac{n \\cdot e}{\\Delta t}$$\n\nA unidade é o **ampère** ($1\\ \\mathrm{A} = 1\\ \\mathrm{C/s}$). Em um gráfico de corrente em função do tempo, a **área sob a curva** é numericamente igual à carga que passou.\n\n### Sentido real e sentido convencional\n\nNos metais, quem se move são os elétrons livres, do potencial menor para o maior. Por convenção histórica, o **sentido convencional** da corrente é o de movimento de cargas positivas: do polo positivo para o negativo pelo circuito externo. Os cálculos não mudam; só a seta do desenho.\n\nOs elétrons se deslocam devagar (em fios domésticos, a velocidade de arrasto é de frações de milímetro por segundo), mas o campo elétrico que os põe em movimento se estabelece quase instantaneamente em todo o circuito. Por isso a lâmpada acende assim que o interruptor é ligado.\n\n### Contínua e alternada\n\n- **Corrente contínua (CC)**: sentido constante. Pilhas, baterias, carregadores na saída.\n- **Corrente alternada (CA)**: o sentido se inverte periodicamente. A rede elétrica brasileira opera em $60\\ \\mathrm{Hz}$, com tensões nominais de $127\\ \\mathrm{V}$ ou $220\\ \\mathrm{V}$, conforme a região e o circuito.\n\n### Efeitos da corrente\n\n| Efeito | Exemplo |\n|---|---|\n| Térmico (Joule) | chuveiro, ferro de passar, fusível |\n| Magnético | eletroímã, motor, campainha |\n| Químico | eletrólise, galvanoplastia, carga de bateria |\n| Luminoso | LED, lâmpada fluorescente |\n| Fisiológico | choque elétrico, desfibrilador |\n\n### Resistência e primeira lei de Ohm\n\nA resistência é definida por\n\n$$R = \\frac{U}{i}$$\n\ne sua unidade é o **ohm** ($1\\ \\Omega = 1\\ \\mathrm{V/A}$). Um componente é **ôhmico** quando, à temperatura constante, $R$ não depende da tensão aplicada: o gráfico $U \\times i$ é uma **reta que passa pela origem**, e a inclinação dessa reta é a resistência. Essa é a **primeira lei de Ohm**:\n\n$$U = R \\cdot i$$\n\nComponentes **não ôhmicos** têm gráfico curvo: o filamento de uma lâmpada incandescente aquece e aumenta a resistência; diodos e LEDs praticamente só conduzem em um sentido e a partir de certa tensão.\n\n### Segunda lei de Ohm\n\nPara um fio homogêneo de comprimento $L$ e área de seção transversal $A$:\n\n$$R = \\rho \\cdot \\frac{L}{A}$$\n\nem que $\\rho$ é a **resistividade**, característica do material (e da temperatura), medida em $\\Omega \\cdot \\mathrm{m}$.\n\n- Fio mais **longo**: mais resistência (proporcional a $L$).\n- Fio mais **grosso**: menos resistência (inversamente proporcional a $A$). Como $A = \\pi r^{2}$, dobrar o diâmetro multiplica a área por 4.\n- Prata e cobre têm resistividade muito baixa; o nicromo, usado em resistências de aquecimento, tem resistividade dezenas de vezes maior.\n- Nos metais, a resistividade **aumenta com a temperatura**. Em materiais supercondutores, abaixo de uma temperatura crítica, ela cai a zero.\n\nO inverso da resistência é a **condutância** ($G = 1/R$, em siemens) e o inverso da resistividade é a **condutividade**.\n\n### Efeito Joule em poucas palavras\n\nAo atravessar um resistor, os elétrons colidem com a rede do material e transformam energia elétrica em térmica. A potência dissipada vale $P = U \\cdot i = R \\cdot i^{2}$. Os cálculos de consumo e de chuveiros, disjuntores e conta de luz são tratados no estudo de potência e energia elétrica.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade no SI |\n|---|---|---|\n| Corrente | $i = \\Delta Q/\\Delta t$ | ampère (A) |\n| Carga no gráfico | área sob $i \\times t$ | coulomb (C) |\n| Primeira lei de Ohm | $U = R\\,i$ | volt (V) |\n| Segunda lei de Ohm | $R = \\rho L/A$ | ohm ($\\Omega$) |\n| Resistividade | $\\rho = RA/L$ | $\\Omega \\cdot \\mathrm{m}$ |\n\nConversão de área muito cobrada: $1\\ \\mathrm{mm^{2}} = 10^{-6}\\ \\mathrm{m^{2}}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: corrente a partir do número de elétrons\n\nPela seção de um fio passam $5 \\times 10^{18}$ elétrons em $2\\ \\mathrm{s}$.\n\n1. Carga: $\\Delta Q = 5 \\times 10^{18} \\cdot 1{,}6 \\times 10^{-19} = 0{,}8\\ \\mathrm{C}$.\n2. Corrente: $i = \\dfrac{0{,}8}{2} = 0{,}4\\ \\mathrm{A}$.\n\n### Exemplo 2: carga pelo gráfico\n\nA corrente em um fio vale $2\\ \\mathrm{A}$ de $t = 0$ a $t = 10\\ \\mathrm{s}$ e depois cai linearmente até zero em $t = 14\\ \\mathrm{s}$.\n\n1. Retângulo: $2 \\cdot 10 = 20\\ \\mathrm{C}$.\n2. Triângulo: $\\dfrac{4 \\cdot 2}{2} = 4\\ \\mathrm{C}$.\n3. Carga total: $24\\ \\mathrm{C}$.\n\n### Exemplo 3: primeira lei de Ohm\n\nUm resistor ôhmico de $20\\ \\Omega$ é ligado a $6\\ \\mathrm{V}$: $i = \\dfrac{U}{R} = \\dfrac{6}{20} = 0{,}3\\ \\mathrm{A}$. Se a tensão dobrar para $12\\ \\mathrm{V}$, a corrente dobra para $0{,}6\\ \\mathrm{A}$, porque $R$ é constante.\n\n### Exemplo 4: resistência de um fio de cobre\n\nUm fio de cobre ($\\rho = 1{,}7 \\times 10^{-8}\\ \\Omega \\cdot \\mathrm{m}$) tem $100\\ \\mathrm{m}$ de comprimento e seção de $2{,}5\\ \\mathrm{mm^{2}}$.\n\n1. Área no SI: $A = 2{,}5 \\times 10^{-6}\\ \\mathrm{m^{2}}$.\n2. $R = \\dfrac{1{,}7 \\times 10^{-8} \\cdot 100}{2{,}5 \\times 10^{-6}} = 0{,}68\\ \\Omega$.\n\n### Exemplo 5: mudando a forma do fio\n\nUm fio é trocado por outro do mesmo material com o **dobro do comprimento** e o **dobro do diâmetro**.\n\n1. O comprimento dobra: fator 2.\n2. O diâmetro dobra, então a área fica 4 vezes maior: fator $1/4$.\n3. Nova resistência: $R' = R \\cdot \\dfrac{2}{4} = \\dfrac{R}{2}$.\n\n## Aplicações práticas\n\n- **Fiação residencial**: circuitos que alimentam chuveiros usam fios de seção maior para reduzir a resistência e o aquecimento dos cabos.\n- **Extensões longas e finas** esquentam quando alimentam aparelhos potentes, por causa da resistência elevada.\n- **Termistores e sensores de temperatura** aproveitam a variação da resistência com a temperatura.\n- **LEDs** precisam de um resistor em série que limite a corrente, já que não seguem a lei de Ohm.\n- **Linhas de transmissão** usam cabos de alumínio, mais leves que os de cobre, com seção grande para compensar a resistividade um pouco maior.\n\n## Erros comuns\n\n- Achar que a corrente \"se gasta\" ao passar por um resistor. A corrente que entra é a mesma que sai; o que diminui é o potencial.\n- Confundir resistência (propriedade do objeto) com resistividade (propriedade do material).\n- Esquecer de converter $\\mathrm{mm^{2}}$ para $\\mathrm{m^{2}}$ e errar por um fator de um milhão.\n- Dobrar o diâmetro e considerar que a área apenas dobra.\n- Aplicar $U = Ri$ com $R$ constante a uma lâmpada incandescente em tensões muito diferentes da nominal.\n- Pensar que os elétrons percorrem o fio na velocidade da luz.\n\n## Pontos importantes para provas\n\n- No gráfico $U \\times i$ de um resistor ôhmico, a resistência é a inclinação; em um gráfico $i \\times U$, a inclinação é a condutância $1/R$.\n- Questões de segunda lei costumam variar duas grandezas ao mesmo tempo: trate cada fator separadamente e multiplique.\n- \"Fio mais grosso aquece menos\" é uma consequência direta de $R = \\rho L/A$.\n- A área sob o gráfico de corrente é carga, e não energia.\n\n## Em resumo\n\n- $i = \\Delta Q/\\Delta t$, medida em ampères; sentido convencional do positivo para o negativo pelo circuito externo.\n- Resistência $R = U/i$; resistor ôhmico tem $R$ constante e gráfico $U \\times i$ retilíneo.\n- $R = \\rho L/A$: mais comprimento, mais resistência; mais área, menos resistência.\n- Resistividade depende do material e, nos metais, aumenta com a temperatura.\n- A corrente provoca efeitos térmico, magnético, químico, luminoso e fisiológico.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 20.2: Ohm's Law: Resistance and Simple Circuits.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 20.3: Resistance and Resistivity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/20-3-resistance-and-resistivity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "89939da9-3bec-40f4-826d-514c063a9351",
+   "topic_key": "fisica.eletricidade.corrente_e_ohm",
+   "order_index": 2,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0004",
+   "slug": "fisica-associacao-de-resistores-geradores-e-medidores",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Circuitos elétricos: associação de resistores, geradores e medidores",
+   "body_md": "## Ideia central\n\nEm um circuito, os resistores podem ser ligados **em série** (um caminho só para a corrente), **em paralelo** (vários caminhos sob a mesma tensão) ou de forma **mista**. Substituir a associação por uma **resistência equivalente** simplifica o cálculo. Os **geradores** reais fornecem energia, mas perdem parte dela na resistência interna, e os **medidores** precisam ser ligados da forma certa para não alterar o circuito.\n\n## Explicação\n\n### Associação em série\n\nOs resistores ficam um após o outro, sem ramificações.\n\n- A **corrente é a mesma** em todos.\n- A tensão total se divide: $U = U_{1} + U_{2} + \\dots$; o maior resistor fica com a maior tensão.\n- Resistência equivalente:\n\n$$R_{eq} = R_{1} + R_{2} + \\dots + R_{n}$$\n\nSe um componente queimar (abrir o circuito), a corrente para em todos. É o que acontecia nos antigos pisca-piscas em série.\n\n### Associação em paralelo\n\nOs resistores ficam ligados aos mesmos dois pontos.\n\n- A **tensão é a mesma** em todos.\n- A corrente total se divide: $i = i_{1} + i_{2} + \\dots$; o **menor** resistor recebe a **maior** corrente.\n- Resistência equivalente:\n\n$$\\frac{1}{R_{eq}} = \\frac{1}{R_{1}} + \\frac{1}{R_{2}} + \\dots + \\frac{1}{R_{n}}$$\n\nAtalhos úteis:\n\n- Dois resistores: $R_{eq} = \\dfrac{R_{1} \\cdot R_{2}}{R_{1} + R_{2}}$ (produto pela soma).\n- $n$ resistores iguais a $R$: $R_{eq} = R/n$.\n- A equivalente em paralelo é sempre **menor** que o menor resistor da associação.\n\nInstalações residenciais são em paralelo: cada aparelho recebe a tensão nominal da rede e pode ser ligado ou desligado sem afetar os outros. Em contrapartida, cada aparelho ligado aumenta a corrente total no circuito.\n\n### Associação mista e curto-circuito\n\nResolva por etapas: identifique blocos claramente em série ou em paralelo, troque cada bloco pela sua equivalente e redesenhe até sobrar um resistor só. Depois, volte desfazendo as etapas para achar correntes e tensões de cada trecho.\n\nUm **curto-circuito** é um fio de resistência desprezível ligado entre dois pontos. Ele iguala os potenciais desses pontos, e a corrente prefere o fio: os resistores \"em paralelo com o curto\" deixam de receber corrente.\n\n### Ponte de Wheatstone\n\nQuatro resistores formam um losango com um galvanômetro na diagonal. A ponte está **equilibrada** (corrente nula no galvanômetro) quando os produtos dos resistores opostos são iguais:\n\n$$R_{1} \\cdot R_{4} = R_{2} \\cdot R_{3}$$\n\nEquilibrada, a diagonal pode ser retirada do circuito, o que facilita o cálculo da equivalente.\n\n### Gerador real\n\nUm gerador (pilha, bateria, dínamo) tem **força eletromotriz** $\\varepsilon$, que é a energia fornecida por unidade de carga, e **resistência interna** $r$. A tensão que chega aos terminais é\n\n$$U = \\varepsilon - r \\cdot i$$\n\nLigado a uma resistência externa $R$, a corrente é dada pela **lei de Pouillet**:\n\n$$i = \\frac{\\varepsilon}{R + r}$$\n\n- **Circuito aberto** ($i = 0$): $U = \\varepsilon$.\n- **Curto-circuito** nos terminais ($R = 0$): $i_{cc} = \\varepsilon/r$, a maior corrente possível.\n- **Rendimento**: $\\eta = \\dfrac{U}{\\varepsilon}$.\n- Pilhas em série somam as forças eletromotrizes e as resistências internas.\n\nUm **receptor** (motor, bateria sendo carregada) faz o caminho inverso: $U = \\varepsilon' + r' \\cdot i$, em que $\\varepsilon'$ é a força contraeletromotriz.\n\n### Medidores elétricos\n\n| Medidor | Mede | Ligação | Ideal |\n|---|---|---|---|\n| Amperímetro | corrente | em **série** com o trecho | resistência interna nula |\n| Voltímetro | tensão | em **paralelo** com o trecho | resistência interna infinita |\n\nUm voltímetro ligado em série praticamente interrompe a corrente; um amperímetro ligado em paralelo funciona como um curto e pode queimar.\n\n### Leis de Kirchhoff\n\n- **Lei dos nós**: a soma das correntes que chegam a um nó é igual à soma das que saem (conservação da carga).\n- **Lei das malhas**: em qualquer percurso fechado, a soma algébrica das tensões é zero (conservação da energia).\n\nElas resolvem circuitos com mais de um gerador, em que a redução a uma equivalente não funciona.\n\n## Fórmulas e unidades\n\n| Situação | Expressão |\n|---|---|\n| Série | $R_{eq} = \\sum R$; corrente igual |\n| Paralelo | $1/R_{eq} = \\sum 1/R$; tensão igual |\n| Dois em paralelo | $R_{1}R_{2}/(R_{1}+R_{2})$ |\n| Gerador real | $U = \\varepsilon - r\\,i$ |\n| Lei de Pouillet | $i = \\varepsilon/(R + r)$ |\n| Corrente de curto | $i_{cc} = \\varepsilon/r$ |\n\nForça eletromotriz e tensão em volts (V); resistências em ohms ($\\Omega$); corrente em ampères (A).\n\n## Exemplo resolvido\n\n### Exemplo 1: série e paralelo com os mesmos resistores\n\nResistores de $2\\ \\Omega$, $3\\ \\Omega$ e $6\\ \\Omega$.\n\n1. Em série: $R_{eq} = 2 + 3 + 6 = 11\\ \\Omega$.\n2. Em paralelo: $\\dfrac{1}{R_{eq}} = \\dfrac{1}{2} + \\dfrac{1}{3} + \\dfrac{1}{6} = \\dfrac{3 + 2 + 1}{6} = 1$, logo $R_{eq} = 1\\ \\Omega$.\n3. Em paralelo sob $12\\ \\mathrm{V}$: $i_{2} = 6\\ \\mathrm{A}$, $i_{3} = 4\\ \\mathrm{A}$, $i_{6} = 2\\ \\mathrm{A}$; total $12\\ \\mathrm{A}$, que confere com $12/1$.\n\n### Exemplo 2: circuito misto\n\nUm resistor de $4\\ \\Omega$ está em série com um bloco formado por $6\\ \\Omega$ e $3\\ \\Omega$ em paralelo. A associação é ligada a $18\\ \\mathrm{V}$.\n\n1. Bloco paralelo: $\\dfrac{6 \\cdot 3}{6 + 3} = 2\\ \\Omega$.\n2. Equivalente total: $4 + 2 = 6\\ \\Omega$.\n3. Corrente total: $i = \\dfrac{18}{6} = 3\\ \\mathrm{A}$ (passa inteira pelo resistor de $4\\ \\Omega$).\n4. Tensão no bloco paralelo: $2 \\cdot 3 = 6\\ \\mathrm{V}$ (e $12\\ \\mathrm{V}$ no de $4\\ \\Omega$; soma $18\\ \\mathrm{V}$).\n5. Correntes no bloco: $\\dfrac{6}{6} = 1\\ \\mathrm{A}$ e $\\dfrac{6}{3} = 2\\ \\mathrm{A}$.\n\n### Exemplo 3: gerador real\n\nUma bateria de $\\varepsilon = 12\\ \\mathrm{V}$ e $r = 0{,}5\\ \\Omega$ alimenta um resistor de $5{,}5\\ \\Omega$.\n\n1. Pouillet: $i = \\dfrac{12}{5{,}5 + 0{,}5} = 2\\ \\mathrm{A}$.\n2. Tensão nos terminais: $U = 12 - 0{,}5 \\cdot 2 = 11\\ \\mathrm{V}$.\n3. Corrente de curto-circuito: $i_{cc} = \\dfrac{12}{0{,}5} = 24\\ \\mathrm{A}$.\n4. Potência útil $= Ui = 22\\ \\mathrm{W}$; potência total $= \\varepsilon i = 24\\ \\mathrm{W}$; rendimento $\\eta = \\dfrac{11}{12} \\approx 91{,}7\\%$.\n\n### Exemplo 4: lâmpadas que apagam\n\nTrês lâmpadas iguais estão ligadas a uma tomada.\n\n- Em **série**, se uma queimar, as três apagam (o circuito abre).\n- Em **paralelo**, se uma queimar, as outras continuam com a mesma tensão e o mesmo brilho.\n\n## Aplicações práticas\n\n- **Tomadas e lâmpadas de uma casa** estão em paralelo; o interruptor fica em série com a lâmpada que comanda.\n- **Fusíveis e disjuntores** ficam em série com o circuito que protegem: se a corrente passar do limite, eles abrem o caminho.\n- **Bateria fraca de carro**: com resistência interna alta, a tensão nos terminais cai muito quando o motor de partida exige corrente grande.\n- **Multímetros** reúnem amperímetro, voltímetro e ohmímetro; a ligação correta depende da função escolhida.\n\n## Erros comuns\n\n- Somar resistências em paralelo diretamente, ou calcular $1/R_{eq}$ e esquecer de inverter no final.\n- Achar que no paralelo a corrente se divide igualmente mesmo com resistores diferentes.\n- Ignorar a resistência interna e usar $U = \\varepsilon$ com o gerador fornecendo corrente.\n- Ligar voltímetro em série ou amperímetro em paralelo na interpretação de esquemas.\n- Esquecer que ligar mais aparelhos em paralelo **diminui** a resistência equivalente e **aumenta** a corrente total.\n- Não perceber um curto-circuito que anula um trecho do circuito.\n\n## Pontos importantes para provas\n\n- Situações de casa (lâmpadas, chuveiro, tomadas) quase sempre envolvem associação em paralelo com tensão fixa.\n- O gráfico $U \\times i$ de um gerador é uma reta decrescente: corta o eixo da tensão em $\\varepsilon$ e o eixo da corrente em $i_{cc}$; a inclinação é $-r$.\n- A potência útil de um gerador é máxima quando $R = r$, e nesse caso o rendimento é de $50\\%$.\n- Em resistores iguais em paralelo, $R/n$ resolve rapidamente muitas questões.\n\n## Em resumo\n\n- Série: mesma corrente, tensões somam, $R_{eq}$ é a soma.\n- Paralelo: mesma tensão, correntes somam, $1/R_{eq}$ é a soma dos inversos.\n- Gerador real: $U = \\varepsilon - ri$ e $i = \\varepsilon/(R + r)$.\n- Amperímetro em série (ideal sem resistência); voltímetro em paralelo (ideal com resistência infinita).\n- Kirchhoff: soma das correntes no nó e soma das tensões na malha.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 21.1: Resistors in Series and Parallel.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 21.2: Electromotive Force: Terminal Voltage.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "89939da9-3bec-40f4-826d-514c063a9351",
+   "topic_key": "fisica.eletricidade.circuitos",
+   "order_index": 3,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0005",
+   "slug": "fisica-potencia-eletrica-energia-e-consumo-residencial",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Potência elétrica, energia e consumo residencial",
+   "body_md": "## Ideia central\n\n**Potência elétrica** é a rapidez com que um aparelho transforma energia elétrica em outra forma de energia (calor, luz, movimento). A energia consumida depende da potência **e** do tempo de uso; por isso a conta de luz é cobrada em **quilowatt-hora** (kWh). Entender essas relações permite comparar aparelhos, estimar gastos e dimensionar fios e disjuntores com segurança.\n\n## Explicação\n\n### Potência e energia\n\nPor definição, potência é energia por unidade de tempo:\n\n$$P = \\frac{E}{\\Delta t} \\quad\\Longrightarrow\\quad E = P \\cdot \\Delta t$$\n\nEm um componente submetido à tensão $U$ e percorrido pela corrente $i$:\n\n$$P = U \\cdot i$$\n\nPara resistores, combinando com $U = R\\,i$, surgem outras duas formas (efeito Joule):\n\n$$P = R \\cdot i^{2} = \\frac{U^{2}}{R}$$\n\nUse a forma que tiver as grandezas conhecidas. Duas regras práticas:\n\n- Com **tensão fixa** (aparelhos da casa, todos em paralelo), use $P = U^{2}/R$: **menor resistência, maior potência**.\n- Com **corrente comum** (resistores em série), use $P = R\\,i^{2}$: **maior resistência, maior potência**.\n\n### O quilowatt-hora\n\nO joule é pequeno demais para o consumo doméstico. A distribuidora mede a energia em quilowatt-hora, a energia consumida por um aparelho de $1\\ \\mathrm{kW}$ funcionando por $1\\ \\mathrm{h}$:\n\n$$1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\cdot 3600\\ \\mathrm{s} = 3{,}6 \\times 10^{6}\\ \\mathrm{J}$$\n\nPara calcular o consumo, use a potência em kW e o tempo em horas. O valor da conta é, de forma simplificada, o consumo em kWh multiplicado pela tarifa (impostos, bandeiras tarifárias e taxas variam conforme a distribuidora).\n\n### Valores nominais\n\nA inscrição \"$220\\ \\mathrm{V} - 4400\\ \\mathrm{W}$\" significa que o aparelho dissipa $4400\\ \\mathrm{W}$ **quando ligado a 220 V**. Considerando a resistência constante, ligar o aparelho em outra tensão muda a potência com o quadrado da razão entre as tensões:\n\n$$P' = P \\cdot \\left(\\frac{U'}{U}\\right)^{2}$$\n\nUm aparelho de 220 V ligado em 127 V funciona com cerca de um terço da potência; um de 127 V ligado em 220 V recebe cerca de três vezes a potência e pode queimar.\n\n### Chuveiro elétrico: verão e inverno\n\nO chuveiro tem tensão fixa. A chave seletora muda o trecho de resistor usado:\n\n- **Inverno** (mais quente): trecho **menor** de resistor, $R$ menor, potência $U^{2}/R$ maior e corrente maior.\n- **Verão** (morno): trecho maior, $R$ maior, potência menor.\n\nA temperatura da água também depende da vazão: com menos água passando, cada litro recebe mais energia.\n\n### Proteção e segurança\n\n- **Fusível** e **disjuntor termomagnético** ficam em série com o circuito e o abrem quando a corrente ultrapassa o valor nominal, protegendo a fiação contra superaquecimento e incêndio.\n- O **dispositivo DR** (diferencial residual) desliga o circuito quando percebe corrente \"fugindo\" para a terra, como acontece em um choque; protege as pessoas.\n- O **fio terra** oferece um caminho de baixa resistência para correntes de fuga na carcaça metálica dos aparelhos.\n- Fios de **seção maior** suportam correntes maiores; um disjuntor nunca deve ser trocado por outro de valor maior sem refazer o cálculo da fiação.\n\n### Eficiência\n\nAparelhos que fazem o mesmo serviço com menor potência economizam energia. Uma lâmpada LED fornece iluminação semelhante à de uma incandescente usando uma fração da potência, porque desperdiça muito menos energia em calor. No Brasil, a **Etiqueta Nacional de Conservação de Energia** (programa do Inmetro) classifica aparelhos por eficiência.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Potência | $P = E/\\Delta t = U\\,i$ | watt (W) $= \\mathrm{J/s}$ |\n| Potência em resistor | $P = R\\,i^{2} = U^{2}/R$ | W |\n| Energia | $E = P\\,\\Delta t$ | J ou kWh |\n| Conversão | $1\\ \\mathrm{kWh} = 3{,}6 \\times 10^{6}\\ \\mathrm{J}$ | |\n| Mudança de tensão | $P' = P\\,(U'/U)^{2}$ | W |\n\n## Exemplo resolvido\n\n### Exemplo 1: chuveiro e conta de luz\n\nUm chuveiro tem inscrição $220\\ \\mathrm{V} - 5500\\ \\mathrm{W}$ e é usado $20$ minutos por dia durante $30$ dias. A tarifa é de $0{,}80$ real por kWh.\n\n1. Corrente: $i = \\dfrac{P}{U} = \\dfrac{5500}{220} = 25\\ \\mathrm{A}$.\n2. Resistência: $R = \\dfrac{U^{2}}{P} = \\dfrac{48\\,400}{5500} = 8{,}8\\ \\Omega$.\n3. Tempo total: $20\\ \\mathrm{min} \\times 30 = 600\\ \\mathrm{min} = 10\\ \\mathrm{h}$.\n4. Energia: $E = 5{,}5\\ \\mathrm{kW} \\cdot 10\\ \\mathrm{h} = 55\\ \\mathrm{kWh}$.\n5. Custo: $55 \\cdot 0{,}80 = 44$ reais.\n\n### Exemplo 2: aparelho ligado na tensão errada\n\nUma lâmpada incandescente $220\\ \\mathrm{V} - 100\\ \\mathrm{W}$ é ligada em $127\\ \\mathrm{V}$. Supondo resistência constante:\n\n$$P' = 100 \\cdot \\left(\\frac{127}{220}\\right)^{2} \\approx 100 \\cdot 0{,}333 \\approx 33\\ \\mathrm{W}$$\n\nEla acende com brilho bem menor. (Na prática, o filamento mais frio tem resistência um pouco menor, então a potência real fica um pouco acima disso.)\n\n### Exemplo 3: o disjuntor desarma?\n\nUma tomada de $127\\ \\mathrm{V}$ é protegida por um disjuntor de $20\\ \\mathrm{A}$. Ligam-se juntos um micro-ondas de $1400\\ \\mathrm{W}$ e uma fritadeira de $1500\\ \\mathrm{W}$.\n\n1. Potência total (paralelo): $2900\\ \\mathrm{W}$.\n2. Corrente total: $i = \\dfrac{2900}{127} \\approx 22{,}8\\ \\mathrm{A}$.\n3. Como $22{,}8\\ \\mathrm{A}$ supera $20\\ \\mathrm{A}$, o disjuntor desarma. O limite desse circuito é $127 \\cdot 20 = 2540\\ \\mathrm{W}$.\n\n### Exemplo 4: economia com troca de lâmpadas\n\nDez lâmpadas de $60\\ \\mathrm{W}$ são trocadas por lâmpadas LED de $9\\ \\mathrm{W}$, todas usadas $5\\ \\mathrm{h}$ por dia durante $30$ dias.\n\n1. Redução de potência por lâmpada: $60 - 9 = 51\\ \\mathrm{W}$.\n2. Redução total: $10 \\cdot 51 = 510\\ \\mathrm{W} = 0{,}51\\ \\mathrm{kW}$.\n3. Horas no mês: $5 \\cdot 30 = 150\\ \\mathrm{h}$.\n4. Energia economizada: $0{,}51 \\cdot 150 = 76{,}5\\ \\mathrm{kWh}$ por mês.\n\n### Exemplo 5: resistores em série\n\nDois resistores, de $2\\ \\Omega$ e $8\\ \\Omega$, estão em série com corrente de $3\\ \\mathrm{A}$. As potências são $2 \\cdot 9 = 18\\ \\mathrm{W}$ e $8 \\cdot 9 = 72\\ \\mathrm{W}$: o maior resistor dissipa mais, porque a corrente é comum.\n\n## Aplicações práticas\n\n- Comparar a potência de aparelhos na etiqueta e o tempo de uso ajuda a identificar os maiores responsáveis pela conta (chuveiro, ar-condicionado, geladeira antiga, ferro de passar).\n- Circuitos exclusivos com fios mais grossos e disjuntores próprios são exigidos para chuveiros e fornos elétricos.\n- O \"modo de espera\" de aparelhos consome pouca potência, mas por muitas horas; somado no mês, pode não ser desprezível.\n- Aquecedores solares de água reduzem o uso do chuveiro elétrico no horário de maior demanda.\n\n## Erros comuns\n\n- Multiplicar watts por minutos e chamar o resultado de kWh. Converta a potência para kW e o tempo para horas.\n- Achar que a posição \"inverno\" do chuveiro tem **maior** resistência. Com tensão fixa, aquecer mais exige resistência menor.\n- Usar $P = R\\,i^{2}$ para comparar aparelhos ligados em paralelo, esquecendo que a corrente muda com a resistência.\n- Confundir potência (W) com energia (kWh). A conta cobra energia.\n- Pensar que o disjuntor protege as pessoas contra choque. Quem faz isso é o DR; o disjuntor protege a instalação.\n\n## Pontos importantes para provas\n\n- Questões contextualizadas pedem custo mensal: potência (kW) × horas por dia × dias × tarifa.\n- Tabelas de aparelhos com potência e tempo de uso são frequentes: monte uma coluna de kWh e compare.\n- Mudança de tensão com resistência constante altera a potência com o **quadrado** da tensão.\n- Em série, maior resistência aquece mais; em paralelo, menor resistência aquece mais.\n- Corrente total de vários aparelhos em paralelo é a soma das potências dividida pela tensão.\n\n## Em resumo\n\n- $P = Ui = Ri^{2} = U^{2}/R$; energia é $E = P\\,\\Delta t$.\n- $1\\ \\mathrm{kWh} = 3{,}6 \\times 10^{6}\\ \\mathrm{J}$; consumo = kW × h.\n- Valores nominais valem na tensão indicada; com $R$ constante, $P$ varia com $U^{2}$.\n- Chuveiro no inverno: menor resistência, maior potência.\n- Disjuntor e fusível protegem a fiação; DR e aterramento protegem as pessoas.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 20.4: Electric Power and Energy.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "89939da9-3bec-40f4-826d-514c063a9351",
+   "topic_key": "fisica.eletricidade.potencia_e_consumo",
+   "order_index": 4,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
