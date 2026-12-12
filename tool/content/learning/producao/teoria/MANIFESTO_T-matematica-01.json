@@ -456,5 +456,32 @@
     "revisao humana de conteudo"
    ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 (dados reais: catalogo, 250 fichas existentes, trilhas) e o do repositorio",
+  "registros": 22,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-matematica-01/relatorio_validacao.md"
+ },
+ "conferencia_numerica": "Todos os exemplos resolvidos conferidos com Python (sympy, fractions, itertools, statistics) em aritmetica exata ou simbolica; aproximacoes declaradas no texto conferidas com tolerancia. Conferencia automatica nao substitui revisao humana.",
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas de palavras",
+  "max_entre_fichas_matematica_TM01_TM02": 0.016,
+  "max_contra_250_fichas_existentes": 0.036,
+  "fichas_existentes_de_matematica_consideradas": [
+   "L2-exatas_hum_ex-teo-01 (Funcao quadratica)",
+   "L2-exatas_hum_ex-teo-02 (Probabilidade condicional e Bayes)"
+  ],
+  "sobreposicao_tematica": "Nenhuma ficha nova trata de funcao quadratica (grafico, vertice) nem de probabilidade condicional; a ficha de equacao do 2o grau remete apenas a resolucao algebrica. Porcentagem e juros tambem existem como nos de matematica_financeira (lote T-matematica_financeira-01, outra disciplina, ainda nao produzido): conferir sobreposicao quando aquele lote for feito."
+ },
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma revisao por IA equivale a aprovacao).",
+  "Referencias marcadas como parcial: localizadas por busca, pagina nao aberta nesta sessao (ver itens).",
+  "Portal OBMEP e IMPA nao citados: nao foi possivel verificar URLs estaveis de modulos especificos."
  ]
 }
