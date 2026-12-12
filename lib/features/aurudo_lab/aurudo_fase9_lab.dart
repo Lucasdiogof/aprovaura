@@ -183,6 +183,15 @@ class _LabQuestions implements QuestionRepository {
     await Future<void>.delayed(const Duration(milliseconds: 300));
     return const Success(_items);
   }
+
+  // Deck fixo e pequeno: sem paginação.
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async => null;
 }
 
 class AurudoFase9Lab extends StatelessWidget {
