@@ -40,7 +40,7 @@ class FlashcardHubPage extends StatelessWidget {
         for(final row in s.rows) {groups.putIfAbsent(row.subject,()=>[]).add(row);}
         final stat=s.stats;
         final colors=context.colors;
-        return ListView(padding:EdgeInsets.symmetric(horizontal:appHorizontalPadding(context),vertical:20),children:[
+        final header=<Widget>[
           if(s.resumeScope!=null) ...[
             AppButton(label:t.resume,onPressed:()=>open(s.resumeScope!)),
             const SizedBox(height:16),
@@ -90,8 +90,12 @@ class FlashcardHubPage extends StatelessWidget {
             const SizedBox(height:20),
           ],
           if(groups.isNotEmpty) Text(t.bySubject,style:const TextStyle(fontSize:20,fontWeight:FontWeight.w700)),
-          for(final group in groups.entries) ...[
-            const SizedBox(height:12),
+        ];
+        final subjects=groups.entries.toList(growable:false);
+        return ListView.builder(padding:EdgeInsets.symmetric(horizontal:appHorizontalPadding(context),vertical:20),itemCount:header.length+subjects.length,itemBuilder:(context,index){
+          if(index<header.length)return header[index];
+          final group=subjects[index-header.length];
+          return Padding(padding:const EdgeInsets.only(top:12),child:
             _Panel(children:[
               Row(children:[
                 Icon(subjectFromKey(group.key).icon,color:colors.primary),
@@ -102,18 +106,18 @@ class FlashcardHubPage extends StatelessWidget {
               _Metric(label:t.learned,value:group.value.fold(0,(n,r)=>n+r.learned)),
               AppButton(label:t.title,onPressed:()=>open(FlashcardScope(subject:group.key,category:cubit.category),title:subjectFromKey(group.key).label(lang))),
               const SizedBox(height:12),
-              Text(t.byTopic,style:TextStyle(color:colors.textSecondary)),
+              ExpansionTile(title:Text(t.byTopic),children:[
               for(final row in group.value)
                 ListTile(
                   contentPadding:EdgeInsets.zero,
                   title:Text(row.nodeTitle),
-                  subtitle:Text('${t.studied}: ${row.studied}/${row.total} · ${t.due}: ${row.due}'),
+                  subtitle:Text('${t.studied}: ${row.studied}/${row.total} · ${t.learned}: ${row.learned} · ${t.due}: ${row.due}'),
                   trailing:const Icon(Icons.chevron_right),
                   onTap:()=>open(FlashcardScope(nodeId:row.nodeId,subject:row.subject,category:cubit.category),title:row.nodeTitle),
                 ),
-            ]),
-          ],
-        ]);
+              ]),
+            ]));
+        });
       })),
     ]));
   }
