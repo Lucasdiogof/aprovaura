@@ -41,6 +41,7 @@ class FlashcardStrings {
   String get noContent => _t('Ainda não há flashcards publicados.', 'No flashcards published yet.', 'Aún no hay tarjetas publicadas.');
   String get newSession => _t('Nova sessão', 'New session', 'Nueva sesión');
   String get replaceSession => _t('Iniciar outra sessão encerra a anterior neste aparelho. As revisões registradas serão preservadas.', 'Starting a new session replaces the previous session on this device. Recorded reviews are kept.', 'Iniciar otra sesión sustituye la anterior en este dispositivo. Los repasos registrados se conservan.');
+  String get close => _t('Voltar', 'Back', 'Volver');
   String get cancel => _t('Cancelar', 'Cancel', 'Cancelar');
   String get title => _t('Memorizar', 'Memorize', 'Memorizar');
   String get front => _t('Frente', 'Front', 'Anverso');

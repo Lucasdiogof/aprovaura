@@ -99,10 +99,11 @@ class OfflineCache {
   /// offline: it is dropped when the account leaves (sign-out, deletion) or
   /// the server confirms access was lost, so it never outlives the right to
   /// read it. Online, it is simply downloaded again when a topic is opened.
-  Future<void> clearProtectedContent() async {
+  Future<void> clearProtectedContent({bool includeFlashcards = true}) async {
     final prefixes = [for (final p in _protectedPrefixes) publicKey(p)];
     for (final key in _prefs.getKeys().toList()) {
-      if ((key.startsWith(_userPrefix) && key.endsWith('.fc.session')) ||
+      if ((includeFlashcards && key.startsWith(_userPrefix) &&
+            (key.endsWith('.fc.session') || key.contains('.fc.session.'))) ||
           prefixes.any(key.startsWith) ||
           prefixes.any((p) => key == '$_indexPrefix$p')) {
         await _prefs.remove(key);
@@ -118,7 +119,7 @@ class OfflineCache {
     if (serverVersion == null) return;
     final known = _prefs.getInt(_contentVersionKey);
     if (known == serverVersion) return;
-    if (known != null) await clearProtectedContent();
+    if (known != null) await clearProtectedContent(includeFlashcards: false);
     await _prefs.setInt(_contentVersionKey, serverVersion);
   }
 

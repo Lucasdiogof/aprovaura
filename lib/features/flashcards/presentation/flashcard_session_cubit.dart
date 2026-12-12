@@ -13,8 +13,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 sealed class FlashcardSessionState { const FlashcardSessionState(); }
 class FlashcardSessionLoading extends FlashcardSessionState { const FlashcardSessionLoading(); }
 class FlashcardSessionError extends FlashcardSessionState {
-  const FlashcardSessionError(this.failure);
+  const FlashcardSessionError(this.failure,{this.retryable=true});
   final Failure failure;
+  final bool retryable;
 }
 class FlashcardSessionFinished extends FlashcardSessionState {
   const FlashcardSessionFinished(this.reviewed);
@@ -54,6 +55,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   late final StreamSubscription<AccessState> _access;
   late final StreamSubscription<String> _language;
   FlashcardSavedSession? _session;
+  FlashcardReviewEvent? _uncertain;
   int _generation=0;
   bool _busy=false;
   bool _invalidated=false;
@@ -93,6 +95,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       final saved=await _store.readSession(_locale,scope:scope);
       if(!_same || generation!=_generation) return;
       if(saved!=null) {
+        if(!runtime.monitor.isOnline && _allowed) {_session=saved;_show();return;}
         final check=await runtime.repository.validateSession(saved.cards);
         if(!_same || generation!=_generation) return;
         switch(check) {
@@ -135,10 +138,11 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     if(s==null) return;
     if(s.index>=s.cards.length) {
       _session=null;
+      unawaited(_store!.complete(s));
       emit(FlashcardSessionFinished(s.index));
       return;
     }
-    emit(FlashcardSessionActive(card:s.cards[s.index],index:s.index,total:s.cards.length,revealed:s.revealed,failure:failure));
+    emit(FlashcardSessionActive(card:s.cards[s.index],index:s.index,total:s.cards.length,revealed:s.revealed,pendingGrade:_uncertain?.grade,failure:failure));
   }
 
   Future<void> reveal() async {
@@ -156,18 +160,30 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   Future<void> grade(FlashcardGrade grade) async {
     if(_busy || !_allowed || _session==null || !_session!.revealed) return;
     final s=_session!,card=s.cards[s.index];
+    if(_uncertain!=null && _uncertain!.grade!=grade) return;
     _busy=true;
     emit(FlashcardSessionActive(card:card,index:s.index,total:s.cards.length,revealed:true,saving:true,pendingGrade:grade));
     try {
-      final event=FlashcardReviewEvent(id:_eventId(),cardId:card.id,grade:grade,reviewedAt:_clock(),
+      final event=_uncertain??=FlashcardReviewEvent(id:_eventId(),cardId:card.id,grade:grade,reviewedAt:_clock(),
         contentVersion:card.version,ownerId:_store!.owner);
       await _store.record(s,event,allowed:()=>_allowed);
       if(!_allowed) return;
-      _session=s.cursor(s.index+1,false);
+      _uncertain=null;
+      _session=s.cursor(s.index+1,false,rating:event);
       _show();
       unawaited(runtime.sync());
     } catch (_) {
-      if(_allowed) _show(failure:UnexpectedFailure());
+      final event=_uncertain;
+      bool committed=false;
+      try {if(event!=null) committed=await _store!.hasRecorded(s.id,event.id);} catch (_) {}
+      if(_allowed && committed && event!=null) {
+        _uncertain=null;
+        _session=s.cursor(s.index+1,false,rating:event);
+        _show();
+        unawaited(runtime.sync());
+      } else if(_allowed) {
+        _show(failure:UnexpectedFailure());
+      }
     } finally {
       _busy=false;
       if(_same && !_allowed) unawaited(load());
@@ -180,14 +196,14 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     } else if(!isClosed) {emit(FlashcardSessionError(f));}
   }
   void invalidate(Failure failure) {
-    _invalidated=true; _generation++; _session=null;
-    if(!isClosed) emit(FlashcardSessionError(failure));
+    _invalidated=true; _generation++; _session=null; _uncertain=null;
+    if(!isClosed) emit(FlashcardSessionError(failure,retryable:false));
     final store=_store;
     if(store!=null) unawaited(store.clearDeck());
   }
   @override
   Future<void> close() async {
-    _invalidated=true;_generation++;_session=null;
+    _invalidated=true;_generation++;_session=null;_uncertain=null;
     runtime.monitor.removeListener(_connectionChanged);
     await _account.cancel(); await _access.cancel(); await _language.cancel(); await super.close();
   }

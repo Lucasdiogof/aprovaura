@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:aura/core/cache/offline_cache.dart';
+import 'package:aura/features/flashcards/data/flashcard_offline_store.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/error/failures.dart';
@@ -336,7 +337,13 @@ class AuthRepositoryImpl implements AuthRepository {
       // from this same call's JWT.
       await _client.functions.invoke('delete-account');
       await _queue?.clearForCurrentUser();
-      if (deletingUid != null) await _cache?.clearFlashcardJournal(deletingUid);
+      if (deletingUid != null) {
+        if (GetIt.instance.isRegistered<SharedPreferences>()) {
+          await FlashcardOfflineStore(GetIt.instance<SharedPreferences>(), deletingUid).deleteAccountData();
+        } else {
+          await _cache?.clearFlashcardJournal(deletingUid);
+        }
+      }
       await _cache?.clearUserData();
       await _cache?.clearProtectedContent();
       await _client.auth.signOut();

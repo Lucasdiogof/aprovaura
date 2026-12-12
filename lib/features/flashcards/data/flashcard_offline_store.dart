@@ -10,7 +10,7 @@ class FlashcardSavedSession {
   const FlashcardSavedSession({
     required this.id, required this.locale, required this.scope,
     required this.cards, required this.createdAt,
-    this.index = 0, this.revealed = false,
+    this.index = 0, this.revealed = false, this.ratings = const [],
   });
   final String id, locale;
   final FlashcardScope scope;
@@ -18,9 +18,10 @@ class FlashcardSavedSession {
   final DateTime createdAt;
   final int index;
   final bool revealed;
+  final List<FlashcardReviewEvent> ratings;
 
-  FlashcardSavedSession cursor(int index, bool revealed) => FlashcardSavedSession(
-    id:id,locale:locale,scope:scope,cards:cards,createdAt:createdAt,index:index,revealed:revealed,
+  FlashcardSavedSession cursor(int index, bool revealed, {FlashcardReviewEvent? rating}) => FlashcardSavedSession(
+    id:id,locale:locale,scope:scope,cards:cards,createdAt:createdAt,index:index,revealed:revealed,ratings:rating==null?ratings:[...ratings,rating],
   );
 
   Map<String,dynamic> deckJson() => {
@@ -39,8 +40,10 @@ class FlashcardOfflineStore {
   final String owner;
   static final Map<String,Future<void>> _tails = {};
   static const journalPrefix = 'offline.v1.fc.journal.';
-  static String deckKeyFor(String owner) => 'offline.v1.usr.$owner.fc.session';
-  String get _deckKey => deckKeyFor(owner);
+  static final Set<String> _deletedOwners = {};
+  static String deckPrefixFor(String owner) => 'offline.v1.usr.$owner.fc.session.';
+  static String deckKeyFor(String owner,String locale,String id) => '${deckPrefixFor(owner)}$locale.$id';
+  String _deckKey(String locale,String id) => deckKeyFor(owner,locale,id);
   String get _journalKey => '$journalPrefix$owner';
 
   Future<T> _serial<T>(Future<T> Function() action) {
@@ -53,6 +56,7 @@ class FlashcardOfflineStore {
   }
 
   Map<String,dynamic> _journal() {
+    if(_deletedOwners.contains(owner)) throw StateError('flashcard_account_deleted');
     final raw = _prefs.getString(_journalKey);
     if(raw==null) return {'pending':<Object>[],'rejected':<String,dynamic>{}};
     // A corrupt journal is NOT silently replaced; stop and surface a failure.
@@ -62,23 +66,33 @@ class FlashcardOfflineStore {
   }
 
   Future<void> _writeJournal(Map<String,dynamic> j) async {
-    if(!await _prefs.setString(_journalKey,jsonEncode(j))) throw StateError('flashcard_journal_write_failed');
+    if(_deletedOwners.contains(owner)) throw StateError('flashcard_account_deleted');
+    try {
+      if(!await _prefs.setString(_journalKey,jsonEncode(j))) throw StateError('flashcard_journal_write_failed');
+    } catch (_) {
+      // SharedPreferences updates its in-memory cache optimistically. Reload
+      // before treating an uncertain write as committed or retrying.
+      await _prefs.reload();
+      rethrow;
+    }
   }
 
   Future<FlashcardSavedSession?> readSession(String locale, {FlashcardScope? scope}) => _serial(() async {
-    final raw=_prefs.getString(_deckKey);
-    if(raw==null) return null;
-    final deck=Map<String,dynamic>.from(jsonDecode(raw) as Map);
     final j=_journal();
     final cursor=j['cursor'];
-    if(deck['owner']!=owner || deck['locale']!=locale || cursor is! Map || cursor['id']!=deck['id']) return null;
+    if(cursor is! Map || cursor['locale']!=locale || cursor['id'] is! String) return null;
+    final raw=_prefs.getString(_deckKey(locale,cursor['id'] as String));
+    if(raw==null) return null;
+    final deck=Map<String,dynamic>.from(jsonDecode(raw) as Map);
+    if(deck['owner']!=owner || deck['locale']!=locale || cursor['id']!=deck['id']) return null;
     final savedScope=FlashcardScope.fromJson(Map<String,dynamic>.from(deck['scope'] as Map));
     if(scope!=null && !scope.matches(savedScope)) return null;
     final cards=[for(final c in deck['cards'] as List) Flashcard.fromJson(Map<String,dynamic>.from(c as Map))];
     final index=cursor['index'] as int;
     if(cards.length>100 || index<0 || index>=cards.length) return null;
     return FlashcardSavedSession(id:deck['id'] as String,locale:locale,scope:savedScope,cards:cards,
-      createdAt:DateTime.parse(deck['created_at'] as String),index:index,revealed:cursor['revealed']==true);
+      createdAt:DateTime.parse(deck['created_at'] as String),index:index,revealed:cursor['revealed']==true,
+      ratings:[for(final raw in (cursor['ratings'] as List? ?? const [])) FlashcardReviewEvent.fromJson(Map<String,dynamic>.from(raw as Map))]);
   });
 
   Future<void> start(FlashcardSavedSession session, {required bool Function() allowed}) => _serial(() async {
@@ -86,29 +100,38 @@ class FlashcardOfflineStore {
     if(session.cards.isEmpty || session.cards.length>100) throw ArgumentError('invalid_session_size');
     final encoded=jsonEncode({...session.deckJson(),'owner':owner});
     if(utf8.encode(encoded).length>1500000) throw StateError('flashcard_session_too_large');
-    if(!await _prefs.setString(_deckKey,encoded)) throw StateError('flashcard_cache_write_failed');
+    final key=_deckKey(session.locale,session.id);
+    if(!await _prefs.setString(key,encoded)) throw StateError('flashcard_cache_write_failed');
     try {
       if(!allowed()) throw StateError('flashcard_access_revoked');
       final j=_journal();
-      j['cursor']={'id':session.id,'index':0,'revealed':false};
+      j['cursor']={'id':session.id,'locale':session.locale,'index':0,'revealed':false,'ratings':<Object>[]};
       await _writeJournal(j);
       if(!allowed()) throw StateError('flashcard_access_revoked');
     } catch (_) {
-      await _prefs.remove(_deckKey);
+      // If the journal was actually committed before an uncertain write
+      // result, keep the deck for recovery (only if still authorized).
+      final current=_journal()['cursor'];
+      if(!allowed() || current is! Map || current['id']!=session.id) await _prefs.remove(key);
       rethrow;
+    }
+    // New deck -> journal pointer -> delete old deck. A crash before the
+    // pointer switch does not overwrite a previously interrupted session.
+    for(final k in _prefs.getKeys().toList()) {
+      if(k.startsWith(deckPrefixFor(owner)) && k!=key) await _prefs.remove(k);
     }
   });
 
   Future<void> reveal(FlashcardSavedSession session) => _serial(() async {
     final j=_journal();
     _checkCursor(j,session);
-    j['cursor']={'id':session.id,'index':session.index,'revealed':true};
+    j['cursor']={...Map<String,dynamic>.from(j['cursor'] as Map),'revealed':true};
     await _writeJournal(j);
   });
 
   void _checkCursor(Map<String,dynamic> j,FlashcardSavedSession session) {
     final c=j['cursor'];
-    if(c is! Map || c['id']!=session.id || c['index']!=session.index) throw StateError('flashcard_session_changed');
+    if(c is! Map || c['id']!=session.id || c['locale']!=session.locale || c['index']!=session.index) throw StateError('flashcard_session_changed');
   }
 
   /// Atomic journal replacement: append event AND advance cursor. On crash
@@ -119,9 +142,15 @@ class FlashcardOfflineStore {
     _checkCursor(j,session);
     final pending=List<Object?>.from(j['pending'] as List);
     if(pending.length>=10000) throw StateError('flashcard_queue_full_sync_required');
+    if(session.index>=session.cards.length || event.cardId!=session.cards[session.index].id ||
+       event.contentVersion!=session.cards[session.index].version || (j['cursor'] as Map)['revealed']!=true) {
+      throw StateError('flashcard_event_mismatch');
+    }
+    if(pending.any((r)=>(r as Map)['id']==event.id)) throw StateError('flashcard_event_duplicate');
     pending.add(event.toJson());
     j['pending']=pending;
-    j['cursor']={'id':session.id,'index':session.index+1,'revealed':false};
+    final cursor=Map<String,dynamic>.from(j['cursor'] as Map);
+    j['cursor']={...cursor,'index':session.index+1,'revealed':false,'ratings':[...(cursor['ratings'] as List? ?? const []),event.toJson()]};
     await _writeJournal(j);
   });
 
@@ -155,10 +184,28 @@ class FlashcardOfflineStore {
   });
 
   /// Logout/loss of access: remove protected bodies, keep owner-scoped journal.
-  Future<void> clearDeck() => _serial(() async {await _prefs.remove(_deckKey);});
-  /// Account deletion only (call before the authenticated owner is lost).
-  Future<void> deleteAccountData() => _serial(() async {
-    await _prefs.remove(_deckKey);
-    if(!await _prefs.remove(_journalKey)) throw StateError('flashcard_journal_delete_failed');
+  Future<void> clearDeck() => _serial(_clearDeck);
+  Future<void> _clearDeck() async {
+    for(final k in _prefs.getKeys().toList()) {
+      if(k.startsWith(deckPrefixFor(owner)) || k=='offline.v1.usr.$owner.fc.session') await _prefs.remove(k);
+    }
+  }
+  Future<void> complete(FlashcardSavedSession session) => _serial(() async {
+    final cursor=_journal()['cursor'];
+    if(cursor is Map && cursor['id']==session.id && (cursor['index'] as int)>=session.cards.length) {
+      await _prefs.remove(_deckKey(session.locale,session.id));
+    }
   });
+  Future<bool> hasRecorded(String sessionId,String eventId) => _serial(() async {
+    final cursor=_journal()['cursor'];
+    return cursor is Map && cursor['id']==sessionId && (cursor['ratings'] as List? ?? const []).any((r)=>(r as Map)['id']==eventId);
+  });
+  /// Account deletion only (call before the authenticated owner is lost).
+  Future<void> deleteAccountData() {
+    _deletedOwners.add(owner);
+    return _serial(() async {
+    await _clearDeck();
+    if(!await _prefs.remove(_journalKey)) throw StateError('flashcard_journal_delete_failed');
+    });
+  }
 }

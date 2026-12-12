@@ -31,13 +31,13 @@ class FlashcardSessionPage extends StatelessWidget {
               FlashcardSessionLoading() => Center(
                 child: Semantics(label: t.loading, child: const AppAuraLoader.medium()),
               ),
-              FlashcardSessionError(:final failure) => _Message(
-                title: failure.message, action: t.retry, onAction: cubit.load,
+              FlashcardSessionError(:final failure,:final retryable) => _Message(
+                title: failure.message, action: retryable?t.retry:t.close, onAction: retryable?cubit.load:()=>Navigator.of(context).maybePop(),
               ),
               FlashcardSessionFinished(:final reviewed) => _Message(
                 title: reviewed == 0 ? t.empty : t.done,
                 body: reviewed == 0 ? null : t.count(reviewed),
-                action: t.retry, onAction: cubit.load,
+                action: t.newSession, onAction: cubit.load,
               ),
               FlashcardSessionActive() => _Deck(
                 key: ValueKey(state.card.id), state: state, t: t,
@@ -127,8 +127,10 @@ class _Deck extends StatelessWidget {
           Text(t.fallback, style: TextStyle(color: colors.textSecondary)),
         ],
         const SizedBox(height: 20),
-        if (!state.revealed)
-          AppButton(label: t.reveal, onPressed: onReveal)
+        if (!state.revealed) ...[
+          AppButton(label: t.reveal, onPressed: onReveal),
+          if(state.failure!=null) Text(state.failure!.message,style:TextStyle(color:colors.error)),
+        ]
         else ...[
           Text(t.rating, style: TextStyle(fontWeight: FontWeight.w700, color: colors.textPrimary)),
           const SizedBox(height: 12),

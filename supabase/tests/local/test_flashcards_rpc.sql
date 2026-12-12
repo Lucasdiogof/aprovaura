@@ -5,7 +5,7 @@ grant usage on schema public to anon,authenticated,service_role;
 update commercial_config set enforcement_enabled=false;
 insert into auth.users(id,email,email_confirmed_at,created_at) values
  ('fc200000-0000-0000-0000-000000000001','fc2a@fixture.test',now(),now()),
- ('fc200000-0000-0000-0000-000000000002','fc2b@fixture.test',now(),now()),
+ ('fc200000-0000-0000-0000-000000000002','fc2b@fixture.test',now(),now()-interval '60 days'),
  ('fc200000-0000-0000-0000-000000000009','fc2admin@fixture.test',now(),now());
 insert into app_admins(user_id) values('fc200000-0000-0000-0000-000000000009');
 insert into catalog_nodes(id,subject,title) values('fc200001-0000-0000-0000-000000000001','testmat','Synthetic fixture');
