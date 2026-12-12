@@ -1,0 +1,545 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-matematica-01",
+ "frente": "teoria-matematica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0001",
+   "slug": "matematica-medidas-notacao-cientifica-e-arredondamento",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fundamentos: unidades de medida, notação científica, arredondamento e estimativas",
+   "body_md": "## Ideia central\n\nBoa parte dos problemas de Matemática em provas começa com **medidas**: converter unidades, escrever números muito grandes ou muito pequenos em **notação científica**, **arredondar** com o número certo de casas e **estimar** se um resultado faz sentido. Erros nessas etapas derrubam resoluções que estavam certas no raciocínio.\n\n## Explicação\n\n### Sistema métrico decimal\n\nAs unidades de comprimento, massa e capacidade mudam de 10 em 10:\n\n| Prefixo | Fator | Exemplo |\n|---|---|---|\n| quilo (k) | $10^{3}$ | km, kg |\n| hecto (h) | $10^{2}$ | hm, hL |\n| deca (da) | $10$ | dam |\n| (unidade) | $1$ | m, g, L |\n| deci (d) | $10^{-1}$ | dm, dL |\n| centi (c) | $10^{-2}$ | cm, cL |\n| mili (m) | $10^{-3}$ | mm, mg, mL |\n\n### Áreas e volumes mudam de outra forma\n\nQuando a unidade de comprimento é multiplicada por 10, a área é multiplicada por $10^{2} = 100$ e o volume por $10^{3} = 1000$:\n\n- $1\\ \\mathrm{m^{2}} = 100\\ \\mathrm{dm^{2}} = 10\\,000\\ \\mathrm{cm^{2}}$.\n- $1\\ \\mathrm{m^{3}} = 1000\\ \\mathrm{dm^{3}} = 1\\,000\\,000\\ \\mathrm{cm^{3}}$.\n- $1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L}$ e $1\\ \\mathrm{cm^{3}} = 1\\ \\mathrm{mL}$.\n- $1\\ \\mathrm{ha} = 10\\,000\\ \\mathrm{m^{2}}$.\n\n### Tempo não é decimal\n\n$1\\ \\mathrm{h} = 60\\ \\mathrm{min} = 3600\\ \\mathrm{s}$. Assim, $1{,}5\\ \\mathrm{h}$ é 1 hora e 30 minutos, **não** 1 hora e 50 minutos. Velocidades: km/h dividido por 3,6 dá m/s.\n\n### Notação científica\n\nUm número em notação científica tem a forma\n\n$$a \\times 10^{n}, \\qquad 1 \\leq \\lvert a\\rvert < 10, \\quad n \\text{ inteiro}$$\n\n- $384\\,000 = 3{,}84 \\times 10^{5}$.\n- $0{,}00052 = 5{,}2 \\times 10^{-4}$.\n\nMultiplicar: multiplica-se as mantissas e somam-se os expoentes; dividir: divide-se as mantissas e subtraem-se os expoentes. Depois, reajuste para que a mantissa fique entre 1 e 10.\n\n### Arredondamento\n\nPara arredondar para uma certa casa, olhe o algarismo seguinte: se for **menor que 5**, mantém-se; se for **5 ou maior**, aumenta-se uma unidade. Essa é a regra escolar mais comum; algumas normas técnicas e calculadoras usam variações para o caso de exatamente 5 seguido de zeros. Arredonde **só no final** das contas, para não acumular erros.\n\n### Algarismos significativos e precisão\n\n\"2,50 m\" indica precisão de centímetros; \"2,5 m\", de decímetros. O resultado de uma conta não deve aparentar mais precisão que os dados.\n\n### Estimativas e ordem de grandeza\n\nAntes de calcular, estime: arredondar $49 \\times 21$ para $50 \\times 20 = 1000$ mostra que a resposta exata (1029) está perto de 1000. A **ordem de grandeza** é a potência de 10 mais próxima do valor; o critério de arredondamento (limiar $\\sqrt{10} \\approx 3{,}16$ ou limiar 5) deve estar indicado no enunciado.\n\n## Fórmulas e condições\n\n| Conversão | Fator |\n|---|---|\n| comprimento entre prefixos vizinhos | 10 |\n| área entre prefixos vizinhos | 100 |\n| volume entre prefixos vizinhos | 1000 |\n| $\\mathrm{dm^{3}}$ para L | 1 |\n| horas para minutos | 60 |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversões\n\n1. $2{,}35\\ \\mathrm{km} = 2350\\ \\mathrm{m}$.\n2. $45\\ \\mathrm{cm^{2}} = 0{,}0045\\ \\mathrm{m^{2}}$.\n3. $3{,}2\\ \\mathrm{m^{3}} = 3200\\ \\mathrm{L}$.\n4. $2{,}75\\ \\mathrm{h} = 2\\ \\mathrm{h}\\ 45\\ \\mathrm{min}$.\n\n### Exemplo 2: notação científica\n\n$(3 \\times 10^{8}) \\cdot (2 \\times 10^{-3}) = 6 \\times 10^{5}$; $\\dfrac{4{,}8 \\times 10^{6}}{1{,}2 \\times 10^{-2}} = 4 \\times 10^{8}$.\n\n### Exemplo 3: reajustar a mantissa\n\n$(5 \\times 10^{4}) \\cdot (6 \\times 10^{3}) = 30 \\times 10^{7} = 3 \\times 10^{8}$.\n\n### Exemplo 4: caixa-d'água\n\nUma caixa de 1,5 m × 1,2 m × 0,8 m comporta $1{,}44\\ \\mathrm{m^{3}} = 1440\\ \\mathrm{L}$. Com uma torneira de 12 L/min, enche em $\\frac{1440}{12} = 120$ min, ou 2 horas.\n\n### Exemplo 5: arredondamento\n\n$\\frac{2}{3} = 0{,}6666\\dots$ arredondado a duas casas: $0{,}67$. O valor $3{,}14159$ arredondado a três casas: $3{,}142$.\n\n## Aplicações práticas\n\n- Rótulos de alimentos (g, mg), contas de água (m³) e combustíveis (L).\n- Distâncias astronômicas e tamanhos de células em notação científica.\n- Receitas, obras e projetos com conversão de medidas.\n\n## Erros comuns\n\n- Converter $\\mathrm{m^{2}}$ para $\\mathrm{cm^{2}}$ multiplicando por 100.\n- Ler 1,5 h como 1 h 50 min.\n- Deixar mantissa fora do intervalo de 1 a 10.\n- Arredondar no meio da conta.\n\n## Pontos importantes para provas\n\n- ENEM cobra conversões em contextos (caixa-d'água, terrenos, remédios).\n- Notação científica aparece em textos de ciência com números muito grandes ou pequenos.\n- Confira a ordem de grandeza da resposta antes de marcar.\n\n## Em resumo\n\n- Comprimentos: fator 10; áreas: 100; volumes: 1000.\n- $1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L}$; tempo é sexagesimal.\n- Notação científica: $a \\times 10^{n}$, com $1 \\leq \\lvert a\\rvert < 10$.\n- Arredonde só no final, pela casa seguinte.\n- Estime antes de calcular.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.2: Exponents and Scientific Notation.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1835c88c-3f57-4bda-9c68-a4177a82beb8",
+   "topic_key": "matematica.fundamentos.medidas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0002",
+   "slug": "matematica-conjuntos-numericos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Números naturais, inteiros, racionais, irracionais e reais",
+   "body_md": "## Ideia central\n\nOs números usados no ensino médio formam conjuntos encaixados: **naturais** dentro dos **inteiros**, que estão dentro dos **racionais**, que junto com os **irracionais** formam os **reais**. Cada ampliação resolve uma limitação da anterior: subtrair sempre (inteiros), dividir sempre por não nulos (racionais), medir diagonais e circunferências (reais).\n\n## Explicação\n\n### Os conjuntos\n\n- **Naturais**: $\\mathbb{N} = \\{0, 1, 2, 3, \\dots\\}$. (Alguns autores começam em 1; no Brasil, a convenção escolar usual inclui o 0, e $\\mathbb{N}^{*}$ indica os naturais sem o zero.)\n- **Inteiros**: $\\mathbb{Z} = \\{\\dots, -2, -1, 0, 1, 2, \\dots\\}$.\n- **Racionais**: $\\mathbb{Q}$, números que podem ser escritos como $\\dfrac{a}{b}$, com $a$ e $b$ inteiros e $b \\neq 0$.\n- **Irracionais**: números reais que **não** podem ser escritos como fração de inteiros.\n- **Reais**: $\\mathbb{R}$, união dos racionais com os irracionais; correspondem a todos os pontos da reta numérica.\n\n$$\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$$\n\n### Racionais na forma decimal\n\nTodo racional tem representação decimal **finita** ($\\frac{3}{4} = 0{,}75$) ou **infinita periódica** ($\\frac{1}{3} = 0{,}333\\dots$). E toda decimal finita ou periódica é racional.\n\n### Irracionais\n\nTêm representação decimal **infinita e não periódica**. Exemplos: $\\sqrt{2}$, $\\sqrt{3}$, $\\pi$, $e$. Em geral, $\\sqrt{n}$ com $n$ natural é irracional quando $n$ não é quadrado perfeito.\n\n**Demonstração de que $\\sqrt{2}$ é irracional** (por absurdo): suponha $\\sqrt{2} = \\frac{a}{b}$ com a fração irredutível. Então $a^{2} = 2b^{2}$, logo $a^{2}$ é par e $a$ é par: $a = 2k$. Daí $4k^{2} = 2b^{2}$, ou $b^{2} = 2k^{2}$, e $b$ também é par. Mas então a fração não era irredutível, contradição.\n\n### Operações e fechamento\n\n| Conjunto | Fechado para |\n|---|---|\n| $\\mathbb{N}$ | adição e multiplicação (não para subtração) |\n| $\\mathbb{Z}$ | adição, subtração e multiplicação (não para divisão) |\n| $\\mathbb{Q}$ | as quatro operações (divisão por não nulo) |\n| Irracionais | **nenhuma** das operações garante resultado irracional |\n\nExemplos: $\\sqrt{2} \\cdot \\sqrt{2} = 2$ (racional) e $\\sqrt{2} + (-\\sqrt{2}) = 0$. Já racional não nulo vezes irracional é sempre irracional, e racional mais irracional também.\n\n### Densidade e reta real\n\nEntre dois racionais distintos sempre existe outro racional (por exemplo, a média deles). Mesmo assim, os racionais \"deixam buracos\" na reta, ocupados pelos irracionais. Os reais preenchem a reta inteira.\n\n### Módulo e oposto\n\nO **oposto** de $a$ é $-a$. O **módulo** $\\lvert a\\rvert$ é a distância de $a$ até zero: $\\lvert -5\\rvert = \\lvert 5\\rvert = 5$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $\\frac{a}{b} \\in \\mathbb{Q}$ | $a, b$ inteiros, $b \\neq 0$ |\n| $\\sqrt{n}$ irracional | $n$ natural que não é quadrado perfeito |\n| Racional não nulo × irracional | irracional |\n| Irracional × irracional | pode ser racional ou irracional |\n\n## Exemplo resolvido\n\n### Exemplo 1: classificação\n\n$-7 \\in \\mathbb{Z}$; $0{,}25 = \\frac{1}{4} \\in \\mathbb{Q}$; $\\sqrt{49} = 7 \\in \\mathbb{N}$; $\\sqrt{50} = 5\\sqrt{2}$ é irracional; $\\frac{22}{7}$ é racional (é só uma aproximação de $\\pi$, que é irracional).\n\n### Exemplo 2: verdadeiro ou falso\n\n- \"Todo inteiro é racional\": verdadeiro ($n = \\frac{n}{1}$).\n- \"A soma de dois irracionais é irracional\": falso ($\\sqrt{3} + (2 - \\sqrt{3}) = 2$).\n- \"Entre 1 e 2 há infinitos racionais\": verdadeiro.\n\n### Exemplo 3: comparação\n\nOrdene $\\frac{5}{7}$, $0{,}7$ e $\\frac{\\sqrt{2}}{2}$: $\\frac{5}{7} \\approx 0{,}714$ e $\\frac{\\sqrt{2}}{2} \\approx 0{,}707$. Ordem: $0{,}7 < \\frac{\\sqrt{2}}{2} < \\frac{5}{7}$.\n\n### Exemplo 4: localização na reta\n\n$\\sqrt{10}$ está entre 3 e 4, porque $9 < 10 < 16$; mais perto de 3, pois $3{,}2^{2} = 10{,}24$.\n\n## Aplicações práticas\n\n- Medidas de diagonais e circunferências envolvem irracionais; usamos aproximações racionais na prática.\n- Temperaturas negativas, saldos bancários e altitudes abaixo do nível do mar usam inteiros.\n- Calculadoras trabalham com aproximações decimais finitas de números reais.\n\n## Erros comuns\n\n- Achar que $\\pi = 3{,}14$ ou $\\pi = \\frac{22}{7}$ exatamente.\n- Dizer que toda raiz é irracional ($\\sqrt{16} = 4$).\n- Afirmar que dízima periódica é irracional.\n- Generalizar fechamento para os irracionais.\n\n## Pontos importantes para provas\n\n- Questões de verdadeiro ou falso sobre os conjuntos e suas operações são muito comuns em concursos.\n- Contraexemplos simples ($\\sqrt{2} \\cdot \\sqrt{2}$) derrubam afirmações gerais.\n- Comparar números irracionais elevando ao quadrado (quando ambos são positivos).\n\n## Em resumo\n\n- $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$; irracionais completam a reta.\n- Racional: $a/b$ com $b \\neq 0$; decimal finita ou periódica.\n- Irracional: decimal infinita não periódica ($\\sqrt{2}$, $\\pi$).\n- Operações entre irracionais podem dar racionais.\n- Módulo é distância até zero.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.2: The Integers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-2-the-integers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.5: Irrational Numbers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-5-irrational-numbers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "9751f8f3-54ba-466d-9ff2-1369e393ee4f",
+   "topic_key": "matematica.fundamentos.numeros",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0003",
+   "slug": "matematica-operacoes-basicas-e-ordem-das-operacoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Operações básicas, regras de sinais e ordem das operações",
+   "body_md": "## Ideia central\n\nExpressões numéricas têm uma **ordem de prioridade** combinada: primeiro o que está dentro de parênteses (e depois colchetes e chaves), em seguida potências e raízes, depois multiplicações e divisões **da esquerda para a direita**, e por último adições e subtrações **da esquerda para a direita**. Somadas às **regras de sinais**, essas convenções garantem que todos cheguem ao mesmo resultado.\n\n## Explicação\n\n### Ordem das operações\n\n1. Parênteses $(\\ )$, depois colchetes $[\\ ]$, depois chaves $\\{\\ \\}$, de dentro para fora.\n2. Potências e raízes.\n3. Multiplicações e divisões, na ordem em que aparecem (da esquerda para a direita).\n4. Adições e subtrações, na ordem em que aparecem.\n\nMultiplicação **não** tem prioridade sobre divisão: as duas estão no mesmo nível. O mesmo vale para adição e subtração.\n\n### Regras de sinais\n\n- Multiplicação e divisão: sinais iguais dão **positivo**; diferentes, **negativo**.\n- Adição de números com sinais iguais: soma os módulos e mantém o sinal; com sinais diferentes: subtrai os módulos e fica o sinal do maior módulo.\n- $-(-a) = a$.\n\n### Cuidado com potências de negativos\n\n$$(-3)^{2} = 9 \\qquad -3^{2} = -(3^{2}) = -9$$\n\nSem parênteses, o expoente atua só sobre o 3. Potência de base negativa: expoente **par** dá positivo; **ímpar**, negativo.\n\n### Propriedades úteis para calcular de cabeça\n\n- Comutativa e associativa (adição e multiplicação): reorganizar facilita, $25 \\cdot 17 \\cdot 4 = 100 \\cdot 17$.\n- **Distributiva**: $a(b + c) = ab + ac$, por exemplo $7 \\cdot 98 = 7 \\cdot 100 - 7 \\cdot 2 = 686$.\n- Elemento neutro: 0 na adição, 1 na multiplicação.\n- **Divisão por zero não é definida**: $\\frac{5}{0}$ não existe; $\\frac{0}{5} = 0$.\n\n### Divisão e fração\n\nA barra de fração agrupa: em $\\dfrac{8 + 4}{2}$, primeiro se calcula o numerador inteiro. Escrito numa linha, isso exige parênteses: $(8 + 4) \\div 2 = 6$, enquanto $8 + 4 \\div 2 = 10$.\n\n## Fórmulas e condições\n\n| Regra | Observação |\n|---|---|\n| $\\times$ e $\\div$ no mesmo nível | resolva da esquerda para a direita |\n| $(-a)^{n}$ | positivo se $n$ par, negativo se $n$ ímpar |\n| $-a^{n} = -(a^{n})$ | o sinal fica fora |\n| $a \\div 0$ | não definida |\n\n## Exemplo resolvido\n\n### Exemplo 1: nível de prioridade\n\n$20 - 12 \\div 4 \\cdot 2 + 3$:\n\n1. $12 \\div 4 = 3$; depois $3 \\cdot 2 = 6$ (esquerda para a direita).\n2. $20 - 6 + 3 = 17$.\n\nQuem fizer $4 \\cdot 2$ primeiro obtém $20 - 1{,}5 + 3 = 21{,}5$, errado.\n\n### Exemplo 2: agrupamentos\n\n$\\{2 \\cdot [15 - (3 + 2)^{2} \\div 5] + 1\\}$:\n\n1. $(3 + 2) = 5$; $5^{2} = 25$; $25 \\div 5 = 5$.\n2. $[15 - 5] = 10$; $2 \\cdot 10 = 20$; $20 + 1 = 21$.\n\n### Exemplo 3: sinais\n\n$(-6) \\cdot (-2) - (-12) \\div 3 = 12 - (-4) = 16$.\n\n### Exemplo 4: potências de negativos\n\n$-2^{4} + (-2)^{3} = -16 + (-8) = -24$.\n\n### Exemplo 5: cálculo mental com distributiva\n\n$15 \\cdot 102 = 15 \\cdot 100 + 15 \\cdot 2 = 1530$.\n\n## Aplicações práticas\n\n- Planilhas e calculadoras seguem essa ordem; fórmulas mal escritas dão resultados errados.\n- Contas do dia a dia (troco, divisão de despesas, descontos sucessivos).\n- Programação: as linguagens seguem regras de precedência semelhantes.\n\n## Erros comuns\n\n- Fazer multiplicação antes de uma divisão que vem antes dela.\n- Confundir $-3^{2}$ com $(-3)^{2}$.\n- Somar antes de multiplicar.\n- Achar que $\\frac{0}{5}$ não existe ou que $\\frac{5}{0} = 0$.\n\n## Pontos importantes para provas\n\n- Concursos adoram expressões com divisão e multiplicação no mesmo nível.\n- Potência de negativo com e sem parênteses é pegadinha frequente.\n- Use propriedades para simplificar antes de calcular.\n\n## Em resumo\n\n- Ordem: agrupamentos, potências e raízes, multiplicação e divisão, adição e subtração.\n- Mesmo nível: da esquerda para a direita.\n- Sinais iguais dão positivo na multiplicação e na divisão.\n- $-a^{2} \\neq (-a)^{2}$.\n- Divisão por zero não existe.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.3: Order of Operations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-3-order-of-operations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.2: The Integers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-2-the-integers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "63193752-9df4-4e14-a28c-423863dcdaf3",
+   "topic_key": "matematica.fundamentos.operacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0004",
+   "slug": "matematica-fracoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Frações: equivalência, simplificação e operações",
+   "body_md": "## Ideia central\n\nUma **fração** $\\frac{a}{b}$ (com $b \\neq 0$) representa $a$ partes de um todo dividido em $b$ partes iguais, ou simplesmente a divisão $a \\div b$. Frações **equivalentes** representam a mesma quantidade. Para somar ou subtrair, é preciso **mesmo denominador**; para multiplicar, multiplicam-se numeradores e denominadores; para dividir, multiplica-se pelo **inverso**.\n\n## Explicação\n\n### Termos e tipos\n\n- Numerador (em cima) e denominador (embaixo, nunca zero).\n- **Própria** ($a < b$, menor que 1), **imprópria** ($a \\geq b$) e **número misto** ($2\\frac{1}{3} = \\frac{7}{3}$).\n\n### Equivalência e simplificação\n\nMultiplicar ou dividir numerador e denominador pelo **mesmo número não nulo** gera fração equivalente: $\\frac{2}{3} = \\frac{8}{12}$. **Simplificar** é dividir ambos por divisores comuns até chegar à fração **irredutível** (numerador e denominador sem divisor comum além de 1): $\\frac{18}{24} = \\frac{3}{4}$.\n\n### Comparação\n\nCom mesmo denominador, é maior a de maior numerador. Com denominadores diferentes, reduza ao mesmo denominador (ou compare $ad$ com $bc$ para frações positivas $\\frac{a}{b}$ e $\\frac{c}{d}$).\n\n### Operações\n\n$$\\frac{a}{b} + \\frac{c}{d} = \\frac{ad + bc}{bd} \\qquad \\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd} \\qquad \\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$$\n\n- Na soma, usar o **MMC** dos denominadores deixa os números menores.\n- Na multiplicação, simplifique cruzado antes de multiplicar.\n- Na divisão, $\\frac{c}{d}$ não pode ser zero (isto é, $c \\neq 0$).\n\n### Fração de uma quantidade\n\n\"$\\frac{3}{5}$ de 200\" significa $\\frac{3}{5} \\cdot 200 = 120$. \"Gastou $\\frac{1}{4}$ e depois $\\frac{1}{3}$ **do que sobrou**\" é diferente de \"gastou $\\frac{1}{3}$ do total\": cada fração se refere ao seu todo.\n\n## Fórmulas e condições\n\n| Operação | Regra | Condição |\n|---|---|---|\n| Equivalência | $\\frac{a}{b} = \\frac{ka}{kb}$ | $k \\neq 0$ |\n| Soma | mesmo denominador | $b, d \\neq 0$ |\n| Divisão | multiplicar pelo inverso | divisor não nulo |\n\n## Exemplo resolvido\n\n### Exemplo 1: soma com MMC\n\n$\\frac{5}{6} + \\frac{3}{4}$: MMC(6, 4) = 12; $\\frac{10}{12} + \\frac{9}{12} = \\frac{19}{12}$.\n\n### Exemplo 2: multiplicação com simplificação cruzada\n\n$\\frac{9}{14} \\cdot \\frac{7}{12} = \\frac{3}{2} \\cdot \\frac{1}{4} = \\frac{3}{8}$ (simplificando 9 com 12 e 7 com 14).\n\n### Exemplo 3: divisão\n\n$\\frac{4}{5} \\div \\frac{2}{15} = \\frac{4}{5} \\cdot \\frac{15}{2} = 6$.\n\n### Exemplo 4: fração do restante\n\nUma pessoa gastou $\\frac{1}{4}$ do salário com aluguel e $\\frac{1}{3}$ do restante com alimentação, sobrando 1 200 reais.\n\n1. Após o aluguel, sobram $\\frac{3}{4}$ do salário $S$.\n2. Alimentação: $\\frac{1}{3} \\cdot \\frac{3}{4}S = \\frac{1}{4}S$.\n3. Sobra: $S - \\frac{1}{4}S - \\frac{1}{4}S = \\frac{1}{2}S = 1200$, logo $S = 2400$ reais.\n\n### Exemplo 5: comparação\n\nQuem acertou mais: quem acertou $\\frac{7}{9}$ ou $\\frac{4}{5}$ de uma prova? $7 \\cdot 5 = 35$ e $4 \\cdot 9 = 36$, logo $\\frac{4}{5} > \\frac{7}{9}$.\n\n## Aplicações práticas\n\n- Receitas, divisões de herança e de despesas.\n- Escalas de mapas e partituras musicais.\n- Probabilidades simples são frações.\n\n## Erros comuns\n\n- Somar numeradores e denominadores: $\\frac{1}{2} + \\frac{1}{3} \\neq \\frac{2}{5}$.\n- Simplificar parcelas de uma soma: $\\frac{2 + 3}{2} \\neq 3$.\n- Esquecer de inverter o divisor.\n- Aplicar a segunda fração ao total quando o texto diz \"do restante\".\n\n## Pontos importantes para provas\n\n- Problemas de \"fração do restante\" são clássicos.\n- Simplificar antes de operar economiza tempo.\n- Comparação por produto cruzado é rápida.\n\n## Em resumo\n\n- $\\frac{a}{b}$ com $b \\neq 0$; equivalentes representam a mesma quantidade.\n- Soma e subtração: mesmo denominador (use MMC).\n- Multiplicação: numerador com numerador, denominador com denominador.\n- Divisão: multiplique pelo inverso.\n- Cada fração se refere a um todo específico.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 4.1: Visualize Fractions.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 2.5: Prime Factorization and the Least Common Multiple.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "8d65ae08-ddf2-4dfd-badd-6476500448a6",
+   "topic_key": "matematica.fundamentos.fracoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0005",
+   "slug": "matematica-numeros-decimais-e-dizimas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Números decimais, operações e dízimas periódicas",
+   "body_md": "## Ideia central\n\n**Números decimais** são frações com denominador potência de 10 escritas com vírgula: $0{,}35 = \\frac{35}{100}$. Operar com decimais exige alinhar vírgulas na soma, contar casas na multiplicação e \"tirar a vírgula\" na divisão. Algumas frações geram **dízimas periódicas**, que podem ser convertidas de volta em fração por um método algébrico.\n\n## Explicação\n\n### Valor posicional\n\nEm $3{,}457$: 3 unidades, 4 décimos, 5 centésimos e 7 milésimos. Zeros à direita da última casa decimal não alteram o valor: $2{,}50 = 2{,}5$.\n\n### Operações\n\n- **Adição e subtração**: alinhe as vírgulas (complete com zeros se precisar).\n- **Multiplicação**: multiplique sem vírgula; o resultado tem tantas casas decimais quanto a **soma** das casas dos fatores. $1{,}2 \\times 0{,}03 = 0{,}036$.\n- **Divisão**: multiplique dividendo e divisor pela mesma potência de 10 até o divisor ficar inteiro. $4{,}5 \\div 0{,}15 = 450 \\div 15 = 30$.\n- Multiplicar por 10, 100, 1000 desloca a vírgula 1, 2, 3 casas para a direita; dividir, para a esquerda.\n\n### Fração para decimal\n\nDivida o numerador pelo denominador. Uma fração **irredutível** gera decimal **finito** exatamente quando o denominador não tem fatores primos além de 2 e 5; caso contrário, gera **dízima periódica**. Exemplos: $\\frac{7}{20} = 0{,}35$ (finito, $20 = 2^{2} \\cdot 5$); $\\frac{5}{12} = 0{,}41666\\dots$ (periódico, 12 tem fator 3).\n\n### Dízima periódica para fração (fração geratriz)\n\nMétodo algébrico, que funciona em todos os casos:\n\n1. Chame a dízima de $x$.\n2. Multiplique por potências de 10 para obter duas igualdades com a **mesma parte periódica** depois da vírgula.\n3. Subtraia para eliminar a parte infinita e isole $x$.\n\nPor exemplo, $x = 0{,}2\\overline{7} = 0{,}2777\\dots$: $10x = 2{,}777\\dots$ e $100x = 27{,}777\\dots$; subtraindo, $90x = 25$ e $x = \\frac{25}{90} = \\frac{5}{18}$.\n\n### A curiosidade $0{,}999\\dots = 1$\n\nCom $x = 0{,}999\\dots$, $10x = 9{,}999\\dots$, e $9x = 9$, logo $x = 1$. Não é aproximação: são duas escritas do mesmo número real.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Casas do produto | soma das casas dos fatores |\n| Decimal finito | fração irredutível com denominador só com fatores 2 e 5 |\n| Fração geratriz | método das potências de 10 |\n\n## Exemplo resolvido\n\n### Exemplo 1: troco\n\nCompras de 12,75, 8,40 e 3,85 reais somam 25,00 reais. Pagando com 50, o troco é 25,00 reais.\n\n### Exemplo 2: multiplicação\n\nPreço de 2,5 kg a 7,80 reais o quilo: $2{,}5 \\times 7{,}80 = 19{,}50$ reais.\n\n### Exemplo 3: divisão\n\nQuantas garrafas de 0,6 L enchem 4,2 L? $4{,}2 \\div 0{,}6 = 42 \\div 6 = 7$.\n\n### Exemplo 4: dízima simples\n\n$0{,}\\overline{45} = 0{,}4545\\dots$: $100x - x = 45$, logo $x = \\frac{45}{99} = \\frac{5}{11}$.\n\n### Exemplo 5: dízima com parte inteira\n\n$1{,}\\overline{3}$: $10x - x = 13{,}333\\dots - 1{,}333\\dots = 12$, logo $x = \\frac{12}{9} = \\frac{4}{3}$.\n\n## Aplicações práticas\n\n- Dinheiro, medidas, preços por quilo e por litro.\n- Combustível e contas de consumo com várias casas decimais.\n- Conversão de dízimas em frações para cálculos exatos.\n\n## Erros comuns\n\n- Alinhar pelo último algarismo em vez de pela vírgula.\n- Contar casas errado na multiplicação.\n- Dividir sem igualar casas e \"perder\" a vírgula.\n- Achar que $0{,}999\\dots$ é menor que 1.\n\n## Pontos importantes para provas\n\n- Fração geratriz é frequente em concursos.\n- Saber se uma fração gera decimal finito pelo denominador.\n- Questões de compra, troco e preço unitário no ENEM.\n\n## Em resumo\n\n- Decimais são frações de denominador potência de 10.\n- Soma: alinhe vírgulas; produto: some as casas; divisão: torne o divisor inteiro.\n- Decimal finito só com denominador de fatores 2 e 5.\n- Dízimas periódicas são racionais; ache a geratriz por subtração de potências de 10.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 5.1: Decimals.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-1-decimals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "4c39e2ed-67c8-482d-af15-6ae32fc86389",
+   "topic_key": "matematica.fundamentos.decimais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0006",
+   "slug": "matematica-potenciacao-e-radiciacao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Potenciação e radiciação: propriedades, expoente racional e racionalização",
+   "body_md": "## Ideia central\n\n**Potenciação** é multiplicação repetida ($a^{n}$) e **radiciação** é sua operação inversa ($\\sqrt[n]{a}$). As propriedades das potências permitem simplificar expressões enormes, e o **expoente fracionário** une as duas ideias: $a^{m/n} = \\sqrt[n]{a^{m}}$. Cada propriedade tem condições: bases negativas e raízes de índice par exigem cuidado nos números reais.\n\n## Explicação\n\n### Definições\n\n- $a^{n} = a \\cdot a \\cdots a$ ($n$ fatores), para $n$ natural maior que 1; $a^{1} = a$.\n- $a^{0} = 1$, para $a \\neq 0$ ($0^{0}$ não é definido no ensino médio).\n- $a^{-n} = \\dfrac{1}{a^{n}}$, para $a \\neq 0$.\n\n### Propriedades\n\nPara bases que tornem as expressões definidas:\n\n$$a^{m} \\cdot a^{n} = a^{m+n} \\qquad \\frac{a^{m}}{a^{n}} = a^{m-n}\\ (a \\neq 0) \\qquad (a^{m})^{n} = a^{mn}$$\n\n$$(ab)^{n} = a^{n}b^{n} \\qquad \\left(\\frac{a}{b}\\right)^{n} = \\frac{a^{n}}{b^{n}}\\ (b \\neq 0)$$\n\n**Não existe** propriedade para soma: $(a + b)^{n} \\neq a^{n} + b^{n}$ em geral, e $2^{3} + 2^{3} = 2 \\cdot 2^{3} = 2^{4}$, não $2^{6}$. Também $a^{m^{n}} = a^{(m^{n})}$, diferente de $(a^{m})^{n}$.\n\n### Radiciação\n\n$\\sqrt[n]{a} = b$ significa $b^{n} = a$, com as convenções dos reais:\n\n- **Índice par**: só existe para $a \\geq 0$, e o resultado é o número **não negativo**: $\\sqrt{9} = 3$ (e não $\\pm 3$).\n- **Índice ímpar**: existe para todo real: $\\sqrt[3]{-8} = -2$.\n- $\\sqrt{x^{2}} = \\lvert x\\rvert$.\n\nPropriedades (válidas com radicandos não negativos quando o índice é par):\n\n$$\\sqrt[n]{ab} = \\sqrt[n]{a}\\sqrt[n]{b} \\qquad \\sqrt[n]{\\frac{a}{b}} = \\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}} \\qquad \\sqrt[n]{a^{m}} = a^{m/n}$$\n\nA propriedade do produto **falha** com radicandos negativos de índice par: $\\sqrt{(-4)(-9)} = 6$, mas $\\sqrt{-4}\\sqrt{-9}$ não é real. Também não existe propriedade para soma: $\\sqrt{9 + 16} = 5 \\neq 3 + 4$.\n\n### Simplificação de radicais\n\nFatore o radicando e retire os fatores com expoente múltiplo do índice: $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$.\n\n### Racionalização\n\nEliminar raízes do denominador:\n\n- $\\dfrac{a}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$ (multiplica por $\\sqrt{b}$ em cima e embaixo, $b > 0$).\n- $\\dfrac{a}{\\sqrt{b} + \\sqrt{c}}$: multiplica pelo **conjugado** $\\sqrt{b} - \\sqrt{c}$, usando $(x + y)(x - y) = x^{2} - y^{2}$.\n\n## Fórmulas e condições\n\n| Propriedade | Condição |\n|---|---|\n| $a^{0} = 1$, $a^{-n} = 1/a^{n}$ | $a \\neq 0$ |\n| $\\sqrt[n]{a}$, $n$ par | $a \\geq 0$, resultado $\\geq 0$ |\n| $\\sqrt[n]{ab} = \\sqrt[n]{a}\\sqrt[n]{b}$ | $a, b \\geq 0$ se $n$ par |\n| $\\sqrt{x^{2}} = \\lvert x\\rvert$ | todo $x$ real |\n\n## Exemplo resolvido\n\n### Exemplo 1: simplificar\n\n$\\dfrac{2^{5} \\cdot 4^{3}}{8^{2}} = \\dfrac{2^{5} \\cdot 2^{6}}{2^{6}} = 2^{5} = 32$.\n\n### Exemplo 2: expoentes negativos e frações\n\n$\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^{2} = \\frac{9}{4}$.\n\n### Exemplo 3: expoente fracionário\n\n$27^{2/3} = (\\sqrt[3]{27})^{2} = 3^{2} = 9$; $16^{-1/2} = \\frac{1}{4}$.\n\n### Exemplo 4: radicais\n\n$\\sqrt{50} + \\sqrt{18} - \\sqrt{8} = 5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 6\\sqrt{2}$.\n\n### Exemplo 5: racionalização com conjugado\n\n$$\\frac{4}{\\sqrt{5} - 1} = \\frac{4(\\sqrt{5} + 1)}{5 - 1} = \\sqrt{5} + 1$$\n\n### Exemplo 6: soma de potências iguais\n\n$3^{10} + 3^{10} + 3^{10} = 3 \\cdot 3^{10} = 3^{11}$.\n\n## Aplicações práticas\n\n- Notação científica e escalas logarítmicas.\n- Crescimento exponencial (juros, populações).\n- Fórmulas de geometria com raízes (diagonais, Pitágoras).\n\n## Erros comuns\n\n- $(a + b)^{2} = a^{2} + b^{2}$.\n- Multiplicar bases em $a^{m} \\cdot a^{n}$ ou multiplicar expoentes em vez de somar.\n- Escrever $\\sqrt{9} = \\pm 3$.\n- $-2^{2} = 4$ (o correto é $-4$).\n- Aplicar $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$ com $a$ e $b$ negativos.\n\n## Pontos importantes para provas\n\n- Reduza tudo à mesma base prima antes de aplicar propriedades.\n- Racionalização com conjugado é muito cobrada em vestibulares.\n- Somas de potências iguais viram produto.\n\n## Em resumo\n\n- Mesma base: multiplicar soma expoentes; dividir subtrai; potência de potência multiplica.\n- $a^{0} = 1$ e $a^{-n} = 1/a^{n}$ para $a \\neq 0$.\n- $a^{m/n} = \\sqrt[n]{a^{m}}$; índice par exige radicando não negativo.\n- Não há propriedades para somas de potências ou de raízes.\n- Racionalize multiplicando pela raiz ou pelo conjugado.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.2: Exponents and Scientific Notation.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.3: Radicals and Rational Exponents.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-3-radicals-and-rational-exponents",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "42d19683-3191-437b-8c14-4edc7c66b826",
+   "topic_key": "matematica.fundamentos.potencias_raizes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0007",
+   "slug": "matematica-divisao-euclidiana-e-restos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Divisibilidade: divisão euclidiana, restos e problemas de ciclos",
+   "body_md": "## Ideia central\n\nDividir um inteiro $a$ por um inteiro positivo $b$ sempre produz um **quociente** $q$ e um **resto** $r$ únicos, com $0 \\leq r < b$: é a **divisão euclidiana**, $a = bq + r$. Dizer que \"$b$ divide $a$\" é dizer que o resto é zero. Os restos se repetem em ciclos, o que resolve problemas de calendário, de sequências que se repetem e de \"último algarismo\".\n\n## Explicação\n\n### Divisão euclidiana\n\nPara inteiros $a$ e $b$, com $b > 0$, existem $q$ e $r$ inteiros **únicos** tais que\n\n$$a = b \\cdot q + r, \\qquad 0 \\leq r < b$$\n\nA condição $0 \\leq r < b$ é o que torna a divisão única. Para $a$ negativo, o resto continua **não negativo**: $-17 = 5 \\cdot (-4) + 3$, então o resto de $-17$ por 5 é 3 (e não $-2$).\n\n### Divisibilidade\n\n$b$ **divide** $a$ (escreve-se $b \\mid a$) quando existe inteiro $k$ com $a = bk$, ou seja, quando o resto é zero. Então $a$ é **múltiplo** de $b$ e $b$ é **divisor** de $a$. Propriedades:\n\n- Todo inteiro divide 0; 1 divide todo inteiro.\n- Se $b \\mid a$ e $b \\mid c$, então $b \\mid (a + c)$ e $b \\mid (a - c)$.\n- Se $b \\mid a$, então $b \\mid ka$ para todo inteiro $k$.\n\n### Aritmética dos restos\n\nO resto de uma soma (ou de um produto) depende só dos restos das parcelas (ou fatores): para achar o resto de $a + c$ por $b$, some os restos de $a$ e de $c$ e tome o resto do resultado. O mesmo vale para produtos e potências. Isso evita contas com números enormes.\n\n### Ciclos\n\nFenômenos que se repetem a cada $b$ passos têm comportamento decidido pelo resto da divisão por $b$:\n\n- Dias da semana: ciclo de 7.\n- Últimos algarismos de potências: $2^{n}$ termina em 2, 4, 8, 6 e repete (ciclo de 4, para $n \\geq 1$).\n- Padrões de cores, luzes que piscam, filas que se repetem.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $a = bq + r$, $q$ e $r$ únicos | $b > 0$, $0 \\leq r < b$ |\n| $b \\mid a$ | resto zero |\n| Resto de soma/produto = resto da soma/produto dos restos | mesmo divisor |\n\n## Exemplo resolvido\n\n### Exemplo 1: quociente e resto\n\n$137 \\div 12$: $137 = 12 \\cdot 11 + 5$. Quociente 11, resto 5.\n\n### Exemplo 2: dia da semana\n\nHoje é quarta-feira. Que dia será daqui a 100 dias? $100 = 7 \\cdot 14 + 2$: andam-se 2 dias além de semanas completas. Será sexta-feira.\n\n### Exemplo 3: último algarismo\n\nQual o último algarismo de $2^{50}$? O ciclo de $2^{n}$ é 2, 4, 8, 6. $50 = 4 \\cdot 12 + 2$: posição 2 do ciclo, algarismo **4**.\n\n### Exemplo 4: resto de uma soma grande\n\nQual o resto de $1234 + 5678$ por 9? Restos: $1234 \\to 1$ e $5678 \\to 8$ (pela soma dos algarismos). $1 + 8 = 9$, resto 0. Conferindo: $6912 = 9 \\cdot 768$.\n\n### Exemplo 5: reconstruindo o dividendo\n\nNuma divisão, o divisor é 15, o quociente 7 e o resto o maior possível. O resto máximo é 14, e o dividendo é $15 \\cdot 7 + 14 = 119$.\n\n## Aplicações práticas\n\n- Calendários, escalas de plantão e rodízios.\n- Dígitos verificadores de CPF, contas e códigos de barras usam restos.\n- Distribuir itens em grupos iguais e saber quantos sobram.\n\n## Erros comuns\n\n- Aceitar resto maior ou igual ao divisor.\n- Dar resto negativo para dividendo negativo.\n- Contar o próprio dia de partida em problemas de calendário.\n- Esquecer que o ciclo de potências pode começar só a partir de certo expoente.\n\n## Pontos importantes para provas\n\n- Resto máximo é divisor menos 1.\n- Problemas de \"qual será o 100º termo\" de uma sequência repetitiva usam o resto pelo tamanho do ciclo.\n- Último algarismo de potências: ciclo dos finais.\n\n## Em resumo\n\n- $a = bq + r$ com $0 \\leq r < b$; quociente e resto únicos.\n- $b \\mid a$ quando o resto é zero.\n- Restos de somas e produtos se calculam com os restos.\n- Ciclos repetitivos são resolvidos pelo resto da divisão pelo tamanho do ciclo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 2.4: Find Multiples and Factors.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.2: The Integers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-2-the-integers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "0cd50fd3-ff11-4fe3-ab3d-204051a557b6",
+   "topic_key": "matematica.fundamentos.divisibilidade",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0008",
+   "slug": "matematica-criterios-de-divisibilidade",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Critérios de divisibilidade",
+   "body_md": "## Ideia central\n\n**Critérios de divisibilidade** dizem se um número inteiro é divisível por outro olhando só para seus algarismos, sem fazer a divisão. Eles se baseiam na escrita decimal: $10$, $100$, $1000$ deixam restos simples na divisão por 2, 3, 4, 5, 8, 9, 10 e 11.\n\n## Explicação\n\n### Principais critérios\n\n| Divisor | Critério |\n|---|---|\n| 2 | último algarismo par (0, 2, 4, 6, 8) |\n| 3 | soma dos algarismos divisível por 3 |\n| 4 | número formado pelos dois últimos algarismos divisível por 4 |\n| 5 | termina em 0 ou 5 |\n| 6 | divisível por 2 **e** por 3 |\n| 8 | número formado pelos três últimos algarismos divisível por 8 |\n| 9 | soma dos algarismos divisível por 9 |\n| 10 | termina em 0 |\n| 11 | soma alternada dos algarismos (da direita para a esquerda, $+ - + \\dots$) divisível por 11 |\n\n### Por que funcionam (ideia)\n\n- **2, 5, 10**: como $10$ é múltiplo de 2 e de 5, só o algarismo das unidades importa.\n- **4 e 8**: $100$ é múltiplo de 4 e $1000$ é múltiplo de 8.\n- **3 e 9**: $10 = 9 + 1$, então $10$, $100$, $1000$... deixam resto 1 na divisão por 9 (e por 3). Assim, $\\overline{abc} = 100a + 10b + c$ tem o mesmo resto que $a + b + c$. Por isso a soma dos algarismos dá também o **resto** por 3 e por 9, não só a divisibilidade.\n- **11**: $10$ deixa resto $-1$ (ou 10) na divisão por 11; as potências alternam entre $+1$ e $-1$.\n\n### Combinações de critérios\n\nPara testar divisibilidade por um número composto, use fatores **primos entre si**: por 6, teste 2 e 3; por 12, teste 3 e **4** (não 2 e 6, que têm fator comum); por 15, teste 3 e 5. Testar 2 e 6 para 12 falha: 18 é divisível por 2 e por 6, mas não por 12.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Divisível por $m \\cdot n$ se divisível por $m$ e por $n$ | $m$ e $n$ primos entre si |\n| Soma dos algarismos dá o resto por 9 | escrita decimal |\n\n## Exemplo resolvido\n\n### Exemplo 1: vários critérios\n\n$7\\,920$: termina em 0 (divisível por 2, 5, 10); soma $7 + 9 + 2 + 0 = 18$ (divisível por 3 e 9); dois últimos 20 (divisível por 4); três últimos 920 $= 8 \\cdot 115$ (divisível por 8). É divisível por 2, 3, 4, 5, 6, 8, 9 e 10.\n\n### Exemplo 2: critério do 11\n\n$2\\,728$: da direita, $8 - 2 + 7 - 2 = 11$, divisível por 11. De fato, $2728 = 11 \\cdot 248$.\n\n### Exemplo 3: algarismo desconhecido\n\nQue algarismo $x$ torna $5x3$ divisível por 9? Soma $5 + x + 3 = 8 + x$ deve ser múltiplo de 9: $x = 1$ (o número é 513).\n\n### Exemplo 4: divisível por 12\n\n$3\\,516$: soma $15$ (divisível por 3) e dois últimos 16 (divisível por 4). É divisível por 12: $3516 = 12 \\cdot 293$.\n\n### Exemplo 5: resto por 9\n\nResto de $48\\,325$ por 9: soma $4 + 8 + 3 + 2 + 5 = 22$; resto de 22 por 9 é 4.\n\n## Aplicações práticas\n\n- Verificar rapidamente cálculos (\"prova dos nove\").\n- Simplificar frações e encontrar fatores comuns.\n- Organizar objetos em grupos iguais sem sobra.\n\n## Erros comuns\n\n- Usar a soma dos algarismos para testar divisibilidade por 4 ou 6.\n- Testar divisibilidade por 12 com 2 e 6.\n- No critério do 11, somar em vez de alternar os sinais.\n- Achar que número terminado em 5 é ímpar e por isso não divisível por 5.\n\n## Pontos importantes para provas\n\n- Algarismo desconhecido: monte a soma e ajuste ao múltiplo.\n- Divisibilidade por composto: use fatores primos entre si.\n- Soma dos algarismos também dá o resto por 3 e por 9.\n\n## Em resumo\n\n- 2, 5, 10: último algarismo; 4: dois últimos; 8: três últimos.\n- 3 e 9: soma dos algarismos; 11: soma alternada.\n- 6 = 2 e 3; 12 = 3 e 4 (fatores primos entre si).\n- Os critérios vêm do comportamento das potências de 10.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 2.4: Find Multiples and Factors.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "6225352f-06bf-428a-b8bb-3a523f9f1c0b",
+   "topic_key": "matematica.fundamentos.divisibilidade.criterios",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0009",
+   "slug": "matematica-numeros-primos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Números primos e compostos",
+   "body_md": "## Ideia central\n\nUm **número primo** é um natural maior que 1 que tem **exatamente dois divisores positivos**: 1 e ele mesmo. Os primos são os \"átomos\" da multiplicação: todo natural maior que 1 é primo ou produto de primos. Existem **infinitos** primos, e não há fórmula simples que gere todos eles.\n\n## Explicação\n\n### Definições\n\n- **Primo**: exatamente dois divisores positivos. Primeiros: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31...\n- **Composto**: natural maior que 1 com mais de dois divisores.\n- **1 não é primo nem composto** (tem um só divisor positivo). **0** também não é primo.\n- **2 é o único primo par**; todos os outros primos são ímpares.\n\n### Como testar se $n$ é primo\n\nBasta tentar dividir $n$ pelos primos **até $\\sqrt{n}$**. Se nenhum dividir, $n$ é primo.\n\n**Por quê**: se $n = a \\cdot b$ com $1 < a \\leq b$, então $a \\cdot a \\leq a \\cdot b = n$, logo $a \\leq \\sqrt{n}$. Todo composto tem um divisor primo menor ou igual à sua raiz quadrada.\n\n### Crivo de Eratóstenes\n\nPara listar os primos até $N$: escreva os números de 2 a $N$; o primeiro não riscado é primo; risque todos os seus múltiplos; repita. Basta fazer isso com os primos até $\\sqrt{N}$.\n\n### Infinitude dos primos (Euclides)\n\nSuponha que os primos fossem só $p_{1}, p_{2}, \\dots, p_{k}$. O número $N = p_{1}p_{2}\\cdots p_{k} + 1$ deixa resto 1 na divisão por cada um deles, então nenhum deles divide $N$. Mas $N > 1$ tem algum divisor primo, que não está na lista: contradição. Logo há infinitos primos.\n\nAtenção: $N$ não precisa ser primo; ele só tem um fator primo fora da lista. Por exemplo, $2 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 11 \\cdot 13 + 1 = 30\\,031 = 59 \\cdot 509$.\n\n### Primos entre si\n\nDois números são **primos entre si** (coprimos) quando o único divisor positivo comum é 1, isto é, $\\text{mdc} = 1$. Eles não precisam ser primos: 8 e 15 são primos entre si.\n\n### Expressões que \"parecem\" gerar primos\n\n$n^{2} + n + 41$ dá primos para $n = 0, 1, \\dots, 39$, mas para $n = 40$ dá $41^{2}$, que é composto. Verificar alguns casos não prova uma afirmação geral.\n\n## Fórmulas e condições\n\n| Resultado | Observação |\n|---|---|\n| Teste até $\\sqrt{n}$ | suficiente para decidir se $n$ é primo |\n| Infinitos primos | demonstração de Euclides |\n| 1 não é primo | exatamente dois divisores é exigido |\n| Coprimos | $\\text{mdc}(a, b) = 1$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: 221 é primo?\n\n$\\sqrt{221} \\approx 14{,}9$. Testando 2, 3, 5, 7, 11, 13: $221 = 13 \\cdot 17$. É composto.\n\n### Exemplo 2: 197 é primo?\n\n$\\sqrt{197} \\approx 14{,}04$. Nenhum dos primos 2, 3, 5, 7, 11, 13 divide 197. É primo.\n\n### Exemplo 3: primos até 50\n\nPelo crivo (riscando múltiplos de 2, 3, 5 e 7): 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. São 15 primos.\n\n### Exemplo 4: soma de dois primos\n\nSe a soma de dois primos é 25 (ímpar), um deles é par, logo é 2, e o outro é 23.\n\n### Exemplo 5: contraexemplo\n\nAfirmação: \"$2^{n} - 1$ é primo para todo $n$ primo\". Para $n = 11$: $2^{11} - 1 = 2047 = 23 \\cdot 89$. Falsa.\n\n## Aplicações práticas\n\n- Criptografia de dados (bancos, internet) usa a dificuldade de fatorar produtos de primos grandes.\n- Engrenagens com números de dentes primos entre si distribuem o desgaste.\n- Base da fatoração, do MMC e do MDC.\n\n## Erros comuns\n\n- Considerar 1 primo.\n- Achar que todo ímpar é primo (9, 15, 21...).\n- Testar divisores além de $\\sqrt{n}$ desnecessariamente, ou parar antes dela.\n- Confundir \"primos entre si\" com \"ambos primos\".\n- Concluir uma regra geral a partir de poucos casos.\n\n## Pontos importantes para provas\n\n- Soma ou diferença ímpar de dois primos envolve o primo 2.\n- Teste de primalidade até a raiz quadrada.\n- Concursos cobram definição (1 não é primo) e coprimos.\n\n## Em resumo\n\n- Primo: exatamente dois divisores positivos; 2 é o único par.\n- 1 e 0 não são primos.\n- Para testar $n$, divida pelos primos até $\\sqrt{n}$.\n- Há infinitos primos (Euclides).\n- Coprimos têm mdc 1, sem precisar ser primos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.1: Prime and Composite Numbers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-1-prime-and-composite-numbers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "7a538d1e-a300-4f02-8d84-4d488e645591",
+   "topic_key": "matematica.fundamentos.divisibilidade.primos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0010",
+   "slug": "matematica-decomposicao-em-fatores-primos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fatoração em primos e número de divisores",
+   "body_md": "## Ideia central\n\nO **teorema fundamental da aritmética** garante que todo natural maior que 1 se escreve como **produto de primos** de forma **única** (a menos da ordem dos fatores). Essa decomposição é como a \"impressão digital\" do número: com ela se contam divisores, se reconhecem quadrados e cubos perfeitos e se calculam MMC e MDC.\n\n## Explicação\n\n### Decomposição em fatores primos\n\nDivide-se o número sucessivamente pelos menores primos possíveis até chegar a 1:\n\n$$360 = 2^{3} \\cdot 3^{2} \\cdot 5$$\n\nA unicidade significa que nenhuma outra combinação de primos dá 360. Por isso 1 não é considerado primo: se fosse, poderíamos escrever $360 = 1 \\cdot 2^{3} \\cdot 3^{2} \\cdot 5$ de infinitas maneiras.\n\n### Número de divisores\n\nSe $n = p_{1}^{a_{1}} \\cdot p_{2}^{a_{2}} \\cdots p_{k}^{a_{k}}$, todo divisor positivo de $n$ é da forma $p_{1}^{b_{1}}\\cdots p_{k}^{b_{k}}$, com $0 \\leq b_{i} \\leq a_{i}$. Pelo princípio multiplicativo:\n\n$$d(n) = (a_{1} + 1)(a_{2} + 1)\\cdots(a_{k} + 1)$$\n\nEssa fórmula conta divisores **positivos**; incluindo os negativos, o total dobra.\n\n### Quadrados e cubos perfeitos\n\n- $n$ é **quadrado perfeito** quando todos os expoentes da decomposição são **pares**.\n- $n$ é **cubo perfeito** quando todos são múltiplos de 3.\n- Um número tem quantidade **ímpar** de divisores positivos exatamente quando é quadrado perfeito.\n\n### Raiz pela decomposição\n\n$\\sqrt{2^{4} \\cdot 3^{2}} = 2^{2} \\cdot 3 = 12$: dividem-se os expoentes pelo índice.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Decomposição única | natural maior que 1 |\n| $d(n) = \\prod (a_{i} + 1)$ | conta divisores positivos |\n| Quadrado perfeito | todos os expoentes pares |\n| Cubo perfeito | expoentes múltiplos de 3 |\n\n## Exemplo resolvido\n\n### Exemplo 1: decomposição\n\n$1\\,260 = 2^{2} \\cdot 3^{2} \\cdot 5 \\cdot 7$. Número de divisores positivos: $3 \\cdot 3 \\cdot 2 \\cdot 2 = 36$.\n\n### Exemplo 2: divisores de 72\n\n$72 = 2^{3} \\cdot 3^{2}$: $(3 + 1)(2 + 1) = 12$ divisores: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.\n\n### Exemplo 3: menor multiplicador para quadrado perfeito\n\nQual o menor natural $k$ que torna $2^{3} \\cdot 3 \\cdot 5^{2}$ um quadrado perfeito? Os expoentes ímpares são o do 2 (3) e o do 3 (1); multiplicando por $2 \\cdot 3 = 6$, ficam $2^{4} \\cdot 3^{2} \\cdot 5^{2}$. Resposta: $k = 6$ (resultado $3600 = 60^{2}$).\n\n### Exemplo 4: quantidade ímpar de divisores\n\nQuantos números de 1 a 100 têm quantidade ímpar de divisores? São os quadrados perfeitos: 1, 4, 9, ..., 100, ou seja, **10** números.\n\n### Exemplo 5: zeros no final\n\nQuantos zeros tem $2^{5} \\cdot 5^{3} \\cdot 7$ no final? Cada zero vem de um par $2 \\cdot 5$; há 3 pares completos: $2^{3} \\cdot 5^{3} = 1000$. O número é $28\\,000$, com 3 zeros.\n\n## Aplicações práticas\n\n- Cálculo de MMC e MDC.\n- Simplificação de frações e de radicais.\n- Problemas de contagem de divisores e de quadrados perfeitos.\n\n## Erros comuns\n\n- Incluir 1 ou números compostos na decomposição final.\n- Esquecer o \"+1\" na fórmula do número de divisores.\n- Multiplicar pelos expoentes em vez de somar 1 a cada um.\n- Contar zeros finais somando os expoentes de 2 e 5 (o que importa é o menor deles).\n\n## Pontos importantes para provas\n\n- Número de divisores aparece com frequência em concursos.\n- Quadrado perfeito: expoentes pares; use isso para achar o menor multiplicador.\n- Zeros no final de um produto: conte pares de 2 e 5.\n\n## Em resumo\n\n- Todo natural maior que 1 é produto único de primos.\n- $d(n) = (a_{1}+1)(a_{2}+1)\\cdots$ conta divisores positivos.\n- Quadrado perfeito: expoentes pares; cubo: múltiplos de 3.\n- A decomposição prepara MMC, MDC, raízes e simplificações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 2.5: Prime Factorization and the Least Common Multiple.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Kroeger et al.), livro aberto",
+     "citation": "Seção 3.1: Prime and Composite Numbers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-1-prime-and-composite-numbers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "57a8df6f-0a57-4e45-a32b-feab275585a1",
+   "topic_key": "matematica.fundamentos.divisibilidade.fatoracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0011",
+   "slug": "matematica-mmc-e-mdc",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "MMC e MDC: cálculo e problemas",
+   "body_md": "## Ideia central\n\nO **MDC** (máximo divisor comum) é o maior número que divide todos os números dados; o **MMC** (mínimo múltiplo comum) é o menor número positivo que é múltiplo de todos eles. MDC resolve problemas de **dividir em partes iguais do maior tamanho possível**; MMC resolve problemas de **coincidência**, quando eventos periódicos voltam a acontecer juntos.\n\n## Explicação\n\n### Pela decomposição em primos\n\nCom $a$ e $b$ decompostos em primos:\n\n- **MDC**: produto dos primos **comuns**, cada um com o **menor** expoente.\n- **MMC**: produto de **todos** os primos que aparecem, cada um com o **maior** expoente.\n\n### Algoritmo de Euclides (MDC)\n\nDivida o maior pelo menor; depois divida o divisor pelo resto; repita até o resto ser zero. O último divisor é o MDC. Funciona porque $\\text{mdc}(a, b) = \\text{mdc}(b, r)$, sendo $r$ o resto de $a$ por $b$.\n\n### Relação entre MMC e MDC\n\nPara **dois** inteiros positivos:\n\n$$\\text{mmc}(a, b) \\cdot \\text{mdc}(a, b) = a \\cdot b$$\n\nEssa relação **não vale** para três ou mais números em geral. Exemplo: para 2, 4 e 8, $\\text{mmc} \\cdot \\text{mdc} = 8 \\cdot 2 = 16$, mas o produto é 64.\n\n### Casos particulares\n\n- Se $a$ divide $b$: $\\text{mdc}(a, b) = a$ e $\\text{mmc}(a, b) = b$.\n- Se $a$ e $b$ são primos entre si: $\\text{mdc} = 1$ e $\\text{mmc} = ab$.\n\n### Como reconhecer qual usar\n\n| Situação | Ferramenta |\n|---|---|\n| Cortar, repartir, agrupar no maior tamanho possível sem sobras | MDC |\n| Eventos periódicos que voltam a coincidir; menor quantidade comum | MMC |\n| Somar frações | MMC dos denominadores |\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| MDC: comuns, menores expoentes | decomposição em primos |\n| MMC: todos, maiores expoentes | decomposição em primos |\n| $\\text{mmc} \\cdot \\text{mdc} = ab$ | exatamente dois números positivos |\n\n## Exemplo resolvido\n\n### Exemplo 1: pela decomposição\n\n$84 = 2^{2} \\cdot 3 \\cdot 7$ e $120 = 2^{3} \\cdot 3 \\cdot 5$.\n\n- $\\text{mdc} = 2^{2} \\cdot 3 = 12$.\n- $\\text{mmc} = 2^{3} \\cdot 3 \\cdot 5 \\cdot 7 = 840$.\n- Conferência: $12 \\cdot 840 = 10\\,080 = 84 \\cdot 120$.\n\n### Exemplo 2: Euclides\n\n$\\text{mdc}(252, 198)$: $252 = 198 \\cdot 1 + 54$; $198 = 54 \\cdot 3 + 36$; $54 = 36 \\cdot 1 + 18$; $36 = 18 \\cdot 2 + 0$. MDC = 18.\n\n### Exemplo 3: cortar fitas\n\nFitas de 180 cm e 240 cm devem ser cortadas em pedaços iguais, do maior tamanho possível, sem sobras. $\\text{mdc}(180, 240) = 60$: pedaços de 60 cm, num total de $3 + 4 = 7$ pedaços.\n\n### Exemplo 4: ônibus que coincidem\n\nTrês linhas de ônibus saem do terminal a cada 12, 18 e 30 minutos e partiram juntas às 7 h. Voltam a sair juntas depois de $\\text{mmc}(12, 18, 30) = 180$ minutos, às 10 h.\n\n### Exemplo 5: pacotes\n\nLápis vêm em pacotes de 8 e borrachas em pacotes de 12. Qual a menor quantidade igual de lápis e borrachas que se pode comprar em pacotes fechados? $\\text{mmc}(8, 12) = 24$: 3 pacotes de lápis e 2 de borrachas.\n\n## Aplicações práticas\n\n- Organização de turmas, kits e embalagens sem sobras.\n- Escalas de trabalho, rodízios e horários de transporte.\n- Soma de frações com denominadores diferentes.\n\n## Erros comuns\n\n- Usar MMC em problema de \"maior tamanho possível\" (é MDC) e vice-versa.\n- No MMC, usar só os primos comuns.\n- Aplicar $\\text{mmc} \\cdot \\text{mdc} = $ produto a três números.\n- No MDC, escolher os maiores expoentes.\n\n## Pontos importantes para provas\n\n- Palavras-chave: \"maior possível\", \"sem sobra\" (MDC); \"novamente juntos\", \"menor quantidade\" (MMC).\n- Algoritmo de Euclides é rápido para números grandes.\n- Relação $\\text{mmc} \\cdot \\text{mdc} = ab$ resolve itens com um dos valores faltando.\n\n## Em resumo\n\n- MDC: maior divisor comum; primos comuns com menores expoentes.\n- MMC: menor múltiplo comum; todos os primos com maiores expoentes.\n- Euclides: divisões sucessivas até resto zero.\n- $\\text{mmc}(a, b)\\,\\text{mdc}(a, b) = ab$ só para dois números.\n- MDC divide em partes; MMC encontra coincidências.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 2.5: Prime Factorization and the Least Common Multiple.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "7ee4230f-60aa-49b2-a78b-7e6465e0261e",
+   "topic_key": "matematica.fundamentos.divisibilidade.mmc_mdc",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
