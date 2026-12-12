@@ -541,22 +541,54 @@ grant execute on function public.content_register_flashcard_batch(text,text,json
 
 -- Backoffice autenticado: o administrador (app_admins, via require_admin()) revisa direto, sem service_role no cliente. A
 -- aprovacao e sempre humana, por versao exata do cartao ou revisao exata da traducao; nenhum lote publica sozinho.
-create function public.admin_list_flashcard_reviews(p_after text default null,p_limit integer default 50) returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
-declare result jsonb;
+-- Estados: attention (padrao: cartao nao publicado OU traducao nao aprovada), cards (nao publicados), translations (traducao
+-- atual nao aprovada), stale (traducao de versao antiga do cartao), published, all. Paginacao por chave (p_after = ultimo id).
+create function public.admin_list_flashcard_reviews(p_after text default null,p_limit integer default 50,
+ p_state text default 'attention',p_subject text default null,p_node uuid default null,p_locale text default null) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
+declare result jsonb; lim integer:=least(50,greatest(1,coalesce(p_limit,50)));
 begin
  perform public.require_admin();
+ if p_state is null or p_state not in ('attention','cards','translations','stale','published','all') then
+  raise sqlstate 'PT400' using message='invalid_state';
+ end if;
+ if p_locale is not null and p_locale not in ('en','es') then raise sqlstate 'PT400' using message='invalid_locale'; end if;
  select coalesce(jsonb_agg(row order by row->>'id'),'[]') into result from (
-  select jsonb_build_object('id',f.id,'version',f.version,'subject',f.subject,'review_state',f.review_state,'published',f.published,
-   'front_md',f.front_md,'back_md',f.back_md,
+  select jsonb_build_object('id',f.id,'version',f.version,'subject',f.subject,'catalog_node_id',f.catalog_node_id,
+   'node_title',n.title,'kind',f.kind,'level',f.level,'review_state',f.review_state,'published',f.published,
+   'front_md',f.front_md,'back_md',f.back_md,'hint_md',f.hint_md,'refs',f.refs,'tags',f.tags,
+   'reviewed_at',f.reviewed_at,'updated_at',f.updated_at,
+   'versions',(select count(*) from public.flashcard_versions v where v.flashcard_id=f.id),
    'translations',coalesce((select jsonb_agg(jsonb_build_object('locale',t.locale,'source_version',t.source_version,'revision',t.revision,
-     'approved',t.approved,'front_md',t.front_md,'back_md',t.back_md) order by t.locale)
-     from public.flashcard_translations t where t.flashcard_id=f.id),'[]')) as row
-  from public.flashcards f
-  where (not f.published or exists(select 1 from public.flashcard_translations t where t.flashcard_id=f.id and not t.approved))
-   and (p_after is null or f.id>p_after)
-  order by f.id limit least(100,greatest(1,coalesce(p_limit,50)))) q;
+     'approved',t.approved,'stale',t.source_version<>f.version,'front_md',t.front_md,'back_md',t.back_md,'hint_md',t.hint_md,
+     'reviewed_at',t.reviewed_at) order by t.locale) from public.flashcard_translations t where t.flashcard_id=f.id
+     and (p_locale is null or t.locale=p_locale)),'[]')) as row
+  from public.flashcards f join public.catalog_nodes n on n.id=f.catalog_node_id
+  where (p_after is null or f.id>p_after)
+   and (p_subject is null or f.subject=p_subject) and (p_node is null or f.catalog_node_id=p_node)
+   and case p_state
+    when 'cards' then not f.published
+    when 'published' then f.published
+    when 'translations' then exists(select 1 from public.flashcard_translations t where t.flashcard_id=f.id and not t.approved
+      and t.source_version=f.version and (p_locale is null or t.locale=p_locale))
+    when 'stale' then exists(select 1 from public.flashcard_translations t where t.flashcard_id=f.id and t.source_version<>f.version
+      and (p_locale is null or t.locale=p_locale))
+    when 'all' then true
+    else not f.published or exists(select 1 from public.flashcard_translations t where t.flashcard_id=f.id and not t.approved
+      and (p_locale is null or t.locale=p_locale)) end
+  order by f.id limit lim) q;
  return result;
+end $$;
+
+-- Historico editorial de um cartao: versoes do cartao e revisoes de traducao (sem o texto; o corpo vem da lista).
+create function public.admin_get_flashcard_history(p_id text) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+begin
+ perform public.require_admin();
+ return jsonb_build_object('versions',coalesce((select jsonb_agg(jsonb_build_object('version',v.version,'imported_at',v.imported_at)
+   order by v.version desc) from public.flashcard_versions v where v.flashcard_id=p_id),'[]'),
+  'translations',coalesce((select jsonb_agg(jsonb_build_object('locale',t.locale,'revision',t.revision,'source_version',t.source_version,
+   'imported_at',t.imported_at) order by t.locale,t.revision desc) from public.flashcard_translation_versions t where t.flashcard_id=p_id),'[]'));
 end $$;
 
 create function public.admin_review_flashcard(p_id text,p_version integer,p_publish boolean) returns void
@@ -572,9 +604,9 @@ begin
  perform public.require_admin();
  perform public.content_review_flashcard_translation(p_id,p_locale,p_source_version,p_revision,auth.uid(),p_approve);
 end $$;
-revoke all on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
+revoke all on function public.admin_list_flashcard_reviews(text,integer,text,text,uuid,text),public.admin_get_flashcard_history(text),public.admin_review_flashcard(text,integer,boolean),
  public.admin_review_flashcard_translation(text,text,integer,integer,boolean) from public,anon,authenticated,service_role;
-grant execute on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
+grant execute on function public.admin_list_flashcard_reviews(text,integer,text,text,uuid,text),public.admin_get_flashcard_history(text),public.admin_review_flashcard(text,integer,boolean),
  public.admin_review_flashcard_translation(text,text,integer,integer,boolean) to authenticated;
 
 -- Etapas de trilha com flashcards e revisao de erros. A conclusao NUNCA vem de abrir tela, revelar resposta, historico,
