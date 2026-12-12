@@ -124,11 +124,34 @@ class CatalogCubit extends Cubit<CatalogState> {
       shownProgress = progressByNodeId;
     }
 
-    final result = await _repository.getChildren(
+    // One request for the list and its progress; null = older server, use
+    // the two-step path below.
+    final overview = await _repository.getOverview(
       subject: subject,
       parentId: parentId,
       difficulty: requested,
     );
+    if (stale()) return;
+    final fast = overview;
+    if (fast is Success<CatalogOverview>) {
+      final ids = fast.data.nodes.map((n) => n.id).toList(growable: false);
+      await _progressRepository.storeBatchProgress(
+        ids,
+        fast.data.progress,
+        difficulty: requested,
+      );
+      if (stale()) return;
+      emit(CatalogLoaded(fast.data.nodes, fast.data.progress));
+      return;
+    }
+    final Result<List<CatalogNode>> result = switch (fast) {
+      Error(:final failure) => Error(failure),
+      _ => await _repository.getChildren(
+        subject: subject,
+        parentId: parentId,
+        difficulty: requested,
+      ),
+    };
     if (stale()) return;
     switch (result) {
       case Success(:final data):

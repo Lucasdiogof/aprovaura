@@ -25,6 +25,15 @@ import 'package:aura/features/questions/domain/repositories/question_repository.
 /// satisfy [QuestionRepository], the same way review sessions ignore
 /// difficulty.
 class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
+  // These sources are small, fixed decks: no paging.
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async => null;
+
   QuickPracticeQuestionRepositoryImpl(
     this._client,
     this._localeCubit,

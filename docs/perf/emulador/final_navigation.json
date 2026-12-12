@@ -1,0 +1,136 @@
+{
+  "idle_3s_per_tab": {
+    "Início": {
+      "frames": 126,
+      "build_ms": {
+        "n": 126,
+        "p50": 1.39,
+        "p90": 2.27,
+        "p99": 5.63,
+        "max": 11.51
+      },
+      "raster_ms": {
+        "n": 126,
+        "p50": 26.47,
+        "p90": 33.12,
+        "p99": 38.94,
+        "max": 44.77
+      },
+      "total_ms": {
+        "n": 126,
+        "p50": 39.48,
+        "p90": 55.62,
+        "p99": 69.86,
+        "max": 70.42
+      },
+      "over_16ms": 126,
+      "over_33ms": 122
+    },
+    "Praticar": {
+      "frames": 2,
+      "build_ms": {
+        "n": 2,
+        "p50": 0.85,
+        "p90": 0.85,
+        "p99": 0.85,
+        "max": 0.85
+      },
+      "raster_ms": {
+        "n": 2,
+        "p50": 30.14,
+        "p90": 30.14,
+        "p99": 30.14,
+        "max": 30.14
+      },
+      "total_ms": {
+        "n": 2,
+        "p50": 51.18,
+        "p90": 51.18,
+        "p99": 51.18,
+        "max": 51.18
+      },
+      "over_16ms": 2,
+      "over_33ms": 2
+    },
+    "Perfil": {
+      "frames": 7,
+      "build_ms": {
+        "n": 7,
+        "p50": 0.46,
+        "p90": 0.68,
+        "p99": 0.77,
+        "max": 0.77
+      },
+      "raster_ms": {
+        "n": 7,
+        "p50": 17.39,
+        "p90": 28.62,
+        "p99": 29.26,
+        "max": 29.26
+      },
+      "total_ms": {
+        "n": 7,
+        "p50": 34.38,
+        "p90": 36.02,
+        "p99": 37.12,
+        "max": 37.12
+      },
+      "over_16ms": 7,
+      "over_33ms": 4
+    }
+  },
+  "frames": {
+    "frames": 2852,
+    "build_ms": {
+      "n": 2852,
+      "p50": 0.93,
+      "p90": 2.06,
+      "p99": 5.82,
+      "max": 9.5
+    },
+    "raster_ms": {
+      "n": 2852,
+      "p50": 20.1,
+      "p90": 28.96,
+      "p99": 31.64,
+      "max": 79.39
+    },
+    "total_ms": {
+      "n": 2852,
+      "p50": 35.98,
+      "p90": 64.62,
+      "p99": 115.12,
+      "max": 891.29
+    },
+    "over_16ms": 2686,
+    "over_33ms": 1837
+  },
+  "tabs_label": [
+    "Início",
+    "Praticar",
+    "Perfil"
+  ],
+  "rss_mb": {
+    "start": 282,
+    "every_10_cycles": [
+      289,
+      292,
+      294,
+      294,
+      295,
+      297,
+      296,
+      298,
+      297,
+      297
+    ],
+    "end": 297
+  },
+  "requests_total_100_cycles": {
+    "list_favorite_topics": 20,
+    "list_pending_error_topics": 40,
+    "catalog_children_overview": 1,
+    "catalog_children": 20,
+    "catalog_node_progress_by_category": 20
+  }
+}

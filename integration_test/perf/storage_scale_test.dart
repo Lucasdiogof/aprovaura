@@ -89,7 +89,7 @@ void main() {
                 key,
                 rows,
                 prefix: prefix,
-                maxChars: 1 << 40,
+                maxBytes: 1 << 40,
               );
             default:
               await cache.writeBounded(key, rows, prefix: prefix);

@@ -251,6 +251,11 @@ void wireAccessSupport() {
   var wasOpen = false;
   cubit.stream.listen((_) {
     final open = cubit.gate == AccessGate.open;
+    // The server confirmed the access is gone (subscription ended/revoked,
+    // free period over): the saved questions stop being readable offline too.
+    if (cubit.gate == AccessGate.paywall && sl.isRegistered<OfflineCache>()) {
+      unawaited(sl<OfflineCache>().clearProtectedContent());
+    }
     if (open && !wasOpen && sl.isRegistered<PendingSyncQueue>()) {
       unawaited(sl<PendingSyncQueue>().flush());
     }

@@ -7,6 +7,15 @@ import 'package:aura/features/questions/domain/entities/question_difficulty.dart
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
 
 class DossierQuestionRepositoryImpl implements QuestionRepository {
+  // Fixed dossier decks: no paging.
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async => null;
+
   DossierQuestionRepositoryImpl(this._client, this._localeCubit);
 
   final SupabaseClient _client;
