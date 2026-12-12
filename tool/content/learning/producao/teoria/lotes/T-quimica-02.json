@@ -887,6 +887,281 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0020",
+   "slug": "quimica-nomenclatura-organica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Nomenclatura orgânica IUPAC: prefixo, infixo, sufixo e ramificações",
+   "body_md": "## Ideia central\n\nA **nomenclatura IUPAC** permite dar a cada composto orgânico um nome que corresponde a uma única estrutura. Para cadeias simples, o nome é montado com três partes: **prefixo** (número de carbonos da cadeia principal), **infixo** (tipo de ligação entre carbonos) e **sufixo** (função principal). Ramificações e grupos secundários entram antes, com números que indicam suas posições. Seguindo uma sequência fixa de passos, é possível nomear e desenhar a maioria dos compostos cobrados em provas.\n\n## Prefixo, infixo e sufixo\n\n| Carbonos | Prefixo |\n|---|---|\n| 1 | met |\n| 2 | et |\n| 3 | prop |\n| 4 | but |\n| 5 | pent |\n| 6 | hex |\n| 7 | hept |\n| 8 | oct |\n| 9 | non |\n| 10 | dec |\n\n| Ligações entre carbonos | Infixo |\n|---|---|\n| Só simples | an |\n| Uma dupla | en |\n| Uma tripla | in |\n| Duas duplas | adien |\n\n| Função | Sufixo |\n|---|---|\n| Hidrocarboneto | o |\n| Álcool | ol |\n| Aldeído | al |\n| Cetona | ona |\n| Ácido carboxílico | ácido ... oico |\n| Amina | amina |\n| Amida | amida |\n\nExemplos: **prop + an + o** = propano; **but + en + o** = buteno; **et + an + ol** = etanol; **prop + an + ona** = propanona.\n\nNa grafia atual recomendada, a posição de duplas, triplas e grupos é indicada **antes da parte a que se refere**: but-1-eno, propan-2-ol, pentan-2-ona. Muitos livros e provas ainda usam a forma antiga (1-buteno, 2-propanol, 2-pentanona). As duas aparecem em provas e indicam o mesmo composto.\n\n## Passos para nomear\n\n1. **Identificar a função principal** (a de maior prioridade). Prioridade decrescente usual: ácido carboxílico, éster, amida, aldeído, cetona, álcool, amina; hidrocarbonetos e haletos não definem sufixo quando há outra função.\n2. **Escolher a cadeia principal**: a que contém o carbono da função principal, o **maior número de insaturações** e, depois, o **maior número de carbonos**. (As regras IUPAC mais recentes priorizam o comprimento da cadeia sobre as insaturações em alguns casos; em provas do ensino médio, costuma-se adotar a regra tradicional indicada aqui.)\n3. **Numerar** a cadeia principal de modo que a função principal receba o **menor número**; depois, as insaturações; depois, as ramificações.\n4. **Nomear as ramificações** (grupos substituintes) como prefixos, em **ordem alfabética**, com seus números. Grupos repetidos recebem di, tri, tetra (que não contam na ordem alfabética).\n5. **Montar o nome**: ramificações + prefixo da cadeia + infixo + sufixo.\n\n### Grupos substituintes comuns\n\n| Grupo | Fórmula | Nome |\n|---|---|---|\n| Metil | –$\\mathrm{CH_3}$ | metil |\n| Etil | –$\\mathrm{CH_2CH_3}$ | etil |\n| Propil | –$\\mathrm{CH_2CH_2CH_3}$ | propil |\n| Isopropil | –$\\mathrm{CH(CH_3)_2}$ | isopropil (propan-2-il) |\n| terc-Butil | –$\\mathrm{C(CH_3)_3}$ | terc-butil |\n| Fenil | –$\\mathrm{C_6H_5}$ | fenil |\n| Vinil | –$\\mathrm{CH{=}CH_2}$ | vinil (etenil) |\n| Halogênios | –F, –Cl, –Br, –I | fluoro, cloro, bromo, iodo |\n\n## Exemplos resolvidos\n\n**1.** $\\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_3}$\n\n- Cadeia principal: 4 carbonos (butano). Uma metila.\n- Numeração que dá o menor número à ramificação: carbono 2.\n- Nome: **2-metilbutano**.\n\n**2.** $\\mathrm{CH_3{-}CH(CH_3){-}CH(CH_2CH_3){-}CH_2{-}CH_2{-}CH_3}$\n\n- Há duas cadeias de 6 carbonos: uma passa pelo grupo etil e outra não. Em caso de empate, escolhe-se a que tem **mais ramificações**: a cadeia que não passa pelo etil tem duas (metil e etil); a outra teria só uma (isopropil). A cadeia principal é um hexano.\n- Numerando pela extremidade mais próxima das ramificações: metil em 2 e etil em 3.\n- Ordem alfabética (etil antes de metil): **3-etil-2-metil-hexano**.\n\n**3.** $\\mathrm{CH_2{=}CH{-}CH_2{-}CH_3}$\n\n- 4 carbonos, uma dupla, numerada a partir da ponta mais próxima: **but-1-eno** (1-buteno).\n\n**4.** $\\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$\n\n- Função álcool; 4 carbonos; –OH no carbono 2: **butan-2-ol** (2-butanol).\n\n**5.** $\\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}COOH}$\n\n- Função ácido; o carbono da carboxila é o C1; metila no C3: **ácido 3-metilbutanoico**.\n\n## Compostos aromáticos\n\n- O benzeno com um substituinte recebe o nome do grupo + benzeno: metilbenzeno (tolueno), etilbenzeno, clorobenzeno.\n- Com dois substituintes, indicam-se as posições: 1,2 (orto), 1,3 (meta) e 1,4 (para). Exemplo: 1,4-dimetilbenzeno (para-xileno).\n\n## Nomes usuais ainda frequentes\n\nMuitos compostos têm nomes consagrados que aparecem em provas: acetona (propanona), ácido acético (ácido etanoico), formaldeído (metanal), acetileno (etino), etileno (eteno), tolueno (metilbenzeno), glicerina (propano-1,2,3-triol), éter etílico (etoxietano).\n\n## Erros comuns\n\n- Escolher a cadeia principal pela forma desenhada (horizontal), sem procurar a mais longa.\n- Numerar sem priorizar a função principal.\n- Ordenar ramificações pelo número, e não alfabeticamente.\n- Confundir \"propil\" e \"isopropil\", ou esquecer o carbono da carboxila na contagem.\n\n## Pontos importantes para provas\n\n- Monte nomes com prefixo, infixo e sufixo.\n- Aplique as regras de cadeia principal e numeração.\n- Converta nome em estrutura e estrutura em nome.\n- Reconheça as duas formas de indicar posição (but-1-eno e 1-buteno).\n\n## Em resumo\n\n- Nome = ramificações + prefixo + infixo + sufixo.\n- A cadeia principal contém a função principal e, tradicionalmente, o maior número de insaturações e de carbonos.\n- A numeração dá o menor número à função principal, depois às insaturações e às ramificações.\n- Ramificações em ordem alfabética; grupos repetidos com di, tri.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.1: Hydrocarbons.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.2: Alcohols and Ethers.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "5a184c6f-1a60-4351-afa3-dbd35050d165",
+   "topic_key": "quimica.organica.nomenclatura",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0021",
+   "slug": "quimica-isomeria",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Isomeria constitucional e espacial",
+   "body_md": "## Ideia central\n\n**Isômeros** são compostos diferentes que têm a **mesma fórmula molecular**. Eles se dividem em dois grandes grupos. Na **isomeria constitucional** (plana), os átomos estão ligados em sequências diferentes, o que se percebe pela fórmula estrutural plana. Na **isomeria espacial** (estereoisomeria), a sequência de ligações é a mesma, mas os átomos estão dispostos de modo diferente no espaço. Isômeros podem ter propriedades físicas, químicas e biológicas bem diferentes.\n\n## Isomeria constitucional (plana)\n\n| Tipo | O que muda | Exemplo |\n|---|---|---|\n| **De função** | A função orgânica | Etanol ($\\mathrm{CH_3CH_2OH}$) e metoximetano ($\\mathrm{CH_3OCH_3}$), ambos $\\mathrm{C_2H_6O}$ |\n| **De cadeia** | O tipo de cadeia (normal × ramificada, aberta × fechada) | Butano e metilpropano ($\\mathrm{C_4H_{10}}$); propeno e ciclopropano ($\\mathrm{C_3H_6}$) |\n| **De posição** | A posição de um grupo, ramificação ou insaturação | Propan-1-ol e propan-2-ol ($\\mathrm{C_3H_8O}$); but-1-eno e but-2-eno ($\\mathrm{C_4H_8}$) |\n| **De compensação (metameria)** | A posição do heteroátomo na cadeia | Etoxietano e metoxipropano ($\\mathrm{C_4H_{10}O}$) |\n| **Tautomeria** | Isômeros em equilíbrio dinâmico, pela migração de um H e de uma dupla | Etenol ⇌ etanal (forma enol e forma carbonílica) |\n\nPares clássicos de **isomeria de função**:\n\n- Álcool × éter.\n- Aldeído × cetona.\n- Ácido carboxílico × éster.\n- Fenol × álcool aromático × éter aromático (como 2-metilfenol, álcool benzílico e metoxibenzeno, todos $\\mathrm{C_7H_8O}$).\n\nNa tautomeria, o equilíbrio costuma favorecer fortemente a forma carbonílica: o etenol praticamente não se acumula.\n\n## Isomeria espacial\n\n### Geométrica (cis-trans)\n\nOcorre quando a rotação em torno de uma ligação está **impedida** e há grupos diferentes em cada carbono envolvido:\n\n- Em **alcenos**: cada carbono da dupla precisa ter **dois ligantes diferentes** entre si.\n- Em **ciclos**: dois carbonos do anel com ligantes diferentes.\n\n| Isômero | Disposição | Exemplo: but-2-eno, $\\mathrm{CH_3CH{=}CHCH_3}$ |\n|---|---|---|\n| Cis | Grupos iguais (ou de maior prioridade) do **mesmo lado** | cis-but-2-eno |\n| Trans | Grupos do **lado oposto** | trans-but-2-eno |\n\nO but-1-eno ($\\mathrm{CH_2{=}CHCH_2CH_3}$) **não** tem isomeria geométrica: o carbono 1 tem dois hidrogênios iguais.\n\nPara casos mais gerais, a IUPAC usa a notação **E/Z**, baseada em prioridades dos grupos; \"cis\" e \"trans\" bastam para alcenos com grupos iguais nos dois carbonos.\n\n**Propriedades**: isômeros cis e trans têm pontos de fusão, de ebulição e polaridade diferentes. O ácido maleico (cis) e o ácido fumárico (trans), ambos ácido butenodioico, são um exemplo clássico. As **gorduras trans**, formadas em processos como a hidrogenação parcial de óleos, têm ácidos graxos com duplas em configuração trans e estão associadas a efeitos negativos à saúde cardiovascular, o que levou vários países, incluindo o Brasil, a restringir seu uso em alimentos.\n\n### Óptica\n\nOcorre em moléculas **quirais**, isto é, que não se sobrepõem à sua imagem especular, como as mãos direita e esquerda.\n\n- A causa mais comum é o **carbono assimétrico** (quiral), um carbono com **quatro ligantes diferentes**, frequentemente marcado com asterisco (C*).\n- Os dois isômeros, imagens especulares um do outro, são **enantiômeros**.\n- Enantiômeros têm as mesmas propriedades físicas comuns (pontos de fusão e ebulição, densidade), mas **desviam o plano da luz polarizada** em sentidos opostos: **dextrogiro** (+) e **levogiro** (−).\n- A mistura com quantidades iguais dos dois enantiômeros é a **mistura racêmica**, opticamente inativa.\n- Enantiômeros podem ter efeitos biológicos diferentes, porque enzimas e receptores também são quirais. Um caso histórico é o da **talidomida**, cujos enantiômeros têm efeitos diferentes e que, além disso, se interconvertem no organismo.\n\n### Número de estereoisômeros\n\nPara uma molécula com $n$ carbonos assimétricos **diferentes**, o número máximo de estereoisômeros ópticos é $2^{n}$. Quando a molécula tem simetria interna, alguns desses isômeros são iguais (formas **meso**, opticamente inativas), e o número real é menor.\n\n### Exemplo resolvido\n\nO butan-2-ol, $\\mathrm{CH_3{-}C^{*}H(OH){-}CH_2{-}CH_3}$, tem um carbono ligado a H, OH, $\\mathrm{CH_3}$ e $\\mathrm{CH_2CH_3}$: quatro ligantes diferentes. Portanto, tem um carbono assimétrico e $2^{1} = 2$ enantiômeros. Já o propan-2-ol, $\\mathrm{CH_3CH(OH)CH_3}$, não tem carbono assimétrico (dois ligantes iguais, $\\mathrm{CH_3}$).\n\n## Como resolver questões de isomeria\n\n1. Confirme que as fórmulas moleculares são iguais.\n2. Compare as funções: se diferem, é isomeria de função.\n3. Se a função é a mesma, compare a cadeia, a posição dos grupos e a posição do heteroátomo.\n4. Se a estrutura plana é igual, procure dupla com ligantes diferentes (geométrica) ou carbono com quatro ligantes diferentes (óptica).\n\n## Erros comuns\n\n- Considerar isômeros compostos com fórmulas moleculares diferentes.\n- Afirmar isomeria geométrica em alcenos com dois ligantes iguais no mesmo carbono da dupla.\n- Contar como assimétrico um carbono com dois grupos iguais.\n- Dizer que enantiômeros têm pontos de ebulição diferentes.\n- Aplicar $2^{n}$ sem considerar formas meso.\n\n## Pontos importantes para provas\n\n- Classifique a isomeria plana (função, cadeia, posição, compensação, tautomeria).\n- Identifique isomeria geométrica e diferencie cis e trans.\n- Encontre carbonos assimétricos e calcule o número de estereoisômeros.\n- Relacione isomeria a propriedades e efeitos biológicos.\n\n## Em resumo\n\n- Isômeros têm a mesma fórmula molecular e estruturas diferentes.\n- Isomeria plana: função, cadeia, posição, compensação e tautomeria.\n- Isomeria geométrica: rotação impedida e ligantes diferentes em cada carbono.\n- Isomeria óptica: moléculas quirais, em geral com carbono assimétrico; enantiômeros desviam a luz polarizada em sentidos opostos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 7.4: Cis–Trans Isomerism in Alkenes.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 5.1: Enantiomers and the Tetrahedral Carbon.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "6e3937ec-84c9-4de7-86ea-ffb98fb8f93f",
+   "topic_key": "quimica.organica.isomeria",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0022",
+   "slug": "quimica-reacoes-organicas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Reações orgânicas: substituição, adição, eliminação, oxidação e combustão",
+   "body_md": "## Ideia central\n\nAs **reações orgânicas** podem ser organizadas em poucos tipos gerais, conforme o que acontece com as ligações: **substituição** (um átomo ou grupo troca de lugar com outro), **adição** (átomos se somam a uma ligação múltipla), **eliminação** (átomos saem e forma-se ligação múltipla), além de **oxidação e redução**, **combustão** e reações de grupos funcionais como **esterificação** e **hidrólise**. Conhecer o tipo de reação típico de cada classe de compostos permite prever produtos.\n\n## Tipos principais\n\n| Tipo | O que acontece | Compostos que a fazem tipicamente |\n|---|---|---|\n| Substituição | Um átomo ou grupo é trocado por outro | Alcanos (com halogênios e luz), aromáticos, haletos orgânicos |\n| Adição | Átomos se adicionam a uma dupla ou tripla, que se torna simples ou dupla | Alcenos, alcinos, aldeídos e cetonas (na carbonila) |\n| Eliminação | Saem átomos de carbonos vizinhos e forma-se uma ligação múltipla | Álcoois (desidratação), haletos orgânicos |\n| Oxidação | Aumento do número de ligações C–O, ou perda de H | Álcoois, aldeídos, alcenos |\n| Redução | Aumento de ligações C–H, ou ganho de H | Aldeídos, cetonas, alcenos (hidrogenação) |\n\n## Substituição\n\n### Halogenação de alcanos\n\n$$\\mathrm{CH_4 + Cl_2 \\xrightarrow{\\text{luz}} CH_3Cl + HCl}$$\n\nA reação pode continuar, formando $\\mathrm{CH_2Cl_2}$, $\\mathrm{CHCl_3}$ e $\\mathrm{CCl_4}$. Em alcanos maiores, formam-se misturas de produtos; a substituição tende a ser mais fácil em carbonos terciários, depois secundários e, por fim, primários.\n\n### Substituição em aromáticos\n\nO benzeno, por ser estável, prefere substituição a adição:\n\n- **Nitração**: $\\mathrm{C_6H_6 + HNO_3 \\rightarrow C_6H_5NO_2 + H_2O}$ (com $\\mathrm{H_2SO_4}$ como catalisador).\n- **Halogenação**: $\\mathrm{C_6H_6 + Br_2 \\rightarrow C_6H_5Br + HBr}$ (com catalisador como $\\mathrm{FeBr_3}$).\n- **Alquilação e acilação de Friedel-Crafts**: introduzem grupos alquila e acila.\n\nGrupos já presentes no anel orientam a posição da nova substituição: grupos como $\\mathrm{{-}OH}$, $\\mathrm{{-}CH_3}$ e $\\mathrm{{-}NH_2}$ orientam para as posições **orto e para**; grupos como $\\mathrm{{-}NO_2}$, $\\mathrm{{-}COOH}$ e $\\mathrm{{-}CHO}$ orientam para **meta**.\n\n## Adição\n\n| Reação | Exemplo |\n|---|---|\n| Hidrogenação | $\\mathrm{CH_2{=}CH_2 + H_2 \\rightarrow CH_3CH_3}$ (com catalisador como Ni ou Pt) |\n| Halogenação | $\\mathrm{CH_2{=}CH_2 + Br_2 \\rightarrow BrCH_2CH_2Br}$ |\n| Adição de HX | $\\mathrm{CH_2{=}CH_2 + HCl \\rightarrow CH_3CH_2Cl}$ |\n| Hidratação | $\\mathrm{CH_2{=}CH_2 + H_2O \\rightarrow CH_3CH_2OH}$ (meio ácido) |\n\nO descoramento da **água de bromo** (castanho-avermelhada) é um teste clássico para insaturações C=C.\n\n### Regra de Markovnikov\n\nNa adição de HX ou de água a um alceno assimétrico, o **hidrogênio** tende a se ligar ao carbono da dupla que **já tem mais hidrogênios**:\n\n$$\\mathrm{CH_3CH{=}CH_2 + HBr \\rightarrow CH_3CHBrCH_3}$$\n\nO produto principal é o 2-bromopropano. Em presença de peróxidos, a adição de HBr pode seguir o sentido oposto (efeito anti-Markovnikov).\n\nA **hidrogenação parcial** de óleos vegetais transforma parte das duplas em simples, deixando o produto mais sólido (como nas margarinas antigas), mas pode gerar gorduras trans.\n\n## Eliminação\n\n### Desidratação de álcoois\n\nCom ácido sulfúrico concentrado e aquecimento:\n\n- **Intramolecular** (temperatura mais alta): forma alceno. $\\mathrm{CH_3CH_2OH \\rightarrow CH_2{=}CH_2 + H_2O}$\n- **Intermolecular** (temperatura mais baixa): forma éter. $\\mathrm{2\\,CH_3CH_2OH \\rightarrow CH_3CH_2OCH_2CH_3 + H_2O}$\n\nQuando há mais de uma possibilidade, tende a predominar o alceno **mais substituído** (regra de Zaitsev).\n\n## Oxidação e redução\n\n| Substrato | Oxidação branda | Oxidação enérgica |\n|---|---|---|\n| Álcool primário | Aldeído | Ácido carboxílico |\n| Álcool secundário | Cetona | Cetona (ou quebra da cadeia, em condições drásticas) |\n| Álcool terciário | Não reage nas condições usuais | — |\n| Aldeído | Ácido carboxílico | Ácido carboxílico |\n| Alceno | Diol (oxidação branda, com permanganato diluído) | Quebra da dupla, formando ácidos, cetonas ou $\\mathrm{CO_2}$ (ozonólise ou permanganato concentrado) |\n\n**Redução**: aldeídos → álcoois primários; cetonas → álcoois secundários; alcenos → alcanos.\n\n## Combustão\n\nCompleta: $\\mathrm{C_xH_y}$ + $\\mathrm{O_2}$ → $\\mathrm{CO_2 + H_2O}$. Exemplo: $\\mathrm{C_2H_5OH + 3\\,O_2 \\rightarrow 2\\,CO_2 + 3\\,H_2O}$. Incompleta: forma $\\mathrm{CO}$ ou fuligem.\n\n## Reações de grupos funcionais\n\n- **Esterificação**: ácido + álcool ⇌ éster + água.\n- **Hidrólise de ésteres**: ácida (reversível) ou básica (saponificação).\n- **Ácido + base**: formação de sal.\n- **Formação de amidas** a partir de ácidos e aminas (ligação peptídica).\n\n## Exemplos resolvidos\n\n**1.** Qual o produto principal da adição de água ao propeno, em meio ácido? Pela regra de Markovnikov, o H vai para o C1 e o OH para o C2: **propan-2-ol**.\n\n**2.** Um álcool $\\mathrm{C_3H_8O}$, oxidado, forma uma cetona. Qual é o álcool? Só um álcool secundário forma cetona: **propan-2-ol**, que forma propanona.\n\n## Erros comuns\n\n- Dizer que o benzeno faz adição com facilidade como os alcenos.\n- Inverter a regra de Markovnikov.\n- Esquecer que a desidratação pode formar alceno ou éter, conforme as condições.\n- Achar que álcoois terciários se oxidam como primários.\n\n## Pontos importantes para provas\n\n- Classifique reações em substituição, adição, eliminação, oxidação e redução.\n- Aplique Markovnikov e Zaitsev.\n- Preveja produtos de oxidação de álcoois.\n- Use o teste com água de bromo para identificar insaturações.\n\n## Em resumo\n\n- Alcanos e aromáticos: substituição. Alcenos e alcinos: adição.\n- Álcoois: eliminação (desidratação), oxidação e esterificação.\n- Markovnikov: H no carbono da dupla com mais H.\n- Oxidação de álcool primário → aldeído → ácido; secundário → cetona.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 6.1: Kinds of Organic Reactions.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/6-1-kinds-of-organic-reactions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "4d4f08dd-12b7-447c-8a16-17a5ec57eb26",
+   "topic_key": "quimica.organica.reacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0023",
+   "slug": "quimica-polimeros",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Polímeros: adição, condensação, propriedades e reciclagem",
+   "body_md": "## Ideia central\n\n**Polímeros** são macromoléculas formadas pela repetição de unidades estruturais derivadas de moléculas menores, os **monômeros**. A reação que os forma é a **polimerização**. Plásticos, borrachas, fibras sintéticas, mas também amido, celulose, proteínas e DNA, são polímeros. Os sintéticos se dividem em dois grandes tipos de formação: **polímeros de adição** (crescimento em cadeia), formados a partir de monômeros com ligação dupla, e **polímeros de condensação** (crescimento em etapas), formados com eliminação de moléculas pequenas, como a água.\n\n## Polímeros de adição\n\nOs monômeros têm uma dupla C=C; a ligação π se abre e as unidades se unem em uma cadeia longa, **sem perda de átomos**:\n\n$$n\\,\\mathrm{CH_2{=}CH_2} \\rightarrow \\mathrm{({-}CH_2{-}CH_2{-})_n}$$\n\n| Polímero | Sigla | Monômero | Usos |\n|---|---|---|---|\n| Polietileno | PE (PEAD, PEBD) | Eteno, $\\mathrm{CH_2{=}CH_2}$ | Sacolas, frascos, embalagens |\n| Polipropileno | PP | Propeno, $\\mathrm{CH_2{=}CHCH_3}$ | Potes, tampas, peças automotivas |\n| Policloreto de vinila | PVC | Cloroeteno, $\\mathrm{CH_2{=}CHCl}$ | Tubos, fios, revestimentos |\n| Poliestireno | PS | Estireno (vinilbenzeno), $\\mathrm{CH_2{=}CHC_6H_5}$ | Copos descartáveis; expandido (isopor) |\n| Politetrafluoroetileno | PTFE (teflon) | Tetrafluoroeteno, $\\mathrm{CF_2{=}CF_2}$ | Revestimento antiaderente |\n| Poliacrilonitrila | PAN | Acrilonitrila, $\\mathrm{CH_2{=}CHCN}$ | Fibras acrílicas |\n| Polimetacrilato de metila | PMMA (acrílico) | Metacrilato de metila | Placas transparentes, lentes |\n\nA massa do polímero é praticamente a soma das massas dos monômeros incorporados.\n\n### Borrachas\n\nA **borracha natural** é um polímero de adição do **isopreno** (2-metilbuta-1,3-dieno). A **vulcanização**, aquecimento com enxofre, forma pontes de enxofre entre as cadeias, deixando a borracha mais resistente e menos pegajosa. Borrachas sintéticas, como a de butadieno-estireno (SBR), são **copolímeros**, formados por mais de um tipo de monômero.\n\n## Polímeros de condensação\n\nMonômeros com **dois grupos funcionais** reagem entre si, eliminando uma molécula pequena (em geral água) a cada ligação formada.\n\n| Polímero | Ligação formada | Monômeros | Usos |\n|---|---|---|---|\n| Poliéster (PET) | Éster | Ácido tereftálico + etilenoglicol | Garrafas, fibras têxteis |\n| Poliamidas (náilon) | Amida | Diácido (ou derivado) + diamina | Fibras, cordas, peças |\n| Kevlar | Amida (aromática) | Diácido aromático + diamina aromática | Coletes, cabos resistentes |\n| Policarbonatos | Carbonato | Bisfenol A + derivado do ácido carbônico | Peças transparentes resistentes |\n| Baquelite | Ligações entre anéis de fenol e grupos do formaldeído | Fenol + metanal | Cabos de panelas, peças elétricas (termofixo) |\n\nNa formação do náilon-6,6, por exemplo, cada ligação amida formada libera uma molécula de água (quando se usa o diácido).\n\n## Polímeros naturais\n\n| Polímero | Monômero | Tipo de ligação |\n|---|---|---|\n| Amido, glicogênio, celulose | Glicose | Glicosídica |\n| Proteínas | Aminoácidos | Peptídica (amida) |\n| DNA e RNA | Nucleotídeos | Fosfodiéster |\n| Borracha natural | Isopreno | Adição |\n\n## Estrutura e propriedades\n\n| Característica | Termoplásticos | Termofixos (termorrígidos) |\n|---|---|---|\n| Estrutura | Cadeias lineares ou pouco ramificadas, sem ligações cruzadas | Rede tridimensional com ligações cruzadas |\n| Com aquecimento | Amolecem e podem ser remoldados | Não amolecem; degradam |\n| Reciclagem mecânica | Possível | Muito difícil |\n| Exemplos | PE, PP, PVC, PET, PS | Baquelite, algumas resinas epóxi |\n\nOutros fatores: o PEAD (alta densidade) tem cadeias pouco ramificadas, que se empacotam melhor, sendo mais rígido; o PEBD (baixa densidade) tem mais ramificações e é mais flexível. Interações entre cadeias, como ligações de hidrogênio nas poliamidas, aumentam a resistência.\n\n## Impactos ambientais e reciclagem\n\n- A maioria dos plásticos sintéticos se degrada muito lentamente no ambiente e se fragmenta em **microplásticos**.\n- **Reciclagem mecânica**: termoplásticos são triturados, fundidos e remoldados. A simbologia com números de 1 a 7 (1 PET, 2 PEAD, 3 PVC, 4 PEBD, 5 PP, 6 PS, 7 outros) ajuda na separação.\n- **Reciclagem química**: quebra dos polímeros em moléculas menores para nova produção.\n- **Reciclagem energética**: queima com aproveitamento de calor, com controle de emissões.\n- **Polímeros biodegradáveis** (como o PLA, poliácido lático) se degradam sob certas condições, em geral em compostagem industrial, e não necessariamente em qualquer ambiente.\n- A queima de PVC sem controle pode liberar substâncias tóxicas, como $\\mathrm{HCl}$ e outros compostos clorados.\n\n## Erros comuns\n\n- Dizer que polímeros de adição liberam água na formação.\n- Confundir termoplástico com termofixo.\n- Achar que \"biodegradável\" significa que se degrada rapidamente em qualquer lugar.\n- Considerar proteínas e celulose como \"não polímeros\" por serem naturais.\n\n## Pontos importantes para provas\n\n- Identifique o monômero a partir da unidade de repetição e vice-versa.\n- Diferencie polímeros de adição e de condensação.\n- Relacione estrutura (ligações cruzadas, ramificações) a propriedades.\n- Discuta reciclagem e impactos ambientais dos plásticos.\n\n## Em resumo\n\n- Polímeros são macromoléculas formadas por monômeros.\n- Adição: monômeros com dupla C=C, sem perda de átomos (PE, PP, PVC, PS).\n- Condensação: monômeros bifuncionais, com eliminação de água ou outra molécula pequena (PET, náilon).\n- Termoplásticos são remoldáveis e recicláveis mecanicamente; termofixos, não.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 31.1: Chain-Growth Polymers.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 31.4: Step-Growth Polymers.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/31-4-step-growth-polymers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "b645c629-c218-475a-ad49-7524c0d4efe3",
+   "topic_key": "quimica.organica.polimeros",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0024",
+   "slug": "quimica-ambiental-e-cotidiano",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química ambiental e cotidiano: ar, água, solo e clima",
+   "body_md": "## Ideia central\n\nA **química ambiental** estuda as substâncias químicas no ar, na água e no solo: de onde vêm, como reagem e como afetam os seres vivos e os materiais. Para analisar um problema ambiental com clareza, é útil separar quatro aspectos: **o poluente** (qual substância), **o mecanismo químico** (que reações ocorrem), **o impacto** (que danos causa) e **as medidas de prevenção ou correção**. A mesma lógica ajuda a entender fenômenos do cotidiano, como a ação de produtos de limpeza, a conservação de alimentos e o tratamento de água.\n\n## Atmosfera\n\n| Problema | Poluentes | Mecanismo químico | Impactos | Prevenção e controle |\n|---|---|---|---|---|\n| Chuva ácida | $\\mathrm{SO_2}$, $\\mathrm{NO_x}$ | Oxidação e reação com água, formando $\\mathrm{H_2SO_4}$ e $\\mathrm{HNO_3}$ | Acidificação de lagos e solos, corrosão de mármore e metais | Dessulfurização de combustíveis, catalisadores veiculares, filtros |\n| Efeito estufa intensificado | $\\mathrm{CO_2}$, $\\mathrm{CH_4}$, $\\mathrm{N_2O}$ | Absorção de radiação infravermelha | Aquecimento global e mudanças climáticas | Redução do uso de combustíveis fósseis e do desmatamento; eficiência energética |\n| Destruição da camada de ozônio | CFCs e outros compostos halogenados | Átomos de cloro, liberados pela radiação ultravioleta na estratosfera, catalisam a decomposição do $\\mathrm{O_3}$ | Mais radiação ultravioleta na superfície | Protocolo de Montreal (1987), substituição dos CFCs |\n| Smog fotoquímico | $\\mathrm{NO_x}$, compostos orgânicos voláteis | Reações movidas pela luz solar formam ozônio troposférico e outros oxidantes | Irritação respiratória, danos a plantas | Controle de emissões veiculares e industriais |\n| Monóxido de carbono | $\\mathrm{CO}$ | Combustão incompleta | Liga-se à hemoglobina e reduz o transporte de $\\mathrm{O_2}$ | Ventilação, manutenção de motores e aquecedores |\n\n### Equações associadas\n\nChuva ácida:\n\n$$\\mathrm{2\\,SO_2 + O_2 \\rightarrow 2\\,SO_3} \\qquad \\mathrm{SO_3 + H_2O \\rightarrow H_2SO_4}$$\n\n$$\\mathrm{CaCO_3 + H_2SO_4 \\rightarrow CaSO_4 + H_2O + CO_2}$$\n\nA chuva natural já é levemente ácida (pH em torno de 5,6), por causa do $\\mathrm{CO_2}$ dissolvido; a chuva ácida tem pH menor.\n\nSegundo o relatório de síntese do IPCC publicado em 2023, a temperatura média global da superfície em 2011–2020 foi cerca de 1,1 °C superior à de 1850–1900, e esse aquecimento foi causado inequivocamente por atividades humanas, principalmente pela emissão de gases de efeito estufa.\n\n## Água\n\n### Poluição\n\n- **Matéria orgânica de esgoto**: sua decomposição por micro-organismos aeróbicos consome oxigênio dissolvido. A **demanda bioquímica de oxigênio (DBO)** mede esse consumo; quanto maior, mais poluída a água.\n- **Nutrientes** (nitrato e fosfato): provocam **eutrofização**, com proliferação de algas, posterior decomposição e falta de oxigênio.\n- **Metais pesados** (mercúrio, chumbo, cádmio): tóxicos e persistentes; o mercúrio pode ser convertido em metilmercúrio e se acumular nas cadeias alimentares.\n- **Poluição térmica**: água aquecida dissolve menos oxigênio.\n\n### Tratamento de água para consumo\n\n| Etapa | O que ocorre |\n|---|---|\n| Coagulação | Adição de sulfato de alumínio ou outros coagulantes; forma-se hidróxido de alumínio, que agrega partículas |\n| Floculação | Agitação lenta forma flocos maiores |\n| Decantação | Os flocos se depositam |\n| Filtração | Camadas de areia, cascalho e, às vezes, carvão retêm partículas menores |\n| Desinfecção | Adição de cloro (formando ácido hipocloroso) ou outros agentes, para eliminar micro-organismos |\n| Fluoretação e correção de pH | Adição de compostos de flúor (prevenção de cáries) e ajuste do pH |\n\nReação ilustrativa da coagulação, quando há alcalinidade suficiente na água:\n\n$$\\mathrm{Al_2(SO_4)_3 + 3\\,Ca(OH)_2 \\rightarrow 2\\,Al(OH)_3 + 3\\,CaSO_4}$$\n\n### Dureza da água\n\nÁgua com muitos íons $\\mathrm{Ca^{2+}}$ e $\\mathrm{Mg^{2+}}$ é chamada **dura**. Esses íons formam sais insolúveis com o sabão, reduzindo a formação de espuma, e depositam calcário em encanamentos e chuveiros.\n\n## Solo\n\n- **Agrotóxicos** persistentes podem contaminar solo e águas subterrâneas.\n- **Chorume** de lixões contém matéria orgânica e metais; aterros sanitários impermeabilizam o solo e tratam esse líquido.\n- **Correção da acidez** do solo é feita com calcário (calagem), que neutraliza ácidos.\n\n## Química no cotidiano\n\n| Situação | Química envolvida |\n|---|---|\n| Água sanitária | Solução de hipoclorito de sódio ($\\mathrm{NaClO}$), oxidante e desinfetante. **Nunca deve ser misturada** com produtos à base de amônia ou com ácidos, porque libera gases tóxicos |\n| Fermento químico | O bicarbonato de sódio libera $\\mathrm{CO_2}$ quando aquecido ou ao reagir com ácidos, fazendo a massa crescer |\n| Antiácidos | Bases fracas ou sais, como hidróxido de magnésio ou bicarbonato, neutralizam parte do ácido do estômago |\n| Conservação de alimentos | Sal e açúcar (osmose), refrigeração (reações mais lentas), conservantes, embalagens sem oxigênio |\n| Ferrugem | Oxidação do ferro na presença de água e oxigênio; reduzida por pintura, galvanização (zinco) ou ligas como o aço inoxidável |\n| Sabões e detergentes | Moléculas com parte polar e parte apolar formam micelas que removem gorduras |\n\n## Química verde\n\nConjunto de princípios para reduzir ou eliminar o uso e a geração de substâncias perigosas: prevenir resíduos, aproveitar ao máximo os átomos dos reagentes, usar solventes e condições mais seguras, preferir matérias-primas renováveis e catalisadores, projetar produtos que se degradem após o uso.\n\n## Erros comuns\n\n- Confundir camada de ozônio com efeito estufa.\n- Achar que toda chuva com pH abaixo de 7 é chuva ácida.\n- Dizer que o cloro da água \"torna a água pura\": ele desinfeta, mas não remove todos os contaminantes químicos.\n- Misturar produtos de limpeza achando que aumentam a eficácia.\n\n## Pontos importantes para provas\n\n- Para cada problema ambiental, identifique poluente, mecanismo, impacto e prevenção.\n- Escreva as equações da chuva ácida e da ação sobre o calcário.\n- Explique as etapas do tratamento de água.\n- Relacione fenômenos do cotidiano a reações e propriedades químicas.\n\n## Em resumo\n\n- Química ambiental analisa poluentes, mecanismos, impactos e prevenção.\n- Chuva ácida, efeito estufa, camada de ozônio e smog são problemas diferentes.\n- O tratamento de água combina coagulação, floculação, decantação, filtração e desinfecção.\n- Muitas situações do cotidiano envolvem reações ácido-base, oxirredução e solubilidade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "U.S. Environmental Protection Agency (EPA) — What is Acid Rain?",
+     "citation": "Página explicativa sobre causas e formas de deposição ácida.",
+     "url": "https://www.epa.gov/acidrain/what-acid-rain",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos SO2 e NOx como precursores, queima de combustiveis fosseis como fonte principal e deposicao umida e seca"
+     }
+    },
+    {
+     "source": "IPCC — Sixth Assessment Report (AR6), Synthesis Report: Headline Statements",
+     "citation": "Declarações principais do Resumo para Formuladores de Políticas (2023), seção A.1.",
+     "url": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "localizada por busca; o trecho no resultado traz o aquecimento de 1,1 °C em 2011-2020 em relacao a 1850-1900 atribuido inequivocamente a atividades humanas; pagina nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 11.3: Solubility.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "73cac530-0e0d-4775-b9c0-ae6ce4912b8c",
+   "topic_key": "quimica.ambiental",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
