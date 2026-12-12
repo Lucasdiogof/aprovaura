@@ -3,28 +3,56 @@
 Lote de produção do pacote `pacote/out/work/lotes/teoria_T-fisica-02.json` (18 nós, alvo de 27 textos teóricos), devolvido no envelope do contrato 1.1.0.
 
 - Lote: `lotes/T-fisica-02.json` (um registro `ficha` por texto; `source_id` `TF02-fisica-NNNN`, de 0001 a 0027).
-- Manifesto acumulado: `MANIFESTO_T-fisica-02.json` (planejado × produzido, rodada, palavras, pendências por registro).
+- Manifesto: `MANIFESTO_T-fisica-02.json` (produção por rodada, palavras, categorias, versão, validação, pendências).
+- Relatórios do validador: `relatorios/T-fisica-02/`.
 - Idioma: só pt-BR. Traduções en/es ficam para a frente de tradução.
 - Estado editorial: `review_state = rascunho`, `requires_human_review = true`, `published = false`. Nada aprovado nem publicado.
 
-## Situação: NÃO importável ainda
+## Situação (12/12/2026)
 
-Todos os 18 nós deste lote vêm com `categories: []` em `pacote/out/catalogo_snapshot.json` e no próprio lote do pacote. O schema exige ao menos uma categoria. Para não inventar metadado, os registros saem com `categories: []`; o validador acusa `LIMITE_VIOLADO` em `$.categories` (um erro por registro). Esse é o único erro esperado.
+**Estruturalmente válido: 27 registros, 0 erros, 0 avisos, exit code 0** no validador autossuficiente do pacote de 12/12/2026 (catálogo real, 250 fichas existentes, trilhas) e no validador do repositório. A validação estrutural não é aprovação pedagógica: todos os textos continuam aguardando revisão humana.
 
-Reconciliação: quando o pacote for regenerado com as categorias dos nós, basta preencher `categories` pelos `catalog_node_id` (preservados) e validar de novo.
+### Reconciliação de categorias
 
-Para exercitar as demais regras do validador (texto, Markdown, LaTeX, similaridade com o lote e com o conteúdo existente), cada rodada também foi validada numa cópia temporária com uma categoria sentinela, fora do repositório. Essa cópia não é o lote e não deve ser importada.
+O lote reconciliado por outra sessão (`T-fisica-02_reconciliado.json`) foi comparado campo a campo com este: só `categories` diferia. As categorias conferem 27/27 com o lote congelado do pacote atualizado (categorias reais das questões). Agora elas são lidas diretamente desse lote.
+
+| Categorias | Textos |
+|---|---|
+| ENEM, Vestibular e Concurso | 11 |
+| ENEM e Vestibular | 13 |
+| Só Vestibular | 3 |
+
+A validação em cópia com categoria fictícia, usada antes do pacote atualizado, foi abandonada.
+
+### Correção após a entrega
+
+`TF02-fisica-0001` (carga elétrica e Lei de Coulomb) passou à `version = 2`, com ajustes pontuais de condições de validade:
+
+- $Q = +ne$ ou $Q = -ne$, com $n \geq 0$ (número de elétrons em falta ou em excesso) e $n = \lvert Q\rvert/e$;
+- no contato, o sinal final é o da carga total do par (ou ambos neutros), para condutores isolados; ressalvas de aterramento e de isolantes;
+- divisão proporcional aos raios apresentada como aproximação (esferas afastadas, ligadas por fio fino);
+- validade da Lei de Coulomb (cargas puntiformes, eletrostática, meio homogêneo) e da série triboelétrica.
+
+Os outros 26 textos não foram alterados.
 
 ## Como validar
 
+Pela raiz do ZIP do pacote:
+
+```
+python contratos/validate_batch.py lotes/T-fisica-02.json
+```
+
+Ou no repositório:
+
 ```
 cd tool/content/learning/contratos
-python validate_batch.py ../producao/teoria/lotes/T-fisica-02.json --catalogo ../pacote/out/catalogo_snapshot.json --relatorio-dir -
+python validate_batch.py ../producao/teoria/lotes/T-fisica-02.json --relatorio-dir -
 ```
 
 ## Referências
 
-Cada texto cita 2 a 4 fontes com URL https: seções do livro aberto OpenStax College Physics 2e (cada URL aberta e título da seção conferido em 2026-12-12), Matriz de Referência do ENEM (INEP), Quadro Geral de Unidades do Inmetro, apostila de radioatividade da CNEN e artigo de revisão da revista Medicina (USP Ribeirão Preto). Fontes localizadas por busca mas não lidas na íntegra estão com `verified = parcial` e o motivo em `verificacao`.
+Cada texto cita 2 a 4 fontes com URL https (70 no total): seções do livro aberto OpenStax College Physics 2e (cada URL aberta e título da seção conferido em 12/12/2026), artigo de revisão da revista Medicina (USP Ribeirão Preto, aberto e conferido), Matriz de Referência do ENEM (INEP), Quadro Geral de Unidades do Inmetro e apostila de radioatividade da CNEN. As três últimas foram localizadas por busca, sem leitura integral; estão com `verified = parcial` e o motivo em `verificacao`.
 
 ## Produção (27 de 27)
 
@@ -36,11 +64,14 @@ Cada texto cita 2 a 4 fontes com URL https: seções do livro aberto OpenStax Co
 | 4 | Lentes e 5 subnós | 0019–0024 | lentes; convergentes; divergentes; miopia; hipermetropia; presbiopia |
 | 5 | Fluidos; Física Moderna | 0025–0027 | hidrostática; quântica (fóton, fotoelétrico, Bohr); relatividade e nuclear |
 
-Cerca de 33 mil palavras; 70 referências. Todos os exemplos numéricos foram recalculados por script. Similaridade máxima entre dois textos do lote (4-gramas): 0,035.
+Exemplos numéricos recalculados por script.
 
 ## Pendências
 
-1. `categories` de todos os registros (depende do pacote atualizado).
-2. Revisão humana de conteúdo (obrigatória antes de qualquer aprovação).
-3. INEP: o PDF da Matriz foi localizado por busca, mas o servidor recusou a leitura automatizada; conferir o link. O mesmo vale, em menor grau, para Inmetro e CNEN (`verified = parcial`).
-4. Os nós "Questões complementares" de Espelhos esféricos e de Lentes (listados em `nos_complementares` no pacote) não receberam texto próprio, por não serem tópicos de conteúdo; os textos dos nós-pai os cobrem.
+Resolvidas: `categories` dos 27 registros; validação com categoria fictícia.
+
+Abertas:
+
+1. Revisão humana de conteúdo (obrigatória antes de qualquer aprovação).
+2. INEP, Inmetro e CNEN: links localizados por busca, sem leitura integral automatizada (`verified = parcial`).
+3. Os nós "Questões complementares" de Espelhos esféricos e de Lentes não receberam texto próprio, por não serem tópicos de conteúdo; os textos dos nós-pai os cobrem.
