@@ -21,3 +21,6 @@ CatalogListPage / LearningHomeSection: usar disponibilidade/resumo para abrir p�
 
 ## Pendências de homologação
 SQL/RLS/concurrency/import/rollback em PostgreSQL descartável, executar testes Dart scheduler/paridade (implementação e vetores adicionados), repo/cubit/UI/i18n, sessão persistente e retomada, offline, CI/analyze, testes widgets, emulador e screenshots, performance com 100k+ sintéticos, coordenação de migrações e integração de trilhas. Nenhum teste Flutter/SQL executado no ambiente atual.
+
+## Cliente isolado (checkpoint 3)
+Implementados modelos, interface de repositório, transporte Supabase para overview/session/submit/due/history, cubit de sessão online e tela de frente/verso/notas pt/en/es. Reutiliza TheoryMarkdown, AppButton, ModernAppBar, AppAuraLoader e appHorizontalPadding sem modificar componentes compartilhados. Cubit retém UUID em memória até confirmação; troca de conta invalida o deck; não persiste texto protegido. Não roteado. Para abrir, o integrador cria FlashcardSessionCubit(repo, scope)..load() sob BlocProvider e FlashcardSessionPage(topicTitle: ...), com LocaleCubit existente. Deve conectar invalidate ao ciclo de acesso, antes de habilitar a rota. Ainda faltam página de overview/histórico, retomada persistente, fila offline durável, callbacks globais de acesso, testes e QA visual. Não se considera a experiência completa.
