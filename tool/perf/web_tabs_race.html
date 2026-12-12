@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><title>race</title><pre id=o>boot</pre>
+<script>
+const q=new URLSearchParams(location.search), role=q.get('role'), mode=q.get('mode'), N=200, KEY='journal';
+const ch=new BroadcastChannel('race-'+mode), out=t=>document.getElementById('o').textContent=t;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function rmw(i){ // read-modify-write with an await in the middle, like the journal
+  const a=JSON.parse(localStorage.getItem(KEY)||'[]'); await sleep(0);
+  a.push(role+i); localStorage.setItem(KEY,JSON.stringify(a)); }
+async function run(){
+  for(let i=0;i<N;i++){
+    if(mode==='lock') await navigator.locks.request('aura-fc-journal:x',()=>rmw(i)); else await rmw(i);
+  }
+  ch.postMessage({done:role}); check();
+}
+let other=false, started=false, doneA=false, doneB=false;
+function check(){ if(role==='a'){} }
+ch.onmessage=e=>{
+  if(e.data.hello&&role==='a'&&!started){started=true; localStorage.removeItem(KEY); ch.postMessage({go:1}); run();}
+  if(e.data.go&&role==='b'&&!started){started=true; run();}
+  if(e.data.done){ if(e.data.done==='a')doneA=true; else doneB=true;
+    if(role==='a'&&!document.getElementById('o').dataset.f) {} }
+};
+setInterval(()=>{ const n=JSON.parse(localStorage.getItem(KEY)||'[]').length; out(`role=${role} mode=${mode} started=${started} items=${n}/${2*N} locks=${!!navigator.locks}`); },200);
+if(role==='b'){ const t=setInterval(()=>{ if(!started) ch.postMessage({hello:1}); else clearInterval(t)},100); }
+</script>

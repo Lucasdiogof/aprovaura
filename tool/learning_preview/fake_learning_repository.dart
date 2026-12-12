@@ -277,6 +277,12 @@ class FakeLearningRepository implements LearningRepository {
   }
 
   @override
+  Future<Result<String?>> nextPracticeNode(
+    String stepId,
+    List<String> nodeIds,
+  ) async => Success(nodeIds.isEmpty ? null : nodeIds.first);
+
+  @override
   Future<Result<ContinueLearning?>> continueLearning() async {
     await _delay();
     if (offline) return Error(NetworkFailure());

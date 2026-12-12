@@ -23,6 +23,8 @@ class TheoryReaderView extends StatefulWidget {
     required this.onOpenSheet,
     super.key,
     this.onPractice,
+    this.memorizeAvailable,
+    this.onMemorize,
     this.savedContent = false,
     this.now,
     this.onOpenLink,
@@ -38,6 +40,10 @@ class TheoryReaderView extends StatefulWidget {
 
   /// `onPractice(catalogNodeId)`; o botão só aparece se houver questões.
   final ValueChanged<String>? onPractice;
+
+  /// Botão "Memorizar": aparece só quando há cartões publicados do tópico.
+  final Future<bool> Function(String nodeId)? memorizeAvailable;
+  final void Function(String nodeId, String title)? onMemorize;
 
   /// Ficha vinda do cache por falta de rede.
   final bool savedContent;
@@ -225,6 +231,18 @@ class _TheoryReaderViewState extends State<TheoryReaderView> {
                           child: Text(t.practice, textAlign: TextAlign.center),
                         ),
                       ],
+                      if (widget.memorizeAvailable != null &&
+                          widget.onMemorize != null)
+                        _MemorizeButton(
+                          key: ValueKey(s.catalogNodeId),
+                          check: () =>
+                              widget.memorizeAvailable!(s.catalogNodeId),
+                          label: t.memorize,
+                          onTap: () => widget.onMemorize!(
+                            s.catalogNodeId,
+                            sheet.nodeTitle,
+                          ),
+                        ),
                       if (sheet.previousSlug != null ||
                           sheet.nextSlug != null) ...[
                         const SizedBox(height: AppSpacing.lg),
@@ -423,4 +441,38 @@ class _References extends StatelessWidget {
     final u = url == null ? null : Uri.tryParse(url);
     return u != null && u.scheme == 'https' && u.host.isNotEmpty ? u : null;
   }
+}
+
+class _MemorizeButton extends StatefulWidget {
+  const _MemorizeButton({
+    required this.check,
+    required this.label,
+    required this.onTap,
+    super.key,
+  });
+  final Future<bool> Function() check;
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  State<_MemorizeButton> createState() => _MemorizeButtonState();
+}
+
+class _MemorizeButtonState extends State<_MemorizeButton> {
+  // Uma consulta por abertura da ficha: o leitor reconstrói a cada rolagem.
+  late final Future<bool> _available = widget.check();
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<bool>(
+    future: _available,
+    builder: (context, snap) => snap.data != true
+        ? const SizedBox.shrink()
+        : Padding(
+            padding: const EdgeInsets.only(top: AppSpacing.md),
+            child: OutlinedButton(
+              onPressed: widget.onTap,
+              child: Text(widget.label, textAlign: TextAlign.center),
+            ),
+          ),
+  );
 }

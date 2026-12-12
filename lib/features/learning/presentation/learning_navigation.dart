@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:aura/core/di/injection_container.dart';
@@ -5,6 +6,11 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
+import 'package:aura/features/flashcards/domain/flashcard_models.dart';
+import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
+import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/l10n/learning_strings.dart';
 import 'package:aura/features/learning/presentation/cubit/theory_reader_cubit.dart';
@@ -34,6 +40,14 @@ class LearningNavigation {
           builder: (ctx) => TheoryReaderPage(
             onOpenSheet: (next) => openSheet(ctx, next, replace: true),
             onPractice: (nodeId) => openPractice(ctx, [nodeId]),
+            memorizeAvailable: FlashcardNavigation.nodeHasCards,
+            onMemorize: (nodeId, title) => unawaited(
+              FlashcardNavigation.openSession(
+                ctx,
+                FlashcardScope(nodeId: nodeId),
+                title: title,
+              ),
+            ),
           ),
         ),
       ),
@@ -81,6 +95,29 @@ class LearningNavigation {
           onOpenSheet: (ctx, s) => openSheet(ctx, s),
           onPractice: (ctx, nodes, stepId) =>
               openPractice(ctx, nodes, stepId: stepId),
+          onOpenResource: (ctx, step) {
+            if (step.kind == StepKind.errorReview) {
+              Navigator.of(ctx).push(
+                MaterialPageRoute<void>(
+                  settings: const RouteSettings(name: 'error-review'),
+                  builder: (_) => const ErrorReviewListPage(),
+                ),
+              );
+            } else if (step.nodeIds.isEmpty) {
+              FlashcardNavigation.openHub(ctx);
+            } else {
+              FlashcardNavigation.openStepSession(
+                ctx,
+                step.id,
+                step.nodeIds,
+                title: step.title,
+              );
+            }
+          },
+          onStudyStatus: (step) async {
+            final r = await sl<FlashcardRepository>().studyStepStatus(step.id);
+            return r is Success<Map<String, dynamic>> ? r.data : null;
+          },
         ),
       ),
     );

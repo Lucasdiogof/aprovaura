@@ -115,6 +115,7 @@ select t_ok(t_err($$delete from catalog_nodes where id = '1e000000-0000-0000-000
 select t_ok(t_err($$insert into theory_sheet_translations values ((select id from theory_sheets limit 1), 'pt-BR', 't', 'b')$$) = '23514', 'traducao so en/es');
 select t_ok(t_err($$insert into learning_track_steps (track_id, position, title, practice_target) values ((select id from learning_tracks limit 1), 99, 'x', 101)$$) = '23514', 'practice_target limitado');
 select t_ok(t_err($$insert into learning_track_steps (track_id, position, kind, title) values ((select id from learning_tracks limit 1), 98, 'xx', 'x')$$) = '23514', 'kind invalido');
+select t_ok((select pg_get_constraintdef(oid) like '%''flashcards''%' and pg_get_constraintdef(oid) like '%''error_review''%' from pg_constraint where conname = 'learning_track_steps_kind_check'), 'kind aceita flashcards e error_review (migration de flashcards)');
 select t_ok(t_err($$insert into learning_track_steps (track_id, position, title) values ((select id from learning_tracks limit 1), 1, 'dup')$$) in ('23505', '23514') , 'posicao unica por trilha');
 select t_ok(t_err($$insert into user_theory_progress (user_id, sheet_id) values ('1e000000-0000-0000-0000-0000000fffff', (select id from theory_sheets limit 1))$$) = '23503', 'progresso exige usuario existente');
 select t_ok(t_err($$insert into learning_track_step_nodes values ((select id from learning_track_steps limit 1), '1e000000-0000-0000-0000-0000000fffff')$$) = '23503', 'etapa exige no existente');

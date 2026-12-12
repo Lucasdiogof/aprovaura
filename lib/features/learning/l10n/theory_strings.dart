@@ -107,6 +107,11 @@ class TheoryStrings {
     'Practice questions on this topic',
     'Practicar preguntas de este tema',
   );
+  String get memorize => _t(
+    'Memorizar este tópico com flashcards',
+    'Memorize this topic with flashcards',
+    'Memorizar este tema con tarjetas',
+  );
   String get previous => _t('Anterior', 'Previous', 'Anterior');
   String get next => _t('Próxima', 'Next', 'Siguiente');
   String get references => _t('Referências', 'References', 'Referencias');

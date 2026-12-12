@@ -16,6 +16,8 @@ IconData stepKindIcon(StepKind kind) => switch (kind) {
   StepKind.review => Icons.replay,
   StepKind.assessment => Icons.fact_check_outlined,
   StepKind.mock => Icons.timer_outlined,
+  StepKind.flashcards => Icons.style_outlined,
+  StepKind.errorReview => Icons.rule,
 };
 
 /// Corpo da trilha: resumo, objetivos, próxima atividade e jornada vertical.

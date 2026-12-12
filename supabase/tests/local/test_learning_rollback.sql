@@ -39,4 +39,7 @@ select (select count(*) from theory_sheets) || '/' || (select count(*) from theo
   || '/' || (select count(*) from user_theory_progress) || '/' || (select count(*) from user_theory_favorites) || '/' || (select count(*) from user_track_enrollments)
   || '/' || (select count(*) from user_track_step_progress) as counts_before \gset
 select t_ok(:'counts_before' = '2/1/1/1/1/2/2/1/1/2/1/1/1', 'dados de todas as 13 tabelas presentes antes do rollback: ' || :'counts_before');
+-- A migration de flashcards (0112) depende das tabelas da teoria: em producao o rollback segue a ordem inversa (0112 antes de 0110).
+-- Aqui o down da teoria roda isolado, entao o gatilho da 0112 sai antes (senao acompanha a tabela ate o learning_archive).
+drop trigger if exists user_track_step_progress_study_guard on user_track_step_progress;
 -- a seguir: o .down.sql

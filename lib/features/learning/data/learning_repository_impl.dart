@@ -316,10 +316,13 @@ class LearningRepositoryImpl implements LearningRepository {
     try {
       // Mesmo idioma/objetivo de get_learning_track: a etapa devolvida
       // substitui a da tela (título e contagem de prática).
-      final raw = await _rpc('record_track_step_progress', {
-        'p_step_id': stepId,
-        'p_event': event,
-      });
+      // 'study_done': etapas flashcards/error_review; o servidor confere o criterio.
+      final raw = event == 'study_done'
+          ? await _rpc('complete_study_step', {'p_step_id': stepId})
+          : await _rpc('record_track_step_progress', {
+              'p_step_id': stepId,
+              'p_event': event,
+            });
       if (raw is! Map) return Error(ServerFailure());
       return Success(trackStepFromJson(Map<String, dynamic>.from(raw)));
     } catch (error) {

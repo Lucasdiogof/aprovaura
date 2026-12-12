@@ -193,6 +193,7 @@ void main() {
         await _size(t, w, scale: 1.5);
         String? practiced;
         String? opened;
+        var calls = 0;
         var fav = 0, read = 0;
         await t.pumpApp(
           _reader(
@@ -245,5 +246,46 @@ void main() {
         findsOneWidget,
       );
     });
+  });
+
+  group('memorizar com flashcards', () {
+    for (final has in [true, false]) {
+      testWidgets(has ? 'aparece com cartoes publicados' : 'some sem cartoes', (
+        t,
+      ) async {
+        String? opened;
+        var calls = 0;
+        await t.pumpApp(
+          TheoryReaderView(
+            sheet: _sheet(),
+            t: _pt,
+            onToggleFavorite: () {},
+            onMarkStudied: () {},
+            onOpenSheet: (_) {},
+            now: DateTime(2026, 6, 1),
+            memorizeAvailable: (_) async {
+              calls++;
+              return has;
+            },
+            onMemorize: (id, _) => opened = id,
+          ),
+        );
+        await t.pumpAndSettle();
+        // Rebuilds por rolagem nao repetem a consulta.
+        await t.drag(find.byType(Scrollable).first, const Offset(0, -300));
+        await t.pumpAndSettle();
+        await t.drag(find.byType(Scrollable).first, const Offset(0, 200));
+        await t.pumpAndSettle();
+        expect(calls, 1);
+        final b = find.text(_pt.memorize);
+        if (!has) {
+          expect(b, findsNothing);
+          return;
+        }
+        await t.ensureVisible(b);
+        await t.tap(b);
+        expect(opened, isNotNull);
+      });
+    }
   });
 }

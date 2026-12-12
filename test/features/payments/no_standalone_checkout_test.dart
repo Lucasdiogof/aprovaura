@@ -8,10 +8,14 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   test('nenhum código de produção cria preferência (Checkout Pro avulso)', () {
     final files = <File>[
-      ...Directory('supabase/functions').listSync(recursive: true).whereType<File>().where(
-            (f) => f.path.endsWith('.ts') && !f.path.endsWith('_test.ts'),
-          ),
-      ...Directory('lib').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart')),
+      ...Directory('supabase/functions')
+          .listSync(recursive: true)
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.ts') && !f.path.endsWith('_test.ts')),
+      ...Directory('lib')
+          .listSync(recursive: true)
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.dart')),
     ];
     for (final f in files) {
       final src = f.readAsStringSync();
@@ -20,9 +24,17 @@ void main() {
     }
   });
 
-  test('mp-checkout só cria Pix (payments) ou preapproval, e o app só envia pix|card', () {
-    final edge = File('supabase/functions/mp-checkout/index.ts').readAsStringSync();
-    expect(edge.contains("['pix', 'card'].includes(b.method)"), isTrue);
-    expect(RegExp(r"mp\('/(?!v1/payments|preapproval)").hasMatch(edge), isFalse);
-  });
+  test(
+    'mp-checkout só cria Pix (payments) ou preapproval, e o app só envia pix|card',
+    () {
+      final edge = File(
+        'supabase/functions/mp-checkout/index.ts',
+      ).readAsStringSync();
+      expect(edge.contains("['pix', 'card'].includes(b.method)"), isTrue);
+      expect(
+        RegExp(r"mp\('/(?!v1/payments|preapproval)").hasMatch(edge),
+        isFalse,
+      );
+    },
+  );
 }

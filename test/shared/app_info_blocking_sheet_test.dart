@@ -24,15 +24,24 @@ void main() {
     var acted = 0;
     late BuildContext ctx;
     await tester.pumpWidget(
-      host(Builder(builder: (c) { ctx = c; return const SizedBox(); })),
+      host(
+        Builder(
+          builder: (c) {
+            ctx = c;
+            return const SizedBox();
+          },
+        ),
+      ),
     );
-    unawaited(AppInfoBottomSheet.showBlocking(
-      ctx,
-      title: 'Atualize',
-      description: 'texto',
-      primaryActionLabel: 'Atualizar na loja',
-      onPrimaryAction: () => acted++,
-    ));
+    unawaited(
+      AppInfoBottomSheet.showBlocking(
+        ctx,
+        title: 'Atualize',
+        description: 'texto',
+        primaryActionLabel: 'Atualizar na loja',
+        onPrimaryAction: () => acted++,
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.tapAt(const Offset(5, 5));
     await tester.pumpAndSettle();
@@ -49,15 +58,24 @@ void main() {
     var acted = 0;
     late BuildContext ctx;
     await tester.pumpWidget(
-      host(Builder(builder: (c) { ctx = c; return const SizedBox(); })),
+      host(
+        Builder(
+          builder: (c) {
+            ctx = c;
+            return const SizedBox();
+          },
+        ),
+      ),
     );
-    unawaited(AppInfoBottomSheet.showSuccess(
-      ctx,
-      title: 'Premium ativado!',
-      description: 'ok',
-      primaryActionLabel: 'Continuar estudando',
-      onPrimaryAction: () => acted++,
-    ));
+    unawaited(
+      AppInfoBottomSheet.showSuccess(
+        ctx,
+        title: 'Premium ativado!',
+        description: 'ok',
+        primaryActionLabel: 'Continuar estudando',
+        onPrimaryAction: () => acted++,
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('Continuar estudando'));
     await tester.pumpAndSettle();

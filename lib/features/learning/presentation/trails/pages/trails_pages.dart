@@ -85,6 +85,8 @@ class TrailsListPage extends StatelessWidget {
 }
 
 typedef OpenSheet = void Function(BuildContext context, String slug);
+typedef StudyStatus = Future<Map<String, dynamic>?> Function(TrackStep step);
+typedef OpenResource = void Function(BuildContext context, TrackStep step);
 typedef StartPractice =
     void Function(BuildContext context, List<String> nodeIds, String stepId);
 
@@ -96,26 +98,42 @@ class TrailDetailPage extends StatelessWidget {
     super.key,
     this.onOpenSheet,
     this.onPractice,
+    this.onOpenResource,
+    this.onStudyStatus,
   });
 
   final String slug;
   final OpenSheet? onOpenSheet;
   final StartPractice? onPractice;
+  final OpenResource? onOpenResource;
+  final StudyStatus? onStudyStatus;
 
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (_) => TrackDetailCubit(sl<LearningRepository>(), slug: slug),
-      child: _DetailBody(onOpenSheet: onOpenSheet, onPractice: onPractice),
+      child: _DetailBody(
+        onOpenSheet: onOpenSheet,
+        onPractice: onPractice,
+        onOpenResource: onOpenResource,
+        onStudyStatus: onStudyStatus,
+      ),
     );
   }
 }
 
 class _DetailBody extends StatelessWidget {
-  const _DetailBody({this.onOpenSheet, this.onPractice});
+  const _DetailBody({
+    this.onOpenSheet,
+    this.onPractice,
+    this.onOpenResource,
+    this.onStudyStatus,
+  });
 
   final OpenSheet? onOpenSheet;
   final StartPractice? onPractice;
+  final OpenResource? onOpenResource;
+  final StudyStatus? onStudyStatus;
 
   void _openStep(BuildContext context, TrackStep step) {
     final cubit = context.read<TrackDetailCubit>();
@@ -126,6 +144,10 @@ class _DetailBody extends StatelessWidget {
       language: language,
       onOpenSheet: (s) => onOpenSheet?.call(context, s),
       onPractice: (nodes, id) => onPractice?.call(context, nodes, id),
+      onOpenResource: onOpenResource == null
+          ? null
+          : (step) => onOpenResource!(context, step),
+      onStudyStatus: onStudyStatus,
       failureText: () {
         final s = cubit.state;
         return s is TrackDetailLoaded && s.ruleError != null

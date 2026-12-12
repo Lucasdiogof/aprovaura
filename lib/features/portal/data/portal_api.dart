@@ -353,6 +353,54 @@ class PortalApi {
       });
 
   // ----- Denúncias de correção por IA (contrato com o backend 1.3.1) -----
+  /// `admin_list_flashcard_reviews`: paginado por chave ([after] = último id). [state]: attention | cards | translations |
+  /// stale | published | all.
+  Future<List<Map<String, dynamic>>> flashcardReviews({
+    String state = 'attention',
+    String? subject,
+    String? locale,
+    String? after,
+    int limit = 20,
+  }) async {
+    final r = await _rpc<List<dynamic>>('admin_list_flashcard_reviews', {
+      'p_after': after,
+      'p_limit': limit,
+      'p_state': state,
+      'p_subject': subject,
+      'p_locale': locale,
+    });
+    return [for (final e in r) Map<String, dynamic>.from(e as Map)];
+  }
+
+  Future<Map<String, dynamic>> flashcardHistory(String id) async =>
+      Map<String, dynamic>.from(
+        await _rpc<Map<dynamic, dynamic>>('admin_get_flashcard_history', {
+          'p_id': id,
+        }),
+      );
+
+  /// Aprova (publish=true) ou retira (false) EXATAMENTE esta versão; conflito de versão = PT409.
+  Future<void> reviewFlashcard(String id, int version, bool publish) =>
+      _rpc<dynamic>('admin_review_flashcard', {
+        'p_id': id,
+        'p_version': version,
+        'p_publish': publish,
+      });
+
+  Future<void> reviewFlashcardTranslation(
+    String id,
+    String locale,
+    int sourceVersion,
+    int revision,
+    bool approve,
+  ) => _rpc<dynamic>('admin_review_flashcard_translation', {
+    'p_id': id,
+    'p_locale': locale,
+    'p_source_version': sourceVersion,
+    'p_revision': revision,
+    'p_approve': approve,
+  });
+
   /// `admin_list_essay_correction_reports(p_status, p_limit)`: sem o texto da redação (só motivo/detalhe do aluno,
   /// provedor, modelo e nota). [status] null = todas.
   Future<List<Map<String, dynamic>>> essayCorrectionReports({

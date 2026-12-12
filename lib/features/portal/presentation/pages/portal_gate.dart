@@ -434,6 +434,11 @@ class PortalShell extends StatelessWidget {
             t('Denúncias da IA', 'AI reports', 'Denuncias de la IA'),
           ),
           _NavItem(
+            '/partners/flashcard-review',
+            LucideIcons.layers,
+            t('Flashcards', 'Flashcards', 'Tarjetas'),
+          ),
+          _NavItem(
             '/partners/campaigns',
             LucideIcons.megaphone,
             t('Campanhas', 'Campaigns', 'Campañas'),
