@@ -328,6 +328,18 @@ class LearningRepositoryImpl implements LearningRepository {
   }
 
   @override
+  Future<Result<String?>> nextPracticeNode(String stepId) async {
+    try {
+      final raw = await _rpc('next_practice_node', {'p_step_id': stepId});
+      if (raw is! Map) return Error(ServerFailure());
+      final id = raw['node_id'];
+      return Success(id is String && id.isNotEmpty ? id : null);
+    } catch (error) {
+      return Error(failureFromError(error));
+    }
+  }
+
+  @override
   Future<Result<ContinueLearning?>> continueLearning() => _userRead(
     'learning.continue.$_locale',
     'learning.continue.',

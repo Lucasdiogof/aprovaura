@@ -3,6 +3,8 @@
 content_upsert_theory_sheet / content_upsert_learning_track.
 
   LEARN_DB_URL=postgresql://... python apply_to_db.py [--apply] [--allow-missing-refs] [--sheets X.json] [--tracks Y.json]
+  LEARN_DB_URL=postgresql://... python apply_to_db.py --translations traducoes.json [--apply]
+                                   (so traducoes de fichas ja no banco; ver apply_translations)
   python apply_to_db.py --report   (so gera docs/learning/DEPENDENCIAS_TRILHAS.md + out/dependencias_trilhas.json; com
                                     LEARN_DB_URL le o estado das fichas no banco, somente leitura)
 
@@ -25,10 +27,66 @@ sys.path.insert(0, HERE)
 from import_theory import validate  # noqa: E402
 
 REF_KEYS = {"fonte": "source", "citacao": "citation", "source": "source", "citation": "citation", "url": "url"}
+# metadados de verificacao da referencia: preservados como vieram (nada e descartado em silencio; chaves fora desta lista sao ignoradas)
+REF_META = ("type", "isbn", "verified", "verificacao")
 
 
 def refs(items):
-    return [{REF_KEYS[k]: v for k, v in r.items() if k in REF_KEYS and v not in (None, "")} for r in items or []]
+    out = []
+    for r in items or []:
+        x = {REF_KEYS[k]: v for k, v in r.items() if k in REF_KEYS and v not in (None, "")}
+        x.update({k: r[k] for k in REF_META if r.get(k) not in (None, "")})
+        out.append(x)
+    return out
+
+
+def ensure_batch(cur, code, frente="teoria"):
+    """Registra o lote em content_batches (rastreio) sem mudar um lote existente; devolve o codigo usado em p_batch_code."""
+    cur.execute("insert into content_batches (code, description, status) values (%s, %s, 'em_staging') on conflict (code) do nothing",
+                (code, f"importacao {frente} (apply_to_db.py)"))
+    return code
+
+
+def batch_code_of(s):
+    """Codigo de lote da ficha: 'teoria:<lote>' (campo 'lote' do seed = batch_id do envelope; prefixo para nao colidir com lotes de questoes)."""
+    lote = (s.get("lote") or "").strip()
+    return f"teoria:{lote}" if lote else None
+
+
+def apply_translations(url, path, apply):
+    """Importa SO traducoes de fichas ja existentes no banco (content_upsert_theory_translation). Arquivo: {"traducoes":[{target_type:'ficha',
+    target_id: source_id, locale, title, body_md, source_version}]} (traducoes_fora_do_lote.json do batch_to_seed). Dry-run por padrao
+    (rollback). Outros target_type (trilha/etapa/flashcard) nao tem destino aqui e sao so contados. Ficha ausente ou source_version
+    invalida: a chamada inteira e recusada (nada gravado)."""
+    import psycopg  # noqa: PLC0415
+    items = load(path)["traducoes"]
+    fichas = [t for t in items if t.get("target_type") == "ficha"]
+    print(f"traducoes: {len(items)} no arquivo; de ficha: {len(fichas)}; sem destino aqui: {len(items) - len(fichas)}")
+    if not url:
+        print("DRY-RUN sem banco (defina LEARN_DB_URL). Nada foi gravado.")
+        return 0
+    try:
+        conn = psycopg.connect(url, autocommit=False)
+    except Exception as e:  # noqa: BLE001 - nunca ecoar a URL
+        print("falha ao conectar no banco:", type(e).__name__)
+        return 2
+    with conn:
+        cur = conn.cursor()
+        try:
+            for t in sorted(fichas, key=lambda x: (x["target_id"], x["locale"])):
+                cur.execute("select content_upsert_theory_translation(%s, %s, %s, %s, %s)",
+                            (t["target_id"], t["locale"], t["title"], t["body_md"], t["source_version"]))
+        except psycopg.errors.Error as e:
+            conn.rollback()
+            print(f"RECUSADO ({e.sqlstate}): {str(e).splitlines()[0]} - nada foi gravado.")
+            return 3
+        if apply:
+            conn.commit()
+            print(f"APLICADO (commit): {len(fichas)} traducoes.")
+        else:
+            conn.rollback()
+            print(f"DRY-RUN contra o banco: {len(fichas)} traducoes executadas e desfeitas (rollback). Use --apply para gravar.")
+    return 0
 
 
 def load(path):
@@ -124,6 +182,8 @@ def main():
     sheets_path = a[a.index("--sheets") + 1] if "--sheets" in a else os.path.join(HERE, "out", "theory_seed_recuperado.json")
     tracks_path = a[a.index("--tracks") + 1] if "--tracks" in a else os.path.join(HERE, "trails", "out", "tracks_seed.json")
     apply = "--apply" in a
+    if "--translations" in a:
+        return apply_translations(os.environ.get("LEARN_DB_URL"), a[a.index("--translations") + 1], apply)
     allow_missing = "--allow-missing-refs" in a
     sheets = load(sheets_path)
     tracks = load(tracks_path)["tracks"]
@@ -204,12 +264,13 @@ def main():
                 "select content_upsert_theory_sheet(p_source_id => %s, p_slug => %s, p_catalog_node_id => %s::uuid, p_title => %s,"
                 " p_body_md => %s, p_kind => %s, p_level => %s, p_references => %s, p_read_minutes => %s, p_order_index => %s,"
                 " p_origin => %s, p_reference_date => %s::date, p_expires_at => %s::date, p_review_state => %s,"
-                " p_requires_human_review => %s, p_published => null, p_categories => %s, p_translations => %s)",
+                " p_requires_human_review => %s, p_published => null, p_categories => %s, p_translations => %s, p_batch_code => %s)",
                 (s["source_id"], s["slug"], s["catalog_node_id"], s["title"], s["body_md"], s.get("kind") or "ficha", s.get("level"),
                  Jsonb(refs(s.get("references"))), s.get("read_minutes"), s.get("order_index") or 0, "seed:" + (s.get("lote") or "?"),
                  s.get("reference_date"), s.get("expires_at"), s["review_state"] if new else None,
                  bool(s.get("requires_human_review")) if new else None, s.get("categories"),
-                 Jsonb(s["translations"]) if s.get("translations") else None))
+                 Jsonb(s["translations"]) if s.get("translations") else None,
+                 ensure_batch(cur, batch_code_of(s)) if batch_code_of(s) else None))
         for t in tracks:
             tr = t.get("translations") or {}
             steps = []
@@ -231,7 +292,7 @@ def main():
                 " p_order_index => %s, p_translations => %s, p_steps => %s)",
                 (t["slug"], t["title"], t.get("description"), t.get("subjects") or [], t.get("category"),
                  (t.get("status") or "rascunho") if new else None, t.get("est_minutes"), Jsonb(t.get("objectives") or []),
-                 t.get("version"), t.get("order_index", tracks.index(t) + 1),
+                 t.get("version"), t.get("order_index", tracks.index(t) + 1 if new else None),
                  Jsonb({loc: {k: v[k] for k in ("title", "description", "objectives") if k in v} for loc, v in tr.items()}) if tr else None,
                  Jsonb(steps)))
         n_s, n_t, n_st, n_pub = cur.execute(

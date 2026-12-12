@@ -92,5 +92,41 @@ with psycopg.connect(URL, autocommit=True) as c:
                      " + (select count(*) from user_track_step_progress where user_id = %s and theory_done_at is not null)", (U, U, U, U)).fetchone()[0] == 4, "progresso perdido"
     assert c.execute("select published from theory_sheets where id = %s", (sid,)).fetchone()[0], "reimportar despublicou"
     assert c.execute("select published and status = 'publicada' from learning_tracks where id = %s", (tid,)).fetchone()[0], "reimportar mexeu no status da trilha"
-    print(f"OK: 223 fichas e 14 trilhas nao publicadas; dry-run nao grava; --apply com referencia ausente recusado (exit 3); reimportacao idempotente"
+    # --- rastreio de lote, metadados de verificacao das referencias, order_index e traducao avulsa ---
+    nb = c.execute("select count(*) from theory_sheets where source_id not like 'PERF%' and batch_id is not null").fetchone()[0]
+    assert nb == 223, f"fichas sem lote rastreado: {nb}/223"
+    assert c.execute("select count(*) from content_batches where code like 'teoria:%'").fetchone()[0] >= 1, "lote nao registrado em content_batches"
+    nv = c.execute("select count(*) from theory_sheets, jsonb_array_elements(refs) r where source_id not like 'PERF%' and r ? 'verificacao'").fetchone()[0]
+    ni = c.execute("select count(*) from theory_sheets, jsonb_array_elements(refs) r where source_id not like 'PERF%' and r ? 'isbn'").fetchone()[0]
+    import json as _j
+    seed = _j.load(open(os.path.join(HERE, "out", "theory_seed_recuperado.json"), encoding="utf-8"))
+    assert nv == sum(1 for f in seed for r in f.get("references") or [] if r.get("verificacao")) and nv > 0, f"verificacao das referencias nao preservada ({nv})"
+    assert ni == sum(1 for f in seed for r in f.get("references") or [] if r.get("isbn")), "isbn das referencias nao preservado"
+    slug0 = c.execute("select slug from learning_tracks where slug not like 'perf%' order by slug limit 1").fetchone()[0]
+    c.execute("update learning_tracks set order_index = 99 where slug = %s", (slug0,))
+    run("--apply", "--allow-missing-refs")
+    assert c.execute("select order_index from learning_tracks where slug = %s", (slug0,)).fetchone()[0] == 99, "reimportar zerou/alterou order_index de trilha existente"
+    import tempfile
+    sid0, ver0 = c.execute("select source_id, content_version from theory_sheets where source_id not like 'PERF%' order by source_id limit 1").fetchone()
+    def trad(ver):
+        f = os.path.join(tempfile.mkdtemp(), "trad.json")
+        _j.dump({"traducoes": [{"target_type": "ficha", "target_id": sid0, "locale": "en", "title": "Title", "body_md": "Body", "source_version": ver},
+                               {"target_type": "trilha", "target_id": "x", "locale": "en", "title": "t", "source_version": 1}]}, open(f, "w", encoding="utf-8"))
+        return f
+    def run_tr(f, *a, rc=0):
+        r = subprocess.run([sys.executable, os.path.join(HERE, "apply_to_db.py"), "--translations", f, *a], capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode == rc, r.stdout + r.stderr
+        assert URL not in r.stdout + r.stderr
+        return r.stdout
+    n_tr = lambda: c.execute("select count(*) from theory_sheet_translations").fetchone()[0]
+    t0 = n_tr()
+    assert "rollback" in run_tr(trad(ver0)) and n_tr() == t0, "dry-run de traducao gravou"
+    assert "RECUSADO (PT422)" in run_tr(trad(ver0 + 1), "--apply", rc=3) and n_tr() == t0, "source_version maior que a vigente deveria ser recusada sem gravar"
+    run_tr(trad(ver0), "--apply")
+    assert n_tr() == t0 + 1 and c.execute("select source_version from theory_sheet_translations t join theory_sheets s on s.id = t.sheet_id where s.source_id = %s", (sid0,)).fetchone()[0] == ver0
+    x = c.execute("select xmin::text from theory_sheet_translations").fetchall()
+    run_tr(trad(ver0), "--apply")
+    assert c.execute("select xmin::text from theory_sheet_translations").fetchall() == x, "reenviar traducao identica regravou"
+    assert c.execute("select review_state, published, content_version from theory_sheets where source_id = %s", (sid0,)).fetchone()[1:] == (False, ver0), "traducao mexeu na ficha"
+    print(f"OK: 223 fichas e 14 trilhas nao publicadas; dry-run nao grava; --apply com referencia ausente recusado (exit 3); reimportacao idempotente; lote rastreado, verificacao/ISBN das referencias preservados, order_index mantido, traducao avulsa com source_version validada"
           f" sem regravar linhas ({len(s1[1])} etapas, {s1[2]} vinculos), trilha publicada completa (D3) e progresso preservados")

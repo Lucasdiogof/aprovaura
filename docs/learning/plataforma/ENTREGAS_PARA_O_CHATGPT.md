@@ -36,3 +36,22 @@ Observação: o app ainda não tem flashcards; produzir cartas só após a aprov
 1. 24 `source_id` aparecem em mais de um arquivo `R*` (conflito R0×R5): decidir qual versão vale.
 2. 9 pares de fichas com mesmo nó e tipo (duplicadas): decidir qual fica.
 3. Aprovação humana das fichas elegíveis (47 pelas regras do projeto).
+
+---
+
+## Atualização de 12/12/2026 (ZIP regenerado)
+
+O ZIP agora é autossuficiente: `contratos/validate_batch.py` roda **sem o repositório**, usando `contratos/dados/` (catálogo real, fichas existentes com texto completo, trilhas existentes). Rode a partir da raiz do ZIP:
+
+```
+python contratos/validate_batch.py SEU_LOTE.json
+```
+
+Correções no pacote:
+- `categories` de cada tópico vêm das questões reais (`categories_questoes` traz as contagens por categoria; `categories_catalogo` guarda o valor antigo). Nenhuma categoria foi inventada.
+- `subject_title` preenchido em todos os registros.
+- Os 89 lotes estão **congelados** (`pacote/work/lotes/_congelados.json`): nunca renumerar; tópicos novos entram em lotes novos.
+- `pacote/complementar/`: `fichas_existentes.jsonl` (250 fichas com texto original, referências, versões e hash), `conflitos_source_id.json` (24 ids com todas as variantes), `duplicidades_pares.json` (9 pares com os dois registros completos), `MANIFESTO.json`.
+
+Contrato: `reference_date` agora é opcional (obrigatório se houver `expires_at`); `references[]` aceita `isbn` e `verificacao` (data, método, situação, nota, evidência).
+Traduções avulsas de fichas existentes: `source_version` entre 1 e a versão vigente da ficha.

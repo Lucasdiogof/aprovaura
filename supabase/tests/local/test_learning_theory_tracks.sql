@@ -591,10 +591,10 @@ create temp table t_tabs(t) as select unnest(array['theory_sheets', 'theory_shee
 create temp table t_fns(f) as select p.oid::regprocedure from pg_proc p where (p.pronamespace = 'public'::regnamespace and p.proname in (
   'list_theory_sheets', 'get_theory_sheet', 'list_learning_tracks', 'get_learning_track', 'get_continue_learning', 'get_learning_availability', 'start_learning_track',
   'mark_theory_read', 'touch_theory_sheet', 'set_theory_favorite', 'record_track_step_progress', 'content_upsert_theory_sheet',
-  'content_upsert_learning_track', 'admin_set_theory_review', 'admin_set_learning_track_status'))
+  'content_upsert_learning_track', 'content_upsert_theory_translation', 'next_practice_node', 'admin_set_theory_review', 'admin_set_learning_track_status'))
   or (p.pronamespace = 'app_private'::regnamespace and p.proname in ('catalog_subtree', 'learning_step_practice', 'learning_steps', 'touch_enrollments_for_sheet', 'track_completion',
     'assert_learning_track_complete'));
-select t_ok((select count(*) from t_tabs) = 13 and (select count(*) from t_fns) = 21, 'auditoria cobre 13 tabelas e 21 funcoes');
+select t_ok((select count(*) from t_tabs) = 13 and (select count(*) from t_fns) = 23, 'auditoria cobre 13 tabelas e 23 funcoes');
 select t_ok(not exists (select 1 from t_tabs join pg_class c on c.oid = ('public.' || t)::regclass where not c.relrowsecurity), 'RLS habilitada nas 13 tabelas');
 select t_ok(not exists (select 1 from pg_policies p join t_tabs on t = p.tablename where p.schemaname = 'public' and (p.cmd <> 'SELECT' or p.roles <> '{authenticated}'))
   and (select count(distinct tablename) from pg_policies p join t_tabs on t = p.tablename where p.schemaname = 'public') = 13,
@@ -604,7 +604,7 @@ select t_ok(not exists (select 1 from t_tabs, unnest(array['SELECT', 'INSERT', '
 select t_ok(not exists (select 1 from t_tabs, unnest(array['INSERT', 'UPDATE', 'DELETE', 'TRUNCATE', 'REFERENCES', 'TRIGGER']) pr
   where has_table_privilege('authenticated', 'public.' || t, pr)) and not exists (select 1 from t_tabs where not has_table_privilege('authenticated', 'public.' || t, 'SELECT')),
   'authenticated so SELECT nas 13 tabelas');
-select t_ok(not exists (select 1 from t_fns where has_function_privilege('anon', f, 'EXECUTE')), 'anon sem EXECUTE em todas as 21 funcoes');
+select t_ok(not exists (select 1 from t_fns where has_function_privilege('anon', f, 'EXECUTE')), 'anon sem EXECUTE em todas as 23 funcoes');
 select t_ok(not exists (select 1 from t_fns where has_function_privilege('authenticated', f, 'EXECUTE') and f::text ~ '^(content_upsert_|app_private\.touch_enrollments|app_private\.assert_learning_track_complete)'),
   'authenticated sem EXECUTE nas funcoes de servico/importacao');
 select t_ok(not exists (select 1 from t_fns join pg_proc p on p.oid = f where p.prosecdef and not exists (
@@ -612,7 +612,7 @@ select t_ok(not exists (select 1 from t_fns join pg_proc p on p.oid = f where p.
 select t_ok(not exists (select 1 from t_fns join pg_proc p on p.oid = f where not exists (select 1 from unnest(p.proconfig) c where c like 'search_path=%')),
   'toda funcao da feature com search_path fixo (inclusive invoker)');
 select t_ok((select array_agg(p.proname::text order by p.proname) from t_fns join pg_proc p on p.oid = f where p.prosecdef)
-  = array['admin_set_learning_track_status', 'admin_set_theory_review', 'content_upsert_learning_track', 'content_upsert_theory_sheet', 'mark_theory_read', 'record_track_step_progress',
+  = array['admin_set_learning_track_status', 'admin_set_theory_review', 'content_upsert_learning_track', 'content_upsert_theory_sheet', 'content_upsert_theory_translation', 'mark_theory_read', 'record_track_step_progress',
           'set_theory_favorite', 'start_learning_track', 'touch_theory_sheet'], 'definer so nas escritas; leituras sao invoker (RLS vale)');
 select t_ok((select bool_and(prosrc ~ 'require_admin\(\)') from pg_proc where proname in ('admin_set_theory_review', 'admin_set_learning_track_status')),
   'admin_set_theory_review e admin_set_learning_track_status chamam require_admin()');
