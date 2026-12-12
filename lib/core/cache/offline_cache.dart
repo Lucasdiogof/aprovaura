@@ -91,7 +91,7 @@ class OfflineCache {
   static int _byteLength(String? text) =>
       text == null ? 0 : utf8.encode(text).length;
 
-  static const _protectedPrefixes = ['questions.', 'qpages.'];
+  static const _protectedPrefixes = ['questions.', 'qpages.', 'theory.'];
   static const _contentVersionKey = 'offline.v$version.contentversion';
 
   /// Removes the saved question text (old whole decks and 20-question

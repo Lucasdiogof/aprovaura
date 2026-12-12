@@ -18,6 +18,12 @@ void main() {
       'rows': <Object>[],
     }, prefix: pages);
     await cache.write(cache.publicKey('catalog.x'), ['keep']);
+    await cache.writeBounded(
+      cache.publicKey('theory.pt.sheet.funcoes.all'),
+      {'body_md': 'texto premium'},
+      prefix: cache.publicKey('theory.pt.sheet.'),
+    );
+    await cache.write(cache.userKey('u1', 'theory.flags'), ['mine']);
     await cache.write(cache.userKey('u1', 'progress'), ['mine']);
   }
 
@@ -28,6 +34,9 @@ void main() {
       await cache.clearProtectedContent();
       expect(cache.keysWithPrefix(cache.publicKey('questions.')), isEmpty);
       expect(cache.keysWithPrefix(cache.publicKey('qpages.')), isEmpty);
+      // texto das fichas Premium também não sobrevive à saída/perda de acesso
+      expect(cache.keysWithPrefix(cache.publicKey('theory.')), isEmpty);
+      expect(cache.read(cache.userKey('u1', 'theory.flags')), ['mine']);
       expect(cache.read(cache.publicKey('catalog.x')), ['keep']);
       expect(cache.read(cache.userKey('u1', 'progress')), ['mine']);
     },
