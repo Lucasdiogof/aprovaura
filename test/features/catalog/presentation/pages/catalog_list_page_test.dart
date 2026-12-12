@@ -228,6 +228,13 @@ void _learningTabsTests() {
         ),
       ).thenAnswer((_) async => null);
       when(
+        () => catalog.getOverview(
+          subject: any(named: 'subject'),
+          parentId: any(named: 'parentId'),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => null); // older server: two-step path
+      when(
         () => catalog.getChildren(
           subject: any(named: 'subject'),
           parentId: any(named: 'parentId'),
