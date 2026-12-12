@@ -381,5 +381,351 @@
     "revisao humana de conteudo"
    ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 (catalogo, 250 fichas existentes, trilhas) e o do repositorio",
+  "registros": 18,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-matematica_financeira-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "matematica_financeira": {
+   "nos": 6,
+   "fichas": 6,
+   "questoes": 121
+  },
+  "estatistica": {
+   "nos": 5,
+   "fichas": 7,
+   "questoes": 253
+  },
+  "raciocinio_logico": {
+   "nos": 5,
+   "fichas": 5,
+   "questoes": 85
+  },
+  "nota": "o subject de cada registro vem do registro congelado do no; o builder verifica que o prefixo do topic_key coincide com o subject"
+ },
+ "conferencia_numerica": {
+  "ferramentas": "Python 3 com Decimal (contas monetarias, arredondamento ROUND_HALF_UP para centavos), Fraction, SymPy (TIR, taxa implicita, raizes), NumPy (correlacao e regressao), itertools (forca bruta de tabelas-verdade, silogismos em universos pequenos, problemas de verdade e mentira e de associacao)",
+  "scripts": [
+   "chk_mf1.py",
+   "chk_mf2.py",
+   "chk_est.py",
+   "chk_reg.py",
+   "chk_rl.py",
+   "chk_rl18.py"
+  ],
+  "itens_conferidos": [
+   "porcentagens, fatores acumulados, pontos percentuais, margem e variacao real (0001)",
+   "juros simples, juro comercial e exato, taxa e prazo, fracao de periodo, encargos (0002)",
+   "descontos comercial e racional simples e compostos, relacao Dc = Dr(1+in), taxa efetiva (0003)",
+   "parcelas postecipada e antecipada, valor futuro, serie diferida (conferida parcela a parcela), taxa implicita por metodo numerico (0004)",
+   "tabelas SAC e Price linha a linha com arredondamento por linha e ajuste na ultima parcela; progressao geometrica das amortizacoes; saldo devedor (0005)",
+   "VPL a 8% e 10%, TIR numerica, fluxo com duas TIR (10% e 20%), fluxo sem TIR real (discriminante negativo), interseccao de Fisher (0006)",
+   "frequencias, angulos de setores, frequencias acumuladas, porcentagens de tabela de dupla entrada (0007)",
+   "taxas por 100 mil, paradoxo de Simpson (subgrupos e total) (0008)",
+   "espaco amostral de dois dados enumerado, independencia verificada, uniao, sistemas em serie e paralelo (0009)",
+   "probabilidades binomiais exatas, normal padrao, percentil, aproximacao normal com e sem correcao de continuidade comparada com o valor exato (0010)",
+   "intervalos de confianca, margem de erro de proporcao, tamanho de amostra (0011)",
+   "r de Pearson por somas e por NumPy, r = 0 para parabola simetrica, efeito de ponto atipico (0012)",
+   "coeficientes de minimos quadrados (Fraction e numpy.polyfit), residuos, R2, ponto influente (0013)",
+   "leis de De Morgan, negacao da condicional, bicondicional e ou exclusivo, nao equivalencia da reciproca, contrapositiva e inversa, negacao de (p->q) e r, por tabela-verdade completa (0014)",
+   "silogismos testados por forca bruta em universos de 3 elementos; contagem de tres conjuntos por regioes e por inclusao-exclusao (0015)",
+   "termos gerais, segundas diferencas, recorrencia, restos de ciclos, posicoes no alfabeto de 26 letras (0016)",
+   "contagens por enumeracao completa (senhas, filas com restricao, distribuicao de bolas) comparadas com as formulas; probabilidades sem reposicao (0017)",
+   "problemas de verdade e mentira e de associacao resolvidos por forca bruta, com verificacao de unicidade; o exemplo de associacao com 5 pistas tem 2 solucoes e passa a ter 1 com a sexta pista, como descrito no texto (0018)"
+  ],
+  "nota": "a conferencia numerica nao substitui a revisao conceitual nem a revisao humana"
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas de palavras normalizadas (sem acentos, minusculas)",
+  "intra_lote": [
+   0.007352941176470588,
+   "TMF01-matematica_financeira-0002",
+   "TMF01-matematica_financeira-0004"
+  ],
+  "originais_250": [
+   0.01430976430976431,
+   "TMF01-estatistica-0009",
+   "L2-exatas_hum_ex-teo-02"
+  ],
+  "fisica": [
+   0.0032017075773745998,
+   "TMF01-raciocinio_logico-0015",
+   "TF01-fisica-0012"
+  ],
+  "matematica": [
+   0.0426189005558987,
+   "TMF01-raciocinio_logico-0014",
+   "TM02-matematica-0024"
+  ],
+  "biologia": [
+   0.004892966360856269,
+   "TMF01-estatistica-0009",
+   "TB02-biologia-0001"
+  ],
+  "quimica": [
+   0.002486016159105034,
+   "TMF01-matematica_financeira-0003",
+   "TQ01-quimica-0006"
+  ],
+  "ids_unicos": true,
+  "slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": [],
+  "fichas_originais_relacionadas": {
+   "L1-teo-001": [
+    0.004542013626040878,
+    "TMF01-matematica_financeira-0002"
+   ],
+   "L2-exatas_concurso-teo-03": [
+    0.0031746031746031746,
+    "TMF01-matematica_financeira-0002"
+   ],
+   "L1-teo-003": [
+    0.0008097165991902834,
+    "TMF01-estatistica-0012"
+   ],
+   "L2-estat_econ-teo-01": [
+    0.0007716049382716049,
+    "TMF01-estatistica-0008"
+   ],
+   "L2-estat_econ-teo-02": [
+    0.007531380753138075,
+    "TMF01-estatistica-0009"
+   ],
+   "L1-teo-002": [
+    0.011031439602868174,
+    "TMF01-raciocinio_logico-0014"
+   ],
+   "L2-exatas_concurso-teo-01": [
+    0.0056134723336006415,
+    "TMF01-raciocinio_logico-0014"
+   ],
+   "L2-exatas_concurso-teo-02": [
+    0.0008410428931875525,
+    "TMF01-raciocinio_logico-0015"
+   ]
+  }
+ },
+ "sobreposicoes_matematica": {
+  "relatorio": "SOBREPOSICOES_MATEMATICA_MF_EST_RL.md",
+  "fonte": "lotes T-matematica-01 e T-matematica-02 da branch feat/conteudo-teorico-matematica (1bb6972)",
+  "pares": [
+   {
+    "ficha": "TMF01-matematica_financeira-0001",
+    "ficha_matematica": "TM01-matematica-0013",
+    "jaccard": 0.0128,
+    "titulo_matematica": "Porcentagem: cálculo, aumentos, descontos e variação percentual"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0002",
+    "ficha_matematica": "TM02-matematica-0021",
+    "jaccard": 0.0198,
+    "titulo_matematica": "Matemática financeira: juros simples, juros compostos e taxas equivalentes"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0003",
+    "ficha_matematica": "TM02-matematica-0021",
+    "jaccard": 0.0018,
+    "titulo_matematica": "Matemática financeira: juros simples, juros compostos e taxas equivalentes"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0004",
+    "ficha_matematica": "TM02-matematica-0021",
+    "jaccard": 0.0054,
+    "titulo_matematica": "Matemática financeira: juros simples, juros compostos e taxas equivalentes"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0004",
+    "ficha_matematica": "TM02-matematica-0017",
+    "jaccard": 0.0017,
+    "titulo_matematica": "Sequências: progressão aritmética e progressão geométrica"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0005",
+    "ficha_matematica": "TM02-matematica-0021",
+    "jaccard": 0.0026,
+    "titulo_matematica": "Matemática financeira: juros simples, juros compostos e taxas equivalentes"
+   },
+   {
+    "ficha": "TMF01-matematica_financeira-0006",
+    "ficha_matematica": "TM02-matematica-0021",
+    "jaccard": 0.0026,
+    "titulo_matematica": "Matemática financeira: juros simples, juros compostos e taxas equivalentes"
+   },
+   {
+    "ficha": "TMF01-estatistica-0007",
+    "ficha_matematica": "TM02-matematica-0020",
+    "jaccard": 0.0028,
+    "titulo_matematica": "Estatística: média, mediana, moda e medidas de dispersão"
+   },
+   {
+    "ficha": "TMF01-estatistica-0008",
+    "ficha_matematica": "TM02-matematica-0020",
+    "jaccard": 0.0017,
+    "titulo_matematica": "Estatística: média, mediana, moda e medidas de dispersão"
+   },
+   {
+    "ficha": "TMF01-estatistica-0009",
+    "ficha_matematica": "TM02-matematica-0019",
+    "jaccard": 0.0018,
+    "titulo_matematica": "Análise combinatória: arranjos, combinações e binômio de Newton"
+   },
+   {
+    "ficha": "TMF01-estatistica-0010",
+    "ficha_matematica": "TM02-matematica-0019",
+    "jaccard": 0.0012,
+    "titulo_matematica": "Análise combinatória: arranjos, combinações e binômio de Newton"
+   },
+   {
+    "ficha": "TMF01-estatistica-0011",
+    "ficha_matematica": "TM02-matematica-0020",
+    "jaccard": 0.0022,
+    "titulo_matematica": "Estatística: média, mediana, moda e medidas de dispersão"
+   },
+   {
+    "ficha": "TMF01-estatistica-0012",
+    "ficha_matematica": "TM02-matematica-0020",
+    "jaccard": 0.0047,
+    "titulo_matematica": "Estatística: média, mediana, moda e medidas de dispersão"
+   },
+   {
+    "ficha": "TMF01-estatistica-0013",
+    "ficha_matematica": "TM02-matematica-0013",
+    "jaccard": 0.0006,
+    "titulo_matematica": "Geometria analítica: ponto, distância e equações da reta"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0014",
+    "ficha_matematica": "TM02-matematica-0024",
+    "jaccard": 0.0426,
+    "titulo_matematica": "Raciocínio lógico: proposições, conectivos, tabelas-verdade e negações"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0015",
+    "ficha_matematica": "TM02-matematica-0022",
+    "jaccard": 0.0116,
+    "titulo_matematica": "Conjuntos: notação, subconjuntos, operações e diagramas de Venn"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0015",
+    "ficha_matematica": "TM02-matematica-0023",
+    "jaccard": 0.0225,
+    "titulo_matematica": "Conjuntos: problemas com três conjuntos e intervalos reais"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0016",
+    "ficha_matematica": "TM02-matematica-0017",
+    "jaccard": 0.0094,
+    "titulo_matematica": "Sequências: progressão aritmética e progressão geométrica"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0017",
+    "ficha_matematica": "TM02-matematica-0018",
+    "jaccard": 0.0064,
+    "titulo_matematica": "Análise combinatória: princípio fundamental da contagem, fatorial e permutações"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0017",
+    "ficha_matematica": "TM02-matematica-0019",
+    "jaccard": 0.0163,
+    "titulo_matematica": "Análise combinatória: arranjos, combinações e binômio de Newton"
+   },
+   {
+    "ficha": "TMF01-raciocinio_logico-0018",
+    "ficha_matematica": "TM02-matematica-0024",
+    "jaccard": 0.0028,
+    "titulo_matematica": "Raciocínio lógico: proposições, conectivos, tabelas-verdade e negações"
+   }
+  ]
+ },
+ "decisoes_mapeamento": [
+  "Leitura de graficos e tabelas (2 fichas): 0007 trata variaveis, frequencias, tabelas de dupla entrada e escolha do tipo de grafico; 0008 trata leitura critica (eixos, escalas, pictogramas, taxas, nivel e variacao, paradoxo de Simpson). Sem repeticao de exemplos.",
+  "Correlacao e regressao simples (2 fichas): 0012 trata diagrama de dispersao, r de Pearson, propriedades e causalidade; 0013 trata a reta de minimos quadrados, residuos, R2, extrapolacao e pontos influentes. Conjuntos de dados diferentes.",
+  "Probabilidade basica (Estatistica) e Analise combinatoria e probabilidade (Raciocinio Logico): a primeira trata o modelo de probabilidade e a independencia; a segunda, a modelagem por contagem. Probabilidade condicional aparece so como nocao, porque ja ha ficha original (L2-estat_econ-teo-02).",
+  "Juros compostos (L1-teo-001) e taxas (L2-exatas_concurso-teo-03) nao foram reproduzidos; as fichas de series, amortizacao e VPL usam juros compostos como pre-requisito.",
+  "Negacao (0014) nao repete a tabela de equivalencias da ficha original L2-exatas_concurso-teo-01; cita apenas a contrapositiva para contrastar com a negacao."
+ ],
+ "referencias_nota": {
+  "citacoes": 52,
+  "verificadas": 52,
+  "parciais": 0,
+  "urls_distintas": 40,
+  "urls_verificadas": 40,
+  "fontes": [
+   [
+    "Banco Central do Brasil — Caderno de Educação Financeira: Gestão de Finanças Pessoais (Conteúdo Básico)",
+    2
+   ],
+   [
+    "Banco Central do Brasil — Calculadora do Cidadão (página de serviço no gov.br)",
+    2
+   ],
+   [
+    "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+    3
+   ],
+   [
+    "Escola Nacional de Administração Pública (Enap) — Matemática Financeira, Módulo 2: Fluxo de Caixa e Valor Presente (2015)",
+    1
+   ],
+   [
+    "IBGE Educa — Principais tipos de gráficos para a educação básica",
+    2
+   ],
+   [
+    "OpenStax — Contemporary Mathematics, livro aberto",
+    18
+   ],
+   [
+    "OpenStax — Introductory Statistics 2e, livro aberto",
+    15
+   ],
+   [
+    "OpenStax — Principles of Finance, livro aberto",
+    5
+   ],
+   [
+    "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+    4
+   ]
+  ],
+  "nivel_de_verificacao": "OpenStax: pagina aberta, titulo e subtitulos conferidos; em alguns casos tambem um ponto especifico (definicao de extrapolacao, interpretacao do intervalo de confianca, caracteristicas da binomial, regra empirica, multiplas TIR). BCB, CVM, IBGE Educa, Enap e UERJ: pagina ou PDF aberto, titulo e secoes conferidos. Nenhuma fonte foi conferida linha a linha contra as afirmacoes das fichas.",
+  "nao_citadas": "IBGE (alem do IBGE Educa), materiais de matematica discreta de universidades e livros abertos de logica nao foram citados porque nenhuma pagina especifica foi aberta para os temas destas fichas"
+ },
+ "validacao_conjunta": {
+  "arquivos": 10,
+  "registros": 238,
+  "erros": 0,
+  "avisos": 0,
+  "lotes": [
+   "T-matematica_financeira-01",
+   "T-fisica-01",
+   "T-fisica-02",
+   "T-matematica-01",
+   "T-matematica-02",
+   "T-biologia-01",
+   "T-biologia-02",
+   "T-biologia-03",
+   "T-quimica-01",
+   "T-quimica-02"
+  ],
+  "validadores": "pacote e repositorio",
+  "relatorio": "relatorios/conjunto-mf-est-rl/relatorio_validacao.md"
+ },
+ "pendencias_lote": [
+  "revisao humana das 18 fichas (conteudo, didatica e adequacao a cada categoria)",
+  "confirmar convencoes usadas nos exemplos: ano comercial de 360 dias, arredondamento por linha com ajuste na ultima parcela no Price, criterio np e n(1-p) para aproximacao normal (5 ou 10), classificacoes verbais de r",
+  "a afirmacao sobre o alfabeto de 26 letras pelo Acordo Ortografico de 1990 (0016) nao tem referencia citada; confirmar com fonte oficial ou remover",
+  "o exemplo de encargos por atraso (0002) e ficticio; regras reais de multa e juros de mora dependem do contrato e da legislacao e nao foram verificadas",
+  "UERJ (Vasconcellos, 2010): o texto da secao da Tabela Price nao estava no trecho lido; Caderno de Educacao Financeira do BCB: lidos os primeiros 100 mil caracteres",
+  "lacunas curriculares registradas em LACUNAS_CURRICULARES_MF_EST_RL.md (payback, perpetuidades, quartis e boxplot, testes de hipoteses, casa dos pombos, entre outros) dependem de decisao de catalogo"
  ]
 }
