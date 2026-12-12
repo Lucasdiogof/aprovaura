@@ -26,7 +26,7 @@ A validação em cópia com categoria fictícia, usada antes do pacote atualizad
 
 ### Correção após a entrega
 
-`TF02-fisica-0001` (carga elétrica e Lei de Coulomb) passou à `version = 2`, com ajustes pontuais de condições de validade:
+`TF02-fisica-0001` (carga elétrica e Lei de Coulomb) passou à `version = 2`, com ajustes pontuais de condições de validade, e depois à `version = 3`, que alinha a tabela de fórmulas ($Q = \pm ne$) e o ponto de prova sobre contato (esferas idênticas e isoladas):
 
 - $Q = +ne$ ou $Q = -ne$, com $n \geq 0$ (número de elétrons em falta ou em excesso) e $n = \lvert Q\rvert/e$;
 - no contato, o sinal final é o da carga total do par (ou ambos neutros), para condutores isolados; ressalvas de aterramento e de isolantes;

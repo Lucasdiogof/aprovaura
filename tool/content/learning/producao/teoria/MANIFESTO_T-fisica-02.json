@@ -20,7 +20,7 @@
     "enem",
     "vestibular"
    ],
-   "version": 2,
+   "version": 3,
    "pendencias": [
     "revisao humana de conteudo",
     "referencia parcial: INEP — Matrizes de Referência do ENEM"
@@ -624,6 +624,12 @@
    "source_id": "TF02-fisica-0001",
    "version": 2,
    "motivo": "condicoes de validade: Q = +ne / -ne com n >= 0; sinal no contato = sinal da carga total (ou neutros), com ressalvas de aterramento e isolantes; divisao proporcional aos raios explicitada como aproximacao (esferas afastadas ligadas por fio); validade da Lei de Coulomb (puntiformes, eletrostatica, meio homogeneo); serie triboeletrica e transferencia de eletrons sem generalizacao indevida"
+  },
+  {
+   "source_id": "TF02-fisica-0001",
+   "version": 3,
+   "data": "2026-12-12",
+   "motivo": "consistencia: tabela de formulas passa de Q = ne para Q = +-ne com n >= 0; ponto de prova sobre contato explicita esferas condutoras identicas e isoladas"
   }
  ],
  "pendencias_resolvidas": [
