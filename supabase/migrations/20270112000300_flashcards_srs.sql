@@ -365,7 +365,7 @@ end $$;
 
 -- Home: scans only this user's due index, never the entire catalog.
 create function public.get_due_summary(p_category text default null) returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
  select jsonb_build_object('due_now',count(*) filter(where s.due_at<=now()),'due_today',count(*)) into result
@@ -377,7 +377,7 @@ end $$;
 
 -- Compact overview, no Markdown; counts per exact curriculum node.
 create function public.get_flashcard_overview(p_category text default null,p_locale text default 'pt-BR') returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
  -- Aggregate published totals independently of sparse user progress; no
@@ -415,8 +415,8 @@ end $$;
 -- Due first; fill remaining slots with stable ordered new cards. Daily new
 -- budget is a soft queue-selection budget (not a write rejection for offline).
 create function public.get_flashcard_session(p_node_id uuid default null,p_subject text default null,p_category text default null,p_locale text default 'pt-BR',p_limit integer default 20,p_new_limit integer default 10,p_mode text default 'mixed') returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
-declare u uuid:=app_private.flashcard_require_access(); result jsonb; lim integer:=least(100,greatest(1,coalesce(p_limit,20))); fresh integer;
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
+declare u uuid:=app_private.flashcard_require_access(); result jsonb; picked jsonb; lim integer:=least(100,greatest(1,coalesce(p_limit,20))); fresh integer;
 begin
  if p_mode is null or p_mode not in ('mixed','due','new') then raise sqlstate 'PT400' using message='invalid_session_mode'; end if;
  select greatest(0,greatest(0,coalesce(p_new_limit,10))-count(*)::integer) into fresh
@@ -437,6 +437,8 @@ begin
  and not exists(select 1 from public.user_flashcard_state s where s.user_id=u and s.flashcard_id=f.id)
  order by f.id limit (select least(fresh,lim-count(*)::integer) from due)
  ), chosen as (select * from due union all select * from fresh_cards)
+ select coalesce(jsonb_agg(jsonb_build_object('id',id,'due_at',due_at,'priority',priority)),'[]') into picked from chosen;
+ -- Final join from the (at most 100) chosen ids: joining the CTE directly made the planner expect ~24k rows and seq-scan all cards.
  select coalesce(jsonb_agg(jsonb_build_object(
  'id',f.id,'catalog_node_id',f.catalog_node_id,'subject',f.subject,'kind',f.kind,'level',f.level,'version',f.version,
  'front_md',coalesce(t.front_md,f.front_md),'back_md',coalesce(t.back_md,f.back_md),
@@ -444,7 +446,7 @@ begin
  'requested_locale_served',coalesce(p_locale,'pt-BR')='pt-BR' or t.locale is not null,'translation_revision',coalesce(t.revision,0),
  'state',s.state,'due_at',s.due_at,'interval_days',coalesce(s.interval_days,0),'ease',coalesce(s.ease,2.50),'reps',coalesce(s.reps,0),'lapses',coalesce(s.lapses,0))
  order by ch.priority,ch.due_at,ch.id),'[]') into result
- from chosen ch join public.flashcards f on f.id=ch.id
+ from jsonb_to_recordset(picked) as ch(id text,due_at timestamptz,priority integer) join public.flashcards f on f.id=ch.id
  left join public.flashcard_translations t on t.flashcard_id=f.id and t.locale=p_locale and t.source_version=f.version and t.approved
  left join public.user_flashcard_state s on s.user_id=u and s.flashcard_id=f.id;
  return result;
@@ -464,7 +466,7 @@ begin
 end $$;
 
 create function public.get_flashcard_history(p_before timestamptz default null,p_before_id uuid default null,p_limit integer default 50) returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
  if (p_before is null)<>(p_before_id is null) then raise sqlstate 'PT400' using message='invalid_cursor'; end if;
@@ -498,7 +500,7 @@ end $$;
 
 -- Personal stats only: no full catalog scan, no invented retention rate.
 create function public.get_flashcard_stats(p_category text default null) returns jsonb
-language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp set jit=off as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb; day_start timestamptz:=(date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo'); day_end timestamptz:=(((now() at time zone 'America/Sao_Paulo')::date+1)::timestamp at time zone 'America/Sao_Paulo');
 begin
  with personal as (
