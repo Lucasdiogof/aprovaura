@@ -55,7 +55,10 @@ class LearningNavigation {
     if (nodeIds.isEmpty || openPaywallIfBlocked(context)) return;
     var node = nodeIds.first;
     if (nodeIds.length > 1 && stepId != null) {
-      final picked = await sl<LearningRepository>().nextPracticeNode(stepId);
+      final picked = await sl<LearningRepository>().nextPracticeNode(
+        stepId,
+        nodeIds,
+      );
       if (!context.mounted) return;
       final id = picked is Success<String?> ? picked.data : null;
       if (id != null && nodeIds.contains(id)) node = id;
