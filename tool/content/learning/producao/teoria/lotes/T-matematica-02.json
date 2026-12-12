@@ -1,0 +1,429 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-matematica-02",
+ "frente": "teoria-matematica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0001",
+   "slug": "matematica-equacoes-irracionais",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equações irracionais: condições de existência e raízes estranhas",
+   "body_md": "## Ideia central\n\nUma **equação irracional** tem a incógnita dentro de um radical, como $\\sqrt{x + 7} = x + 1$. O caminho usual é isolar o radical e elevar os dois lados à potência do índice. Esse passo, porém, **não é reversível**: pode criar soluções que não satisfazem a equação original, as chamadas **raízes estranhas**. Por isso, toda solução encontrada precisa ser **verificada** na equação inicial ou filtrada pelas condições de existência.\n\n## Explicação\n\n### Condições de existência\n\nNos números reais:\n\n- Radical de **índice par** ($\\sqrt{\\ }$, $\\sqrt[4]{\\ }$...) só existe para radicando **maior ou igual a zero**, e seu valor é sempre **maior ou igual a zero**: $\\sqrt{a} \\geq 0$.\n- Radical de **índice ímpar** existe para qualquer radicando real e pode ser negativo: $\\sqrt[3]{-8} = -2$.\n\nAssim, em $\\sqrt{A} = B$ com índice par, uma solução precisa cumprir **duas** condições: $A \\geq 0$ e $B \\geq 0$.\n\n### Por que aparecem raízes estranhas\n\nElevar ao quadrado transforma $\\sqrt{A} = B$ em $A = B^{2}$. Mas a equação $A = B^{2}$ também é satisfeita quando $\\sqrt{A} = -B$. Ou seja, o quadrado \"junta\" duas equações diferentes, e as soluções da equação errada entram no resultado. Em linguagem lógica: $\\sqrt{A} = B$ implica $A = B^{2}$, mas a recíproca só vale se $B \\geq 0$.\n\nCom índice ímpar, elevar ao cubo **não** cria raízes estranhas, porque $u \\mapsto u^{3}$ é injetora nos reais.\n\n### Roteiro\n\n1. Escreva as condições de existência (radicandos de índice par $\\geq 0$).\n2. Isole um radical num dos lados.\n3. Eleve os dois lados à potência do índice.\n4. Se ainda houver radical, isole-o e repita.\n5. Resolva a equação resultante (geralmente de 1º ou 2º grau).\n6. **Verifique** cada candidato na equação **original** (ou confira as condições $A \\geq 0$ e $B \\geq 0$). Descarte os que falharem.\n\n### Mudança de variável\n\nEquações como $x - 5\\sqrt{x} + 6 = 0$ ficam mais simples com $t = \\sqrt{x}$ (logo $t \\geq 0$ e $x = t^{2}$): $t^{2} - 5t + 6 = 0$. Lembre-se de descartar valores negativos de $t$ e de voltar para $x$.\n\n## Fórmulas e condições\n\n| Situação | Condição |\n|---|---|\n| $\\sqrt{A}$ (índice par) | existe se $A \\geq 0$; vale $\\sqrt{A} \\geq 0$ |\n| $\\sqrt{A} = B$ | equivale a $A = B^{2}$ **com** $B \\geq 0$ |\n| $\\sqrt[3]{A} = B$ | equivale a $A = B^{3}$ (sem restrição extra) |\n| $\\sqrt{x^{2}}$ | é $\\lvert x\\rvert$, e não $x$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: uma raiz estranha\n\nResolva $\\sqrt{x + 7} = x + 1$.\n\n1. Condições: $x + 7 \\geq 0$ e $x + 1 \\geq 0$, ou seja, $x \\geq -1$.\n2. Elevando ao quadrado: $x + 7 = x^{2} + 2x + 1$, logo $x^{2} + x - 6 = 0$.\n3. Raízes: $x = 2$ ou $x = -3$.\n4. $x = -3$ viola $x \\geq -1$ (de fato, $\\sqrt{4} = 2 \\neq -2$): é estranha.\n5. $x = 2$: $\\sqrt{9} = 3 = 2 + 1$. Conjunto solução: $S = \\{2\\}$.\n\n### Exemplo 2: dois radicais\n\nResolva $\\sqrt{x + 5} - \\sqrt{x} = 1$.\n\n1. Condição: $x \\geq 0$.\n2. Isole: $\\sqrt{x + 5} = 1 + \\sqrt{x}$ (o lado direito já é positivo).\n3. Quadrado: $x + 5 = 1 + 2\\sqrt{x} + x$, logo $\\sqrt{x} = 2$.\n4. Novo quadrado: $x = 4$. Verificação: $\\sqrt{9} - \\sqrt{4} = 1$. $S = \\{4\\}$.\n\n### Exemplo 3: mudança de variável\n\nResolva $x - 5\\sqrt{x} + 6 = 0$.\n\n1. Com $t = \\sqrt{x} \\geq 0$: $t^{2} - 5t + 6 = 0$, então $t = 2$ ou $t = 3$.\n2. Ambos são não negativos: $x = 4$ ou $x = 9$.\n3. Verificação: $4 - 10 + 6 = 0$ e $9 - 15 + 6 = 0$. $S = \\{4, 9\\}$.\n\n### Exemplo 4: índice ímpar\n\nResolva $\\sqrt[3]{2x - 1} = -3$. Elevando ao cubo: $2x - 1 = -27$, logo $x = -13$. Não há restrição de sinal, e a verificação confirma: $\\sqrt[3]{-27} = -3$.\n\n### Exemplo 5: sem solução\n\n$\\sqrt{x - 2} = -1$ não tem solução real, porque uma raiz quadrada nunca é negativa. Elevando ao quadrado sem pensar, obteríamos $x = 3$, uma raiz estranha ($\\sqrt{1} = 1$).\n\n## Aplicações práticas\n\n- Fórmulas físicas com raízes, como $v = \\sqrt{2gh}$, levam a equações irracionais quando se quer achar a altura ou a gravidade.\n- Distâncias calculadas pelo teorema de Pitágoras produzem equações com raízes quadradas.\n\n## Erros comuns\n\n- Não verificar as soluções e aceitar raízes estranhas.\n- Elevar ao quadrado sem isolar o radical, o que gera um termo misto difícil: $(\\sqrt{a} + b)^{2} = a + 2b\\sqrt{a} + b^{2}$, e não $a + b^{2}$.\n- Escrever $\\sqrt{x^{2}} = x$ para $x$ negativo.\n- Na mudança de variável, aceitar $t$ negativo para $t = \\sqrt{x}$.\n\n## Pontos importantes para provas\n\n- Testar as alternativas na equação original costuma ser o caminho mais rápido em testes.\n- A condição $B \\geq 0$ em $\\sqrt{A} = B$ elimina raízes estranhas sem precisar substituir.\n- Raiz de índice par nunca é negativa; equação igualando-a a negativo não tem solução real.\n\n## Em resumo\n\n- Condições de existência primeiro: radicando de índice par $\\geq 0$.\n- Isole o radical e eleve à potência do índice.\n- Elevar ao quadrado pode criar raízes estranhas; elevar ao cubo, não.\n- Verifique sempre na equação original.\n- Mudança de variável $t = \\sqrt{x}$ exige $t \\geq 0$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.6: Other Types of Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-6-other-types-of-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.3: Radicals and Rational Exponents.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-3-radicals-and-rational-exponents",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "35d26944-58a3-43d6-868c-c04705be6487",
+   "topic_key": "matematica.algebra.equacoes.irracionais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0002",
+   "slug": "matematica-equacoes-exponenciais",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Equações exponenciais: mesma base, mudança de variável e logaritmos",
+   "body_md": "## Ideia central\n\nNuma **equação exponencial**, a incógnita está no expoente, como $2^{x} = 32$. A estratégia principal é escrever os dois lados como **potências de mesma base** e igualar os expoentes. Isso funciona porque, para base positiva e diferente de 1, a função $a^{x}$ é **injetora**: expoentes diferentes dão resultados diferentes. Quando não for possível igualar as bases, usam-se logaritmos.\n\n## Explicação\n\n### A base e a propriedade fundamental\n\nEm equações exponenciais com expoente real, trabalha-se com base $a > 0$ e $a \\neq 1$. Nessas condições:\n\n$$a^{m} = a^{n} \\iff m = n$$\n\nPor que excluir os outros casos?\n\n- $a = 1$: $1^{m} = 1^{n}$ para quaisquer $m, n$, e a igualdade dos expoentes não segue.\n- $a \\leq 0$: potências com expoente real não estão definidas em geral (por exemplo, $(-2)^{1/2}$ não é real).\n\nOutra consequência importante: $a^{x} > 0$ para todo $x$ real. Logo, equações como $3^{x} = -9$ ou $2^{x} = 0$ **não têm solução real**.\n\n### Propriedades usadas\n\n$$a^{m} \\cdot a^{n} = a^{m+n} \\qquad \\frac{a^{m}}{a^{n}} = a^{m-n} \\qquad (a^{m})^{n} = a^{mn}$$\n\n$$a^{-n} = \\frac{1}{a^{n}} \\qquad a^{m/n} = \\sqrt[n]{a^{m}} \\qquad a^{0} = 1$$\n\n### Tipos de equação\n\n1. **Redutível à mesma base**: fatore as bases em primos ($8 = 2^{3}$, $\\frac{1}{9} = 3^{-2}$, $\\sqrt{5} = 5^{1/2}$) e iguale os expoentes.\n2. **Com mudança de variável**: quando aparecem $a^{2x}$ e $a^{x}$, use $y = a^{x}$ (com $y > 0$) e resolva uma equação do 2º grau.\n3. **Bases que não se igualam**: $2^{x} = 5$ tem solução $x = \\log_{2} 5$; com calculadora, $x = \\dfrac{\\log 5}{\\log 2} \\approx 2{,}32$.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| $a^{m} = a^{n}$, com $a > 0$, $a \\neq 1$ | $m = n$ |\n| $a^{x} = b$, com $b > 0$ | $x = \\log_{a} b$ |\n| $a^{x} = b$, com $b \\leq 0$ | sem solução real |\n| Mudança de variável | $y = a^{x}$ exige $y > 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: mesma base\n\nResolva $8^{x} = 32$.\n\n1. $8 = 2^{3}$ e $32 = 2^{5}$: $2^{3x} = 2^{5}$.\n2. $3x = 5$, logo $x = \\dfrac{5}{3}$.\n\n### Exemplo 2: frações e raízes\n\nResolva $\\left(\\dfrac{1}{9}\\right)^{x} = 3\\sqrt{3}$.\n\n1. Lado esquerdo: $(3^{-2})^{x} = 3^{-2x}$.\n2. Lado direito: $3 \\cdot 3^{1/2} = 3^{3/2}$.\n3. $-2x = \\dfrac{3}{2}$, logo $x = -\\dfrac{3}{4}$.\n\n### Exemplo 3: produto de potências\n\nResolva $2^{x+1} + 2^{x} = 48$.\n\n1. $2^{x+1} = 2 \\cdot 2^{x}$; então $3 \\cdot 2^{x} = 48$ e $2^{x} = 16$.\n2. $x = 4$.\n\n### Exemplo 4: mudança de variável\n\nResolva $4^{x} - 6 \\cdot 2^{x} + 8 = 0$.\n\n1. $4^{x} = (2^{x})^{2}$. Com $y = 2^{x} > 0$: $y^{2} - 6y + 8 = 0$.\n2. $y = 2$ ou $y = 4$, ambos positivos.\n3. $2^{x} = 2 \\Rightarrow x = 1$; $2^{x} = 4 \\Rightarrow x = 2$. $S = \\{1, 2\\}$.\n\n### Exemplo 5: raiz de $y$ descartada\n\nResolva $9^{x} - 2 \\cdot 3^{x} - 3 = 0$. Com $y = 3^{x}$: $y^{2} - 2y - 3 = 0$, então $y = 3$ ou $y = -1$. Como $y > 0$, só vale $y = 3$, e $x = 1$.\n\n### Exemplo 6: crescimento\n\nUma cultura de bactérias dobra a cada hora e começa com 500 bactérias. Em quanto tempo chega a 16 000?\n\n1. $500 \\cdot 2^{t} = 16\\,000$, logo $2^{t} = 32 = 2^{5}$.\n2. $t = 5$ horas.\n\n## Aplicações práticas\n\n- Crescimento populacional, juros compostos e decaimento radioativo levam a equações do tipo $C \\cdot a^{t} = D$.\n- Meia-vida: $N = N_{0}\\left(\\frac{1}{2}\\right)^{t/T}$ permite achar o tempo quando a razão $N/N_{0}$ é uma potência de 2.\n\n## Erros comuns\n\n- Igualar expoentes de bases diferentes ($2^{x} = 3^{2} \\Rightarrow x = 2$, errado).\n- Escrever $2^{x} + 2^{x} = 2^{2x}$; o correto é $2 \\cdot 2^{x} = 2^{x+1}$.\n- Aceitar $a^{x} = -1$ como se tivesse solução.\n- Esquecer o sinal negativo ao trocar $\\frac{1}{3}$ por $3^{-1}$.\n- Usar base 1 ou negativa como se valesse a regra de igualar expoentes.\n\n## Pontos importantes para provas\n\n- Decompor em fatores primos é o primeiro passo em quase todos os itens.\n- Quando aparecem $a^{2x}$ e $a^{x}$, pense em mudança de variável e descarte $y \\leq 0$.\n- Situações de crescimento e decaimento (bactérias, juros, meia-vida) são contextos frequentes.\n\n## Em resumo\n\n- Base $a > 0$, $a \\neq 1$: $a^{m} = a^{n}$ equivale a $m = n$.\n- $a^{x}$ é sempre positivo.\n- Reduza à mesma base; se não der, use logaritmos.\n- Mudança de variável $y = a^{x}$ exige $y > 0$.\n- Verifique o resultado na equação original.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 6.6: Exponential and Logarithmic Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.2: Exponents and Scientific Notation.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "4cf8f783-8ebd-426e-859b-6c5692e4e9ce",
+   "topic_key": "matematica.algebra.equacoes.exponenciais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0003",
+   "slug": "matematica-sistemas-de-equacoes-lineares",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sistemas de equações: substituição, adição, escalonamento e classificação",
+   "body_md": "## Ideia central\n\nUm **sistema de equações** reúne duas ou mais equações que devem ser satisfeitas **ao mesmo tempo**. Resolver o sistema é encontrar os valores das incógnitas que tornam todas as equações verdadeiras. Para sistemas lineares 2×2, os métodos da **substituição** e da **adição** resolvem quase tudo; geometricamente, a solução é o ponto de encontro de duas retas, o que explica por que um sistema pode ter **uma**, **nenhuma** ou **infinitas** soluções.\n\n## Explicação\n\n### Método da substituição\n\n1. Isole uma incógnita numa das equações.\n2. Substitua a expressão na outra equação.\n3. Resolva a equação de uma incógnita e volte para achar a outra.\n\nÉ o melhor método quando uma incógnita já aparece com coeficiente 1.\n\n### Método da adição (eliminação)\n\n1. Multiplique as equações por números convenientes para que uma incógnita tenha coeficientes opostos.\n2. Some as equações: essa incógnita desaparece.\n3. Resolva e substitua.\n\nMultiplicar uma equação inteira por um número **diferente de zero** não muda o conjunto solução; por isso o método é seguro.\n\n### Interpretação geométrica e classificação\n\nCada equação $ax + by = c$ (com $a$ e $b$ não ambos nulos) representa uma reta no plano.\n\n| Retas | Soluções | Classificação |\n|---|---|---|\n| Concorrentes | uma única | possível e determinado (SPD) |\n| Paralelas distintas | nenhuma | impossível (SI) |\n| Coincidentes | infinitas | possível e indeterminado (SPI) |\n\nPara o sistema $a_{1}x + b_{1}y = c_{1}$ e $a_{2}x + b_{2}y = c_{2}$:\n\n- SPD se $a_{1}b_{2} - a_{2}b_{1} \\neq 0$;\n- se $a_{1}b_{2} - a_{2}b_{1} = 0$, as retas têm a mesma inclinação: é SPI se as equações forem proporcionais (inclusive o termo independente) e SI caso contrário.\n\nNa eliminação, isso aparece assim: chegar a $0 = 0$ indica SPI; chegar a $0 = k$ com $k \\neq 0$ indica SI.\n\n### Sistemas 3×3\n\nCom três incógnitas, usa-se o **escalonamento**: elimina-se uma incógnita de duas equações, chegando a um sistema 2×2, e depois volta-se substituindo. A classificação (SPD, SPI, SI) continua valendo. A regra de Cramer, com determinantes, é outra opção para sistemas com determinante não nulo.\n\n### Sistemas não lineares\n\nQuando uma equação é de grau maior (por exemplo, $x \\cdot y = 12$ junto com $x + y = 7$), a substituição leva a uma equação do 2º grau e pode haver mais de uma solução. Verifique todas no sistema original.\n\n## Fórmulas e condições\n\n| Situação | Critério |\n|---|---|\n| Solução única (2×2) | $a_{1}b_{2} - a_{2}b_{1} \\neq 0$ |\n| Eliminação dá $0 = 0$ | infinitas soluções |\n| Eliminação dá $0 = k \\neq 0$ | sem solução |\n| Soma $S$ e produto $P$ de dois números | são raízes de $t^{2} - St + P = 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: dois métodos\n\nResolva $x + y = 10$ e $2x - y = 5$.\n\n- **Adição**: somando, $3x = 15$, logo $x = 5$ e $y = 5$.\n- **Substituição**: $y = 10 - x$; então $2x - (10 - x) = 5$, $3x = 15$, $x = 5$, $y = 5$.\n\n### Exemplo 2: problema de ingressos\n\nUm teatro vendeu 300 ingressos, inteiras a 40 reais e meias a 20 reais, arrecadando 9 000 reais. Quantas meias foram vendidas?\n\n1. $i + m = 300$ e $40i + 20m = 9000$.\n2. Dividindo a segunda por 20: $2i + m = 450$.\n3. Subtraindo a primeira: $i = 150$, logo $m = 150$.\n\n### Exemplo 3: classificação\n\nO sistema $2x + 4y = 6$ e $x + 2y = 5$ tem coeficientes proporcionais ($2 \\cdot 2 - 1 \\cdot 4 = 0$), mas $6$ não é o dobro de $5$. Multiplicando a segunda por 2 e subtraindo: $0 = -4$. Sistema impossível: retas paralelas.\n\n### Exemplo 4: escalonamento 3×3\n\nResolva $x + y + z = 6$, $x - y + z = 2$ e $2x + y - z = 1$.\n\n1. Primeira menos segunda: $2y = 4$, logo $y = 2$.\n2. Com $y = 2$: $x + z = 4$ e $2x - z = -1$.\n3. Somando: $3x = 3$, $x = 1$, e $z = 3$. Solução: $(1, 2, 3)$.\n\n### Exemplo 5: soma e produto\n\nDois números têm soma 7 e produto 12. Eles são raízes de $t^{2} - 7t + 12 = 0$: 3 e 4.\n\n## Aplicações práticas\n\n- Misturas, preços, idades e lucro de vendas são modelados com sistemas.\n- Ponto de equilíbrio entre custo e receita (onde as retas se cruzam).\n- Redes elétricas, balanceamento de reações químicas e planilhas usam sistemas maiores.\n\n## Erros comuns\n\n- Multiplicar só um lado da equação no método da adição.\n- Esquecer de calcular a segunda incógnita.\n- Interpretar $0 = 0$ como \"não tem solução\".\n- Não verificar soluções de sistemas não lineares.\n- Montar o sistema com unidades misturadas (reais e centavos, horas e minutos).\n\n## Pontos importantes para provas\n\n- O ENEM cobra montagem do sistema a partir de um texto; atenção à tradução.\n- Classificação por proporcionalidade dos coeficientes é cobrada em vestibulares e concursos.\n- Conferir a resposta substituindo nas duas equações evita erros de sinal.\n\n## Em resumo\n\n- Sistema: todas as equações verdadeiras ao mesmo tempo.\n- Substituição e adição são os métodos básicos; escalonamento para 3×3.\n- Geometricamente: retas concorrentes (SPD), paralelas (SI) ou coincidentes (SPI).\n- $0 = 0$ indica infinitas soluções; $0 = k \\neq 0$, nenhuma.\n- Sistemas não lineares podem ter várias soluções: verifique todas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.1: Systems of Linear Equations: Two Variables.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.6: Solving Systems with Gaussian Elimination.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "d8d2ce85-4316-4b16-ae86-12483e8ba748",
+   "topic_key": "matematica.algebra.sistemas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0004",
+   "slug": "matematica-inequacoes-e-estudo-do-sinal",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Inequações do 1º e do 2º grau, produto e quociente",
+   "body_md": "## Ideia central\n\n**Inequações** comparam expressões com $<$, $>$, $\\leq$ ou $\\geq$, e suas soluções costumam ser **intervalos**, não números isolados. As regras se parecem com as das equações, com uma diferença decisiva: ao **multiplicar ou dividir por um número negativo, o sentido da desigualdade se inverte**. Em inequações de grau maior, produtos e quocientes, o método seguro é o **estudo do sinal**.\n\n## Explicação\n\n### Operações permitidas\n\nPara números reais $a$, $b$ e $c$:\n\n- Somar ou subtrair o mesmo número dos dois lados **mantém** o sentido.\n- Multiplicar ou dividir por $c > 0$ **mantém** o sentido.\n- Multiplicar ou dividir por $c < 0$ **inverte** o sentido: $-2x < 6 \\Rightarrow x > -3$.\n- **Não** se pode multiplicar por uma expressão de sinal desconhecido (como $x$ ou $x - 1$) sem separar casos.\n\n### Inequação do 1º grau\n\nIsole a incógnita como numa equação, invertendo o sinal se dividir por negativo. Represente a resposta como intervalo: $x \\geq 2$ é $[2, +\\infty)$.\n\n### Inequação do 2º grau\n\nPara $ax^{2} + bx + c > 0$ (ou $<$, $\\geq$, $\\leq$), com $a \\neq 0$:\n\n1. Ache as raízes de $ax^{2} + bx + c = 0$.\n2. Esboce a parábola: concavidade para cima se $a > 0$, para baixo se $a < 0$.\n3. Leia os intervalos em que a expressão tem o sinal pedido.\n\nCom $a > 0$ e duas raízes reais $x_{1} < x_{2}$: a expressão é **negativa entre as raízes** e **positiva fora delas**. Se não houver raízes reais ($\\Delta < 0$), a expressão tem sempre o sinal de $a$.\n\n### Inequações produto e quociente\n\nPara $\\dfrac{(x - 1)}{(x + 2)} \\geq 0$:\n\n1. Ache os zeros de cada fator: numerador zera em $x = 1$; denominador em $x = -2$.\n2. Monte o **quadro de sinais**, estudando cada fator em cada intervalo.\n3. Multiplique os sinais.\n4. **Exclua** os valores que anulam o denominador, mesmo que a desigualdade seja $\\geq$ ou $\\leq$.\n\nNão \"passe multiplicando\" o denominador: seu sinal muda conforme $x$.\n\n### Inequações simultâneas\n\nExpressões como $-1 < 2x + 3 \\leq 7$ significam duas condições ao mesmo tempo. Resolva cada parte (ou as três \"fatias\" juntas, aplicando a mesma operação aos três membros) e tome a **interseção**.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| Multiplicar/dividir por negativo | inverte o sentido |\n| $ax^{2} + bx + c$ com $a > 0$, raízes $x_{1} < x_{2}$ | negativo em $(x_{1}, x_{2})$, positivo fora |\n| $\\Delta < 0$ | sinal constante, igual ao de $a$ |\n| Quociente | denominador nunca pode ser zero |\n\n## Exemplo resolvido\n\n### Exemplo 1: 1º grau com inversão\n\n$3 - 2x \\geq 9 \\Rightarrow -2x \\geq 6 \\Rightarrow x \\leq -3$. Solução: $(-\\infty, -3]$.\n\n### Exemplo 2: 2º grau\n\nResolva $x^{2} - 5x + 6 < 0$.\n\n1. Raízes: 2 e 3. Como $a = 1 > 0$, a expressão é negativa entre as raízes.\n2. Solução: $2 < x < 3$, ou $(2, 3)$.\n\n### Exemplo 3: concavidade para baixo\n\nResolva $-x^{2} + 4 \\geq 0$. Equivale a $x^{2} \\leq 4$, ou $-2 \\leq x \\leq 2$. Atenção: $x^{2} \\leq 4$ **não** é $x \\leq 2$; é $\\lvert x\\rvert \\leq 2$.\n\n### Exemplo 4: quociente\n\nResolva $\\dfrac{x - 1}{x + 2} \\geq 0$.\n\n| Intervalo | $x - 1$ | $x + 2$ | Quociente |\n|---|---|---|---|\n| $x < -2$ | − | − | + |\n| $-2 < x < 1$ | − | + | − |\n| $x > 1$ | + | + | + |\n\nIncluindo $x = 1$ (quociente zero) e excluindo $x = -2$: $S = (-\\infty, -2) \\cup [1, +\\infty)$.\n\n### Exemplo 5: o erro de multiplicar pelo denominador\n\nResolva $\\dfrac{1}{x} < 2$. Multiplicar por $x$ daria $1 < 2x$, ou $x > \\frac{1}{2}$, que **perde** todos os $x$ negativos (que também satisfazem a inequação). O correto: $\\dfrac{1}{x} - 2 < 0 \\Rightarrow \\dfrac{1 - 2x}{x} < 0$. Pelo quadro de sinais: $x < 0$ ou $x > \\frac{1}{2}$.\n\n### Exemplo 6: aplicação\n\nUm plano de celular custa 40 reais fixos mais 0,50 real por minuto, e outro custa 0,90 real por minuto. A partir de quantos minutos o primeiro é mais barato? $40 + 0{,}5m < 0{,}9m \\Rightarrow 40 < 0{,}4m \\Rightarrow m > 100$. A partir de 101 minutos (se a cobrança for por minuto inteiro).\n\n## Aplicações práticas\n\n- Comparação de planos, tarifas e orçamentos.\n- Restrições de produção e de custo em problemas de otimização.\n- Domínio de funções com raízes e frações.\n\n## Erros comuns\n\n- Não inverter o sentido ao dividir por negativo.\n- Multiplicar pelo denominador sem saber seu sinal.\n- Incluir no conjunto solução valores que zeram o denominador.\n- Resolver $x^{2} > 9$ como $x > 3$, esquecendo $x < -3$.\n- Confundir intervalo aberto e fechado.\n\n## Pontos importantes para provas\n\n- Quadros de sinais resolvem produtos e quocientes de forma organizada.\n- A parábola resolve qualquer inequação do 2º grau.\n- Questões de \"a partir de quanto\" exigem atenção ao arredondamento (número inteiro de unidades).\n\n## Em resumo\n\n- Multiplicar ou dividir por negativo inverte a desigualdade.\n- 2º grau: raízes + concavidade.\n- Produto e quociente: quadro de sinais; denominador nunca zero.\n- Inequações simultâneas: interseção das soluções.\n- Resposta em intervalos, com atenção a extremos abertos e fechados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.7: Linear Inequalities and Absolute Value Inequalities.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "ad24dbee-1914-4cf1-962a-f6358926b8b8",
+   "topic_key": "matematica.algebra.inequacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0005",
+   "slug": "matematica-polinomios-operacoes-e-divisao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Polinômios: grau, operações, divisão, teorema do resto e Briot-Ruffini",
+   "body_md": "## Ideia central\n\nUm **polinômio** é uma soma de termos da forma $a x^{k}$, com $k$ natural. Os polinômios se somam, se multiplicam e se dividem como números inteiros, com quociente e resto. O **teorema do resto** diz que o resto da divisão de $P(x)$ por $x - a$ é simplesmente $P(a)$, e o **dispositivo de Briot-Ruffini** faz essa divisão em poucos passos.\n\n## Explicação\n\n### Definições\n\n$$P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \\dots + a_{1}x + a_{0}$$\n\n- $a_{n}, \\dots, a_{0}$ são os **coeficientes**; $a_{0}$ é o **termo independente**.\n- Se $a_{n} \\neq 0$, o **grau** do polinômio é $n$. O polinômio nulo (todos os coeficientes zero) não tem grau definido.\n- Os expoentes precisam ser **naturais**: $x^{-1}$ e $\\sqrt{x}$ não formam polinômios.\n- **Valor numérico**: $P(a)$ é o número obtido trocando $x$ por $a$. Em particular, $P(0) = a_{0}$ e $P(1)$ é a **soma dos coeficientes**.\n- **Raiz** de $P$ é um número $a$ com $P(a) = 0$.\n\n### Igualdade de polinômios\n\nDois polinômios são **idênticos** (iguais para todo $x$) quando têm os **mesmos coeficientes** em cada grau. Esse princípio permite achar coeficientes desconhecidos comparando termo a termo.\n\n### Operações e grau\n\n- Soma: o grau é no máximo o maior dos graus (pode diminuir se os termos de maior grau se cancelarem).\n- Produto de polinômios não nulos: os graus se **somam**.\n\n### Divisão\n\nDividir $P(x)$ por $D(x)$, com $D$ não nulo, é encontrar $Q(x)$ e $R(x)$ tais que\n\n$$P(x) = D(x) \\cdot Q(x) + R(x)$$\n\ncom $R$ nulo ou de grau **menor** que o de $D$. O grau do quociente é $\\text{gr}(P) - \\text{gr}(D)$ (quando $\\text{gr}(P) \\geq \\text{gr}(D)$). A divisão pode ser feita pelo **método da chave**, análogo à divisão de inteiros.\n\n### Teorema do resto\n\nO resto da divisão de $P(x)$ por $x - a$ é $P(a)$.\n\n**Demonstração**: pela divisão, $P(x) = (x - a)Q(x) + R$, e $R$ é constante (grau menor que 1). Fazendo $x = a$: $P(a) = 0 \\cdot Q(a) + R = R$.\n\nPara divisor $bx - c$ (com $b \\neq 0$), o resto é $P\\!\\left(\\frac{c}{b}\\right)$.\n\n**Teorema de D'Alembert**: $P(x)$ é divisível por $x - a$ se, e somente se, $P(a) = 0$.\n\n### Briot-Ruffini\n\nPara dividir por $x - a$:\n\n1. Escreva os coeficientes de $P$ em ordem decrescente de grau, **incluindo zeros** dos graus que faltam.\n2. Baixe o primeiro coeficiente.\n3. Multiplique por $a$, some ao próximo coeficiente e repita.\n4. O último número é o resto; os anteriores são os coeficientes do quociente (de grau uma unidade menor).\n\nO dispositivo funciona para divisores **do tipo $x - a$**. Para $2x - 4$, divida por $x - 2$ e depois ajuste: o resto é o mesmo, e o quociente fica dividido por 2.\n\n## Fórmulas e condições\n\n| Resultado | Enunciado |\n|---|---|\n| Algoritmo da divisão | $P = DQ + R$, com $R = 0$ ou $\\text{gr}(R) < \\text{gr}(D)$ |\n| Grau do produto | $\\text{gr}(PQ) = \\text{gr}(P) + \\text{gr}(Q)$, se não nulos |\n| Teorema do resto | resto de $P \\div (x - a)$ é $P(a)$ |\n| D'Alembert | $x - a$ divide $P$ $\\iff$ $P(a) = 0$ |\n| Soma dos coeficientes | $P(1)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: valor numérico e soma dos coeficientes\n\nPara $P(x) = 2x^{3} - 3x^{2} + x - 5$: $P(2) = 16 - 12 + 2 - 5 = 1$; soma dos coeficientes: $P(1) = 2 - 3 + 1 - 5 = -5$.\n\n### Exemplo 2: identidade\n\nDetermine $a$, $b$ e $c$ para que $(a - 1)x^{2} + (b + 2)x + c = 3x^{2} - x + 4$ para todo $x$. Igualando coeficientes: $a = 4$, $b = -3$, $c = 4$.\n\n### Exemplo 3: teorema do resto\n\nQual o resto de $P(x) = x^{4} - 3x^{3} + 2x - 7$ por $x + 1$? Como $x + 1 = x - (-1)$, o resto é $P(-1) = 1 + 3 - 2 - 7 = -5$.\n\n### Exemplo 4: Briot-Ruffini\n\nDivida $P(x) = 2x^{3} - 5x^{2} + 4$ por $x - 2$ (atenção ao coeficiente zero do termo em $x$).\n\n| | 2 | −5 | 0 | 4 |\n|---|---|---|---|---|\n| $a = 2$ | 2 | −1 | −2 | **0** |\n\nQuociente $Q(x) = 2x^{2} - x - 2$ e resto 0: $x = 2$ é raiz. Conferindo: $P(2) = 16 - 20 + 4 = 0$.\n\n### Exemplo 5: parâmetro por D'Alembert\n\nPara que valor de $k$ o polinômio $x^{3} + kx^{2} - 4x + 8$ é divisível por $x - 2$? $P(2) = 8 + 4k - 8 + 8 = 4k + 8 = 0$, logo $k = -2$.\n\n### Exemplo 6: divisor de grau 2\n\nNa divisão de $P(x)$ por $(x - 1)(x - 3)$, o resto tem grau no máximo 1: $R(x) = mx + n$. Se $P(1) = 4$ e $P(3) = 10$, então $m + n = 4$ e $3m + n = 10$, logo $m = 3$, $n = 1$ e $R(x) = 3x + 1$.\n\n## Aplicações práticas\n\n- Funções de custo, receita e lucro costumam ser polinomiais.\n- Volumes de caixas com dimensões variáveis levam a polinômios de grau 3.\n- Fatorar polinômios a partir de uma raiz conhecida simplifica a resolução de equações de grau alto.\n\n## Erros comuns\n\n- Esquecer de completar com zero os graus ausentes no Briot-Ruffini.\n- Usar $a$ com o sinal errado: dividir por $x + 3$ usa $a = -3$.\n- Afirmar que o grau da soma é sempre o maior grau (pode haver cancelamento).\n- Chamar de polinômio uma expressão com $x$ no denominador ou expoente negativo.\n- Aplicar Briot-Ruffini diretamente a divisor $2x - 4$ sem ajustar o quociente.\n\n## Pontos importantes para provas\n\n- \"É divisível por $x - a$\" significa $P(a) = 0$.\n- Resto da divisão por $x - a$: calcule $P(a)$, sem dividir.\n- Resto da divisão por polinômio de grau 2 tem a forma $mx + n$.\n- Igualdade de polinômios: compare coeficiente a coeficiente.\n\n## Em resumo\n\n- Polinômio: expoentes naturais; grau dado pelo maior expoente com coeficiente não nulo.\n- $P = DQ + R$, com grau do resto menor que o do divisor.\n- Resto por $x - a$ é $P(a)$; divisível se $P(a) = 0$.\n- Briot-Ruffini divide por $x - a$ rapidamente.\n- $P(1)$ é a soma dos coeficientes; $P(0)$ é o termo independente.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.4: Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-4-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.4: Dividing Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c4dc4513-74fe-418c-8f0a-aa8910676246",
+   "topic_key": "matematica.algebra.polinomios.operacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0006",
+   "slug": "matematica-equacoes-polinomiais-e-girard",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equações polinomiais: raízes, multiplicidade e relações de Girard",
+   "body_md": "## Ideia central\n\nUma **equação polinomial** é $P(x) = 0$, com $P$ polinômio de grau $n \\geq 1$. O **teorema fundamental da álgebra** garante que ela tem exatamente $n$ raízes **complexas**, contando multiplicidades. As **relações de Girard** ligam essas raízes aos coeficientes, e o **teste de raízes racionais** ajuda a encontrar uma primeira raiz, a partir da qual o grau pode ser rebaixado.\n\n## Explicação\n\n### Teorema fundamental e forma fatorada\n\nTodo polinômio de grau $n \\geq 1$, com coeficientes complexos, pode ser escrito como\n\n$$P(x) = a_{n}(x - r_{1})(x - r_{2}) \\cdots (x - r_{n})$$\n\nem que $r_{1}, \\dots, r_{n}$ são as raízes, **complexas** em geral, podendo haver repetidas. Uma raiz que aparece $m$ vezes tem **multiplicidade** $m$.\n\nAtenção: o teorema garante $n$ raízes **complexas**, não $n$ raízes **reais**. A equação $x^{2} + 1 = 0$ tem grau 2 e nenhuma raiz real (as raízes são $i$ e $-i$).\n\n### Raízes complexas conjugadas\n\nSe os coeficientes de $P$ são **reais** e $a + bi$ (com $b \\neq 0$) é raiz, então $a - bi$ também é raiz. Consequência: um polinômio de grau **ímpar** com coeficientes reais tem **pelo menos uma raiz real**. Essa propriedade **não vale** se algum coeficiente não for real.\n\n### Relações de Girard\n\nPara o 2º grau $ax^{2} + bx + c = 0$ (com $a \\neq 0$), de raízes $r_{1}$ e $r_{2}$:\n\n$$r_{1} + r_{2} = -\\frac{b}{a} \\qquad r_{1} r_{2} = \\frac{c}{a}$$\n\nPara o 3º grau $ax^{3} + bx^{2} + cx + d = 0$, de raízes $r_{1}, r_{2}, r_{3}$:\n\n$$r_{1} + r_{2} + r_{3} = -\\frac{b}{a}$$\n\n$$r_{1}r_{2} + r_{1}r_{3} + r_{2}r_{3} = \\frac{c}{a} \\qquad r_{1}r_{2}r_{3} = -\\frac{d}{a}$$\n\nOs sinais alternam: $-$, $+$, $-$, $+$... As relações valem contando as raízes **com multiplicidade** e incluindo as complexas.\n\n### Pesquisa de raízes racionais\n\nSe $P$ tem **coeficientes inteiros** e $\\frac{p}{q}$ (fração irredutível) é raiz, então $p$ divide o termo independente $a_{0}$ e $q$ divide o coeficiente dominante $a_{n}$. Isso fornece uma lista **finita de candidatos**; é preciso testá-los. O teorema não garante que exista raiz racional.\n\n### Rebaixamento de grau\n\nConhecida uma raiz $r$, divide-se $P$ por $x - r$ (Briot-Ruffini) e obtém-se um polinômio de grau $n - 1$ com as raízes restantes.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $n$ raízes complexas com multiplicidade | grau $n \\geq 1$ |\n| Conjugadas aos pares | coeficientes reais |\n| Girard | qualquer grau, com $a_{n} \\neq 0$ |\n| Candidatas racionais $p/q$ | coeficientes inteiros; $p \\mid a_{0}$, $q \\mid a_{n}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: soma e produto sem resolver\n\nEm $2x^{2} - 7x + 3 = 0$: soma $= \\frac{7}{2}$ e produto $= \\frac{3}{2}$. Conferindo com as raízes $3$ e $\\frac{1}{2}$: $3 + \\frac{1}{2} = \\frac{7}{2}$ e $3 \\cdot \\frac{1}{2} = \\frac{3}{2}$.\n\n### Exemplo 2: achar uma raiz e rebaixar\n\nResolva $x^{3} - 6x^{2} + 11x - 6 = 0$.\n\n1. Candidatas inteiras: divisores de 6 ($\\pm 1, \\pm 2, \\pm 3, \\pm 6$).\n2. $P(1) = 1 - 6 + 11 - 6 = 0$: $x = 1$ é raiz.\n3. Briot-Ruffini por $x - 1$: quociente $x^{2} - 5x + 6$.\n4. Raízes do quociente: 2 e 3. $S = \\{1, 2, 3\\}$.\n5. Conferência com Girard: soma $6 = -(-6)/1$ e produto $6 = -(-6)/1$.\n\n### Exemplo 3: raiz múltipla\n\n$P(x) = (x - 2)^{2}(x + 1)$ tem grau 3: a raiz 2 tem multiplicidade 2 e $-1$ tem multiplicidade 1. Soma das raízes (com multiplicidade): $2 + 2 - 1 = 3$.\n\n### Exemplo 4: raízes complexas\n\nUm polinômio de coeficientes reais e grau 3 tem raízes $1 + 2i$ e $4$. A terceira é obrigatoriamente $1 - 2i$. Com coeficiente dominante 1:\n\n$$P(x) = (x - 4)\\left[(x - 1)^{2} + 4\\right] = (x - 4)(x^{2} - 2x + 5)$$\n\n### Exemplo 5: Girard com dado extra\n\nAs raízes de $x^{3} - 9x^{2} + 23x - 15 = 0$ estão em progressão aritmética. Sejam $r - d$, $r$ e $r + d$. Pela soma, $3r = 9$, então $r = 3$ é raiz. Rebaixando: $x^{2} - 6x + 5$, raízes 1 e 5. $S = \\{1, 3, 5\\}$.\n\n### Exemplo 6: candidata fracionária\n\nEm $2x^{3} - 3x^{2} - 3x + 2 = 0$, as candidatas racionais são $\\pm 1, \\pm 2, \\pm \\frac{1}{2}$. Testando: $P(2) = 16 - 12 - 6 + 2 = 0$. Rebaixando: $2x^{2} + x - 1 = 0$, raízes $\\frac{1}{2}$ e $-1$. $S = \\{-1, \\frac{1}{2}, 2\\}$.\n\n## Aplicações práticas\n\n- Dimensionamento de caixas e reservatórios com volume fixo leva a equações cúbicas.\n- Engenharia e física usam raízes de polinômios para estudar estabilidade de sistemas.\n- Calculadoras e softwares encontram raízes numericamente quando não há fórmula simples.\n\n## Erros comuns\n\n- Concluir que toda equação de grau $n$ tem $n$ raízes reais.\n- Esquecer o sinal alternado nas relações de Girard.\n- Aplicar a regra das conjugadas a polinômios com coeficientes não reais.\n- Usar o teste de raízes racionais com coeficientes não inteiros, ou achar que ele garante a existência de raiz racional.\n- Contar raiz dupla uma só vez na soma de Girard.\n\n## Pontos importantes para provas\n\n- Soma e produto das raízes sem resolver a equação: Girard.\n- Teste rápido: $P(1) = 0$ se a soma dos coeficientes é zero; $P(-1) = 0$ se as somas alternadas se anulam.\n- Raízes em progressão: use a soma de Girard para achar o termo do meio.\n\n## Em resumo\n\n- Grau $n$: exatamente $n$ raízes complexas, com multiplicidade.\n- Coeficientes reais: raízes complexas não reais vêm em pares conjugados.\n- Girard relaciona soma e produtos das raízes aos coeficientes.\n- Coeficientes inteiros: raízes racionais são do tipo $p/q$ com $p \\mid a_{0}$ e $q \\mid a_{n}$.\n- Com uma raiz conhecida, rebaixe o grau por divisão.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.5: Zeros of Polynomial Functions.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.4: Dividing Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c4dc4513-74fe-418c-8f0a-aa8910676246",
+   "topic_key": "matematica.algebra.polinomios.equacoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0007",
+   "slug": "matematica-matrizes-operacoes-e-inversa",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Matrizes: tipos, operações, produto e matriz inversa",
+   "body_md": "## Ideia central\n\nUma **matriz** é uma tabela retangular de números organizada em linhas e colunas. Matrizes servem para guardar dados (notas, vendas, distâncias) e para operar com eles de forma compacta. Somar matrizes é somar posição a posição; **multiplicar** é combinar linhas da primeira com colunas da segunda, o que só é possível quando os tamanhos são compatíveis e, em geral, **não é comutativo**.\n\n## Explicação\n\n### Notação\n\nUma matriz $A$ de ordem $m \\times n$ tem $m$ linhas e $n$ colunas. O elemento da linha $i$ e coluna $j$ é $a_{ij}$. Uma matriz pode ser dada por uma **lei de formação**, como $a_{ij} = 2i - j$.\n\nExemplo de matriz $2 \\times 3$:\n\n$$A = \\begin{pmatrix} 1 & 0 & 4 \\\\ -2 & 3 & 5 \\end{pmatrix}$$\n\nAqui $a_{13} = 4$ e $a_{21} = -2$.\n\n### Tipos importantes\n\n- **Quadrada**: $m = n$. Tem **diagonal principal** ($a_{11}, a_{22}, \\dots$).\n- **Identidade** $I_{n}$: quadrada, com 1 na diagonal principal e 0 fora dela.\n- **Nula**: todos os elementos iguais a zero.\n- **Transposta** $A^{t}$: troca linhas por colunas, $(A^{t})_{ij} = a_{ji}$.\n- **Simétrica**: $A^{t} = A$.\n\n### Adição e multiplicação por número\n\nSó se somam matrizes de **mesma ordem**, elemento a elemento. Multiplicar por um número $k$ multiplica todos os elementos por $k$.\n\n### Multiplicação de matrizes\n\nO produto $AB$ existe quando o **número de colunas de $A$ é igual ao número de linhas de $B$**:\n\n$$A_{m \\times n} \\cdot B_{n \\times p} = C_{m \\times p}$$\n\nCada elemento $c_{ij}$ é obtido multiplicando a linha $i$ de $A$ pela coluna $j$ de $B$, termo a termo, e somando:\n\n$$c_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\dots + a_{in}b_{nj}$$\n\nPropriedades e cuidados:\n\n- Em geral, $AB \\neq BA$ (às vezes um dos produtos nem existe).\n- $AI = IA = A$, quando as ordens permitem.\n- $AB = 0$ **não** implica $A = 0$ ou $B = 0$.\n- $(AB)^{t} = B^{t}A^{t}$ (a ordem se inverte).\n\n### Matriz inversa\n\nUma matriz quadrada $A$ é **inversível** se existe $A^{-1}$ com $AA^{-1} = A^{-1}A = I$. Nem toda matriz quadrada tem inversa: $A$ é inversível se, e somente se, seu **determinante é diferente de zero**. Para matrizes $2 \\times 2$:\n\n$$A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\Rightarrow A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$$\n\nválida somente se $ad - bc \\neq 0$.\n\n### Sistemas na forma matricial\n\nO sistema $2x + y = 5$, $x - y = 1$ pode ser escrito como $AX = B$, com $A$ a matriz dos coeficientes, $X$ a coluna das incógnitas e $B$ a coluna dos termos independentes. Se $A$ for inversível, $X = A^{-1}B$.\n\n## Fórmulas e condições\n\n| Operação | Condição |\n|---|---|\n| $A + B$ | mesma ordem |\n| $A_{m \\times n} B_{n \\times p}$ | colunas de $A$ = linhas de $B$; resultado $m \\times p$ |\n| $AB = BA$ | não vale em geral |\n| $A^{-1}$ | só se $A$ é quadrada e $\\det A \\neq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: lei de formação\n\nConstrua $A = (a_{ij})_{2 \\times 3}$ com $a_{ij} = 2i - j$.\n\n$$A = \\begin{pmatrix} 1 & 0 & -1 \\\\ 3 & 2 & 1 \\end{pmatrix}$$\n\n### Exemplo 2: produto e não comutatividade\n\nSejam $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$ e $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 2 \\end{pmatrix}$.\n\n$$AB = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix} \\qquad BA = \\begin{pmatrix} 3 & 6 \\\\ 1 & 4 \\end{pmatrix}$$\n\nPrimeiro elemento de $AB$: $1 \\cdot 3 + 2 \\cdot 1 = 5$. Como $AB \\neq BA$, a ordem importa.\n\n### Exemplo 3: existência do produto\n\nSe $A$ é $2 \\times 3$ e $B$ é $3 \\times 4$, então $AB$ existe e é $2 \\times 4$; $BA$ não existe (4 colunas em $B$, 2 linhas em $A$).\n\n### Exemplo 4: inversa\n\nPara $A = \\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$: $ad - bc = 6 - 5 = 1$, logo\n\n$$A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$$\n\nConferindo, $AA^{-1} = I$.\n\n### Exemplo 5: aplicação com tabela\n\nUma loja vende camisetas a 30 reais e bonés a 20 reais. Nas semanas 1 e 2 vendeu, respectivamente, 10 camisetas e 5 bonés, e 8 camisetas e 12 bonés. O faturamento de cada semana é o produto:\n\n$$\\begin{pmatrix} 10 & 5 \\\\ 8 & 12 \\end{pmatrix}\\begin{pmatrix} 30 \\\\ 20 \\end{pmatrix} = \\begin{pmatrix} 400 \\\\ 480 \\end{pmatrix}$$\n\n### Exemplo 6: produto nulo sem fatores nulos\n\n$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}\\begin{pmatrix} 1 & -1 \\\\ -1 & 1 \\end{pmatrix} = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$, embora nenhuma das duas seja nula.\n\n## Aplicações práticas\n\n- Planilhas e tabelas de dados são matrizes.\n- Computação gráfica usa produtos de matrizes para girar, ampliar e mover imagens.\n- Criptografia simples (como a cifra de Hill) codifica mensagens multiplicando por uma matriz inversível.\n\n## Erros comuns\n\n- Multiplicar matrizes elemento a elemento.\n- Supor $AB = BA$.\n- Tentar multiplicar matrizes de ordens incompatíveis.\n- Confundir $a_{ij}$ (linha $i$, coluna $j$) com $a_{ji}$.\n- Calcular a inversa de matriz com determinante zero.\n\n## Pontos importantes para provas\n\n- Confira a compatibilidade de ordens antes de multiplicar.\n- Questões contextualizadas multiplicam tabela de quantidades por tabela de preços.\n- Leis de formação $a_{ij}$ e transposta aparecem em itens de concurso.\n- Inversa $2 \\times 2$: troque a diagonal principal, troque o sinal da secundária e divida pelo determinante.\n\n## Em resumo\n\n- Matriz $m \\times n$: $m$ linhas e $n$ colunas; elemento $a_{ij}$.\n- Soma: mesma ordem, posição a posição.\n- Produto: linha por coluna; exige colunas de $A$ = linhas de $B$; não comutativo.\n- Identidade é o elemento neutro do produto.\n- Inversa existe só para matriz quadrada com determinante não nulo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.5: Matrices and Matrix Operations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "19f2971b-4602-48d5-81d3-85f7f898d65b",
+   "topic_key": "matematica.avancados.matrizes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0008",
+   "slug": "matematica-determinantes-e-regra-de-cramer",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Determinantes: cálculo, propriedades, Cramer e área de triângulo",
+   "body_md": "## Ideia central\n\nO **determinante** é um número associado a cada matriz **quadrada**. Ele indica se a matriz tem inversa (determinante diferente de zero), se um sistema linear tem solução única e mede áreas e volumes. Para ordens 2 e 3 há regras práticas de cálculo; para ordens maiores, usam-se propriedades e o desenvolvimento de Laplace.\n\n## Explicação\n\n### Ordem 2\n\n$$\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc$$\n\n(produto da diagonal principal menos produto da diagonal secundária).\n\n### Ordem 3: regra de Sarrus\n\nPara $A = \\begin{pmatrix} a & b & c \\\\ d & e & f \\\\ g & h & i \\end{pmatrix}$:\n\n$$\\det A = aei + bfg + cdh - ceg - afh - bdi$$\n\nNa prática, repetem-se as duas primeiras colunas à direita, somam-se os produtos das três diagonais \"descendo\" e subtraem-se os das três \"subindo\". A regra de Sarrus vale **somente para ordem 3**.\n\n### Desenvolvimento de Laplace\n\nO **cofator** de $a_{ij}$ é $A_{ij} = (-1)^{i+j}D_{ij}$, em que $D_{ij}$ é o determinante da matriz sem a linha $i$ e a coluna $j$. Escolhendo uma fila (linha ou coluna):\n\n$$\\det A = \\sum_{j} a_{ij}A_{ij}$$\n\nEscolha a fila com mais zeros para economizar contas. Funciona para qualquer ordem.\n\n### Propriedades\n\nPara matrizes quadradas de ordem $n$:\n\n- Fila (linha ou coluna) toda nula: $\\det = 0$.\n- Duas filas paralelas iguais ou proporcionais: $\\det = 0$.\n- Trocar duas filas paralelas de lugar **troca o sinal**.\n- Multiplicar **uma** fila por $k$ multiplica o determinante por $k$; por isso $\\det(kA) = k^{n}\\det A$.\n- $\\det(A^{t}) = \\det A$.\n- $\\det(AB) = \\det A \\cdot \\det B$ (teorema de Binet).\n- Se $A$ é inversível, $\\det(A^{-1}) = \\dfrac{1}{\\det A}$.\n- Somar a uma fila um múltiplo de outra paralela **não altera** o determinante (base do escalonamento).\n- Matriz triangular: o determinante é o produto da diagonal principal.\n\nAtenção: em geral, $\\det(A + B) \\neq \\det A + \\det B$.\n\n### Determinante e sistemas: regra de Cramer\n\nNum sistema linear de $n$ equações e $n$ incógnitas com matriz dos coeficientes $A$:\n\n- Se $D = \\det A \\neq 0$, o sistema é **possível e determinado**, e cada incógnita é $x_{k} = D_{k}/D$, em que $D_{k}$ é o determinante obtido trocando a coluna $k$ pela coluna dos termos independentes.\n- Se $D = 0$, a regra de Cramer **não se aplica**: o sistema pode ser impossível ou indeterminado, e é preciso escalonar para decidir.\n\n### Determinante e área\n\nA área do triângulo de vértices $(x_{1}, y_{1})$, $(x_{2}, y_{2})$ e $(x_{3}, y_{3})$ é\n\n$$\\text{Área} = \\frac{\\lvert D\\rvert}{2}, \\qquad D = \\det\\begin{pmatrix} x_{1} & y_{1} & 1 \\\\ x_{2} & y_{2} & 1 \\\\ x_{3} & y_{3} & 1 \\end{pmatrix}$$\n\nSe $D = 0$, os três pontos estão **alinhados**.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $ad - bc$ | ordem 2 |\n| Sarrus | só ordem 3 |\n| $\\det(kA) = k^{n}\\det A$ | ordem $n$ |\n| $\\det(AB) = \\det A \\det B$ | ambas quadradas de mesma ordem |\n| Cramer | $\\det A \\neq 0$ |\n| $A$ inversível | $\\det A \\neq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: ordem 2\n\n$\\det\\begin{pmatrix} 3 & -2 \\\\ 4 & 5 \\end{pmatrix} = 15 - (-8) = 23$.\n\n### Exemplo 2: Sarrus\n\n$$\\det\\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & -1 & 4 \\\\ 2 & 1 & 1 \\end{pmatrix}$$\n\nDiagonais descendentes: $1 \\cdot (-1) \\cdot 1 + 2 \\cdot 4 \\cdot 2 + 0 \\cdot 3 \\cdot 1 = -1 + 16 + 0 = 15$. Ascendentes: $0 \\cdot (-1) \\cdot 2 + 1 \\cdot 4 \\cdot 1 + 2 \\cdot 3 \\cdot 1 = 0 + 4 + 6 = 10$. $\\det = 15 - 10 = 5$.\n\n### Exemplo 3: propriedades\n\nSe $A$ é $3 \\times 3$ e $\\det A = 4$: $\\det(2A) = 2^{3} \\cdot 4 = 32$; $\\det(A^{t}) = 4$; $\\det(A^{-1}) = \\frac{1}{4}$; $\\det(A^{2}) = 16$.\n\n### Exemplo 4: Cramer\n\nResolva $2x + 3y = 8$ e $x - y = -1$.\n\n1. $D = 2 \\cdot (-1) - 3 \\cdot 1 = -5$.\n2. $D_{x} = 8 \\cdot (-1) - 3 \\cdot (-1) = -5$; $D_{y} = 2 \\cdot (-1) - 8 \\cdot 1 = -10$.\n3. $x = 1$ e $y = 2$.\n\n### Exemplo 5: parâmetro\n\nPara que $k$ o sistema $kx + 2y = 1$, $2x + ky = 3$ tem solução única? $D = k^{2} - 4 \\neq 0$, ou seja, $k \\neq 2$ e $k \\neq -2$. Para $k = \\pm 2$ é preciso escalonar: com $k = 2$, as equações $2x + 2y = 1$ e $2x + 2y = 3$ são incompatíveis (impossível).\n\n### Exemplo 6: alinhamento e área\n\nOs pontos $(1, 1)$, $(4, 2)$ e $(2, 5)$:\n\n$$D = 1(2 - 5) - 1(4 - 2) + 1(20 - 4) = -3 - 2 + 16 = 11$$\n\nÁrea $= \\frac{11}{2} = 5{,}5$. Como $D \\neq 0$, não estão alinhados.\n\n## Aplicações práticas\n\n- Verificar se um sistema de equações de um problema tem solução única.\n- Cálculo de áreas de terrenos a partir das coordenadas dos vértices.\n- Em computação gráfica, o sinal do determinante indica se uma transformação inverte a orientação de uma figura.\n\n## Erros comuns\n\n- Aplicar Sarrus a matrizes $4 \\times 4$.\n- Calcular $\\det(2A)$ como $2\\det A$.\n- Usar Cramer com $D = 0$ e concluir algo sobre o sistema.\n- Esquecer o fator $(-1)^{i+j}$ nos cofatores.\n- Achar que o determinante de uma soma é a soma dos determinantes.\n\n## Pontos importantes para provas\n\n- Fila nula, filas iguais ou proporcionais: determinante zero, sem contas.\n- $\\det(kA) = k^{n}\\det A$ é pegadinha clássica.\n- Determinante zero: matriz sem inversa e sistema sem solução única.\n- Área de triângulo por coordenadas: metade do módulo do determinante.\n\n## Em resumo\n\n- Determinante: número associado a matriz quadrada.\n- Ordem 2: $ad - bc$; ordem 3: Sarrus; qualquer ordem: Laplace.\n- Propriedades evitam contas: filas nulas, iguais, proporcionais, trocas e múltiplos.\n- $\\det A \\neq 0$: inversa existe e o sistema $AX = B$ tem solução única (Cramer).\n- Área de triângulo $= \\lvert D\\rvert/2$; $D = 0$ indica pontos alinhados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.8: Solving Systems with Cramer's Rule.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.5: Matrices and Matrix Operations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "19f2971b-4602-48d5-81d3-85f7f898d65b",
+   "topic_key": "matematica.avancados.determinantes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
