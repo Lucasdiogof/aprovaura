@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:aura/features/flashcards/data/flashcard_offline_store.dart';
@@ -253,6 +254,60 @@ void main() {
       ]);
       expect([for (final e in await tabA.pending()) e.id], ['a1']);
       expect([for (final e in await other.pending()) e.id], ['b1']);
+    },
+  );
+
+  test(
+    'diario local pre-existente (formato do commit 7bac991a) e lido e continua valido com o lock',
+    () async {
+      SharedPreferences.setMockInitialValues({
+        '${FlashcardOfflineStore.journalPrefix}legacy-A': jsonEncode({
+          'pending': [
+            {
+              'id': 'old-1',
+              'flashcard_id': 'FC-x-1',
+              'grade': 3,
+              'reviewed_at': '2027-01-01T10:00:00.000Z',
+              'content_version': 1,
+              'owner_id': 'legacy-A',
+            },
+            {
+              'id': 'old-2',
+              'flashcard_id': 'FC-x-2',
+              'grade': 1,
+              'reviewed_at': '2027-01-01T10:01:00.000Z',
+              'content_version': 1,
+              'owner_id': 'legacy-A',
+            },
+          ],
+          'rejected': {
+            'old-0': {
+              'reason': 'flashcard_unavailable',
+              'event': {'id': 'old-0'},
+            },
+          },
+        }),
+      });
+      final prefs = await SharedPreferences.getInstance();
+      final store = FlashcardOfflineStore(
+        prefs,
+        'legacy-A',
+        reloadBeforeEach: true,
+        tabLock: _Locks().call,
+      );
+      expect([for (final e in await store.pending()) e.id], ['old-1', 'old-2']);
+      expect((await store.rejected()).keys, ['old-0']);
+      await store.reconcile(
+        const FlashcardReviewReceipt(
+          accepted: {'old-1'},
+          duplicates: {},
+          rejected: {},
+        ),
+      );
+      expect([for (final e in await store.pending()) e.id], ['old-2']);
+      expect((await store.rejected()).keys, [
+        'old-0',
+      ], reason: 'rejeicao nunca some');
     },
   );
 }
