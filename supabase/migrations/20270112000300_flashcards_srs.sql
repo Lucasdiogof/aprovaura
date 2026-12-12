@@ -39,7 +39,21 @@ create table public.flashcard_translations (
   front_md text not null check (length(front_md) between 1 and 600 and btrim(front_md)<>''),
   back_md text not null check (length(back_md) between 1 and 2000 and btrim(back_md)<>''),
   hint_md text check(length(hint_md)<=600),
+  revision integer not null default 1 check(revision>=1),
+  approved boolean not null default false,
+  reviewed_by uuid,
+  reviewed_at timestamptz,
+  check(not approved or (reviewed_by is not null and reviewed_at is not null)),
   primary key(flashcard_id,locale)
+);
+create table public.flashcard_translation_versions (
+ flashcard_id text not null references public.flashcards(id) on delete restrict,
+ locale text not null check(locale in ('en','es')),
+ revision integer not null check(revision>=1),
+ source_version integer not null check(source_version>=1),
+ record jsonb not null,
+ imported_at timestamptz not null default now(),
+ primary key(flashcard_id,locale,revision)
 );
 create table public.flashcard_versions (
   flashcard_id text not null references public.flashcards(id) on delete restrict,
@@ -85,12 +99,12 @@ create index user_flashcard_reviews_card_idx on public.user_flashcard_reviews(fl
 do $$
 declare t text;
 begin
- foreach t in array array['flashcards','flashcard_categories','flashcard_translations','flashcard_versions','user_flashcard_state','user_flashcard_reviews'] loop
+ foreach t in array array['flashcards','flashcard_categories','flashcard_translations','flashcard_versions','flashcard_translation_versions','user_flashcard_state','user_flashcard_reviews'] loop
    execute format('alter table public.%I enable row level security',t);
    execute format('revoke all on public.%I from public, anon, authenticated, service_role',t);
  end loop;
  -- service role may inspect content but writes only through import/editorial RPCs.
- grant select on public.flashcards, public.flashcard_categories, public.flashcard_translations, public.flashcard_versions to service_role;
+ grant select on public.flashcards, public.flashcard_categories, public.flashcard_translations, public.flashcard_versions, public.flashcard_translation_versions to service_role;
 end $$;
 
 create function app_private.flashcard_require_access() returns uuid
@@ -233,6 +247,46 @@ end $$;
 
 -- Service-only, single record atomic import. Same version and same payload = no-op.
 -- Changes require a higher version, and return the card to human review.
+-- Independent translation import: no base mutation; exact replay is a no-op.
+-- Older source versions are refused; a changed translation needs its own approval.
+create function public.content_upsert_flashcard_translation(p_record jsonb) returns text
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $
+declare fid text:=p_record->>'target_id'; loc text:=p_record->>'locale'; ver int:=(p_record->>'source_version')::int; current_ver int; rev int; payload jsonb;
+begin
+ if jsonb_typeof(p_record) is distinct from 'object' or fid is null or loc is null or loc not in ('en','es') or ver is null or ver<1
+ or coalesce(p_record->>'target_type','')<>'flashcard' or coalesce(p_record->>'record_type','traducao')<>'traducao'
+ or coalesce(p_record->>'review_state','rascunho') not in ('rascunho','revisada_ia')
+ or coalesce(p_record->'published','false')<>'false'::jsonb or coalesce(p_record->'reviewed_by_human','false')<>'false'::jsonb
+ or coalesce(p_record->'human_reviewed_at','null')<>'null'::jsonb
+ or jsonb_typeof(p_record->'front_md') is distinct from 'string' or jsonb_typeof(p_record->'back_md') is distinct from 'string'
+ then raise sqlstate 'PT400' using message='invalid_translation'; end if;
+ perform pg_advisory_xact_lock(hashtextextended('flashcard_import:'||fid,0));
+ select version into current_ver from public.flashcards where id=fid for update;
+ if not found then raise sqlstate 'PT409' using message='flashcard_unavailable'; end if;
+ payload:=jsonb_build_object('front_md',p_record->>'front_md','back_md',p_record->>'back_md','hint_md',p_record->>'hint_md');
+ if exists(select 1 from public.flashcard_translation_versions where flashcard_id=fid and locale=loc and source_version=ver and record=payload)
+ then return 'unchanged'; end if;
+ if ver<>current_ver then raise sqlstate 'PT409' using message='translation_source_version_conflict'; end if;
+ select coalesce(max(revision),0)+1 into rev from public.flashcard_translation_versions where flashcard_id=fid and locale=loc;
+ insert into public.flashcard_translations(flashcard_id,locale,source_version,front_md,back_md,hint_md,revision)
+ values(fid,loc,ver,p_record->>'front_md',p_record->>'back_md',p_record->>'hint_md',rev)
+ on conflict(flashcard_id,locale) do update set source_version=excluded.source_version,front_md=excluded.front_md,back_md=excluded.back_md,hint_md=excluded.hint_md,revision=excluded.revision,approved=false,reviewed_by=null,reviewed_at=null;
+ insert into public.flashcard_translation_versions values(fid,loc,rev,ver,payload,now());
+ return case when rev=1 then 'inserted' else 'updated' end;
+end $;
+
+create function public.content_review_flashcard_translation(p_id text,p_locale text,p_source_version int,p_revision int,p_reviewer uuid,p_approve boolean) returns void
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $
+begin
+ if p_reviewer is null or p_approve is null or not exists(select 1 from auth.users where id=p_reviewer) or not exists(select 1 from public.app_admins where user_id=p_reviewer)
+ then raise sqlstate 'PT400' using message='reviewer_required'; end if;
+ perform pg_advisory_xact_lock(hashtextextended('flashcard_import:'||p_id,0));
+ update public.flashcard_translations t set approved=p_approve,reviewed_by=p_reviewer,reviewed_at=now()
+ where t.flashcard_id=p_id and t.locale=p_locale and t.source_version=p_source_version and t.revision=p_revision
+ and exists(select 1 from public.flashcards f where f.id=p_id and f.version=p_source_version);
+ if not found then raise sqlstate 'PT409' using message='translation_version_conflict'; end if;
+end $;
+
 create function public.content_upsert_flashcard(p_record jsonb) returns text
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
 declare fid text:=p_record->>'id'; node uuid:=(p_record->>'catalog_node_id')::uuid; sub text:=p_record->>'subject';
@@ -259,12 +313,19 @@ begin
  if exists(select 1 from jsonb_array_elements(coalesce(p_record->'references','[]')) r(v) where jsonb_typeof(v)<>'object' or coalesce(v->>'url','') !~ '^https://[^[:space:]]+$') then
    raise sqlstate 'PT400' using message='invalid_reference';
  end if;
- normalized:=p_record-'record_type'-'published'-'reviewed_by_human'-'human_reviewed_at';
+ normalized:=p_record-'record_type'-'published'-'reviewed_by_human'-'human_reviewed_at'-'translations';
  perform pg_advisory_xact_lock(hashtextextended('flashcard_import:'||fid,0));
  select version into oldver from public.flashcards where id=fid for update;
  if found then
    select record into oldrecord from public.flashcard_versions where flashcard_id=fid and version=ver;
-   if oldrecord=normalized then return 'unchanged'; end if;
+   if oldrecord=normalized then
+     if ver=oldver then
+       for tr in select key,value from jsonb_each(coalesce(p_record->'translations','{}')) loop
+         perform public.content_upsert_flashcard_translation(tr.value||jsonb_build_object('target_type','flashcard','target_id',fid,'locale',tr.key,'source_version',ver));
+       end loop;
+     end if;
+     return 'unchanged';
+   end if;
    if ver<=oldver then raise sqlstate 'PT409' using message='flashcard_version_conflict'; end if;
    if exists(select 1 from public.flashcards where id=fid and (catalog_node_id<>node or subject<>sub)) then raise sqlstate 'PT409' using message='flashcard_identity_conflict'; end if;
  end if;
@@ -274,10 +335,8 @@ begin
  insert into public.flashcard_versions(flashcard_id,version,record) values(fid,ver,normalized);
  delete from public.flashcard_categories where flashcard_id=fid;
  insert into public.flashcard_categories select fid,value from jsonb_array_elements_text(p_record->'categories');
- delete from public.flashcard_translations where flashcard_id=fid;
  for tr in select key,value from jsonb_each(coalesce(p_record->'translations','{}')) loop
-   insert into public.flashcard_translations(flashcard_id,locale,source_version,front_md,back_md,hint_md)
-   values(fid,tr.key,ver,tr.value->>'front_md',tr.value->>'back_md',tr.value->>'hint_md');
+   perform public.content_upsert_flashcard_translation(tr.value||jsonb_build_object('target_type','flashcard','target_id',fid,'locale',tr.key,'source_version',ver));
  end loop;
  return case when oldver is null then 'inserted' else 'updated' end;
 end $$;
@@ -349,11 +408,11 @@ begin
  'id',f.id,'catalog_node_id',f.catalog_node_id,'subject',f.subject,'kind',f.kind,'level',f.level,'version',f.version,
  'front_md',coalesce(t.front_md,f.front_md),'back_md',coalesce(t.back_md,f.back_md),
  'hint_md',case when t.locale is null then f.hint_md else t.hint_md end,
- 'requested_locale_served',coalesce(p_locale,'pt-BR')='pt-BR' or t.locale is not null,
+ 'requested_locale_served',coalesce(p_locale,'pt-BR')='pt-BR' or t.locale is not null,'translation_revision',coalesce(t.revision,0),
  'state',s.state,'due_at',s.due_at,'interval_days',coalesce(s.interval_days,0),'ease',coalesce(s.ease,2.50),'reps',coalesce(s.reps,0),'lapses',coalesce(s.lapses,0))
  order by ch.priority,ch.due_at,ch.id),'[]') into result
  from chosen ch join public.flashcards f on f.id=ch.id
- left join public.flashcard_translations t on t.flashcard_id=f.id and t.locale=p_locale and t.source_version=f.version
+ left join public.flashcard_translations t on t.flashcard_id=f.id and t.locale=p_locale and t.source_version=f.version and t.approved
  left join public.user_flashcard_state s on s.user_id=u and s.flashcard_id=f.id;
  return result;
 end $$;
@@ -385,8 +444,47 @@ begin
 end $$;
 
 revoke all on function app_private.flashcard_require_access(), app_private.flashcard_sm2(text,text,integer,integer,integer,integer,integer,timestamptz), app_private.flashcard_replay(uuid,text), app_private.flashcard_advance(uuid,text,uuid[]) from public,anon,authenticated,service_role;
-revoke all on function public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) from public,anon,authenticated,service_role;
-grant execute on function public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) to service_role;
+revoke all on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) from public,anon,authenticated,service_role;
+grant execute on function public.content_upsert_flashcard_translation(jsonb), public.content_review_flashcard_translation(text,text,int,int,uuid,boolean), public.content_upsert_flashcard(jsonb), public.content_review_flashcard(text,integer,uuid,boolean) to service_role;
 revoke all on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) from public,anon,authenticated,service_role;
 grant execute on function public.submit_flashcard_reviews(jsonb), public.get_due_summary(text), public.get_flashcard_overview(text,text), public.get_flashcard_session(uuid,text,text,text,integer,integer), public.set_flashcard_suspended(text,boolean), public.get_flashcard_history(timestamptz,uuid,integer) to authenticated;
+
+-- Validate exact cached content on reconnect; no text or unapproved metadata.
+-- Missing/unpublished/version-mismatched entries are omitted/false.
+create function public.validate_flashcard_session(p_cards jsonb,p_locale text default 'pt-BR') returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $
+declare u uuid:=app_private.flashcard_require_access(); result jsonb;
+begin
+ if jsonb_typeof(p_cards) is distinct from 'array' then raise sqlstate 'PT400' using message='invalid_session'; end if;
+ if jsonb_array_length(p_cards)>100 then raise sqlstate 'PT400' using message='invalid_session'; end if;
+ select coalesce(jsonb_agg(jsonb_build_object('id',f.id,'version',f.version,'translation_revision',coalesce(t.revision,0))),'[]') into result
+ from public.flashcards f left join public.flashcard_translations t on t.flashcard_id=f.id and t.locale=p_locale and t.approved and t.source_version=f.version
+ where f.published and f.id in (select value->>'id' from jsonb_array_elements(p_cards));
+ return result;
+end $;
+
+-- Personal stats only: no full catalog scan, no invented retention rate.
+create function public.get_flashcard_stats(p_category text default null) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $
+declare u uuid:=app_private.flashcard_require_access(); result jsonb; day_start timestamptz:=(date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo'); day_end timestamptz:=(((now() at time zone 'America/Sao_Paulo')::date+1)::timestamp at time zone 'America/Sao_Paulo');
+begin
+ with personal as (
+ select s.* from public.user_flashcard_state s join public.flashcards f on f.id=s.flashcard_id and f.published
+ where s.user_id=u and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
+ ), today as (
+ select r.grade,count(*) n from public.user_flashcard_reviews r join public.flashcards f on f.id=r.flashcard_id and f.published
+ where r.user_id=u and r.reviewed_at>=day_start and r.reviewed_at<day_end
+ and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category)) group by r.grade
+ )
+ select jsonb_build_object('studied',count(*) filter(where first_reviewed_at is not null),
+ 'learned',count(*) filter(where state='review' and not suspended),
+ 'due',count(*) filter(where due_at<=now() and not suspended),
+ 'overdue',count(*) filter(where due_at<day_start and not suspended),
+ 'reviews_today',(select coalesce(sum(n),0) from today),
+ 'grades_today',(select coalesce(jsonb_object_agg(grade,n),'{}') from today)) into result from personal;
+ return result;
+end $;
+revoke all on function public.validate_flashcard_session(jsonb,text),public.get_flashcard_stats(text) from public,anon,authenticated,service_role;
+grant execute on function public.validate_flashcard_session(jsonb,text),public.get_flashcard_stats(text) to authenticated;
+
 notify pgrst,'reload schema';
