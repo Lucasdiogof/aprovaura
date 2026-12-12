@@ -148,4 +148,119 @@ void main() {
     expect(cubit.state, isA<FlashcardSessionError>());
     await cubit.close();
   });
+
+  Future<FlashcardSessionCubit> twoReviews() async {
+    var n = 0;
+    final cubit = FlashcardSessionCubit(
+      runtime,
+      scope,
+      eventId: () => 'fixture-${++n}',
+    );
+    await cubit.load();
+    for (var i = 0; i < 2; i++) {
+      await cubit.reveal();
+      await cubit.grade(FlashcardGrade.good);
+    }
+    return cubit;
+  }
+
+  Future<List<String>> pendingIds() async => [
+    for (final e in await runtime.storeForCurrentUser()!.pending()) e.id,
+  ];
+
+  test(
+    'timeout, partial response and replay never lose or duplicate an event',
+    () async {
+      final cubit = await twoReviews();
+      await cubit.close();
+      // 1) timeout/offline: nothing acknowledged, both events stay queued.
+      await runtime.sync();
+      expect(await pendingIds(), ['fixture-2', 'fixture-3']);
+      // 2) partial answer: only the named UUID leaves the queue.
+      when(() => repo.submit(any())).thenAnswer(
+        (_) async => const Success(
+          FlashcardReviewReceipt(
+            accepted: {'fixture-2'},
+            duplicates: {},
+            rejected: {},
+          ),
+        ),
+      );
+      await runtime.sync();
+      expect(await pendingIds(), ['fixture-3']);
+      // 3) the server already has it (lost response): duplicate = acknowledged.
+      when(() => repo.submit(any())).thenAnswer(
+        (_) async => const Success(
+          FlashcardReviewReceipt(
+            accepted: {},
+            duplicates: {'fixture-3'},
+            rejected: {},
+          ),
+        ),
+      );
+      await runtime.sync();
+      expect(await pendingIds(), isEmpty);
+    },
+  );
+
+  test(
+    'a permanent rejection is kept visible, never silently dropped',
+    () async {
+      final cubit = await twoReviews();
+      await cubit.close();
+      when(() => repo.submit(any())).thenAnswer(
+        (_) async => const Success(
+          FlashcardReviewReceipt(
+            accepted: {'fixture-2'},
+            duplicates: {},
+            rejected: {'fixture-3': 'flashcard_unavailable'},
+          ),
+        ),
+      );
+      await runtime.sync();
+      final store = runtime.storeForCurrentUser()!;
+      expect(await store.pending(), isEmpty);
+      expect((await store.rejected()).keys, ['fixture-3']);
+    },
+  );
+
+  test(
+    'losing Premium removes the card bodies but keeps the reviews',
+    () async {
+      final cubit = await twoReviews();
+      await cubit.close();
+      final store = runtime.storeForCurrentUser()!;
+      when(
+        () => repo.submit(any()),
+      ).thenAnswer((_) async => Error(PremiumRequiredFailure()));
+      await runtime.sync();
+      expect(await store.readSession('pt-BR'), isNull);
+      expect(await pendingIds(), ['fixture-2', 'fixture-3']);
+    },
+  );
+
+  test(
+    'logout removes the deck; the same account gets its queue back',
+    () async {
+      final cubit = await twoReviews();
+      await cubit.close();
+      runtime.wire();
+      final store = runtime.storeForCurrentUser()!;
+      owner = null;
+      accounts.add(null);
+      await Future<void>.delayed(const Duration(milliseconds: 20));
+      owner = 'fixture-user';
+      expect(await store.readSession('pt-BR'), isNull);
+      expect(await pendingIds(), ['fixture-2', 'fixture-3']);
+    },
+  );
+
+  test('another account never sees the queue or the deck', () async {
+    final cubit = await twoReviews();
+    await cubit.close();
+    owner = 'different-user';
+    final other = runtime.storeForCurrentUser()!;
+    expect(await other.pending(), isEmpty);
+    expect(await other.readSession('pt-BR'), isNull);
+  });
 }
