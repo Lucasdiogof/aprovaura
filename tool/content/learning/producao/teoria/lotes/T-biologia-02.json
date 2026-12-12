@@ -1,0 +1,373 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-biologia-02",
+ "frente": "teoria-biologia",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0001",
+   "slug": "biologia-mendel-visao-geral-e-probabilidade",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Leis de Mendel e padrões de herança: método de Mendel e probabilidade",
+   "body_md": "## Ideia central\n\nGregor Mendel, em experimentos com ervilhas publicados em 1866, mostrou que as características hereditárias são transmitidas por **fatores** (hoje chamados genes) que **não se misturam** e se separam na formação dos gametas, seguindo **regras probabilísticas**. Suas conclusões ficaram conhecidas como as **Leis de Mendel** e são a base da genética clássica. Os padrões estudados depois dele, como dominância incompleta, codominância e herança ligada ao sexo, ampliam o modelo sem invalidar seus princípios centrais. Para usar essas regras, é essencial dominar as **operações básicas de probabilidade**.\n\n## O método de Mendel\n\n- **Organismo adequado**: a ervilha (*Pisum sativum*) tem ciclo curto, muitos descendentes, características com formas bem distintas e permite controlar a fecundação (autofecundação ou cruzamento artificial).\n- **Linhagens puras**: antes dos cruzamentos, Mendel garantiu, por várias gerações de autofecundação, que cada linhagem produzia sempre a mesma característica.\n- **Uma característica de cada vez**: depois, combinou duas ou mais.\n- **Contagem e análise matemática**: registrou milhares de descendentes e interpretou proporções.\n\n### Nomenclatura das gerações\n\n- **P** (parental): linhagens puras cruzadas no início.\n- **$F_{1}$** (primeira geração filial): descendentes de P.\n- **$F_{2}$**: descendentes da autofecundação ou do cruzamento entre indivíduos $F_{1}$.\n\n## Visão geral das leis e padrões\n\n| Lei ou padrão | Ideia principal | Proporção típica em $F_{2}$ ou no cruzamento de heterozigotos |\n|---|---|---|\n| Primeira Lei (segregação) | Os dois alelos de um gene se separam nos gametas | 3 : 1 (fenótipos), 1 : 2 : 1 (genótipos) |\n| Segunda Lei (segregação independente) | Genes em cromossomos diferentes se distribuem independentemente | 9 : 3 : 3 : 1 |\n| Dominância incompleta | Heterozigoto intermediário | 1 : 2 : 1 (fenótipos iguais aos genótipos) |\n| Codominância | Heterozigoto expressa os dois alelos | 1 : 2 : 1 |\n| Herança ligada ao X | Gene no cromossomo X; proporções diferem entre os sexos | Depende do sexo |\n\nAs leis valem para genes com segregação mendeliana; ligação gênica, alelos letais e interação entre genes alteram as proporções.\n\n## Probabilidade aplicada à genética\n\n### Regra do \"E\" (produto)\n\nA probabilidade de ocorrerem **dois eventos independentes juntos** é o **produto** das probabilidades:\n\n$$P(A \\text{ e } B) = P(A) \\cdot P(B)$$\n\nExemplo: em $Aa \\times Aa$, a chance de **dois** filhos serem $aa$ é $\\tfrac{1}{4} \\cdot \\tfrac{1}{4} = \\tfrac{1}{16}$.\n\n### Regra do \"OU\" (soma)\n\nA probabilidade de ocorrer **um ou outro** de dois eventos **mutuamente exclusivos** é a **soma**:\n\n$$P(A \\text{ ou } B) = P(A) + P(B)$$\n\nExemplo: em $Aa \\times Aa$, a chance de um filho ter fenótipo dominante ($AA$ ou $Aa$) é $\\tfrac{1}{4} + \\tfrac{2}{4} = \\tfrac{3}{4}$.\n\n### Sexo e ordem\n\n- A probabilidade de um filho ser do sexo masculino ou feminino é, aproximadamente, $\\tfrac{1}{2}$ para cada.\n- Atenção ao enunciado: \"um **menino** afetado\" (dois eventos: sexo **e** fenótipo) é diferente de \"um filho afetado, **sabendo** que é menino\" (só o fenótipo).\n\n### Ordem não especificada\n\nQuando a ordem não importa, é preciso contar as sequências possíveis. Em uma família com 3 filhos, a chance de exatamente 2 meninas e 1 menino é\n\n$$3 \\cdot \\left(\\tfrac{1}{2}\\right)^{2} \\cdot \\tfrac{1}{2} = \\tfrac{3}{8}$$\n\nporque o menino pode ser o primeiro, o segundo ou o terceiro filho.\n\n### Probabilidade condicional\n\nQuando já se sabe algo sobre o indivíduo, o espaço de possibilidades muda. Entre os descendentes de fenótipo dominante de $Aa \\times Aa$, a chance de ser $Aa$ é $\\tfrac{2}{3}$, e não $\\tfrac{1}{2}$.\n\n## Por que o trabalho de Mendel demorou a ser reconhecido\n\nNa época, predominava a ideia de **herança por mistura**, e não se conheciam cromossomos nem meiose. Em 1900, seu trabalho foi redescoberto, e logo depois a observação do comportamento dos cromossomos na meiose deu base física às leis (**teoria cromossômica da herança**).\n\n## Erros comuns\n\n- Somar probabilidades de eventos que devem ocorrer juntos.\n- Esquecer o fator de ordem quando o enunciado não especifica a sequência.\n- Achar que filhos anteriores alteram a probabilidade dos próximos.\n- Esperar que proporções teóricas apareçam exatamente em famílias pequenas.\n\n## Pontos importantes para provas\n\n- Use a regra do \"E\" e do \"OU\" corretamente.\n- Leia com atenção se o sexo faz parte do evento.\n- Reconheça quando aplicar probabilidade condicional.\n- Associe cada padrão de herança à sua proporção típica.\n\n## Em resumo\n\n- Mendel usou linhagens puras de ervilhas, contagem e análise matemática.\n- As leis descrevem a segregação dos alelos e a distribuição independente de genes.\n- Proporções genéticas são probabilidades, que se combinam por produto e soma.\n- Padrões não mendelianos clássicos ampliam o modelo de Mendel.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.1: Mendel's Experiments and the Laws of Probability.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "topic_key": "biologia.genetica.mendel",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0002",
+   "slug": "biologia-primeira-lei-de-mendel",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Primeira Lei de Mendel: segregação dos alelos",
+   "body_md": "## Ideia central\n\nA **Primeira Lei de Mendel**, ou **lei da segregação**, afirma que cada característica é determinada por um par de fatores (alelos) que **se separam** na formação dos gametas, de modo que cada gameta recebe **apenas um** alelo de cada par. Na fecundação, o par se refaz. A base física dessa lei é a **separação dos cromossomos homólogos na meiose**. A lei explica as proporções 3 : 1 e 1 : 2 : 1 observadas em cruzamentos de heterozigotos com dominância completa.\n\n## O experimento clássico\n\nCaracterística: cor da semente da ervilha. Amarela ($A$) domina verde ($a$).\n\n1. **Geração P**: linhagem pura amarela ($AA$) × linhagem pura verde ($aa$).\n2. **$F_{1}$**: 100% amarelas ($Aa$). A característica verde \"desapareceu\", mas não foi perdida.\n3. **$F_{2}$** (autofecundação da $F_{1}$): reapareceram sementes verdes, em proporção próxima de 3 amarelas : 1 verde.\n\nMendel obteve resultados semelhantes para sete características diferentes. Na cor da semente, por exemplo, ele contou 6.022 amarelas e 2.001 verdes, razão de aproximadamente 3,01 : 1.\n\n## Quadro de cruzamento da $F_{2}$\n\n| Gametas | $A$ | $a$ |\n|---|---|---|\n| $A$ | $AA$ | $Aa$ |\n| $a$ | $Aa$ | $aa$ |\n\n| Resultado | Proporção |\n|---|---|\n| Genótipos | 1 $AA$ : 2 $Aa$ : 1 $aa$ |\n| Fenótipos | 3 amarelas : 1 verde |\n| Probabilidade de ser $aa$ | $\\tfrac{1}{4}$ |\n| Probabilidade de fenótipo dominante | $\\tfrac{3}{4}$ |\n\n## Base cromossômica\n\n- Em células diploides, os dois alelos de um gene estão em **cromossomos homólogos**.\n- Na **meiose I**, os homólogos se separam e vão para células diferentes.\n- Cada gameta recebe um cromossomo de cada par e, portanto, um alelo de cada gene.\n- Como a separação é aleatória, um heterozigoto $Aa$ produz gametas $A$ e $a$ em proporção 1 : 1.\n\nMendel deduziu a segregação sem conhecer cromossomos; a observação da meiose confirmou a lei décadas depois.\n\n## Principais tipos de cruzamento (um gene, dominância completa)\n\n| Cruzamento | Genótipos dos filhos | Fenótipos dos filhos |\n|---|---|---|\n| $AA \\times AA$ | 100% $AA$ | 100% dominante |\n| $AA \\times aa$ | 100% $Aa$ | 100% dominante |\n| $AA \\times Aa$ | 1 $AA$ : 1 $Aa$ | 100% dominante |\n| $Aa \\times Aa$ | 1 $AA$ : 2 $Aa$ : 1 $aa$ | 3 dominantes : 1 recessivo |\n| $Aa \\times aa$ | 1 $Aa$ : 1 $aa$ | 1 dominante : 1 recessivo |\n| $aa \\times aa$ | 100% $aa$ | 100% recessivo |\n\nOs cruzamentos $Aa \\times aa$ são os **cruzamentos-teste**: revelam se um indivíduo de fenótipo dominante é homozigoto ou heterozigoto.\n\n## Aplicação em seres humanos\n\nMuitas características e doenças seguem a primeira lei.\n\n### Exemplo: doença autossômica recessiva\n\nUm casal de portadores ($Aa \\times Aa$) de uma doença recessiva:\n\n- Chance de um filho ser afetado: $\\tfrac{1}{4}$.\n- Chance de dois filhos serem afetados: $\\tfrac{1}{4} \\cdot \\tfrac{1}{4} = \\tfrac{1}{16}$.\n- Chance de um filho ser **menino afetado**: $\\tfrac{1}{2} \\cdot \\tfrac{1}{4} = \\tfrac{1}{8}$.\n- Chance de, em três filhos, pelo menos um ser afetado: $1 - \\left(\\tfrac{3}{4}\\right)^{3} = 1 - \\tfrac{27}{64} = \\tfrac{37}{64}$.\n\nO uso do complemento ($1 -$ probabilidade de nenhum) simplifica problemas com \"pelo menos um\".\n\n## Limitações e condições\n\nA proporção 3 : 1 supõe:\n\n- dominância completa;\n- segregação 1 : 1 dos alelos;\n- mesma viabilidade para todos os genótipos;\n- número grande de descendentes (em amostras pequenas, os valores podem se desviar bastante do esperado).\n\nCom alelos letais, dominância incompleta ou codominância, as proporções observadas mudam, mas a segregação dos alelos continua ocorrendo.\n\n## Erros comuns\n\n- Achar que o alelo recessivo \"some\" na $F_{1}$; ele está presente e reaparece na $F_{2}$.\n- Confundir proporção genotípica com fenotípica.\n- Esperar exatamente 3 : 1 em famílias com poucos filhos.\n- Esquecer o fator \"sexo\" quando o enunciado pede \"menino afetado\".\n\n## Pontos importantes para provas\n\n- Monte e interprete o quadro de cruzamento $Aa \\times Aa$.\n- Relacione a lei da segregação à meiose.\n- Use cruzamento-teste para determinar genótipos.\n- Resolva probabilidades com \"e\", \"ou\" e \"pelo menos um\".\n\n## Em resumo\n\n- Cada característica é determinada por um par de alelos que se separam nos gametas.\n- Cada gameta recebe um alelo de cada gene.\n- $Aa \\times Aa$ produz 1 : 2 : 1 em genótipos e 3 : 1 em fenótipos (dominância completa).\n- A base física é a separação dos homólogos na meiose.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.3: Laws of Inheritance.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f60e7769-0be0-4a8e-b2e5-bb84e9163a6f",
+   "topic_key": "biologia.genetica.mendel.primeira_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0003",
+   "slug": "biologia-segunda-lei-de-mendel",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Segunda Lei de Mendel: segregação independente e suas limitações",
+   "body_md": "## Ideia central\n\nA **Segunda Lei de Mendel**, ou **lei da segregação independente**, afirma que os alelos de **genes diferentes** se distribuem nos gametas de forma **independente** uns dos outros. Assim, herdar um alelo de um gene não altera a probabilidade de herdar um alelo de outro gene. Isso vale para genes localizados em **cromossomos diferentes** (ou muito distantes no mesmo cromossomo). Quando dois genes estão **próximos no mesmo cromossomo**, tendem a ser herdados juntos (**ligação gênica**), e a lei não se aplica nos termos originais.\n\n## O experimento clássico\n\nDuas características da ervilha:\n\n- Cor da semente: amarela ($A$) domina verde ($a$).\n- Textura: lisa ($B$) domina rugosa ($b$).\n\n1. **P**: amarela lisa pura ($AABB$) × verde rugosa pura ($aabb$).\n2. **$F_{1}$**: 100% $AaBb$, amarelas e lisas (diíbridos).\n3. **$F_{2}$**: quatro fenótipos, em proporção próxima de **9 : 3 : 3 : 1**.\n\n| Fenótipo | Proporção |\n|---|---|\n| Amarela e lisa | 9/16 |\n| Amarela e rugosa | 3/16 |\n| Verde e lisa | 3/16 |\n| Verde e rugosa | 1/16 |\n\nSurgiram combinações novas (amarela rugosa e verde lisa), mostrando que as características não foram transmitidas \"em bloco\".\n\n## Por que 9 : 3 : 3 : 1\n\nO diíbrido $AaBb$ produz quatro tipos de gametas em proporções iguais: $AB$, $Ab$, $aB$ e $ab$ (cada um com $\\tfrac{1}{4}$). Pela regra do produto, cada característica segue a proporção 3 : 1 independentemente da outra:\n\n$$\\left(\\tfrac{3}{4} + \\tfrac{1}{4}\\right) \\times \\left(\\tfrac{3}{4} + \\tfrac{1}{4}\\right) = \\tfrac{9}{16} + \\tfrac{3}{16} + \\tfrac{3}{16} + \\tfrac{1}{16}$$\n\n## Método prático: separar os genes\n\nEm vez de montar um quadro de 16 casas, calcule cada gene separadamente e multiplique.\n\n### Exemplo 1\n\nCruzamento $AaBb \\times AaBb$. Qual a probabilidade de um descendente $aaBb$?\n\n- $P(aa) = \\tfrac{1}{4}$\n- $P(Bb) = \\tfrac{1}{2}$\n- $P(aaBb) = \\tfrac{1}{4} \\cdot \\tfrac{1}{2} = \\tfrac{1}{8}$\n\n### Exemplo 2\n\nCruzamento $AaBbCc \\times AaBbcc$. Qual a probabilidade de um descendente com fenótipo dominante para as três características?\n\n- $P(A\\_) = \\tfrac{3}{4}$ ($Aa \\times Aa$)\n- $P(B\\_) = \\tfrac{3}{4}$ ($Bb \\times Bb$)\n- $P(C\\_) = \\tfrac{1}{2}$ ($Cc \\times cc$)\n- Resultado: $\\tfrac{3}{4} \\cdot \\tfrac{3}{4} \\cdot \\tfrac{1}{2} = \\tfrac{9}{32}$\n\n### Fórmulas úteis para $n$ genes heterozigotos independentes (autofecundação ou cruzamento de iguais)\n\n| Grandeza | Valor |\n|---|---|\n| Tipos de gametas de um indivíduo | $2^{n}$ |\n| Genótipos possíveis na descendência | $3^{n}$ |\n| Fenótipos possíveis (dominância completa) | $2^{n}$ |\n\nPara $n = 2$: 4 tipos de gametas, 9 genótipos e 4 fenótipos.\n\n## Base cromossômica\n\nNa meiose I, cada par de homólogos se alinha de modo independente dos outros pares. O cromossomo com $A$ pode ir para o mesmo polo do cromossomo com $B$ ou com $b$, com igual chance. Por isso, genes em cromossomos diferentes se distribuem independentemente.\n\n## Limitações: ligação gênica\n\nGenes no **mesmo cromossomo** tendem a ir juntos para o mesmo gameta. Eles só se separam quando ocorre **permutação** (crossing-over) entre eles na meiose.\n\n- Quanto mais **próximos** os genes, menor a frequência de permutação entre eles e mais as combinações parentais predominam.\n- Genes muito distantes no mesmo cromossomo podem se comportar quase como independentes.\n- A **frequência de recombinação** entre dois genes é usada para estimar a distância entre eles em **mapas genéticos**: 1% de recombinação corresponde a 1 unidade de mapa (centimorgan).\n\n### Exemplo\n\nUm diíbrido $AB/ab$ (alelos $A$ e $B$ no mesmo cromossomo) com 20% de recombinação entre os genes produz:\n\n| Gameta | Tipo | Frequência |\n|---|---|---|\n| $AB$ | Parental | 40% |\n| $ab$ | Parental | 40% |\n| $Ab$ | Recombinante | 10% |\n| $aB$ | Recombinante | 10% |\n\nSe fossem independentes, cada tipo teria 25%.\n\nOs genes estudados por Mendel para as combinações analisadas se comportaram como independentes; hoje se sabe que alguns deles estão no mesmo cromossomo, mas suficientemente distantes.\n\n## Erros comuns\n\n- Aplicar a segunda lei a genes ligados próximos.\n- Montar quadros enormes em vez de calcular cada gene separadamente.\n- Confundir número de genótipos ($3^{n}$) com número de fenótipos ($2^{n}$).\n- Esquecer que a proporção 9 : 3 : 3 : 1 exige dominância completa nos dois genes.\n\n## Pontos importantes para provas\n\n- Use a regra do produto, gene a gene.\n- Reconheça a proporção 9 : 3 : 3 : 1 e suas condições.\n- Calcule gametas, genótipos e fenótipos para $n$ genes.\n- Identifique ligação gênica quando as combinações parentais aparecem em excesso.\n\n## Em resumo\n\n- Genes em cromossomos diferentes segregam-se independentemente.\n- $AaBb \\times AaBb$ dá 9 : 3 : 3 : 1 em fenótipos (dominância completa).\n- Calcule cada gene separadamente e multiplique.\n- Genes ligados no mesmo cromossomo violam a independência; a recombinação permite mapeá-los.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.3: Laws of Inheritance.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 13.1: Chromosomal Theory and Genetic Linkage.",
+     "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c141235f-fa2d-4f57-92f6-9155f4e51b24",
+   "topic_key": "biologia.genetica.mendel.segunda_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0004",
+   "slug": "biologia-dominancia-completa",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Dominância completa: o que significa e o que não significa",
+   "body_md": "## Ideia central\n\nNa **dominância completa**, o heterozigoto ($Aa$) tem o **mesmo fenótipo** que o homozigoto dominante ($AA$). O alelo dominante ($A$) \"mascara\" o efeito do recessivo ($a$) naquela característica. Dominância é uma **relação entre dois alelos em um fenótipo específico**. Ela **não** indica que o alelo dominante seja mais frequente na população, mais vantajoso ou que se expresse com maior intensidade. Muitas confusões em provas vêm de atribuir ao termo \"dominante\" significados do uso cotidiano.\n\n## O que dominância completa significa\n\n| Genótipo | Fenótipo |\n|---|---|\n| $AA$ | Dominante |\n| $Aa$ | Dominante (igual ao $AA$) |\n| $aa$ | Recessivo |\n\nExemplos clássicos: cor amarela da semente da ervilha, flor púrpura da ervilha, forma lisa da semente.\n\n### Explicação molecular frequente\n\nMuitos alelos recessivos produzem uma proteína **não funcional** ou nenhuma proteína. Se uma única cópia funcional produz proteína suficiente para o fenótipo normal, o heterozigoto se parece com o homozigoto dominante. Essa situação é chamada **haplossuficiência**.\n\nQuando uma única cópia funcional **não** é suficiente, o heterozigoto pode ter fenótipo intermediário (dominância incompleta) ou alterado.\n\n## O que dominância **não** significa\n\n| Afirmação equivocada | Por que está errada |\n|---|---|\n| \"O alelo dominante é o mais comum\" | Frequência depende da história da população (seleção, deriva, migração). A **polidactilia** pode ser causada por alelo dominante e é rara; o alelo $i$ do sistema ABO, recessivo, é muito comum em várias populações |\n| \"O alelo dominante é melhor\" ou \"mais adaptado\" | A **doença de Huntington** é causada por alelo dominante e é grave. Vantagem depende do ambiente, não da dominância |\n| \"O dominante tende a aumentar até eliminar o recessivo\" | Sem seleção ou outros fatores, as frequências alélicas tendem a se manter (princípio de Hardy-Weinberg) |\n| \"O dominante se expressa com mais intensidade\" | No heterozigoto com dominância completa, o fenótipo é o mesmo do $AA$; intensidade e dominância são conceitos diferentes |\n| \"O recessivo é destruído ou inativado pelo dominante\" | O alelo recessivo permanece intacto e é transmitido a metade dos gametas |\n| \"Dominância é absoluta\" | Pode depender do nível de análise: na anemia falciforme, o alelo S é recessivo para a doença, mas, no nível das proteínas, os dois tipos de hemoglobina estão presentes (codominância molecular) |\n\n## Doenças autossômicas dominantes e recessivas\n\n| Característica | Autossômica dominante | Autossômica recessiva |\n|---|---|---|\n| Genótipo de afetados | $AA$ ou $Aa$ (geralmente $Aa$) | $aa$ |\n| Pais de afetados | Em geral, pelo menos um afetado | Muitas vezes, ambos normais (portadores) |\n| Gerações | Tende a aparecer em todas | Pode \"pular\" gerações |\n| Exemplos | Doença de Huntington, acondroplasia, polidactilia (algumas formas) | Fibrose cística, fenilcetonúria, albinismo, anemia falciforme |\n\nNa doença de Huntington, os sintomas costumam surgir na vida adulta, muitas vezes depois de a pessoa já ter tido filhos, o que contribui para que o alelo seja transmitido mesmo sendo prejudicial.\n\n## Problema-exemplo\n\nUm homem afetado por uma doença autossômica dominante, heterozigoto ($Aa$), tem filhos com uma mulher não afetada ($aa$).\n\n- Probabilidade de um filho ser afetado: $\\tfrac{1}{2}$.\n- Probabilidade de dois filhos serem ambos não afetados: $\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}$.\n\nSe ambos os pais forem afetados e heterozigotos ($Aa \\times Aa$), a probabilidade de um filho **não** ser afetado é $\\tfrac{1}{4}$.\n\n## Relação com outros padrões\n\n| Padrão | Heterozigoto |\n|---|---|\n| Dominância completa | Igual ao homozigoto dominante |\n| Dominância incompleta | Intermediário |\n| Codominância | Expressa os dois alelos |\n| Sobredominância | Supera os dois homozigotos em algum aspecto (vantagem do heterozigoto) |\n\n## Erros comuns\n\n- Associar \"dominante\" a \"frequente\", \"forte\" ou \"melhor\".\n- Supor que dois pais com fenótipo dominante não podem ter filho recessivo.\n- Achar que, em doença dominante, todos os filhos de um afetado serão afetados.\n- Confundir dominância com penetrância.\n\n## Pontos importantes para provas\n\n- Defina dominância completa pela igualdade fenotípica entre $AA$ e $Aa$.\n- Refute afirmações que confundem dominância com frequência ou vantagem.\n- Compare heranças autossômicas dominantes e recessivas em heredogramas.\n- Calcule probabilidades em famílias com doenças dominantes.\n\n## Em resumo\n\n- Na dominância completa, $Aa$ tem o mesmo fenótipo que $AA$.\n- Frequentemente, o alelo recessivo produz proteína não funcional e uma cópia normal basta.\n- Dominância não significa frequência, vantagem ou maior intensidade.\n- O alelo recessivo persiste no heterozigoto e é transmitido.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1c0394e3-ac5b-4b78-8e22-424c8d2eef2c",
+   "topic_key": "biologia.genetica.mendel.dominancia_completa",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0005",
+   "slug": "biologia-dominancia-incompleta",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Dominância incompleta: fenótipo intermediário",
+   "body_md": "## Ideia central\n\nNa **dominância incompleta** (ou herança intermediária), o heterozigoto tem um **fenótipo intermediário** entre os dos dois homozigotos. Nenhum dos alelos é completamente dominante sobre o outro. Como cada genótipo produz um fenótipo diferente, as proporções **fenotípicas** passam a ser iguais às **genotípicas**: o cruzamento entre dois heterozigotos produz 1 : 2 : 1, e não 3 : 1.\n\n## Exemplo clássico: boca-de-leão e maravilha\n\nEm plantas como a boca-de-leão, a cor da flor é determinada por dois alelos: $C^{V}$ (vermelho) e $C^{B}$ (branco).\n\n| Genótipo | Fenótipo |\n|---|---|\n| $C^{V}C^{V}$ | Vermelha |\n| $C^{V}C^{B}$ | Rosa |\n| $C^{B}C^{B}$ | Branca |\n\n### Cruzamentos\n\n1. Vermelha × branca ($C^{V}C^{V} \\times C^{B}C^{B}$): $F_{1}$ 100% rosa ($C^{V}C^{B}$).\n2. Rosa × rosa ($C^{V}C^{B} \\times C^{V}C^{B}$):\n\n| Gametas | $C^{V}$ | $C^{B}$ |\n|---|---|---|\n| $C^{V}$ | $C^{V}C^{V}$ (vermelha) | $C^{V}C^{B}$ (rosa) |\n| $C^{B}$ | $C^{V}C^{B}$ (rosa) | $C^{B}C^{B}$ (branca) |\n\nResultado: 1 vermelha : 2 rosas : 1 branca.\n\n3. Rosa × branca: 1 rosa : 1 branca.\n\n### Por que não é \"mistura\"\n\nO fato de a $F_{2}$ voltar a apresentar flores vermelhas e brancas mostra que os alelos **não se misturaram**: eles se mantiveram distintos e voltaram a se separar. O fenótipo é intermediário, mas a herança continua sendo **particulada**, como Mendel propôs.\n\n## Explicação molecular\n\nUma explicação comum: o alelo $C^{V}$ produz uma enzima envolvida na síntese do pigmento vermelho, e $C^{B}$ produz enzima não funcional. Com duas cópias de $C^{V}$, há muito pigmento (vermelho); com uma cópia, há aproximadamente metade (rosa); sem cópias funcionais, não há pigmento (branco). Ou seja, uma única cópia **não é suficiente** para o fenótipo completo, o que caracteriza um **efeito de dose**.\n\n## Outros exemplos\n\n- **Galinhas andaluzas**: cruzamento de aves pretas com brancas produz aves de plumagem cinza-azulada; a $F_{2}$ apresenta 1 preta : 2 azuladas : 1 branca.\n- **Hipercolesterolemia familiar**: em seres humanos, heterozigotos para alelos alterados do receptor de LDL têm colesterol elevado, e homozigotos têm níveis muito mais altos e manifestações mais graves, um padrão de dose semelhante ao de dominância incompleta.\n\n## Dominância incompleta × codominância\n\n| Característica | Dominância incompleta | Codominância |\n|---|---|---|\n| Fenótipo do heterozigoto | Intermediário, diferente dos dois homozigotos | Apresenta **ambos** os fenótipos dos homozigotos, lado a lado |\n| Exemplo | Flor rosa (vermelha × branca) | Grupo sanguíneo AB; gado ruão (pelos vermelhos e brancos misturados) |\n| Proporção de heterozigotos × heterozigotos | 1 : 2 : 1 | 1 : 2 : 1 |\n\nA distinção nem sempre é nítida: depende de como o fenótipo é observado. Uma flor rosa vista a olho nu parece intermediária; se cada célula tivesse uma cor diferente, o padrão seria descrito como codominância.\n\n## Problema-exemplo\n\nEm uma espécie com dominância incompleta para a cor da flor, cruzam-se duas plantas rosas. Entre 200 descendentes, quantos se espera de cada cor?\n\n- Vermelhas: $\\tfrac{1}{4} \\cdot 200 = 50$\n- Rosas: $\\tfrac{2}{4} \\cdot 200 = 100$\n- Brancas: $\\tfrac{1}{4} \\cdot 200 = 50$\n\nQual a probabilidade de dois descendentes serem ambos rosa? $\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}$.\n\n## Erros comuns\n\n- Aplicar a proporção 3 : 1 a casos de dominância incompleta.\n- Interpretar o fenótipo intermediário como \"mistura\" dos alelos.\n- Representar os alelos como maiúsculo e minúsculo, sugerindo dominância completa.\n- Confundir dominância incompleta com codominância.\n\n## Pontos importantes para provas\n\n- Reconheça a dominância incompleta pelo fenótipo intermediário e pela proporção 1 : 2 : 1.\n- Monte cruzamentos com notação adequada ($C^{V}$, $C^{B}$).\n- Diferencie dominância incompleta e codominância.\n- Explique por que a herança continua sendo particulada.\n\n## Em resumo\n\n- O heterozigoto tem fenótipo intermediário entre os homozigotos.\n- Fenótipos e genótipos apresentam as mesmas proporções: 1 : 2 : 1.\n- Os alelos não se misturam; voltam a se separar na geração seguinte.\n- Frequentemente se explica por efeito de dose do produto gênico.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "58559535-fd80-4280-be81-84c7eedf4ebd",
+   "topic_key": "biologia.genetica.mendel.dominancia_incompleta",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0006",
+   "slug": "biologia-codominancia-sistema-abo",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Codominância e alelos múltiplos: sistema ABO e MN",
+   "body_md": "## Ideia central\n\nNa **codominância**, os dois alelos de um heterozigoto **se expressam plenamente e ao mesmo tempo**: o fenótipo do heterozigoto mostra as características dos dois homozigotos, e não um meio-termo. O exemplo mais estudado em seres humanos é o **sistema sanguíneo ABO**, que combina codominância com **alelos múltiplos**. Outro exemplo é o **sistema MN**, de codominância simples, com dois alelos.\n\n## Sistema MN\n\nDois alelos: $L^{M}$ e $L^{N}$, que determinam antígenos diferentes na superfície das hemácias.\n\n| Genótipo | Antígenos nas hemácias | Grupo |\n|---|---|---|\n| $L^{M}L^{M}$ | M | M |\n| $L^{M}L^{N}$ | M e N | MN |\n| $L^{N}L^{N}$ | N | N |\n\nO heterozigoto apresenta os **dois** antígenos. Cruzamento $L^{M}L^{N} \\times L^{M}L^{N}$: 1 M : 2 MN : 1 N.\n\n## Sistema ABO\n\n### Alelos e genótipos\n\n- $I^{A}$: determina o antígeno A.\n- $I^{B}$: determina o antígeno B.\n- $i$: não determina antígeno A nem B.\n- $I^{A}$ e $I^{B}$ são **codominantes** entre si; ambos **dominam** $i$.\n\n| Grupo | Genótipos | Antígenos nas hemácias | Anticorpos no plasma |\n|---|---|---|---|\n| A | $I^{A}I^{A}$, $I^{A}i$ | A | Anti-B |\n| B | $I^{B}I^{B}$, $I^{B}i$ | B | Anti-A |\n| AB | $I^{A}I^{B}$ | A e B | Nenhum (anti-A e anti-B ausentes) |\n| O | $ii$ | Nenhum | Anti-A e anti-B |\n\n### Transfusões\n\nO principal cuidado é que os anticorpos do **receptor** não reajam com os antígenos das hemácias do **doador**, o que provocaria aglutinação.\n\n| Receptor | Pode receber hemácias de |\n|---|---|\n| A | A, O |\n| B | B, O |\n| AB | A, B, AB, O |\n| O | O |\n\nPor isso, o grupo O é chamado \"doador universal\" e o AB \"receptor universal\" **para hemácias**, no sistema ABO. Na prática, a compatibilidade também considera o fator Rh e outros testes, e as decisões são feitas pelos serviços de hemoterapia.\n\n## Fator Rh (comparação)\n\nO sistema Rh é, de forma simplificada, determinado por um gene com dominância completa: $R\\_$ é Rh positivo (tem o antígeno) e $rr$ é Rh negativo. Uma pessoa Rh negativo pode produzir anticorpos anti-Rh após exposição a hemácias Rh positivo. Na gestação, isso pode afetar um segundo filho Rh positivo de mãe Rh negativo sensibilizada (**doença hemolítica do recém-nascido**), o que é prevenido com acompanhamento pré-natal.\n\n## Problemas-exemplo\n\n### 1. Pais A e B com filho O\n\nPai A e mãe B têm um filho O ($ii$). Logo, o pai é $I^{A}i$ e a mãe é $I^{B}i$. Para o próximo filho:\n\n| Gametas | $I^{B}$ | $i$ |\n|---|---|---|\n| $I^{A}$ | $I^{A}I^{B}$ (AB) | $I^{A}i$ (A) |\n| $i$ | $I^{B}i$ (B) | $ii$ (O) |\n\nCada grupo tem probabilidade $\\tfrac{1}{4}$.\n\n### 2. Exclusão de paternidade\n\nMãe O ($ii$) e filho AB ($I^{A}I^{B}$): **impossível**, porque o filho teria de receber um alelo $I^{A}$ ou $I^{B}$ da mãe. Mãe O e filho A: o pai deve ter pelo menos um alelo $I^{A}$; um homem de grupo B ou O não pode ser o pai biológico. Testes de grupo sanguíneo podem **excluir** paternidade, mas não a confirmar; para isso, usam-se testes de DNA.\n\n### 3. Probabilidade combinada\n\nCasal $I^{A}i \\times I^{B}i$. Probabilidade de terem uma **menina** do grupo **O**: $\\tfrac{1}{2} \\cdot \\tfrac{1}{4} = \\tfrac{1}{8}$.\n\n## Fenótipo \"falso O\"\n\nEm casos raros, pessoas com genótipo que incluiria $I^{A}$ ou $I^{B}$ não produzem os antígenos por causa de alterações em **outro gene**, necessário para formar a substância precursora dos antígenos (fenótipo conhecido como **Bombaim**). Elas se comportam como grupo O nos testes. É um exemplo de **interação entre genes** (epistasia) e explica resultados aparentemente \"impossíveis\" em famílias.\n\n## Erros comuns\n\n- Achar que o AB é \"intermediário\" entre A e B.\n- Dizer que uma pessoa pode ter três alelos ABO.\n- Confundir antígenos (nas hemácias) com anticorpos (no plasma).\n- Usar grupo sanguíneo para \"confirmar\" paternidade.\n\n## Pontos importantes para provas\n\n- Diferencie codominância de dominância incompleta.\n- Determine genótipos ABO a partir de famílias.\n- Analise compatibilidade em transfusões pelos antígenos do doador e anticorpos do receptor.\n- Use o sistema ABO para excluir, e não confirmar, paternidade.\n\n## Em resumo\n\n- Na codominância, o heterozigoto expressa os dois alelos.\n- Sistema MN: dois alelos codominantes.\n- Sistema ABO: três alelos; $I^{A}$ e $I^{B}$ codominantes, ambos dominantes sobre $i$.\n- Antígenos estão nas hemácias; anticorpos, no plasma.\n- Transfusões evitam que anticorpos do receptor reajam com antígenos do doador.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c0706ac2-24d8-4fc6-a9b7-a73885687e25",
+   "topic_key": "biologia.genetica.mendel.codominancia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0007",
+   "slug": "biologia-heranca-ligada-ao-sexo",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Herança ligada ao sexo: genes do cromossomo X",
+   "body_md": "## Ideia central\n\nNa **herança ligada ao sexo**, o gene está no **cromossomo X**, em uma região sem correspondente no cromossomo Y. Como, em seres humanos, as mulheres têm dois cromossomos X (XX) e os homens têm um X e um Y (XY), os homens possuem **apenas uma cópia** desses genes. Assim, um alelo recessivo no X se manifesta no homem sempre que estiver presente, o que explica por que condições como a **hemofilia A** e o **daltonismo** são mais frequentes em homens.\n\n## Cromossomos sexuais\n\n- **X**: grande, com muitos genes, inclusive vários sem relação com o sexo (visão de cores, coagulação).\n- **Y**: pequeno, com poucos genes; contém o gene que desencadeia o desenvolvimento dos testículos.\n- X e Y compartilham pequenas regiões homólogas nas extremidades, que se comportam como autossômicas.\n\nPor ter uma só cópia dos genes exclusivos do X, o homem é chamado **hemizigoto** para esses genes.\n\n## Notação e genótipos\n\nPara um gene recessivo ligado ao X, com alelos $X^{H}$ (normal) e $X^{h}$ (condição):\n\n| Sexo | Genótipo | Fenótipo |\n|---|---|---|\n| Mulher | $X^{H}X^{H}$ | Normal |\n| Mulher | $X^{H}X^{h}$ | Normal, portadora |\n| Mulher | $X^{h}X^{h}$ | Afetada |\n| Homem | $X^{H}Y$ | Normal |\n| Homem | $X^{h}Y$ | Afetado |\n\n## Regras de transmissão\n\n- O **pai** transmite seu X a **todas as filhas** e seu Y a **todos os filhos**.\n- O **filho homem** recebe o X **da mãe**.\n- Portanto, um homem afetado **não** transmite a condição ligada ao X aos filhos homens, mas todas as suas filhas recebem o alelo.\n\n## Cruzamentos típicos (recessiva)\n\n### Mãe portadora × pai normal ($X^{H}X^{h} \\times X^{H}Y$)\n\n| Gametas | $X^{H}$ | $Y$ |\n|---|---|---|\n| $X^{H}$ | $X^{H}X^{H}$ (filha normal) | $X^{H}Y$ (filho normal) |\n| $X^{h}$ | $X^{H}X^{h}$ (filha portadora) | $X^{h}Y$ (filho afetado) |\n\n- Entre os **filhos homens**: $\\tfrac{1}{2}$ afetados.\n- Entre as **filhas**: nenhuma afetada; $\\tfrac{1}{2}$ portadoras.\n- Probabilidade de um **descendente** ser **menino afetado**: $\\tfrac{1}{4}$.\n\nAtenção à diferença: \"probabilidade de um filho homem ser afetado\" ($\\tfrac{1}{2}$) não é o mesmo que \"probabilidade de o casal ter um menino afetado\" ($\\tfrac{1}{4}$).\n\n### Mãe normal homozigota × pai afetado ($X^{H}X^{H} \\times X^{h}Y$)\n\n- Todos os filhos homens: normais.\n- Todas as filhas: portadoras.\n\n### Mulher afetada\n\nPara uma mulher ser afetada por condição recessiva ligada ao X, precisa receber $X^{h}$ do pai (que, portanto, é afetado) e da mãe (portadora ou afetada). Por isso, é mais rara.\n\n## Exemplos\n\n| Condição | Tipo | Observações |\n|---|---|---|\n| Daltonismo (para vermelho e verde) | Recessiva ligada ao X | Dificuldade de distinguir certas cores |\n| Hemofilia A | Recessiva ligada ao X | Deficiência de um fator de coagulação; sangramentos prolongados |\n| Distrofia muscular de Duchenne | Recessiva ligada ao X | Degeneração muscular progressiva |\n| Raquitismo hipofosfatêmico | Dominante ligada ao X | Pai afetado transmite a todas as filhas; nenhum filho homem afetado por ele |\n\n### Frequência em homens e mulheres\n\nSe a frequência de um alelo recessivo ligado ao X na população for $q$, a frequência esperada de homens afetados é aproximadamente $q$, e a de mulheres afetadas, aproximadamente $q^{2}$. Com $q = 0{,}08$, espera-se cerca de 8% de homens afetados e $0{,}08^{2} = 0{,}0064$, ou 0,64%, de mulheres. Esse cálculo supõe população em equilíbrio e cruzamentos ao acaso.\n\n## Outras heranças relacionadas ao sexo\n\n- **Herança restrita ao sexo** (ligada ao Y): genes exclusivos do Y passam apenas de pai para filho homem.\n- **Herança influenciada pelo sexo**: genes autossômicos cuja expressão depende do sexo, por influência de hormônios; um exemplo clássico citado em livros é a calvície de padrão masculino, em que o mesmo genótipo pode se manifestar de forma diferente em homens e mulheres. A calvície real tem influência de vários genes.\n- **Herança limitada ao sexo**: genes presentes nos dois sexos, mas expressos em apenas um (produção de leite, por exemplo).\n\n## Inativação do X\n\nNas fêmeas de mamíferos, um dos cromossomos X de cada célula é, em grande parte, **inativado** no início do desenvolvimento, ao acaso. O X inativado forma a **cromatina sexual** (corpúsculo de Barr). Em gatas heterozigotas para um gene de cor no X, isso gera o padrão de manchas de cores diferentes (gatas cálico ou \"três cores\"). Gatos machos com esse padrão são raros e geralmente têm cromossomos sexuais extras (XXY).\n\n## Erros comuns\n\n- Dizer que o pai transmite o X aos filhos homens.\n- Achar que homens podem ser \"portadores\" de condição recessiva ligada ao X.\n- Confundir \"entre os meninos\" com \"entre todos os descendentes\".\n- Considerar que toda característica ligada ao sexo diz respeito a órgãos sexuais.\n\n## Pontos importantes para provas\n\n- Monte cruzamentos com $X^{H}$, $X^{h}$ e $Y$.\n- Explique por que homens são mais afetados por condições recessivas ligadas ao X.\n- Diferencie herança ligada ao X, restrita ao Y e influenciada pelo sexo.\n- Interprete heredogramas com transmissão mãe → filho.\n\n## Em resumo\n\n- Genes ligados ao X têm uma cópia nos homens (hemizigotos) e duas nas mulheres.\n- O pai passa o X às filhas e o Y aos filhos.\n- Condições recessivas ligadas ao X são mais frequentes em homens.\n- Mulheres heterozigotas são portadoras.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 13.2: Chromosomal Basis of Inherited Disorders.",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "6d0f873d-1dcd-4396-a193-fbe5b4476a7d",
+   "topic_key": "biologia.genetica.mendel.ligada_sexo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB02-biologia-0008",
+   "slug": "biologia-heredogramas",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Heredogramas: símbolos, padrões de herança e cálculo de probabilidades",
+   "body_md": "## Ideia central\n\nO **heredograma** (ou genealogia) é uma representação gráfica de uma família ao longo de gerações, usada para estudar como uma característica é herdada. Como não é possível fazer cruzamentos controlados com seres humanos, os heredogramas são a principal ferramenta para **identificar o padrão de herança** (dominante ou recessivo; autossômico ou ligado ao X), **deduzir genótipos** e **calcular probabilidades** para futuros descendentes.\n\n## Símbolos convencionais\n\n| Símbolo | Significado |\n|---|---|\n| Quadrado | Indivíduo do sexo masculino |\n| Círculo | Indivíduo do sexo feminino |\n| Símbolo preenchido | Indivíduo que apresenta a característica estudada |\n| Símbolo vazio | Indivíduo que não apresenta a característica |\n| Linha horizontal entre dois símbolos | Casamento ou união |\n| Linha horizontal dupla | União consanguínea |\n| Linha vertical a partir da união, ligada a uma linha horizontal com os filhos | Descendência, em ordem de nascimento da esquerda para a direita |\n| Algarismos romanos à esquerda (I, II, III) | Gerações |\n| Algarismos arábicos (1, 2, 3) | Indivíduos dentro de cada geração |\n\nAlguns heredogramas usam um ponto no centro do símbolo para indicar portadores conhecidos.\n\n## Como identificar o padrão de herança\n\n### Passo 1: dominante ou recessivo?\n\n- **Pais iguais (ambos sem a característica) com filho diferente (com a característica)** → a característica é **recessiva**. Os pais são heterozigotos e o filho é homozigoto recessivo.\n- **Pais iguais (ambos com a característica) com filho sem a característica** → a característica é **dominante**. Os pais são heterozigotos e o filho é homozigoto recessivo (normal).\n- Se nenhum desses casos aparecer, o heredograma pode ser compatível com mais de um padrão; é preciso analisar outras pistas.\n\n### Passo 2: autossômica ou ligada ao X?\n\nPara características **recessivas**, suspeite de ligação ao X se:\n\n- a maioria dos afetados é do sexo masculino;\n- homens afetados têm, em geral, pais normais e o alelo vem da mãe (portadora);\n- **não** há transmissão de pai para filho homem.\n\nA característica recessiva **não pode** ser ligada ao X se uma **mulher afetada** tiver **pai não afetado**, ou se uma mulher afetada tiver **filho homem não afetado**.\n\nPara características **dominantes ligadas ao X**, um pai afetado tem **todas** as filhas afetadas e **nenhum** filho homem afetado por ele.\n\n### Resumo dos padrões\n\n| Padrão | Pistas típicas |\n|---|---|\n| Autossômico recessivo | Pode \"pular\" gerações; pais normais com filhos afetados; afeta os dois sexos em frequência semelhante; consanguinidade aumenta a chance |\n| Autossômico dominante | Aparece em todas as gerações; afetado tem, em geral, pelo menos um genitor afetado; os dois sexos são afetados |\n| Recessivo ligado ao X | Muito mais homens afetados; transmissão por mães portadoras; sem transmissão pai → filho |\n| Dominante ligado ao X | Pai afetado → todas as filhas afetadas, nenhum filho afetado por ele |\n\n## Exemplo descrito em texto\n\nConsidere a família:\n\n- Geração I: homem 1 e mulher 2, ambos sem a característica.\n- Geração II: filhos do casal I-1 × I-2: um homem (II-1) com a característica, uma mulher (II-2) sem a característica e um homem (II-3) sem a característica.\n\nAnálise:\n\n1. Pais sem a característica tiveram filho com ela → característica **recessiva**.\n2. Com um único filho afetado do sexo masculino, o heredograma é compatível tanto com herança autossômica recessiva quanto com recessiva ligada ao X. Sem outras informações, considera-se, em geral, o modelo autossômico.\n3. No modelo autossômico: I-1 e I-2 são $Aa$; II-1 é $aa$.\n4. A mulher II-2 é normal: pode ser $AA$ ou $Aa$. Probabilidade de ser portadora: $\\tfrac{2}{3}$.\n\n### Cálculo para a próxima geração\n\nSe II-2 se casar com um homem portador ($Aa$), qual a probabilidade de terem um filho afetado?\n\n$$P = P(\\text{II-2 ser } Aa) \\cdot P(aa \\mid Aa \\times Aa) = \\tfrac{2}{3} \\cdot \\tfrac{1}{4} = \\tfrac{1}{6}$$\n\nSe ela se casar com um homem da população geral, a probabilidade depende também da chance de ele ser portador, que precisa ser fornecida ou estimada.\n\n## Estratégia geral de resolução\n\n1. Identifique se a característica é dominante ou recessiva.\n2. Verifique se pode ser ligada ao X.\n3. Escreva os genótipos certos (fenótipos recessivos e pais de afetados).\n4. Deixe indicados os genótipos incertos (por exemplo, $A\\_$) e suas probabilidades.\n5. Calcule a probabilidade pedida multiplicando as etapas independentes.\n\n## Erros comuns\n\n- Concluir \"dominante\" só porque há muitos afetados.\n- Esquecer que o indivíduo normal filho de $Aa \\times Aa$ tem $\\tfrac{2}{3}$ de chance de ser portador.\n- Afirmar ligação ao X com base em poucos homens afetados, sem testar as condições de exclusão.\n- Ignorar o sexo pedido no enunciado (\"filho homem afetado\" versus \"criança afetada\").\n\n## Pontos importantes para provas\n\n- Leia os símbolos corretamente.\n- Use os casos-chave (pais iguais com filho diferente) para decidir entre dominante e recessivo.\n- Teste as condições que excluem herança ligada ao X.\n- Combine probabilidades condicionais com a regra do produto.\n\n## Em resumo\n\n- Heredogramas representam famílias e a transmissão de características.\n- Pais iguais com filho diferente revelam se a característica é dominante ou recessiva.\n- Padrões ligados ao X deixam pistas na distribuição por sexo.\n- Probabilidades combinam genótipos incertos (como $\\tfrac{2}{3}$) com cruzamentos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.1: Mendel's Experiments and the Laws of Probability.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "706f8471-6cd6-403b-8928-773860a47556",
+   "topic_key": "biologia.genetica.mendel.heredogramas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
