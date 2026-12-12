@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aprovaura.app/contratos/learning/1/schema_trilha.json",
+  "title": "Trilha de aprendizado com etapas (registro do lote)",
+  "description": "Espelha `trails/out/tracks_seed.json` / `content_upsert_learning_track`. Etapas aninhadas em `steps`.",
+  "x-contract-version": "1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "slug",
+    "title",
+    "description",
+    "objectives",
+    "subjects",
+    "category",
+    "est_minutes",
+    "status",
+    "version",
+    "requires_human_review",
+    "steps"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "trilha",
+      "x-codigo": "TIPO_REGISTRO_DESCONHECIDO"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 120,
+      "x-codigo": "SLUG_FORMATO_INVALIDO"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 1000
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 300
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$",
+        "description": "Matéria (chave do catálogo); deve ser a matéria do nó."
+      }
+    },
+    "category": {
+      "enum": [
+        "enem",
+        "vestibular",
+        "concurso"
+      ]
+    },
+    "est_minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6000,
+      "x-codigo": "EST_MINUTOS_INVALIDO"
+    },
+    "status": {
+      "enum": [
+        "rascunho",
+        "revisada_ia"
+      ],
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Só rascunho e revisada_ia em lotes novos. aprovada/revisao_humana_pendente/aposentada são setadas pelo fluxo humano existente."
+    },
+    "published": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Sempre false: só o admin publica (admin_set_theory_review)."
+    },
+    "reviewed_by_human": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Proibido true em lote de produção."
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "order_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "x-codigo": "TRILHA_SEM_ETAPAS",
+      "x-codigo-ausente": "TRILHA_SEM_ETAPAS",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "position",
+          "kind",
+          "title",
+          "objective"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1..n contíguo. A posição identifica a etapa (preserva id/progresso)."
+          },
+          "kind": {
+            "enum": [
+              "theory",
+              "practice",
+              "mixed",
+              "review",
+              "assessment",
+              "mock",
+              "flashcards",
+              "error_review"
+            ],
+            "x-codigo": "ETAPA_KIND_INVALIDO",
+            "x-since-values": {
+              "flashcards": "1.1",
+              "error_review": "1.1"
+            },
+            "description": "theory|practice|mixed|review|assessment|mock (1.0). `flashcards` e `error_review` são since 1.1 e o banco atual recusa (check de kind)."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200
+          },
+          "objective": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 300
+          },
+          "node_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+              "x-codigo": "ID_FORMATO_INVALIDO",
+              "description": "Nó do catálogo."
+            }
+          },
+          "sheet_source_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 80
+            },
+            "description": "Fichas por source_id (nunca por slug)."
+          },
+          "practice_target": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "x-codigo": "PRACTICE_TARGET_INVALIDO"
+          },
+          "practice_difficulty": {
+            "enum": [
+              "facil",
+              "medio",
+              "dificil"
+            ]
+          },
+          "est_minutes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 600,
+            "x-codigo": "EST_MINUTOS_INVALIDO"
+          },
+          "prerequisite_positions": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "description": "Posições anteriores (< position)."
+          },
+          "config": {
+            "type": "object",
+            "description": "Livre; chaves usadas: only_practice, reason, positions, review_of_positions, question_count, pass_pct."
+          },
+          "sheet_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            },
+            "x-since": "1.1",
+            "description": "Extensão 1.1: alias de sheet_source_ids (o importador só entende sheet_source_ids; o adaptador converte)."
+          },
+          "flashcard_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^FC-[a-z0-9_]+-[0-9a-f]{8}-[0-9]{4}$"
+            },
+            "x-since": "1.1",
+            "description": "Extensão 1.1: flashcards da etapa. Sem destino no banco."
+          }
+        }
+      }
+    }
+  }
+}

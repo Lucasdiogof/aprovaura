@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aprovaura.app/contratos/learning/1/schema_flashcard.json",
+  "title": "Flashcard (NOVO, sem destino de banco ainda)",
+  "description": "Sem implementação anterior: as tabelas ainda não existem. O adaptador só gera `flashcards_seed.json` validado.",
+  "x-contract-version": "1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "id",
+    "catalog_node_id",
+    "subject",
+    "kind",
+    "front_md",
+    "back_md",
+    "level",
+    "categories",
+    "review_state",
+    "requires_human_review",
+    "version"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "flashcard",
+      "x-codigo": "TIPO_REGISTRO_DESCONHECIDO"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^FC-[a-z0-9_]+-[0-9a-f]{8}-[0-9]{4}$",
+      "x-codigo": "ID_FORMATO_INVALIDO",
+      "description": "`FC-<subject>-<node8>-<nnnn>`; node8 = 8 primeiros hex do catalog_node_id; subject = matéria do nó."
+    },
+    "catalog_node_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "x-codigo": "ID_FORMATO_INVALIDO",
+      "description": "Mesmo UUID do catálogo."
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Matéria (chave do catálogo); deve ser a matéria do nó."
+    },
+    "kind": {
+      "enum": [
+        "conceito",
+        "pergunta_resposta",
+        "formula",
+        "vocabulario",
+        "data",
+        "comparacao",
+        "regra",
+        "erro_frequente"
+      ]
+    },
+    "front_md": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600,
+      "description": "Frente. Markdown restrito + LaTeX."
+    },
+    "back_md": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "description": "Verso. Markdown restrito + LaTeX."
+    },
+    "hint_md": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "level": {
+      "enum": [
+        "fundamental",
+        "intermediario",
+        "avancado"
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "enem",
+          "vestibular",
+          "concurso"
+        ]
+      }
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_-]{2,40}$"
+      }
+    },
+    "source_sheet_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]{0,7}-[a-z0-9_]+-[0-9]{4}$|^[A-Za-z0-9_-]+$",
+      "description": "source_id da ficha de origem (opcional)."
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "schema_referencia.json"
+      }
+    },
+    "review_state": {
+      "enum": [
+        "rascunho",
+        "revisada_ia"
+      ],
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Só rascunho e revisada_ia em lotes novos. aprovada/revisao_humana_pendente/aposentada são setadas pelo fluxo humano existente."
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    },
+    "published": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Sempre false: só o admin publica (admin_set_theory_review)."
+    },
+    "reviewed_by_human": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Proibido true em lote de produção."
+    },
+    "human_reviewed_at": {
+      "const": null,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Proibido preencher em lote de produção."
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "front_md",
+            "back_md"
+          ],
+          "properties": {
+            "front_md": {
+              "type": "string",
+              "maxLength": 600
+            },
+            "back_md": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "hint_md": {
+              "type": "string",
+              "maxLength": 600
+            }
+          }
+        },
+        "es": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "front_md",
+            "back_md"
+          ],
+          "properties": {
+            "front_md": {
+              "type": "string",
+              "maxLength": 600
+            },
+            "back_md": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "hint_md": {
+              "type": "string",
+              "maxLength": 600
+            }
+          }
+        }
+      }
+    }
+  }
+}

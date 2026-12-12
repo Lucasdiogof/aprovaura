@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aprovaura.app/contratos/learning/1/schema_traducao.json",
+  "title": "Tradução (ficha, trilha, etapa ou flashcard)",
+  "description": "Chave: `target_type` + `target_id` + `locale`. `source_version` = versão do conteúdo-fonte traduzido (ficha/flashcard: campo `version`; trilha: `version`). Banco hoje: `theory_sheet_translations` (title+body_md juntos), `learning_track_translations`, `learning_track_step_translations`.",
+  "x-contract-version": "1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "target_type",
+    "target_id",
+    "locale",
+    "source_version"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "traducao",
+      "x-codigo": "TIPO_REGISTRO_DESCONHECIDO"
+    },
+    "target_type": {
+      "enum": [
+        "ficha",
+        "trilha",
+        "etapa",
+        "flashcard"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160,
+      "description": "ficha: source_id; trilha: slug; etapa: `<slug_da_trilha>#<posicao>`; flashcard: id FC-..."
+    },
+    "locale": {
+      "enum": [
+        "en",
+        "es"
+      ]
+    },
+    "source_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "ficha, trilha, etapa. Obrigatório nesses alvos."
+    },
+    "body_md": {
+      "type": "string",
+      "maxLength": 60000,
+      "description": "ficha. Obrigatório."
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1000,
+      "description": "trilha."
+    },
+    "objectives": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 300
+      },
+      "description": "trilha: mesma quantidade que o original."
+    },
+    "objective": {
+      "type": "string",
+      "maxLength": 300,
+      "description": "etapa."
+    },
+    "front_md": {
+      "type": "string",
+      "maxLength": 600,
+      "description": "flashcard. Obrigatório."
+    },
+    "back_md": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "flashcard. Obrigatório."
+    },
+    "hint_md": {
+      "type": "string",
+      "maxLength": 600,
+      "description": "flashcard, opcional."
+    },
+    "review_state": {
+      "enum": [
+        "rascunho",
+        "revisada_ia"
+      ],
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Só rascunho e revisada_ia em lotes novos. aprovada/revisao_humana_pendente/aposentada são setadas pelo fluxo humano existente."
+    },
+    "published": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Sempre false: só o admin publica (admin_set_theory_review)."
+    },
+    "reviewed_by_human": {
+      "const": false,
+      "x-codigo": "ESTADO_PROIBIDO",
+      "description": "Proibido true em lote de produção."
+    }
+  }
+}

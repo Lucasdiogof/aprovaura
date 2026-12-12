@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aprovaura.app/contratos/learning/1/schema_referencia.json",
+  "title": "Referência bibliográfica/normativa",
+  "description": "Objeto usado em `references[]` de fichas e flashcards. Espelha o que o importador grava (`source`, `citation`, `url`); `type` e `verified` são extensões do contrato (não gravadas no banco hoje).",
+  "x-contract-version": "1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source",
+    "citation"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 300,
+      "description": "Nome da obra/norma/órgão."
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 600,
+      "description": "Citação precisa (artigo, página, capítulo)."
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 600,
+      "x-codigo": "REF_URL_NAO_HTTPS",
+      "description": "URL https. Obrigatória para type legislacao|norma_oficial|site_oficial|artigo."
+    },
+    "type": {
+      "enum": [
+        "legislacao",
+        "norma_oficial",
+        "site_oficial",
+        "artigo",
+        "livro",
+        "curricular",
+        "outro"
+      ],
+      "x-since": "1.0",
+      "description": "Tipo da fonte; define se `url` é obrigatória. Padrão: outro."
+    },
+    "verified": {
+      "enum": [
+        "nao_verificada",
+        "verificada",
+        "parcial"
+      ],
+      "description": "Se a fonte foi conferida (não substitui revisão humana)."
+    },
+    "verificacao": {
+      "type": "object",
+      "description": "Registro livre da conferência: data, situacao, metodo, nota."
+    }
+  }
+}
