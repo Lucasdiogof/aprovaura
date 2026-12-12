@@ -1,7 +1,7 @@
 # Relatório de validação de lote
 
 - Contrato suportado: 1.1.0
-- Arquivos: 1; registros: 17
+- Arquivos: 1; registros: 26
 - **Erros: 0**; avisos: 0
 
 ## Por código

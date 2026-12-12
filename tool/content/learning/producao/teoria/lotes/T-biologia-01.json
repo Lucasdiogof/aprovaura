@@ -830,6 +830,459 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0018",
+   "slug": "biologia-genetica-molecular-dna-rna-proteinas",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Genética molecular: DNA, RNA, replicação, transcrição, tradução e mutação",
+   "body_md": "## Ideia central\n\nA informação hereditária está guardada no **DNA** na forma de sequências de **nucleotídeos**. Para ser transmitida, essa informação é copiada pela **replicação**; para ser usada, é transcrita em **RNA** (**transcrição**) e, no caso dos genes que codificam proteínas, traduzida em sequências de aminoácidos (**tradução**). Esse fluxo, DNA → RNA → proteína, é chamado **dogma central** da biologia molecular. Alterações na sequência do DNA são **mutações**, fonte de variação genética.\n\n## DNA e RNA\n\n| Característica | DNA | RNA |\n|---|---|---|\n| Açúcar | Desoxirribose | Ribose |\n| Bases | Adenina (A), guanina (G), citosina (C), timina (T) | A, G, C e **uracila (U)** no lugar da timina |\n| Estrutura típica | Dupla-hélice | Fita simples (pode se dobrar) |\n| Função principal | Armazenar a informação genética | Expressar a informação (RNAm, RNAt, RNAr) e outras funções reguladoras |\n\n### Pareamento de bases\n\nNo DNA, as duas fitas são **complementares** e **antiparalelas**: A pareia com T (duas ligações de hidrogênio) e G pareia com C (três ligações de hidrogênio). Assim, em uma molécula de DNA de fita dupla:\n\n$$\\%A = \\%T \\qquad \\%G = \\%C$$\n\nExemplo: se 30% das bases de um DNA de fita dupla são adenina, então 30% são timina, e os 40% restantes se dividem igualmente: 20% de guanina e 20% de citosina.\n\n## Replicação\n\n- **Semiconservativa**: cada nova molécula tem uma fita antiga (molde) e uma fita nova.\n- A **DNA polimerase** adiciona nucleotídeos complementares ao molde, sempre na mesma direção química da fita nova; por isso, uma das fitas é feita de forma contínua e a outra em fragmentos.\n- Ocorre antes da divisão celular, na fase S da interfase.\n- Mecanismos de revisão e reparo tornam os erros raros, mas não inexistentes.\n\n## Transcrição\n\n- Uma enzima, a **RNA polimerase**, usa uma das fitas do DNA como molde e produz um RNA complementar.\n- Em eucariontes, ocorre no **núcleo**. O RNA mensageiro inicial passa por processamento: recebe proteção nas extremidades e tem removidos os **íntrons** (trechos não codificantes), enquanto os **éxons** são unidos.\n- O mesmo gene pode originar diferentes RNAm por combinações diferentes de éxons (**processamento alternativo**), o que ajuda a explicar por que o número de proteínas pode superar o número de genes.\n\n## Tradução e código genético\n\n- Ocorre nos **ribossomos**, no citoplasma.\n- Cada **códon** (trinca de bases do RNAm) corresponde a um aminoácido ou a um sinal de parada.\n- Há 64 códons: 61 codificam aminoácidos e 3 são de parada (UAA, UAG, UGA). AUG codifica metionina e marca o início.\n- O código é **degenerado** (redundante): vários códons podem codificar o mesmo aminoácido, mas cada códon codifica apenas um aminoácido.\n- É **praticamente universal**: os mesmos códons significam os mesmos aminoácidos em quase todos os seres vivos, o que é uma evidência de ancestralidade comum e permite a biotecnologia.\n- O **RNA transportador** traz cada aminoácido e reconhece o códon pelo **anticódon** complementar.\n\n### Exemplo completo\n\n| Etapa | Sequência |\n|---|---|\n| Fita molde do DNA | 3′ TAC GGA CTT 5′ |\n| RNAm | 5′ AUG CCU GAA 3′ |\n| Anticódons dos RNAt | UAC, GGA, CUU |\n| Aminoácidos | Metionina – prolina – ácido glutâmico |\n\n## Mutações\n\nMutação é qualquer alteração na sequência do DNA.\n\n| Tipo | O que acontece | Possível efeito |\n|---|---|---|\n| Substituição de uma base | Troca de um nucleotídeo | Pode não alterar o aminoácido (silenciosa), trocar um aminoácido ou criar um códon de parada |\n| Inserção ou deleção | Acréscimo ou perda de nucleotídeos | Se não for múltiplo de 3, altera a **fase de leitura** de todos os códons seguintes |\n| Mutações cromossômicas | Alterações de número ou estrutura dos cromossomos | Síndromes como a trissomia do cromossomo 21 |\n\nExemplo: na **anemia falciforme**, uma substituição de base troca um único aminoácido da hemoglobina (ácido glutâmico por valina), alterando a forma das hemácias em condições de baixa oxigenação.\n\nMutações ocorrem espontaneamente, por erros de replicação, ou são induzidas por agentes **mutagênicos** (radiação ultravioleta, raios X, certas substâncias químicas). Só as que ocorrem em células da linhagem germinativa podem ser **herdadas**. Mutações podem ser prejudiciais, neutras ou, raramente, vantajosas em certo ambiente.\n\n## Erros comuns\n\n- Dizer que o RNA tem timina.\n- Achar que todo o DNA codifica proteínas.\n- Confundir códon (no RNAm) com anticódon (no RNAt).\n- Supor que toda mutação é prejudicial ou que mutações surgem \"para\" adaptar o organismo.\n\n## Pontos importantes para provas\n\n- Calcule porcentagens de bases pelo pareamento A–T e G–C.\n- Converta DNA molde → RNAm → aminoácidos com uma tabela do código genético.\n- Explique as propriedades do código: degenerado e praticamente universal.\n- Preveja efeitos de substituições, inserções e deleções.\n\n## Em resumo\n\n- DNA guarda a informação; RNA a expressa.\n- Replicação é semiconservativa; transcrição produz RNA; tradução produz proteínas.\n- Códons de três bases especificam aminoácidos; o código é degenerado e quase universal.\n- Mutações alteram a sequência do DNA e são a fonte primária de variação.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 3.5: Nucleic Acids.",
+     "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 14.3: Basics of DNA Replication.",
+     "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 15.1: The Genetic Code.",
+     "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 15.5: Ribosomes and Protein Synthesis.",
+     "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "2c2c66ad-1bf7-4404-b071-2c92c34d5974",
+   "topic_key": "biologia.genetica.molecular",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0019",
+   "slug": "biologia-biotecnologia",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Biotecnologia: DNA recombinante, PCR, transgênicos, clonagem e edição gênica",
+   "body_md": "## Ideia central\n\n**Biotecnologia** é o uso de seres vivos, células ou moléculas biológicas para produzir bens e serviços. A biotecnologia moderna se apoia na capacidade de **isolar, copiar, cortar, unir, ler e editar** o DNA. Como o código genético é praticamente universal, um gene humano pode ser expresso em uma bactéria, e um gene bacteriano pode ser expresso em uma planta. Essas técnicas têm aplicações em medicina, agricultura, indústria e investigação forense, e também levantam questões éticas, ambientais e regulatórias.\n\n## Ferramentas básicas\n\n| Ferramenta | O que faz | Exemplo de uso |\n|---|---|---|\n| **Enzimas de restrição** | Cortam o DNA em sequências específicas | Preparar fragmentos para clonagem |\n| **DNA ligase** | Une fragmentos de DNA | Inserir um gene em um plasmídeo |\n| **Plasmídeos** (vetores) | Pequenos DNAs circulares de bactérias que se replicam independentemente | Levar um gene para dentro de uma bactéria |\n| **PCR** (reação em cadeia da polimerase) | Copia um trecho específico de DNA milhões de vezes | Diagnóstico, testes forenses, pesquisa |\n| **Eletroforese em gel** | Separa fragmentos de DNA pelo tamanho | Comparar perfis de DNA |\n| **Sequenciamento** | Determina a ordem dos nucleotídeos | Identificar mutações, estudar genomas |\n\n### PCR\n\nCiclos repetidos de três etapas:\n\n1. **Desnaturação**: aquecimento separa as duas fitas.\n2. **Anelamento**: pequenos trechos de DNA (iniciadores) se ligam às extremidades da região-alvo.\n3. **Extensão**: uma DNA polimerase resistente ao calor sintetiza novas fitas.\n\nEm condições ideais, a quantidade da região-alvo **dobra** a cada ciclo. Partindo de uma molécula, após $n$ ciclos tem-se até $2^{n}$ cópias. Com 30 ciclos, $2^{30} \\approx 1{,}07 \\times 10^{9}$, cerca de um bilhão de cópias. Na prática, a eficiência não é perfeita e cai nos ciclos finais.\n\n### Eletroforese\n\nO DNA tem carga negativa (por causa dos fosfatos) e migra em direção ao polo positivo em um gel. Fragmentos **menores** migram **mais longe**. Comparando o padrão de bandas, é possível comparar amostras.\n\n## DNA recombinante e transgênicos\n\n**DNA recombinante** é o DNA formado pela união de sequências de origens diferentes. Exemplo clássico: a produção de **insulina humana** por bactérias.\n\n1. O gene da insulina humana é inserido em um plasmídeo.\n2. O plasmídeo é introduzido em bactérias.\n3. As bactérias se multiplicam e produzem insulina, que é purificada.\n\n**Organismo geneticamente modificado (OGM)** é aquele cujo material genético foi alterado por técnicas de engenharia genética. Quando recebe um gene de outra espécie, é chamado **transgênico**. Exemplos: plantas que produzem uma proteína tóxica para certos insetos (gene da bactéria *Bacillus thuringiensis*) ou que toleram determinados herbicidas.\n\nDebates envolvem: redução do uso de alguns inseticidas, possibilidade de surgimento de pragas e plantas daninhas resistentes, fluxo de genes para espécies aparentadas, rotulagem e dependência econômica de sementes. No Brasil, a liberação de OGMs é avaliada por órgão técnico federal, e a legislação está sujeita a mudanças.\n\n## Clonagem\n\n- **Clonagem molecular**: produção de muitas cópias de um gene.\n- **Clonagem reprodutiva**: produção de um organismo geneticamente quase idêntico a outro. Na técnica de transferência nuclear, o núcleo de uma célula somática é transferido para um ovócito sem núcleo; o embrião é implantado em uma fêmea. A ovelha Dolly (1996) foi o primeiro mamífero clonado a partir de uma célula adulta.\n- O clone não é cópia perfeita: as mitocôndrias vêm do ovócito doador e o ambiente influencia o fenótipo.\n\n## Células-tronco e terapia gênica\n\n- **Células-tronco** podem se dividir e originar outros tipos celulares. As embrionárias podem originar praticamente todos os tipos; as adultas têm potencial mais restrito. Células adultas também podem ser reprogramadas em laboratório para um estado semelhante ao embrionário.\n- **Terapia gênica**: introdução, correção ou desativação de genes para tratar doenças. Há terapias aprovadas para algumas condições, mas muitas aplicações ainda estão em pesquisa.\n\n## Edição gênica\n\nO sistema **CRISPR-Cas9**, adaptado de um mecanismo de defesa bacteriano, usa um RNA-guia para levar uma enzima a um ponto específico do DNA, onde ela faz um corte. A célula repara o corte, o que permite desativar, corrigir ou inserir sequências. A técnica tornou a edição mais precisa e acessível; edições em embriões humanos que possam ser herdadas são alvo de grande debate ético e de restrições.\n\n## Testes de DNA\n\nRegiões do DNA que variam muito entre pessoas permitem comparar amostras em **investigações criminais** e **testes de paternidade**. Em um teste de paternidade, cada banda do filho deve estar presente na mãe ou no suposto pai, porque cada pessoa herda metade do material de cada genitor.\n\n## Erros comuns\n\n- Achar que todo OGM é transgênico (alguns são modificados sem gene de outra espécie).\n- Dizer que o clone é idêntico em tudo ao original, inclusive em comportamento.\n- Supor que fragmentos maiores migram mais na eletroforese.\n- Confundir clonagem molecular com clonagem reprodutiva.\n\n## Pontos importantes para provas\n\n- Etapas da produção de insulina por bactérias.\n- Princípio da PCR e crescimento exponencial do número de cópias.\n- Interpretação de géis de eletroforese em testes de paternidade e forenses.\n- Argumentos científicos e éticos sobre transgênicos, clonagem e edição gênica.\n\n## Em resumo\n\n- Enzimas de restrição cortam, ligases unem e plasmídeos transportam genes.\n- A PCR copia trechos de DNA, dobrando a quantidade a cada ciclo em condições ideais.\n- Transgênicos recebem genes de outras espécies.\n- Clonagem reprodutiva usa transferência nuclear; CRISPR permite editar sequências.\n- Testes de DNA comparam regiões variáveis entre pessoas.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 17.1: Biotechnology.",
+     "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "2c2c66ad-1bf7-4404-b071-2c92c34d5974",
+   "topic_key": "biologia.genetica.biotecnologia",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0020",
+   "slug": "biologia-genetica-conceitos-fundamentais",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Conceitos fundamentais de genética: visão integrada",
+   "body_md": "## Ideia central\n\nA genética usa um vocabulário próprio para descrever como as características são herdadas. Os termos se encaixam em uma sequência lógica: um **gene** ocupa um lugar no cromossomo (**locus**); as versões desse gene são os **alelos**; a combinação de alelos de um indivíduo é o **genótipo**; e a característica observada, que resulta do genótipo e do ambiente, é o **fenótipo**. Indivíduos com dois alelos iguais para um gene são **homozigotos**; com alelos diferentes, **heterozigotos**. Dominar essa rede de conceitos é a base para resolver cruzamentos e heredogramas.\n\n## Mapa dos conceitos\n\n| Conceito | Definição resumida | Exemplo (cor da semente da ervilha) |\n|---|---|---|\n| Gene | Trecho de DNA com informação para um produto funcional | Gene que influencia a cor da semente |\n| Locus | Posição do gene no cromossomo | Ponto específico de um cromossomo |\n| Alelos | Versões diferentes do mesmo gene | $A$ (amarela) e $a$ (verde) |\n| Cromossomos homólogos | Par de cromossomos com os mesmos genes nas mesmas posições, um de cada genitor | Um homólogo traz $A$, o outro traz $a$ |\n| Genótipo | Conjunto de alelos de um indivíduo para o(s) gene(s) considerado(s) | $AA$, $Aa$ ou $aa$ |\n| Fenótipo | Característica observável ou detectável | Semente amarela ou verde |\n| Homozigoto | Dois alelos iguais | $AA$ ou $aa$ |\n| Heterozigoto | Dois alelos diferentes | $Aa$ |\n| Dominante | Alelo que se manifesta no heterozigoto (na dominância completa) | $A$ |\n| Recessivo | Alelo que só se manifesta em homozigose, quando há dominância completa | $a$ |\n\n## Como os conceitos se relacionam\n\n1. Organismos **diploides** têm dois conjuntos de cromossomos, um herdado de cada genitor. Por isso, para cada gene autossômico, há **dois alelos** por indivíduo.\n2. Na formação dos **gametas** (meiose), os homólogos se separam: cada gameta recebe **um alelo** de cada gene.\n3. Na **fecundação**, os alelos de dois gametas se reúnem e formam o genótipo do filho.\n4. O **genótipo**, junto com o **ambiente**, determina o **fenótipo**.\n\n## Notação\n\n- Letras iguais para alelos do mesmo gene; maiúscula para o dominante e minúscula para o recessivo, quando há dominância completa.\n- Em outros padrões de herança, usam-se letras com índices, como $C^{V}$ e $C^{B}$ (cor vermelha e branca) ou $I^{A}$, $I^{B}$ e $i$ (sistema ABO).\n- Para genes no cromossomo X, indica-se o alelo junto ao cromossomo: $X^{H}$, $X^{h}$.\n\n## Cuidados com termos frequentemente confundidos\n\n- **Gene × alelo**: o gene é o \"assunto\" (por exemplo, cor da semente); os alelos são as \"versões\" (amarela ou verde).\n- **Dominante × frequente**: um alelo dominante não é, necessariamente, o mais comum na população. A polidactilia (dedos extras) pode ser causada por alelo dominante e é rara.\n- **Dominante × melhor**: dominância descreve como os alelos se expressam no heterozigoto, não se a característica é vantajosa.\n- **Dominante × \"mais forte\"**: o alelo dominante não \"anula\" o recessivo; o recessivo continua presente e pode ser transmitido.\n- **Hereditário × congênito**: congênito significa presente ao nascimento, o que pode ter causa genética ou ambiental.\n\n## Hereditariedade e ambiente\n\nAlgumas características dependem quase totalmente dos genes (como o grupo sanguíneo ABO); outras dependem muito do ambiente (como o peso corporal) ou da interação entre vários genes e o ambiente (como a altura). Por isso, genótipo **não é destino**: o fenótipo é sempre resultado de uma interação.\n\n## Exemplo integrado\n\nNa ervilha, o alelo $A$ (semente amarela) domina o alelo $a$ (verde).\n\n| Genótipo | Homo ou heterozigoto | Fenótipo | Gametas possíveis |\n|---|---|---|---|\n| $AA$ | Homozigoto dominante | Amarela | Todos $A$ |\n| $Aa$ | Heterozigoto | Amarela | Metade $A$, metade $a$ |\n| $aa$ | Homozigoto recessivo | Verde | Todos $a$ |\n\nDois genótipos diferentes ($AA$ e $Aa$) podem produzir o **mesmo fenótipo**. Para distinguir os dois, usa-se o **cruzamento-teste**, com um indivíduo homozigoto recessivo.\n\n## Erros comuns\n\n- Usar \"gene\" e \"alelo\" como sinônimos.\n- Achar que o heterozigoto tem \"metade\" de cada característica, sempre (isso só ocorre em alguns padrões, como a dominância incompleta).\n- Afirmar que alelo dominante é o mais frequente na população.\n- Esquecer que gametas carregam apenas um alelo de cada gene.\n\n## Pontos importantes para provas\n\n- Reconheça os termos em enunciados e use a notação corretamente.\n- Relacione genótipo, fenótipo e ambiente.\n- Saiba quantos e quais tipos de gametas cada genótipo produz.\n- Distinga genótipos com o mesmo fenótipo por meio do cruzamento-teste.\n\n## Em resumo\n\n- Gene é a unidade de informação; alelos são suas versões; locus é sua posição.\n- Genótipo é a combinação de alelos; fenótipo é a característica expressa.\n- Homozigotos têm alelos iguais; heterozigotos, diferentes.\n- Dominância descreve expressão no heterozigoto, não frequência nem vantagem.\n- O fenótipo resulta da interação entre genótipo e ambiente.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.3: Laws of Inheritance.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "topic_key": "biologia.genetica.conceitos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0021",
+   "slug": "biologia-gene",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gene: definição, estrutura e expressão",
+   "body_md": "## Ideia central\n\nO **gene** é a unidade básica da hereditariedade. Do ponto de vista molecular, é um **trecho de DNA** que contém informação para produzir uma molécula funcional, em geral uma **proteína** (por meio do RNA mensageiro) ou um **RNA funcional**, como os RNAs ribossômicos e transportadores. O conceito de gene mudou ao longo da história: de \"fator\" abstrato, nas ideias de Mendel, a sequências de DNA com regiões reguladoras e codificantes.\n\n## Evolução do conceito\n\n| Período | Ideia de gene |\n|---|---|\n| Século XIX (Mendel) | \"Fatores\" hereditários transmitidos sem se misturar |\n| Início do século XX | Unidades localizadas nos cromossomos (teoria cromossômica da herança) |\n| Meados do século XX | \"Um gene, uma enzima\"; depois, \"um gene, uma cadeia polipeptídica\" |\n| Biologia molecular atual | Sequência de DNA transcrita em um RNA funcional, com regiões reguladoras; um gene pode originar mais de uma proteína |\n\n## Estrutura de um gene eucariótico\n\n- **Região promotora**: sequência onde a RNA polimerase e proteínas reguladoras se ligam para iniciar a transcrição.\n- **Éxons**: trechos que permanecem no RNA mensageiro maduro e, em geral, codificam a proteína.\n- **Íntrons**: trechos transcritos, mas removidos do RNA durante o processamento.\n- **Sequências reguladoras**: podem estar próximas ou distantes do gene e aumentar ou reduzir sua expressão.\n\nEm procariontes, os genes geralmente não têm íntrons, e genes relacionados podem ser transcritos juntos.\n\n## Gene, cromossomo e genoma\n\n- Cada cromossomo contém uma longa molécula de DNA com muitos genes.\n- O **locus** é a posição de um gene em um cromossomo.\n- **Genoma** é o conjunto completo do material genético de um organismo.\n- Nos seres humanos, estima-se em cerca de 20 mil o número de genes que codificam proteínas, e essas sequências codificantes representam uma pequena fração do genoma (em torno de 1% a 2%). O restante inclui regiões reguladoras, genes de RNAs funcionais, sequências repetitivas e regiões de função ainda pouco conhecida.\n\nO número de genes **não acompanha** de forma simples a complexidade do organismo; a regulação da expressão e o processamento alternativo do RNA contribuem muito para a diversidade de proteínas.\n\n## Expressão gênica\n\nTer um gene não significa que ele esteja sempre ativo. Todas as células somáticas de uma pessoa têm, praticamente, o mesmo DNA, mas células do fígado, da pele e do músculo expressam conjuntos diferentes de genes. Essa **expressão diferencial** explica a especialização celular.\n\nA expressão pode ser regulada em várias etapas: compactação da cromatina, início da transcrição, processamento e degradação do RNA, tradução e modificação da proteína. Fatores do ambiente, como hormônios, temperatura e nutrientes, podem influenciar quais genes são expressos.\n\n## Do gene à característica\n\n1. O gene é transcrito em RNA mensageiro.\n2. O RNA mensageiro é traduzido em proteína.\n3. A proteína atua como enzima, estrutura, transportador, receptor ou regulador.\n4. A atividade da proteína contribui para uma característica.\n\nExemplo: o gene que codifica uma enzima envolvida na produção de **melanina** influencia a cor da pele, do cabelo e dos olhos. Uma alteração que inative essa enzima pode levar ao **albinismo**.\n\nMuitas características dependem de **vários genes** e do ambiente (herança poligênica ou multifatorial), e um mesmo gene pode influenciar várias características (**pleiotropia**).\n\n## Gene e mutação\n\nUma mutação em um gene pode produzir um **novo alelo**. Assim surgem as versões de um gene encontradas em uma população. Nem toda mutação em um gene altera a proteína: algumas trocas de bases não mudam o aminoácido, por causa da redundância do código genético.\n\n## Erros comuns\n\n- Dizer que \"um gene determina uma característica\" em todos os casos.\n- Achar que todo o DNA é formado por genes que codificam proteínas.\n- Supor que células diferentes do mesmo corpo têm genes diferentes.\n- Confundir gene (sequência) com cromossomo (estrutura que contém muitos genes).\n\n## Pontos importantes para provas\n\n- Defina gene molecularmente e relacione com DNA, RNA e proteína.\n- Explique a especialização celular pela expressão diferencial de genes.\n- Diferencie éxons e íntrons.\n- Reconheça pleiotropia e herança poligênica.\n\n## Em resumo\n\n- Gene é um trecho de DNA que codifica um RNA funcional ou uma proteína.\n- Tem região promotora, éxons, íntrons (em eucariontes) e sequências reguladoras.\n- Células especializadas expressam conjuntos diferentes dos mesmos genes.\n- Características resultam, muitas vezes, de vários genes e do ambiente.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 15.1: The Genetic Code.",
+     "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 15.5: Ribosomes and Protein Synthesis.",
+     "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "39a35cba-9950-4962-a03a-3996395bd685",
+   "topic_key": "biologia.genetica.conceitos.gene",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0022",
+   "slug": "biologia-alelo",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Alelos: origem, dominância e alelos múltiplos",
+   "body_md": "## Ideia central\n\n**Alelos** são as diferentes versões de um mesmo gene. Eles ocupam o **mesmo locus** em cromossomos homólogos e diferem em sua sequência de DNA, o que pode alterar o produto do gene ou sua quantidade. Novos alelos surgem por **mutação**. Um indivíduo diploide tem, para cada gene autossômico, **dois alelos**, que podem ser iguais ou diferentes. Na população, porém, podem existir **muitos alelos** para o mesmo gene.\n\n## Origem e variação\n\n- Alelos surgem por **mutações** que alteram a sequência do gene.\n- Podem diferir por uma única base ou por trechos maiores.\n- O efeito pode ser: proteína funcional normal, proteína com atividade reduzida ou aumentada, proteína ausente ou sem efeito perceptível.\n\nExemplo: na **fenilcetonúria**, alelos alterados do gene de uma enzima que processa o aminoácido fenilalanina produzem enzima pouco ou nada funcional. Por isso, a doença é investigada no \"teste do pezinho\".\n\n## Relações entre alelos\n\nA forma como dois alelos diferentes se expressam no heterozigoto define o padrão de herança:\n\n| Relação | Fenótipo do heterozigoto | Exemplo |\n|---|---|---|\n| Dominância completa | Igual ao do homozigoto dominante | Cor amarela da semente de ervilha ($Aa$ = amarela) |\n| Dominância incompleta | Intermediário | Flores rosas em boca-de-leão (cruzamento de vermelha com branca) |\n| Codominância | Os dois alelos se expressam plenamente | Grupo sanguíneo AB |\n\n### Por que um alelo pode ser recessivo\n\nEm muitos casos, o alelo recessivo produz uma proteína não funcional. No heterozigoto, o alelo normal produz proteína suficiente para o fenótipo normal. Assim, a recessividade costuma refletir **perda de função**, e a dominância descreve a relação entre os dois alelos naquele fenótipo, não uma \"força\" do alelo.\n\nA relação de dominância pode depender do nível em que o fenótipo é analisado: na anemia falciforme, o heterozigoto em geral não tem a doença (o alelo da hemoglobina S parece recessivo para a doença), mas produz os dois tipos de hemoglobina (codominância no nível molecular).\n\n## Alelos múltiplos\n\nQuando um gene tem **três ou mais alelos** na população, fala-se em **alelos múltiplos** (polialelia). Cada indivíduo diploide continua tendo, no máximo, dois deles.\n\n### Sistema ABO\n\nTrês alelos: $I^{A}$, $I^{B}$ e $i$. $I^{A}$ e $I^{B}$ são codominantes entre si e ambos dominam $i$.\n\n| Genótipos | Fenótipo (grupo) |\n|---|---|\n| $I^{A}I^{A}$, $I^{A}i$ | A |\n| $I^{B}I^{B}$, $I^{B}i$ | B |\n| $I^{A}I^{B}$ | AB |\n| $ii$ | O |\n\n### Pelagem de coelhos\n\nUm gene com quatro alelos em série de dominância (aguti > chinchila > himalaia > albino) determina diferentes padrões de cor.\n\n### Quantos genótipos existem\n\nCom $n$ alelos de um gene autossômico, o número de genótipos possíveis é\n\n$$\\frac{n(n+1)}{2}$$\n\nPara o sistema ABO, $n = 3$: $\\dfrac{3 \\cdot 4}{2} = 6$ genótipos, que correspondem a 4 fenótipos. Com os 4 alelos da pelagem de coelhos, são $\\dfrac{4 \\cdot 5}{2} = 10$ genótipos.\n\n## Alelos e frequência na população\n\nA **frequência** de um alelo é a proporção que ele representa entre todos os alelos daquele gene na população. Dominância e frequência são independentes: um alelo dominante pode ser raro (como alelos que causam polidactilia), e um alelo recessivo pode ser muito comum (como o alelo $i$ do sistema ABO em várias populações).\n\n## Alelos letais\n\nAlguns alelos provocam a morte do portador antes do nascimento ou antes da idade reprodutiva quando em homozigose. Em camundongos, o alelo que dá cor amarela à pelagem é dominante para a cor, mas letal em homozigose. O cruzamento entre dois heterozigotos amarelos produz descendentes vivos na proporção de **2 amarelos : 1 não amarelo**, em vez de 3 : 1.\n\n## Erros comuns\n\n- Achar que cada pessoa pode ter três alelos ABO ao mesmo tempo.\n- Confundir alelos múltiplos (vários alelos de um gene) com herança poligênica (vários genes).\n- Associar dominância a frequência ou vantagem.\n- Dizer que o alelo recessivo \"desaparece\" no heterozigoto.\n\n## Pontos importantes para provas\n\n- Diferencie dominância completa, incompleta e codominância.\n- Resolva problemas com alelos múltiplos (ABO e coelhos).\n- Calcule o número de genótipos possíveis com $n$ alelos.\n- Reconheça a proporção 2 : 1 dos alelos letais.\n\n## Em resumo\n\n- Alelos são versões de um gene, no mesmo locus de cromossomos homólogos.\n- Surgem por mutação.\n- Podem ter relações de dominância completa, incompleta ou codominância.\n- Alelos múltiplos: três ou mais alelos na população, no máximo dois por indivíduo diploide.\n- Dominância não indica frequência nem vantagem.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "b6c1f281-a862-4508-a4b3-806650514fdc",
+   "topic_key": "biologia.genetica.conceitos.alelo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0023",
+   "slug": "biologia-genotipo",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Genótipo: notação, determinação e cruzamento-teste",
+   "body_md": "## Ideia central\n\n**Genótipo** é a constituição genética de um indivíduo para um ou mais genes, isto é, os alelos que ele possui. Diferente do fenótipo, o genótipo nem sempre pode ser observado diretamente: dois indivíduos com o mesmo fenótipo podem ter genótipos diferentes. Para descobrir genótipos, usam-se **cruzamentos**, análise de **descendentes** e de **heredogramas** e, hoje, **testes moleculares**.\n\n## Notação\n\n| Padrão | Exemplo de genótipos |\n|---|---|\n| Dominância completa | $AA$, $Aa$, $aa$ |\n| Dominância incompleta | $C^{V}C^{V}$, $C^{V}C^{B}$, $C^{B}C^{B}$ |\n| Alelos múltiplos (ABO) | $I^{A}I^{A}$, $I^{A}i$, $I^{A}I^{B}$, $ii$… |\n| Ligado ao X | Mulheres: $X^{H}X^{H}$, $X^{H}X^{h}$, $X^{h}X^{h}$; homens: $X^{H}Y$, $X^{h}Y$ |\n| Dois genes | $AaBb$, $AAbb$… |\n\n## Genótipo e gametas\n\nCada gameta recebe **um alelo de cada gene**. Com genes que se segregam de forma independente, o número de tipos de gametas é\n\n$$2^{k}$$\n\nem que $k$ é o número de genes em **heterozigose**.\n\n| Genótipo | Genes em heterozigose | Tipos de gametas |\n|---|---|---|\n| $AA$ | 0 | 1 ($A$) |\n| $Aa$ | 1 | 2 ($A$, $a$) |\n| $AaBb$ | 2 | 4 ($AB$, $Ab$, $aB$, $ab$) |\n| $AaBbCC$ | 2 | 4 ($ABC$, $AbC$, $aBC$, $abC$) |\n| $AaBbCc$ | 3 | 8 |\n\nEssa contagem supõe segregação independente; para genes ligados no mesmo cromossomo, as proporções dos gametas mudam.\n\n## Como determinar um genótipo desconhecido\n\n### 1. Pelo fenótipo recessivo\n\nSe o padrão é de dominância completa, todo indivíduo com fenótipo **recessivo** é **homozigoto recessivo** ($aa$). Esse é o ponto de partida em muitos problemas.\n\n### 2. Pelos descendentes\n\nUm indivíduo com fenótipo dominante que tem um filho com fenótipo recessivo é obrigatoriamente **heterozigoto** ($Aa$), porque o filho recebeu um alelo $a$ de cada genitor.\n\n### 3. Cruzamento-teste\n\nCruza-se o indivíduo de fenótipo dominante e genótipo desconhecido ($A\\_$) com um **homozigoto recessivo** ($aa$):\n\n| Genótipo testado | Descendentes esperados |\n|---|---|\n| $AA$ | 100% com fenótipo dominante ($Aa$) |\n| $Aa$ | Cerca de 50% dominantes ($Aa$) e 50% recessivos ($aa$) |\n\nBasta aparecer **um** descendente recessivo para concluir que o indivíduo testado é $Aa$. Se todos forem dominantes, quanto maior o número de descendentes, maior a confiança de que ele seja $AA$.\n\n### Quão confiável é o resultado\n\nSe o indivíduo testado for $Aa$, a chance de cada filho ser dominante é $\\tfrac{1}{2}$. A chance de $n$ filhos serem **todos** dominantes, mesmo sendo ele $Aa$, é\n\n$$\\left(\\frac{1}{2}\\right)^{n}$$\n\nCom 5 filhos dominantes, essa chance é $\\tfrac{1}{32} \\approx 3{,}1\\%$. Com 10 filhos, $\\tfrac{1}{1024}$, menos de 0,1%. Por isso, muitos descendentes tornam a conclusão \"$AA$\" bem segura, mas não absolutamente certa.\n\n### 4. Testes moleculares\n\nAtualmente, é possível identificar alelos diretamente no DNA, sem depender de cruzamentos. Isso é usado, por exemplo, no diagnóstico de doenças genéticas e em melhoramento de plantas e animais.\n\n## Genótipo e ambiente\n\nO mesmo genótipo pode produzir fenótipos diferentes em ambientes diferentes, e genótipos diferentes podem produzir o mesmo fenótipo. Em gêmeos idênticos (monozigóticos), que têm praticamente o mesmo genótipo, diferenças entre eles revelam a influência do ambiente.\n\n## Erros comuns\n\n- Achar que o genótipo pode sempre ser deduzido pelo fenótipo.\n- Usar um homozigoto dominante no cruzamento-teste (o correto é o recessivo).\n- Contar gametas com genes homozigotos como se fossem heterozigotos.\n- Concluir \"$AA$\" com certeza absoluta a partir de poucos descendentes.\n\n## Pontos importantes para provas\n\n- Determine genótipos a partir de fenótipos recessivos e de descendentes.\n- Aplique o cruzamento-teste e interprete os resultados.\n- Calcule o número de tipos de gametas com $2^{k}$.\n- Use a notação adequada a cada padrão de herança.\n\n## Em resumo\n\n- Genótipo é o conjunto de alelos de um indivíduo.\n- Fenótipo recessivo indica homozigose recessiva (na dominância completa).\n- O cruzamento-teste usa um homozigoto recessivo para revelar o genótipo.\n- Com $k$ genes heterozigotos independentes, há $2^{k}$ tipos de gametas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.3: Laws of Inheritance.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "9fbb43c6-7af2-4b6b-b454-9502d5150108",
+   "topic_key": "biologia.genetica.conceitos.genotipo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0024",
+   "slug": "biologia-fenotipo",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fenótipo: interação entre genótipo e ambiente",
+   "body_md": "## Ideia central\n\n**Fenótipo** é qualquer característica observável ou mensurável de um organismo: forma, cor, tamanho, comportamento, tipo sanguíneo, atividade de uma enzima. Ele resulta da **interação entre o genótipo e o ambiente**. Por isso, uma forma útil de resumir a relação é: o genótipo define um **conjunto de possibilidades**, e o ambiente influencia qual delas se realiza.\n\n$$\\text{fenótipo} = \\text{genótipo} + \\text{ambiente} + \\text{interação entre eles}$$\n\nEssa expressão é uma forma de pensar, não uma fórmula matemática exata.\n\n## Níveis de fenótipo\n\n| Nível | Exemplo |\n|---|---|\n| Morfológico | Cor dos olhos, forma da semente |\n| Fisiológico | Capacidade de digerir lactose na vida adulta |\n| Bioquímico ou molecular | Tipo de hemoglobina, presença de uma enzima |\n| Comportamental | Comportamento de corte em aves |\n\nUm fenótipo bioquímico pode ser detectado mesmo quando não há sinal visível, como o tipo sanguíneo.\n\n## Influência do ambiente\n\n### Exemplos clássicos\n\n- **Hortênsias**: a cor das flores pode variar entre azul e rosa conforme a acidez do solo e a disponibilidade de alumínio.\n- **Coelhos da raça himalaia**: o pelo é escuro nas extremidades (orelhas, focinho, patas, cauda), que são mais frias. A enzima envolvida na produção do pigmento é ativa em temperaturas mais baixas. Se uma área do corpo for raspada e mantida fria, o pelo que nasce ali tende a ser escuro.\n- **Bronzeamento**: a exposição ao sol aumenta a produção de melanina.\n- **Altura humana**: depende de muitos genes e também de nutrição e saúde na infância.\n\n### Norma de reação\n\nÉ o conjunto de fenótipos que um mesmo genótipo pode produzir em diferentes ambientes. Plantas geneticamente idênticas (clones) cultivadas em altitudes ou solos diferentes podem atingir tamanhos diferentes, mostrando a norma de reação daquele genótipo.\n\n### Fenocópia\n\nQuando um fator ambiental produz um fenótipo **semelhante** ao causado por um genótipo específico, sem que o indivíduo tenha esse genótipo. Exemplo: substâncias que causam malformações no embrião podem imitar alterações de origem genética. A fenocópia **não é herdada**.\n\n## Penetrância e expressividade\n\n- **Penetrância**: porcentagem de indivíduos com determinado genótipo que manifestam o fenótipo esperado. Se só parte dos portadores manifesta a característica, a penetrância é **incompleta**.\n- **Expressividade**: grau ou intensidade com que o fenótipo se manifesta entre os que o apresentam. Na polidactilia, por exemplo, o número e a forma dos dedos extras podem variar.\n\nEsses fenômenos explicam por que nem sempre os resultados observados em famílias coincidem com as proporções esperadas nos cruzamentos simples.\n\n## Características qualitativas e quantitativas\n\n| Tipo | Variação | Controle | Exemplos |\n|---|---|---|---|\n| Qualitativa | Em classes bem distintas | Em geral, um ou poucos genes | Grupo ABO; semente amarela ou verde |\n| Quantitativa | Contínua, com muitos valores intermediários | Vários genes (herança poligênica) e forte influência do ambiente | Altura, peso, cor da pele |\n\nEm uma população, características quantitativas costumam formar uma distribuição em forma de sino, com mais indivíduos nos valores intermediários.\n\n## Fenótipo e herança\n\nO que é transmitido aos filhos são os **alelos**, não o fenótipo adquirido. Músculos desenvolvidos por exercício ou pele bronzeada não são herdados. Mudanças químicas na cromatina que alteram a expressão gênica (epigenéticas) podem, em alguns casos, ser transmitidas por algumas gerações, mas isso não equivale à herança de características adquiridas proposta por Lamarck.\n\n## Erros comuns\n\n- Achar que o fenótipo é determinado apenas pelo genótipo.\n- Supor que características influenciadas pelo ambiente não têm base genética.\n- Confundir fenocópia com mutação.\n- Dizer que características adquiridas são herdadas.\n\n## Pontos importantes para provas\n\n- Defina fenótipo e reconheça seus diferentes níveis.\n- Explique exemplos de influência ambiental (coelho himalaia, hortênsias).\n- Diferencie penetrância e expressividade.\n- Diferencie características qualitativas e quantitativas.\n\n## Em resumo\n\n- Fenótipo é a característica observável ou mensurável.\n- Resulta da interação entre genótipo e ambiente.\n- Norma de reação: fenótipos possíveis de um genótipo em diferentes ambientes.\n- Fenocópia imita um fenótipo genético, mas não é herdada.\n- Penetrância e expressividade explicam variações na manifestação dos fenótipos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1b185c81-5bc2-4217-b29b-fb2608b85c41",
+   "topic_key": "biologia.genetica.conceitos.fenotipo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0025",
+   "slug": "biologia-homozigoto",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Homozigoto: linhagens puras e gametas",
+   "body_md": "## Ideia central\n\nUm indivíduo é **homozigoto** para um gene quando seus dois alelos desse gene são **iguais**, como $AA$ ou $aa$. Todos os gametas que ele produz carregam o mesmo alelo para esse gene. Por isso, organismos homozigotos para as características de interesse formam as chamadas **linhagens puras**: quando cruzados entre si, produzem descendentes iguais a eles para essas características, geração após geração.\n\n## Tipos\n\n| Tipo | Genótipo | Fenótipo (dominância completa) | Gametas |\n|---|---|---|---|\n| Homozigoto dominante | $AA$ | Dominante | 100% $A$ |\n| Homozigoto recessivo | $aa$ | Recessivo | 100% $a$ |\n\nEm outros padrões, o raciocínio é o mesmo: $C^{V}C^{V}$ (flor vermelha, na dominância incompleta), $I^{A}I^{A}$ (grupo A) e $ii$ (grupo O) também são homozigotos.\n\n## Linhagens puras e os experimentos de Mendel\n\nMendel trabalhou com ervilhas e, antes dos cruzamentos principais, deixou as plantas se autofecundarem por várias gerações, até ter certeza de que cada linhagem produzia sempre a mesma característica. Essas linhagens puras eram homozigotas. A partir delas:\n\n1. Cruzou linhagens puras diferentes (geração parental): $AA \\times aa$.\n2. Toda a primeira geração ($F_{1}$) foi $Aa$, com fenótipo dominante.\n3. A autofecundação da $F_{1}$ gerou, na $F_{2}$, as proporções de 3 : 1 nos fenótipos.\n\nSem linhagens homozigotas no início, os resultados seriam confusos.\n\n## Homozigose e autofecundação\n\nA autofecundação repetida tende a **aumentar a homozigose**. Partindo de um heterozigoto ($Aa$), em cada geração de autofecundação metade dos descendentes de heterozigotos é homozigota. A proporção de heterozigotos cai pela metade a cada geração:\n\n| Geração de autofecundação | Proporção esperada de heterozigotos |\n|---|---|\n| 0 (indivíduo inicial) | 1 |\n| 1 | $\\tfrac{1}{2}$ |\n| 2 | $\\tfrac{1}{4}$ |\n| 3 | $\\tfrac{1}{8}$ |\n| $n$ | $\\left(\\tfrac{1}{2}\\right)^{n}$ |\n\nApós 5 gerações, a proporção de heterozigotos esperada é $\\tfrac{1}{32}$, cerca de 3%. Esse princípio é usado no melhoramento genético de plantas para obter linhagens puras.\n\n## Homozigose e doenças recessivas\n\nMuitas doenças genéticas só se manifestam em **homozigotos recessivos**. Pais heterozigotos (portadores) não manifestam a doença, mas podem ter filhos homozigotos.\n\n### Consanguinidade\n\nParentes próximos têm maior probabilidade de carregar os **mesmos alelos** herdados de ancestrais comuns. Por isso, filhos de casamentos consanguíneos têm maior risco de serem homozigotos para alelos recessivos raros. Isso não significa que todos os filhos terão problemas, mas o risco relativo aumenta.\n\n## Homozigose e populações\n\n- Populações muito pequenas ou isoladas tendem a perder variação genética e a aumentar a homozigose, o que pode reduzir a capacidade de adaptação e expor alelos recessivos prejudiciais (**depressão por endocruzamento**).\n- Programas de conservação de espécies ameaçadas procuram evitar cruzamentos entre parentes para manter a variação.\n\n## Homozigoto e hemizigoto\n\nEm machos humanos (XY), genes do cromossomo X estão presentes em **uma só cópia**. Nesse caso, o termo adequado é **hemizigoto**: o homem não é homozigoto nem heterozigoto para esses genes.\n\n## Erros comuns\n\n- Achar que \"homozigoto\" significa \"dominante\".\n- Supor que homozigotos são \"puros\" no sentido de melhores ou mais saudáveis.\n- Usar \"homozigoto\" para genes do X em homens.\n- Esquecer que homozigotos produzem um único tipo de gameta para aquele gene.\n\n## Pontos importantes para provas\n\n- Relacione homozigose a linhagens puras e aos experimentos de Mendel.\n- Calcule a queda da heterozigose por autofecundação.\n- Explique por que a consanguinidade aumenta o risco de doenças recessivas.\n- Diferencie homozigoto de hemizigoto.\n\n## Em resumo\n\n- Homozigoto tem dois alelos iguais para um gene.\n- Produz um único tipo de gameta para esse gene.\n- Linhagens puras são homozigotas para as características consideradas.\n- Autofecundação e endocruzamento aumentam a homozigose.\n- Doenças recessivas se manifestam em homozigotos recessivos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.1: Mendel's Experiments and the Laws of Probability.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "81a8d9f8-2691-41c2-be3a-5d93901ad947",
+   "topic_key": "biologia.genetica.conceitos.homozigoto",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TB01-biologia-0026",
+   "slug": "biologia-heterozigoto",
+   "subject": "biologia",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Heterozigoto: portadores, gametas e vantagem do heterozigoto",
+   "body_md": "## Ideia central\n\nUm indivíduo é **heterozigoto** para um gene quando possui **dois alelos diferentes** desse gene, como $Aa$ ou $I^{A}I^{B}$. Ele produz **dois tipos de gametas** para esse gene, em proporções iguais, porque os alelos se separam na meiose. O fenótipo do heterozigoto depende da relação entre os alelos: pode ser igual ao de um dos homozigotos, intermediário ou mostrar os dois alelos. Heterozigotos são fundamentais para entender **portadores** de doenças recessivas e a manutenção da variação genética nas populações.\n\n## Fenótipo do heterozigoto\n\n| Relação entre alelos | Fenótipo do heterozigoto | Exemplo |\n|---|---|---|\n| Dominância completa | Igual ao homozigoto dominante | Ervilha $Aa$: semente amarela |\n| Dominância incompleta | Intermediário | Boca-de-leão $C^{V}C^{B}$: flor rosa |\n| Codominância | Expressa os dois alelos | Grupo sanguíneo AB ($I^{A}I^{B}$) |\n\n## Gametas e cruzamentos\n\nUm heterozigoto $Aa$ produz gametas $A$ e $a$ na proporção 1 : 1.\n\n### Heterozigoto × heterozigoto ($Aa \\times Aa$)\n\n| | $A$ | $a$ |\n|---|---|---|\n| $A$ | $AA$ | $Aa$ |\n| $a$ | $Aa$ | $aa$ |\n\n- Genótipos: 1 $AA$ : 2 $Aa$ : 1 $aa$.\n- Fenótipos (dominância completa): 3 dominantes : 1 recessivo.\n- Entre os descendentes com fenótipo **dominante**, a probabilidade de ser heterozigoto é $\\tfrac{2}{3}$, e não $\\tfrac{1}{2}$. Esse cálculo aparece com frequência em heredogramas.\n\n### Heterozigoto × homozigoto recessivo ($Aa \\times aa$)\n\nDescendentes: 1 $Aa$ : 1 $aa$, ou seja, 50% de cada fenótipo. É o resultado esperado no cruzamento-teste.\n\n## Portadores\n\nEm doenças **autossômicas recessivas**, como a fibrose cística e a anemia falciforme, o heterozigoto em geral não manifesta a doença, mas **carrega** o alelo e pode transmiti-lo. Por isso é chamado **portador**.\n\n- Se dois portadores ($Aa \\times Aa$) têm um filho, a probabilidade de o filho ser afetado ($aa$) é $\\tfrac{1}{4}$.\n- A probabilidade de o filho ser portador é $\\tfrac{1}{2}$.\n- Essas probabilidades valem para **cada** gestação, independentemente dos filhos anteriores.\n\nEm doenças ligadas ao X recessivas, como a hemofilia A, mulheres heterozigotas ($X^{H}X^{h}$) são portadoras, e cada filho homem tem probabilidade $\\tfrac{1}{2}$ de ser afetado.\n\n## Vantagem do heterozigoto\n\nEm certos ambientes, o heterozigoto pode ter **maior sucesso reprodutivo** que os dois homozigotos. Exemplo clássico: em regiões onde a malária é comum, pessoas heterozigotas para o alelo da hemoglobina S (anemia falciforme) costumam ter menor risco de formas graves de malária e, em geral, não têm a doença falciforme. Os homozigotos para o alelo normal são mais suscetíveis à malária grave; os homozigotos para o alelo S têm a doença falciforme. Essa vantagem ajuda a explicar por que o alelo S mantém frequência relativamente alta nessas populações, um caso de **seleção balanceadora**.\n\nIsso mostra que um alelo pode ser prejudicial em uma combinação e vantajoso em outra, dependendo do ambiente.\n\n## Heterozigose e variação\n\n- A reprodução sexuada, ao combinar alelos de dois genitores, gera heterozigotos e mantém a variação genética.\n- Em plantas cultivadas, o cruzamento de linhagens puras diferentes produz híbridos heterozigotos que podem ser mais vigorosos (**vigor híbrido**), como em certas variedades de milho. As sementes desses híbridos, quando replantadas, produzem plantas mais variadas, porque os heterozigotos segregam.\n\n## Problema-exemplo\n\nUm casal de fenótipo normal tem um filho afetado por uma doença autossômica recessiva. Qual a probabilidade de o próximo filho ser afetado? E de uma filha não afetada ser portadora?\n\n1. Pais normais com filho afetado ($aa$): ambos são $Aa$.\n2. Próximo filho afetado: $\\tfrac{1}{4}$.\n3. Filha **já sabidamente não afetada**: as possibilidades são $AA$ (1) ou $Aa$ (2). Probabilidade de ser portadora: $\\tfrac{2}{3}$.\n\n## Erros comuns\n\n- Achar que o heterozigoto sempre tem fenótipo intermediário.\n- Dizer que portador \"tem a doença em forma leve\" como regra.\n- Usar $\\tfrac{1}{2}$ em vez de $\\tfrac{2}{3}$ quando já se sabe que o indivíduo tem fenótipo dominante.\n- Supor que, após um filho afetado, o próximo tem menor chance de ser afetado.\n\n## Pontos importantes para provas\n\n- Monte o quadro de cruzamento $Aa \\times Aa$ e interprete as proporções.\n- Calcule probabilidades condicionais (o caso dos $\\tfrac{2}{3}$).\n- Explique a vantagem do heterozigoto na relação entre anemia falciforme e malária.\n- Reconheça portadores em doenças recessivas autossômicas e ligadas ao X.\n\n## Em resumo\n\n- Heterozigoto tem dois alelos diferentes e produz dois tipos de gametas em proporção 1 : 1.\n- Seu fenótipo depende da relação de dominância entre os alelos.\n- Portadores de doenças recessivas são heterozigotos.\n- Entre descendentes dominantes de $Aa \\times Aa$, a chance de ser heterozigoto é $\\tfrac{2}{3}$.\n- Em certos ambientes, o heterozigoto pode ter vantagem seletiva.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 12.2: Characteristics and Traits.",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Biology 2e (Clark, Douglas, Choi et al.), livro aberto",
+     "citation": "Seção 19.3: Adaptive Evolution.",
+     "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "d3c597c4-5a2b-4cf4-958c-eb921554f24f",
+   "topic_key": "biologia.genetica.conceitos.heterozigoto",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
