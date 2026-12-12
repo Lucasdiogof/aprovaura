@@ -441,5 +441,52 @@
     "revisao humana de conteudo"
    ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio",
+  "registros": 22,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-quimica-01/relatorio_validacao.md"
+ },
+ "conferencia_numerica": "Equacoes conferidas por contagem de atomos e de carga em Python; formulas moleculares, massas molares e centros quirais conferidos com RDKit; concentracoes, diluicoes, misturas, titulacao, leis dos gases, entalpias (Hess, formacao), Kc, pH (fortes, fracos, Kw a 25 °C e dependencia da temperatura), Nox, configuracoes eletronicas, massas atomicas medias e energia de transicao do hidrogenio conferidos em Python. O raciocinio e as condicoes de validade foram revistos junto com os numeros. Conferencia automatica nao substitui revisao humana.",
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas de palavras normalizadas",
+  "resultado": "máx. 0.031 entre fichas de Química; 0.004 contra as 250 originais; 0.012 contra Física; 0.003 contra Matemática; 0.02 contra Biologia.",
+  "fonte": "README_T-quimica-01.md"
+ },
+ "decisoes_mapeamento": [
+  "Fundamentos da Quimica (no raiz): materia, estados, substancias e misturas, fenomenos e separacao de misturas.",
+  "Estrutura atomica (no-pai): particulas, Z, A, notacao e semelhancas atomicas; distribuicao eletronica ficou em Eletrons e isotopos/massa atomica em Isotopos.",
+  "Modelos atomicos (no-pai): linha do tempo e limitacoes; filhos aprofundam cada modelo. Bohr apresentado como etapa historica, com o modelo quantico atual.",
+  "Tabela periodica (no-pai): organizacao e blocos; filhos tratam periodos, familias, classificacao, gases nobres, alcalinos, halogenios e propriedades periodicas.",
+  "Ligacoes e Estrutura (2 fichas): tipos de ligacao (ionica, covalente, metalica); geometria, polaridade e forcas intermoleculares."
+ ],
+ "referencias_nota": {
+  "citacoes": 42,
+  "verificadas": 42,
+  "parciais": 0,
+  "urls_distintas": 23,
+  "criterio": "'verificada' = pagina aberta nesta sessao e titulo/subtitulos (ou definicao) conferidos como pertinentes ao tema; as afirmacoes especificas de cada ficha nao foram conferidas linha a linha contra a fonte. Paginas da OpenStax Organic Chemistry sem subtitulos internos tiveram conferido apenas o titulo da secao. 'parcial' = localizada por busca, pagina nao aberta."
+ },
+ "validacao_conjunta": {
+  "arquivos": 2,
+  "registros": 46,
+  "erros": 0,
+  "avisos": 0,
+  "lotes": [
+   "T-quimica-01",
+   "T-quimica-02"
+  ],
+  "relatorio": "relatorios/conjunto-quimica/relatorio_validacao.md"
+ },
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma revisao por IA equivale a aprovacao).",
+  "Confirmar a convencao sobre semimetais (com ou sem a classe) e a convencao de sinal da afinidade eletronica.",
+  "Conferir valores numericos de propriedades fisicas (pontos de fusao e ebulicao, densidades) contra tabela de referencia adotada pela curadoria."
  ]
 }

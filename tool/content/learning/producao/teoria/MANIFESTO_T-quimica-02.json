@@ -485,5 +485,53 @@
     "referencia parcial: IPCC — Sixth Assessment Report (AR6), Synthesis Report: Headline Statements"
    ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio",
+  "registros": 24,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-quimica-02/relatorio_validacao.md"
+ },
+ "conferencia_numerica": "Equacoes conferidas por contagem de atomos e de carga em Python; formulas moleculares, massas molares e centros quirais conferidos com RDKit; concentracoes, diluicoes, misturas, titulacao, leis dos gases, entalpias (Hess, formacao), Kc, pH (fortes, fracos, Kw a 25 °C e dependencia da temperatura), Nox, configuracoes eletronicas, massas atomicas medias e energia de transicao do hidrogenio conferidos em Python. O raciocinio e as condicoes de validade foram revistos junto com os numeros. Conferencia automatica nao substitui revisao humana.",
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas de palavras normalizadas",
+  "resultado": "máx. 0.031 entre fichas de Química; 0.004 contra as 250 originais; 0.012 contra Física; 0.003 contra Matemática; 0.02 contra Biologia.",
+  "fonte": "README_T-quimica-02.md"
+ },
+ "decisoes_mapeamento": [
+  "Fisico-Quimica (2 fichas): divisao decidida a partir das familias de questoes do no no repositorio local (docs/content/GERADORES_FAMILIAS.md e tool/content/batches): gases 36, pH 16, termoquimica 16, equilibrio Kc 12, alem de questoes de cinetica. Ficha 1: estudo dos gases e termoquimica. Ficha 2: cinetica, equilibrio quimico e pH. Eletroquimica, propriedades coligativas e radioatividade nao foram encaixadas e estao em LACUNAS_CURRICULARES_QUIMICA.md.",
+  "Solucoes (2 fichas): solubilidade, saturacao e unidades de concentracao; diluicao e mistura de solucoes (com titulacao), com a hipotese de volumes aditivos explicitada.",
+  "Quimica Inorganica (2 fichas): acidos e bases (tres modelos, forca x concentracao, nomenclatura); sais, oxidos, reacoes e Nox (com introducao a oxirreducao).",
+  "Quimica Organica e Funcoes organicas (nos-pai): visao integrada (carbono, representacoes e propriedades gerais; mapa de grupos funcionais); nos filhos aprofundam cada tema.",
+  "Calculo de pH detalhado na Fisico-Quimica; a ficha de acidos e bases trata o pH de forma qualitativa e remete a ela."
+ ],
+ "referencias_nota": {
+  "citacoes": 41,
+  "verificadas": 40,
+  "parciais": 1,
+  "urls_distintas": 27,
+  "criterio": "'verificada' = pagina aberta nesta sessao e titulo/subtitulos (ou definicao) conferidos como pertinentes ao tema; as afirmacoes especificas de cada ficha nao foram conferidas linha a linha contra a fonte. Paginas da OpenStax Organic Chemistry sem subtitulos internos tiveram conferido apenas o titulo da secao. 'parcial' = localizada por busca, pagina nao aberta."
+ },
+ "validacao_conjunta": {
+  "arquivos": 2,
+  "registros": 46,
+  "erros": 0,
+  "avisos": 0,
+  "lotes": [
+   "T-quimica-01",
+   "T-quimica-02"
+  ],
+  "relatorio": "relatorios/conjunto-quimica/relatorio_validacao.md"
+ },
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma revisao por IA equivale a aprovacao).",
+  "Referencia parcial: IPCC AR6 (declaracoes principais), na ficha de quimica ambiental; pagina nao aberta.",
+  "Conferir informacoes sujeitas a mudanca: teores de etanol na gasolina, restricoes a gorduras trans e ao formaldeido, CNTP adotada pela curadoria (0 °C e 1 atm versus 1 bar).",
+  "Confirmar a convencao de nomenclatura (but-1-eno x 1-buteno) e a regra de cadeia principal preferida pela curadoria."
  ]
 }
