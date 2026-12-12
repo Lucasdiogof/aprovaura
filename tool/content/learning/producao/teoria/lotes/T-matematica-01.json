@@ -510,7 +510,7 @@
    "kind": "ficha",
    "level": "intermediario",
    "title": "MMC e MDC: cálculo e problemas",
-   "body_md": "## Ideia central\n\nO **MDC** (máximo divisor comum) é o maior número que divide todos os números dados; o **MMC** (mínimo múltiplo comum) é o menor número positivo que é múltiplo de todos eles. MDC resolve problemas de **dividir em partes iguais do maior tamanho possível**; MMC resolve problemas de **coincidência**, quando eventos periódicos voltam a acontecer juntos.\n\n## Explicação\n\n### Pela decomposição em primos\n\nCom $a$ e $b$ decompostos em primos:\n\n- **MDC**: produto dos primos **comuns**, cada um com o **menor** expoente.\n- **MMC**: produto de **todos** os primos que aparecem, cada um com o **maior** expoente.\n\n### Algoritmo de Euclides (MDC)\n\nDivida o maior pelo menor; depois divida o divisor pelo resto; repita até o resto ser zero. O último divisor é o MDC. Funciona porque $\\text{mdc}(a, b) = \\text{mdc}(b, r)$, sendo $r$ o resto de $a$ por $b$.\n\n### Relação entre MMC e MDC\n\nPara **dois** inteiros positivos:\n\n$$\\text{mmc}(a, b) \\cdot \\text{mdc}(a, b) = a \\cdot b$$\n\nEssa relação **não vale** para três ou mais números em geral. Exemplo: para 2, 4 e 8, $\\text{mmc} \\cdot \\text{mdc} = 8 \\cdot 2 = 16$, mas o produto é 64.\n\n### Casos particulares\n\n- Se $a$ divide $b$: $\\text{mdc}(a, b) = a$ e $\\text{mmc}(a, b) = b$.\n- Se $a$ e $b$ são primos entre si: $\\text{mdc} = 1$ e $\\text{mmc} = ab$.\n\n### Como reconhecer qual usar\n\n| Situação | Ferramenta |\n|---|---|\n| Cortar, repartir, agrupar no maior tamanho possível sem sobras | MDC |\n| Eventos periódicos que voltam a coincidir; menor quantidade comum | MMC |\n| Somar frações | MMC dos denominadores |\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| MDC: comuns, menores expoentes | decomposição em primos |\n| MMC: todos, maiores expoentes | decomposição em primos |\n| $\\text{mmc} \\cdot \\text{mdc} = ab$ | exatamente dois números positivos |\n\n## Exemplo resolvido\n\n### Exemplo 1: pela decomposição\n\n$84 = 2^{2} \\cdot 3 \\cdot 7$ e $120 = 2^{3} \\cdot 3 \\cdot 5$.\n\n- $\\text{mdc} = 2^{2} \\cdot 3 = 12$.\n- $\\text{mmc} = 2^{3} \\cdot 3 \\cdot 5 \\cdot 7 = 840$.\n- Conferência: $12 \\cdot 840 = 10\\,080 = 84 \\cdot 120$.\n\n### Exemplo 2: Euclides\n\n$\\text{mdc}(252, 198)$: $252 = 198 \\cdot 1 + 54$; $198 = 54 \\cdot 3 + 36$; $54 = 36 \\cdot 1 + 18$; $36 = 18 \\cdot 2 + 0$. MDC = 18.\n\n### Exemplo 3: cortar fitas\n\nFitas de 180 cm e 240 cm devem ser cortadas em pedaços iguais, do maior tamanho possível, sem sobras. $\\text{mdc}(180, 240) = 60$: pedaços de 60 cm, num total de $3 + 4 = 7$ pedaços.\n\n### Exemplo 4: ônibus que coincidem\n\nTrês linhas de ônibus saem do terminal a cada 12, 18 e 30 minutos e partiram juntas às 7 h. Voltam a sair juntas depois de $\\text{mmc}(12, 18, 30) = 180$ minutos, às 10 h.\n\n### Exemplo 5: pacotes\n\nLápis vêm em pacotes de 8 e borrachas em pacotes de 12. Qual a menor quantidade igual de lápis e borrachas que se pode comprar em pacotes fechados? $\\text{mmc}(8, 12) = 24$: 3 pacotes de lápis e 2 de borrachas.\n\n## Aplicações práticas\n\n- Organização de turmas, kits e embalagens sem sobras.\n- Escalas de trabalho, rodízios e horários de transporte.\n- Soma de frações com denominadores diferentes.\n\n## Erros comuns\n\n- Usar MMC em problema de \"maior tamanho possível\" (é MDC) e vice-versa.\n- No MMC, usar só os primos comuns.\n- Aplicar $\\text{mmc} \\cdot \\text{mdc} = $ produto a três números.\n- No MDC, escolher os maiores expoentes.\n\n## Pontos importantes para provas\n\n- Palavras-chave: \"maior possível\", \"sem sobra\" (MDC); \"novamente juntos\", \"menor quantidade\" (MMC).\n- Algoritmo de Euclides é rápido para números grandes.\n- Relação $\\text{mmc} \\cdot \\text{mdc} = ab$ resolve itens com um dos valores faltando.\n\n## Em resumo\n\n- MDC: maior divisor comum; primos comuns com menores expoentes.\n- MMC: menor múltiplo comum; todos os primos com maiores expoentes.\n- Euclides: divisões sucessivas até resto zero.\n- $\\text{mmc}(a, b)\\,\\text{mdc}(a, b) = ab$ só para dois números.\n- MDC divide em partes; MMC encontra coincidências.",
+   "body_md": "## Ideia central\n\nO **MDC** (máximo divisor comum) é o maior número que divide todos os números dados; o **MMC** (mínimo múltiplo comum) é o menor número positivo que é múltiplo de todos eles. MDC resolve problemas de **dividir em partes iguais do maior tamanho possível**; MMC resolve problemas de **coincidência**, quando eventos periódicos voltam a acontecer juntos.\n\n## Explicação\n\n### Pela decomposição em primos\n\nCom $a$ e $b$ decompostos em primos:\n\n- **MDC**: produto dos primos **comuns**, cada um com o **menor** expoente.\n- **MMC**: produto de **todos** os primos que aparecem, cada um com o **maior** expoente.\n\n### Algoritmo de Euclides (MDC)\n\nDivida o maior pelo menor; depois divida o divisor pelo resto; repita até o resto ser zero. O último divisor é o MDC. Funciona porque $\\text{mdc}(a, b) = \\text{mdc}(b, r)$, sendo $r$ o resto de $a$ por $b$.\n\n### Relação entre MMC e MDC\n\nPara **dois** inteiros positivos:\n\n$$\\text{mmc}(a, b) \\cdot \\text{mdc}(a, b) = a \\cdot b$$\n\nEssa relação **não vale** para três ou mais números em geral. Exemplo: para 2, 4 e 8, $\\text{mmc} \\cdot \\text{mdc} = 8 \\cdot 2 = 16$, mas o produto é 64.\n\n### Casos particulares\n\n- Se $a$ divide $b$: $\\text{mdc}(a, b) = a$ e $\\text{mmc}(a, b) = b$.\n- Se $a$ e $b$ são primos entre si: $\\text{mdc} = 1$ e $\\text{mmc} = ab$.\n\n### Como reconhecer qual usar\n\n| Situação | Ferramenta |\n|---|---|\n| Cortar, repartir, agrupar no maior tamanho possível sem sobras | MDC |\n| Eventos periódicos que voltam a coincidir; menor quantidade comum | MMC |\n| Somar frações | MMC dos denominadores |\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| MDC: comuns, menores expoentes | decomposição em primos |\n| MMC: todos, maiores expoentes | decomposição em primos |\n| $\\text{mmc} \\cdot \\text{mdc} = ab$ | exatamente dois números positivos |\n\n## Exemplo resolvido\n\n### Exemplo 1: pela decomposição\n\n$84 = 2^{2} \\cdot 3 \\cdot 7$ e $120 = 2^{3} \\cdot 3 \\cdot 5$.\n\n- $\\text{mdc} = 2^{2} \\cdot 3 = 12$.\n- $\\text{mmc} = 2^{3} \\cdot 3 \\cdot 5 \\cdot 7 = 840$.\n- Conferência: $12 \\cdot 840 = 10\\,080 = 84 \\cdot 120$.\n\n### Exemplo 2: Euclides\n\n$\\text{mdc}(252, 198)$: $252 = 198 \\cdot 1 + 54$; $198 = 54 \\cdot 3 + 36$; $54 = 36 \\cdot 1 + 18$; $36 = 18 \\cdot 2 + 0$. MDC = 18.\n\n### Exemplo 3: cortar fitas\n\nFitas de 180 cm e 240 cm devem ser cortadas em pedaços iguais, do maior tamanho possível, sem sobras. $\\text{mdc}(180, 240) = 60$: pedaços de 60 cm, num total de $3 + 4 = 7$ pedaços.\n\n### Exemplo 4: ônibus que coincidem\n\nTrês linhas de ônibus saem do terminal a cada 12, 18 e 30 minutos e partiram juntas às 7 h. Voltam a sair juntas depois de $\\text{mmc}(12, 18, 30) = 180$ minutos, às 10 h.\n\n### Exemplo 5: pacotes\n\nLápis vêm em pacotes de 8 e borrachas em pacotes de 12. Qual a menor quantidade igual de lápis e borrachas que se pode comprar em pacotes fechados? $\\text{mmc}(8, 12) = 24$: 3 pacotes de lápis e 2 de borrachas.\n\n## Aplicações práticas\n\n- Organização de turmas, kits e embalagens sem sobras.\n- Escalas de trabalho, rodízios e horários de transporte.\n- Soma de frações com denominadores diferentes.\n\n## Erros comuns\n\n- Usar MMC em problema de \"maior tamanho possível\" (é MDC) e vice-versa.\n- No MMC, usar só os primos comuns.\n- Aplicar a igualdade entre $\\text{mmc} \\cdot \\text{mdc}$ e o produto a três números.\n- No MDC, escolher os maiores expoentes.\n\n## Pontos importantes para provas\n\n- Palavras-chave: \"maior possível\", \"sem sobra\" (MDC); \"novamente juntos\", \"menor quantidade\" (MMC).\n- Algoritmo de Euclides é rápido para números grandes.\n- Relação $\\text{mmc} \\cdot \\text{mdc} = ab$ resolve itens com um dos valores faltando.\n\n## Em resumo\n\n- MDC: maior divisor comum; primos comuns com menores expoentes.\n- MMC: menor múltiplo comum; todos os primos com maiores expoentes.\n- Euclides: divisões sucessivas até resto zero.\n- $\\text{mmc}(a, b)\\,\\text{mdc}(a, b) = ab$ só para dois números.\n- MDC divide em partes; MMC encontra coincidências.",
    "locale": "pt-BR",
    "categories": [
     "concurso",
@@ -536,6 +536,212 @@
    "catalog_node_id": "7ee4230f-60aa-49b2-a78b-7e6465e0261e",
    "topic_key": "matematica.fundamentos.divisibilidade.mmc_mdc",
    "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0012",
+   "slug": "matematica-razao-proporcao-e-regra-de-tres",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Razão, proporção, grandezas proporcionais e regra de três",
+   "body_md": "## Ideia central\n\n**Razão** é a comparação de duas grandezas por divisão; **proporção** é a igualdade entre duas razões. Duas grandezas são **diretamente proporcionais** quando, dobrando uma, a outra também dobra; **inversamente proporcionais** quando, dobrando uma, a outra cai pela metade. A **regra de três** é o procedimento para resolver esses problemas, mas só pode ser usada depois de confirmar o tipo de proporcionalidade.\n\n## Explicação\n\n### Razão\n\nA razão entre $a$ e $b$ (com $b \\neq 0$) é $\\frac{a}{b}$. Razões entre grandezas de unidades diferentes têm nomes próprios: velocidade (km/h), densidade (g/cm³), densidade demográfica (hab/km²), consumo (km/L). A **escala** de um mapa é a razão entre a medida no desenho e a medida real, na mesma unidade.\n\n### Proporção\n\n$$\\frac{a}{b} = \\frac{c}{d} \\iff a \\cdot d = b \\cdot c \\qquad (b, d \\neq 0)$$\n\nÉ a propriedade fundamental (produto dos meios igual ao produto dos extremos).\n\n### Grandezas proporcionais\n\n- **Diretamente proporcionais**: a razão $\\frac{y}{x}$ é constante, $y = kx$. Gráfico: reta pela origem.\n- **Inversamente proporcionais**: o produto $x \\cdot y$ é constante, $y = \\frac{k}{x}$. Gráfico: hipérbole.\n\nMuitas grandezas **não** são proporcionais: idade e altura, tarifa de táxi com bandeirada (custo $= 5 + 2x$ cresce com a distância, mas não proporcionalmente, porque há o valor fixo). Aplicar regra de três nesses casos dá resposta errada.\n\n### Regra de três simples\n\n1. Monte as colunas com as grandezas e coloque a incógnita.\n2. Decida se são direta ou inversamente proporcionais.\n3. Diretas: monte a proporção como está. Inversas: inverta uma das razões.\n\n### Regra de três composta\n\nCom três ou mais grandezas, compare **cada uma** com a grandeza da incógnita, separadamente, mantendo as outras fixas. As razões das diretas entram como estão; as das inversas, invertidas. Multiplique as razões.\n\n### Divisão proporcional\n\nDividir um total $T$ em partes **diretamente** proporcionais a $a$, $b$, $c$: cada parte é $T \\cdot \\frac{a}{a + b + c}$ (e análogo para os outros). Em partes **inversamente** proporcionais, divide-se proporcionalmente aos inversos $\\frac{1}{a}$, $\\frac{1}{b}$, $\\frac{1}{c}$.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| Diretamente proporcionais | $y/x$ constante |\n| Inversamente proporcionais | $xy$ constante |\n| Proporção | $a/b = c/d \\iff ad = bc$, com $b, d \\neq 0$ |\n| Regra de três | só depois de confirmar a proporcionalidade |\n\n## Exemplo resolvido\n\n### Exemplo 1: direta\n\nSe 3 kg de arroz custam 18 reais, quanto custam 7 kg? Diretamente proporcionais: $\\frac{3}{18} = \\frac{7}{x}$, logo $x = 42$ reais.\n\n### Exemplo 2: inversa\n\nCom 6 pedreiros, uma obra leva 20 dias. Com 8 pedreiros (mesmo ritmo), leva $\\frac{6 \\cdot 20}{8} = 15$ dias. Mais trabalhadores, menos dias.\n\n### Exemplo 3: composta\n\nCinco máquinas produzem 400 peças em 8 horas. Quantas peças 3 máquinas produzem em 10 horas?\n\n1. Peças × máquinas: direta. Peças × horas: direta.\n2. $x = 400 \\cdot \\frac{3}{5} \\cdot \\frac{10}{8} = 300$ peças.\n\n### Exemplo 4: escala\n\nNum mapa de escala 1:250 000, duas cidades distam 6 cm. Distância real: $6 \\cdot 250\\,000 = 1\\,500\\,000$ cm $= 15$ km.\n\n### Exemplo 5: divisão proporcional\n\nTrês sócios investiram 20, 30 e 50 mil reais e dividem um lucro de 12 mil proporcionalmente ao investimento. Total investido: 100 mil. Partes: 2 400, 3 600 e 6 000 reais.\n\n### Exemplo 6: quando não é proporcional\n\nUm táxi cobra 5 reais de bandeirada e 2 reais por km. Uma corrida de 10 km custa 25 reais. Uma de 20 km **não** custa 50, e sim $5 + 40 = 45$ reais: custo e distância não são proporcionais por causa da parte fixa.\n\n## Aplicações práticas\n\n- Receitas, mapas, plantas e maquetes.\n- Consumo de combustível, produtividade e cronogramas.\n- Divisão de lucros e de despesas.\n\n## Erros comuns\n\n- Usar regra de três direta em grandezas inversas.\n- Aplicar regra de três onde há parte fixa (não proporcional).\n- Na composta, comparar duas grandezas que não incluem a incógnita.\n- Misturar unidades na escala (cm com km).\n\n## Pontos importantes para provas\n\n- ENEM cobra muito escalas, densidade demográfica e regra de três em contexto.\n- Pergunte sempre: dobrando uma grandeza, a outra dobra, cai à metade ou nenhuma das duas?\n- Divisão proporcional aparece em problemas de sociedade e herança.\n\n## Em resumo\n\n- Razão: comparação por divisão; proporção: igualdade de razões.\n- Diretas: quociente constante; inversas: produto constante.\n- Regra de três só após verificar a proporcionalidade.\n- Composta: analise cada grandeza em relação à incógnita.\n- Escala: desenho/real na mesma unidade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 6.5: Solve Proportions and their Applications.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "0363eefa-224b-4f7f-949b-118e86b2a3e8",
+   "topic_key": "matematica.razao_proporcao.proporcao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0013",
+   "slug": "matematica-porcentagem-aumentos-e-descontos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Porcentagem: cálculo, aumentos, descontos e variação percentual",
+   "body_md": "## Ideia central\n\n**Porcentagem** é uma razão de denominador 100: $25\\% = \\frac{25}{100} = 0{,}25$. A forma mais segura de trabalhar com aumentos e descontos é usar o **fator multiplicativo**: aumentar 20% é multiplicar por 1,20; descontar 20% é multiplicar por 0,80. Variações **sucessivas** se combinam multiplicando os fatores, nunca somando as porcentagens.\n\n## Explicação\n\n### Cálculos básicos\n\n- $p\\%$ de $x$: $\\frac{p}{100} \\cdot x$.\n- Que porcentagem $a$ representa de $b$: $\\frac{a}{b} \\cdot 100\\%$.\n- Se $p\\%$ de um valor é $a$, o valor é $\\frac{a}{p/100}$.\n\n### Fator multiplicativo\n\n| Situação | Fator |\n|---|---|\n| Aumento de $i\\%$ | $1 + \\frac{i}{100}$ |\n| Desconto de $i\\%$ | $1 - \\frac{i}{100}$ |\n\nValor final $=$ valor inicial $\\times$ fator.\n\n### Variações sucessivas\n\nAumentos e descontos aplicados um após o outro: **multiplique os fatores**.\n\n- Aumento de 10% seguido de desconto de 10%: $1{,}1 \\times 0{,}9 = 0{,}99$, ou seja, **queda de 1%**, e não \"volta ao preço original\".\n- Dois aumentos de 10%: $1{,}1^{2} = 1{,}21$, aumento total de 21%, e não 20%.\n\n### Variação percentual\n\n$$\\text{variação} = \\frac{\\text{valor final} - \\text{valor inicial}}{\\text{valor inicial}} \\times 100\\%$$\n\nA base é sempre o **valor inicial**. Por isso, subir de 50 para 100 é aumento de 100%, mas descer de 100 para 50 é queda de 50%.\n\n### Pontos percentuais\n\nQuando uma **taxa** passa de 10% para 12%, ela subiu **2 pontos percentuais**, o que corresponde a um aumento **relativo** de 20% ($\\frac{2}{10}$). Confundir as duas coisas é erro comum em notícias.\n\n### Desfazer uma variação\n\nPara voltar ao valor original após uma variação de fator $f$, aplica-se o fator $\\frac{1}{f}$. Depois de um desconto de 20% (fator 0,8), é preciso um aumento de 25% (fator 1,25) para retornar.\n\n## Fórmulas e condições\n\n| Resultado | Observação |\n|---|---|\n| Valor final $=$ inicial $\\times$ fator | aumento $1 + i$, desconto $1 - i$ |\n| Sucessivas | multiplicar fatores |\n| Variação percentual | base é o valor inicial |\n| Ponto percentual | diferença entre taxas, não variação relativa |\n\n## Exemplo resolvido\n\n### Exemplo 1: desconto\n\nUma blusa de 80 reais tem 15% de desconto: $80 \\times 0{,}85 = 68$ reais.\n\n### Exemplo 2: preço antes do aumento\n\nDepois de um aumento de 25%, um produto custa 150 reais. Antes custava $\\frac{150}{1{,}25} = 120$ reais (e não $150 - 25\\% \\cdot 150 = 112{,}50$).\n\n### Exemplo 3: sucessivas\n\nUm preço sobe 20% e depois cai 20%: $1{,}2 \\times 0{,}8 = 0{,}96$. Ficou 4% mais barato que o original.\n\n### Exemplo 4: variação percentual\n\nUma ação passou de 40 para 46 reais: $\\frac{6}{40} = 0{,}15$, alta de 15%.\n\n### Exemplo 5: pontos percentuais\n\nA taxa de desemprego passou de 8% para 10%. Subiu 2 pontos percentuais; em termos relativos, aumentou 25%.\n\n### Exemplo 6: que porcentagem é\n\nNum grupo de 250 pessoas, 90 usam óculos: $\\frac{90}{250} = 0{,}36 = 36\\%$.\n\n## Aplicações práticas\n\n- Descontos, reajustes salariais, impostos e inflação.\n- Notícias com variações de taxas (desemprego, juros, inflação).\n- Comparação de ofertas e promoções (\"leve 3, pague 2\" equivale a cerca de 33,3% de desconto).\n\n## Erros comuns\n\n- Somar porcentagens de variações sucessivas.\n- Achar que desconto de x% desfaz aumento de x%.\n- Calcular o preço anterior subtraindo a porcentagem do preço novo.\n- Usar o valor final como base da variação.\n- Confundir pontos percentuais com variação percentual.\n\n## Pontos importantes para provas\n\n- Fator multiplicativo resolve quase tudo.\n- Questões do ENEM sobre promoções e reajustes exigem comparar fatores.\n- \"Voltar ao preço original\" exige o fator inverso.\n\n## Em resumo\n\n- $p\\% = p/100$.\n- Aumento: $\\times(1 + i)$; desconto: $\\times(1 - i)$.\n- Sucessivas: multiplique os fatores.\n- Variação percentual sobre o valor inicial.\n- Pontos percentuais medem diferença entre taxas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Prealgebra 2e (Marecek, Anthony-Smith, Honeycutt Mathis), livro aberto",
+     "citation": "Seção 6.1: Understand Percent.",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "0363eefa-224b-4f7f-949b-118e86b2a3e8",
+   "topic_key": "matematica.razao_proporcao.porcentagem",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0014",
+   "slug": "matematica-logaritmos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Logaritmos: definição, condições de existência, propriedades e equações",
+   "body_md": "## Ideia central\n\nO **logaritmo** responde à pergunta: \"a que expoente devo elevar a base para obter este número?\". Assim, $\\log_{2} 8 = 3$ porque $2^{3} = 8$. Logaritmos transformam produtos em somas e potências em produtos, o que permite resolver equações exponenciais e trabalhar com escalas que variam muito (pH, decibéis, terremotos). Cada logaritmo só existe sob **condições de existência** precisas.\n\n## Explicação\n\n### Definição e condições de existência\n\n$$\\log_{a} b = x \\iff a^{x} = b$$\n\ncom **base** $a > 0$, $a \\neq 1$, e **logaritmando** $b > 0$. Fora dessas condições, o logaritmo não está definido nos reais: não existem $\\log_{2}(-4)$, $\\log_{2} 0$, $\\log_{1} 5$ nem $\\log_{-2} 4$.\n\nNotação: $\\log b$ (sem base escrita) é o logaritmo **decimal**, base 10; $\\ln b$ é o logaritmo **natural**, base $e \\approx 2{,}718$.\n\n### Consequências imediatas\n\n$$\\log_{a} 1 = 0 \\qquad \\log_{a} a = 1 \\qquad \\log_{a} a^{k} = k \\qquad a^{\\log_{a} b} = b$$\n\n### Propriedades operatórias\n\nPara $a > 0$, $a \\neq 1$, $M > 0$ e $N > 0$:\n\n$$\\log_{a}(MN) = \\log_{a} M + \\log_{a} N$$\n\n$$\\log_{a}\\frac{M}{N} = \\log_{a} M - \\log_{a} N$$\n\n$$\\log_{a} M^{k} = k\\log_{a} M$$\n\n**Mudança de base** ($c > 0$, $c \\neq 1$):\n\n$$\\log_{a} b = \\frac{\\log_{c} b}{\\log_{c} a}$$\n\nAs propriedades exigem $M$ e $N$ **positivos**. Por exemplo, $\\log(x^{2}) = 2\\log x$ só vale para $x > 0$; para todo $x \\neq 0$, o correto é $\\log(x^{2}) = 2\\log\\lvert x\\rvert$. Não existe propriedade para $\\log(M + N)$.\n\n### Equações logarítmicas\n\n1. Escreva as **condições de existência** (logaritmandos positivos; base positiva e diferente de 1).\n2. Use as propriedades para reduzir a $\\log_{a} f(x) = \\log_{a} g(x)$ (que dá $f(x) = g(x)$) ou a $\\log_{a} f(x) = k$ (que dá $f(x) = a^{k}$).\n3. Resolva e **descarte** as soluções que violam as condições.\n\nAplicar propriedades pode ampliar o domínio da expressão (por exemplo, juntar $\\log x + \\log(x - 3)$ em $\\log[x(x - 3)]$), e por isso a verificação é obrigatória.\n\n### Função logarítmica\n\n$f(x) = \\log_{a} x$ tem domínio $(0, +\\infty)$ e imagem $\\mathbb{R}$. É **crescente** se $a > 1$ e **decrescente** se $0 < a < 1$. É a inversa da exponencial $a^{x}$: os gráficos são simétricos em relação à reta $y = x$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $\\log_{a} b$ existe | $a > 0$, $a \\neq 1$, $b > 0$ |\n| Produto, quociente, potência | $M, N > 0$ |\n| Mudança de base | nova base $c > 0$, $c \\neq 1$ |\n| $\\log_{a} f = \\log_{a} g \\Rightarrow f = g$ | com $f, g > 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: definição\n\n$\\log_{3} 81 = 4$; $\\log_{2}\\frac{1}{8} = -3$; $\\log 0{,}001 = -3$; $\\log_{\\sqrt{2}} 4 = 4$ (pois $(\\sqrt{2})^{4} = 4$).\n\n### Exemplo 2: propriedades com valores dados\n\nCom $\\log 2 \\approx 0{,}301$ e $\\log 3 \\approx 0{,}477$:\n\n- $\\log 12 = 2\\log 2 + \\log 3 \\approx 1{,}079$.\n- $\\log 5 = \\log\\frac{10}{2} = 1 - \\log 2 \\approx 0{,}699$.\n- $\\log_{2} 3 = \\dfrac{\\log 3}{\\log 2} \\approx 1{,}585$.\n\n### Exemplo 3: equação com raiz estranha\n\nResolva $\\log_{2} x + \\log_{2}(x - 2) = 3$.\n\n1. Condições: $x > 0$ e $x > 2$, ou seja, $x > 2$.\n2. $\\log_{2}[x(x - 2)] = 3 \\Rightarrow x^{2} - 2x = 8 \\Rightarrow x = 4$ ou $x = -2$.\n3. $x = -2$ viola a condição. $S = \\{4\\}$.\n\n### Exemplo 4: equação exponencial\n\nEm quantos anos um capital dobra a 10% ao ano (juros compostos)? $1{,}1^{t} = 2$, logo $t = \\dfrac{\\log 2}{\\log 1{,}1} \\approx \\dfrac{0{,}301}{0{,}0414} \\approx 7{,}3$ anos.\n\n### Exemplo 5: escala logarítmica\n\nO pH é $-\\log[\\mathrm{H^{+}}]$. Uma solução de pH 3 tem concentração de $\\mathrm{H^{+}}$ $10^{3}$ vezes maior que uma de pH 6.\n\n## Aplicações práticas\n\n- pH em Química, decibéis em Acústica, magnitude de terremotos.\n- Tempo de duplicação em juros e crescimento populacional.\n- Datação por meia-vida.\n\n## Erros comuns\n\n- Esquecer as condições de existência e aceitar raízes estranhas.\n- $\\log(M + N) = \\log M + \\log N$ (falso).\n- $\\log_{a} M \\cdot \\log_{a} N = \\log_{a}(MN)$ (falso).\n- Aplicar $\\log x^{2} = 2\\log x$ para $x$ negativo.\n- Confundir $\\log$ (base 10) com $\\ln$ (base $e$).\n\n## Pontos importantes para provas\n\n- Muitas questões dão $\\log 2$ e $\\log 3$; decomponha o número em fatores 2, 3 e 5.\n- Verificação das soluções é cobrada explicitamente.\n- Escalas de pH e decibéis aparecem no ENEM com interpretação de \"vezes maior\".\n\n## Em resumo\n\n- $\\log_{a} b = x \\iff a^{x} = b$, com $a > 0$, $a \\neq 1$, $b > 0$.\n- Produto vira soma, quociente vira diferença, potência vira produto (logaritmandos positivos).\n- Mudança de base: $\\log_{a} b = \\log_{c} b / \\log_{c} a$.\n- Equações: condições de existência primeiro, verificação no final.\n- Função logarítmica: domínio $(0, +\\infty)$; inversa da exponencial.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 6.3: Logarithmic Functions.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/6-3-logarithmic-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 6.5: Logarithmic Properties.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 6.6: Exponential and Logarithmic Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "3e925e74-94a7-48d8-8674-a7d4e7d080fb",
+   "topic_key": "matematica.algebra.logaritmos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM01-matematica-0015",
+   "slug": "matematica-modulo-equacoes-e-inequacoes-modulares",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Módulo: definição, equações e inequações modulares",
+   "body_md": "## Ideia central\n\nO **módulo** (ou valor absoluto) de um número é sua **distância até o zero** na reta real: $\\lvert -5\\rvert = \\lvert 5\\rvert = 5$. Por isso nunca é negativo. Pensar em distância resolve equações e inequações modulares com facilidade: $\\lvert x\\rvert = 3$ significa \"estar a 3 unidades do zero\", e $\\lvert x - a\\rvert$ é a distância entre $x$ e $a$.\n\n## Explicação\n\n### Definição\n\n$$\\lvert x\\rvert = \\begin{cases} x, & \\text{se } x \\geq 0 \\\\ -x, & \\text{se } x < 0 \\end{cases}$$\n\nQuando $x$ é negativo, $-x$ é positivo: o módulo \"tira o sinal\". Propriedades:\n\n- $\\lvert x\\rvert \\geq 0$, e $\\lvert x\\rvert = 0$ só se $x = 0$.\n- $\\lvert xy\\rvert = \\lvert x\\rvert\\lvert y\\rvert$ e $\\left\\lvert \\frac{x}{y}\\right\\rvert = \\frac{\\lvert x\\rvert}{\\lvert y\\rvert}$ ($y \\neq 0$).\n- $\\sqrt{x^{2}} = \\lvert x\\rvert$.\n- **Desigualdade triangular**: $\\lvert x + y\\rvert \\leq \\lvert x\\rvert + \\lvert y\\rvert$. Em geral, $\\lvert x + y\\rvert \\neq \\lvert x\\rvert + \\lvert y\\rvert$.\n\n### Distância\n\n$\\lvert x - a\\rvert$ é a distância entre $x$ e $a$ na reta.\n\n### Equações modulares\n\nPara $k$ real:\n\n- Se $k > 0$: $\\lvert x\\rvert = k \\iff x = k$ ou $x = -k$.\n- Se $k = 0$: $x = 0$.\n- Se $k < 0$: **sem solução**.\n\nQuando o lado direito depende de $x$, como $\\lvert A\\rvert = B(x)$, exija $B(x) \\geq 0$ e resolva $A = B$ ou $A = -B$; depois verifique.\n\n$\\lvert A\\rvert = \\lvert B\\rvert \\iff A = B$ ou $A = -B$.\n\n### Inequações modulares\n\nPara $k > 0$:\n\n$$\\lvert x\\rvert < k \\iff -k < x < k \\qquad \\lvert x\\rvert > k \\iff x < -k \\text{ ou } x > k$$\n\nNa reta: \"menor que\" fica **entre**; \"maior que\" fica **fora**. Se $k \\leq 0$: $\\lvert x\\rvert < k$ não tem solução, e $\\lvert x\\rvert > k$ vale para todo $x$ real (exceto $x = 0$ quando $k = 0$).\n\n### Função modular\n\nO gráfico de $f(x) = \\lvert x\\rvert$ é um \"V\" com vértice na origem. O de $f(x) = \\lvert g(x)\\rvert$ é o gráfico de $g$ com as partes abaixo do eixo $x$ refletidas para cima.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $\\lvert x\\rvert = k$: $x = \\pm k$ | $k > 0$ |\n| $\\lvert x\\rvert = k$ sem solução | $k < 0$ |\n| $\\lvert x\\rvert < k$: $-k < x < k$ | $k > 0$ |\n| $\\lvert x\\rvert > k$: $x < -k$ ou $x > k$ | $k > 0$ |\n| $\\lvert A\\rvert = B(x)$ | exige $B(x) \\geq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: equação simples\n\n$\\lvert 2x - 1\\rvert = 7$: $2x - 1 = 7$ ou $2x - 1 = -7$, logo $x = 4$ ou $x = -3$.\n\n### Exemplo 2: lado direito variável\n\n$\\lvert x - 3\\rvert = 2x$: é preciso $2x \\geq 0$, ou $x \\geq 0$.\n\n1. $x - 3 = 2x \\Rightarrow x = -3$: viola $x \\geq 0$.\n2. $x - 3 = -2x \\Rightarrow x = 1$: válido ($\\lvert -2\\rvert = 2$).\n\n$S = \\{1\\}$.\n\n### Exemplo 3: inequação \"menor que\"\n\n$\\lvert x - 5\\rvert \\leq 2$: $-2 \\leq x - 5 \\leq 2$, logo $3 \\leq x \\leq 7$. São os pontos a no máximo 2 unidades de 5.\n\n### Exemplo 4: inequação \"maior que\"\n\n$\\lvert 3x + 1\\rvert > 5$: $3x + 1 < -5$ ou $3x + 1 > 5$, logo $x < -2$ ou $x > \\frac{4}{3}$.\n\n### Exemplo 5: tolerância\n\nUma peça deve ter 50 mm com tolerância de 0,2 mm: $\\lvert x - 50\\rvert \\leq 0{,}2$, ou seja, $49{,}8 \\leq x \\leq 50{,}2$.\n\n### Exemplo 6: sem solução\n\n$\\lvert x + 4\\rvert = -1$ não tem solução: um módulo nunca é negativo.\n\n## Aplicações práticas\n\n- Tolerâncias de fabricação e margens de erro de pesquisas.\n- Distâncias na reta e erros absolutos de medidas.\n- Variação de temperatura \"em módulo\" (amplitude térmica).\n\n## Erros comuns\n\n- Considerar só a solução positiva de $\\lvert x\\rvert = k$.\n- Resolver $\\lvert x\\rvert = -3$ como $x = \\pm 3$.\n- Inverter \"entre\" e \"fora\" nas inequações.\n- Escrever $\\lvert a + b\\rvert = \\lvert a\\rvert + \\lvert b\\rvert$.\n- Não exigir $B(x) \\geq 0$ em $\\lvert A\\rvert = B(x)$.\n\n## Pontos importantes para provas\n\n- Interprete $\\lvert x - a\\rvert$ como distância: torna as inequações visuais.\n- Margens de erro e tolerâncias aparecem como $\\lvert x - a\\rvert \\leq e$.\n- Verifique soluções quando o lado direito depende de $x$.\n\n## Em resumo\n\n- $\\lvert x\\rvert$ é a distância de $x$ até zero; nunca é negativo.\n- $\\lvert x\\rvert = k > 0$: $x = \\pm k$; com $k < 0$, sem solução.\n- $\\lvert x\\rvert < k$: entre $-k$ e $k$; $\\lvert x\\rvert > k$: fora.\n- $\\sqrt{x^{2}} = \\lvert x\\rvert$; $\\lvert x - a\\rvert$ é distância a $a$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.7: Linear Inequalities and Absolute Value Inequalities.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "3e925e74-94a7-48d8-8674-a7d4e7d080fb",
+   "topic_key": "matematica.algebra.modulo",
+   "order_index": 1,
    "version": 1,
    "review_state": "rascunho",
    "requires_human_review": true,
