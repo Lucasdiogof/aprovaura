@@ -160,3 +160,7 @@ Antes disso foi feito backup lógico em `C:\dev\backups\aprovaura\20261211_19232
 - Questões usam `get_catalog_questions_page`: 1º bloco 7–14 KB; prefetch do 2º bloco com cursor (`after_order`/`after_id`) ao chegar perto do fim do 1º (181 ms, sem espera visível); o tópico inteiro não é baixado. Total exibido (“Question N of 71”), acerto/erro com explicação, `register_question_answered`, favoritar/desfavoritar.
 - Offline (modo avião): continuar nos blocos já carregados, responder com explicação; ao voltar a rede as respostas pendentes foram enviadas na próxima ação (a fila não reage sozinha à reconexão).
 - Logout: o cache `qpages.*` e todo `usr.*` foram removidos; ficam só metadados públicos (títulos/contagens de catálogo e categorias).
+
+**Pendências de QA (não executadas):**
+1. **Troca de conta** no mesmo aparelho (conta A → logout → conta B): confirmar isolamento do cache individual (`usr.*`) e que `qpages.*` da conta A não aparece para B. Precisa de uma segunda conta de QA autorizada.
+2. **Perda de acesso Premium** em ambiente de QA controlado: confirmar no aparelho que o paywall/expiração chama `clearProtectedContent` e apaga `qpages.*`/`questions.*`. Exige alterar a assinatura de uma conta de QA (nunca de aluno real). O logout já foi comprovado no aparelho; o paywall só por teste unitário.
