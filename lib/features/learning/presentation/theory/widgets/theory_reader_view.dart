@@ -235,7 +235,8 @@ class _TheoryReaderViewState extends State<TheoryReaderView> {
                           widget.onMemorize != null)
                         _MemorizeButton(
                           key: ValueKey(s.catalogNodeId),
-                          available: widget.memorizeAvailable!(s.catalogNodeId),
+                          check: () =>
+                              widget.memorizeAvailable!(s.catalogNodeId),
                           label: t.memorize,
                           onTap: () => widget.onMemorize!(
                             s.catalogNodeId,
@@ -442,27 +443,35 @@ class _References extends StatelessWidget {
   }
 }
 
-class _MemorizeButton extends StatelessWidget {
+class _MemorizeButton extends StatefulWidget {
   const _MemorizeButton({
-    required this.available,
+    required this.check,
     required this.label,
     required this.onTap,
     super.key,
   });
-  final Future<bool> available;
+  final Future<bool> Function() check;
   final String label;
   final VoidCallback onTap;
 
   @override
+  State<_MemorizeButton> createState() => _MemorizeButtonState();
+}
+
+class _MemorizeButtonState extends State<_MemorizeButton> {
+  // Uma consulta por abertura da ficha: o leitor reconstrói a cada rolagem.
+  late final Future<bool> _available = widget.check();
+
+  @override
   Widget build(BuildContext context) => FutureBuilder<bool>(
-    future: available,
+    future: _available,
     builder: (context, snap) => snap.data != true
         ? const SizedBox.shrink()
         : Padding(
             padding: const EdgeInsets.only(top: AppSpacing.md),
             child: OutlinedButton(
-              onPressed: onTap,
-              child: Text(label, textAlign: TextAlign.center),
+              onPressed: widget.onTap,
+              child: Text(widget.label, textAlign: TextAlign.center),
             ),
           ),
   );
