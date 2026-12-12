@@ -4,22 +4,8 @@
   "lotes/T-biologia-03.json"
  ],
  "registros": 28,
- "erros": 1,
+ "erros": 0,
  "avisos": 0,
- "por_codigo": {
-  "MD_TITULO_FORA_PADRAO": {
-   "erros": 1,
-   "avisos": 0
-  }
- },
- "problemas": [
-  {
-   "arquivo": "lotes/T-biologia-03.json",
-   "registro": "TB03-biologia-0020",
-   "campo": "$.body_md",
-   "codigo": "MD_TITULO_FORA_PADRAO",
-   "severidade": "erro",
-   "motivo": "cabecalho fora do padrao (so ##/### com espaco; flashcard sem cabecalhos): '#### Monocotiledôneas e eudicotiledôneas'"
-  }
- ]
+ "por_codigo": {},
+ "problemas": []
 }
