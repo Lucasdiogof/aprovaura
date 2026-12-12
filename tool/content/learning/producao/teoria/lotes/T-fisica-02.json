@@ -970,6 +970,300 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0019",
+   "slug": "fisica-lentes-esfericas-vergencia-e-equacoes",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Lentes esféricas: tipos, comportamento óptico, vergência e equações",
+   "body_md": "## Ideia central\n\nUma **lente esférica** é um corpo transparente limitado por duas superfícies, pelo menos uma delas esférica. Ao refratar a luz duas vezes (na entrada e na saída), a lente pode **convergir** ou **divergir** os raios. O comportamento depende do formato **e** do meio em que a lente está. A capacidade de desviar a luz é medida pela **vergência**, em dioptrias, o \"grau\" das lentes de óculos.\n\n## Explicação\n\n### Tipos de lentes\n\n| Bordas finas | Bordas grossas |\n|---|---|\n| biconvexa | bicôncava |\n| plano-convexa | plano-côncava |\n| côncavo-convexa (menisco convergente) | convexo-côncava (menisco divergente) |\n\nNos nomes, cita-se primeiro a face de **maior raio** de curvatura.\n\n### Convergente ou divergente?\n\nO desvio acontece porque a luz muda de velocidade ao entrar e ao sair da lente. Por isso o comportamento depende da comparação entre o índice da lente e o do meio:\n\n| Situação | Bordas finas | Bordas grossas |\n|---|---|---|\n| $n_{lente} > n_{meio}$ (vidro no ar, caso usual) | convergente | divergente |\n| $n_{lente} < n_{meio}$ (por exemplo, bolha de ar dentro da água) | divergente | convergente |\n\nUma lente biconvexa de vidro é convergente no ar; uma \"lente\" biconvexa de ar dentro da água é divergente.\n\n### Elementos de uma lente delgada\n\n- **Centro óptico** O: ponto central; um raio que passa por ele atravessa **sem desvio**.\n- **Focos principais**: há dois, simétricos em relação à lente. O **foco imagem** F' é onde convergem (ou de onde parecem vir) os raios que chegam paralelos ao eixo; o **foco objeto** F é o ponto por onde deve passar (ou para onde deve apontar) o raio que sai paralelo.\n- **Distância focal** $f$: distância de cada foco até O.\n- **Pontos antiprincipais** A e A': a uma distância $2f$ da lente. Um objeto em A forma imagem em A', do mesmo tamanho e invertida (na convergente). Eles fazem o papel que o centro de curvatura tem nos espelhos.\n\nEm uma lente convergente, os focos são **reais**; na divergente, **virtuais**.\n\n### Raios notáveis\n\n1. Raio paralelo ao eixo → emerge passando pelo foco imagem (convergente) ou com prolongamento passando por ele (divergente).\n2. Raio que passa pelo foco objeto (ou se dirige a ele, na divergente) → emerge paralelo ao eixo.\n3. Raio que passa pelo centro óptico → atravessa sem desvio.\n\n### Equações e convenção de sinais\n\nAs lentes delgadas usam as mesmas equações dos espelhos:\n\n$$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p'} \\qquad A = \\frac{i}{o} = -\\frac{p'}{p}$$\n\nA diferença está na convenção: para lentes, $p'$ é **positivo** quando a imagem se forma do **outro lado** da lente (imagem real, para onde a luz vai) e negativo quando fica do mesmo lado do objeto (imagem virtual). E $f > 0$ para **convergente**, $f < 0$ para **divergente**.\n\n### Vergência\n\nA vergência (ou convergência) é o inverso da distância focal **em metros**:\n\n$$V = \\frac{1}{f}$$\n\nA unidade é a **dioptria** (di ou D), igual a $\\mathrm{m^{-1}}$. Lentes convergentes têm vergência positiva; divergentes, negativa. Lentes finas **justapostas** somam as vergências:\n\n$$V_{total} = V_{1} + V_{2} + \\dots$$\n\n### Equação dos fabricantes de lentes (Halley)\n\nA distância focal depende dos raios das faces e dos índices:\n\n$$\\frac{1}{f} = \\left(\\frac{n_{lente}}{n_{meio}} - 1\\right)\\left(\\frac{1}{R_{1}} + \\frac{1}{R_{2}}\\right)$$\n\nConvenção usual: face **convexa** tem raio positivo, face **côncava** tem raio negativo e face **plana** tem raio infinito ($1/R = 0$). A equação mostra por que a mesma lente fica mais fraca quando mergulhada na água: a razão $n_{lente}/n_{meio}$ diminui.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Unidade |\n|---|---|---|\n| Gauss | $1/f = 1/p + 1/p'$ | distâncias na mesma unidade |\n| Aumento | $A = -p'/p$ | adimensional |\n| Vergência | $V = 1/f$ | dioptria (di) $= \\mathrm{m^{-1}}$ |\n| Justapostas | $V = V_{1} + V_{2}$ | di |\n| Fabricantes | $1/f = (n_{l}/n_{m} - 1)(1/R_{1} + 1/R_{2})$ | |\n\n## Exemplo resolvido\n\n### Exemplo 1: vergência\n\n- Lente convergente com $f = 50\\ \\mathrm{cm} = 0{,}5\\ \\mathrm{m}$: $V = +2\\ \\mathrm{di}$.\n- Lente divergente com $f = -25\\ \\mathrm{cm} = -0{,}25\\ \\mathrm{m}$: $V = -4\\ \\mathrm{di}$.\n\n### Exemplo 2: lentes justapostas\n\nUma lente de $+3\\ \\mathrm{di}$ é colada a outra de $-1\\ \\mathrm{di}$. O conjunto tem $V = +2\\ \\mathrm{di}$ e se comporta como uma única lente convergente de $f = 0{,}5\\ \\mathrm{m}$.\n\n### Exemplo 3: fabricantes, no ar e na água\n\nLente biconvexa de vidro ($n = 1{,}5$) com as duas faces de raio $20\\ \\mathrm{cm}$.\n\n1. No ar: $\\dfrac{1}{f} = (1{,}5 - 1)\\left(\\dfrac{1}{20} + \\dfrac{1}{20}\\right) = 0{,}5 \\cdot 0{,}1 = 0{,}05\\ \\mathrm{cm^{-1}}$, logo $f = 20\\ \\mathrm{cm}$.\n2. Na água ($n = 1{,}33$): $\\dfrac{1{,}5}{1{,}33} - 1 \\approx 0{,}128$; $\\dfrac{1}{f} \\approx 0{,}128 \\cdot 0{,}1 = 0{,}0128\\ \\mathrm{cm^{-1}}$, logo $f \\approx 78\\ \\mathrm{cm}$.\n3. A lente continua convergente, mas quase quatro vezes mais \"fraca\". É por isso que, sem máscara, enxergamos mal debaixo d'água: a córnea perde quase todo o poder de convergência.\n\n### Exemplo 4: imagem por Gauss\n\nObjeto a $15\\ \\mathrm{cm}$ de uma lente convergente de $f = 10\\ \\mathrm{cm}$.\n\n1. $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{15} = \\dfrac{1}{30}$, então $p' = +30\\ \\mathrm{cm}$: imagem real, do outro lado da lente.\n2. $A = -\\dfrac{30}{15} = -2$: invertida e duas vezes maior.\n\n## Aplicações práticas\n\n- **Óculos e lentes de contato** são especificados em dioptrias: negativas para miopia, positivas para hipermetropia e presbiopia.\n- **Câmeras, projetores, microscópios e telescópios** combinam várias lentes; a vergência total orienta o projeto.\n- **Lentes de Fresnel** (faróis marítimos, retroprojetores) reproduzem a curvatura de uma lente grossa em anéis finos.\n- **Gotas de água** sobre folhas funcionam como pequenas lentes convergentes.\n\n## Erros comuns\n\n- Achar que lente de bordas finas é sempre convergente. Depende do meio.\n- Calcular vergência com $f$ em centímetros: $f = 20\\ \\mathrm{cm}$ dá $5\\ \\mathrm{di}$, não $0{,}05$.\n- Usar a convenção de sinais dos espelhos para a posição da imagem: em lentes, imagem real fica do **outro** lado.\n- Esquecer que a lente tem dois focos.\n- Somar distâncias focais de lentes justapostas; o que se soma são as vergências.\n\n## Pontos importantes para provas\n\n- \"Grau\" de óculos é vergência em dioptrias; o sinal indica o tipo de lente.\n- Questões sobre lentes dentro da água ou bolhas de ar exploram a dependência do meio.\n- Raio pelo centro óptico não desvia: é o mais fácil de traçar.\n- Pontos antiprincipais (a $2f$) separam imagens reais maiores e menores na lente convergente.\n\n## Em resumo\n\n- Bordas finas convergem e bordas grossas divergem quando $n_{lente} > n_{meio}$; caso contrário, inverte.\n- Gauss e aumento valem para lentes delgadas; $f > 0$ convergente, $f < 0$ divergente.\n- Imagem real fica do lado oposto ao objeto; virtual, do mesmo lado.\n- Vergência $V = 1/f$ em dioptrias; lentes justapostas somam vergências.\n- Equação dos fabricantes liga $f$ aos raios das faces e aos índices.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.6: Image Formation by Lenses.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.3: The Law of Refraction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "842d5646-9a58-480a-854b-74957cc64527",
+   "topic_key": "fisica.optica.lentes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0020",
+   "slug": "fisica-lentes-convergentes",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Lentes convergentes: imagens, lupa, projetor e câmera",
+   "body_md": "## Ideia central\n\nUma **lente convergente** faz raios paralelos se encontrarem no foco do outro lado. Com o objeto longe da lente, ela forma **imagens reais e invertidas** que podem ser captadas em um sensor ou em uma tela: é o princípio da câmera fotográfica, do projetor e do próprio olho humano. Com o objeto mais perto que o foco, forma uma **imagem virtual, direita e ampliada**: é a **lupa**.\n\n## Explicação\n\n### Sinais e pontos de referência\n\nNa lente convergente, $f > 0$ e os dois focos são reais. Os **pontos antiprincipais** A (do lado do objeto) e A' (do outro lado) ficam a $2f$ da lente. A imagem real se forma do lado **oposto** ao objeto ($p' > 0$); a virtual, do **mesmo** lado ($p' < 0$).\n\n### Casos de formação de imagem\n\n| Objeto | Imagem | Posição da imagem | Exemplo de uso |\n|---|---|---|---|\n| Muito distante | real, invertida, pontual | no foco imagem | concentrar luz solar |\n| Além de A ($p > 2f$) | real, invertida, **menor** | entre F' e A' | câmera fotográfica, olho |\n| Em A ($p = 2f$) | real, invertida, **igual** | em A' | copiadoras com escala 1:1 |\n| Entre A e F | real, invertida, **maior** | além de A' | projetor, retroprojetor |\n| No foco | imprópria | no infinito | lanterna e farol com lente, colimadores |\n| Entre F e a lente | **virtual, direita, maior** | do mesmo lado do objeto | lupa |\n\nAs fronteiras são as mesmas ideias do espelho côncavo, com A no papel do centro de curvatura.\n\n### Câmera fotográfica\n\nO objeto costuma estar muito além de $2f$, então a imagem é **real, invertida e reduzida**, formada perto do foco, sobre o sensor. Para focalizar objetos mais próximos, a imagem se afasta da lente; por isso a objetiva se move para a frente. Câmeras modernas fazem esse ajuste automaticamente.\n\n### Projetor\n\nO slide ou o painel de imagem fica **entre F e A**, ligeiramente além do foco; a imagem projetada é real, invertida e muito ampliada. Por isso o objeto é colocado **de cabeça para baixo** no aparelho: a inversão da lente devolve a orientação correta na tela.\n\n### Lupa\n\nCom o objeto entre o foco e a lente, os raios saem divergentes e o olho vê uma imagem virtual, direita e maior, do mesmo lado do objeto. O aumento cresce quando o objeto se aproxima do foco (a imagem vai ficando maior e mais distante). Lupas com distância focal menor ampliam mais.\n\n### Queimar papel com uma lupa\n\nA luz do Sol chega praticamente paralela; a lente concentra essa energia em uma pequena região no foco. A temperatura no ponto pode passar da temperatura de ignição do papel. Por essa razão, garrafas e vidros curvos deixados ao sol em áreas secas podem iniciar incêndios.\n\n### O olho humano\n\nCórnea e cristalino formam um sistema convergente que projeta na retina uma imagem real, invertida e menor do que vemos. O cérebro interpreta a imagem como direita. Para focalizar objetos a distâncias diferentes, o cristalino muda de forma (acomodação), porque a distância até a retina é fixa.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Gauss | $1/f = 1/p + 1/p'$, com $f > 0$ |\n| Aumento | $A = -p'/p = f/(f - p)$ |\n| Posição da imagem | $p' = pf/(p - f)$ |\n| Vergência | $V = 1/f$ (f em metros) |\n\n## Exemplo resolvido\n\n### Exemplo 1: câmera\n\nUma objetiva de $f = 50\\ \\mathrm{mm}$ fotografa uma pessoa a $5\\ \\mathrm{m}$ ($5000\\ \\mathrm{mm}$).\n\n1. $p' = \\dfrac{5000 \\cdot 50}{5000 - 50} = \\dfrac{250\\,000}{4950} \\approx 50{,}5\\ \\mathrm{mm}$: a imagem fica praticamente no foco.\n2. $A = -\\dfrac{50{,}5}{5000} \\approx -0{,}010$: uma pessoa de $1{,}70\\ \\mathrm{m}$ vira uma imagem de cerca de $17\\ \\mathrm{mm}$ no sensor, invertida.\n\n### Exemplo 2: projetor\n\nUm projetor deve formar, em uma tela a $4\\ \\mathrm{m}$ da lente, uma imagem 50 vezes maior que o painel.\n\n1. Imagem real invertida: $A = -50$, então $p' = 50p$.\n2. Com $p' = 400\\ \\mathrm{cm}$: $p = 8\\ \\mathrm{cm}$.\n3. $\\dfrac{1}{f} = \\dfrac{1}{8} + \\dfrac{1}{400} = \\dfrac{50 + 1}{400}$, logo $f = \\dfrac{400}{51} \\approx 7{,}8\\ \\mathrm{cm}$.\n4. O painel fica um pouco além do foco (entre F e A), como previsto.\n\n### Exemplo 3: lupa\n\nUma lupa de $f = 5\\ \\mathrm{cm}$ é usada com um inseto a $4\\ \\mathrm{cm}$ da lente.\n\n1. $\\dfrac{1}{p'} = \\dfrac{1}{5} - \\dfrac{1}{4} = -\\dfrac{1}{20}$, então $p' = -20\\ \\mathrm{cm}$: imagem virtual, do mesmo lado do inseto.\n2. $A = -\\dfrac{-20}{4} = +5$: direita e cinco vezes maior.\n3. Afastando o inseto para $6\\ \\mathrm{cm}$ (além do foco), a imagem vira real e invertida, e a lupa deixa de funcionar como lupa.\n\n### Exemplo 4: imagem do mesmo tamanho\n\nPara obter uma imagem real do mesmo tamanho com uma lente de $f = 15\\ \\mathrm{cm}$, coloca-se o objeto em $p = 2f = 30\\ \\mathrm{cm}$; a imagem fica a $30\\ \\mathrm{cm}$ do outro lado. A distância mínima entre objeto e imagem real em uma lente convergente é justamente $4f$, que ocorre nessa situação.\n\n## Aplicações práticas\n\n- **Câmeras de celular**: lentes minúsculas, de poucos milímetros de distância focal, formam a imagem real no sensor.\n- **Projetores** de cinema e de sala de aula.\n- **Lupas**, conta-fios e lentes de leitura.\n- **Óculos para hipermetropia e presbiopia** usam lentes convergentes.\n- **Microscópios e lunetas** combinam duas lentes convergentes: a objetiva forma uma imagem real, e a ocular funciona como lupa sobre essa imagem.\n\n## Erros comuns\n\n- Achar que a lente convergente sempre amplia. Com o objeto além de $2f$, a imagem é menor.\n- Colocar a imagem real do mesmo lado do objeto.\n- Esquecer que a lupa só funciona com o objeto **dentro** da distância focal.\n- Pensar que o projetor mostra a imagem de cabeça para baixo por defeito: o slide é que é colocado invertido.\n- Usar centímetros para calcular a vergência.\n\n## Pontos importantes para provas\n\n- Câmera: objeto longe, imagem real, invertida, menor. Projetor: objeto pouco além do foco, imagem real, invertida, maior. Lupa: objeto dentro do foco, imagem virtual, direita, maior.\n- Olho humano funciona como câmera: imagem real e invertida na retina.\n- Risco de incêndio por concentração de luz solar em vidros curvos é tema de contexto ambiental.\n- A distância mínima entre objeto e imagem real é $4f$.\n\n## Em resumo\n\n- Convergente: $f > 0$, focos reais, pontos antiprincipais a $2f$.\n- Objeto além de F: imagem real e invertida (menor, igual ou maior conforme a posição em relação a $2f$).\n- Objeto dentro do foco: imagem virtual, direita e ampliada (lupa).\n- Câmera e olho: imagem menor; projetor: imagem maior.\n- Concentra luz solar no foco.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.6: Image Formation by Lenses.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "b124402a-4ae1-486c-abee-1db66cc184a6",
+   "topic_key": "fisica.optica.lentes.convergentes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0021",
+   "slug": "fisica-lentes-divergentes",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Lentes divergentes: imagem virtual e aplicações",
+   "body_md": "## Ideia central\n\nUma **lente divergente** espalha os raios que a atravessam: raios paralelos ao eixo saem como se viessem de um foco **virtual** situado do mesmo lado da luz incidente. Para qualquer objeto real, ela forma uma imagem **virtual, direita e menor**, entre a lente e o foco. É a lente usada para corrigir a miopia, no olho mágico de portas e em combinações ópticas que precisam reduzir ou abrir um feixe.\n\n## Explicação\n\n### Foco virtual e sinal negativo\n\nNo ar, lentes de **bordas grossas** (bicôncava, plano-côncava, convexo-côncava) são divergentes. Os raios paralelos ao eixo, depois de refratados, se afastam do eixo; seus prolongamentos se cruzam no foco imagem, do lado de onde a luz veio. Na convenção de Gauss:\n\n$$f < 0 \\qquad V = \\frac{1}{f} < 0$$\n\n### Imagem sempre do mesmo tipo\n\nPara $p > 0$ e $f < 0$:\n\n$$\\frac{1}{p'} = \\frac{1}{f} - \\frac{1}{p} < 0$$\n\nEntão, em qualquer posição do objeto:\n\n- $p' < 0$: imagem **virtual**, do mesmo lado do objeto;\n- $|p'| < |f|$: a imagem fica **entre a lente e o foco**;\n- $0 < A < 1$: imagem **direita** e **menor**.\n\nCom o objeto muito longe, a imagem se aproxima do foco e fica pequenina; com o objeto encostado na lente, a imagem quase coincide com ele em tamanho e posição. É o mesmo comportamento do espelho convexo, que também é divergente.\n\n### Raios notáveis na divergente\n\n1. Raio paralelo ao eixo → sai divergindo, e seu **prolongamento** passa pelo foco imagem (do lado do objeto).\n2. Raio que se **dirige ao foco objeto** (do outro lado da lente) → sai paralelo ao eixo.\n3. Raio pelo centro óptico → passa sem desvio.\n\nO cruzamento dos prolongamentos dos raios emergentes localiza a imagem virtual.\n\n### Como reconhecer uma lente divergente na prática\n\n- Olhando um texto através dela, as letras ficam **menores** em qualquer distância.\n- Ela **não projeta** imagem do Sol em uma folha: não há ponto brilhante, porque os raios se espalham.\n- Lentes de óculos para miopia são mais grossas na borda; quanto maior o grau, mais grossa a borda.\n\n### Usos que aproveitam o \"espalhamento\"\n\n- **Correção da miopia**: a lente divergente reduz o excesso de convergência do olho míope, de modo que objetos distantes passam a formar imagem sobre a retina.\n- **Olho mágico** de portas: lentes divergentes de distância focal muito curta mostram, de dentro, uma imagem reduzida e com grande campo de visão de quem está do lado de fora.\n- **Luneta de Galileu e binóculos de teatro**: uma objetiva convergente combinada com uma ocular divergente fornece imagem final **direita**.\n- **Expansores de feixe**: em sistemas com laser, uma lente divergente abre o feixe antes de uma convergente que o torna paralelo e mais largo.\n- **Correção de aberrações**: em objetivas de câmeras, elementos divergentes compensam defeitos introduzidos pelos convergentes.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Gauss | $1/f = 1/p + 1/p'$, com $f < 0$ |\n| Aumento | $A = f/(f - p)$, entre 0 e 1 |\n| Vergência | $V = 1/f < 0$ (dioptrias) |\n| Faixa da imagem | $0 < \\lvert p'\\rvert < \\lvert f\\rvert$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: posição e tamanho da imagem\n\nObjeto de $5\\ \\mathrm{cm}$ a $30\\ \\mathrm{cm}$ de uma lente divergente de $f = -20\\ \\mathrm{cm}$.\n\n1. $\\dfrac{1}{p'} = -\\dfrac{1}{20} - \\dfrac{1}{30} = -\\dfrac{3 + 2}{60} = -\\dfrac{1}{12}$, então $p' = -12\\ \\mathrm{cm}$.\n2. $A = -\\dfrac{-12}{30} = 0{,}4$: imagem direita, com $0{,}4 \\cdot 5 = 2\\ \\mathrm{cm}$.\n3. A imagem está a $12\\ \\mathrm{cm}$ da lente, do lado do objeto, entre a lente e o foco.\n\n### Exemplo 2: objeto no foco\n\nCom o objeto a $20\\ \\mathrm{cm}$ da mesma lente, isto é, a uma distância igual a $\\lvert f\\rvert$:\n\n$$A = \\frac{-20}{-20 - 20} = 0{,}5 \\qquad p' = -0{,}5 \\cdot 20 = -10\\ \\mathrm{cm}$$\n\nDiferentemente da lente convergente, nada de especial ocorre: a imagem continua virtual, direita e menor.\n\n### Exemplo 3: descobrindo a lente\n\nUm objeto a $60\\ \\mathrm{cm}$ de uma lente tem imagem virtual e direita a $15\\ \\mathrm{cm}$ dela, do mesmo lado.\n\n1. $p' = -15\\ \\mathrm{cm}$.\n2. $\\dfrac{1}{f} = \\dfrac{1}{60} - \\dfrac{1}{15} = \\dfrac{1 - 4}{60} = -\\dfrac{1}{20}$, então $f = -20\\ \\mathrm{cm} = -0{,}2\\ \\mathrm{m}$.\n3. Vergência: $V = -5\\ \\mathrm{di}$. Lente divergente.\n\n### Exemplo 4: olho mágico\n\nUma lente divergente de $f = -2\\ \\mathrm{cm}$ observa uma pessoa de $1{,}8\\ \\mathrm{m}$ a $2\\ \\mathrm{m}$ ($200\\ \\mathrm{cm}$) da porta.\n\n1. $A = \\dfrac{-2}{-2 - 200} \\approx 0{,}0099$.\n2. Altura da imagem: $180 \\cdot 0{,}0099 \\approx 1{,}8\\ \\mathrm{cm}$, praticamente no foco, direita.\n3. Por ser tão reduzida, a imagem cabe inteira no pequeno visor, e pessoas em posições laterais também aparecem: o campo de visão é amplo.\n\n## Aplicações práticas\n\n- Óculos e lentes de contato para miopia (vergência negativa).\n- Olho mágico de portas.\n- Lunetas de Galileu e binóculos de teatro.\n- Sistemas ópticos com laser e objetivas fotográficas com vários elementos.\n\n## Erros comuns\n\n- Usar $f$ positivo e obter imagem real em lente divergente.\n- Esperar que o objeto no foco produza imagem no infinito, como na convergente.\n- Dizer que a imagem fica do outro lado da lente.\n- Achar que a lente de bordas grossas é divergente em qualquer meio; isso vale quando o índice da lente é maior que o do meio.\n- Confundir \"imagem menor\" com \"imagem mais distante\": a imagem virtual fica **mais perto** da lente que o objeto.\n\n## Pontos importantes para provas\n\n- \"Virtual, direita e menor\" para objeto real identifica lente divergente (ou espelho convexo).\n- Óculos de míope têm vergência negativa; o valor absoluto do grau cresce com a miopia.\n- Questões de identificação: se a lente não concentra a luz do Sol em um ponto, ela é divergente.\n- A imagem sempre fica entre a lente e o foco; com o objeto no infinito, fica no foco.\n\n## Em resumo\n\n- Divergente: bordas grossas (no ar), $f < 0$, foco virtual.\n- Imagem de objeto real: sempre virtual, direita, menor, entre a lente e o foco.\n- Vergência negativa, em dioptrias.\n- Corrige miopia; usada em olho mágico, luneta de Galileu e expansores de feixe.\n- Comportamento análogo ao do espelho convexo.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.6: Image Formation by Lenses.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "4531a57b-6384-4e17-ac73-6ebbe7849d71",
+   "topic_key": "fisica.optica.lentes.divergentes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0022",
+   "slug": "fisica-olho-humano-miopia-e-correcao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Miopia: o olho que converge demais e sua correção",
+   "body_md": "## Ideia central\n\nNo olho míope, a imagem de objetos distantes se forma **antes da retina**, porque o olho converge a luz mais do que deveria (em geral, por ser mais alongado ou por ter córnea e cristalino muito convergentes). A pessoa enxerga bem de perto e mal de longe. A correção usa uma **lente divergente**, que \"tira\" o excesso de convergência e faz a imagem cair de volta sobre a retina.\n\n## Explicação\n\n### O olho como sistema óptico\n\nDo ponto de vista da Física, o olho funciona como uma câmera:\n\n- **Córnea** e **cristalino** formam um conjunto convergente (a córnea responde pela maior parte da convergência).\n- A **retina** funciona como o sensor, a uma distância praticamente fixa do cristalino.\n- A **pupila** regula a entrada de luz, como o diafragma.\n- O **cristalino** muda de forma, por ação dos músculos ciliares, para focalizar objetos a distâncias diferentes: é a **acomodação**.\n\nDois pontos descrevem o alcance da visão nítida:\n\n- **Ponto remoto (PR)**: o ponto mais distante visto com nitidez, com o olho relaxado. No olho normal (emétrope), fica no \"infinito\".\n- **Ponto próximo (PP)**: o ponto mais perto visto com nitidez, com acomodação máxima. Em um adulto jovem com visão normal, adota-se cerca de $25\\ \\mathrm{cm}$.\n\n### O que acontece no olho míope\n\nO sistema óptico é forte demais para o comprimento do olho. Raios paralelos, vindos de longe, convergem **antes** da retina e chegam a ela já se espalhando: a imagem fica borrada. O ponto remoto deixa de estar no infinito e passa a uma distância finita, às vezes de poucos decímetros. Objetos mais próximos que o PR são vistos com nitidez; mais distantes, não. O ponto próximo também costuma ficar mais perto do que o normal.\n\nPessoas míopes costumam \"apertar os olhos\" para enxergar de longe: estreitar a abertura reduz o borrão, como um diafragma menor em uma câmera.\n\n### Correção com lente divergente\n\nA lente deve pegar raios vindos do infinito e fazê-los sair **como se viessem do ponto remoto**, que é a distância mais longa que o olho míope consegue focalizar. Em outras palavras, a lente forma, de um objeto no infinito, uma imagem virtual sobre o PR. Pela equação de Gauss, com $p \\to \\infty$, a imagem fica no foco; então:\n\n$$f = -PR \\qquad V = -\\frac{1}{PR}\\ \\ (PR\\ \\text{em metros})$$\n\nSe os óculos ficam a uma distância $d$ do olho (cerca de 1 a 2 cm), a conta mais precisa usa a distância do PR até a lente:\n\n$$f = -(PR - d)$$\n\nLentes de contato ficam praticamente sobre a córnea, então $d \\approx 0$ e o grau difere um pouco do grau dos óculos para miopias maiores.\n\n### Outras formas de correção\n\nA **cirurgia refrativa** a laser remodela a curvatura da córnea, reduzindo seu poder de convergência; o efeito físico é o mesmo da lente divergente. O diagnóstico, a medida do grau e a indicação de qualquer correção cabem ao oftalmologista; a Física explica o porquê de cada solução.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Lente corretiva (junto ao olho) | $f = -PR$ |\n| Lente a uma distância $d$ do olho | $f = -(PR - d)$ |\n| Vergência (grau) | $V = 1/f$, em dioptrias, com $f$ em metros |\n| Ponto remoto a partir do grau | $PR = -1/V$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: grau a partir do ponto remoto\n\nUma pessoa míope enxerga com nitidez até $50\\ \\mathrm{cm}$. Desprezando a distância dos óculos ao olho:\n\n1. $PR = 0{,}5\\ \\mathrm{m}$, então $f = -0{,}5\\ \\mathrm{m}$.\n2. $V = \\dfrac{1}{-0{,}5} = -2\\ \\mathrm{di}$ (\"2 graus de miopia\").\n\n### Exemplo 2: ponto remoto a partir do grau\n\nOs óculos de uma pessoa têm $-2{,}5\\ \\mathrm{di}$ (lentes junto ao olho).\n\n$$PR = -\\frac{1}{V} = \\frac{1}{2{,}5} = 0{,}4\\ \\mathrm{m} = 40\\ \\mathrm{cm}$$\n\nSem óculos, ela vê nitidamente apenas até $40\\ \\mathrm{cm}$.\n\n### Exemplo 3: levando em conta a posição dos óculos\n\nO ponto remoto de uma pessoa é $30{,}0\\ \\mathrm{cm}$, e seus óculos ficam a $1{,}5\\ \\mathrm{cm}$ do olho.\n\n1. A imagem formada pela lente deve estar a $30{,}0 - 1{,}5 = 28{,}5\\ \\mathrm{cm}$ da lente: $f = -0{,}285\\ \\mathrm{m}$.\n2. $V = \\dfrac{1}{-0{,}285} \\approx -3{,}51\\ \\mathrm{di}$.\n3. Se a lente ficasse colada ao olho, seria $V = -\\dfrac{1}{0{,}30} \\approx -3{,}33\\ \\mathrm{di}$. A diferença mostra por que o grau dos óculos e o da lente de contato podem não ser iguais.\n\n### Exemplo 4: o que a lente faz com um objeto próximo\n\nCom óculos de $f = -0{,}5\\ \\mathrm{m}$, a pessoa do Exemplo 1 olha um cartaz a $2\\ \\mathrm{m}$.\n\n1. $\\dfrac{1}{p'} = \\dfrac{1}{-0{,}5} - \\dfrac{1}{2} = -2{,}5$, então $p' = -0{,}4\\ \\mathrm{m}$.\n2. A lente forma uma imagem virtual a $40\\ \\mathrm{cm}$, dentro do alcance nítido dela (até $50\\ \\mathrm{cm}$). O olho então focaliza essa imagem, acomodando um pouco.\n\n## Aplicações práticas\n\n- Óculos e lentes de contato com vergência negativa.\n- Cirurgias refrativas que reduzem a curvatura da córnea.\n- Exames de acuidade visual em escolas e consultórios identificam a dificuldade de ver de longe (por exemplo, ler o quadro).\n- Projetos de iluminação e sinalização consideram que parte dos motoristas e pedestres tem miopia não corrigida.\n\n## Erros comuns\n\n- Dizer que o míope vê mal de perto. Ele vê bem de perto e mal de longe.\n- Indicar lente convergente para miopia.\n- Calcular o grau com o PR em centímetros: $1/50$ não é o grau; é preciso usar $0{,}5\\ \\mathrm{m}$.\n- Esquecer o sinal negativo da vergência.\n- Achar que a imagem do míope se forma atrás da retina (isso é hipermetropia).\n\n## Pontos importantes para provas\n\n- Miopia: imagem antes da retina, PR finito, lente divergente com $f = -PR$.\n- Questões costumam dar o PR e pedir a vergência, ou dar o grau e pedir até onde a pessoa enxerga.\n- Comparar miopia e hipermetropia em uma tabela é uma boa estratégia de revisão: posição da imagem, ponto alterado e lente corretiva.\n- O olho é um sistema de distância \"lente-retina\" fixa; a acomodação muda a vergência, não a distância.\n\n## Em resumo\n\n- Míope converge demais: imagem de objetos distantes antes da retina.\n- Vê bem de perto; ponto remoto a uma distância finita.\n- Correção: lente divergente com $f = -PR$ (ou $-(PR - d)$ para óculos afastados).\n- Grau negativo em dioptrias: $V = -1/PR$, com PR em metros.\n- Cirurgia refrativa reduz a convergência da córnea.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 26.2: Vision Correction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 26.1: Physics of the Eye.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "BICAS, H. E. A. Ametropias e presbiopia. Medicina (Ribeirão Preto), v. 30, p. 20-26, 1997",
+     "citation": "Simpósio Oftalmologia para o Clínico, capítulo III: emetropia, miopia, hipermetropia, acomodação e presbiopia.",
+     "url": "https://revistas.usp.br/rmrp/pt_BR/article/download/808/820/1573",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "artigo aberto e dados bibliográficos conferidos",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "267de3da-1b72-4c3d-af98-0a38a3bedc32",
+   "topic_key": "fisica.optica.visao.miopia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0023",
+   "slug": "fisica-olho-humano-hipermetropia-e-correcao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Hipermetropia: o olho que converge de menos e sua correção",
+   "body_md": "## Ideia central\n\nNo olho hipermetrope, o sistema óptico converge **menos** do que seria necessário para o comprimento do olho (em geral, o olho é \"curto\"). Sem esforço de acomodação, a imagem de objetos se formaria **atrás da retina**. A pessoa tem dificuldade principalmente para ver de perto, porque seu **ponto próximo** fica mais distante que o normal. A correção usa uma **lente convergente**, que acrescenta a convergência que falta.\n\n## Explicação\n\n### Onde está o problema\n\nLembrando os dois pontos de referência da visão:\n\n- **Ponto próximo (PP)**: o mais perto que se vê com nitidez, com acomodação máxima; no olho normal de um adulto jovem, cerca de $25\\ \\mathrm{cm}$.\n- **Ponto remoto (PR)**: o mais longe visto com o olho relaxado; no olho normal, o infinito.\n\nNo hipermetrope, mesmo os raios paralelos vindos de longe convergiriam atrás da retina com o olho relaxado. Para ver de longe, o olho precisa **acomodar** (aumentar a convergência do cristalino), gastando parte de sua reserva. Sobra menos acomodação para ver de perto, e o ponto próximo se afasta, podendo ficar a $50\\ \\mathrm{cm}$, $1\\ \\mathrm{m}$ ou mais.\n\nJovens com hipermetropia leve muitas vezes enxergam bem compensando com a acomodação, mas sentem cansaço visual, dor de cabeça ou dificuldade em leitura prolongada. Por isso a hipermetropia nem sempre é percebida na infância sem exame.\n\n### Correção com lente convergente\n\nO objetivo é permitir a leitura à distância normal de $25\\ \\mathrm{cm}$. A lente deve receber a luz de um objeto a $25\\ \\mathrm{cm}$ e formar uma imagem **virtual** no ponto próximo da pessoa, que é a distância mais curta que ela consegue focalizar. Com a lente junto ao olho, pela equação de Gauss:\n\n$$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p'} = \\frac{1}{0{,}25} - \\frac{1}{PP}$$\n\ncom $PP$ em metros (o sinal negativo vem da imagem virtual). Em dioptrias:\n\n$$V = 4 - \\frac{1}{PP}$$\n\nComo $PP > 0{,}25\\ \\mathrm{m}$, o resultado é **positivo**: lente convergente.\n\nSe os óculos ficam a uma distância $d$ do olho, desconta-se $d$ das duas distâncias: $p = 0{,}25 - d$ e $p' = -(PP - d)$.\n\n### Hipermetropia não é presbiopia\n\nAs duas condições exigem lentes convergentes para perto, mas têm origens diferentes:\n\n| | Hipermetropia | Presbiopia |\n|---|---|---|\n| Causa | olho curto ou pouco convergente | perda de elasticidade do cristalino com a idade |\n| Quando aparece | pode existir desde a infância | em geral percebida a partir dos 40 anos |\n| Efeito para longe | exige acomodação (sem lente) | olho emétrope continua vendo bem de longe |\n| Correção | lente convergente, muitas vezes de uso contínuo | lente convergente para perto (leitura, bifocal, multifocal) |\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Lente para ler a 25 cm (junto ao olho) | $V = 1/0{,}25 - 1/PP = 4 - 1/PP$ |\n| Com óculos a distância $d$ | $1/f = 1/(0{,}25 - d) - 1/(PP - d)$ |\n| Vergência | dioptrias, distâncias em metros |\n\n## Exemplo resolvido\n\n### Exemplo 1: ponto próximo a 1 m\n\nUma pessoa hipermetrope só lê com nitidez a partir de $1\\ \\mathrm{m}$. Qual lente permite ler a $25\\ \\mathrm{cm}$ (lente junto ao olho)?\n\n$$V = \\frac{1}{0{,}25} - \\frac{1}{1} = 4 - 1 = +3\\ \\mathrm{di}$$\n\nLente convergente de $f = \\dfrac{1}{3}\\ \\mathrm{m} \\approx 33\\ \\mathrm{cm}$.\n\n### Exemplo 2: ponto próximo a 50 cm\n\n$$V = 4 - \\frac{1}{0{,}5} = 4 - 2 = +2\\ \\mathrm{di}$$\n\nQuanto mais afastado o ponto próximo, maior o grau positivo necessário.\n\n### Exemplo 3: considerando a distância dos óculos\n\nPonto próximo a $75\\ \\mathrm{cm}$ do olho; óculos a $2\\ \\mathrm{cm}$ do olho; leitura a $25\\ \\mathrm{cm}$ do olho.\n\n1. Distância do livro à lente: $p = 25 - 2 = 23\\ \\mathrm{cm} = 0{,}23\\ \\mathrm{m}$.\n2. A imagem virtual deve ficar no PP: $p' = -(75 - 2) = -73\\ \\mathrm{cm} = -0{,}73\\ \\mathrm{m}$.\n3. $V = \\dfrac{1}{0{,}23} - \\dfrac{1}{0{,}73} \\approx 4{,}35 - 1{,}37 \\approx +2{,}98\\ \\mathrm{di}$.\n4. Desprezando $d$, o cálculo daria $4 - \\dfrac{1}{0{,}75} \\approx +2{,}67\\ \\mathrm{di}$.\n\n### Exemplo 4: o que a lente faz\n\nCom a lente de $+3\\ \\mathrm{di}$ do Exemplo 1 ($f \\approx 0{,}333\\ \\mathrm{m}$), um livro a $25\\ \\mathrm{cm}$:\n\n1. $\\dfrac{1}{p'} = 3 - 4 = -1$, então $p' = -1\\ \\mathrm{m}$.\n2. A imagem virtual fica a $1\\ \\mathrm{m}$, exatamente no ponto próximo da pessoa, que consegue focalizá-la.\n3. A imagem é direita e ampliada ($A = -p'/p = 4$): a lente funciona como uma lupa que \"afasta\" o texto até onde o olho alcança.\n\n## Aplicações práticas\n\n- Óculos e lentes de contato de vergência positiva.\n- Cirurgia refrativa que aumenta a convergência da córnea, em casos indicados pelo oftalmologista.\n- Triagem visual escolar, que deve incluir avaliação de perto, já que crianças hipermetropes podem ler o quadro sem dificuldade e ainda assim se cansar na leitura.\n\n## Erros comuns\n\n- Dizer que o hipermetrope vê mal de longe e bem de perto (isso é miopia).\n- Indicar lente divergente para hipermetropia.\n- Esquecer o sinal negativo da imagem virtual: $p' = -PP$.\n- Usar distâncias em centímetros no cálculo direto do grau.\n- Confundir hipermetropia com presbiopia só porque ambas usam lentes convergentes.\n\n## Pontos importantes para provas\n\n- Hipermetropia: imagem atrás da retina, ponto próximo afastado, lente convergente.\n- Fórmula prática para ler a 25 cm: $V = 4 - 1/PP$.\n- Comparações entre miopia e hipermetropia costumam aparecer com figuras do globo ocular (alongado ou curto) e do ponto onde os raios convergem.\n- O grau positivo indica lente convergente; o negativo, divergente.\n\n## Em resumo\n\n- Hipermetrope converge de menos; sem acomodação, a imagem cairia atrás da retina.\n- Ponto próximo mais distante que 25 cm; dificuldade para ver de perto e cansaço visual.\n- Correção: lente convergente que forma imagem virtual do objeto no ponto próximo.\n- Junto ao olho, $V = 4 - 1/PP$ (PP em metros).\n- Hipermetropia e presbiopia têm causas diferentes, embora as duas usem lentes positivas para perto.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 26.2: Vision Correction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 26.1: Physics of the Eye.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "BICAS, H. E. A. Ametropias e presbiopia. Medicina (Ribeirão Preto), v. 30, p. 20-26, 1997",
+     "citation": "Simpósio Oftalmologia para o Clínico, capítulo III: emetropia, miopia, hipermetropia, acomodação e presbiopia.",
+     "url": "https://revistas.usp.br/rmrp/pt_BR/article/download/808/820/1573",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "artigo aberto e dados bibliográficos conferidos",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "d28fdc19-50a8-4dca-9d0e-98407bfc325b",
+   "topic_key": "fisica.optica.visao.hipermetropia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0024",
+   "slug": "fisica-olho-humano-presbiopia-e-acomodacao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Presbiopia: perda da acomodação e lentes para perto",
+   "body_md": "## Ideia central\n\n**Presbiopia** (\"vista cansada\") é a perda gradual, com a idade, da capacidade de **acomodação** do olho: o cristalino fica menos elástico e já não consegue aumentar sua convergência o suficiente para focalizar objetos próximos. O ponto próximo se afasta e a pessoa passa a segurar o texto cada vez mais longe para ler. É um processo natural e universal, corrigido com **lentes convergentes para perto**.\n\n## Explicação\n\n### Como funciona a acomodação\n\nA distância entre o cristalino e a retina é fixa. Para focalizar objetos a distâncias diferentes, o olho muda a **vergência** do cristalino:\n\n- **Olhando para longe**, os músculos ciliares relaxam, o cristalino fica mais achatado e menos convergente.\n- **Olhando para perto**, os músculos ciliares se contraem, o cristalino fica mais abaulado e mais convergente.\n\n### Amplitude de acomodação\n\nA diferença entre a vergência máxima e a mínima que o olho consegue produzir é a **amplitude de acomodação**. Ela pode ser calculada a partir dos pontos próximo e remoto, com distâncias em metros:\n\n$$A_{ac} = \\frac{1}{PP} - \\frac{1}{PR}$$\n\nPara um olho sem miopia ou hipermetropia, $PR$ é infinito e $1/PR = 0$, então $A_{ac} = 1/PP$. Uma criança pode ter mais de $10\\ \\mathrm{di}$ de amplitude (ponto próximo a menos de $10\\ \\mathrm{cm}$).\n\n### O que muda com a idade\n\nA amplitude de acomodação diminui continuamente ao longo da vida. Por volta dos 40 anos, restam cerca de 4 a 5 dioptrias, o que leva o ponto próximo para 20 a 25 cm ou um pouco além; a partir daí a queda se torna perceptível na leitura, e por volta dos 60 anos a acomodação fica praticamente nula. Os números variam de pessoa para pessoa.\n\nO sinal típico é afastar o celular ou o livro para conseguir ler, ter dificuldade com letras pequenas e sentir cansaço em leitura sob pouca luz (com pouca luz, a pupila se dilata e a profundidade de foco diminui).\n\n### Correção\n\nComo falta vergência para perto, acrescenta-se uma **lente convergente** que, somada à acomodação disponível, permita focalizar à distância de leitura desejada. Se a pessoa quer ler a uma distância $x$ (em metros) e seu ponto próximo atual é $PP$, a lente junto ao olho deve ter\n\n$$V = \\frac{1}{x} - \\frac{1}{PP}$$\n\nÓculos de leitura costumam ter entre cerca de $+1$ e $+3{,}5\\ \\mathrm{di}$.\n\nFormatos de lente:\n\n- **Óculos de leitura**: só para perto; para olhar longe, a pessoa precisa tirá-los ou olhar por cima.\n- **Bifocais**: parte superior para longe e parte inferior para perto, com uma linha de separação visível.\n- **Multifocais (progressivas)**: a vergência aumenta gradualmente de cima para baixo, sem linha, permitindo ver em várias distâncias.\n\n### Presbiopia combinada com outras condições\n\nUma pessoa míope que se torna présbita pode continuar enxergando de perto sem óculos (seu ponto remoto já é próximo), mas precisa de lente divergente para longe; por isso muitos míopes tiram os óculos para ler. Um hipermetrope sente a presbiopia mais cedo, porque já gastava acomodação para ver de longe.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Amplitude de acomodação | $A_{ac} = 1/PP - 1/PR$ (di) |\n| Olho emétrope | $A_{ac} = 1/PP$ |\n| Lente para ler à distância $x$ | $V = 1/x - 1/PP$ |\n| Unidades | distâncias em metros; vergência em dioptrias |\n\n## Exemplo resolvido\n\n### Exemplo 1: amplitude de um jovem\n\nUm estudante de visão normal tem ponto próximo a $10\\ \\mathrm{cm}$. Sua amplitude de acomodação é\n\n$$A_{ac} = \\frac{1}{0{,}10} - 0 = 10\\ \\mathrm{di}$$\n\n### Exemplo 2: ponto próximo aos 50 anos\n\nUma pessoa sem miopia ou hipermetropia tem, aos 50 anos, $2\\ \\mathrm{di}$ de amplitude de acomodação.\n\n1. $PP = \\dfrac{1}{2} = 0{,}5\\ \\mathrm{m} = 50\\ \\mathrm{cm}$.\n2. Para ler a $25\\ \\mathrm{cm}$: $V = \\dfrac{1}{0{,}25} - \\dfrac{1}{0{,}5} = 4 - 2 = +2\\ \\mathrm{di}$.\n\n### Exemplo 3: escolhendo a distância de leitura\n\nUma pessoa com $1\\ \\mathrm{di}$ de acomodação ($PP = 1\\ \\mathrm{m}$) prefere ler a cerca de $33\\ \\mathrm{cm}$.\n\n$$V = \\frac{1}{0{,}33} - 1 \\approx 3{,}0 - 1 = +2{,}0\\ \\mathrm{di}$$\n\n### Exemplo 4: limite de nitidez com os óculos\n\nCom os óculos de $+2\\ \\mathrm{di}$ do Exemplo 2, até que distância a pessoa enxerga nitidamente?\n\n1. O olho relaxado focaliza o infinito. Então o objeto mais distante visto com nitidez é aquele cuja imagem, pela lente, vai para o infinito: o próprio foco da lente.\n2. $f = \\dfrac{1}{2} = 0{,}5\\ \\mathrm{m}$.\n3. Com esses óculos, ela vê bem de cerca de $25\\ \\mathrm{cm}$ a $50\\ \\mathrm{cm}$; mais longe, tudo fica borrado. Por isso óculos de leitura não servem para andar na rua.\n\n## Aplicações práticas\n\n- Óculos de leitura, bifocais e lentes progressivas.\n- Lentes de contato multifocais e estratégias como a monovisão (um olho corrigido para longe e outro para perto), sempre com orientação do oftalmologista.\n- Ajuste de tamanho de fonte em celulares e leitores digitais.\n- Iluminação adequada em ambientes de leitura para pessoas idosas, já que a pupila menor aumenta a profundidade de foco.\n\n## Erros comuns\n\n- Achar que presbiopia é o mesmo que hipermetropia.\n- Pensar que a presbiopia \"atinge só algumas pessoas\". Ela é universal com o envelhecimento; varia a idade em que se torna perceptível.\n- Supor que óculos de leitura servem para longe.\n- Calcular a amplitude com distâncias em centímetros.\n- Dizer que o músculo ciliar \"enfraquece\"; o fator principal é a perda de elasticidade do cristalino.\n\n## Pontos importantes para provas\n\n- Presbiopia: ponto próximo afastado pela idade, lente convergente para perto.\n- A fórmula $V = 1/x - 1/PP$ resolve a maioria dos problemas.\n- Lentes bifocais e progressivas aparecem em questões de interpretação.\n- Míopes présbitas podem ler sem óculos; hipermetropes présbitas sentem a perda mais cedo.\n\n## Em resumo\n\n- Acomodação: o cristalino muda de vergência para focalizar perto ou longe.\n- Amplitude de acomodação $= 1/PP - 1/PR$ e diminui com a idade.\n- Presbiopia: ponto próximo se afasta; dificuldade de leitura a partir dos 40 anos, em média.\n- Correção com lente convergente para perto: $V = 1/x - 1/PP$.\n- Óculos de leitura, bifocais e progressivas são as formas mais comuns.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 26.1: Physics of the Eye.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "BICAS, H. E. A. Ametropias e presbiopia. Medicina (Ribeirão Preto), v. 30, p. 20-26, 1997",
+     "citation": "Simpósio Oftalmologia para o Clínico, capítulo III: emetropia, miopia, hipermetropia, acomodação e presbiopia.",
+     "url": "https://revistas.usp.br/rmrp/pt_BR/article/download/808/820/1573",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "artigo aberto e dados bibliográficos conferidos",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "c7c85039-59ec-4178-8acd-9d672c717542",
+   "topic_key": "fisica.optica.visao.presbiopia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
