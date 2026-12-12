@@ -1,0 +1,701 @@
+{
+ "20000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 30,
+    "primeira_ms": 36.2,
+    "media_ms": 36.0,
+    "mediana_ms": 35.8,
+    "p95_ms": 38.6,
+    "p99_ms": 39.2,
+    "max_ms": 39.2,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 0.6,
+    "media_ms": 0.4,
+    "mediana_ms": 0.4,
+    "p95_ms": 0.4,
+    "p99_ms": 0.4,
+    "max_ms": 0.4,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.3,
+   "media_ms": 1.3,
+   "mediana_ms": 1.2,
+   "p95_ms": 1.5,
+   "p99_ms": 1.8,
+   "max_ms": 1.8,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5529
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 84.3,
+   "media_ms": 11.5,
+   "mediana_ms": 11.2,
+   "p95_ms": 12.4,
+   "p99_ms": 14.8,
+   "max_ms": 14.8,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "n": 30,
+   "primeira_ms": 37.4,
+   "media_ms": 38.7,
+   "mediana_ms": 38.4,
+   "p95_ms": 40.4,
+   "p99_ms": 44.3,
+   "max_ms": 44.3,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 1.9,
+   "media_ms": 1.7,
+   "mediana_ms": 1.7,
+   "p95_ms": 1.9,
+   "p99_ms": 2.1,
+   "max_ms": 2.1,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 8.2,
+   "media_ms": 4.7,
+   "mediana_ms": 4.6,
+   "p95_ms": 5.4,
+   "p99_ms": 5.6,
+   "max_ms": 5.6,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 761295,
+   "questoes": 1112
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 3.0,
+   "media_ms": 3.4,
+   "mediana_ms": 3.4,
+   "p95_ms": 3.8,
+   "p99_ms": 4.2,
+   "max_ms": 4.2,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12167
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 3.5,
+   "media_ms": 3.3,
+   "mediana_ms": 3.2,
+   "p95_ms": 3.9,
+   "p99_ms": 4.5,
+   "max_ms": 4.5,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 34042,
+   "usuario_respostas": 3404,
+   "crescimento": {
+    "load_s": 1.1,
+    "rebuild_all_s": 0.32
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ },
+ "50000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 30,
+    "primeira_ms": 56.4,
+    "media_ms": 57.9,
+    "mediana_ms": 56.7,
+    "p95_ms": 62.2,
+    "p99_ms": 64.9,
+    "max_ms": 64.9,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 0.8,
+    "media_ms": 0.4,
+    "mediana_ms": 0.3,
+    "p95_ms": 0.4,
+    "p99_ms": 0.4,
+    "max_ms": 0.4,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.2,
+   "media_ms": 1.2,
+   "mediana_ms": 1.2,
+   "p95_ms": 1.3,
+   "p99_ms": 1.6,
+   "max_ms": 1.6,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5538
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 29.3,
+   "media_ms": 16.6,
+   "mediana_ms": 16.6,
+   "p95_ms": 18.3,
+   "p99_ms": 18.5,
+   "max_ms": 18.5,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "n": 30,
+   "primeira_ms": 59.5,
+   "media_ms": 57.6,
+   "mediana_ms": 57.4,
+   "p95_ms": 62.1,
+   "p99_ms": 64.9,
+   "max_ms": 64.9,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 2.1,
+   "media_ms": 1.8,
+   "mediana_ms": 1.8,
+   "p95_ms": 2.1,
+   "p99_ms": 2.4,
+   "max_ms": 2.4,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 13.8,
+   "media_ms": 6.3,
+   "mediana_ms": 6.2,
+   "p95_ms": 7.4,
+   "p99_ms": 8.0,
+   "max_ms": 8.0,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 1144648,
+   "questoes": 1669
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 3.9,
+   "media_ms": 3.5,
+   "mediana_ms": 3.4,
+   "p95_ms": 4.2,
+   "p99_ms": 4.8,
+   "max_ms": 4.8,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12167
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 3.6,
+   "media_ms": 3.4,
+   "mediana_ms": 3.4,
+   "p95_ms": 3.7,
+   "p99_ms": 4.0,
+   "max_ms": 4.0,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 51063,
+   "usuario_respostas": 5106,
+   "crescimento": {
+    "load_s": 1.4,
+    "rebuild_all_s": 0.46
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ },
+ "100000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 30,
+    "primeira_ms": 143.1,
+    "media_ms": 139.2,
+    "mediana_ms": 139.3,
+    "p95_ms": 156.7,
+    "p99_ms": 171.8,
+    "max_ms": 171.8,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 0.9,
+    "media_ms": 0.6,
+    "mediana_ms": 0.6,
+    "p95_ms": 0.7,
+    "p99_ms": 0.8,
+    "max_ms": 0.8,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.8,
+   "media_ms": 2.0,
+   "mediana_ms": 1.9,
+   "p95_ms": 2.6,
+   "p99_ms": 4.0,
+   "max_ms": 4.0,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5565
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 53.5,
+   "media_ms": 31.7,
+   "mediana_ms": 31.4,
+   "p95_ms": 36.0,
+   "p99_ms": 46.4,
+   "max_ms": 46.4,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "n": 30,
+   "primeira_ms": 140.4,
+   "media_ms": 144.7,
+   "mediana_ms": 139.5,
+   "p95_ms": 184.6,
+   "p99_ms": 199.8,
+   "max_ms": 199.8,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 2.6,
+   "media_ms": 2.2,
+   "mediana_ms": 2.1,
+   "p95_ms": 2.3,
+   "p99_ms": 2.6,
+   "max_ms": 2.6,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 18.8,
+   "media_ms": 13.1,
+   "mediana_ms": 12.9,
+   "p95_ms": 14.9,
+   "p99_ms": 16.2,
+   "max_ms": 16.2,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 2294707,
+   "questoes": 3340
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 7.2,
+   "media_ms": 7.3,
+   "mediana_ms": 7.2,
+   "p95_ms": 8.2,
+   "p99_ms": 8.8,
+   "max_ms": 8.8,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12167
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 7.2,
+   "media_ms": 6.5,
+   "mediana_ms": 6.4,
+   "p95_ms": 7.0,
+   "p99_ms": 7.2,
+   "max_ms": 7.2,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 102126,
+   "usuario_respostas": 10212,
+   "crescimento": {
+    "load_s": 3.2,
+    "rebuild_all_s": 0.73
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ },
+ "200000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 30,
+    "primeira_ms": 284.4,
+    "media_ms": 328.7,
+    "mediana_ms": 308.8,
+    "p95_ms": 403.0,
+    "p99_ms": 431.8,
+    "max_ms": 431.8,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 0.7,
+    "media_ms": 0.4,
+    "mediana_ms": 0.4,
+    "p95_ms": 0.5,
+    "p99_ms": 0.6,
+    "max_ms": 0.6,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.3,
+   "media_ms": 1.2,
+   "mediana_ms": 1.2,
+   "p95_ms": 1.3,
+   "p99_ms": 1.4,
+   "max_ms": 1.4,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5646
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 63.7,
+   "media_ms": 45.9,
+   "mediana_ms": 43.4,
+   "p95_ms": 57.8,
+   "p99_ms": 66.8,
+   "max_ms": 66.8,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "n": 30,
+   "primeira_ms": 345.8,
+   "media_ms": 394.3,
+   "mediana_ms": 391.6,
+   "p95_ms": 455.2,
+   "p99_ms": 479.4,
+   "max_ms": 479.4,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 2.7,
+   "media_ms": 2.5,
+   "mediana_ms": 2.5,
+   "p95_ms": 2.9,
+   "p99_ms": 3.0,
+   "max_ms": 3.0,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 55.2,
+   "media_ms": 29.2,
+   "mediana_ms": 28.1,
+   "p95_ms": 34.3,
+   "p99_ms": 44.7,
+   "max_ms": 44.7,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 4594825,
+   "questoes": 6682
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 3.7,
+   "media_ms": 3.6,
+   "mediana_ms": 3.4,
+   "p95_ms": 4.5,
+   "p99_ms": 5.3,
+   "max_ms": 5.3,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12167
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 4.0,
+   "media_ms": 4.0,
+   "mediana_ms": 3.8,
+   "p95_ms": 4.4,
+   "p99_ms": 7.5,
+   "max_ms": 7.5,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 204252,
+   "usuario_respostas": 20425,
+   "crescimento": {
+    "load_s": 8.5,
+    "rebuild_all_s": 1.7
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ },
+ "400000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 30,
+    "primeira_ms": 550.7,
+    "media_ms": 571.3,
+    "mediana_ms": 570.7,
+    "p95_ms": 670.7,
+    "p99_ms": 729.7,
+    "max_ms": 729.7,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 1.3,
+    "media_ms": 0.6,
+    "mediana_ms": 0.5,
+    "p95_ms": 0.7,
+    "p99_ms": 0.8,
+    "max_ms": 0.8,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.8,
+   "media_ms": 1.6,
+   "mediana_ms": 1.6,
+   "p95_ms": 1.8,
+   "p99_ms": 1.9,
+   "max_ms": 1.9,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5658
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 82.2,
+   "media_ms": 53.2,
+   "mediana_ms": 52.6,
+   "p95_ms": 60.9,
+   "p99_ms": 63.8,
+   "max_ms": 63.8,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "n": 30,
+   "primeira_ms": 716.7,
+   "media_ms": 664.7,
+   "mediana_ms": 652.6,
+   "p95_ms": 751.7,
+   "p99_ms": 790.5,
+   "max_ms": 790.5,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 2.5,
+   "media_ms": 2.1,
+   "mediana_ms": 2.0,
+   "p95_ms": 2.2,
+   "p99_ms": 2.5,
+   "max_ms": 2.5,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 101.7,
+   "media_ms": 78.1,
+   "mediana_ms": 75.6,
+   "p95_ms": 92.4,
+   "p99_ms": 104.7,
+   "max_ms": 104.7,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 9195061,
+   "questoes": 13366
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 9.3,
+   "media_ms": 6.6,
+   "mediana_ms": 6.5,
+   "p95_ms": 7.3,
+   "p99_ms": 7.7,
+   "max_ms": 7.7,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12187
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 6.6,
+   "media_ms": 6.4,
+   "mediana_ms": 6.3,
+   "p95_ms": 7.1,
+   "p99_ms": 7.6,
+   "max_ms": 7.6,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 408504,
+   "usuario_respostas": 40850,
+   "crescimento": {
+    "load_s": 18.9,
+    "rebuild_all_s": 2.68
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ },
+ "1000000": {
+  "praticar_antigo(3 cat + atividade)": {
+   "enem": {
+    "n": 9,
+    "primeira_ms": 2151.8,
+    "media_ms": 2142.2,
+    "mediana_ms": 2136.8,
+    "p95_ms": 2388.5,
+    "p99_ms": 2388.5,
+    "max_ms": 2388.5,
+    "buffers_hit": null,
+    "buffers_read": null
+   },
+   "atividade": {
+    "n": 30,
+    "primeira_ms": 0.7,
+    "media_ms": 0.4,
+    "mediana_ms": 0.4,
+    "p95_ms": 0.4,
+    "p99_ms": 0.4,
+    "max_ms": 0.4,
+    "buffers_hit": null,
+    "buffers_read": null
+   }
+  },
+  "praticar_novo(1 chamada)": {
+   "n": 30,
+   "primeira_ms": 1.6,
+   "media_ms": 1.2,
+   "mediana_ms": 1.1,
+   "p95_ms": 1.4,
+   "p99_ms": 1.8,
+   "max_ms": 1.8,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 5690
+  },
+  "filhos_antigo(children)": {
+   "n": 30,
+   "primeira_ms": 120.1,
+   "media_ms": 94.4,
+   "mediana_ms": 92.0,
+   "p95_ms": 111.3,
+   "p99_ms": 116.3,
+   "max_ms": 116.3,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "progresso_antigo(by_category)": {
+   "estourou_apos_s": 120,
+   "n": 0,
+   "mediana_ms": 120000.0,
+   "p95_ms": 120000.0,
+   "p99_ms": 120000.0,
+   "max_ms": 120000.0
+  },
+  "filhos_novo(overview)": {
+   "n": 30,
+   "primeira_ms": 2.7,
+   "media_ms": 1.6,
+   "mediana_ms": 1.6,
+   "p95_ms": 1.8,
+   "p99_ms": 1.9,
+   "max_ms": 1.9,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "deck_antigo(get_catalog_questions, maior no)": {
+   "n": 30,
+   "primeira_ms": 188.0,
+   "media_ms": 159.9,
+   "mediana_ms": 158.9,
+   "p95_ms": 164.7,
+   "p99_ms": 189.7,
+   "max_ms": 189.7,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 22612416,
+   "questoes": 32861
+  },
+  "pagina_nova(20, 1o bloco)": {
+   "n": 30,
+   "primeira_ms": 16.3,
+   "media_ms": 11.7,
+   "mediana_ms": 11.7,
+   "p95_ms": 12.9,
+   "p99_ms": 13.0,
+   "max_ms": 13.0,
+   "buffers_hit": null,
+   "buffers_read": null,
+   "payload_bytes": 12187
+  },
+  "pagina_nova(20, apos cursor 100)": {
+   "n": 30,
+   "primeira_ms": 11.5,
+   "media_ms": 11.4,
+   "mediana_ms": 11.3,
+   "p95_ms": 12.4,
+   "p99_ms": 13.0,
+   "max_ms": 13.0,
+   "buffers_hit": null,
+   "buffers_read": null
+  },
+  "_meta": {
+   "questoes": 1004239,
+   "usuario_respostas": 50000,
+   "crescimento": {
+    "load_s": 52.8,
+    "rebuild_all_s": 5.39
+   },
+   "divergencias_agregados": 0,
+   "orfas_question_categories": 0
+  }
+ }
+}

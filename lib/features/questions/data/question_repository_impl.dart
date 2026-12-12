@@ -89,6 +89,132 @@ class QuestionRepositoryImpl implements QuestionRepository {
     }
   }
 
+  bool _pagingSupported = true;
+
+  /// Blocks kept for offline use (one entry per block opened). A block is
+  /// ~12 KB, so this holds a few thousand questions in total, and the least
+  /// recently written blocks go first.
+  static const maxCachedPages = 150;
+  static const maxCachedPageBytes = 2500000;
+
+  String _pageKey(
+    String nodeId,
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+  ) => _cache.publicKey(
+    'qpages.${_localeCubit.state.databaseLocale}.$nodeId.'
+    '${difficulty?.dbValue ?? 'all'}.${_categorySource()?.dbValue ?? 'all'}.'
+    '${after == null ? 'first' : '${after.orderIndex}-${after.id}'}',
+  );
+
+  QuestionPage? _readPage(String key, int limit) {
+    final raw = _cache.read(key);
+    if (raw is! Map) return null;
+    try {
+      final rows = [
+        for (final r in raw['rows'] as List)
+          Map<String, dynamic>.from(r as Map),
+      ];
+      return _toPage(rows, (raw['total'] as num).toInt(), limit);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  QuestionPage _toPage(List<Map<String, dynamic>> rows, int total, int limit) {
+    final last = rows.isEmpty ? null : rows.last;
+    return QuestionPage(
+      questions: rows.map(_fromJson).toList(growable: false),
+      totalCount: total,
+      next: rows.length < limit || last == null
+          ? null
+          : QuestionCursor(
+              (last['order_index'] as num).toInt(),
+              last['id'] as String,
+            ),
+    );
+  }
+
+  @override
+  Future<Result<QuestionPage>?> getQuestionPage(
+    String catalogNodeId, {
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit = 20,
+  }) async {
+    if (!_pagingSupported) return null;
+    final key = _pageKey(catalogNodeId, difficulty, after);
+    try {
+      final params = {
+        'p_catalog_node_id': catalogNodeId,
+        'p_difficulty': difficulty?.dbValue,
+        'p_locale': _localeCubit.state.databaseLocale,
+        'p_category': _categorySource()?.dbValue,
+        'p_after_order': after?.orderIndex,
+        'p_after_id': after?.id,
+        'p_limit': limit,
+      };
+      final rows =
+          (await _client
+                  .rpc<List<dynamic>>(
+                    'get_catalog_questions_page',
+                    params: params,
+                  )
+                  .withRequestTimeout(const Duration(seconds: 8)))
+              .cast<Map<String, dynamic>>();
+      final total = rows.isEmpty
+          ? 0
+          : (rows.first['total_count'] as num).toInt();
+      // Network first: the saved block is only a fallback, so it is never
+      // served while the server answers (no stale content when online).
+      if (rows.isNotEmpty) {
+        await _cache.writeBounded(
+          key,
+          {'rows': rows, 'total': total},
+          prefix: _cache.publicKey('qpages.'),
+          max: maxCachedPages,
+          maxBytes: maxCachedPageBytes,
+        );
+      }
+      return Success(_toPage(rows, total, limit));
+    } on PostgrestException catch (e) {
+      // PGRST202 / 42883: not deployed yet -> whole-deck path.
+      if (e.code == 'PGRST202' || e.code == '42883') {
+        _pagingSupported = false;
+        return null;
+      }
+      return _pageFailure(e, catalogNodeId, difficulty, after, limit, key);
+    } catch (error) {
+      return _pageFailure(error, catalogNodeId, difficulty, after, limit, key);
+    }
+  }
+
+  Result<QuestionPage> _pageFailure(
+    Object error,
+    String nodeId,
+    QuestionDifficulty? difficulty,
+    QuestionCursor? after,
+    int limit,
+    String key,
+  ) {
+    final failure = failureFromError(error);
+    if (isConnectionFailure(failure)) {
+      // Offline: the block read before, else (first block only) a full deck
+      // saved by the older whole-deck path.
+      final page = _readPage(key, limit);
+      if (page != null) return Success(page);
+      if (after == null) {
+        final cached = _readCached(nodeId, difficulty);
+        if (cached != null) {
+          return Success(
+            QuestionPage(questions: cached, totalCount: cached.length),
+          );
+        }
+      }
+    }
+    return Error(failure);
+  }
+
   Question _fromJson(Map<String, dynamic> json) => Question(
     id: json['id'] as String,
     prompt: json['prompt'] as String,

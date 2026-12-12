@@ -1,0 +1,46 @@
+{
+  "latency_ms": 150,
+  "first_question_ms": 283.973,
+  "calls_open": {
+    "get_daily_question_count": 1,
+    "get_catalog_questions_page": 1
+  },
+  "frames_online": {
+    "frames": 2216,
+    "build_ms": {
+      "n": 2216,
+      "p50": 0.99,
+      "p90": 2.14,
+      "p99": 3.77,
+      "max": 19.09
+    },
+    "raster_ms": {
+      "n": 2216,
+      "p50": 16.12,
+      "p90": 18.5,
+      "p99": 30.76,
+      "max": 185.22
+    },
+    "total_ms": {
+      "n": 2216,
+      "p50": 32.21,
+      "p90": 34.22,
+      "p99": 49.52,
+      "max": 294.0
+    },
+    "over_16ms": 1951,
+    "over_33ms": 453
+  },
+  "cycle_ms": {
+    "n": 60,
+    "p50": 650.15,
+    "p90": 653.8,
+    "p99": 666.98,
+    "max": 701.88
+  },
+  "visible_block_waits": 0,
+  "pages_requested": 4,
+  "rss_mb": 268,
+  "offline_reopen_ms": 169.926,
+  "offline_shows_question": true
+}

@@ -44,6 +44,13 @@ void main() {
         ),
       ).thenAnswer((_) async => null);
       when(
+        () => catalogRepository.getOverview(
+          subject: any(named: 'subject'),
+          parentId: any(named: 'parentId'),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => null); // older server: two-step path
+      when(
         () => progressRepository.cachedBatchProgress(
           any(),
           difficulty: any(named: 'difficulty'),

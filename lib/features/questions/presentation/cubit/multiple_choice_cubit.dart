@@ -1,6 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/utils/id_generator.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
@@ -18,10 +19,19 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
     this.difficulty,
     this.trackProgress = true,
     this.attemptIdGenerator = generateAttemptId,
-  }) : super(const MultipleChoiceLoading()) {
+    ConnectionMonitor? monitor,
+    this.now = DateTime.now,
+  }) : // a private field cannot be a named parameter
+       // ignore: prefer_initializing_formals
+       _monitor = monitor,
+       super(const MultipleChoiceLoading()) {
+    _monitor?.addListener(_onConnectionChanged);
     load();
   }
 
+  final ConnectionMonitor? _monitor;
+  // Overridable so tests can move the clock past the retry pause.
+  final DateTime Function() now;
   final QuestionRepository _repository;
   final ProgressRepository _progressRepository;
   final FavoritesRepository _favoritesRepository;
@@ -41,9 +51,77 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   // treats each attempt as its own idempotency key.
   String _attemptId = '';
 
+  /// Questions per block and how many must remain before the next block is
+  /// requested (so it is already here when the person gets to it).
+  static const pageSize = 20;
+  static const prefetchAhead = 5;
+
+  /// After a failed background block, wait this long before trying again on
+  /// their own (tapping "next" at the end of the loaded questions still asks).
+  static const prefetchRetryPause = Duration(seconds: 6);
+
+  QuestionCursor? _next;
+  DateTime? _lastPrefetchFailure;
+
+  // Back online: the block that could not be prefetched is asked again.
+  void _onConnectionChanged() {
+    if (isClosed || !(_monitor?.isOnline ?? true)) return;
+    _lastPrefetchFailure = null;
+    _maybePrefetch();
+  }
+
+  @override
+  Future<void> close() {
+    _monitor?.removeListener(_onConnectionChanged);
+    _epoch++; // blocks still in flight are dropped when they arrive
+    return super.close();
+  }
+
+  Future<void>? _inflight;
+  int _epoch = 0;
+
   Future<void> load() async {
     _attemptId = attemptIdGenerator();
     emit(const MultipleChoiceLoading());
+    _next = null;
+    _epoch++;
+    final paged = await _repository.getQuestionPage(
+      catalogNodeId,
+      difficulty: difficulty,
+      limit: pageSize,
+    );
+    if (isClosed) return;
+    switch (paged) {
+      case Success<QuestionPage>(:final data):
+        if (data.questions.isEmpty) {
+          emit(const MultipleChoiceEmpty());
+          return;
+        }
+        final questions = data.questions.map(_withShuffledOptions).toList();
+        final favoriteIds = trackProgress
+            ? await _loadFavoriteIds(questions)
+            : const <String>{};
+        if (isClosed) return;
+        _next = data.next;
+        emit(
+          MultipleChoicePlaying(
+            questions: questions,
+            currentIndex: 0,
+            correctCount: 0,
+            favoriteQuestionIds: favoriteIds,
+            totalCount: data.hasMore
+                ? _totalWhileMore(data.totalCount, questions.length)
+                : null,
+          ),
+        );
+        _maybePrefetch();
+        return;
+      case Error<QuestionPage>(:final failure):
+        emit(MultipleChoiceError(failure.message));
+        return;
+      case null:
+        break; // server without paging: whole deck below
+    }
     final result = await _repository.getQuestions(
       catalogNodeId,
       difficulty: difficulty,
@@ -155,14 +233,120 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
       emit(
         MultipleChoiceFinished(
           correctCount: current.correctCount,
-          totalCount: current.questions.length,
+          totalCount: current.total,
           attemptId: _attemptId,
         ),
       );
       return;
     }
+    if (current.currentIndex + 1 >= current.questions.length) {
+      // Next block not here yet: wait for it (rare, only on a slow network).
+      if (current.isLoadingMore) return;
+      emit(current.copyWith(isLoadingMore: true));
+      _advanceWhenLoaded();
+      return;
+    }
     emit(current.copyWith(currentIndex: current.currentIndex + 1));
+    _maybePrefetch();
   }
+
+  Future<void> _advanceWhenLoaded() async {
+    await _fetchNext();
+    if (isClosed) return;
+    final s = state;
+    if (s is! MultipleChoicePlaying) return;
+    if (s.currentIndex + 1 < s.questions.length) {
+      emit(s.copyWith(currentIndex: s.currentIndex + 1, isLoadingMore: false));
+      _maybePrefetch();
+    } else if (_next == null && s.isLastQuestion) {
+      // The next block came back empty (questions left the deck meanwhile):
+      // the session ends here, counting only what was presented.
+      emit(
+        MultipleChoiceFinished(
+          correctCount: s.correctCount,
+          totalCount: s.total,
+          attemptId: _attemptId,
+        ),
+      );
+    } else {
+      // Fetch failed: leave the button usable so a tap retries.
+      emit(s.copyWith(isLoadingMore: false));
+    }
+  }
+
+  void _maybePrefetch() {
+    final s = state;
+    if (_next == null || s is! MultipleChoicePlaying) return;
+    // Background work never competes with a person who is offline, and a
+    // failed block is not hammered on every tap.
+    if (!(_monitor?.isOnline ?? true)) return;
+    final failed = _lastPrefetchFailure;
+    if (failed != null && now().difference(failed) < prefetchRetryPause) return;
+    if (s.questions.length - s.currentIndex <= prefetchAhead) {
+      _fetchNext();
+    }
+  }
+
+  // One block in flight at a time; callers share it.
+  Future<void> _fetchNext() => _inflight ??= _loadNext().whenComplete(() {
+    _inflight = null;
+  });
+
+  Future<void> _loadNext() async {
+    final cursor = _next;
+    if (cursor == null) return;
+    final epoch = _epoch;
+    final result = await _repository.getQuestionPage(
+      catalogNodeId,
+      difficulty: difficulty,
+      after: cursor,
+      limit: pageSize,
+    );
+    if (isClosed || epoch != _epoch) return;
+    if (result is! Success<QuestionPage>) {
+      _lastPrefetchFailure = now(); // keeps _next: retried later
+      return;
+    }
+    _lastPrefetchFailure = null;
+    final page = result.data;
+    _next = page.next;
+    // A question that moved (reordered) or was repeated is never shown twice.
+    final known = {
+      for (final q
+          in (state is MultipleChoicePlaying
+              ? (state as MultipleChoicePlaying).questions
+              : const <Question>[]))
+        q.id,
+    };
+    final more = [
+      for (final q in page.questions)
+        if (!known.contains(q.id)) _withShuffledOptions(q),
+    ];
+    final favoriteIds = trackProgress && more.isNotEmpty
+        ? await _loadFavoriteIds(more)
+        : const <String>{};
+    if (isClosed || epoch != _epoch) return;
+    final s = state;
+    if (s is! MultipleChoicePlaying) return;
+    final all = [...s.questions, ...more];
+    emit(
+      s.copyWith(
+        questions: all,
+        favoriteQuestionIds: {...s.favoriteQuestionIds, ...favoriteIds},
+        // The end of the deck is where the server stopped, whatever the
+        // count said (a question may have left the deck meanwhile).
+        totalCount: page.hasMore
+            ? _totalWhileMore(page.totalCount, all.length)
+            : all.length,
+      ),
+    );
+  }
+
+  // While the server says more is coming, the deck never claims to end at (or
+  // before) the last loaded question, whatever its count was when it was read
+  // (a question added meanwhile must not end the session early).
+  int _totalWhileMore(int serverTotal, int loaded) =>
+      serverTotal > loaded ? serverTotal : loaded + 1;
 
   void previous() {
     final current = state;
