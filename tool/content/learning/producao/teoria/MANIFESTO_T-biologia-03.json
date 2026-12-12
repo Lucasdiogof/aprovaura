@@ -565,5 +565,38 @@
     "referencia parcial: Ibama — Estratégia Nacional para Espécies Exóticas Invasoras (folder, 2019)"
    ]
   }
- ]
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica.",
+ "validacao": {
+  "data": "2026-12-12",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 (dados reais: catalogo, 250 fichas existentes, trilhas) e o do repositorio",
+  "registros": 28,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "relatorios/T-biologia-03/relatorio_validacao.md"
+ },
+ "conferencia_numerica": "Calculos geneticos e probabilisticos (cruzamentos, gametas, heredogramas, ABO, heranca ligada ao X, codigo genetico, pareamento de bases, PCR, autofecundacao), razoes area/volume e calculos de energia e de populacao conferidos em Python (fractions, sympy, itertools). Conferencia automatica nao substitui revisao humana.",
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas de palavras",
+  "max_entre_fichas_de_biologia": 0.023,
+  "max_contra_250_fichas_existentes": 0.006,
+  "max_contra_fisica_e_matematica_novas": 0.003,
+  "ficha_existente_de_biologia": "L2-natureza_ex-teo-01 (Mitose e meiose), em no proprio; nenhuma ficha nova trata de mitose e meiose em detalhe"
+ },
+ "referencias_nota": "'verificada' = pagina aberta nesta sessao e titulo/subtitulos da secao conferidos como pertinentes ao tema; as afirmacoes especificas de cada ficha nao foram conferidas linha a linha contra a fonte. 'parcial' = localizada por busca, pagina nao aberta.",
+ "decisoes_mapeamento": [
+  "Corpo Humano e Fisiologia (2 fichas): o catalogo nao tem nos para sistemas respiratorio e urinario; a ficha 1 cobre organizacao, homeostase e respiratorio e a ficha 2 cobre sistema urinario e excrecao.",
+  "Sistema cardiovascular e Sistema nervoso (nos-pai): visao integrada; os nos filhos aprofundam cada estrutura.",
+  "Botanica (2 fichas): diversidade e ciclos de vida; morfologia, transporte de seiva e hormonios vegetais.",
+  "Zoologia (2 fichas): criterios de classificacao e invertebrados; cordados e vertebrados.",
+  "Microbiologia e Saude e Evolucao (1 ficha cada): visao abrangente, por nao haver nos filhos."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma revisao por IA equivale a aprovacao).",
+  "Referencias parciais: EPA (chuva acida) e Ibama (estrategia de especies exoticas invasoras); pagina nao aberta.",
+  "Conferir exemplos de especies invasoras no Brasil e informacoes de saude (transmissao, vacinas, soros) com fontes atualizadas antes da publicacao."
+ ],
+ "validacao_conjunta": "relatorios/conjunto-biologia/relatorio_validacao.md (3 arquivos, 80 registros, 0 erros, 0 avisos)"
 }
