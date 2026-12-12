@@ -16,7 +16,7 @@ create table public.flashcards (
   review_state text not null default 'rascunho' check (review_state in ('rascunho','revisada_ia','revisao_humana_pendente','aprovada','em_revisao','aposentada')),
   requires_human_review boolean not null default true,
   published boolean not null default false,
-  reviewed_by uuid references auth.users(id) on delete set null,
+  reviewed_by uuid, -- immutable editorial audit identity; account deletion must not invalidate published cards
   reviewed_at timestamptz,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
@@ -57,11 +57,13 @@ create table public.user_flashcard_state (
   ease numeric(4,2) not null default 2.50 check(ease between 1.30 and 3.50),
   reps integer not null default 0 check(reps>=0),
   lapses integer not null default 0 check(lapses>=0),
+  first_reviewed_at timestamptz,
   last_reviewed_at timestamptz,
   suspended boolean not null default false,
   primary key(user_id,flashcard_id)
 );
 create index user_flashcard_due_idx on public.user_flashcard_state(user_id,due_at,flashcard_id) where not suspended;
+create index user_flashcard_new_today_idx on public.user_flashcard_state(user_id,first_reviewed_at) where first_reviewed_at is not null;
 create index user_flashcard_state_card_idx on public.user_flashcard_state(flashcard_id);
 create table public.user_flashcard_reviews (
   user_id uuid not null references auth.users(id) on delete cascade,
@@ -143,17 +145,18 @@ end $$;
 -- Full ordered replay for late events; caller holds per-user transaction lock.
 create function app_private.flashcard_replay(p_user uuid,p_card text) returns jsonb
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
-declare v jsonb:='{"state":"learning","interval_days":0,"ease_hundredths":250,"reps":0,"lapses":0}'::jsonb; ev record; last_at timestamptz;
+declare v jsonb:='{"state":"learning","interval_days":0,"ease_hundredths":250,"reps":0,"lapses":0}'::jsonb; ev record; first_at timestamptz; last_at timestamptz;
 begin
  for ev in select * from public.user_flashcard_reviews
    where user_id=p_user and flashcard_id=p_card order by reviewed_at,id loop
    v:=app_private.flashcard_sm2(p_card,v->>'state',(v->>'interval_days')::int,(v->>'ease_hundredths')::int,(v->>'reps')::int,(v->>'lapses')::int,ev.grade,ev.reviewed_at);
+   first_at:=coalesce(first_at,ev.reviewed_at);
    last_at:=ev.reviewed_at;
  end loop;
  if last_at is null then return null; end if;
- insert into public.user_flashcard_state(user_id,flashcard_id,state,due_at,interval_days,ease,reps,lapses,last_reviewed_at)
- values(p_user,p_card,v->>'state',(v->>'due_at')::timestamptz,(v->>'interval_days')::int,(v->>'ease_hundredths')::numeric/100,(v->>'reps')::int,(v->>'lapses')::int,last_at)
- on conflict(user_id,flashcard_id) do update set state=excluded.state,due_at=excluded.due_at,interval_days=excluded.interval_days,ease=excluded.ease,reps=excluded.reps,lapses=excluded.lapses,last_reviewed_at=excluded.last_reviewed_at;
+ insert into public.user_flashcard_state(user_id,flashcard_id,state,due_at,interval_days,ease,reps,lapses,first_reviewed_at,last_reviewed_at)
+ values(p_user,p_card,v->>'state',(v->>'due_at')::timestamptz,(v->>'interval_days')::int,(v->>'ease_hundredths')::numeric/100,(v->>'reps')::int,(v->>'lapses')::int,first_at,last_at)
+ on conflict(user_id,flashcard_id) do update set state=excluded.state,due_at=excluded.due_at,interval_days=excluded.interval_days,ease=excluded.ease,reps=excluded.reps,lapses=excluded.lapses,first_reviewed_at=excluded.first_reviewed_at,last_reviewed_at=excluded.last_reviewed_at;
  return v||jsonb_build_object('flashcard_id',p_card);
 end $$;
 
@@ -254,7 +257,7 @@ end $$;
 create function public.content_review_flashcard(p_id text,p_version integer,p_reviewer uuid,p_publish boolean) returns void
 language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
 begin
- if p_reviewer is null or p_publish is null then raise sqlstate 'PT400' using message='reviewer_required'; end if;
+ if p_reviewer is null or p_publish is null or not exists(select 1 from auth.users where id=p_reviewer) or not exists(select 1 from public.app_admins where user_id=p_reviewer) then raise sqlstate 'PT400' using message='reviewer_required'; end if;
  update public.flashcards set review_state=case when p_publish then 'aprovada' else 'em_revisao' end,
  requires_human_review=not p_publish,published=p_publish,reviewed_by=p_reviewer,reviewed_at=now(),updated_at=now()
  where id=p_id and version=p_version;
@@ -297,7 +300,7 @@ declare u uuid:=app_private.flashcard_require_access(); result jsonb; lim intege
 begin
  select greatest(0,least(lim,greatest(0,coalesce(p_new_limit,10)),100)-count(*)::integer) into fresh
  from public.user_flashcard_state s where s.user_id=u and
- (select min(r.reviewed_at) from public.user_flashcard_reviews r where r.user_id=u and r.flashcard_id=s.flashcard_id)>=date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo';
+ s.first_reviewed_at >= (date_trunc('day',now() at time zone 'America/Sao_Paulo') at time zone 'America/Sao_Paulo');
  with due as materialized (
  select f.id,s.due_at,0 as priority
  from public.user_flashcard_state s join public.flashcards f on f.id=s.flashcard_id
