@@ -12,9 +12,6 @@ import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter/material.dart'
-    as material
-    show MaterialLocalizations, TimeOfDay;
 import 'package:material_ui/material_ui.dart';
 
 class FlashcardHistoryPage extends StatefulWidget {
@@ -128,12 +125,12 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
                       at = DateTime.parse(
                         _rows[i]['reviewed_at'] as String,
                       ).toLocal();
-                  final date = material.MaterialLocalizations.of(
+                  final date = MaterialLocalizations.of(
                     context,
                   ).formatMediumDate(at);
-                  final time = material.MaterialLocalizations.of(
+                  final time = MaterialLocalizations.of(
                     context,
-                  ).formatTimeOfDay(material.TimeOfDay.fromDateTime(at));
+                  ).formatTimeOfDay(TimeOfDay.fromDateTime(at));
                   return ListTile(
                     title: Text(
                       t.grade(FlashcardGrade.values[(r['grade'] as int) - 1]),

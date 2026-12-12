@@ -1,3 +1,4 @@
+import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
@@ -95,7 +96,12 @@ class FlashcardHubPage extends StatelessWidget {
                       s.failure!.message,
                       style: TextStyle(color: colors.textSecondary),
                     ),
-                    Text(t.onlineRequired),
+                    // Plano bloqueado não é problema de conexão: não pedir rede.
+                    if (s.failure is! PremiumRequiredFailure) ...[
+                      const SizedBox(height: 8),
+                      Text(t.onlineRequired),
+                    ],
+                    const SizedBox(height: 12),
                     AppButton(label: t.retry, onPressed: cubit.load),
                     const SizedBox(height: 16),
                   ],
@@ -124,6 +130,7 @@ class FlashcardHubPage extends StatelessWidget {
                   if (s.failure == null && s.rows.isEmpty) ...[
                     const SizedBox(height: 24),
                     Text(t.noContent, textAlign: TextAlign.center),
+                    const SizedBox(height: 24),
                   ],
                   if (s.rows.isNotEmpty) ...[
                     _Panel(
@@ -368,16 +375,18 @@ class _Panel extends StatelessWidget {
   const _Panel({required this.children});
   final List<Widget> children;
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.all(16),
-    decoration: BoxDecoration(
-      color: context.colors.surface,
-      border: Border.all(color: context.colors.border),
+  Widget build(BuildContext context) => Material(
+    color: context.colors.surface,
+    shape: RoundedRectangleBorder(
+      side: BorderSide(color: context.colors.border),
       borderRadius: BorderRadius.circular(16),
     ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: children,
+    child: Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: children,
+      ),
     ),
   );
 }
