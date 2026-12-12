@@ -537,4 +537,42 @@ end $$;
 revoke all on function public.content_register_flashcard_batch(text,text,jsonb) from public,anon,authenticated,service_role;
 grant execute on function public.content_register_flashcard_batch(text,text,jsonb) to service_role;
 
+-- Backoffice autenticado: o administrador (app_admins, via require_admin()) revisa direto, sem service_role no cliente. A
+-- aprovacao e sempre humana, por versao exata do cartao ou revisao exata da traducao; nenhum lote publica sozinho.
+create function public.admin_list_flashcard_reviews(p_after text default null,p_limit integer default 50) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+declare result jsonb;
+begin
+ perform public.require_admin();
+ select coalesce(jsonb_agg(row order by row->>'id'),'[]') into result from (
+  select jsonb_build_object('id',f.id,'version',f.version,'subject',f.subject,'review_state',f.review_state,'published',f.published,
+   'front_md',f.front_md,'back_md',f.back_md,
+   'translations',coalesce((select jsonb_agg(jsonb_build_object('locale',t.locale,'source_version',t.source_version,'revision',t.revision,
+     'approved',t.approved,'front_md',t.front_md,'back_md',t.back_md) order by t.locale)
+     from public.flashcard_translations t where t.flashcard_id=f.id),'[]')) as row
+  from public.flashcards f
+  where (not f.published or exists(select 1 from public.flashcard_translations t where t.flashcard_id=f.id and not t.approved))
+   and (p_after is null or f.id>p_after)
+  order by f.id limit least(100,greatest(1,coalesce(p_limit,50)))) q;
+ return result;
+end $$;
+
+create function public.admin_review_flashcard(p_id text,p_version integer,p_publish boolean) returns void
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
+begin
+ perform public.require_admin();
+ perform public.content_review_flashcard(p_id,p_version,auth.uid(),p_publish);
+end $$;
+
+create function public.admin_review_flashcard_translation(p_id text,p_locale text,p_source_version integer,p_revision integer,p_approve boolean) returns void
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
+begin
+ perform public.require_admin();
+ perform public.content_review_flashcard_translation(p_id,p_locale,p_source_version,p_revision,auth.uid(),p_approve);
+end $$;
+revoke all on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
+ public.admin_review_flashcard_translation(text,text,integer,integer,boolean) from public,anon,authenticated,service_role;
+grant execute on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
+ public.admin_review_flashcard_translation(text,text,integer,integer,boolean) to authenticated;
+
 notify pgrst,'reload schema';

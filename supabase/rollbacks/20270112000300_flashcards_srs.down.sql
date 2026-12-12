@@ -7,6 +7,9 @@ begin
   raise exception 'flashcards rollback refused: preserve content and review history';
  end if;
 end $$;
+drop function public.admin_review_flashcard_translation(text,text,integer,integer,boolean);
+drop function public.admin_review_flashcard(text,integer,boolean);
+drop function public.admin_list_flashcard_reviews(text,integer);
 drop function public.content_register_flashcard_batch(text,text,jsonb);
 drop function public.validate_flashcard_session(jsonb,text);
 drop function public.get_flashcard_stats(text);
