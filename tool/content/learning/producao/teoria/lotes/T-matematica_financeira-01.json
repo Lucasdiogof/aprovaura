@@ -1,0 +1,436 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-matematica_financeira-01",
+ "frente": "teoria-matematica_financeira-estatistica-raciocinio_logico",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0001",
+   "slug": "matematica-financeira-porcentagem-e-variacao",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Porcentagem e variação em operações financeiras: fatores, variações acumuladas e pontos percentuais",
+   "body_md": "## Ideia central\n\nEm matemática financeira, porcentagem é a linguagem de preços, tarifas, reajustes, margens e taxas. A ferramenta mais segura é o **fator multiplicativo**: um aumento de $p\\%$ multiplica o valor por $1 + \\frac{p}{100}$, e uma redução de $p\\%$ multiplica por $1 - \\frac{p}{100}$. Variações sucessivas se **multiplicam**, não se somam. Também é essencial separar **variação percentual** (relativa) de **pontos percentuais** (diferença absoluta entre duas taxas).\n\n## Explicação\n\n### Valor inicial, valor final e variação\n\nSe um valor passa de $V_{0}$ para $V_{1}$, a **variação absoluta** é $V_{1} - V_{0}$ (em reais, por exemplo) e a **variação percentual** é\n\n$$\\Delta\\% = \\frac{V_{1} - V_{0}}{V_{0}} \\times 100\\%$$\n\nA base é sempre o valor **de partida**. Por isso a mesma diferença de 10 reais representa variações percentuais diferentes conforme o ponto de partida.\n\n### Fator multiplicativo\n\nEscrever cada variação como fator transforma problemas de reajuste em multiplicações:\n\n| Situação | Fator |\n|---|---|\n| Aumento de 8% | 1,08 |\n| Desconto de 15% | 0,85 |\n| Aumento de 0,5% | 1,005 |\n| Redução de 0,2% | 0,998 |\n\nPara descobrir o valor antes de uma variação, **divide-se** pelo fator: se o preço após aumento de 8% é $V_{1}$, o preço anterior é $\\frac{V_{1}}{1{,}08}$.\n\n### Variações sucessivas e taxa acumulada\n\nSe ocorrem variações com fatores $f_{1}, f_{2}, \\ldots, f_{n}$, o fator acumulado é o produto $f_{1} \\cdot f_{2} \\cdots f_{n}$, e a variação acumulada é esse produto menos 1. É assim que se acumulam índices mensais de preços, reajustes de tarifas e rendimentos de vários meses. Somar as taxas é apenas uma aproximação, aceitável só quando as taxas são pequenas e poucas.\n\nConsequência importante: um aumento de $p\\%$ seguido de uma redução de $p\\%$ **não** devolve o valor original. Para desfazer uma queda de 20%, por exemplo, é preciso um aumento de 25%, porque $0{,}8 \\times 1{,}25 = 1$.\n\n### Porcentagem e pontos percentuais\n\nQuando a grandeza já é uma taxa (juros, inflação, inadimplência, desemprego), há duas formas de comparar:\n\n- **Pontos percentuais (p.p.)**: diferença simples entre as taxas.\n- **Variação percentual da taxa**: diferença dividida pela taxa inicial.\n\nUma taxa que vai de 10,50% para 11,25% subiu 0,75 p.p., mas variou cerca de 7,14% em termos relativos. As duas afirmações são verdadeiras e dizem coisas diferentes; um texto que troca uma pela outra induz o leitor ao erro.\n\n### Margem sobre o custo e margem sobre o preço de venda\n\nNo comércio, \"lucro de 25%\" é ambíguo. **Sobre o custo** (marcação ou *markup*), o preço é custo $\\times 1{,}25$. **Sobre o preço de venda**, o lucro representa 25% do preço final, e então o preço é $\\frac{\\text{custo}}{0{,}75}$. Um produto com custo de 80 reais vendido por 100 reais tem lucro de 25% sobre o custo, mas de 20% sobre o preço de venda.\n\n### Variação nominal e variação real\n\nUma variação **nominal** compara valores em reais correntes. Uma variação **real** desconta a variação de preços no período:\n\n$$1 + r = \\frac{1 + i_{\\text{nominal}}}{1 + i_{\\text{inflação}}}$$\n\nA subtração simples das taxas é só uma aproximação. Esse cálculo aparece em reajustes salariais, correção de contratos e comparação de rendimentos.\n\n## Fórmulas e condições\n\n| Objetivo | Fórmula |\n|---|---|\n| Variação percentual | $\\frac{V_{1} - V_{0}}{V_{0}}$ |\n| Valor após variação de taxa $i$ | $V_{1} = V_{0}(1 + i)$, com $i$ negativo para redução |\n| Valor anterior | $V_{0} = \\frac{V_{1}}{1 + i}$ |\n| Variações sucessivas | $F = (1 + i_{1})(1 + i_{2})\\cdots(1 + i_{n})$ |\n| Variação real | $r = \\frac{1 + i}{1 + \\pi} - 1$ |\n\n**Condições**: as taxas precisam estar na forma decimal (8% vira 0,08). A base de cada variação é o valor imediatamente anterior a ela. Em diferenças entre taxas, deixe explícito se o resultado está em pontos percentuais ou em porcentagem.\n\n## Exemplo resolvido\n\n### Exemplo 1: reajuste de tarifa\n\nUma tarifa de 4,50 reais é reajustada em 8%. Nova tarifa: $4{,}50 \\times 1{,}08 = 4{,}86$ reais.\n\n### Exemplo 2: índice acumulado em três meses\n\nUm índice de preços variou 0,5%, 0,8% e $-0{,}2\\%$ em três meses seguidos. Fator acumulado:\n\n$$1{,}005 \\times 1{,}008 \\times 0{,}998 \\approx 1{,}011014$$\n\nVariação acumulada: cerca de 1,10%. A soma simples ($0{,}5 + 0{,}8 - 0{,}2 = 1{,}1$) dá um valor próximo aqui porque as taxas são pequenas, mas o procedimento correto é o produto.\n\n### Exemplo 3: pontos percentuais\n\nUma taxa de juros anual passou de 10,50% para 11,25%. Variação: $11{,}25 - 10{,}50 = 0{,}75$ p.p. Variação relativa: $\\frac{0{,}75}{10{,}50} \\approx 0{,}0714$, ou seja, cerca de 7,14%.\n\n### Exemplo 4: descontos encadeados\n\nUma loja dá 30% de desconto e, no caixa, mais 10% sobre o preço já reduzido. Fator: $0{,}70 \\times 0{,}90 = 0{,}63$. O desconto total é de 37%, e não de 40%.\n\n### Exemplo 5: margem\n\nCusto de 80 reais e preço de venda de 100 reais. Lucro de 20 reais: $\\frac{20}{80} = 25\\%$ sobre o custo e $\\frac{20}{100} = 20\\%$ sobre o preço.\n\n### Exemplo 6: reajuste abaixo da inflação\n\nUm salário teve reajuste de 6% num ano em que os preços subiram 9%. Variação real:\n\n$$\\frac{1{,}06}{1{,}09} - 1 \\approx -0{,}0275$$\n\nO poder de compra caiu cerca de 2,75% (a subtração simples sugeriria 3%).\n\n## Aplicações práticas\n\n- Reajustes de aluguel, mensalidades e tarifas por índices acumulados.\n- Comparação de promoções com descontos encadeados.\n- Formação de preço com margem sobre custo ou sobre venda.\n- Leitura de notícias sobre juros e inflação, em que a confusão entre p.p. e porcentagem é frequente.\n\n## Erros comuns\n\n- Somar taxas sucessivas em vez de multiplicar fatores.\n- Calcular o valor anterior subtraindo a porcentagem do valor final.\n- Achar que aumento e redução de mesma porcentagem se anulam.\n- Chamar de \"aumento de 0,75%\" uma alta de 0,75 p.p. numa taxa.\n- Confundir margem sobre o custo com margem sobre o preço de venda.\n- Subtrair a inflação do reajuste e apresentar o resultado como exato.\n\n## Pontos importantes para provas\n\n- Identifique a **base** de cada porcentagem antes de calcular.\n- Em sequências de variações, escreva os fatores e multiplique.\n- Se o enunciado pede \"a porcentagem de aumento necessária para voltar ao valor inicial\", divida 1 pelo fator e subtraia 1.\n- Quando o enunciado fala de taxas, verifique se pede a diferença em pontos percentuais ou a variação relativa.\n\n## Em resumo\n\nPorcentagem é razão com denominador 100, e o fator multiplicativo é a forma mais segura de trabalhar com ela. Variações sucessivas se multiplicam; a base de cada variação é o valor anterior; pontos percentuais medem diferença entre taxas, enquanto a variação percentual mede a mudança relativa. Em operações financeiras, deixe sempre claro sobre qual valor a porcentagem incide.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 6.1: Understanding Percent.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 6.2: Discounts, Markups, and Sales Tax.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Caderno de Educação Financeira: Gestão de Finanças Pessoais (Conteúdo Básico)",
+     "citation": "Capítulo 3, Uso do Crédito e Administração das Dívidas (seção 3.3, Atenção aos juros; seção 3.4, Uso do crédito).",
+     "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos titulo, sumario e secoes 3.3 e 3.4 (juros simples e compostos, credito, CET, compra a vista x financiada); afirmacoes especificas da ficha nao conferidas linha a linha"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "61b9825a-c81c-099b-0b3f-6bd56d0785c5",
+   "topic_key": "matematica_financeira.porcentagem_variacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0002",
+   "slug": "matematica-financeira-juros-simples",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Juros simples: capital, taxa, prazo e montante",
+   "body_md": "## Ideia central\n\nNo regime de **juros simples**, os juros de cada período são calculados sempre sobre o **capital inicial**. Por isso crescem em linha reta com o tempo: $J = C \\cdot i \\cdot n$. O montante é o capital mais os juros, $M = C(1 + i\\,n)$. A condição indispensável é que a taxa $i$ e o prazo $n$ estejam na **mesma unidade de tempo**.\n\n## Explicação\n\n### Os elementos de uma operação\n\n- **Capital** ($C$): valor aplicado ou emprestado no início, também chamado de valor presente ou principal.\n- **Taxa de juros** ($i$): remuneração por período, expressa como fração do capital (2% ao mês vira 0,02).\n- **Prazo** ($n$): número de períodos, na mesma unidade da taxa.\n- **Juros** ($J$): remuneração total em reais.\n- **Montante** ($M$): capital mais juros, valor devido ou resgatado no fim.\n\n### Por que o crescimento é linear\n\nEm cada período os juros valem $C \\cdot i$, sempre o mesmo valor, porque a base não muda. Depois de $n$ períodos, $J = C\\,i\\,n$. O gráfico do montante em função do tempo é uma reta de inclinação $C\\,i$, que parte de $C$. Os montantes ao fim de cada período formam uma progressão aritmética de razão $C\\,i$.\n\n### Taxas proporcionais\n\nNo regime simples, taxas de períodos diferentes são equivalentes quando são **proporcionais** aos prazos: 2% ao mês corresponde a 24% ao ano, e 18% ao ano corresponde a 1,5% ao mês. Essa proporcionalidade vale **apenas** em juros simples; em juros compostos, a conversão é feita por potência.\n\n### Prazos em dias: juro comercial e juro exato\n\nQuando o prazo está em dias e a taxa é anual, há duas convenções tradicionais:\n\n- **Juro comercial**: ano de 360 dias (e mês de 30 dias).\n- **Juro exato**: ano civil de 365 dias (366 em ano bissexto).\n\nA convenção aplicável é a do contrato ou a indicada no enunciado. Sem essa indicação, muitas questões usam o ano comercial.\n\n### Onde os juros simples aparecem\n\nOperações reais de crédito costumam usar juros compostos. O regime simples aparece em prazos curtos, em cálculos proporcionais de encargos por atraso quando o contrato assim prevê, em algumas convenções de mercado e, sobretudo, como modelo didático para entender a relação entre capital, taxa e tempo. Operações reais podem incluir tarifas, tributos e seguros, que não fazem parte da fórmula $J = C\\,i\\,n$.\n\n### Simples comparado com composto\n\nPara o mesmo capital e a mesma taxa:\n\n- se $n = 1$, os dois regimes dão o mesmo montante;\n- se $n > 1$, o regime composto rende mais;\n- se $0 < n < 1$ (fração do período), o regime simples rende mais.\n\n## Fórmulas e condições\n\n$$J = C \\cdot i \\cdot n \\qquad M = C + J = C(1 + i\\,n)$$\n\n$$C = \\frac{M}{1 + i\\,n} \\qquad i = \\frac{J}{C\\,n} \\qquad n = \\frac{J}{C\\,i}$$\n\n**Condições**: taxa em forma decimal; taxa e prazo na mesma unidade; juros calculados sempre sobre o capital inicial; sem pagamentos intermediários que alterem o saldo.\n\n## Exemplo resolvido\n\n### Exemplo 1: montante de um empréstimo\n\nEmpréstimo de 3 600 reais a 2,5% ao mês por 4 meses, juros simples:\n\n$$J = 3600 \\cdot 0{,}025 \\cdot 4 = 360 \\text{ reais} \\qquad M = 3960 \\text{ reais}$$\n\n### Exemplo 2: prazo em dias\n\nMesmo capital a 18% ao ano por 45 dias.\n\n- Juro comercial: $3600 \\cdot 0{,}18 \\cdot \\frac{45}{360} = 81{,}00$ reais.\n- Juro exato: $3600 \\cdot 0{,}18 \\cdot \\frac{45}{365} \\approx 79{,}89$ reais.\n\nA diferença vem só da convenção sobre o número de dias do ano.\n\n### Exemplo 3: descobrindo a taxa\n\nUma aplicação de 5 000 reais resultou em 5 600 reais após 8 meses, em juros simples. Juros de 600 reais:\n\n$$i = \\frac{600}{5000 \\cdot 8} = 0{,}015$$\n\nTaxa de 1,5% ao mês, proporcional a 18% ao ano.\n\n### Exemplo 4: descobrindo o prazo\n\nEm quanto tempo um capital rende juros iguais a 50% de seu valor, a 2% ao mês? Como $J = 0{,}5\\,C$:\n\n$$0{,}5\\,C = C \\cdot 0{,}02 \\cdot n \\Rightarrow n = 25 \\text{ meses}$$\n\n### Exemplo 5: fração de período\n\nCapital de 1 000 reais a 10% ao ano por meio ano. Simples: juros de 50 reais. Composto: $1000(1{,}1^{0{,}5} - 1) \\approx 48{,}81$ reais. Para prazo menor que um período, o regime simples gera mais juros.\n\n### Exemplo 6: encargos por atraso\n\nUm contrato fictício prevê, para atraso, multa de 2% sobre o valor e juros de 1% ao mês calculados proporcionalmente aos dias (mês de 30 dias). Uma conta de 250 reais paga com 12 dias de atraso:\n\n- multa: $250 \\cdot 0{,}02 = 5{,}00$ reais;\n- juros: $250 \\cdot 0{,}01 \\cdot \\frac{12}{30} = 1{,}00$ real;\n- total: 256,00 reais.\n\nAs regras de multa e de juros de mora dependem do contrato e da legislação aplicável; o exemplo serve só para mostrar o cálculo proporcional.\n\n## Aplicações práticas\n\n- Cálculo de encargos proporcionais por atraso, quando previstos dessa forma.\n- Estimativas rápidas de rendimentos e custos em prazos curtos.\n- Base para descontos simples e para entender o regime composto por comparação.\n\n## Erros comuns\n\n- Usar taxa mensal com prazo em anos (ou em dias) sem converter.\n- Converter taxas em juros compostos por proporção, como se fossem simples.\n- Calcular juros sobre o montante do período anterior, o que já é regime composto.\n- Confundir juros (o acréscimo) com montante (o total).\n- Ignorar a convenção de 360 ou 365 dias quando o enunciado a indica.\n\n## Pontos importantes para provas\n\n- Antes de aplicar a fórmula, iguale as unidades de taxa e prazo.\n- O montante em juros simples é função afim do tempo; o gráfico é uma reta.\n- Questões de \"em quanto tempo o capital dobra\" usam $i\\,n = 1$ no regime simples.\n- Se o enunciado não disser o regime, procure pistas: \"juros sobre o capital inicial\" indica simples.\n\n## Em resumo\n\nJuros simples incidem sempre sobre o capital inicial, de modo que $J = C\\,i\\,n$ e $M = C(1 + i\\,n)$. Taxas de períodos diferentes são proporcionais nesse regime. O cuidado principal é a compatibilidade entre a unidade da taxa e a do prazo, inclusive na escolha entre ano comercial e ano civil.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 6.3: Simple Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Caderno de Educação Financeira: Gestão de Finanças Pessoais (Conteúdo Básico)",
+     "citation": "Capítulo 3, Uso do Crédito e Administração das Dívidas (seção 3.3, Atenção aos juros; seção 3.4, Uso do crédito).",
+     "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos titulo, sumario e secoes 3.3 e 3.4 (juros simples e compostos, credito, CET, compra a vista x financiada); afirmacoes especificas da ficha nao conferidas linha a linha"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "6d9cf758-23ac-3173-5e31-1576554553bd",
+   "topic_key": "matematica_financeira.juros_simples",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0003",
+   "slug": "matematica-financeira-descontos-simples-e-compostos",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Descontos simples e compostos: comercial e racional, valor nominal e valor atual",
+   "body_md": "## Ideia central\n\n**Desconto** é o abatimento obtido quando um título com vencimento futuro é pago ou negociado antes do vencimento. O **valor nominal** ($N$) é o valor de face, devido no vencimento; o **valor atual** ($A$) é o valor na data da antecipação; o desconto é $D = N - A$. Há duas lógicas: o **desconto racional** (ou \"por dentro\") calcula juros sobre o valor atual, e o **desconto comercial** (ou \"por fora\", também chamado bancário) calcula o abatimento sobre o valor nominal. Cada uma existe no regime simples e no composto.\n\n## Explicação\n\n### A linha do tempo\n\nImagine um título de valor $N$ que vence daqui a $n$ períodos. Antecipar o recebimento significa trazer esse valor para hoje. O valor atual é menor que o nominal, e a diferença é o desconto. A taxa usada nessa operação chama-se **taxa de desconto** e precisa estar na mesma unidade de tempo do prazo de antecipação.\n\n### Desconto racional simples (por dentro)\n\nO valor atual é o capital que, aplicado a juros simples pela taxa $i$ durante $n$ períodos, gera o valor nominal:\n\n$$N = A(1 + i\\,n) \\Rightarrow A = \\frac{N}{1 + i\\,n} \\qquad D_{r} = A\\,i\\,n = \\frac{N\\,i\\,n}{1 + i\\,n}$$\n\nÉ o desconto \"justo\" do ponto de vista dos juros simples: a taxa incide sobre o valor que de fato é entregue hoje.\n\n### Desconto comercial simples (por fora)\n\nO abatimento é calculado sobre o valor nominal:\n\n$$D_{c} = N\\,d\\,n \\qquad A = N(1 - d\\,n)$$\n\nComo a base ($N$) é maior que o valor atual, o desconto comercial é **maior** que o racional para a mesma taxa e o mesmo prazo. A relação entre eles é\n\n$$D_{c} = D_{r}(1 + i\\,n) \\quad \\text{(com } d = i\\text{)}$$\n\nO modelo só faz sentido se $d\\,n$ for menor que 1; caso contrário, o valor atual seria nulo ou negativo.\n\n### Taxa efetiva do desconto comercial\n\nQuem recebe $A$ hoje e paga $N$ no vencimento está, na prática, pagando juros sobre $A$. A taxa efetiva dessa operação é maior que a taxa de desconto anunciada. No regime simples, por período:\n\n$$i_{\\text{ef}} = \\frac{d}{1 - d\\,n}$$\n\n### Descontos compostos\n\n- **Racional composto**: $A = \\frac{N}{(1 + i)^{n}}$. É exatamente o cálculo de valor presente em juros compostos, a base de toda a análise de fluxos de caixa.\n- **Comercial composto**: $A = N(1 - d)^{n}$. É menos frequente e aparece principalmente em questões de prova.\n\n### Modelo e prática\n\nEm operações reais de antecipação de recebíveis, podem incidir tarifas e tributos, e o custo efetivo para quem antecipa fica acima da taxa de desconto. As fórmulas acima descrevem o núcleo matemático da operação, sem esses custos adicionais.\n\n## Fórmulas e condições\n\n| Modalidade | Valor atual | Desconto |\n|---|---|---|\n| Racional simples | $A = \\frac{N}{1 + i\\,n}$ | $D = N - A$ |\n| Comercial simples | $A = N(1 - d\\,n)$ | $D = N\\,d\\,n$ |\n| Racional composto | $A = \\frac{N}{(1 + i)^{n}}$ | $D = N - A$ |\n| Comercial composto | $A = N(1 - d)^{n}$ | $D = N - A$ |\n\n**Condições**: taxa e prazo na mesma unidade; no comercial simples, $d\\,n$ menor que 1; identificar no enunciado se o desconto é \"por dentro\" (racional) ou \"por fora\" (comercial).\n\n## Exemplo resolvido\n\n### Exemplo 1: comercial e racional simples\n\nUm título de 10 000 reais é antecipado 3 meses antes do vencimento, à taxa de 2% ao mês.\n\n- Comercial: $D_{c} = 10000 \\cdot 0{,}02 \\cdot 3 = 600$ reais; $A = 9400$ reais.\n- Racional: $A = \\frac{10000}{1{,}06} \\approx 9433{,}96$ reais; $D_{r} \\approx 566{,}04$ reais.\n\nConferência da relação: $566{,}04 \\times 1{,}06 \\approx 600{,}00$.\n\n### Exemplo 2: taxa efetiva do desconto comercial\n\nNo exemplo anterior, quem antecipou recebeu 9 400 reais e \"devolve\" 10 000 reais em 3 meses. Em juros simples:\n\n$$i_{\\text{ef}} = \\frac{0{,}02}{1 - 0{,}06} \\approx 0{,}02128$$\n\nCerca de 2,13% ao mês. Se a mesma operação for vista em juros compostos, $\\left(\\frac{10000}{9400}\\right)^{1/3} - 1 \\approx 2{,}08\\%$ ao mês. Em ambos os casos, acima dos 2% anunciados.\n\n### Exemplo 3: descontos compostos\n\nMesmo título, mesmo prazo, taxa de 2% ao mês, regime composto:\n\n- Racional: $A = \\frac{10000}{1{,}02^{3}} \\approx 9423{,}22$ reais.\n- Comercial: $A = 10000 \\cdot 0{,}98^{3} \\approx 9411{,}92$ reais.\n\n### Exemplo 4: encontrando o valor nominal\n\nUma empresa precisa receber 4 750 reais hoje, antecipando um título 5 meses antes do vencimento, com desconto comercial simples a 1% ao mês. Como $A = N(1 - 0{,}05)$:\n\n$$N = \\frac{4750}{0{,}95} = 5000 \\text{ reais}$$\n\n## Aplicações práticas\n\n- Antecipação de duplicatas, boletos e outros recebíveis.\n- Abatimento por pagamento antecipado de uma dívida.\n- Cálculo de valor presente de um valor futuro, base de séries de pagamentos e de VPL.\n\n## Erros comuns\n\n- Usar a fórmula do desconto comercial quando o enunciado pede desconto racional, ou o contrário.\n- Esquecer que, para a mesma taxa, o desconto comercial é maior que o racional.\n- Tomar a taxa de desconto comercial como se fosse a taxa efetiva da operação.\n- Misturar prazo em dias com taxa mensal.\n- Aplicar o comercial simples com $d\\,n$ maior ou igual a 1.\n\n## Pontos importantes para provas\n\n- \"Por dentro\" significa racional; \"por fora\", \"comercial\" ou \"bancário\" significam comercial.\n- Desconto racional composto é o mesmo cálculo que valor presente em juros compostos.\n- A relação $D_{c} = D_{r}(1 + i\\,n)$ resolve rapidamente questões que dão um desconto e pedem o outro.\n- Questões de taxa efetiva pedem que a operação seja vista como empréstimo de $A$ que vira $N$.\n\n## Em resumo\n\nDesconto é a diferença entre o valor nominal de um título e seu valor atual na data da antecipação. No racional, a taxa incide sobre o valor atual; no comercial, sobre o valor nominal, o que gera abatimento maior e taxa efetiva acima da anunciada. No regime composto, o desconto racional coincide com o cálculo de valor presente.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "OpenStax — Principles of Finance (Dahlquist, Knight et al.), livro aberto",
+     "citation": "Seção 7.2: Time Value of Money (TVM) Basics.",
+     "url": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "2c4beb05-4ddf-012c-6483-1db148857738",
+   "topic_key": "matematica_financeira.descontos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0004",
+   "slug": "matematica-financeira-series-de-pagamentos",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Séries de pagamentos: rendas postecipadas, antecipadas e diferidas",
+   "body_md": "## Ideia central\n\nUma **série de pagamentos** (também chamada de renda, anuidade ou série uniforme) é uma sequência de valores iguais, pagos ou recebidos em intervalos iguais, sob uma taxa de juros compostos constante. O problema típico é **transportar** todos esses valores para uma mesma data: para o início (valor presente) ou para o fim (valor futuro). A diferença decisiva entre os tipos de série está **na data do primeiro pagamento**.\n\n## Explicação\n\n### Classificação pela data dos pagamentos\n\nConsidere $n$ pagamentos iguais a $P$, um por período, e uma taxa $i$ por período.\n\n- **Postecipada** (ou vencida): o primeiro pagamento ocorre **um período depois** da data zero. É o caso de \"10 parcelas sem entrada\".\n- **Antecipada**: o primeiro pagamento ocorre **na data zero**. É o caso de \"1 + 9 parcelas\", com entrada igual às demais.\n- **Diferida** (com carência): o primeiro pagamento ocorre depois de alguns períodos sem pagamento.\n\nDesenhar a linha do tempo antes de usar qualquer fórmula evita a maior parte dos erros.\n\n### Valor presente de uma série postecipada\n\nCada parcela é descontada separadamente: $\\frac{P}{(1 + i)} + \\frac{P}{(1 + i)^{2}} + \\cdots + \\frac{P}{(1 + i)^{n}}$. Como essa soma é uma progressão geométrica, ela tem forma fechada:\n\n$$VP = P \\cdot \\frac{1 - (1 + i)^{-n}}{i}$$\n\nO fator $a_{n,i} = \\frac{1 - (1 + i)^{-n}}{i}$ é chamado **fator de valor presente** da série. Para achar a parcela a partir do valor financiado: $P = \\frac{VP}{a_{n,i}}$.\n\n### Série antecipada\n\nCada pagamento acontece um período antes do que na postecipada, então cada termo vale $(1 + i)$ vezes mais em valor presente:\n\n$$VP_{\\text{ant}} = P \\cdot (1 + i) \\cdot a_{n,i} = P\\,(1 + a_{n-1,i})$$\n\nA segunda forma lê-se assim: uma parcela paga hoje, mais uma série postecipada de $n - 1$ parcelas.\n\n### Série diferida\n\nSe há $k$ períodos de carência e o primeiro pagamento ocorre em $k + 1$, calcula-se o valor da série postecipada na data $k$ e depois desconta-se esse valor por $k$ períodos:\n\n$$VP = P \\cdot a_{n,i} \\cdot (1 + i)^{-k}$$\n\n### Valor futuro (acumulação)\n\nPara depósitos iguais ao fim de cada período, o montante na data do último depósito é\n\n$$VF = P \\cdot \\frac{(1 + i)^{n} - 1}{i}$$\n\nSe os depósitos são feitos no início de cada período, multiplica-se por $(1 + i)$.\n\n### Taxa implícita\n\nQuando se conhecem o valor à vista, a parcela e o número de parcelas, a taxa é a solução de $VP = P \\cdot a_{n,i}$. Essa equação não tem solução algébrica simples para $n$ maior que 2 ou 3; resolve-se por tentativa, tabela financeira, calculadora financeira ou planilha. É exatamente o cálculo que mostra quanto custa uma compra parcelada \"sem juros\" quando há desconto à vista.\n\n### Arredondamento\n\nEm reais, a parcela é arredondada para centavos. A soma das parcelas arredondadas pode diferir em alguns centavos do valor calculado com a parcela exata. Nas contas intermediárias, mantenha mais casas decimais e arredonde apenas o resultado final.\n\n### Modelo e operações reais\n\nAs fórmulas supõem taxa constante e parcelas iguais. Financiamentos reais podem incluir tarifas, tributos e seguros, e o custo total fica acima da taxa de juros. Simuladores públicos, como a Calculadora do Cidadão do Banco Central, servem de referência, e seus resultados podem diferir do contrato.\n\n## Fórmulas e condições\n\n| Série | Valor presente | Valor futuro (na data do último pagamento) |\n|---|---|---|\n| Postecipada | $P \\cdot \\frac{1 - (1 + i)^{-n}}{i}$ | $P \\cdot \\frac{(1 + i)^{n} - 1}{i}$ |\n| Antecipada | $P(1 + i) \\cdot \\frac{1 - (1 + i)^{-n}}{i}$ | $P(1 + i) \\cdot \\frac{(1 + i)^{n} - 1}{i}$ (um período após o último) |\n| Diferida ($k$ de carência) | $P \\cdot \\frac{1 - (1 + i)^{-n}}{i} \\cdot (1 + i)^{-k}$ | igual à postecipada, a partir de $k$ |\n\n**Condições**: juros compostos; parcelas iguais; períodos iguais; taxa constante na mesma unidade dos períodos; $i$ diferente de zero (se $i = 0$, o valor presente é simplesmente $n \\cdot P$).\n\n## Exemplo resolvido\n\n### Exemplo 1: parcela sem entrada\n\nUm produto custa 2 000 reais à vista e pode ser financiado em 10 parcelas mensais iguais, sem entrada, a 2% ao mês. Com $a_{10;\\,2\\%} \\approx 8{,}98259$:\n\n$$P = \\frac{2000}{8{,}98259} \\approx 222{,}65 \\text{ reais}$$\n\nTotal pago: $10 \\times 222{,}65 = 2226{,}50$ reais; juros de 226,50 reais.\n\n### Exemplo 2: com entrada (1 + 9)\n\nMesmo produto e mesma taxa, mas a primeira parcela é paga no ato:\n\n$$P = \\frac{2000}{1{,}02 \\cdot 8{,}98259} \\approx 218{,}29 \\text{ reais}$$\n\nA parcela é menor porque cada pagamento acontece um mês antes.\n\n### Exemplo 3: acumulação\n\nDepósitos de 300 reais ao fim de cada mês, durante 24 meses, a 0,6% ao mês:\n\n$$VF = 300 \\cdot \\frac{1{,}006^{24} - 1}{0{,}006} \\approx 7719{,}36 \\text{ reais}$$\n\nForam depositados 7 200 reais; a diferença de cerca de 519,36 reais corresponde aos juros acumulados.\n\n### Exemplo 4: carência\n\nTrês parcelas mensais de 400 reais, a primeira no fim do 4º mês, taxa de 1,5% ao mês. Valor na data 3 de uma postecipada de 3 parcelas, descontado 3 meses:\n\n$$VP = 400 \\cdot a_{3;\\,1{,}5\\%} \\cdot 1{,}015^{-3} \\approx 1113{,}99 \\text{ reais}$$\n\nDescontar cada parcela separadamente (meses 4, 5 e 6) dá o mesmo resultado.\n\n### Exemplo 5: taxa implícita de um parcelamento\n\nUm produto custa 1 200 reais à vista ou 4 parcelas de 330 reais sem entrada. A taxa mensal $i$ satisfaz $330 \\cdot a_{4,i} = 1200$. Resolvendo numericamente, $i \\approx 3{,}92\\%$ ao mês. O parcelamento anunciado como \"4 vezes\" embute juros em relação ao preço à vista.\n\n## Aplicações práticas\n\n- Cálculo de parcelas de crediário e financiamentos de prestação fixa.\n- Comparação entre pagamento à vista e parcelado.\n- Planejamento de acumulação com depósitos regulares.\n- Base dos sistemas de amortização e da análise de fluxos de caixa.\n\n## Erros comuns\n\n- Tratar \"1 + 9\" como série postecipada de 10 parcelas.\n- Esquecer de descontar a carência numa série diferida.\n- Usar taxa anual com parcelas mensais sem converter por juros compostos.\n- Dividir o valor à vista pelo número de parcelas e somar juros simples, misturando regimes.\n- Arredondar fatores intermediários para duas casas e acumular erro.\n\n## Pontos importantes para provas\n\n- Comece pela linha do tempo e marque a data do primeiro pagamento.\n- O fator $a_{n,i}$ costuma vir em tabela no enunciado; identifique se é de série postecipada.\n- Série antecipada = série postecipada multiplicada por $(1 + i)$.\n- Para comparar propostas, leve todos os valores para a mesma data.\n\n## Em resumo\n\nSéries de pagamentos são somas de valores iguais transportados no tempo por juros compostos. A fórmula do valor presente postecipado é a base; a antecipada multiplica por $(1 + i)$ e a diferida desconta os períodos de carência. A data do primeiro pagamento, a unidade da taxa e o critério de arredondamento são os pontos que mais decidem o resultado.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance (Dahlquist, Knight et al.), livro aberto",
+     "citation": "Seção 8.2: Annuities.",
+     "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Escola Nacional de Administração Pública (Enap) — Matemática Financeira, Módulo 2: Fluxo de Caixa e Valor Presente (2015)",
+     "citation": "Seções 2.2 (diagrama de fluxo de caixa) e 2.4 a 2.7 (valor presente de séries, anuidades adiantadas e diferidas, perpetuidades).",
+     "url": "https://repositorio.enap.gov.br/bitstream/1/3015/1/M%c3%b3dulo%202%20-%20Fluxo%20de%20Caixa%20e%20Valor%20Presente.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto; conferidos instituicao, ano e titulos das secoes citadas"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Calculadora do Cidadão (página de serviço no gov.br)",
+     "citation": "Serviço 'Calculadora do Cidadão': aplicação com depósitos regulares, financiamento com prestações fixas, valor futuro e correção de valores.",
+     "url": "https://www.gov.br/pt-br/servicos/obter-auxilio-para-executar-calculos-financeiros",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos as funcoes da calculadora e o aviso de que os resultados sao referencia e nao incluem seguros, tributos e tarifas operacionais"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "4aaba1a5-a81f-ca11-86dd-ad78bfed5496",
+   "topic_key": "matematica_financeira.series_pagamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0005",
+   "slug": "matematica-financeira-sistemas-de-amortizacao-sac-e-price",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Sistemas de amortização: SAC e Price",
+   "body_md": "## Ideia central\n\nUm **sistema de amortização** define como um empréstimo é devolvido ao longo do tempo. Em cada período, a prestação se divide em duas partes: **juros**, calculados sobre o **saldo devedor** do período anterior, e **amortização**, a parte que efetivamente reduz a dívida. No **SAC** (Sistema de Amortização Constante), a amortização é fixa e a prestação diminui. No **sistema Price** (sistema francês), a prestação é fixa, os juros diminuem e a amortização cresce.\n\n## Explicação\n\n### A regra comum aos dois sistemas\n\nCom saldo devedor inicial $SD_{0}$ (o valor financiado), taxa $i$ por período e $n$ prestações postecipadas, em cada período $k$:\n\n$$J_{k} = i \\cdot SD_{k-1} \\qquad P_{k} = A_{k} + J_{k} \\qquad SD_{k} = SD_{k-1} - A_{k}$$\n\nOs juros dependem do saldo que ainda resta; por isso, quanto mais rápido o saldo cai, menos juros se pagam. A soma das amortizações sempre é igual ao valor financiado, e o saldo termina em zero.\n\n### SAC: amortização constante\n\nA amortização é a dívida dividida igualmente pelo número de prestações:\n\n$$A = \\frac{SD_{0}}{n}$$\n\nO saldo cai sempre o mesmo valor, os juros caem $A \\cdot i$ a cada período, e a prestação $P_{k} = A + J_{k}$ **diminui** em progressão aritmética de razão $-A\\,i$. A primeira prestação é a maior.\n\n### Price: prestação constante\n\nA prestação é a de uma série uniforme postecipada:\n\n$$P = SD_{0} \\cdot \\frac{i}{1 - (1 + i)^{-n}}$$\n\nComo os juros incidem sobre um saldo que diminui, eles **decrescem**; como a prestação é fixa, a amortização $A_{k} = P - J_{k}$ **cresce**. Pode-se mostrar que as amortizações formam uma progressão geométrica de razão $1 + i$:\n\n$$A_{k} = A_{1}(1 + i)^{k-1}, \\quad A_{1} = P - i\\,SD_{0}$$\n\n### Comparação nas mesmas condições\n\nPara o mesmo valor, taxa e prazo (com $i$ positivo):\n\n- a primeira prestação do SAC é maior que a do Price;\n- a última prestação do SAC é menor que a do Price;\n- o SAC amortiza mais no início, então o saldo devedor cai mais rápido e o **total de juros é menor** no SAC.\n\nPagar menos juros no total não torna o SAC automaticamente \"melhor\": a escolha depende do fluxo de caixa de quem paga, e prestações iniciais maiores podem não caber no orçamento.\n\n### As hipóteses do modelo\n\nAs conclusões acima valem sob as hipóteses do modelo: taxa fixa, prestações postecipadas, nenhuma atualização monetária do saldo e nenhum outro custo. Em contratos reais, podem existir seguros, tarifas, tributos e, em alguns casos, atualização do saldo por um índice; nesses casos, a prestação do SAC pode não cair a cada mês e a do Price pode não ser constante. O cálculo didático é a base para entender esses contratos, não a reprodução exata deles.\n\n### Arredondamento\n\nValores em reais são arredondados para centavos em cada linha da tabela. Por isso, a última prestação pode precisar de um pequeno ajuste para zerar o saldo. Uma convenção comum é calcular os juros de cada linha já arredondados e, na última linha, pagar exatamente o saldo restante mais os juros.\n\n## Fórmulas e condições\n\n| Item | SAC | Price |\n|---|---|---|\n| Amortização | $A = \\frac{SD_{0}}{n}$ (constante) | $A_{k} = P - J_{k}$ (crescente) |\n| Juros | $J_{k} = i\\,SD_{k-1}$ (decrescentes) | $J_{k} = i\\,SD_{k-1}$ (decrescentes) |\n| Prestação | $P_{k} = A + J_{k}$ (decrescente) | $P = SD_{0} \\frac{i}{1 - (1 + i)^{-n}}$ (constante) |\n| Saldo após $k$ | $SD_{0}\\left(1 - \\frac{k}{n}\\right)$ | valor presente das $n - k$ prestações restantes |\n\n**Condições**: juros compostos, taxa constante, prestações postecipadas, sem carência, sem atualização monetária e sem custos adicionais.\n\n## Exemplo resolvido\n\nFinanciamento de 12 000 reais em 6 prestações mensais, a 1% ao mês, com arredondamento para centavos em cada linha.\n\n### Exemplo 1: tabela SAC\n\nAmortização: $\\frac{12000}{6} = 2000$ reais.\n\n| $k$ | Prestação | Juros | Amortização | Saldo |\n|---|---|---|---|---|\n| 0 | | | | 12 000,00 |\n| 1 | 2 120,00 | 120,00 | 2 000,00 | 10 000,00 |\n| 2 | 2 100,00 | 100,00 | 2 000,00 | 8 000,00 |\n| 3 | 2 080,00 | 80,00 | 2 000,00 | 6 000,00 |\n| 4 | 2 060,00 | 60,00 | 2 000,00 | 4 000,00 |\n| 5 | 2 040,00 | 40,00 | 2 000,00 | 2 000,00 |\n| 6 | 2 020,00 | 20,00 | 2 000,00 | 0,00 |\n\nTotal de juros: 420,00 reais. As prestações caem 20 reais por mês, que é $2000 \\times 0{,}01$.\n\n### Exemplo 2: tabela Price\n\nPrestação: $P = 12000 \\cdot \\frac{0{,}01}{1 - 1{,}01^{-6}} \\approx 2070{,}58$ reais.\n\n| $k$ | Prestação | Juros | Amortização | Saldo |\n|---|---|---|---|---|\n| 0 | | | | 12 000,00 |\n| 1 | 2 070,58 | 120,00 | 1 950,58 | 10 049,42 |\n| 2 | 2 070,58 | 100,49 | 1 970,09 | 8 079,33 |\n| 3 | 2 070,58 | 80,79 | 1 989,79 | 6 089,54 |\n| 4 | 2 070,58 | 60,90 | 2 009,68 | 4 079,86 |\n| 5 | 2 070,58 | 40,80 | 2 029,78 | 2 050,08 |\n| 6 | 2 070,58 | 20,50 | 2 050,08 | 0,00 |\n\nTotal de juros: $6 \\times 2070{,}58 - 12000 = 423{,}48$ reais. Neste caso, a última prestação calculada pela regra do ajuste coincidiu com as demais; em outros financiamentos, ela pode diferir em alguns centavos.\n\n### Exemplo 3: conferência da amortização no Price\n\nCom a prestação exata, $A_{1} = 2070{,}5804 - 120 \\approx 1950{,}58$ e $A_{6} = A_{1} \\cdot 1{,}01^{5} \\approx 2050{,}08$, o mesmo valor da tabela.\n\n### Exemplo 4: saldo devedor no meio do prazo\n\nSaldo após a 3ª prestação:\n\n- SAC: $12000 \\left(1 - \\frac{3}{6}\\right) = 6000$ reais.\n- Price: valor presente das 3 prestações restantes, $2070{,}58 \\cdot a_{3;\\,1\\%} \\approx 6089{,}54$ reais.\n\nO saldo do Price é maior porque, até ali, amortizou-se menos.\n\n## Aplicações práticas\n\n- Leitura de tabelas de financiamento imobiliário e de veículos.\n- Cálculo de saldo devedor para quitação antecipada.\n- Comparação entre propostas com o mesmo valor e prazo, mas sistemas diferentes.\n\n## Erros comuns\n\n- Calcular os juros sobre o valor financiado original em todas as linhas.\n- Dizer que no Price \"os juros são constantes\": constante é a prestação.\n- Dizer que no SAC \"a prestação é constante\": constante é a amortização.\n- Concluir que o SAC é sempre a melhor escolha só porque o total de juros é menor.\n- Aplicar as conclusões do modelo a contratos com atualização monetária sem considerar o índice.\n\n## Pontos importantes para provas\n\n- Monte a primeira linha da tabela: juros sobre o saldo, amortização, novo saldo. Muitas questões só pedem isso.\n- No SAC, a prestação $k$ é $A + i \\cdot SD_{0}\\left(1 - \\frac{k-1}{n}\\right)$.\n- No Price, o saldo após $k$ prestações é o valor presente das prestações que faltam.\n- Atenção à expressão \"Tabela Price\": é o sistema francês com prestações constantes, normalmente com taxa mensal.\n\n## Em resumo\n\nNos dois sistemas, os juros de cada período incidem sobre o saldo devedor anterior, e a amortização é o que reduz a dívida. O SAC fixa a amortização, o que torna a prestação decrescente e o total de juros menor. O Price fixa a prestação, o que torna os juros decrescentes e a amortização crescente. Essas propriedades valem nas hipóteses do modelo; contratos reais podem incluir outros custos e atualizações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance (Dahlquist, Knight et al.), livro aberto",
+     "citation": "Seção 8.3: Loan Amortization.",
+     "url": "https://openstax.org/books/principles-finance/pages/8-3-loan-amortization",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 6.8: The Basics of Loans.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-8-the-basics-of-loans",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Calculadora do Cidadão (página de serviço no gov.br)",
+     "citation": "Serviço 'Calculadora do Cidadão': aplicação com depósitos regulares, financiamento com prestações fixas, valor futuro e correção de valores.",
+     "url": "https://www.gov.br/pt-br/servicos/obter-auxilio-para-executar-calculos-financeiros",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos as funcoes da calculadora e o aviso de que os resultados sao referencia e nao incluem seguros, tributos e tarifas operacionais"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "52d630d0-805e-cd3b-614e-9c7d78ed84d9",
+   "topic_key": "matematica_financeira.sistemas_amortizacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0006",
+   "slug": "matematica-financeira-vpl-e-tir",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Valor presente líquido (VPL) e taxa interna de retorno (TIR)",
+   "body_md": "## Ideia central\n\nO **valor presente líquido** (VPL) soma todos os fluxos de caixa de um projeto ou operação depois de trazê-los para a data zero, descontados por uma **taxa mínima de atratividade** (o custo de oportunidade do capital). Se o VPL é positivo, o projeto gera valor acima dessa taxa. A **taxa interna de retorno** (TIR) é a taxa que torna o VPL igual a zero. As duas medidas são úteis, mas a TIR tem limitações sérias e não deve ser usada sozinha como critério universal.\n\n## Explicação\n\n### Fluxo de caixa\n\nUm fluxo de caixa é a lista de entradas (positivas) e saídas (negativas) em cada data: $CF_{0}, CF_{1}, \\ldots, CF_{n}$. Num projeto típico, $CF_{0}$ é o investimento inicial (negativo) e os demais são retornos. O diagrama de fluxo de caixa, com setas para cima e para baixo numa linha do tempo, ajuda a organizar o problema.\n\n### Valor presente líquido\n\nCom taxa de desconto $k$ por período:\n\n$$VPL(k) = \\sum_{t=0}^{n} \\frac{CF_{t}}{(1 + k)^{t}}$$\n\nInterpretação, dadas as hipóteses do modelo:\n\n- $VPL$ positivo: o projeto remunera o capital acima de $k$;\n- $VPL$ igual a zero: remunera exatamente $k$;\n- $VPL$ negativo: remunera abaixo de $k$.\n\nO VPL é expresso **em reais da data zero**, o que permite somar e comparar projetos.\n\n### Taxa interna de retorno\n\nA TIR é a taxa $r$ que satisfaz $VPL(r) = 0$. Num fluxo **convencional** (uma única troca de sinal, como \"investe hoje, recebe depois\"), o VPL diminui à medida que a taxa aumenta e existe uma única TIR. Nesse caso, aceitar o projeto quando a TIR supera $k$ equivale a aceitar quando o VPL em $k$ é positivo.\n\nPara mais de dois períodos, a TIR normalmente não tem fórmula fechada; calcula-se por tentativa, por interpolação, com calculadora financeira ou com planilha.\n\n### Limitações da TIR\n\n- **Fluxos não convencionais**: quando há mais de uma troca de sinal (por exemplo, um custo grande no fim do projeto), a equação $VPL(r) = 0$ pode ter **mais de uma raiz** ou **nenhuma raiz real**. Nesses casos, \"a TIR\" pode não existir ou não ser única, e o critério perde sentido.\n- **Projetos mutuamente exclusivos**: quando só um projeto pode ser escolhido, o de maior TIR nem sempre é o de maior VPL, especialmente se os investimentos têm escalas ou prazos diferentes.\n- **Hipótese de reinvestimento**: interpretações usuais da TIR supõem, implicitamente, que os fluxos intermediários sejam reinvestidos à própria TIR, o que pode não ser realista.\n\nPor isso, a análise costuma combinar o VPL (critério principal em muitos textos de finanças) com outras medidas, além de considerações de risco e de restrições do negócio.\n\n### O perfil do VPL\n\nO gráfico de $VPL(k)$ em função de $k$ mostra tudo de uma vez: onde corta o eixo horizontal (as TIRs), em que faixa de taxas o projeto é viável e onde dois projetos se cruzam. A taxa em que os VPLs de dois projetos se igualam é chamada de **interseção de Fisher**.\n\n### Modelo e realidade\n\nO cálculo depende de estimativas de fluxos futuros e da escolha da taxa de desconto, ambas incertas. Tributos, inflação e risco precisam ser tratados de forma coerente (fluxos nominais com taxa nominal, ou reais com taxa real). Os exemplos a seguir são didáticos e não constituem recomendação de investimento.\n\n## Fórmulas e condições\n\n$$VPL(k) = CF_{0} + \\frac{CF_{1}}{1 + k} + \\cdots + \\frac{CF_{n}}{(1 + k)^{n}} \\qquad VPL(TIR) = 0$$\n\n**Condições**: fluxos em datas igualmente espaçadas e taxa na mesma unidade dos períodos; taxa de desconto que reflita o custo de oportunidade e o risco; fluxos e taxa na mesma base (nominal ou real). A equivalência entre os critérios de TIR e de VPL vale para projetos independentes com fluxo convencional.\n\n## Exemplo resolvido\n\n### Exemplo 1: VPL depende da taxa\n\nProjeto: investimento de 10 000 reais hoje e retornos de 4 000 reais ao fim de cada um dos próximos 3 anos.\n\n- Com $k = 8\\%$ ao ano: $VPL = -10000 + 4000 \\cdot a_{3;\\,8\\%} \\approx -10000 + 4000 \\cdot 2{,}57710 \\approx 308{,}39$ reais. Viável.\n- Com $k = 10\\%$ ao ano: $VPL \\approx -52{,}59$ reais. Inviável.\n\nA TIR, obtida numericamente, é de cerca de 9,70% ao ano: o projeto só é viável se a taxa mínima for inferior a esse valor.\n\n### Exemplo 2: duas TIRs\n\nFluxo: $-100$ hoje, $+230$ em 1 ano, $-132$ em 2 anos. Com $x = 1 + r$, a condição $VPL = 0$ dá $-100x^{2} + 230x - 132 = 0$, cujas raízes são $x = 1{,}10$ e $x = 1{,}20$. Há duas TIRs: 10% e 20% ao ano. O VPL é positivo apenas entre elas (por exemplo, cerca de 0,19 a 15%) e negativo fora desse intervalo. Dizer \"a TIR do projeto é 10%\" não descreve o fluxo.\n\n### Exemplo 3: nenhuma TIR real\n\nFluxo: $+100$ hoje, $-300$ em 1 ano, $+250$ em 2 anos. Com $y = \\frac{1}{1 + r}$, $VPL = 250y^{2} - 300y + 100$, cujo discriminante é negativo. O VPL é positivo para qualquer taxa e não existe TIR real.\n\n### Exemplo 4: projetos mutuamente exclusivos\n\nTaxa mínima de 10% ao ano, prazo de 1 ano:\n\n| Projeto | Fluxos | TIR | VPL a 10% |\n|---|---|---|---|\n| A | $-1000$; $+1500$ | 50% | 363,64 |\n| B | $-5000$; $+6500$ | 30% | 909,09 |\n\nA tem maior TIR, mas B tem maior VPL. Os VPLs se igualam a 25% ao ano (a interseção de Fisher); abaixo dessa taxa, B gera mais valor. Se só um puder ser escolhido e a taxa mínima for 10%, o critério do VPL indica B.\n\n## Aplicações práticas\n\n- Avaliação de investimentos em equipamentos, expansão ou projetos públicos.\n- Comparação de alternativas de financiamento por seus fluxos.\n- Quando todos os custos de um financiamento entram no fluxo, a taxa que zera o seu valor presente expressa o custo efetivo da operação para quem toma o crédito.\n\n## Erros comuns\n\n- Usar taxa anual com fluxos mensais sem conversão.\n- Esquecer o fluxo da data zero ou descontá-lo.\n- Escolher entre projetos mutuamente exclusivos apenas pela maior TIR.\n- Tratar a TIR de um fluxo com várias trocas de sinal como se fosse única.\n- Misturar fluxos nominais com taxa real, ou o contrário.\n\n## Pontos importantes para provas\n\n- VPL positivo à taxa mínima significa retorno acima dela; VPL nulo significa retorno igual.\n- Num fluxo convencional, se a TIR é maior que a taxa mínima, o VPL é positivo.\n- Para testar se uma taxa é a TIR, substitua-a no VPL e verifique se o resultado é zero.\n- Questões de múltipla escolha costumam cobrar as limitações da TIR: múltiplas raízes, escala e reinvestimento.\n\n## Em resumo\n\nO VPL leva todos os fluxos para a data zero com a taxa mínima de atratividade e mede, em reais, o valor criado. A TIR é a taxa que zera o VPL; é intuitiva, mas pode não existir, pode não ser única e pode ordenar mal projetos excludentes. Por isso, a decisão não deve se basear apenas na TIR.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance (Dahlquist, Knight et al.), livro aberto",
+     "citation": "Seção 16.2: Net Present Value (NPV) Method.",
+     "url": "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Principles of Finance (Dahlquist, Knight et al.), livro aberto",
+     "citation": "Seção 16.3: Internal Rate of Return (IRR) Method.",
+     "url": "https://openstax.org/books/principles-finance/pages/16-3-internal-rate-of-return-irr-method",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferido tambem o subtitulo sobre ausencia de solucao matematica unica (multiplas TIR com fluxos negativos em mais de um periodo)"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+   "topic_key": "matematica_financeira.vpl_tir",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
