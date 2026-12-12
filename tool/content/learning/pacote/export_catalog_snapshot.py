@@ -15,6 +15,7 @@ select jsonb_build_object(
      'order_index',n.order_index,
      'categories',(select coalesce(jsonb_agg(c.category order by c.category),'[]') from catalog_node_categories c where c.catalog_node_id=n.id),
      'i18n',(select coalesce(jsonb_object_agg(t.locale,t.title),'{}') from catalog_node_translations t where t.catalog_node_id=n.id),
+     'question_categories',(select coalesce(jsonb_object_agg(x.category,x.c),'{}'::jsonb) from (select category, sum(question_count)::int c from catalog_node_question_stats s where s.node_id=n.id and s.category<>'all' group by 1) x),
      'questions_total',coalesce(cnt.total,0),'questions_by_difficulty',coalesce(cnt.by_difficulty,'{}'::jsonb))
      order by n.subject,n.order_index) from catalog_nodes n left join cnt on cnt.nid=n.id),
  'stats_version',(select version from catalog_stats_meta)) j
@@ -35,6 +36,11 @@ try:
     snap = rows[0]["j"]
 except Exception:
     sys.exit("consulta falhou (codigo %s): %s" % (r.returncode, (r.stderr or t)[-300:]))
+# nomes oficiais das materias (curriculo do repositorio); so o nome, nunca as categorias planejadas
+cur = json.load(open(os.path.join(HERE, "..", "..", "curriculum", "curriculum.json"), encoding="utf-8"))
+titles = {k: v["nome"] for k, v in cur["existentes"].items()}
+titles.update({m["slug"]: m["nome"] for m in cur["novas"]})
+snap["subject_titles"] = {s_: titles[s_] for s_ in sorted({n["subject"] for n in snap["nodes"]}) if s_ in titles}
 snap["gerado_em"] = datetime.datetime.now().isoformat(timespec="seconds")
 snap["origem"] = "producao (SELECT, somente leitura)"
 with open(os.path.join(HERE, "out", "catalogo_snapshot.json"), "w", encoding="utf-8") as f:

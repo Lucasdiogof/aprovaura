@@ -343,6 +343,12 @@ def construir(a):
     est = sorted({i for i in cat.N if i not in dep_of and cat.estudavel(i, i in por_no)} | set(deps),
                  key=lambda i: (cat.area(cat.N[i]["subject"]), cat.N[i]["subject"], cat.ordem(i)))
     qef = {i: cat.N[i]["questions_total"] + sum(cat.N[d]["questions_total"] for d in deps.get(i, [])) for i in est}
+    def cats_cont(i):  # categorias REAIS: contagem de questoes servíveis por categoria no no (+ nos complementares dobrados)
+        out = Counter()
+        for j in [i] + deps.get(i, []):
+            out.update(cat.N[j].get("question_categories") or {})
+        return dict(sorted(out.items()))
+    def cats_q(i): return sorted(cats_cont(i))
     def dif(i):
         out = Counter()
         for j in [i] + deps.get(i, []):
@@ -363,7 +369,8 @@ def construir(a):
         dom = max((k for k in qd if k and qd[k]), key=lambda k: (qd[k], k), default=None)
         r = {"catalog_node_id": i, "subject": s, "subject_title": cat.sub_titles.get(s), "area": cat.area(s),
              "node_title": n["title"], "parent_id": pai, "parent_title": cat.N[pai]["title"] if pai else None,
-             "curricular_path": cat.caminho(i), "categories": n["categories"], "questions_total": qef[i],
+             "curricular_path": cat.caminho(i), "categories": cats_q(i), "categories_questoes": cats_cont(i), "categories_catalogo": n["categories"],
+             "questions_total": qef[i],
              "questions_total_proprio": n["questions_total"], "nos_complementares": deps.get(i, []),
              "questions_by_difficulty": qd, "difficulty_dominante": dom, "related_sheet_ids": rel,
              "priority": prio(score[i], p33, p67) if frente == "teoria" else prio(score[i], pf33, pf67),

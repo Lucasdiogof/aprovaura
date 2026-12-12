@@ -188,7 +188,7 @@ def muts():
     add("ID_INTERNO_NO_TEXTO", "L5", corpo_f2("\n\nVeja L5-0005-abc para detalhes."))
     add("ARQUIVO_TRABALHO_NO_TEXTO", "jsonl", corpo_f2("\n\nVeja lote-0002.jsonl para detalhes."))
     add("MARCADOR_IA", "claro", corpo_f2("\n\nClaro! Aqui está o texto."))
-    add("META_TEXTO_PROCESSO", "rascunho", corpo_f2("\n\nEste é um rascunho."))
+    add("META_TEXTO_PROCESSO", "rascunho", corpo_f2("\n\nRascunho desta ficha para revisão."))
     add("MD_CERCA_NAO_FECHADA", "cerca", corpo_f2("\n\n```py\nx = 1"))
     add("MD_TABELA_COLUNAS", "tabela", corpo_f2("\n\n| a | b |\n|---|---|\n| 1 | 2 | 3 |"))
     add("MD_TITULO_FORA_PADRAO", "h1", corpo_f2("\n\n# Título grande"))

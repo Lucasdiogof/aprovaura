@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
 REQUIRED = ["source_id", "slug", "subject", "kind", "level", "title", "body_md", "references", "reference_date", "read_minutes", "catalog_node_id", "review_state"]
 STATES = {"rascunho", "revisada_ia", "revisao_humana_pendente", "aprovada"}
-META = re.compile(r"webfetch|dossi[eê]|rascunho|n[ãa]o cadastrad|a conferir|nesta tarefa|revis[ãa]o humana|\bficha\b|fonte a (confirmar|verificar)", re.I)
+META = re.compile(r"webfetch|a conferir|nesta tarefa|fonte a (confirmar|verificar)|n[ãa]o cadastrad[oa]\b|revis[ãa]o humana (pendente|necess[aá]ria|obrigat[oó]ria|a fazer)|(rascunho|dossi[eê])\s+(da|desta|desse|deste|do)\s+(ficha|lote|tarefa)|\b(esta|essa)\s+ficha\s+(foi|[ée]|est[aá]|ainda)\b|\b(tbd|xxx)\b", re.I)
 
 
 def validate(items, publishable_only):

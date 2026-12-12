@@ -379,6 +379,37 @@ void main() {
       );
     });
 
+    test(
+      'próximo tópico de prática: id, nulo (tudo respondido) e falha',
+      () async {
+        server.bodies['next_practice_node'] = {
+          'step_id': 'st2',
+          'node_id': 'n2',
+          'remaining_nodes': 2,
+          'nodes': <Object>[],
+        };
+        final r = await repo.nextPracticeNode('st2');
+        expect((r as Success<String?>).data, 'n2');
+        expect(server.last('next_practice_node')['p_step_id'], 'st2');
+        server.bodies['next_practice_node'] = {
+          'step_id': 'st2',
+          'node_id': null,
+          'remaining_nodes': 0,
+          'nodes': <Object>[],
+        };
+        expect(
+          ((await repo.nextPracticeNode('st2')) as Success<String?>).data,
+          isNull,
+        );
+        server.statuses['next_practice_node'] = 404; // servidor sem a função
+        server.bodies['next_practice_node'] = {
+          'code': 'PGRST202',
+          'message': 'x',
+        };
+        expect(await repo.nextPracticeNode('st2'), isA<Error<String?>>());
+      },
+    );
+
     test('continuar: objeto, null e campos ausentes', () async {
       server.bodies['get_continue_learning'] = null;
       expect(

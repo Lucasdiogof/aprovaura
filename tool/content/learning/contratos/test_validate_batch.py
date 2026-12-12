@@ -136,7 +136,7 @@ class Adaptador(unittest.TestCase):
             self.assertEqual([f["source_id"] for f in fichas], sorted(f["source_id"] for f in fichas))
             self.assertTrue(all(f["published"] is False and f["review_state"] in ("rascunho", "revisada_ia") for f in fichas))
             self.assertEqual(sorted(fichas[1]["translations"]), ["en", "es"])
-            self.assertEqual(sorted(fichas[1]["translations"]["en"]), ["body_md", "title"])
+            self.assertEqual(sorted(fichas[1]["translations"]["en"]), ["body_md", "source_version", "title"])
             tr = json.loads(s["tracks_seed.json"])["tracks"][0]
             self.assertEqual([x["position"] for x in tr["steps"]], [1, 2, 3, 4])
             self.assertEqual(sorted(tr["translations"]["en"]), ["description", "objectives", "steps", "title"])
@@ -169,6 +169,25 @@ class Adaptador(unittest.TestCase):
             self.assertEqual(len(json.loads(s["traducoes_fora_do_lote.json"])["traducoes"]), 2)
         finally:
             shutil.rmtree(d)
+
+
+class RegraMetaCopiada(unittest.TestCase):
+    def test_copia_do_pacote_igual_ao_importador(self):
+        import re, import_theory, validate_batch
+        fonte = open(validate_batch.__file__, encoding="utf-8").read()
+        m = re.search(r"except ImportError:.*?\n\s+META = re\.compile\((r\".*?\"), re\.I\)", fonte, re.S)
+        self.assertTrue(m, "copia de META nao encontrada")
+        self.assertEqual(eval(m.group(1)), import_theory.META.pattern)
+
+    def test_sem_falso_positivo_em_texto_legitimo(self):
+        import import_theory
+        for ok in ("Preencha a ficha de cadastro do cliente.", "O dossiê histórico reúne documentos da época.",
+                   "Faça um rascunho da redação antes do texto final.", "A revisão humana de conteúdos gerados por IA reduz vieses.",
+                   "A ficha técnica do filme inclui o diretor.", "Estude todo o conteúdo antes da prova."):
+            self.assertIsNone(import_theory.META.search(ok), ok)
+        for ruim in ("Rascunho desta ficha para revisão.", "Fonte a confirmar.", "Revisão humana pendente.", "Conteúdo a conferir.",
+                     "Esta ficha ainda não foi revisada.", "Gerado via WebFetch.", "TBD"):
+            self.assertIsNotNone(import_theory.META.search(ruim), ruim)
 
 
 if __name__ == "__main__":

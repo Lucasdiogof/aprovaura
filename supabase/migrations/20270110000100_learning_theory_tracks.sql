@@ -512,7 +512,8 @@ begin
     'question_count', v_qc,
     'is_read', exists (select 1 from user_theory_progress p where p.sheet_id = s.id and p.user_id = auth.uid() and p.read_at is not null),
     'is_favorite', exists (select 1 from user_theory_favorites f where f.sheet_id = s.id and f.user_id = auth.uid()),
-    'requested_locale_served', p_locale = 'pt-BR' or t.sheet_id is not null);
+    'requested_locale_served', p_locale = 'pt-BR' or t.sheet_id is not null,
+    'translation_stale', t.sheet_id is not null and coalesce(t.source_version, 0) < s.content_version);
 end $$;
 
 drop function if exists list_learning_tracks(text, text, text);  -- retorno ganhou pending_new_steps (reexecucao segura)
@@ -818,7 +819,7 @@ create or replace function content_upsert_theory_sheet(
   p_categories text[] default null, p_translations jsonb default null, p_batch_code text default null
 ) returns uuid
 language plpgsql security definer set search_path = public, pg_temp as $$
-declare v_subject text; v_id uuid; v_batch uuid; k text; v jsonb; v_ver int;
+declare v_subject text; v_id uuid; v_batch uuid; k text; v jsonb; v_ver int; v_sv int;
 begin
   select subject into v_subject from catalog_nodes where id = p_catalog_node_id;
   if not found then raise sqlstate 'PT422' using message = 'catalog_node_not_found', detail = format('catalog_node_id=%s', p_catalog_node_id); end if;
@@ -863,8 +864,12 @@ begin
   end if;
   if p_translations is not null then
     for k, v in select * from jsonb_each(p_translations) loop
+      v_sv := coalesce((v->>'source_version')::int, v_ver);
+      if v_sv < 1 or v_sv > v_ver then
+        raise sqlstate 'PT422' using message = 'invalid_source_version', detail = format('source_id=%s;locale=%s;source_version=%s;content_version=%s', p_source_id, k, v_sv, v_ver);
+      end if;
       insert into theory_sheet_translations (sheet_id, locale, title, body_md, source_version)
-      values (v_id, k, v->>'title', v->>'body_md', v_ver)
+      values (v_id, k, v->>'title', v->>'body_md', v_sv)
       on conflict (sheet_id, locale) do update set title = excluded.title, body_md = excluded.body_md, source_version = excluded.source_version
         where (theory_sheet_translations.title, theory_sheet_translations.body_md, theory_sheet_translations.source_version)
           is distinct from (excluded.title, excluded.body_md, excluded.source_version);
@@ -894,16 +899,16 @@ begin
   if p_steps is not null and jsonb_typeof(p_steps) <> 'array' then raise sqlstate 'PT422' using message = 'invalid_steps', detail = 'steps must be a json array'; end if;
   insert into learning_tracks (slug, title, description, subjects, category, status, published, est_minutes, objectives, version, order_index)
   values (p_slug, p_title, p_description, coalesce(p_subjects, '{}'), p_category, coalesce(p_status, 'rascunho'),
-    coalesce(p_published, false), p_est_minutes, coalesce(p_objectives, '[]'::jsonb), coalesce(p_version, 1), coalesce(p_order_index, 0))
+    coalesce(p_published, false), p_est_minutes, coalesce(p_objectives, '[]'::jsonb), coalesce(p_version, 1), coalesce(p_order_index, 0))  -- order_index nulo: novo = 0, existente = mantem
   on conflict (slug) do update set
     title = excluded.title, description = excluded.description, subjects = excluded.subjects, category = excluded.category,
-    est_minutes = excluded.est_minutes, order_index = excluded.order_index,
+    est_minutes = excluded.est_minutes, order_index = coalesce(p_order_index, learning_tracks.order_index),
     status = coalesce(p_status, learning_tracks.status), published = coalesce(p_published, learning_tracks.published),
     objectives = coalesce(p_objectives, learning_tracks.objectives), version = coalesce(p_version, learning_tracks.version)
   where (learning_tracks.title, learning_tracks.description, learning_tracks.subjects, learning_tracks.category, learning_tracks.est_minutes,
          learning_tracks.order_index, learning_tracks.status, learning_tracks.published, learning_tracks.objectives, learning_tracks.version)
     is distinct from (excluded.title, excluded.description, excluded.subjects, excluded.category, excluded.est_minutes,
-         excluded.order_index, coalesce(p_status, learning_tracks.status), coalesce(p_published, learning_tracks.published),
+         coalesce(p_order_index, learning_tracks.order_index), coalesce(p_status, learning_tracks.status), coalesce(p_published, learning_tracks.published),
          coalesce(p_objectives, learning_tracks.objectives), coalesce(p_version, learning_tracks.version))
   returning id into v_id;
   if v_id is null then
@@ -1043,14 +1048,81 @@ begin
   return 1;
 end $$;
 
+
+-- Traducao avulsa de ficha ja existente (por source_id). p_source_version = content_version da ficha que foi traduzida:
+-- 1..content_version vigente (PT422 invalid_source_version fora disso; maior que a vigente seria traduzir um texto que ainda nao existe).
+-- Menor que a vigente = traducao desatualizada: grava e get_theory_sheet devolve translation_stale = true. Idempotente (igual nao grava).
+-- Titulo e corpo juntos (a tabela recusa vazio). Nunca publica nem muda estado editorial. Retorna o id da ficha.
+create or replace function content_upsert_theory_translation(
+  p_source_id text, p_locale text, p_title text, p_body_md text, p_source_version int
+) returns uuid
+language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_id uuid; v_ver int;
+begin
+  if p_locale is null or p_locale not in ('en', 'es') then
+    raise sqlstate 'PT422' using message = 'invalid_locale', detail = format('locale=%s;allowed=en,es', p_locale);
+  end if;
+  select id, content_version into v_id, v_ver from theory_sheets where source_id = p_source_id;
+  if not found then raise sqlstate 'PT422' using message = 'sheet_not_found', detail = format('source_id=%s', p_source_id); end if;
+  if p_source_version is null or p_source_version < 1 or p_source_version > v_ver then
+    raise sqlstate 'PT422' using message = 'invalid_source_version', detail = format('source_id=%s;locale=%s;source_version=%s;content_version=%s', p_source_id, p_locale, p_source_version, v_ver);
+  end if;
+  insert into theory_sheet_translations (sheet_id, locale, title, body_md, source_version)
+  values (v_id, p_locale, p_title, p_body_md, p_source_version)
+  on conflict (sheet_id, locale) do update set title = excluded.title, body_md = excluded.body_md, source_version = excluded.source_version
+    where (theory_sheet_translations.title, theory_sheet_translations.body_md, theory_sheet_translations.source_version)
+      is distinct from (excluded.title, excluded.body_md, excluded.source_version);
+  return v_id;
+end $$;
+
+-- Proximo topico de pratica de uma etapa com VARIOS topicos (substitui o sorteio do cliente): entre os nos da etapa (cada um com
+-- seus descendentes, mesma regra de app_private.learning_step_practice: servable_questions, dificuldade da etapa, categoria) devolve
+-- o de MENOR proporcao respondida/disponivel que ainda tem questao nao respondida (empate: menos respondidas, depois id), de modo
+-- que todos os topicos da etapa sejam cobertos antes de qualquer um repetir. node_id nulo = nada a praticar (sem questoes ou tudo
+-- respondido; o app oferece refazer erros). nodes[] traz a cobertura por topico (disponiveis/respondidas) para a UI.
+create or replace function next_practice_node(p_step_id uuid, p_category text default null)
+returns jsonb language plpgsql stable set search_path = public, pg_temp as $$  -- invoker: leitura, a RLS vale
+declare v_uid uuid := auth.uid(); v_track learning_tracks; v_diff text; v_cat text; v_nodes jsonb; v_pick uuid; v_rem int;
+begin
+  if v_uid is null then raise exception 'not authenticated'; end if;
+  if not content_access_ok() then raise sqlstate 'PT402' using message = 'premium_required'; end if;
+  select t.* into v_track from learning_track_steps s join learning_tracks t on t.id = s.track_id where s.id = p_step_id and t.published;
+  if not found then raise sqlstate 'PT409' using message = 'step_unavailable'; end if;
+  v_cat := coalesce(p_category, v_track.category);
+  select practice_difficulty into v_diff from learning_track_steps where id = p_step_id;
+  with sn as (
+    select catalog_node_id from learning_track_step_nodes where step_id = p_step_id
+  ), tree as (
+    select st.root_id, st.node_id from app_private.catalog_subtree(array(select catalog_node_id from sn)) st
+  ), qs as (
+    select distinct tr.root_id, q.id as question_id
+    from tree tr join servable_questions q on q.catalog_node_id = tr.node_id
+    where (v_diff is null or q.difficulty = v_diff)
+      and (v_cat is null
+           or exists (select 1 from question_categories qc where qc.question_id = q.id and qc.category = v_cat)
+           or (v_cat in ('enem', 'vestibular') and not exists (select 1 from question_categories qc where qc.question_id = q.id)))
+  ), agg as (
+    select sn.catalog_node_id as node_id, count(qs.question_id)::int as av, count(up.question_id)::int as an
+    from sn left join qs on qs.root_id = sn.catalog_node_id
+    left join user_question_progress up on up.question_id = qs.question_id and up.user_id = v_uid
+    group by sn.catalog_node_id
+  )
+  select coalesce(jsonb_agg(jsonb_build_object('node_id', node_id, 'available', av, 'answered', an) order by node_id), '[]'::jsonb),
+         (array_agg(node_id order by an::numeric / nullif(av, 0), an, node_id) filter (where av > an))[1],
+         count(*) filter (where av > an)::int
+    into v_nodes, v_pick, v_rem
+    from agg;
+  return jsonb_build_object('step_id', p_step_id, 'node_id', v_pick, 'remaining_nodes', coalesce(v_rem, 0), 'nodes', v_nodes);
+end $$;
+
 -- ---------------------------------------------------------------------------------------------------------------------
 -- 9. Permissoes
 -- ---------------------------------------------------------------------------------------------------------------------
 select app_grant_functions(array['list_theory_sheets', 'get_theory_sheet', 'list_learning_tracks', 'get_learning_track',
   'get_continue_learning', 'get_learning_availability', 'start_learning_track', 'mark_theory_read', 'touch_theory_sheet', 'set_theory_favorite',
-  'record_track_step_progress'],
+  'record_track_step_progress', 'next_practice_node'],
   array['authenticated', 'service_role']);
-select app_grant_functions(array['content_upsert_theory_sheet', 'content_upsert_learning_track'], array['service_role']);
+select app_grant_functions(array['content_upsert_theory_sheet', 'content_upsert_learning_track', 'content_upsert_theory_translation'], array['service_role']);
 select app_grant_functions(array['admin_set_theory_review', 'admin_set_learning_track_status'], array['authenticated']);
 
 notify pgrst, 'reload schema';

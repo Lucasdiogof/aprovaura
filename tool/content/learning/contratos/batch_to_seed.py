@@ -10,7 +10,7 @@ Saidas em DIR (sempre as 6, mesmo vazias, para nao deixar sobra de execucao ante
   tracks_seed.json              {"tracks":[...]} no formato de trails/out/tracks_seed.json (traducoes de trilha e etapa embutidas)
   tracks_extensao_sem_destino.json  trilhas com kind flashcards/error_review (since 1.1): o banco recusa; NAO importar
   flashcards_seed.json          validado, marcado SEM DESTINO DE BANCO (nao existem tabelas de flashcards)
-  traducoes_fora_do_lote.json   traducoes cuja fonte so existe no conteudo existente (o importador nao tem upsert avulso de traducao)
+  traducoes_fora_do_lote.json   traducoes cuja fonte so existe no conteudo existente (importar com apply_to_db.py --translations)
   manifest.json                 contagens e sha256 das demais saidas
 Idempotencia: ficha por source_id, trilha por slug, etapa por posicao (upsert do importador, que ja nao regrava linha identica).
 """
@@ -61,7 +61,7 @@ def converte(c):
     for t in sorted(por["traducao"], key=lambda x: (x["target_type"], x["target_id"], x["locale"])):
         tt, tid, lo = t["target_type"], t["target_id"], t["locale"]
         if tt == "ficha" and tid in fichas:
-            fichas[tid].setdefault("translations", {})[lo] = {"title": t["title"], "body_md": t["body_md"]}
+            fichas[tid].setdefault("translations", {})[lo] = {"title": t["title"], "body_md": t["body_md"], "source_version": t["source_version"]}
         elif tt == "flashcard" and tid in fl:
             fl[tid].setdefault("translations", {})[lo] = {k: t[k] for k in ("front_md", "back_md", "hint_md") if k in t}
         elif tt in ("trilha", "etapa") and tid.partition("#")[0] in {**tracks, **ext}:
@@ -106,7 +106,7 @@ def main(argv=None):
                                              "tracks": [ext[k] for k in sorted(ext)]},
         "flashcards_seed.json": {"destino_banco": "SEM DESTINO DE BANCO AINDA: as tabelas de flashcards nao existem; nao importar", "contract_version": "1.1.0",
                                  "flashcards": [fl[k] for k in sorted(fl)]},
-        "traducoes_fora_do_lote.json": {"destino_banco": "SEM DESTINO: fonte fora do lote e o importador nao tem upsert avulso de traducao (LACUNAS_IMPORTADOR.md)", "traducoes": fora},
+        "traducoes_fora_do_lote.json": {"destino_banco": "importar com: python apply_to_db.py --translations <este arquivo> [--apply] (content_upsert_theory_translation; so fichas ja no banco)", "traducoes": fora},
     }
     os.makedirs(a.saida, exist_ok=True)
     man = {"lotes": lotes, "contagens": {"fichas": len(lista), "trilhas": len(tracks), "trilhas_extensao": len(ext), "flashcards": len(fl), "traducoes_fora_do_lote": len(fora)},

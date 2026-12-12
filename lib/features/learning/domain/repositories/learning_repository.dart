@@ -39,6 +39,11 @@ abstract class LearningRepository {
     required String event,
   });
 
+  /// Próximo tópico de prática de uma etapa com vários tópicos (o de menor
+  /// proporção respondida; ver `next_practice_node`). `Success(null)` = nada
+  /// a praticar. Servidor sem a função: falha e o chamador usa o primeiro nó.
+  Future<Result<String?>> nextPracticeNode(String stepId);
+
   Future<Result<ContinueLearning?>> continueLearning();
 
   /// Matérias com Teoria/Trilhas publicadas no objetivo atual. Sem rede usa
