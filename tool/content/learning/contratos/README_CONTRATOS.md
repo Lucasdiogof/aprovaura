@@ -68,7 +68,7 @@ Espelha o seed de `import_theory.py`/`apply_to_db.py` (`out/theory_seed_recupera
 | `locale` | sim | constante `"pt-BR"` |  |  |
 | `categories` | sim | lista de enum: `enem`, `vestibular`, `concurso` (min 1) | sem repetição |  |
 | `references` | sim | lista de objeto (schema_referencia.json) (min 1) | erro → `REF_AUSENTE` |  |
-| `reference_date` | sim | string | padrão `^\d{4}-\d{2}-\d{2}$`; erro → `DATA_FORMATO_INVALIDO` |  |
+| `reference_date` | não | string | padrão `^\d{4}-\d{2}-\d{2}$`; erro → `DATA_FORMATO_INVALIDO` | Opcional: conteudo atemporal pode omitir; obrigatorio quando houver expires_at. |
 | `expires_at` | não | string ou null | padrão `^\d{4}-\d{2}-\d{2}$`; erro → `DATA_FORMATO_INVALIDO` | Validade (legislação). Se preenchida, requires_human_review deve ser true. |
 | `expiry_policy` | não | string ou null | max 300 |  |
 | `read_minutes` | sim | integer | min 1; max 120 |  |
@@ -526,19 +526,20 @@ Exemplo mínimo válido (`exemplos/exemplo_flashcard.json`; todos têm `EXEMPLO_
 
 ## Referência (`schema_referencia.json`)
 
-Objeto usado em `references[]` de fichas e flashcards. Espelha o que o importador grava (`source`, `citation`, `url`); `type` e `verified` são extensões do contrato (não gravadas no banco hoje).
+Objeto usado em `references[]` de fichas e flashcards. Espelha o que o importador grava (`source`, `citation`, `url`); `isbn`, `type`, `verified` e `verificacao` são preservados no jsonb `refs` pelo importador.
 
 - Objeto usado em `references[]` (ficha, flashcard); não é registro avulso. `source`+`citation` obrigatórios; `url` https obrigatória para `type` = `legislacao|norma_oficial|site_oficial|artigo` (`REF_URL_AUSENTE`), opcional para livro/curricular/outro. O importador grava só `source`, `citation`, `url`; `type`/`verified`/`verificacao` são extensões do contrato (ainda sem coluna).
 - `verified` não substitui revisão humana: a ficha nunca vira `aprovada` pelo lote.
 
 | Campo | Obrig. | Tipo | Limites / código | Descrição |
 |---|---|---|---|---|
-| `source` | sim | string | min 3; max 300 | Nome da obra/norma/órgão. |
+| `source` | sim | string | min 3; max 600 | Nome da obra/norma/órgão. |
 | `citation` | sim | string | min 3; max 600 | Citação precisa (artigo, página, capítulo). |
 | `url` | não | string | max 600; padrão `^https://[^\s]+$`; erro → `REF_URL_NAO_HTTPS` | URL https. Obrigatória para type legislacao\|norma_oficial\|site_oficial\|artigo. |
 | `type` | não | enum: `legislacao`, `norma_oficial`, `site_oficial`, `artigo`, `livro`, `curricular`, `outro` |  | Tipo da fonte; define se `url` é obrigatória. Padrão: outro. *(since 1.0)* |
 | `verified` | não | enum: `nao_verificada`, `verificada`, `parcial` |  | Se a fonte foi conferida (não substitui revisão humana). |
-| `verificacao` | não | object |  | Registro livre da conferência: data, situacao, metodo, nota. |
+| `verificacao` | não | object |  | Registro da conferencia (formato real dos seeds): data (AAAA-MM-DD), metodo (websearch\|webfetch\|...), situacao (verificada\|parcial\|...), nota e evidencia[] (URLs). Preservado integralmente pelo importador em theory_sheets.refs. |
+| `isbn` | não | string | max 40 | ISBN quando a fonte e livro (aceito como alternativa a URL, como no importador). |
 
 Exemplo mínimo válido (`exemplos/exemplo_referencia.fragmento`; todos têm `EXEMPLO_SINTETICO` e são recusados sem `--permitir-exemplos`):
 
@@ -611,7 +612,7 @@ Cada problema traz `arquivo`, `registro` (id ou `#índice`), `campo` (json-path)
 | `MD_LINK_NAO_HTTPS` | erro | link nao https |
 | `MD_TABELA_COLUNAS` | erro | linhas de tabela com numero de colunas diferente |
 | `MD_TITULO_FORA_PADRAO` | erro | cabecalho que nao e ##/### (flashcard: nenhum cabecalho) |
-| `META_TEXTO_PROCESSO` | erro | meta-texto que import_theory.py recusa (ficha, rascunho, webfetch...) |
+| `META_TEXTO_PROCESSO` | erro | meta-texto de processo que import_theory.py recusa (webfetch, a conferir, rascunho desta ficha...) |
 | `MOJIBAKE` | erro | texto corrompido tipo 'Ã©' |
 | `NOTA_INTERNA` | erro | nota interna de producao (revisao humana, conferir antes, verificar_fonte) |
 | `NO_INEXISTENTE` | erro | catalog_node_id/node_ids ausente do catalogo |

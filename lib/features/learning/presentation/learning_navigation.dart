@@ -1,8 +1,7 @@
-import 'dart:math';
-
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -43,15 +42,24 @@ class LearningNavigation {
     replace ? nav.pushReplacement(route) : nav.push(route);
   }
 
-  /// Sessão de questões do(s) tópico(s). Com vários tópicos (revisão e
-  /// avaliação) sorteia um a cada abertura para distribuir as questões.
-  static void openPractice(
+  /// Sessão de questões do(s) tópico(s). Com vários tópicos e uma etapa
+  /// ([stepId]) o servidor escolhe o próximo (menor proporção respondida, de
+  /// modo que todos sejam cobertos); sem resposta (offline, servidor antigo,
+  /// tudo respondido) abre o primeiro, de forma previsível.
+  static Future<void> openPractice(
     BuildContext context,
     List<String> nodeIds, {
     String? title,
-  }) {
+    String? stepId,
+  }) async {
     if (nodeIds.isEmpty || openPaywallIfBlocked(context)) return;
-    final node = nodeIds[Random().nextInt(nodeIds.length)];
+    var node = nodeIds.first;
+    if (nodeIds.length > 1 && stepId != null) {
+      final picked = await sl<LearningRepository>().nextPracticeNode(stepId);
+      if (!context.mounted) return;
+      final id = picked is Success<String?> ? picked.data : null;
+      if (id != null && nodeIds.contains(id)) node = id;
+    }
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: RouteSettings(name: 'practice/$node'),
@@ -68,7 +76,8 @@ class LearningNavigation {
         builder: (_) => TrailDetailPage(
           slug: slug,
           onOpenSheet: (ctx, s) => openSheet(ctx, s),
-          onPractice: (ctx, nodes, _) => openPractice(ctx, nodes),
+          onPractice: (ctx, nodes, stepId) =>
+              openPractice(ctx, nodes, stepId: stepId),
         ),
       ),
     );

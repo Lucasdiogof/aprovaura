@@ -21,12 +21,20 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEARN = os.path.dirname(HERE)
 sys.path.insert(0, LEARN)
-from import_theory import META  # noqa: E402
+try:
+    from import_theory import META  # noqa: E402  (no repositorio: uma unica fonte da regra)
+except ImportError:  # pacote independente (ZIP): copia da mesma regra; test_validate_batch.py garante que nao divergem
+    META = re.compile(r"webfetch|a conferir|nesta tarefa|fonte a (confirmar|verificar)|n[ãa]o cadastrad[oa]\b|revis[ãa]o humana (pendente|necess[aá]ria|obrigat[oó]ria|a fazer)|(rascunho|dossi[eê])\s+(da|desta|desse|deste|do)\s+(ficha|lote|tarefa)|\b(esta|essa)\s+ficha\s+(foi|[ée]|est[aá]|ainda)\b|\b(tbd|xxx)\b", re.I)
+DADOS = os.path.join(HERE, "dados")  # pacote independente: dados/ ao lado do script
 
 CONTRATO = (1, 1, 0)  # maior contrato suportado
-CATALOGO_PADRAO = os.path.join(LEARN, "pacote", "out", "catalogo_snapshot.json")
-EXISTENTES_PADRAO = [os.path.join(LEARN, "out", "theory_seed_recuperado.json"), os.path.join(LEARN, "out", "theory_seed.json"),
-                     os.path.join(LEARN, "trails", "out", "tracks_seed.json")]
+if os.path.isdir(DADOS):
+    CATALOGO_PADRAO = os.path.join(DADOS, "catalogo_snapshot.json")
+    EXISTENTES_PADRAO = [os.path.join(DADOS, "existentes_fichas.json"), os.path.join(DADOS, "existentes_trilhas.json")]
+else:
+    CATALOGO_PADRAO = os.path.join(LEARN, "pacote", "out", "catalogo_snapshot.json")
+    EXISTENTES_PADRAO = [os.path.join(LEARN, "out", "theory_seed_recuperado.json"), os.path.join(LEARN, "out", "theory_seed.json"),
+                         os.path.join(LEARN, "trails", "out", "tracks_seed.json")]
 TIPOS = {"ficha": "schema_ficha_teorica.json", "traducao": "schema_traducao.json", "trilha": "schema_trilha.json", "flashcard": "schema_flashcard.json"}
 KIND_1_1 = {"flashcards", "error_review"}
 
@@ -60,7 +68,7 @@ CODIGOS = {
     "REF_AUSENTE": ("erro", "ficha sem referencias"), "REF_URL_AUSENTE": ("erro", "referencia de tipo que exige url"), "REF_URL_NAO_HTTPS": ("erro", "url que nao e https"),
     "PLACEHOLDER": ("erro", "TODO/TBD/FIXME/XXX/lorem/[...]"), "NOTA_INTERNA": ("erro", "nota interna de producao (revisao humana, conferir antes, verificar_fonte)"),
     "ID_INTERNO_NO_TEXTO": ("erro", "id interno de trabalho dentro do texto"), "ARQUIVO_TRABALHO_NO_TEXTO": ("erro", "nome de arquivo de trabalho no texto"),
-    "MARCADOR_IA": ("erro", "marcador de resposta de IA (Claro!, ChatGPT, ...)"), "META_TEXTO_PROCESSO": ("erro", "meta-texto que import_theory.py recusa (ficha, rascunho, webfetch...)"),
+    "MARCADOR_IA": ("erro", "marcador de resposta de IA (Claro!, ChatGPT, ...)"), "META_TEXTO_PROCESSO": ("erro", "meta-texto de processo que import_theory.py recusa (webfetch, a conferir, rascunho desta ficha...)"),
     "MD_CERCA_NAO_FECHADA": ("erro", "cerca ``` sem fechamento"), "MD_TABELA_COLUNAS": ("erro", "linhas de tabela com numero de colunas diferente"),
     "MD_TITULO_FORA_PADRAO": ("erro", "cabecalho que nao e ##/### (flashcard: nenhum cabecalho)"), "MD_HTML_CRU": ("erro", "HTML cru"),
     "MD_LINK_NAO_HTTPS": ("erro", "link nao https"), "MD_IMAGEM_NAO_HTTPS": ("erro", "imagem nao https"),
