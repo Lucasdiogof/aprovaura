@@ -388,7 +388,7 @@ void main() {
           'remaining_nodes': 2,
           'nodes': <Object>[],
         };
-        final r = await repo.nextPracticeNode('st2');
+        final r = await repo.nextPracticeNode('st2', ['n1', 'n2']);
         expect((r as Success<String?>).data, 'n2');
         expect(server.last('next_practice_node')['p_step_id'], 'st2');
         server.bodies['next_practice_node'] = {
@@ -398,15 +398,30 @@ void main() {
           'nodes': <Object>[],
         };
         expect(
-          ((await repo.nextPracticeNode('st2')) as Success<String?>).data,
+          ((await repo.nextPracticeNode('st2', ['n1', 'n2']))
+                  as Success<String?>)
+              .data,
           isNull,
         );
-        server.statuses['next_practice_node'] = 404; // servidor sem a função
+        // servidor sem a função / offline: rodízio, nunca preso no primeiro
+        server.statuses['next_practice_node'] = 404;
         server.bodies['next_practice_node'] = {
           'code': 'PGRST202',
           'message': 'x',
         };
-        expect(await repo.nextPracticeNode('st2'), isA<Error<String?>>());
+        final nodes = ['n1', 'n2', 'n3'];
+        final seen = <String?>[
+          for (var i = 0; i < 4; i++)
+            ((await repo.nextPracticeNode('st2', nodes)) as Success<String?>)
+                .data,
+        ];
+        expect(seen, ['n1', 'n2', 'n3', 'n1']);
+        await server.stop();
+        expect(
+          ((await repo.nextPracticeNode('st2', nodes)) as Success<String?>)
+              .data,
+          'n2',
+        );
       },
     );
 

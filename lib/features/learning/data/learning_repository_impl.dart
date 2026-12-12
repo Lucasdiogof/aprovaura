@@ -328,15 +328,28 @@ class LearningRepositoryImpl implements LearningRepository {
   }
 
   @override
-  Future<Result<String?>> nextPracticeNode(String stepId) async {
+  Future<Result<String?>> nextPracticeNode(
+    String stepId,
+    List<String> nodeIds,
+  ) async {
     try {
       final raw = await _rpc('next_practice_node', {'p_step_id': stepId});
-      if (raw is! Map) return Error(ServerFailure());
-      final id = raw['node_id'];
-      return Success(id is String && id.isNotEmpty ? id : null);
-    } catch (error) {
-      return Error(failureFromError(error));
+      if (raw is Map) {
+        final id = raw['node_id'];
+        return Success(id is String && id.isNotEmpty ? id : null);
+      }
+    } catch (_) {
+      // sem rede ou servidor sem a função: rodízio local abaixo
     }
+    final uid = _uid;
+    if (uid == null || nodeIds.isEmpty) {
+      return Success(nodeIds.isEmpty ? null : nodeIds.first);
+    }
+    final key = _cache.userKey(uid, 'practice.rr.$stepId');
+    final last = _cache.read(key);
+    final next = (last is int ? last + 1 : 0) % nodeIds.length;
+    await _cache.write(key, next);
+    return Success(nodeIds[next]);
   }
 
   @override
