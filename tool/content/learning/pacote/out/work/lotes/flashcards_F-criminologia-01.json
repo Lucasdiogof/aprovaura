@@ -1,0 +1,730 @@
+{
+ "batch_id": "F-criminologia-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 110,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "db1be561-c5be-d23d-6d53-d456f1981059",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "92338b69-590f-54ba-a00a-2a21b7565494",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Métodos de investigação criminológica (empírico, estatístico, vitimização, cifra oculta)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Métodos de investigação criminológica (empírico, estatístico, vitimização, cifra oculta)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-criminologia-0001"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "53de256d-05f1-b205-b215-e3a8764eb5ed",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Escola Clássica e Escola Positiva: pressupostos e críticas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escola Clássica e Escola Positiva: pressupostos e críticas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "b33fdfff-cde7-3074-c78f-101452e42842",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Escolas ecléticas e criminologia moderna (Terza Scuola, Defesa Social)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escolas ecléticas e criminologia moderna (Terza Scuola, Defesa Social)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "78479964-6e69-7e75-7887-8ae188c257ce",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Teorias sociológicas do consenso (Chicago, anomia, associação diferencial, subculturas)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teorias sociológicas do consenso (Chicago, anomia, associação diferencial, subculturas)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "5a2f8c9c-7142-0554-7694-4ad927b8c5e3",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Teorias do conflito e criminologia crítica (rotulação, nova criminologia, abolicionismo)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teorias do conflito e criminologia crítica (rotulação, nova criminologia, abolicionismo)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "8c083c87-2d40-f199-3e68-e01ac1a71601",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Teorias do controle, escolha racional e criminologia ambiental (janelas quebradas, prevenção situacional)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teorias do controle, escolha racional e criminologia ambiental (janelas quebradas, prevenção situacional)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "e1d2a110-c0f2-c860-5d22-f7178d6354d3",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Criminologia crítica, minimalismo penal e garantismo no pensamento brasileiro",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Criminologia crítica, minimalismo penal e garantismo no pensamento brasileiro",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "7628038e-791e-0861-523a-75e0ffc4d12e",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Vitimologia: conceito, classificações de vítima, vitimização primária, secundária e terciária",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Vitimologia: conceito, classificações de vítima, vitimização primária, secundária e terciária",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 1
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "86ea33d5-bb10-744e-6868-d472982459cc",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Controle social formal e informal e instâncias de controle",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle social formal e informal e instâncias de controle",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "9b1b2959-0b78-e17a-e49f-a3bf19b51692",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Prevenção criminal: primária, secundária e terciária; prevenção situacional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Prevenção criminal: primária, secundária e terciária; prevenção situacional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "05899672-f227-f9f6-f9e0-82bdeefba999",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Política criminal e políticas de segurança pública (modelos e legislação)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Política criminal e políticas de segurança pública (modelos e legislação)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "677fe336-0085-705e-ccd8-d22b852d4d97",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Criminalidade e violência: fenômenos, fatores de risco, homicídios, violência de gênero e letalidade policial",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Criminalidade e violência: fenômenos, fatores de risco, homicídios, violência de gênero e letalidade policial",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "a434896f-0adc-abac-2629-3e9dc2fc1e67",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sistema prisional: execução penal, população carcerária, ADPF 347 e estado de coisas inconstitucional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistema prisional: execução penal, população carcerária, ADPF 347 e estado de coisas inconstitucional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "6a3f2c56-428b-c894-6c1a-ad28e8ea9a17",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Indicadores de criminalidade: taxas, cifra oculta, vitimização e leitura de séries (com ano-base)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Indicadores de criminalidade: taxas, cifra oculta, vitimização e leitura de séries (com ano-base)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "bac79a0e-8721-1cc9-8715-8f5eeeee27ac",
+   "subject": "criminologia",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direitos humanos e criminologia: tortura, garantias e justiça restaurativa",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direitos humanos e criminologia: tortura, garantias e justiça restaurativa",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "27e6cc10-b33c-313c-c138-0ed6ddf8844b",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Princípios e agentes da licitação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios e agentes da licitação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "eeabaa9a-6e0d-9bfa-7114-278414600d47",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Modalidades e critérios de julgamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Modalidades e critérios de julgamento",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "a1774f9b-a788-25e2-5eee-4df1a2c49ff5",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Fases do processo licitatório",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Fases do processo licitatório",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 26
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "88e5b5f3-a42a-b6be-98f0-a0b49a9b8b47",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Dispensa e inexigibilidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Dispensa e inexigibilidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-gestao_lic-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "86b6a42c-e5ad-06b1-4401-20f61dc3e554",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Contratos administrativos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contratos administrativos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 25
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "f8019ab8-1b30-1507-4d17-1281369163cd",
+   "subject": "licitacoes_contratos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sanções, nulidades e controle",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sanções, nulidades e controle",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-criminologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  }
+ ]
+}

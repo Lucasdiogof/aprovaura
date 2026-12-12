@@ -1,0 +1,653 @@
+{
+ "batch_id": "F-artes-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 100,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "37d9e580-8130-5c76-ab04-0d4b4acefd6c",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Artes visuais",
+   "parent_id": "090cd00b-9f4d-5220-ac13-0684997da334",
+   "parent_title": "Linguagens artísticas",
+   "curricular_path": "Linguagens artísticas > Artes visuais",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "166f274f-3863-5cb8-bb20-b79096f09443",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Artes cênicas",
+   "parent_id": "090cd00b-9f4d-5220-ac13-0684997da334",
+   "parent_title": "Linguagens artísticas",
+   "curricular_path": "Linguagens artísticas > Artes cênicas",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "7a2b5f15-00df-55ed-872d-eef6f551eb5c",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Barroco",
+   "parent_id": "c31fea6f-1bb8-525e-b0ef-ecea6ae290f5",
+   "parent_title": "Movimentos artísticos brasileiros",
+   "curricular_path": "Movimentos artísticos brasileiros > Barroco",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-artes-compl-05"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "675670cd-ab82-5dc2-aec8-687a9611bbd3",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Modernismo",
+   "parent_id": "c31fea6f-1bb8-525e-b0ef-ecea6ae290f5",
+   "parent_title": "Movimentos artísticos brasileiros",
+   "curricular_path": "Movimentos artísticos brasileiros > Modernismo",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-artes-teoria-T01"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "5b392dd9-91e1-5e0c-8e5d-40b6faf5fa83",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Arte contemporânea brasileira",
+   "parent_id": "c31fea6f-1bb8-525e-b0ef-ecea6ae290f5",
+   "parent_title": "Movimentos artísticos brasileiros",
+   "curricular_path": "Movimentos artísticos brasileiros > Arte contemporânea brasileira",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "e2684c27-820b-5927-a711-edacfee6782d",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Renascimento",
+   "parent_id": "da29f47a-a6c8-5f04-8808-4a2dcaaeea94",
+   "parent_title": "Movimentos artísticos internacionais",
+   "curricular_path": "Movimentos artísticos internacionais > Renascimento",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-0006-artes-teoria-T02"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "dd2eec3f-dac9-5094-bdbc-3dd7f38a6cf9",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Impressionismo",
+   "parent_id": "da29f47a-a6c8-5f04-8808-4a2dcaaeea94",
+   "parent_title": "Movimentos artísticos internacionais",
+   "curricular_path": "Movimentos artísticos internacionais > Impressionismo",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-artes-compl-01"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "f5a94830-f726-5aa9-978c-da678c3ac1d1",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Vanguardas europeias",
+   "parent_id": "da29f47a-a6c8-5f04-8808-4a2dcaaeea94",
+   "parent_title": "Movimentos artísticos internacionais",
+   "curricular_path": "Movimentos artísticos internacionais > Vanguardas europeias",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-artes-compl-04"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "7ddc29ff-5087-5702-bd48-8e7bb9591fbb",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Elementos da música",
+   "parent_id": "72d482b5-0e9f-5d99-8fe6-31a3157f21c4",
+   "parent_title": "Música",
+   "curricular_path": "Música > Elementos da música",
+   "categories": [],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-artes-compl-02"
+   ],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "7ebb4529-9c5b-544e-ab5e-dfe27cfdbf29",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "História da música popular brasileira",
+   "parent_id": "72d482b5-0e9f-5d99-8fe6-31a3157f21c4",
+   "parent_title": "Música",
+   "curricular_path": "Música > História da música popular brasileira",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "69fbcd7f-0b83-5d6f-83af-83e3f3a6c132",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Arquitetura brasileira",
+   "parent_id": "ad0d9558-7f00-5c2b-9595-e668c31ab10e",
+   "parent_title": "Arquitetura e patrimônio",
+   "curricular_path": "Arquitetura e patrimônio > Arquitetura brasileira",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "1608ace4-80cc-5a3d-a176-20cdf2c114a2",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Patrimônio cultural e preservação",
+   "parent_id": "ad0d9558-7f00-5c2b-9595-e668c31ab10e",
+   "parent_title": "Arquitetura e patrimônio",
+   "curricular_path": "Arquitetura e patrimônio > Patrimônio cultural e preservação",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "3b3dd255-115b-5331-aefd-fd8689860639",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Festas e tradições populares",
+   "parent_id": "8002cc5b-ded6-5828-899c-83096ff94389",
+   "parent_title": "Cultura popular e folclore",
+   "curricular_path": "Cultura popular e folclore > Festas e tradições populares",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "97aba5f9-8d98-57d1-93cf-5e251ce0bcbe",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Artesanato e cultura material",
+   "parent_id": "8002cc5b-ded6-5828-899c-83096ff94389",
+   "parent_title": "Cultura popular e folclore",
+   "curricular_path": "Cultura popular e folclore > Artesanato e cultura material",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "6d5a69b1-3084-5045-9f4c-08e508996a62",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "História do cinema",
+   "parent_id": "2f516f68-b9cd-53a0-b4ff-b6999ac3a7c9",
+   "parent_title": "Cinema e audiovisual",
+   "curricular_path": "Cinema e audiovisual > História do cinema",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "b0d74c13-9e3c-526e-b79e-ca85527e37b4",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Linguagem cinematográfica",
+   "parent_id": "2f516f68-b9cd-53a0-b4ff-b6999ac3a7c9",
+   "parent_title": "Cinema e audiovisual",
+   "curricular_path": "Cinema e audiovisual > Linguagem cinematográfica",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 6,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-0006-artes-teoria-T03"
+   ],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "f5728245-4677-5c48-932a-12a75ad23e4d",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Cinema brasileiro",
+   "parent_id": "2f516f68-b9cd-53a0-b4ff-b6999ac3a7c9",
+   "parent_title": "Cinema e audiovisual",
+   "curricular_path": "Cinema e audiovisual > Cinema brasileiro",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "9b282ef1-d0e5-5588-a1d7-9af2418e6071",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Arte engajada e política",
+   "parent_id": "e94ead28-e278-5fc4-96dc-76261ead9190",
+   "parent_title": "Arte e sociedade",
+   "curricular_path": "Arte e sociedade > Arte engajada e política",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "aaf38868-aae3-5f17-92bc-a13badb1e64b",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Indústria cultural",
+   "parent_id": "e94ead28-e278-5fc4-96dc-76261ead9190",
+   "parent_title": "Arte e sociedade",
+   "curricular_path": "Arte e sociedade > Indústria cultural",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  },
+  {
+   "catalog_node_id": "33969e3a-5465-5004-b064-2e58846962db",
+   "subject": "artes",
+   "subject_title": null,
+   "area": "Linguagens",
+   "node_title": "Arte digital e novas mídias",
+   "parent_id": "e94ead28-e278-5fc4-96dc-76261ead9190",
+   "parent_title": "Arte e sociedade",
+   "curricular_path": "Arte e sociedade > Arte digital e novas mídias",
+   "categories": [],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 3,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-artes-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "regra",
+    "exemplo"
+   ]
+  }
+ ]
+}

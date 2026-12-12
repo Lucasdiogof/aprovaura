@@ -1,0 +1,208 @@
+{
+ "batch_id": "T-arquitetura_computadores-01",
+ "frente": "teoria",
+ "prioridade": "alta",
+ "unidades_estimadas": 10,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "8eb4a08e-9a96-fd62-88bc-223fab478733",
+   "subject": "banco_dados",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Modelo entidade-relacionamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Modelo entidade-relacionamento",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "subject": "banco_dados",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "SQL: consultas e junções",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "SQL: consultas e junções",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 195,
+   "questions_total_proprio": 195,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 184,
+    "medio": 9
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 195,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 3
+  },
+  {
+   "catalog_node_id": "e787ae05-1302-8519-6bb9-3286c5f50def",
+   "subject": "banco_dados",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Normalização",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Normalização",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 81,
+   "questions_total_proprio": 81,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 79,
+    "facil": 1,
+    "medio": 1
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 81,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 2
+  },
+  {
+   "catalog_node_id": "e98aab8d-11ad-a423-3336-6fb8dbf7dbe6",
+   "subject": "banco_dados",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Índices e desempenho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Índices e desempenho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "d7c317ca-03db-2caa-3d31-71864826d370",
+   "subject": "banco_dados",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "NoSQL e data warehouse",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "NoSQL e data warehouse",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 2,
+   "questions_total_proprio": 2,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 1
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 2,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "f9ecc1ca-41cd-b01e-78da-a3774dbc8659",
+   "subject": "engenharia_software",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Processos e ciclo de vida",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Processos e ciclo de vida",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 8,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "612981d2-cb8e-8527-f57b-61669e272f91",
+   "subject": "engenharia_software",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "UML e padrões de projeto",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "UML e padrões de projeto",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 6,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "T-arquitetura_computadores-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

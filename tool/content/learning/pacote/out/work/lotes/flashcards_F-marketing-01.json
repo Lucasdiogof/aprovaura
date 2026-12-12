@@ -1,0 +1,543 @@
+{
+ "batch_id": "F-marketing-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 75,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "e2e4607e-10ff-fe51-094b-ed9ed3e04381",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceito e evolução do marketing (orientações de mercado)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceito e evolução do marketing (orientações de mercado)",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b1e120f4-d056-5523-d47f-3fce869b8acd",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ambiente de marketing e análise de mercado (macro e microambiente, SWOT)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ambiente de marketing e análise de mercado (macro e microambiente, SWOT)",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0002"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "fb330724-2e9e-4b20-a265-d1f6f5f577a3",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Comportamento do consumidor e processo de decisão de compra",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Comportamento do consumidor e processo de decisão de compra",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0003"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e30a95d6-8c60-ded6-d0a6-bb9e1b9bf3c0",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Segmentação, público-alvo e posicionamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Segmentação, público-alvo e posicionamento",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0001"
+   ],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "2cd58332-1718-60a1-21d8-973e1fa369f6",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Produto, marca, ciclo de vida e desenvolvimento de novos produtos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Produto, marca, ciclo de vida e desenvolvimento de novos produtos",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0004"
+   ],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "86bc3a98-e8c9-9dc7-e3da-709e5bd0cdb1",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Marketing de serviços (classificação, qualidade e lacunas)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Marketing de serviços (classificação, qualidade e lacunas)",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0009"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8fe53fea-8671-c913-e5f6-6f6e05372b5f",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Preço: objetivos, métodos de precificação e elasticidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Preço: objetivos, métodos de precificação e elasticidade",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0006"
+   ],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "66c8cb77-b23f-0956-7512-79422b8b9287",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Praça: canais de distribuição e varejo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Praça: canais de distribuição e varejo",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0005"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "6aa7c511-0fc0-7add-eb5a-0413ba77a49b",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Promoção: comunicação integrada, propaganda e marketing digital",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Promoção: comunicação integrada, propaganda e marketing digital",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 31,
+   "questions_total_proprio": 31,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 29
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0007"
+   ],
+   "priority": "alta",
+   "priority_score": 31,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "a367f308-7f66-ce13-c573-45e2973b51c0",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Relacionamento com o cliente (CRM), fidelização e valor do cliente",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Relacionamento com o cliente (CRM), fidelização e valor do cliente",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0011"
+   ],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "810d9369-70a0-fd47-f05d-93cbd34265a1",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Pesquisa de mercado e métricas de marketing",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Pesquisa de mercado e métricas de marketing",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0008"
+   ],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "18d19d76-6d63-00dd-028a-ad08d1def157",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Marketing social, setor público e responsabilidade de marketing",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Marketing social, setor público e responsabilidade de marketing",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-marketing-0010"
+   ],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0b2ed8fe-27e1-4032-29f4-633f3700c651",
+   "subject": "politicas_publicas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ciclo de políticas públicas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ciclo de políticas públicas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 33,
+   "questions_total_proprio": 33,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 10,
+    "medio": 21
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-politicas_publicas-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 33,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "ac7c3bd7-1864-7a20-b33b-568bf945d283",
+   "subject": "politicas_publicas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Monitoramento e avaliação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Monitoramento e avaliação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 32,
+   "questions_total_proprio": 32,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-politicas_publicas-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 32,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "dec9e9dc-e448-1949-8109-875de21fd694",
+   "subject": "politicas_publicas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Atores e instrumentos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Atores e instrumentos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 36,
+   "questions_total_proprio": 36,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 9,
+    "medio": 27
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-politicas_publicas-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 36,
+   "batch_id": "F-marketing-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  }
+ ]
+}

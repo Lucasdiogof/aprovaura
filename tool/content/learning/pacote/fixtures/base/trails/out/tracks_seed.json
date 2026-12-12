@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "tracks": [
+  {
+   "slug": "trilha-teste",
+   "title": "T",
+   "subjects": [
+    "matematica",
+    "historia"
+   ],
+   "category": "concurso",
+   "status": "rascunho",
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Etapa 1",
+     "objective": "o",
+     "node_ids": [
+      "M1a"
+     ],
+     "sheet_source_ids": [
+      "F1"
+     ],
+     "practice_target": 5,
+     "config": {}
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Etapa 2",
+     "objective": "o",
+     "node_ids": [
+      "H1"
+     ],
+     "sheet_source_ids": [],
+     "practice_target": 5,
+     "config": {}
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Etapa 3",
+     "objective": "o",
+     "node_ids": [
+      "M2"
+     ],
+     "sheet_source_ids": [],
+     "practice_target": 5,
+     "config": {}
+    },
+    {
+     "position": 4,
+     "kind": "assessment",
+     "title": "Etapa 4",
+     "objective": "o",
+     "node_ids": [
+      "M1a",
+      "M2"
+     ],
+     "sheet_source_ids": [],
+     "practice_target": 5,
+     "config": {}
+    }
+   ],
+   "translations": {
+    "en": {},
+    "es": {}
+   }
+  }
+ ]
+}

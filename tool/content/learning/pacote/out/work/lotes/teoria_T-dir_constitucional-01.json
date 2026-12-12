@@ -1,0 +1,330 @@
+{
+ "batch_id": "T-dir_constitucional-01",
+ "frente": "teoria",
+ "prioridade": "baixa",
+ "unidades_estimadas": 12,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "2faadc2e-dbd2-0177-f978-4ca69162082b",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direitos e garantias fundamentais (art. 5º)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direitos e garantias fundamentais (art. 5º)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "4489411a-0e11-994f-2e83-05dc8c70e3cc",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direitos sociais, nacionalidade e direitos políticos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direitos sociais, nacionalidade e direitos políticos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "32aed1c3-b3ca-2374-414e-d6c848ae1436",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Organização político-administrativa",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Organização político-administrativa",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "d76bd3c1-ff2f-4029-4971-5c92d30082dd",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Poder Legislativo e processo legislativo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poder Legislativo e processo legislativo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "9984815c-b0ac-45e5-3f25-0dc12c568bda",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Poder Executivo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poder Executivo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "db1ae772-5e4e-c20b-0577-a4c91e67091c",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Poder Judiciário e funções essenciais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poder Judiciário e funções essenciais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 6,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "05e932a7-0039-5433-05f8-b93485c8f64d",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Ordem econômica, financeira e social",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ordem econômica, financeira e social",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "c7ece9c1-35d2-9402-bc9b-d39c3c0bc05e",
+   "subject": "dir_constitucional",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sistema tributário e orçamento na CF",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistema tributário e orçamento na CF",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 2,
+   "questions_total_proprio": 2,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 2,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "e361ac84-5c66-742c-f08c-f938ebbc25b7",
+   "subject": "dir_eleitoral",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Partidos e candidaturas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Partidos e candidaturas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 46,
+   "questions_total_proprio": 46,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 19,
+    "facil": 4,
+    "medio": 23
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 46,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "15d0c60f-7b7b-b0a9-860f-3b652f4846a6",
+   "subject": "dir_eleitoral",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Crimes eleitorais e processo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Crimes eleitorais e processo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 13,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "36c9e656-ec1b-37ef-32ee-5b6e4cf79703",
+   "subject": "dir_empresarial",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Contratos empresariais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contratos empresariais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "a69502a3-386e-ab35-62f4-0d1246c40351",
+   "subject": "dir_empresarial",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Recuperação judicial e falência",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Recuperação judicial e falência",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 18
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "T-dir_constitucional-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

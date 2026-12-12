@@ -1,0 +1,150 @@
+{
+ "stats_version": 9,
+ "gerado_em": "2026-01-01T00:00:00",
+ "origem": "fixture sintetica",
+ "nodes": [
+  {
+   "id": "M1",
+   "subject": "matematica",
+   "title": "Álgebra",
+   "parent_id": null,
+   "order_index": 0,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Álgebra",
+    "es": "Álgebra"
+   },
+   "questions_total": 2,
+   "questions_by_difficulty": {
+    "medio": 2
+   }
+  },
+  {
+   "id": "M1a",
+   "subject": "matematica",
+   "title": "Equações",
+   "parent_id": "M1",
+   "order_index": 0,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Equações",
+    "es": "Equações"
+   },
+   "questions_total": 30,
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 20
+   }
+  },
+  {
+   "id": "M1b",
+   "subject": "matematica",
+   "title": "Inequações",
+   "parent_id": "M1",
+   "order_index": 1,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Inequações",
+    "es": "Inequações"
+   },
+   "questions_total": 12,
+   "questions_by_difficulty": {
+    "medio": 12
+   }
+  },
+  {
+   "id": "M1c",
+   "subject": "matematica",
+   "title": "Questões complementares",
+   "parent_id": "M1",
+   "order_index": 2,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Questões complementares",
+    "es": "Questões complementares"
+   },
+   "questions_total": 5,
+   "questions_by_difficulty": {
+    "medio": 5
+   }
+  },
+  {
+   "id": "M2",
+   "subject": "matematica",
+   "title": "Geometria",
+   "parent_id": null,
+   "order_index": 1,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Geometria",
+    "es": "Geometria"
+   },
+   "questions_total": 70,
+   "questions_by_difficulty": {
+    "medio": 70
+   }
+  },
+  {
+   "id": "H1",
+   "subject": "historia",
+   "title": "Brasil Colônia",
+   "parent_id": null,
+   "order_index": 0,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Brasil Colônia",
+    "es": "Brasil Colônia"
+   },
+   "questions_total": 20,
+   "questions_by_difficulty": {
+    "medio": 20
+   }
+  },
+  {
+   "id": "H2",
+   "subject": "historia",
+   "title": "Bandeiras",
+   "parent_id": null,
+   "order_index": 1,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Bandeiras",
+    "es": "Bandeiras"
+   },
+   "questions_total": 0,
+   "questions_by_difficulty": {}
+  },
+  {
+   "id": "I1",
+   "subject": "ingles",
+   "title": "Verb tenses",
+   "parent_id": null,
+   "order_index": 0,
+   "categories": [
+    "concurso"
+   ],
+   "i18n": {
+    "en": "Verb tenses",
+    "es": "Verb tenses"
+   },
+   "questions_total": 9,
+   "questions_by_difficulty": {
+    "medio": 9
+   }
+  }
+ ]
+}

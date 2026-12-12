@@ -1,0 +1,729 @@
+{
+ "batch_id": "F-dir_financeiro-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 112,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "f5fa9191-2960-c64f-b154-7cf2e506cf0e",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Atividade financeira do Estado e Direito Financeiro (conceito, autonomia, fontes)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Atividade financeira do Estado e Direito Financeiro (conceito, autonomia, fontes)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "fd39c02e-a08f-5824-4625-ca9f91b5fa4c",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "1eeab6d1-dc63-21ea-410c-30cb13f5b8db",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Constituição financeira: princípios e vedações orçamentárias (CF arts. 165 a 169)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Constituição financeira: princípios e vedações orçamentárias (CF arts. 165 a 169)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "fb15019b-da34-b01e-2e5e-912a9f6b839d",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Natureza jurídica do orçamento e leis orçamentárias (PPA, LDO, LOA)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Natureza jurídica do orçamento e leis orçamentárias (PPA, LDO, LOA)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "1aca342a-e3a0-e71a-2376-dbd11d139b19",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Princípios orçamentários jurídicos (legalidade, unidade, universalidade, anualidade, exclusividade, não afetação)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios orçamentários jurídicos (legalidade, unidade, universalidade, anualidade, exclusividade, não afetação)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "9eeaa2d3-7950-ed6c-345f-2c0e62c4fb5a",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Processo legislativo orçamentário e emendas (CF art. 166)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Processo legislativo orçamentário e emendas (CF art. 166)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "3ad5c331-4ac4-e6df-c7ec-730b7aa08c16",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Receita pública: conceito, classificação e ingressos (Lei 4.320/64)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Receita pública: conceito, classificação e ingressos (Lei 4.320/64)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "a02ca566-db34-e704-5039-6ffd47e47697",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Repartição de receitas tributárias e transferências (CF arts. 157 a 162)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Repartição de receitas tributárias e transferências (CF arts. 157 a 162)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "1dbe4eca-a7b4-7bee-f187-5bbab1978ac3",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Despesa pública: estágios, empenho, liquidação e pagamento (Lei 4.320/64)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Despesa pública: estágios, empenho, liquidação e pagamento (Lei 4.320/64)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-dir-financeiro-0001"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "4a5b624e-ff77-f8ea-9206-ef825663c9aa",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Créditos adicionais, restos a pagar e despesas de exercícios anteriores",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Créditos adicionais, restos a pagar e despesas de exercícios anteriores",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "ba75b39b-c4fa-d943-bba2-aa72f7434765",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Limites e vedações da despesa: regra de ouro, teto de gastos e despesas obrigatórias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Limites e vedações da despesa: regra de ouro, teto de gastos e despesas obrigatórias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "998b7716-cfbf-6eb8-a8bd-2b2eebc1aa3f",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Crédito público e dívida pública: conceito, limites e Senado Federal (CF art. 52)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Crédito público e dívida pública: conceito, limites e Senado Federal (CF art. 52)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "c7098eb4-33a7-2fd1-84ce-37abc5e4fe59",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LRF: planejamento, transparência e instrumentos de gestão fiscal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LRF: planejamento, transparência e instrumentos de gestão fiscal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "daacb33f-8990-b10c-353b-8c637974d777",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LRF: renúncia de receita, despesa obrigatória de caráter continuado e despesa com pessoal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LRF: renúncia de receita, despesa obrigatória de caráter continuado e despesa com pessoal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "1b344a40-ba31-7d77-7697-d4a0faef6840",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LRF: dívida, endividamento, operações de crédito e garantias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LRF: dívida, endividamento, operações de crédito e garantias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "58c82d2e-26b2-8240-0111-d0adc6db4dd6",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LRF: sanções, medidas de ajuste e crimes contra as finanças públicas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LRF: sanções, medidas de ajuste e crimes contra as finanças públicas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "f748a785-1bc1-b2e6-0d65-863f5a154d23",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Controle e fiscalização financeira e orçamentária (CF arts. 70 a 75; Lei 10.180/2001)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle e fiscalização financeira e orçamentária (CF arts. 70 a 75; Lei 10.180/2001)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "4251ac32-7ff1-19d5-503b-8b24bea924c1",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Federalismo fiscal: autonomia financeira, fundos e cooperação entre entes",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Federalismo fiscal: autonomia financeira, fundos e cooperação entre entes",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "08c4ec07-7f71-eef3-35d9-e03ccab80d71",
+   "subject": "dir_financeiro",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Jurisprudência financeira verificável (STF: orçamento, transferências, limites)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Jurisprudência financeira verificável (STF: orçamento, transferências, limites)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "59dd294c-3a89-8ff5-8fe2-7a1ee8c37e69",
+   "subject": "dir_internacional_publico",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Fontes e tratados",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Fontes e tratados",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 37,
+   "questions_total_proprio": 37,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 31
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_internacional_publico-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 37,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "a67426cb-f85f-43bf-de8b-666838df3063",
+   "subject": "dir_internacional_publico",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sujeitos e organizações internacionais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sujeitos e organizações internacionais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 57,
+   "questions_total_proprio": 57,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 1,
+    "medio": 53
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_internacional_publico-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 57,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 7,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "66e173de-d46e-2508-55b3-b1f5893f7f14",
+   "subject": "dir_internacional_publico",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade internacional do Estado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade internacional do Estado",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_internacional_publico-teoria-T03"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_financeiro-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  }
+ ]
+}

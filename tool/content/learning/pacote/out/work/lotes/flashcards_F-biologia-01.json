@@ -1,0 +1,785 @@
+{
+ "batch_id": "F-biologia-01",
+ "frente": "flashcards",
+ "prioridade": "media",
+ "unidades_estimadas": 137,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "71efa0d4-b29b-4bc2-8c75-4df063ac4b56",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Citologia",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Citologia",
+   "categories": [],
+   "questions_total": 108,
+   "questions_total_proprio": 108,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 108
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 108,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 14,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Membrana plasmática",
+   "parent_id": "71efa0d4-b29b-4bc2-8c75-4df063ac4b56",
+   "parent_title": "Citologia",
+   "curricular_path": "Citologia > Membrana plasmática",
+   "categories": [],
+   "questions_total": 7,
+   "questions_total_proprio": 1,
+   "nos_complementares": [
+    "87e2be06-ec10-82cc-2f57-489a0df9cb2a"
+   ],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "953f689f-2c4f-47c2-9b7d-afce1fd27e7e",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Difusão",
+   "parent_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "parent_title": "Membrana plasmática",
+   "curricular_path": "Citologia > Membrana plasmática > Difusão",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "b6e6a404-ea29-44dd-a791-84fe0afd6075",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Osmose",
+   "parent_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "parent_title": "Membrana plasmática",
+   "curricular_path": "Citologia > Membrana plasmática > Osmose",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "01231beb-4568-4adf-81ec-cd7f6625ac75",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Transporte ativo",
+   "parent_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "parent_title": "Membrana plasmática",
+   "curricular_path": "Citologia > Membrana plasmática > Transporte ativo",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "a0579b4d-2452-400c-b231-5657f7ae4cd1",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Endocitose",
+   "parent_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "parent_title": "Membrana plasmática",
+   "curricular_path": "Citologia > Membrana plasmática > Endocitose",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "2cc4c95d-0ae8-43ea-9bc3-94d735b6ffd2",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Exocitose",
+   "parent_id": "986e3038-ed77-4549-bdd8-41eaf4c6e391",
+   "parent_title": "Membrana plasmática",
+   "curricular_path": "Citologia > Membrana plasmática > Exocitose",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Organelas",
+   "parent_id": "71efa0d4-b29b-4bc2-8c75-4df063ac4b56",
+   "parent_title": "Citologia",
+   "curricular_path": "Citologia > Organelas",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "aeed39fd-d75a-e17c-40eb-79f635b82d21"
+   ],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "3b5d566c-f5a1-4d2a-a367-4e10fd9aee10",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Núcleo",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Núcleo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "227e8f6a-30c1-4f98-8258-caad221e1b9b",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Ribossomos",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Ribossomos",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "53997b60-6c93-406c-86c1-61ae5144284f",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Mitocôndrias",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Mitocôndrias",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "bc066aa7-c7cc-4dda-99b5-2261662b2911",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Lisossomos",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Lisossomos",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "ae5f9b1f-c63d-48ac-8317-92c213efdfab",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Complexo golgiense",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Complexo golgiense",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "200ba258-f3fa-4a2e-a3ca-be9f6679f885",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Retículo endoplasmático",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Retículo endoplasmático",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "4af454c7-1cd0-481e-bd5c-9701185a49c3",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Centríolos",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Centríolos",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "47233064-12a0-4db3-893c-d357da648432",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Cloroplastos",
+   "parent_id": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+   "parent_title": "Organelas",
+   "curricular_path": "Citologia > Organelas > Cloroplastos",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "4c802fad-3592-4adb-9031-5b7f4cf48fe0",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Ciclo celular, mitose e meiose",
+   "parent_id": "71efa0d4-b29b-4bc2-8c75-4df063ac4b56",
+   "parent_title": "Citologia",
+   "curricular_path": "Citologia > Ciclo celular, mitose e meiose",
+   "categories": [],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 12,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-natureza_ex-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "2c2c66ad-1bf7-4404-b071-2c92c34d5974",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Genética e Biotecnologia",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Genética e Biotecnologia",
+   "categories": [],
+   "questions_total": 61,
+   "questions_total_proprio": 61,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 61
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 61,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 8,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Conceitos fundamentais",
+   "parent_id": "2c2c66ad-1bf7-4404-b071-2c92c34d5974",
+   "parent_title": "Genética e Biotecnologia",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "d2d2e49e-3beb-4940-801a-fc529f0e9692"
+   ],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "39a35cba-9950-4962-a03a-3996395bd685",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Gene",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Gene",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "b6c1f281-a862-4508-a4b3-806650514fdc",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Alelo",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Alelo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "9fbb43c6-7af2-4b6b-b454-9502d5150108",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Genótipo",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Genótipo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "1b185c81-5bc2-4217-b29b-fb2608b85c41",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Fenótipo",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Fenótipo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "81a8d9f8-2691-41c2-be3a-5d93901ad947",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Homozigoto",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Homozigoto",
+   "categories": [],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "d3c597c4-5a2b-4cf4-958c-eb921554f24f",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Heterozigoto",
+   "parent_id": "30873677-7ed8-4f49-b50e-1a75010f108f",
+   "parent_title": "Conceitos fundamentais",
+   "curricular_path": "Genética e Biotecnologia > Conceitos fundamentais > Heterozigoto",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  }
+ ]
+}

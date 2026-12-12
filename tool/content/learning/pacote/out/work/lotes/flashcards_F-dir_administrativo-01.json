@@ -1,0 +1,774 @@
+{
+ "batch_id": "F-dir_administrativo-01",
+ "frente": "flashcards",
+ "prioridade": "media",
+ "unidades_estimadas": 115,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "092dd98e-5764-e324-c78d-ad8340d98de9",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Princípios da Administração Pública",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios da Administração Pública",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-dir_publico-teo-03"
+   ],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "39ccc4b8-c1cb-c74c-f22b-7dd86a3a74cf",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Organização administrativa (direta e indireta)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Organização administrativa (direta e indireta)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "f7505227-9c03-5616-e71f-d3b3e9b0dc2f",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Atos administrativos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Atos administrativos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "68a57dd2-0224-076e-8e1b-00fc635db384",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Poderes administrativos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poderes administrativos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "9a1f5733-4c75-97e2-482e-9d8988b04448",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Serviços públicos e concessões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Serviços públicos e concessões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "e3d625b4-f4f0-9f52-d009-6bfbb207906f",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Agentes públicos e Lei 8.112/90",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Agentes públicos e Lei 8.112/90",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "671f2406-27de-b19f-e82e-f290e9186aaf",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade civil do Estado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade civil do Estado",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "28d51c00-ba09-17c6-ab6c-91295d8996bb",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Improbidade administrativa",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Improbidade administrativa",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "c797e73d-1d84-76f6-4aa5-6bc5e52f4cd0",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Processo administrativo federal (Lei 9.784/99)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Processo administrativo federal (Lei 9.784/99)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "d2377ec8-a466-72b1-c889-d278941d4113",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Controle da Administração",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle da Administração",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "bc53c5db-2c90-60c7-ca30-ddbe8ed66734",
+   "subject": "dir_ambiental",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Princípios e art. 225 da CF",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios e art. 225 da CF",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 24,
+   "questions_total_proprio": 24,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-dir_ambiental-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 24,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "36e9c046-9361-c1aa-5307-d21cf557c519",
+   "subject": "dir_ambiental",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "PNMA e SISNAMA",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "PNMA e SISNAMA",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-dir_ambiental-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "81716e62-c42f-8892-77ef-47b7b577767a",
+   "subject": "dir_ambiental",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Licenciamento ambiental",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Licenciamento ambiental",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-dir_ambiental-compl-04",
+    "L6-T-dir_ambiental-compl-05",
+    "L6-T-dir_ambiental-compl-06"
+   ],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "84db7d0c-e725-eace-b5b0-34a63197966b",
+   "subject": "dir_ambiental",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Unidades de conservação e áreas protegidas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Unidades de conservação e áreas protegidas",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-dir_ambiental-compl-01",
+    "L6-T-dir_ambiental-compl-02",
+    "L6-T-dir_ambiental-compl-03"
+   ],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "27bfcf84-594c-0ca8-3854-e5c2d8fdac00",
+   "subject": "dir_ambiental",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade civil, administrativa e penal ambiental",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade civil, administrativa e penal ambiental",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 28,
+   "questions_total_proprio": 28,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 21
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-dir_ambiental-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 28,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "4dba93db-0d15-c1c2-33ba-3ab8c5a32c34",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LINDB e pessoas naturais e jurídicas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LINDB e pessoas naturais e jurídicas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "4716668b-e38e-941e-d174-99c6b120f611",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Bens e fatos jurídicos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Bens e fatos jurídicos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "34f99e8a-7351-891e-8faf-0a2858722c42",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Prescrição e decadência",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Prescrição e decadência",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-dir_privado_penal-teo-03"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "1da9ab71-6f8e-449e-fbd7-0a25202ccfbe",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Obrigações",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Obrigações",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "42a06ee7-245b-2261-69b5-ebcc6bad0b15",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Contratos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contratos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "dd90fe28-b32a-4a83-fe00-74f1a319f0de",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade civil",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade civil",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "aa061814-4793-1abd-03d9-3282acfd110d",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direito das coisas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direito das coisas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "b746f6f5-d693-8f8e-90ed-7ca6c890f068",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Família e sucessões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Família e sucessões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-dir_administrativo-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  }
+ ]
+}

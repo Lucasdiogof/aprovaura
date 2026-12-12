@@ -1,0 +1,123 @@
+{
+ "batch_id": "F-saude_publica_sus-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 16,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "51fb9828-65e9-c767-79f8-919c2ee5599f",
+   "subject": "saude_publica_sus",
+   "subject_title": null,
+   "area": "Saude",
+   "node_title": "Princípios e organização do SUS",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios e organização do SUS",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 47,
+   "questions_total_proprio": 47,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 11,
+    "medio": 36
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-saude_publica_sus-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 47,
+   "batch_id": "F-saude_publica_sus-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "principio_diretriz",
+    "sigla"
+   ]
+  },
+  {
+   "catalog_node_id": "9066d1cb-f3fe-f492-7716-037c0a690bec",
+   "subject": "saude_publica_sus",
+   "subject_title": null,
+   "area": "Saude",
+   "node_title": "Atenção básica e vigilância em saúde",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Atenção básica e vigilância em saúde",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 30
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-saude_publica_sus-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-saude_publica_sus-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "principio_diretriz",
+    "sigla"
+   ]
+  },
+  {
+   "catalog_node_id": "eb93258c-c3b6-0c50-a7b8-579939c5071d",
+   "subject": "saude_publica_sus",
+   "subject_title": null,
+   "area": "Saude",
+   "node_title": "Financiamento e controle social",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Financiamento e controle social",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-saude_publica_sus-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "F-saude_publica_sus-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "principio_diretriz",
+    "sigla"
+   ]
+  }
+ ]
+}

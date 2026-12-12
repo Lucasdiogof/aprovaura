@@ -1,0 +1,360 @@
+{
+ "batch_id": "T-auditoria-01",
+ "frente": "teoria",
+ "prioridade": "alta",
+ "unidades_estimadas": 13,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceitos e tipos de auditoria",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceitos e tipos de auditoria",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Controles internos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controles internos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Mercado de capitais e de câmbio",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Mercado de capitais e de câmbio",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Custeio ABC e custo-padrão",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Custeio ABC e custo-padrão",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Patrimônio e equação fundamental",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Patrimônio e equação fundamental",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Escrituração e contas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escrituração e contas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Demonstrações contábeis (BP, DRE, DFC, DMPL)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Demonstrações contábeis (BP, DRE, DFC, DMPL)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 32,
+   "questions_total_proprio": 32,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 31
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 32,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Depreciação e ativo imobilizado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Depreciação e ativo imobilizado",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 58,
+   "questions_total_proprio": 58,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 48
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 58,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Análise das demonstrações",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Análise das demonstrações",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 26
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Campo de aplicação e princípios",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Campo de aplicação e princípios",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Variações patrimoniais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Variações patrimoniais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Demonstrações aplicadas ao setor público",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Demonstrações aplicadas ao setor público",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 38,
+   "questions_total_proprio": 38,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 16,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 38,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Patrimônio e dívida pública",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Patrimônio e dívida pública",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 25
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "T-auditoria-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

@@ -1,0 +1,770 @@
+{
+ "batch_id": "F-etica_servico_publico-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 117,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "002c9035-d199-2068-d8e3-3c2413853e19",
+   "subject": "etica_servico_publico",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ética e moral",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ética e moral",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 41,
+   "questions_total_proprio": 41,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 4,
+    "facil": 5,
+    "medio": 32
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 41,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "6b1d952f-3091-bf69-49f0-5dc8dcb741ab",
+   "subject": "etica_servico_publico",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Código de Ética (Decreto 1.171/94)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Código de Ética (Decreto 1.171/94)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 40,
+   "questions_total_proprio": 40,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 7,
+    "facil": 12,
+    "medio": 21
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-adm_arq-teo-03"
+   ],
+   "priority": "alta",
+   "priority_score": 40,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "d74bcd1e-6147-d19b-c728-94d955a6a647",
+   "subject": "etica_servico_publico",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conflito de interesses e comissões de ética",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conflito de interesses e comissões de ética",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "95de4421-aa09-5487-3d1b-9ccf9428c6fd",
+   "subject": "gestao_pessoas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Gestão estratégica de pessoas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão estratégica de pessoas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-gestao_pessoas-compl-05"
+   ],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "59663bc8-ed15-7943-c4d3-83b635442457",
+   "subject": "gestao_pessoas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Recrutamento e seleção",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Recrutamento e seleção",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 24,
+   "questions_total_proprio": 24,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 11,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-gestao_pessoas-compl-02"
+   ],
+   "priority": "alta",
+   "priority_score": 24,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "c4e9a5e5-691b-ff85-915d-3622bd0c0efa",
+   "subject": "gestao_pessoas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Treinamento e desenvolvimento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Treinamento e desenvolvimento",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 11,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-gestao_pessoas-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "2d1d0f02-51d8-fda6-7091-d8807e4f9d54",
+   "subject": "gestao_pessoas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Avaliação de desempenho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Avaliação de desempenho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-gestao_pessoas-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "789b7b62-4958-e590-6b7d-ed1baf56f32f",
+   "subject": "gestao_pessoas",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Comportamento organizacional e clima",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Comportamento organizacional e clima",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-gestao_pessoas-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8683c9c3-db74-0a2d-f387-7fa0e59790f6",
+   "subject": "gestao_processos_qualidade",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Mapeamento e modelagem de processos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Mapeamento e modelagem de processos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 29,
+   "questions_total_proprio": 29,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-gestao_processos_qualidade-prod-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 29,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "04dfc6d2-e36b-c417-e37e-18f72ad41303",
+   "subject": "gestao_processos_qualidade",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ferramentas da qualidade (PDCA, Pareto, Ishikawa)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ferramentas da qualidade (PDCA, Pareto, Ishikawa)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-gestao_processos_qualidade-prod-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "31074712-17d8-a105-d4e6-7fc6e90020bd",
+   "subject": "gestao_processos_qualidade",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Indicadores e melhoria contínua",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Indicadores e melhoria contínua",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 51,
+   "questions_total_proprio": 51,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 29,
+    "facil": 5,
+    "medio": 17
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [
+    "L5-0005-gestao_processos_qualidade-prod-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 51,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "07ee9a8f-7b2d-a1bf-6c6a-6dbbf2e3a47d",
+   "subject": "gestao_projetos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ciclo de vida e partes interessadas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ciclo de vida e partes interessadas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 9,
+    "medio": 6
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-0006-gestao_projetos-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3ebace5a-e12d-1cd7-2720-ef136f763653",
+   "subject": "gestao_projetos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Escopo, prazo e custo (EAP, cronograma, EVM)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escopo, prazo e custo (EAP, cronograma, EVM)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 89,
+   "questions_total_proprio": 89,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 5,
+    "medio": 83
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-gestao_projetos-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 89,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 11,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "4ddfb6ac-b1cb-a371-df3b-2005e2c986df",
+   "subject": "gestao_projetos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Riscos e qualidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Riscos e qualidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 28
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-gestao_projetos-compl-04"
+   ],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e838b3f0-389a-2ae3-2004-00a25331c528",
+   "subject": "gestao_projetos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Métodos ágeis e híbridos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Métodos ágeis e híbridos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 24,
+   "questions_total_proprio": 24,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 14,
+    "medio": 10
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-0006-gestao_projetos-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 24,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "beab410b-6a57-f3ee-1e24-fad5c9a2cc83",
+   "subject": "governanca_controle",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Governança pública",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Governança pública",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 37,
+   "questions_total_proprio": 37,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 15,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-governanca_controle-compl-03"
+   ],
+   "priority": "alta",
+   "priority_score": 37,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8cc29e98-2bee-6f96-3a78-cb4cd9e04294",
+   "subject": "governanca_controle",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Gestão de riscos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão de riscos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-governanca_controle-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "297fa466-569b-a4a6-6430-8a50c92a8920",
+   "subject": "governanca_controle",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Controle interno e externo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle interno e externo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 9,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-governanca_controle-teoria-T01",
+    "L6-T-governanca_controle-compl-02"
+   ],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "abc58d99-c8f8-4a64-e7cb-1aa820adedfd",
+   "subject": "governanca_controle",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Integridade e compliance",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Integridade e compliance",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-governanca_controle-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "6f50c0be-6270-2d3d-4899-5b3d719806dd",
+   "subject": "logistica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Cadeia de suprimentos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Cadeia de suprimentos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 32,
+   "questions_total_proprio": 32,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 28
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-logistica-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 32,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "c8247678-077c-e33e-0926-085672b7c5f1",
+   "subject": "logistica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Transporte e modais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Transporte e modais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 38,
+   "questions_total_proprio": 38,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 34
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-logistica-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 38,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f496f60d-17a3-67f4-445d-433eab1521fa",
+   "subject": "logistica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Armazenagem e distribuição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Armazenagem e distribuição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 30,
+   "questions_total_proprio": 30,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 26
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-logistica-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 30,
+   "batch_id": "F-etica_servico_publico-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  }
+ ]
+}

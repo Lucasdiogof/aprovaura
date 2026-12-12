@@ -1,0 +1,815 @@
+{
+ "batch_id": "F-auditoria-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 122,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceitos e tipos de auditoria",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceitos e tipos de auditoria",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Planejamento, risco e materialidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Planejamento, risco e materialidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 31,
+   "questions_total_proprio": 31,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 9,
+    "facil": 7,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-auditoria-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 31,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Evidências e papéis de trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Evidências e papéis de trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 6,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-auditoria-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Relatórios e opinião",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Relatórios e opinião",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-auditoria-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Controles internos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controles internos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Estrutura do Sistema Financeiro Nacional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estrutura do Sistema Financeiro Nacional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 9,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-conhecimentos_bancarios-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Produtos e serviços bancários",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Produtos e serviços bancários",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 28,
+   "questions_total_proprio": 28,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 11,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-conhecimentos_bancarios-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 28,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Mercado de capitais e de câmbio",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Mercado de capitais e de câmbio",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Prevenção à lavagem de dinheiro e ética",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Prevenção à lavagem de dinheiro e ética",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-conhecimentos_bancarios-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Classificação e terminologia de custos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Classificação e terminologia de custos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 8,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-contabilidade_custos-prod-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Custeio por absorção e variável",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Custeio por absorção e variável",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 42,
+   "questions_total_proprio": 42,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 11,
+    "medio": 30
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-contabilidade_custos-prod-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 42,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ponto de equilíbrio e margem de contribuição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ponto de equilíbrio e margem de contribuição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 7,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-contabilidade_custos-prod-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Custeio ABC e custo-padrão",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Custeio ABC e custo-padrão",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Patrimônio e equação fundamental",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Patrimônio e equação fundamental",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Escrituração e contas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escrituração e contas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Estoques e custo das mercadorias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estoques e custo das mercadorias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 21
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-contab_afo-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Demonstrações contábeis (BP, DRE, DFC, DMPL)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Demonstrações contábeis (BP, DRE, DFC, DMPL)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 32,
+   "questions_total_proprio": 32,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 31
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 32,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Depreciação e ativo imobilizado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Depreciação e ativo imobilizado",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 58,
+   "questions_total_proprio": 58,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 48
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 58,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 7,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Análise das demonstrações",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Análise das demonstrações",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 26
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Campo de aplicação e princípios",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Campo de aplicação e princípios",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Receita e despesa orçamentárias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Receita e despesa orçamentárias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-contab_afo-teo-02"
+   ],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Variações patrimoniais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Variações patrimoniais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Demonstrações aplicadas ao setor público",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Demonstrações aplicadas ao setor público",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 38,
+   "questions_total_proprio": 38,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 16,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 38,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Patrimônio e dívida pública",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Patrimônio e dívida pública",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 25
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-auditoria-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  }
+ ]
+}

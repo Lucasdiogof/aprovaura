@@ -1,0 +1,821 @@
+{
+ "batch_id": "F-economia-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 116,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "3b56c164-6574-838a-1f66-b6b88aa22fc4",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceitos básicos, escassez e fluxo circular",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceitos básicos, escassez e fluxo circular",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 4
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-economia-compl-01",
+    "L6-T-economia-compl-06"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1cdd89c4-a4a7-afbd-7692-658a61f22db8",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Oferta, demanda e elasticidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Oferta, demanda e elasticidade",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 50,
+   "questions_total_proprio": 50,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 5,
+    "medio": 44
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-estat_econ-teo-03",
+    "L6-0006-economia-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 50,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b25c4c05-357f-a840-78f3-6d3dc64427b5",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Estruturas e falhas de mercado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estruturas e falhas de mercado",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 4,
+    "facil": 4,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-economia-compl-04"
+   ],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e3ee67b4-2edb-08c5-7b35-237949ad19fd",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Teoria do consumidor e da firma",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teoria do consumidor e da firma",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 27,
+   "questions_total_proprio": 27,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 21,
+    "medio": 6
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-economia-compl-05"
+   ],
+   "priority": "alta",
+   "priority_score": 27,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "6b3ac679-73a9-f95c-188a-720812d7ac7b",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Contas nacionais, PIB e inflação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contas nacionais, PIB e inflação",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 4,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-economia-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b1c0e5e7-b5b3-5300-4738-bb04eb5ade08",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Política monetária e fiscal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Política monetária e fiscal",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-economia-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "5cd34641-947e-1fe2-c120-928e76eca19c",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Setor externo e câmbio",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Setor externo e câmbio",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 10,
+    "medio": 4
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-economia-compl-02"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "9d98639b-5e18-0168-d9f8-a705ffbe1d1e",
+   "subject": "economia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Economia brasileira",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Economia brasileira",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-economia-compl-03"
+   ],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "45ff86f7-78cc-8aa7-51b0-186ada603022",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Orçamento e planejamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Orçamento e planejamento",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 33,
+   "questions_total_proprio": 33,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 27,
+    "medio": 6
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-0006-educacao_financeira-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 33,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "6b914930-9e9a-945d-8d46-9700968cf1a3",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Inflação e poder de compra",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Inflação e poder de compra",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-educacao_financeira-teoria-T03"
+   ],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3b9a3539-8d78-e08f-0202-08d70ce29c94",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Crédito, juros e endividamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Crédito, juros e endividamento",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 4,
+    "medio": 18
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-educacao_financeira-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "7b8a9d1e-c135-84aa-bc13-ed9a607b4b5e",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Poupança e investimentos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poupança e investimentos",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 41,
+   "questions_total_proprio": 41,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 32,
+    "medio": 8
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-educacao_financeira-compl-01",
+    "L6-T-educacao_financeira-compl-05"
+   ],
+   "priority": "alta",
+   "priority_score": 41,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0042b777-79b7-7030-a073-3fd9126e42f2",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Previdência e seguros",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Previdência e seguros",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-educacao_financeira-compl-02",
+    "L6-T-educacao_financeira-compl-03"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "234e6e31-2f93-0ada-ab65-a6b644951a56",
+   "subject": "educacao_financeira",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Consumo consciente e fraudes",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Consumo consciente e fraudes",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 5,
+    "medio": 4
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L6-T-educacao_financeira-compl-04",
+    "L6-T-educacao_financeira-compl-06"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e611b5e9-e52d-72b7-e42d-26712abb7ffc",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Por que a ética importa; teorias éticas da Antiguidade à atualidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Por que a ética importa; teorias éticas da Antiguidade à atualidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f3779641-0e71-0fbb-5ee0-9ca2eed683ca",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Definição e priorização de stakeholders",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Definição e priorização de stakeholders",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-etica-empresarial-0001"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "20615757-b6d4-b986-c4a6-5edd4f0e293f",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Cultura, tempo e ética nos negócios",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Cultura, tempo e ética nos negócios",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "7b8f2183-5bcd-1ae7-0907-5de48faa8645",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "64825345-0d1c-31da-fb35-53ce8b1f893b",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "O que o empregador deve ao empregado (condições, remuneração, não discriminação)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "O que o empregador deve ao empregado (condições, remuneração, não discriminação)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b996bccf-5cd0-8a23-06be-3ad161a2126b",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b14eadf5-a4f9-30c8-896b-8b18aaf0d404",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Stakeholders especiais: sociedade, meio ambiente e governo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Stakeholders especiais: sociedade, meio ambiente e governo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "eb7e88cd-e9e2-3dfd-3506-53e6ce8fc7d6",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 42,
+   "questions_total_proprio": 42,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 36
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 42,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0005984c-05ac-2325-a11b-f68851b5c821",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ambientes de trabalho em mudança e tendências futuras",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ambientes de trabalho em mudança e tendências futuras",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 2,
+   "questions_total_proprio": 2,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 2,
+   "batch_id": "F-economia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  }
+ ]
+}

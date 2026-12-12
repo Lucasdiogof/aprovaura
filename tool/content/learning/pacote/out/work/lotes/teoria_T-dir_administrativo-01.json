@@ -1,0 +1,432 @@
+{
+ "batch_id": "T-dir_administrativo-01",
+ "frente": "teoria",
+ "prioridade": "media",
+ "unidades_estimadas": 16,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "39ccc4b8-c1cb-c74c-f22b-7dd86a3a74cf",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Organização administrativa (direta e indireta)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Organização administrativa (direta e indireta)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "f7505227-9c03-5616-e71f-d3b3e9b0dc2f",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Atos administrativos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Atos administrativos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 14,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "68a57dd2-0224-076e-8e1b-00fc635db384",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Poderes administrativos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Poderes administrativos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "9a1f5733-4c75-97e2-482e-9d8988b04448",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Serviços públicos e concessões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Serviços públicos e concessões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "e3d625b4-f4f0-9f52-d009-6bfbb207906f",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Agentes públicos e Lei 8.112/90",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Agentes públicos e Lei 8.112/90",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "671f2406-27de-b19f-e82e-f290e9186aaf",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade civil do Estado",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade civil do Estado",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 6,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "28d51c00-ba09-17c6-ab6c-91295d8996bb",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Improbidade administrativa",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Improbidade administrativa",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 12,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "c797e73d-1d84-76f6-4aa5-6bc5e52f4cd0",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Processo administrativo federal (Lei 9.784/99)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Processo administrativo federal (Lei 9.784/99)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 14,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "d2377ec8-a466-72b1-c889-d278941d4113",
+   "subject": "dir_administrativo",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Controle da Administração",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle da Administração",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "4dba93db-0d15-c1c2-33ba-3ab8c5a32c34",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "LINDB e pessoas naturais e jurídicas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LINDB e pessoas naturais e jurídicas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 13,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "4716668b-e38e-941e-d174-99c6b120f611",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Bens e fatos jurídicos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Bens e fatos jurídicos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 6,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "1da9ab71-6f8e-449e-fbd7-0a25202ccfbe",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Obrigações",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Obrigações",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 12,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "42a06ee7-245b-2261-69b5-ebcc6bad0b15",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Contratos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contratos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 13,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "dd90fe28-b32a-4a83-fe00-74f1a319f0de",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Responsabilidade civil",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Responsabilidade civil",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "aa061814-4793-1abd-03d9-3282acfd110d",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direito das coisas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direito das coisas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b746f6f5-d693-8f8e-90ed-7ca6c890f068",
+   "subject": "dir_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Família e sucessões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Família e sucessões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "T-dir_administrativo-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

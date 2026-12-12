@@ -1,0 +1,595 @@
+{
+ "batch_id": "F-didatica-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 112,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "2ac0b5d2-b6ae-bdbf-73f5-5ce034f96225",
+   "subject": "didatica",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Planejamento de ensino",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Planejamento de ensino",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 42,
+   "questions_total_proprio": 42,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 15,
+    "medio": 26
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-didatica-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 42,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b2fcea44-41ca-df1d-fc7d-1b49a1c2ce30",
+   "subject": "didatica",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Métodos e estratégias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Métodos e estratégias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 118,
+   "questions_total_proprio": 118,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 21,
+    "medio": 95
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-didatica-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 118,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 15,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b3e143a8-6546-fcc6-d6cc-70080cc2abd0",
+   "subject": "didatica",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Mediação e relação professor-aluno",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Mediação e relação professor-aluno",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 51,
+   "questions_total_proprio": 51,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 17,
+    "medio": 34
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-didatica-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 51,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "2297ce61-b9a0-0608-3c55-0ce40601d912",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Fundamentos históricos e filosóficos da educação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Fundamentos históricos e filosóficos da educação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 24,
+   "questions_total_proprio": 24,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 24,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "324b0005-647c-952f-61d9-7f3605870ba3",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Teorias da aprendizagem",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teorias da aprendizagem",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 18
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-educ_redoficial-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3504acae-488f-8fd3-8d85-33437fd405ac",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Currículo e BNCC",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Currículo e BNCC",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "dc8e73b3-4731-892b-0317-08f7da3d30c2",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Avaliação da aprendizagem",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Avaliação da aprendizagem",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 30,
+   "questions_total_proprio": 30,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 30,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0a87f0dd-b7b5-ae5a-9d45-4f76f4fa6224",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Projeto político-pedagógico",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Projeto político-pedagógico",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b66988b8-f4d7-a597-855d-ce18ca5deddb",
+   "subject": "psicologia_educacao",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Desenvolvimento humano",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Desenvolvimento humano",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 44,
+   "questions_total_proprio": 44,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 19,
+    "medio": 25
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-psicologia_educacao-teoria-T01",
+    "L5-0005-psicologia_educacao-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 44,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "984fbb0b-1dc5-a741-0d30-f723171191a5",
+   "subject": "psicologia_educacao",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Aprendizagem e motivação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Aprendizagem e motivação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 56,
+   "questions_total_proprio": 56,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 16,
+    "medio": 40
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-psicologia_educacao-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 56,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 7,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8156888b-1ea1-0bb8-8457-f6e7a8b8daf5",
+   "subject": "gestao_escolar",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Gestão democrática",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão democrática",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 90,
+   "questions_total_proprio": 90,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 20,
+    "medio": 67
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-gestao_escolar-teoria-T01",
+    "L5-0005-gestao_escolar-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 90,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 11,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e74f2922-3efc-6cbc-2005-ceac1448a6a1",
+   "subject": "gestao_escolar",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Financiamento da educação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Financiamento da educação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-gestao_escolar-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "a653716e-2f08-51a0-819b-cb1913c1c32a",
+   "subject": "legislacao_educacional",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Educação na Constituição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Educação na Constituição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-educ_redoficial-teo-02"
+   ],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "c67d23b6-650a-33d5-292e-2f38f9b25712",
+   "subject": "legislacao_educacional",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "LDB: organização da educação nacional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LDB: organização da educação nacional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 74,
+   "questions_total_proprio": 74,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 21,
+    "medio": 52
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 74,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 9,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f3e095e4-b795-545f-883f-da28621e5574",
+   "subject": "legislacao_educacional",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "ECA e direito à educação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "ECA e direito à educação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "046e1fb4-5b98-879a-e469-d8bfe1335e5e",
+   "subject": "educacao_inclusiva",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Política nacional e LBI",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Política nacional e LBI",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 51,
+   "questions_total_proprio": 51,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 41
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-educacao_inclusiva-teoria-T01",
+    "L5-0005-educacao_inclusiva-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 51,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  },
+  {
+   "catalog_node_id": "959aecdb-8705-43b4-2461-2bcb96f56e77",
+   "subject": "educacao_inclusiva",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "AEE e adaptações curriculares",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "AEE e adaptações curriculares",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 57,
+   "questions_total_proprio": 57,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 8,
+    "medio": 48
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-educacao_inclusiva-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 57,
+   "batch_id": "F-didatica-01",
+   "alvo_cards": 7,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "autor_teoria",
+    "legislacao"
+   ]
+  }
+ ]
+}

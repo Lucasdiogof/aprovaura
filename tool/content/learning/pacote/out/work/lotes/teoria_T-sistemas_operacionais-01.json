@@ -1,0 +1,47 @@
+{
+ "batch_id": "T-sistemas_operacionais-01",
+ "frente": "teoria",
+ "prioridade": "baixa",
+ "unidades_estimadas": 1,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Sistemas de arquivos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistemas de arquivos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "T-sistemas_operacionais-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

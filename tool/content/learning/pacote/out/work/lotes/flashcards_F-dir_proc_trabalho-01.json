@@ -1,0 +1,844 @@
+{
+ "batch_id": "F-dir_proc_trabalho-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 125,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "bd163676-2f1a-4a59-3d09-3173037a4ee4",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Organização e competência da Justiça do Trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Organização e competência da Justiça do Trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "0c7b50dd-f48e-da97-d3f4-320db7d51af9",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Reclamação, audiência e revelia",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Reclamação, audiência e revelia",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_proc_trabalho-teoria-T02"
+   ],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "d362cf47-8540-75d9-de48-0293c378b985",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Provas no processo do trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Provas no processo do trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "e8e1dc83-69b2-535b-5b19-42cc93da94a4",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Procedimentos (ordinário, sumaríssimo)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Procedimentos (ordinário, sumaríssimo)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "74b4b9f2-20b2-4a3f-4d0f-29d092924c82",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Recursos trabalhistas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Recursos trabalhistas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 21
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_proc_trabalho-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "4c7de9cd-d1ad-f886-bb46-df70e2e46eb6",
+   "subject": "dir_proc_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Execução trabalhista",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Execução trabalhista",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 18
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-dir_proc_trabalho-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "5b0517f6-057c-e7db-d406-a059d8560031",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Relação de emprego e sujeitos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Relação de emprego e sujeitos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "fd8068fc-4fa3-4210-dfbd-361b8f0d18f2",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Contrato de trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Contrato de trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "272e46a5-d25f-b3b6-b370-783357a13e77",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Jornada, descansos e férias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Jornada, descansos e férias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 10,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-dir_demais-teo-02"
+   ],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "50235bf0-d033-8fe2-c179-9c7b3704f709",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Remuneração, salário e FGTS",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Remuneração, salário e FGTS",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "f12c254f-9e49-eddf-7a38-a0ede882b494",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Extinção do contrato e verbas rescisórias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Extinção do contrato e verbas rescisórias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "fcde9f6e-28b9-6760-f087-70496a9fb536",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Estabilidades e segurança do trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estabilidades e segurança do trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "28b6c51f-0d2c-1d06-c2b4-43f042e5005c",
+   "subject": "dir_trabalho",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direito coletivo do trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direito coletivo do trabalho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "dd78596b-1de9-6ce5-9776-9bec8d0c4299",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sistema tributário e espécies",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistema tributário e espécies",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "f0c734cc-2c1a-1aa3-fd29-f480cafc7001",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Limitações ao poder de tributar",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Limitações ao poder de tributar",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "ab23925e-af09-3d5a-d4e3-922895efef68",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Competência tributária e repartição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Competência tributária e repartição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "a20e6dd5-dd3b-63b6-c176-ef93963465dc",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Obrigação tributária",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Obrigação tributária",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "6230e706-f6f7-59ac-63a7-f41eebdd5811",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Crédito tributário (constituição, suspensão, extinção)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Crédito tributário (constituição, suspensão, extinção)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-dir_demais-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "9223176d-c306-1001-d413-8b5d7949f6e4",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Impostos em espécie",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Impostos em espécie",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "6bd226c5-ebce-cc37-bbc8-b721228d9233",
+   "subject": "dir_tributario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Administração e processo tributário",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Administração e processo tributário",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 18
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "e767e12d-a8a6-3ed8-ed20-0c2e48e8e3f9",
+   "subject": "direitos_humanos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Teoria geral e gerações de direitos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teoria geral e gerações de direitos",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-direitos_humanos-teoria-T01"
+   ],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "9f1b2d4c-47a1-17ec-778f-5b90a6d12730",
+   "subject": "direitos_humanos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sistema global (ONU)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistema global (ONU)",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-direitos_humanos-compl-04",
+    "L6-T-direitos_humanos-compl-05"
+   ],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "67b6feaf-dde4-e850-ac45-fc5ca720d6e6",
+   "subject": "direitos_humanos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Sistema interamericano",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistema interamericano",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-direitos_humanos-compl-01",
+    "L6-T-direitos_humanos-compl-02",
+    "L6-T-direitos_humanos-compl-03"
+   ],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "19881f9a-f0ad-bc1a-3c53-d0032b8a3df4",
+   "subject": "direitos_humanos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Direitos humanos na ordem constitucional brasileira",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direitos humanos na ordem constitucional brasileira",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 21,
+   "questions_total_proprio": 21,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 8,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-direitos_humanos-teoria-T03",
+    "L6-T-direitos_humanos-compl-06"
+   ],
+   "priority": "alta",
+   "priority_score": 21,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  },
+  {
+   "catalog_node_id": "8e647f45-8de1-eff9-bd28-229904af1e35",
+   "subject": "direitos_humanos",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Grupos vulneráveis e proteção",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Grupos vulneráveis e proteção",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 36,
+   "questions_total_proprio": 36,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 9,
+    "medio": 27
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-direitos_humanos-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 36,
+   "batch_id": "F-dir_proc_trabalho-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "regra_dispositivo",
+    "conceito",
+    "excecao"
+   ]
+  }
+ ]
+}

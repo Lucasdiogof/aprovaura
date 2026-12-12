@@ -1,0 +1,48 @@
+{
+ "batch_id": "T-marketing-01",
+ "frente": "teoria",
+ "prioridade": "baixa",
+ "unidades_estimadas": 1,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "e2e4607e-10ff-fe51-094b-ed9ed3e04381",
+   "subject": "marketing",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceito e evolução do marketing (orientações de mercado)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceito e evolução do marketing (orientações de mercado)",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "T-marketing-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

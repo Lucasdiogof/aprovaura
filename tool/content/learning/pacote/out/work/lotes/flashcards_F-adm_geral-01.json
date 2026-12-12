@@ -1,0 +1,780 @@
+{
+ "batch_id": "F-adm_geral-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 117,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "cc048e8a-5969-7d36-8589-df0fca226532",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Teorias da administração",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Teorias da administração",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-adm_arq-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1ab19bb8-5b65-d43d-c383-6eb25c7bbf52",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Planejamento e estratégia",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Planejamento e estratégia",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "faf25d55-873c-134d-b256-89b4cef5b2ef",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Organização e estruturas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Organização e estruturas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "a97b7f16-ef64-5e9d-c89f-58603e9deb83",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Direção, liderança e motivação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Direção, liderança e motivação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f79eb6b9-2262-98e1-0267-5e23ffb721b0",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Controle e desempenho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controle e desempenho",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "53f98ea7-ca7d-8cd9-e7d8-69d20d382095",
+   "subject": "adm_geral",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Cultura e mudança organizacional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Cultura e mudança organizacional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 2,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "53795db2-a338-2dc1-c513-d6275e40cf3c",
+   "subject": "adm_materiais",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Classificação de materiais e curva ABC",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Classificação de materiais e curva ABC",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 40,
+   "questions_total_proprio": 40,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 39
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-adm_materiais-prod-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 40,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e7443566-47bf-2686-fdbf-331c74291528",
+   "subject": "adm_materiais",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Gestão de estoques (lote econômico, ponto de pedido)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão de estoques (lote econômico, ponto de pedido)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 48,
+   "questions_total_proprio": 48,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 11,
+    "facil": 8,
+    "medio": 29
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-adm_materiais-prod-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 48,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e6d417ad-c041-73d5-2351-a491d6b75aad",
+   "subject": "adm_materiais",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Compras e gestão patrimonial",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Compras e gestão patrimonial",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-adm_materiais-prod-T03"
+   ],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "97b012e8-55b9-58d3-068f-9e786b5f0fb0",
+   "subject": "adm_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Modelos: patrimonialista, burocrático, gerencial",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Modelos: patrimonialista, burocrático, gerencial",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 32,
+   "questions_total_proprio": 32,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 12,
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-adm_publica-teoria-T01"
+   ],
+   "priority": "alta",
+   "priority_score": 32,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "5d9fa199-3eb4-798b-9842-a8648345ab6b",
+   "subject": "adm_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Reforma gerencial e agências",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Reforma gerencial e agências",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 11,
+    "medio": 23
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-adm_publica-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "bcbb41fc-4524-329a-d9d7-854ef7657ebc",
+   "subject": "adm_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Governo digital e transparência",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Governo digital e transparência",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 31,
+   "questions_total_proprio": 31,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 12,
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-adm_publica-compl-04"
+   ],
+   "priority": "alta",
+   "priority_score": 31,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "67b28d70-504c-485a-02a6-70f6cd7f0a6f",
+   "subject": "adm_publica",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Accountability e controle social",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Accountability e controle social",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 9,
+    "medio": 23
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-adm_publica-teoria-T03"
+   ],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "4759f8b3-7c5f-4a79-1c57-b5dd59c24d43",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Princípios orçamentários",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios orçamentários",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1d3228b6-3d86-29ba-c92c-40df9ef9d509",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "PPA, LDO e LOA",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "PPA, LDO e LOA",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "32efa7a5-6e73-6913-354b-2cf037b12d27",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Receita pública",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Receita pública",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "7546642f-f6e5-55ca-8867-a6c88d20c7bb",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Despesa pública e estágios",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Despesa pública e estágios",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "9f5160a2-4057-d568-ac76-dc9e6b341b82",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Créditos adicionais",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Créditos adicionais",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 47,
+   "questions_total_proprio": 47,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 44
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-contab_afo-teo-03"
+   ],
+   "priority": "alta",
+   "priority_score": 47,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 6,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "080c58bd-3c94-a28d-9729-755322767a6f",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Lei de Responsabilidade Fiscal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Lei de Responsabilidade Fiscal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "258ea303-1522-eaa2-6ba9-7dc5f38ccf91",
+   "subject": "afo",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Dívida pública e resultado fiscal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Dívida pública e resultado fiscal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "754be419-189e-5df2-4d77-7802dbf983ea",
+   "subject": "arquivologia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Conceitos e princípios arquivísticos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Conceitos e princípios arquivísticos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 43,
+   "questions_total_proprio": 43,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 38
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 43,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "8ff0813b-4a43-e949-26fa-66e494f8a1f2",
+   "subject": "arquivologia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Gestão documental e teoria das três idades",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão documental e teoria das três idades",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 40,
+   "questions_total_proprio": 40,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 37
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-adm_arq-teo-02"
+   ],
+   "priority": "alta",
+   "priority_score": 40,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "91b820be-c066-7c78-a172-091a80df271c",
+   "subject": "arquivologia",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Classificação e avaliação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Classificação e avaliação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 17
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-adm_geral-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "formula_ou_regra",
+    "comparacao"
+   ]
+  }
+ ]
+}

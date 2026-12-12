@@ -1,0 +1,807 @@
+{
+ "batch_id": "F-informatica-01",
+ "frente": "flashcards",
+ "prioridade": "alta",
+ "unidades_estimadas": 147,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "b950200b-34af-5ac0-0f4b-59634f90809b",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Hardware e software",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Hardware e software",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "dec85a61-08fd-e29b-8e79-5b05fc69c494",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Sistemas operacionais e gerenciamento de arquivos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistemas operacionais e gerenciamento de arquivos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "72877570-14e8-3006-03eb-b1186af23d53",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Editores de texto",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Editores de texto",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "c10973d2-9214-0802-8758-b4ad52a145c6",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Planilhas eletrônicas e fórmulas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Planilhas eletrônicas e fórmulas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 142,
+   "questions_total_proprio": 142,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 128,
+    "medio": 13
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L2-ti_basica-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 142,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 18,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "82c0d954-3711-2da0-0ffe-da5649a9599d",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Internet, navegadores e e-mail",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Internet, navegadores e e-mail",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "5fc20081-edea-a935-26ed-33164d722b44",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Segurança básica, malware e backup",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Segurança básica, malware e backup",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L1-teo-004"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "ce872b72-2c7a-f3c7-0538-79ac2e6367db",
+   "subject": "informatica",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Armazenamento em nuvem e colaboração",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Armazenamento em nuvem e colaboração",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "ac617710-96e1-f490-0166-40660884e045",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Variáveis, tipos e operadores",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Variáveis, tipos e operadores",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 30
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "788912c8-933a-9169-fb64-824c647a8447",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Estruturas de controle",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estruturas de controle",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 40,
+   "questions_total_proprio": 40,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 35,
+    "medio": 5
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 40,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "ab104b33-be73-46cd-ba04-a6f289bcc940",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Funções e recursão",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Funções e recursão",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 41,
+   "questions_total_proprio": 41,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 35,
+    "facil": 1,
+    "medio": 5
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 41,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "aa8c55f6-2d09-63c8-be49-c5e7826f8db3",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Estruturas de dados (listas, pilhas, filas, árvores)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estruturas de dados (listas, pilhas, filas, árvores)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 116,
+   "questions_total_proprio": 116,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 115
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 116,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 14,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "d03e5811-fc3d-d522-e37a-2647b67a680b",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Complexidade de algoritmos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Complexidade de algoritmos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-ti_tecnica-teo-03"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "b6906232-2423-fdf6-0814-e9a42807a812",
+   "subject": "logica_programacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Orientação a objetos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Orientação a objetos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 2,
+   "questions_total_proprio": 2,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 1
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 2,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f53bb85b-48d9-08a8-0ef3-f690aa92c582",
+   "subject": "redes",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Modelos OSI e TCP/IP",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Modelos OSI e TCP/IP",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "e4789204-25f1-f33a-9111-1862bd9fd5b7",
+   "subject": "redes",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Endereçamento IP e sub-redes",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Endereçamento IP e sub-redes",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-ti_tecnica-teo-02"
+   ],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+   "subject": "redes",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Protocolos de aplicação (HTTP, DNS, SMTP)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Protocolos de aplicação (HTTP, DNS, SMTP)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+   "subject": "redes",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Roteamento e comutação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Roteamento e comutação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 82,
+   "questions_total_proprio": 82,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "medio": 80
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 82,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 10,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "fce0d92f-6ff5-454e-840b-aa4226f5ea68",
+   "subject": "redes",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Redes sem fio e segurança de rede",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Redes sem fio e segurança de rede",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3f24c0a0-8987-96ea-db78-2472b9077dca",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Confidencialidade, integridade e disponibilidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Confidencialidade, integridade e disponibilidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "71e00068-71e1-0222-9cf2-8b081eeb379d",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Criptografia, hash e certificação digital",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Criptografia, hash e certificação digital",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 4,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-ti_basica-teo-02"
+   ],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Ameaças, ataques e malware",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ameaças, ataques e malware",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 5,
+    "medio": 10
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "3af42109-8db5-bade-140e-e7624eafc4f3",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Controles de acesso e autenticação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Controles de acesso e autenticação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 19,
+   "questions_total_proprio": 19,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 4,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 19,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "fab6e878-a24f-98e0-a8d1-f46ff17ff31c",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Gestão de riscos e incidentes",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Gestão de riscos e incidentes",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 4,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "59af80e7-e482-8574-a27f-1fa8dbdf64fe",
+   "subject": "seguranca_informacao",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "LGPD",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LGPD",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-ti_basica-teo-03"
+   ],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-informatica-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  }
+ ]
+}

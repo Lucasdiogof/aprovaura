@@ -1,0 +1,4382 @@
+[
+ {
+  "id": "L1-teo-001",
+  "catalog_node_id": "22a3c3fe-5f54-cae6-99c7-671fb97c9414",
+  "subject": "matematica_financeira",
+  "kind": "ficha",
+  "title": "Juros compostos: o juro que rende juro",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-002",
+  "catalog_node_id": "11f3c06b-6af4-c01f-e148-6cc2b4e5989c",
+  "subject": "raciocinio_logico",
+  "kind": "ficha",
+  "title": "Proposições e conectivos lógicos",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R1: revisão humana (perfil exatas/raciocínio lógico): conferir a tabela de precedência no exemplar do Rosen",
+   "recuperacao R1: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-003",
+  "catalog_node_id": "e3c998b1-4236-a9f1-2eed-ba861c007c13",
+  "subject": "estatistica",
+  "kind": "ficha",
+  "title": "Média, mediana e moda: medidas de tendência central",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-004",
+  "catalog_node_id": "5fc20081-edea-a935-26ed-33164d722b44",
+  "subject": "informatica",
+  "kind": "ficha",
+  "title": "Segurança da informação: conceitos e ameaças básicas",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R1: revisão humana (perfil TI)",
+   "recuperacao R1: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-005",
+  "catalog_node_id": "1096ed44-652e-ae4c-49be-d7465d9d1bce",
+  "subject": "computacao_nuvem",
+  "kind": "ficha",
+  "title": "Computação em nuvem: IaaS, PaaS e SaaS",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-007",
+  "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+  "subject": "sistemas_operacionais",
+  "kind": "exemplo_resolvido",
+  "title": "Escalonamento de CPU na prática: tempos médios com FCFS, SJF e Round Robin",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R5: ia_rodada_2 (paridade de revisão)",
+   "recuperacao R5: revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L1-teo-008",
+  "catalog_node_id": "58a55362-1913-1f89-b85b-7986f620b3de",
+  "subject": "arquitetura_computadores",
+  "kind": "ficha",
+  "title": "Representação numérica: binário, hexadecimal e complemento de dois",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil TI) do conteúdo fundido no R5",
+   "recuperacao R0: orquestrador: este arquivo e recuperacao/R5/L1-teo-008.json têm o mesmo source_id; o build carrega os lotes em ordem alfabética e o R5 sobrescreve o R0 (ver R0/_propostas.md)",
+   "recuperacao R0: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-adm_arq-teo-01",
+  "catalog_node_id": "cc048e8a-5969-7d36-8589-df0fca226532",
+  "subject": "adm_geral",
+  "kind": "ficha",
+  "title": "Teorias da administração: do trabalho à burocracia",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-adm_arq-teo-02",
+  "catalog_node_id": "8ff0813b-4a43-e949-26fa-66e494f8a1f2",
+  "subject": "arquivologia",
+  "kind": "ficha",
+  "title": "Teoria das três idades e gestão de documentos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R4: conferir se o Decreto 10.148/2019 (SIGA) trouxe regra própria sobre comissões de avaliação no Executivo federal, após a revogação do art. 18 do Decreto 4.073/2002"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-adm_arq-teo-03",
+  "catalog_node_id": "6b1d952f-3091-bf69-49f0-5dc8dcb741ab",
+  "subject": "etica_servico_publico",
+  "kind": "ficha",
+  "title": "Código de Ética do Servidor (Decreto 1.171/1994): ideias-chave",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R4: conferir resoluções da Comissão de Ética Pública que detalham o rito (ex.: Resolução CEP nº 10/2008, apenas referida na página do Decreto 6.029/2007)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-contab_afo-teo-01",
+  "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+  "subject": "contabilidade_geral",
+  "kind": "ficha",
+  "title": "Estoques: CMV e métodos de custeio",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-contab_afo-teo-02",
+  "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+  "subject": "contabilidade_publica",
+  "kind": "ficha",
+  "title": "Receita e despesa orçamentárias: estágios e restos a pagar",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico/contábil)",
+   "recuperacao R4: conferir no MCASP 11ª ed. a nomenclatura das etapas da receita (planejamento, execução e controle) e dos estágios",
+   "recuperacao R4: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-contab_afo-teo-03",
+  "catalog_node_id": "9f5160a2-4057-d568-ac76-dc9e6b341b82",
+  "subject": "afo",
+  "kind": "ficha",
+  "title": "Créditos adicionais: espécies e fontes de recursos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico/contábil)",
+   "recuperacao R4: conferir a conjugação de saldos de créditos reabertos no superávit financeiro (art. 43, § 2º) com o MCASP 11ª ed.",
+   "recuperacao R4: conferir regras locais de abertura de extraordinário em estados e municípios",
+   "recuperacao R4: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_demais-teo-01",
+  "catalog_node_id": "6230e706-f6f7-59ac-63a7-f41eebdd5811",
+  "subject": "dir_tributario",
+  "kind": "ficha",
+  "title": "Crédito tributário: suspensão, extinção e prazos de decadência e prescrição",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito tributário): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: a página da LC 236/2026 marca o caput do art. 174, §1º, como vetado enquanto a compilação o mostra com incisos I a IX: conferir no DOU de 4/9/2026 a estrutura exata",
+   "recuperacao R4: avaliar acrescentar Súmulas 436 e 555 do STJ e Súmula Vinculante 8 (não citadas nem conferidas nesta sessão) e as alterações do art. 150, §§5º e 6º, pela LC 236/2026"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_demais-teo-02",
+  "catalog_node_id": "272e46a5-d25f-b3b6-b370-783357a13e77",
+  "subject": "dir_trabalho",
+  "kind": "ficha",
+  "title": "Jornada, intervalos e fracionamento de férias",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito do trabalho): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: verificar como a doutrina e o TST estão aplicando a transição da EC 141/2026 (marco de 42 horas e de 40 horas) e o impacto no art. 67 da CLT e no regime 12x36",
+   "recuperacao R4: decidir se a ficha deve citar o art. 8º da EC 141/2026 (exclusão de empregados com diploma superior e salário alto do controle de jornada)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_demais-teo-03",
+  "catalog_node_id": "fcf517fe-cb91-41a0-fe2b-407e437bde3d",
+  "subject": "dir_proc_civil",
+  "kind": "ficha",
+  "title": "Prazos processuais: dias úteis, contagem e prazo em dobro",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, processo civil): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir na fonte oficial o art. 1.003, § 5º (não lido nesta sessão)",
+   "recuperacao R4: conferir se a dobra para a Fazenda no exemplo 2 deve mencionar a contagem do art. 231 para intimação eletrônica"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_privado_penal-teo-01",
+  "catalog_node_id": "a04822d3-1a5a-129a-81f1-451ada66c06e",
+  "subject": "dir_penal",
+  "kind": "ficha",
+  "title": "Iter criminis, tentativa, desistência e concurso de pessoas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito penal): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir o exemplo 4 (comunicabilidade da condição de funcionário público no peculato) e o critério de dosagem da tentativa (proximidade da consumação), que são de construção doutrinária/jurisprudencial"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_privado_penal-teo-02",
+  "catalog_node_id": "91c842e1-4659-3186-8ede-19acbe60bbe3",
+  "subject": "dir_proc_penal",
+  "kind": "ficha",
+  "title": "Prisões e medidas cautelares: flagrante, temporária e preventiva",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, processo penal): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: o Planalto mostra alterações de 2026 no CPP (art. 313, V, pela Lei 15.358/2026; art. 313, VI, pela Lei 15.487/2026; art. 310, caput, pela Lei 15.358/2026, com audiência de custódia por videoconferência): confirmar no texto das leis e decidir se os novos incisos entram na ficha (hoje citados só como 'entre outras')",
+   "recuperacao R4: confirmar no site do STF a tese das ADIs 6.581/6.582 (fonte secundária)",
+   "recuperacao R4: temporária: avaliar menção aos requisitos fixados pelo STF nas ADIs 3.360 e 4.109 (não incluída por falta de verificação)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_privado_penal-teo-03",
+  "catalog_node_id": "34f99e8a-7351-891e-8faf-0a2858722c42",
+  "subject": "dir_civil",
+  "kind": "ficha",
+  "title": "Prescrição e decadência: regras gerais",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito civil): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: art. 206, §6º (prazo de 20 anos incluído por lei recente para reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual) não foi incluído no corpo: conferir lei de origem e se deve entrar",
+   "recuperacao R4: art. 206-A: confirmar se a redação vigente é da Lei 14.195/2021 ou da Lei 14.382/2022"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_publico-teo-01",
+  "catalog_node_id": "20437cac-ebad-29ed-893f-22a0073d8a69",
+  "subject": "dir_constitucional",
+  "kind": "ficha",
+  "title": "Princípios fundamentais da CF/88 (arts. 1º a 4º)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito constitucional): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir arts. 14 e 60, § 4º, III, citados de passagem"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_publico-teo-02",
+  "catalog_node_id": "72dcc0ba-271d-30dd-2f39-6dc31c9ff9b2",
+  "subject": "dir_constitucional",
+  "kind": "ficha",
+  "title": "Controle de constitucionalidade: difuso e concentrado",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito constitucional): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar no acórdão da Rcl 4.335 que a mutação do art. 52, X não foi o fundamento majoritário",
+   "recuperacao R4: confirmar no acórdão das ADIs 3.406/3.470 o alcance da tese (adesão à abstrativização ou não)",
+   "recuperacao R4: conferir enunciado da SV 10 no portal do STF (403 ao acesso automatizado)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-dir_publico-teo-03",
+  "catalog_node_id": "092dd98e-5764-e324-c78d-ad8340d98de9",
+  "subject": "dir_administrativo",
+  "kind": "ficha",
+  "title": "Princípios da Administração Pública (art. 37 e Lei 9.784)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito administrativo): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: avaliar se o caráter taxativo do art. 11 da Lei 8.429 (após Lei 14.230) merece menção à jurisprudência do STF"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-educ_redoficial-teo-01",
+  "catalog_node_id": "324b0005-647c-952f-61d9-7f3605870ba3",
+  "subject": "pedagogia",
+  "kind": "ficha",
+  "title": "Teorias da aprendizagem: Piaget, Vygotsky, Skinner e Ausubel",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-educ_redoficial-teo-02",
+  "catalog_node_id": "a653716e-2f08-51a0-819b-cb1913c1c32a",
+  "subject": "legislacao_educacional",
+  "kind": "ficha",
+  "title": "A educação na Constituição: deveres, vinculação de receitas e federalismo",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "recuperacao R4: texto do art. 208, III ainda usa 'portadores de deficiência'; revisor decide se mantém a observação",
+   "recuperacao R4: jurisprudência do STF sobre creche como direito exigível não incluída (não pesquisada nesta rodada)",
+   "recuperacao R4: revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-educ_redoficial-teo-03",
+  "catalog_node_id": "2d9e6bf0-3a51-7b17-c6df-71c4c17eae8e",
+  "subject": "redacao_oficial",
+  "kind": "ficha",
+  "title": "Pronomes de tratamento e fechos na correspondência oficial",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana jurídica (vigência do Decreto nº 9.758/2019 e eventuais normas posteriores)",
+   "recuperacao R4: revisão humana (perfil: Redação oficial)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-estat_econ-teo-01",
+  "catalog_node_id": "4d8f0057-308e-9a66-2a0c-eff6aa449ff1",
+  "subject": "estatistica",
+  "kind": "ficha",
+  "title": "Variância e desvio padrão: medindo o quanto os dados se espalham",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-estat_econ-teo-02",
+  "catalog_node_id": "018c0998-41ed-04ae-d617-ee91ad64ab2a",
+  "subject": "estatistica",
+  "kind": "ficha",
+  "title": "Probabilidade condicional e teorema de Bayes",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-estat_econ-teo-03",
+  "catalog_node_id": "1cdd89c4-a4a7-afbd-7692-658a61f22db8",
+  "subject": "economia",
+  "kind": "ficha",
+  "title": "Oferta, demanda e elasticidade: como o preço se forma",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora",
+   "recuperacao R2: decidir com a ficha de elasticidade do mesmo nó a ordem de leitura (esta como base, aquela como aprofundamento)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_concurso-teo-01",
+  "catalog_node_id": "62b3725b-9911-11b5-8865-7b740b17199d",
+  "subject": "raciocinio_logico",
+  "kind": "ficha",
+  "title": "Tabelas-verdade e equivalências lógicas",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_concurso-teo-02",
+  "catalog_node_id": "4cdcb433-c339-66cd-27db-b280baf1b4ba",
+  "subject": "raciocinio_logico",
+  "kind": "ficha",
+  "title": "Argumentos: validade, modus ponens e falácias",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_concurso-teo-03",
+  "catalog_node_id": "e627e51b-81f3-d81a-e301-edef66c414a6",
+  "subject": "matematica_financeira",
+  "kind": "ficha",
+  "title": "Taxas equivalentes, nominais, efetivas e reais",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_hum_ex-teo-01",
+  "catalog_node_id": "a8a0b1df-a556-4d34-ac80-99f5e750921e",
+  "subject": "matematica",
+  "kind": "ficha",
+  "title": "Função quadrática: parábola, raízes e vértice",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_hum_ex-teo-02",
+  "catalog_node_id": "184775e6-5bcb-4648-80d5-e7d97ee02af7",
+  "subject": "matematica",
+  "kind": "ficha",
+  "title": "Probabilidade condicional e teorema de Bayes",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-exatas_hum_ex-teo-03",
+  "catalog_node_id": "03fd0820-41a9-5f12-ae35-299579f84f9a",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Teoria do conhecimento: o que é saber e de onde vem o saber",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-gestao_lic-teo-01",
+  "catalog_node_id": "88e5b5f3-a42a-b6be-98f0-a0b49a9b8b47",
+  "subject": "licitacoes_contratos",
+  "kind": "ficha",
+  "title": "Contratação direta: dispensa e inexigibilidade",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, licitações e contratos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: valores do art. 75 mudam a cada 1º de janeiro: atualizar a ficha quando sair o decreto para 2027 (expires_at 2027-11-27)",
+   "recuperacao R4: verificar o que foi decidido na ADI 6890 sobre o art. 75, VIII (vedação de recontratação)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-humanas_ex-teo-01",
+  "catalog_node_id": "ad10464d-0d11-4255-9fef-d341a0f856d6",
+  "subject": "historia",
+  "kind": "ficha",
+  "title": "Brasil Colonial: açúcar, ouro e o pacto colonial",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-humanas_ex-teo-02",
+  "catalog_node_id": "787ccefa-e009-4971-bcd0-35b20ba3b4bd",
+  "subject": "geografia",
+  "kind": "ficha",
+  "title": "Biomas do Brasil: os seis biomas continentais e o Sistema Costeiro-Marinho",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Geografia)",
+   "recuperacao R2: abrir o PDF do IBGE (liv101676) para conferir série e definição literal de bioma",
+   "recuperacao R2: IBGE revisou limites Mata Atlântica/Cerrado em 2025: conferir se os percentuais de 2019 mudaram",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-humanas_ex-teo-03",
+  "catalog_node_id": "51245ff4-3bc7-ffb7-f8f3-faf5eee5fa27",
+  "subject": "atualidades",
+  "kind": "ficha",
+  "title": "Clima e acordos internacionais: do Protocolo de Montreal ao Acordo de Paris",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-linguagens_ex-teo-01",
+  "catalog_node_id": "bab8c7fa-d87c-40af-9233-15430973131c",
+  "subject": "portugues",
+  "kind": "ficha",
+  "title": "Concordância verbal: o verbo acompanha o sujeito",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-linguagens_ex-teo-02",
+  "catalog_node_id": "3b8260fc-beeb-554b-8d8c-779f743b0be7",
+  "subject": "ingles",
+  "kind": "ficha",
+  "title": "Tempos verbais em inglês: simple past, present perfect e past perfect",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-linguagens_ex-teo-03",
+  "catalog_node_id": "d4284e49-2e73-550b-b182-9d95e7a2c30e",
+  "subject": "espanhol",
+  "kind": "ficha",
+  "title": "Ser e estar em espanhol: identidade, localização e estados",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-natureza_ex-teo-01",
+  "catalog_node_id": "4c802fad-3592-4adb-9031-5b7f4cf48fe0",
+  "subject": "biologia",
+  "kind": "ficha",
+  "title": "Mitose e meiose: o que muda no número de cromossomos",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-natureza_ex-teo-02",
+  "catalog_node_id": "f394659b-6de0-4d60-a1bf-4935db2b35b5",
+  "subject": "fisica",
+  "kind": "ficha",
+  "title": "Trabalho de uma força e conservação da energia mecânica",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-natureza_ex-teo-03",
+  "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+  "subject": "quimica",
+  "kind": "ficha",
+  "title": "Estequiometria: mol, proporção, rendimento e limitante",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_basica-teo-01",
+  "catalog_node_id": "c10973d2-9214-0802-8758-b4ad52a145c6",
+  "subject": "informatica",
+  "kind": "ficha",
+  "title": "Planilhas: referências e funções essenciais",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_basica-teo-02",
+  "catalog_node_id": "71e00068-71e1-0222-9cf2-8b081eeb379d",
+  "subject": "seguranca_informacao",
+  "kind": "ficha",
+  "title": "Criptografia, hash e assinatura digital",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_basica-teo-03",
+  "catalog_node_id": "59af80e7-e482-8574-a27f-1fa8dbdf64fe",
+  "subject": "seguranca_informacao",
+  "kind": "ficha",
+  "title": "LGPD aplicada à TI: papéis, segurança e incidentes",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana: vigência da LGPD e texto integral da Resolução CD/ANPD nº 15/2024",
+   "recuperacao R4: conferir com o revisor se o novo título e o recorte X1 atendem às trilhas que usam esta unidade",
+   "recuperacao R4: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_tecnica-teo-01",
+  "catalog_node_id": "e1601fec-106b-1f00-b60e-a4932df22fbd",
+  "subject": "banco_dados",
+  "kind": "ficha",
+  "title": "Transações e propriedades ACID",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_tecnica-teo-02",
+  "catalog_node_id": "e4789204-25f1-f33a-9111-1862bd9fd5b7",
+  "subject": "redes",
+  "kind": "ficha",
+  "title": "Endereçamento IPv4 e sub-redes",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L2-ti_tecnica-teo-03",
+  "catalog_node_id": "d03e5811-fc3d-d522-e37a-2647b67a680b",
+  "subject": "logica_programacao",
+  "kind": "ficha",
+  "title": "Complexidade de algoritmos",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-adm_materiais-prod-T01",
+  "catalog_node_id": "53795db2-a338-2dc1-c513-d6275e40cf3c",
+  "subject": "adm_materiais",
+  "kind": "ficha",
+  "title": "Classificação ABC e XYZ",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/logística)",
+   "recuperacao R3: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-adm_materiais-prod-T02",
+  "catalog_node_id": "e7443566-47bf-2686-fdbf-331c74291528",
+  "subject": "adm_materiais",
+  "kind": "ficha",
+  "title": "Lote econômico, ponto de pedido e estoque de segurança",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/logística)",
+   "recuperacao R3: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-adm_materiais-prod-T03",
+  "catalog_node_id": "e6d417ad-c041-73d5-2351-a491d6b75aad",
+  "subject": "adm_materiais",
+  "kind": "ficha",
+  "title": "Compras, recebimento e gestão patrimonial",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/logística + jurídico (licitações))",
+   "recuperacao R3: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R3: vigência dos dispositivos citados até expires_at (2027-12-10)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-arquitetura_computadores-prod-T02",
+  "catalog_node_id": "94de1074-c532-86e3-87c2-1b23b7688488",
+  "subject": "arquitetura_computadores",
+  "kind": "ficha",
+  "title": "Desempenho, pipeline e cache",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil TI)",
+   "recuperacao R3: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-arquitetura_computadores-prod-T03",
+  "catalog_node_id": "1bc0186a-7aae-1267-3121-2ce284939b01",
+  "subject": "arquitetura_computadores",
+  "kind": "ficha",
+  "title": "E/S, DMA, interrupções e barramentos",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil TI)",
+   "recuperacao R3: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-auditoria-teoria-T01",
+  "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+  "subject": "auditoria",
+  "kind": "ficha",
+  "title": "Planejamento, risco de auditoria e materialidade",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R4: verificar_fonte resolvido por leitura dos textos oficiais; aguarda confirmação humana",
+   "recuperacao R4: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-auditoria-teoria-T02",
+  "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+  "subject": "auditoria",
+  "kind": "ficha",
+  "title": "Evidência de auditoria e papéis de trabalho",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R4: NBC TA 530: texto oficial não lido (só lista do CFC)",
+   "recuperacao R4: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-auditoria-teoria-T03",
+  "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+  "subject": "auditoria",
+  "kind": "ficha",
+  "title": "Relatório de auditoria e tipos de opinião",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R4: NBC TA 570 vigente até 2026 (redação anterior à R1) não lida; conferir se a NBC TA 700/701/705/706 sofreram alterações de conformidade junto com a 570 (R1)",
+   "recuperacao R4: referência do TCU (NAT) não verificada: conferir edição e itens sobre achados",
+   "recuperacao R4: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-ciencia_dados_ia-teoria-T01",
+  "catalog_node_id": "216afade-1e2c-367f-4d62-3399db2a2ddb",
+  "subject": "ciencia_dados_ia",
+  "kind": "ficha",
+  "title": "Mineração de dados: processo CRISP-DM e tarefas principais",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-ciencia_dados_ia-teoria-T02",
+  "catalog_node_id": "b85bbdfc-4894-43ea-30ee-e72d3f16967b",
+  "subject": "ciencia_dados_ia",
+  "kind": "ficha",
+  "title": "Aprendizado de máquina: paradigmas, sobreajuste e métricas",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-ciencia_dados_ia-teoria-T03",
+  "catalog_node_id": "d90739da-dd59-f14e-13f8-0af2680f41e5",
+  "subject": "ciencia_dados_ia",
+  "kind": "ficha",
+  "title": "Ética e uso responsável de IA: viés, transparência, privacidade e governança",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil TI) com conferência jurídica dos trechos da LGPD",
+   "recuperacao R4: reconferir a situação do PL 2338/2023 e dos prazos do Regulamento (UE) 2024/1689 na data da revisão",
+   "recuperacao R4: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-computacao_nuvem-teoria-T01",
+  "catalog_node_id": "1096ed44-652e-ae4c-49be-d7465d9d1bce",
+  "subject": "computacao_nuvem",
+  "kind": "ficha",
+  "title": "Características essenciais e modelos de serviço (SaaS, PaaS, IaaS)",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-computacao_nuvem-teoria-T02",
+  "catalog_node_id": "1096ed44-652e-ae4c-49be-d7465d9d1bce",
+  "subject": "computacao_nuvem",
+  "kind": "ficha",
+  "title": "Modelos de implantação: privada, comunitária, pública e híbrida",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R1: revisão humana (perfil TI)",
+   "recuperacao R1: conferir sobreposição com L1-teo-005, que também lista os modelos de implantação (ver _propostas.md do R1)",
+   "recuperacao R1: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-computacao_nuvem-teoria-T03",
+  "catalog_node_id": "a5d0996e-80b9-948a-619b-d6fb4b300964",
+  "subject": "computacao_nuvem",
+  "kind": "ficha",
+  "title": "Virtualização com hipervisor e contêineres: diferenças",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-conhecimentos_bancarios-teoria-T01",
+  "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+  "subject": "conhecimentos_bancarios",
+  "kind": "ficha",
+  "title": "SFN: órgãos normativos, supervisores e operadores",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico (direito bancário/regulatório))",
+   "recuperacao R4: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R4: conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)",
+   "recuperacao R4: vigência dos dispositivos citados até expires_at (2027-12-10)",
+   "recuperacao R4: conferir se houve nova mudança na composição do CMN após a Lei 14.600/2023"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (3)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-conhecimentos_bancarios-teoria-T02",
+  "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+  "subject": "conhecimentos_bancarios",
+  "kind": "ficha",
+  "title": "Instituição financeira e produtos bancários básicos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico (direito bancário/regulatório))",
+   "recuperacao R4: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R4: vigência dos dispositivos citados até expires_at (2027-12-10)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-conhecimentos_bancarios-teoria-T03",
+  "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+  "subject": "conhecimentos_bancarios",
+  "kind": "ficha",
+  "title": "Prevenção à lavagem de dinheiro (PLD/FT) no sistema bancário",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico (direito penal econômico/PLD))",
+   "recuperacao R4: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R4: vigência dos dispositivos citados até expires_at (2027-12-10)",
+   "recuperacao R4: acompanhar novas alterações da Circular BCB 3.978/2020 (última vista: Res. BCB 591/2026)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-contabilidade_custos-prod-T01",
+  "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+  "subject": "contabilidade_custos",
+  "kind": "ficha",
+  "title": "Classificação de custos",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R3: conferir na 12ª ed. de Martins se a terminologia (gasto, custo, despesa, perda) segue igual",
+   "recuperacao R3: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-contabilidade_custos-prod-T02",
+  "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+  "subject": "contabilidade_custos",
+  "kind": "ficha",
+  "title": "Custeio por absorção × variável",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R3: conferir no PDF oficial do CPC 16 (R1) os itens 12, 13 e 16 (capacidade normal, ociosidade, desperdícios anormais)",
+   "recuperacao R3: legislação fiscal (custo integrado de produção no RIR/2018) não citada; avaliar se o nó deve tratá-la",
+   "recuperacao R3: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-contabilidade_custos-prod-T03",
+  "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+  "subject": "contabilidade_custos",
+  "kind": "ficha",
+  "title": "Ponto de equilíbrio e margem de contribuição",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: contábil-auditoria)",
+   "recuperacao R3: variação de autores no ponto financeiro (amortização de dívidas) apenas mencionada",
+   "recuperacao R3: revisão feita por agente IA; não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_eleitoral-prod-T01",
+  "catalog_node_id": "201063f4-8a3e-a173-47e1-1026f58bc0bc",
+  "subject": "dir_eleitoral",
+  "kind": "ficha",
+  "title": "Órgãos da Justiça Eleitoral e recursos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão jurídica humana (perfil: jurídico, direito eleitoral): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_eleitoral-prod-T02",
+  "catalog_node_id": "58f2cc9d-6170-a1c2-511d-280fdba44956",
+  "subject": "dir_eleitoral",
+  "kind": "ficha",
+  "title": "Condições de elegibilidade e inelegibilidade reflexa",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão jurídica humana (perfil: jurídico, direito eleitoral): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R3: LC 219/2025: conferir alínea por alínea o novo termo inicial da contagem e o art. 26-E (aplicação a casos pretéritos); há ADI no STF (segundo fonte secundária, ADI 7.881) sem resultado conhecido",
+   "recuperacao R3: conferir § 11 do art. 14 (segredo de justiça na AIME)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_eleitoral-prod-T03",
+  "catalog_node_id": "9d07e85e-5c62-710c-b383-4807b5a2674c",
+  "subject": "dir_eleitoral",
+  "kind": "ficha",
+  "title": "Propaganda eleitoral e financiamento: regras-chave da Lei 9.504/97",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão jurídica humana (perfil: jurídico, direito eleitoral): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R3: conferir revogação do art. 81 da Lei 9.504 pela Lei 13.165/2015 (não lido nesta sessão)",
+   "recuperacao R3: conferir resoluções do TSE para a próxima eleição (2026 já ocorrida; 2028 municipal)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_empresarial-teoria-T01",
+  "catalog_node_id": "b6e81cc9-7ee4-8b9e-8cd4-e5342ed16331",
+  "subject": "dir_empresarial",
+  "kind": "ficha",
+  "title": "Empresário e estabelecimento empresarial",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir a afirmação de que a falta de registro não afasta a condição de empresário (irregularidade) segundo a doutrina e os enunciados adotados no material"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_empresarial-teoria-T02",
+  "catalog_node_id": "87df3e43-096a-87c7-45d4-e5bbe8d6534f",
+  "subject": "dir_empresarial",
+  "kind": "ficha",
+  "title": "Sociedades: simples, empresária, em comum e responsabilidade dos sócios",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: exemplo 2 (limitada): conferir ressalva sobre hipóteses legais de responsabilização pessoal (desconsideração etc.), mantida genérica"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_empresarial-teoria-T03",
+  "catalog_node_id": "5a81f62c-7c0b-27a8-ab3e-2c6b93f9d7b4",
+  "subject": "dir_empresarial",
+  "kind": "ficha",
+  "title": "Títulos de crédito: conceito, princípios e aval",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir na fonte oficial o art. 30 da LUG (Anexo I do Decreto 57.663/1966) e as reservas do Anexo II quanto a aval"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_internacional_publico-teoria-T01",
+  "catalog_node_id": "59dd294c-3a89-8ff5-8fe2-7a1ee8c37e69",
+  "subject": "dir_internacional_publico",
+  "kind": "ficha",
+  "title": "Fontes do DIP e tratados: Estatuto da CIJ e Convenção de Viena de 1969",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito internacional público): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir a afirmação doutrinária de que não há hierarquia formal entre as fontes do art. 38 e os critérios de solução de conflitos"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_internacional_publico-teoria-T02",
+  "catalog_node_id": "a67426cb-f85f-43bf-de8b-666838df3063",
+  "subject": "dir_internacional_publico",
+  "kind": "ficha",
+  "title": "Sujeitos do DIP: Estado, organizações internacionais e indivíduo",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito internacional público): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir o texto dos arts. 1º e 3º da Convenção de Montevidéu em fonte legível (verificação parcial)",
+   "recuperacao R4: verificar se o Brasil é parte da Convenção de Montevidéu de 1933 antes de qualquer afirmação sobre vinculação brasileira (a ficha a usa só como referência doutrinária dos requisitos do Estado)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_internacional_publico-teoria-T03",
+  "catalog_node_id": "66e173de-d46e-2508-55b3-b1f5893f7f14",
+  "subject": "dir_internacional_publico",
+  "kind": "ficha",
+  "title": "Responsabilidade internacional do Estado (Artigos da CDI de 2001)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito internacional público): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir a afirmação de que os Artigos refletem em grande parte o costume internacional (doutrinária)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_previdenciario-teoria-T01",
+  "catalog_node_id": "694c1d71-5af0-e00c-3bfb-4c256d0bcbe2",
+  "subject": "dir_previdenciario",
+  "kind": "ficha",
+  "title": "Seguridade social: conceito e objetivos do art. 194 da CF",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_previdenciario-teoria-T02",
+  "catalog_node_id": "f229a0e1-1ca0-bead-8896-105cd5f578ad",
+  "subject": "dir_previdenciario",
+  "kind": "ficha",
+  "title": "Dependentes do RGPS: classes e prova da dependência (Lei 8.213, art. 16)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir a redação do art. 77, §2º, V, c, da Lei 8.213/1991, citado no §6º"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_previdenciario-teoria-T03",
+  "catalog_node_id": "49ec9e39-7c00-59c4-d8cb-1cc820efe962",
+  "subject": "dir_previdenciario",
+  "kind": "ficha",
+  "title": "Financiamento da seguridade e regras do art. 195 da CF",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: avaliar a inclusão do precedente do STF sobre a natureza de imunidade do art. 195, §7º, e a exigência de lei complementar (provável Tema 32 da repercussão geral, não conferido nesta sessão)",
+   "recuperacao R4: acompanhar se a lei complementar da CBS confirmou a extinção de PIS/Cofins em 2027 sem alteração do cronograma"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_proc_trabalho-teoria-T01",
+  "catalog_node_id": "74b4b9f2-20b2-4a3f-4d0f-29d092924c82",
+  "subject": "dir_proc_trabalho",
+  "kind": "ficha",
+  "title": "Recursos trabalhistas: cabimento e prazos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar na CLT compilada a redação vigente dos arts. 893, 896 (alíneas b e c), 897 (a e b), 897-A caput e 899 caput e §1º"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_proc_trabalho-teoria-T02",
+  "catalog_node_id": "0c7b50dd-f48e-da97-d3f4-320db7d51af9",
+  "subject": "dir_proc_trabalho",
+  "kind": "ficha",
+  "title": "Audiência trabalhista: ausência das partes, arquivamento e revelia",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar na CLT compilada a redação vigente dos arts. 843 caput, §§1º e 2º, 844 caput, 846, 847 caput e 850",
+   "recuperacao R4: conferir no acórdão da ADI 5.766 a data e o alcance (alegada condição de intimação prévia) quanto ao art. 844, §2º"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-dir_proc_trabalho-teoria-T03",
+  "catalog_node_id": "4c7de9cd-d1ad-f886-bb46-df70e2e46eb6",
+  "subject": "dir_proc_trabalho",
+  "kind": "ficha",
+  "title": "Execução trabalhista: citação, garantia do juízo e embargos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R1: revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R1: confirmar na CLT compilada a redação vigente dos arts. 884 caput e §1º, 889 e 897, a (conferidos só por fonte secundária)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-educacao_inclusiva-teoria-T01",
+  "catalog_node_id": "046e1fb4-5b98-879a-e469-d8bfe1335e5e",
+  "subject": "educacao_inclusiva",
+  "kind": "ficha",
+  "title": "LBI: conceito de pessoa com deficiência e direito à educação inclusiva",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência) + educação especial",
+   "recuperacao R4: ia_rodada_2 por outro agente, se exigida pelo pipeline",
+   "recuperacao R4: conferir se o art. 2º §1º (avaliação biopsicossocial) já tem regulamentação aplicável em vigor (Decreto 11.063/2022 citado na página) — a ficha só descreve o que a lei prevê",
+   "recuperacao R4: ADI 5357 (STF, escolas privadas e LBI) não citada por não ter sido conferida; revisor pode incluir",
+   "recuperacao R4: Revisão por agente de IA não equivale a revisão humana; ficha permanece pendente de revisão humana."
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-educacao_inclusiva-teoria-T02",
+  "catalog_node_id": "046e1fb4-5b98-879a-e469-d8bfe1335e5e",
+  "subject": "educacao_inclusiva",
+  "kind": "ficha",
+  "title": "Educação especial na LDB e no sistema regular de ensino",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R1: revisão humana — perfil: jurídico (legislação educacional, vigência) + educação especial",
+   "recuperacao R1: ia_rodada_2 independente (paridade de revisão) sobre a versão corrigida",
+   "recuperacao R1: ADI 6590: conferir no portal do STF data do referendo e desfecho (perda de objeto) — só fonte secundária",
+   "recuperacao R1: Política Nacional de 2008: localizar cópia oficial MEC; só cópias de terceiros",
+   "recuperacao R1: Decreto 12.773/2025: texto próprio não aberto; alterações conferidas pela página compilada do Decreto 12.686/2025",
+   "recuperacao R1: nó: ficha está no nó 'Política nacional e LBI' junto com a T01 (LBI); conteúdo é LDB/educação especial; avaliar se o nó deveria ser específico (proposta, não aplicada)",
+   "recuperacao R1: Revisão por agente de IA não equivale a revisão humana; ficha permanece pendente de revisão humana."
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-educacao_inclusiva-teoria-T03",
+  "catalog_node_id": "959aecdb-8705-43b4-2461-2bcb96f56e77",
+  "subject": "educacao_inclusiva",
+  "kind": "ficha",
+  "title": "AEE e adaptações razoáveis: conceitos e aplicação",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência) + educação especial",
+   "recuperacao R4: ia_rodada_2 por outro agente, se exigida pelo pipeline",
+   "recuperacao R4: Resolução CNE/CEB 4/2009: só fonte secundária; conferir vigência/compatibilidade com o Decreto 12.686/2025",
+   "recuperacao R4: Decreto 12.773/2025: texto próprio não aberto; redação dos arts. 11-12 conferida pela página compilada",
+   "recuperacao R4: 'adaptações curriculares' descritas em linguagem pedagógica geral, sem dispositivo específico; revisor de educação especial deve validar",
+   "recuperacao R4: Revisão por agente de IA não equivale a revisão humana; ficha permanece pendente de revisão humana."
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-engenharia_software-teoria-T01",
+  "catalog_node_id": "7425d7d1-4c38-664f-3ade-6a1df232ff55",
+  "subject": "engenharia_software",
+  "kind": "ficha",
+  "title": "Scrum: papéis, eventos e artefatos",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-engenharia_software-teoria-T02",
+  "catalog_node_id": "ed44b06b-e8c1-ddb9-0ef4-c7f4276250a9",
+  "subject": "engenharia_software",
+  "kind": "ficha",
+  "title": "Níveis e técnicas de teste de software",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-engenharia_software-teoria-T03",
+  "catalog_node_id": "b4f7a31e-3aa0-7cee-8d7b-ab0881fe2844",
+  "subject": "engenharia_software",
+  "kind": "ficha",
+  "title": "Requisitos funcionais e não funcionais",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_escolar-teoria-T01",
+  "catalog_node_id": "8156888b-1ea1-0bb8-8457-f6e7a8b8daf5",
+  "subject": "gestao_escolar",
+  "kind": "ficha",
+  "title": "Gestão democrática do ensino público: base legal e instrumentos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "recuperacao R4: revisão humana — perfil: gestão educacional (conselhos escolares)",
+   "recuperacao R4: conferir se há regulamentação federal ou parecer do CNE posterior à Lei 14.644/2023 que afete o texto",
+   "recuperacao R4: Lei 15.388/2026: confirmar o número do inciso do art. 4º (X) no texto oficial publicado no DOU",
+   "recuperacao R4: revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_escolar-teoria-T02",
+  "catalog_node_id": "8156888b-1ea1-0bb8-8457-f6e7a8b8daf5",
+  "subject": "gestao_escolar",
+  "kind": "ficha",
+  "title": "Projeto político-pedagógico e a incumbência dos estabelecimentos de ensino",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "recuperacao R4: revisão humana — perfil: gestão educacional (PPP e organização escolar)",
+   "recuperacao R4: art. 12, VIII (redação da Lei 15.231/2025) resumido sem o critério numérico de faltas; revisor pode decidir se detalha",
+   "recuperacao R4: revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_escolar-teoria-T03",
+  "catalog_node_id": "e74f2922-3efc-6cbc-2005-ceac1448a6a1",
+  "subject": "gestao_escolar",
+  "kind": "ficha",
+  "title": "Financiamento da educação: vinculação constitucional e Fundeb",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "recuperacao R4: revisão humana — perfil: financiamento educacional (Fundeb, MDE)",
+   "recuperacao R4: efeitos da LC 227/2026 (IBS na cesta do Fundeb) não tratados no texto",
+   "recuperacao R4: meta de financiamento do PNE 2026 (Objetivo 17, Lei 15.388/2026) não lida; avaliar se deve entrar",
+   "recuperacao R4: revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_processos_qualidade-prod-T01",
+  "catalog_node_id": "8683c9c3-db74-0a2d-f387-7fa0e59790f6",
+  "subject": "gestao_processos_qualidade",
+  "kind": "ficha",
+  "title": "Mapeamento e modelagem de processos: AS-IS, TO-BE, SIPOC e BPMN",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (revisão independente)",
+   "recuperacao R3: OMG conferida por busca (site bloqueia leitura automatizada)",
+   "recuperacao R3: BPM CBOK em português sem ISBN localizado (parcial)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_processos_qualidade-prod-T02",
+  "catalog_node_id": "04dfc6d2-e36b-c417-e37e-18f72ad41303",
+  "subject": "gestao_processos_qualidade",
+  "kind": "ficha",
+  "title": "Ferramentas da qualidade: PDCA, Pareto e Ishikawa",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (revisão independente)",
+   "recuperacao R3: Campos, Deming e Juran conferidos por edição/ISBN, não por capítulo (parcial)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-gestao_processos_qualidade-prod-T03",
+  "catalog_node_id": "31074712-17d8-a105-d4e6-7fc6e90020bd",
+  "subject": "gestao_processos_qualidade",
+  "kind": "ficha",
+  "title": "Indicadores e melhoria contínua",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (revisão independente)",
+   "recuperacao R3: Juran conferido por edição/ISBN, não por capítulo (parcial)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-governanca_ti-teoria-T01",
+  "catalog_node_id": "044aa6ca-f807-c2b6-4940-c3077eeb3e04",
+  "subject": "governanca_ti",
+  "kind": "ficha",
+  "title": "Governança versus gestão de TI (princípio do COBIT)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil TI/governança)",
+   "recuperacao R4: confirmar no material do COBIT 7 se a contagem de objetivos e domínios mudou em relação ao COBIT 2019",
+   "recuperacao R4: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-governanca_ti-teoria-T02",
+  "catalog_node_id": "45bb7585-a27d-ecd7-0543-6b1b0ebc48bc",
+  "subject": "governanca_ti",
+  "kind": "ficha",
+  "title": "ITIL 4: valor, cadeia de valor e práticas de gestão de serviços",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil TI/ITSM)",
+   "recuperacao R4: conferir no livro oficial as definições do ITIL 4 e a edição vigente da ISO/IEC 20000-1",
+   "recuperacao R4: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-governanca_ti-teoria-T03",
+  "catalog_node_id": "6c294ef4-afb2-73eb-d908-3e6c9b248f83",
+  "subject": "governanca_ti",
+  "kind": "ficha",
+  "title": "Contratação de soluções de TI na Administração Pública: fases e documentos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana: conferir vigência da IN SGD/ME 94/2022 e eventuais alterações no DOU na data da revisão",
+   "recuperacao R4: a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-legislacao_especifica-teoria-T01",
+  "catalog_node_id": "b4354f78-c19f-4674-2ede-6153e7f18e03",
+  "subject": "legislacao_especifica",
+  "kind": "ficha",
+  "title": "Lei 8.112/1990: penalidades disciplinares e prescrição",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "recuperacao R4: conferir o enunciado integral da Súmula 635/STJ na fonte oficial (SCON bloqueou acesso automatizado)",
+   "recuperacao R4: arts. 134 e 135 da Lei 8.112 (cassação/destituição) não abertos especificamente; descrição sintética na tabela",
+   "recuperacao R4: revisor pode avaliar se convém mencionar a ADPF 418 (constitucionalidade da cassação de aposentadoria), indicada só como nota no compilado",
+   "recuperacao R4: revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-legislacao_especifica-teoria-T02",
+  "catalog_node_id": "b9415f2a-7ae6-33ac-abe2-5512836c45cd",
+  "subject": "legislacao_especifica",
+  "kind": "ficha",
+  "title": "Lei de Acesso à Informação (Lei 12.527/2011): prazos e classificação",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "recuperacao R4: Decreto 7.724/2012 (contagem de prazos e regulamentação federal) não citado nem conferido; revisor pode avaliar se a contagem do exemplo (prazos corridos, exclusão do dia inicial) deve ser explicitada",
+   "recuperacao R4: arts. 8º-A e 8º-B (Lei 15.141/2025) não incorporados; avaliar relevância para a matéria",
+   "recuperacao R4: conteúdo de LAI também aparece, sob o ângulo de accountability, em ficha de Administração Pública (R5); sem duplicação textual, mas o revisor pode conferir sobreposição temática",
+   "recuperacao R4: revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-legislacao_especifica-teoria-T03",
+  "catalog_node_id": "b9415f2a-7ae6-33ac-abe2-5512836c45cd",
+  "subject": "legislacao_especifica",
+  "kind": "ficha",
+  "title": "LGPD (Lei 13.709/2018): conceitos, agentes e direitos do titular",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "recuperacao R4: confirmar com o revisor jurídico a redação vigente do art. 55-A após a Lei 15.352/2026 e se há regulamentação posterior relevante (mudança recente, de 2026)",
+   "recuperacao R4: art. 65 (vigência escalonada da LGPD) não lido; não citado no corpo",
+   "recuperacao R4: exemplo resolvido usa art. 11 II b para laudo de aluno: revisor pode avaliar se tutela da saúde (II f) ou obrigação legal (II a, legislação de acessibilidade) seria fundamento mais preciso",
+   "recuperacao R4: revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-logistica-teoria-T01",
+  "catalog_node_id": "6f50c0be-6270-2d3d-4899-5b3d719806dd",
+  "subject": "logistica",
+  "kind": "ficha",
+  "title": "Cadeia de suprimentos: fluxos, agentes e efeito chicote",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/logística)",
+   "recuperacao R2: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R2: conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-logistica-teoria-T02",
+  "catalog_node_id": "c8247678-077c-e33e-0926-085672b7c5f1",
+  "subject": "logistica",
+  "kind": "ficha",
+  "title": "Modais de transporte: características, escolha e custo de frete",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-logistica-teoria-T03",
+  "catalog_node_id": "f496f60d-17a3-67f4-445d-433eab1521fa",
+  "subject": "logistica",
+  "kind": "ficha",
+  "title": "Armazenagem, estoques e distribuição: layout, giro, cross-docking",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/logística)",
+   "recuperacao R2: revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "recuperacao R2: conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-politicas_publicas-teoria-T01",
+  "catalog_node_id": "0b2ed8fe-27e1-4032-29f4-633f3700c651",
+  "subject": "politicas_publicas",
+  "kind": "ficha",
+  "title": "Ciclo de políticas públicas (policy cycle)",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-politicas_publicas-teoria-T02",
+  "catalog_node_id": "ac7c3bd7-1864-7a20-b33b-568bf945d283",
+  "subject": "politicas_publicas",
+  "kind": "ficha",
+  "title": "Monitoramento e avaliação de políticas públicas",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-politicas_publicas-teoria-T03",
+  "catalog_node_id": "dec9e9dc-e448-1949-8109-875de21fd694",
+  "subject": "politicas_publicas",
+  "kind": "ficha",
+  "title": "Atores e instrumentos de políticas públicas",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-psicologia_educacao-teoria-T01",
+  "catalog_node_id": "b66988b8-f4d7-a597-855d-ce18ca5deddb",
+  "subject": "psicologia_educacao",
+  "kind": "ficha",
+  "title": "Piaget: estágios do desenvolvimento cognitivo",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-psicologia_educacao-teoria-T02",
+  "catalog_node_id": "b66988b8-f4d7-a597-855d-ce18ca5deddb",
+  "subject": "psicologia_educacao",
+  "kind": "ficha",
+  "title": "Vygotsky: mediação, ZDP e desenvolvimento",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-psicologia_educacao-teoria-T03",
+  "catalog_node_id": "984fbb0b-1dc5-a741-0d30-f723171191a5",
+  "subject": "psicologia_educacao",
+  "kind": "ficha",
+  "title": "Teorias da aprendizagem: behaviorismo, Ausubel e motivação",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-redacao-prod-T01",
+  "catalog_node_id": "645dfc70-a441-32b6-a1e5-7edacd8fb218",
+  "subject": "redacao",
+  "kind": "ficha",
+  "title": "As cinco competências da redação do ENEM",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R5: ia_rodada_2 (paridade de revisão)",
+   "recuperacao R5: regras mudam a cada edição: revisar com a cartilha do ano",
+   "recuperacao R5: revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-redacao-prod-T02",
+  "catalog_node_id": "bf8d06ff-9cb1-c779-0b0d-847adf3be868",
+  "subject": "redacao",
+  "kind": "ficha",
+  "title": "Proposta de intervenção: os cinco elementos e como a Competência V é pontuada",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R5: ia_rodada_2 (paridade de revisão)",
+   "recuperacao R5: regras mudam a cada edição: revisar com a cartilha do ano",
+   "recuperacao R5: revisão humana"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-redacao-prod-T03",
+  "catalog_node_id": "16b12c32-62ab-4ec6-70b8-5c15711a73f2",
+  "subject": "redacao",
+  "kind": "ficha",
+  "title": "Argumentação: tipos de argumento e falácias",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Linguagens/Redação)",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-saude_publica_sus-teoria-T01",
+  "catalog_node_id": "51fb9828-65e9-c767-79f8-919c2ee5599f",
+  "subject": "saude_publica_sus",
+  "kind": "ficha",
+  "title": "Princípios e diretrizes do SUS: universalidade, integralidade, equidade e organização",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "recuperacao R4: revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "recuperacao R4: confirmar a classificação doutrinária (doutrinários x organizativos) segundo a bibliografia de saúde coletiva adotada pelas bancas",
+   "recuperacao R4: CF art. 199, §1º (participação complementar) citado de memória; não lido no trecho retornado pela consulta web"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-saude_publica_sus-teoria-T02",
+  "catalog_node_id": "9066d1cb-f3fe-f492-7716-037c0a690bec",
+  "subject": "saude_publica_sus",
+  "kind": "ficha",
+  "title": "Vigilância sanitária, vigilância epidemiológica e saúde do trabalhador no campo do SUS",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "recuperacao R4: revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "recuperacao R4: revisor deve reconferir no DOU/MS se houve nova PNAB ou alteração do Anexo XXII da PRC nº 2/2017 após 2026-12-10 (há atualização em debate no CNS)",
+   "recuperacao R4: texto do Anexo da Portaria 2.436/2017 conferido só parcialmente (tipos de equipe não citados no corpo; Nasf-AB foi depois substituído por eMulti — não abordado)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-saude_publica_sus-teoria-T03",
+  "catalog_node_id": "eb93258c-c3b6-0c50-a7b8-579939c5071d",
+  "subject": "saude_publica_sus",
+  "kind": "ficha",
+  "title": "Controle social e financiamento do SUS: Lei 8.142/90 e LC 141/2012",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "recuperacao R4: revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "recuperacao R4: revisor jurídico deve confirmar a leitura de que, desde a LC 200/2023, vale integralmente o piso de 15% da RCL (houve discussão sobre a transição em 2023 e a apuração de 2026 está sob análise do TCU por reclassificação de despesas)",
+   "recuperacao R4: LC 141 art. 5º permanece no texto compilado sem nota de revogação: confirmar como tratar em prova",
+   "recuperacao R4: bases exatas dos arts. 6º e 7º da LC 141 (lista de transferências) parafraseadas de forma genérica no corpo"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-sistemas_operacionais-teoria-T01",
+  "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+  "subject": "sistemas_operacionais",
+  "kind": "ficha",
+  "title": "Processos e threads: conceitos e estados",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-sistemas_operacionais-teoria-T02",
+  "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+  "subject": "sistemas_operacionais",
+  "kind": "ficha",
+  "title": "Escalonamento de CPU e gerência de memória",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L5-0005-sistemas_operacionais-teoria-T03",
+  "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+  "subject": "sistemas_operacionais",
+  "kind": "ficha",
+  "title": "Linux: comandos essenciais e permissões",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-adm_publica-teoria-T01",
+  "catalog_node_id": "97b012e8-55b9-58d3-068f-9e786b5f0fb0",
+  "subject": "adm_publica",
+  "kind": "ficha",
+  "title": "Patrimonialismo, burocracia e gerencialismo: como distinguir os modelos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R4: conferir no original do Plano Diretor de 1995 a descrição das três formas de administração (cópia oficial não acessível nesta rodada)",
+   "recuperacao R4: conferir a data de criação do DASP (1938) e a caracterização histórica (Colônia, Império, Primeira República) em obra didática"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-adm_publica-teoria-T02",
+  "catalog_node_id": "5d9fa199-3eb4-798b-9842-a8648345ab6b",
+  "subject": "adm_publica",
+  "kind": "ficha",
+  "title": "Reforma gerencial de 1995: Plano Diretor, EC 19/1998 e novas formas de gestão",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R4: conferir no original do Plano Diretor de 1995 a descrição dos quatro setores e das formas de gestão",
+   "recuperacao R4: confirmar a caracterização das agências reguladoras (lei própria; Lei 13.848/2019 não conferida nesta rodada)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-adm_publica-teoria-T03",
+  "catalog_node_id": "67b28d70-504c-485a-02a6-70f6cd7f0a6f",
+  "subject": "adm_publica",
+  "kind": "ficha",
+  "title": "Accountability e controle social na administração pública",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R4: conferir a referência acadêmica para a tipologia vertical/horizontal de accountability (não citada nesta rodada)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-artes-teoria-T01",
+  "catalog_node_id": "675670cd-ab82-5dc2-aec8-687a9611bbd3",
+  "subject": "artes",
+  "kind": "ficha",
+  "title": "Modernismo brasileiro: Semana de 22 e Antropofagia",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: Linguagens/Artes e Literatura brasileira, Modernismo)",
+   "recuperacao R4: exposição de artes plásticas no saguão do Theatro Municipal mantida da versão anterior sem fonte específica conferida nesta rodada"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-artes-teoria-T02",
+  "catalog_node_id": "e2684c27-820b-5927-a711-edacfee6782d",
+  "subject": "artes",
+  "kind": "ficha",
+  "title": "Renascimento: humanismo, perspectiva e os grandes mestres",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: Linguagens/Artes visuais, história da arte)",
+   "recuperacao R4: data aproximada dos painéis de Brunelleschi (início do século XV) sem fonte específica com ano"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-artes-teoria-T03",
+  "catalog_node_id": "b0d74c13-9e3c-526e-b79e-ca85527e37b4",
+  "subject": "artes",
+  "kind": "ficha",
+  "title": "Linguagem cinematográfica: planos, ângulos, movimentos e montagem",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: Linguagens/Artes, cinema)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-didatica-teoria-T01",
+  "catalog_node_id": "2ac0b5d2-b6ae-bdbf-73f5-5ce034f96225",
+  "subject": "didatica",
+  "kind": "ficha",
+  "title": "Planejamento de ensino: objetivos, conteúdos, metodologia e avaliação alinhados",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: educação/pedagogia",
+   "recuperacao R4: revisão humana — perfil: jurídico (vigência LDB)",
+   "recuperacao R4: Libâneo: fixar edição/ISBN e capítulos",
+   "recuperacao R4: revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-didatica-teoria-T02",
+  "catalog_node_id": "b2fcea44-41ca-df1d-fc7d-1b49a1c2ce30",
+  "subject": "didatica",
+  "kind": "ficha",
+  "title": "Métodos e estratégias de ensino: como escolher e combinar",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: educação/pedagogia",
+   "recuperacao R4: Libâneo: fixar edição/ISBN e capítulos",
+   "recuperacao R4: revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-didatica-teoria-T03",
+  "catalog_node_id": "b3e143a8-6546-fcc6-d6cc-70080cc2abd0",
+  "subject": "didatica",
+  "kind": "ficha",
+  "title": "Mediação pedagógica e relação professor-aluno",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana — perfil: educação/pedagogia (psicologia da educação)",
+   "recuperacao R4: fixar edições/ISBNs de Vigotski, Piaget e Freire na fonte primária",
+   "recuperacao R4: revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_ambiental-teoria-T01",
+  "catalog_node_id": "bc53c5db-2c90-60c7-ca30-ddbe8ed66734",
+  "subject": "dir_ambiental",
+  "kind": "ficha",
+  "title": "Art. 225 da CF: o direito ao meio ambiente equilibrado e os deveres do Poder Público",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: art. 225 não pôde ser lido no Planalto nesta sessão (página truncada): conferir redação de § 1º, I a VII, §§ 2º, 3º e 7º",
+   "recuperacao R4: avaliar se convém mencionar o § 1º, VIII (EC 123/2022, biocombustíveis) e os §§ 4º a 6º"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_ambiental-teoria-T02",
+  "catalog_node_id": "36e9c046-9361-c1aa-5307-d21cf557c519",
+  "subject": "dir_ambiental",
+  "kind": "ficha",
+  "title": "Política Nacional do Meio Ambiente (Lei 6.938/1981): conceitos, instrumentos e Sisnama",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: art. 6º, III: o texto compilado ainda nomeia a 'Secretaria do Meio Ambiente da Presidência da República'; a ficha usa formulação genérica, avaliar se basta"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_ambiental-teoria-T03",
+  "catalog_node_id": "27bfcf84-594c-0ca8-3854-e5c2d8fdac00",
+  "subject": "dir_ambiental",
+  "kind": "ficha",
+  "title": "Tríplice responsabilidade ambiental e responsabilidade civil objetiva",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir data, turma e relatoria do RE 548.181 no portal do STF",
+   "recuperacao R4: conferir enunciados das Súmulas 618, 623 e 629 e tese do Tema 999 nas fontes oficiais (403 nesta sessão)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_consumidor-teoria-T01",
+  "catalog_node_id": "889e7710-51cf-e37d-5124-3376ef732399",
+  "subject": "dir_consumidor",
+  "kind": "ficha",
+  "title": "Relação de consumo: consumidor, fornecedor e vulnerabilidade",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir ementa oficial do REsp 476.428/SC (não acessível por via automatizada)",
+   "recuperacao R4: revisão humana do conteúdo fundido (compl-01 e compl-05)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_consumidor-teoria-T02",
+  "catalog_node_id": "847511dc-9443-a7e2-8b0b-f854abad83ac",
+  "subject": "dir_consumidor",
+  "kind": "ficha",
+  "title": "Fato e vício: responsabilidade, solidariedade, decadência e prescrição",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: revisão humana do conteúdo fundido (compl-02 e compl-06)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-dir_consumidor-teoria-T03",
+  "catalog_node_id": "70ac2e79-df05-f9ce-76f4-4e6e90d811df",
+  "subject": "dir_consumidor",
+  "kind": "ficha",
+  "title": "Proteção contratual: arrependimento, cláusulas abusivas e cobrança",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar no inteiro teor do Tema 929 se houve ou não modulação temporal (marco de 30/03/2021 do EAREsp 676.608/RS) e o trânsito em julgado",
+   "recuperacao R4: revisão humana do conteúdo fundido (compl-04)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-direitos_humanos-teoria-T01",
+  "catalog_node_id": "e767e12d-a8a6-3ed8-ed20-0c2e48e8e3f9",
+  "subject": "direitos_humanos",
+  "kind": "ficha",
+  "title": "Dignidade, igualdade e não discriminação na DUDH e a abertura da CF/88 aos tratados",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir paráfrase dos arts. 1, 2, 3 e 7 da DUDH no texto oficial em português"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-direitos_humanos-teoria-T02",
+  "catalog_node_id": "8e647f45-8de1-eff9-bd28-229904af1e35",
+  "subject": "direitos_humanos",
+  "kind": "ficha",
+  "title": "Proteção integral e prioridade absoluta de crianças e adolescentes",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: ECA art. 4º: confirmar a redação do caput dada pela Lei 15.512/2026 (inclui 'natureza') e os novos §§2º e 3º (Lei 15.240/2025); a ficha cita o caput sem listar todos os bens"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-direitos_humanos-teoria-T03",
+  "catalog_node_id": "19881f9a-f0ad-bc1a-3c53-d0032b8a3df4",
+  "subject": "direitos_humanos",
+  "kind": "ficha",
+  "title": "Vedação da tortura: da DUDH à Constituição de 1988",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar a Lei 15.410/2026 (novo inciso III do art. 1º da Lei 9.455/1997) no DOU",
+   "recuperacao R4: conferir a paráfrase do art. 5 da DUDH no texto oficial"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-economia-teoria-T01",
+  "catalog_node_id": "1cdd89c4-a4a7-afbd-7692-658a61f22db8",
+  "subject": "economia",
+  "kind": "ficha",
+  "title": "Elasticidade-preço da demanda: o que mede e como ler a receita total",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-economia-teoria-T02",
+  "catalog_node_id": "6b3ac679-73a9-f95c-188a-720812d7ac7b",
+  "subject": "economia",
+  "kind": "ficha",
+  "title": "PIB nominal, PIB real e deflator: separando preço de quantidade",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-economia-teoria-T03",
+  "catalog_node_id": "b1c0e5e7-b5b3-5300-4738-bb04eb5ade08",
+  "subject": "economia",
+  "kind": "ficha",
+  "title": "Como a taxa básica de juros atua sobre a inflação: o canal da política monetária",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R4: revisão IA não equivale a revisão humana",
+   "recuperacao R4: checar na data da revisão a vigência de Decreto 12.079/2024, Resolução CMN 5.141/2024 e LC 200/2023 (a LC 200 já tem alteração de 2026)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_financeira-teoria-T01",
+  "catalog_node_id": "45ff86f7-78cc-8aa7-51b0-186ada603022",
+  "subject": "educacao_financeira",
+  "kind": "ficha",
+  "title": "Orçamento pessoal: receitas, despesas e saldo",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_financeira-teoria-T02",
+  "catalog_node_id": "3b9a3539-8d78-e08f-0202-08d70ce29c94",
+  "subject": "educacao_financeira",
+  "kind": "ficha",
+  "title": "Crédito, juros e custo efetivo de uma dívida",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: administracao/contabilidade/economia; trechos de CDC e CMN com apoio jurídico)",
+   "recuperacao R4: reconferir vigência da Resolução CMN 4.881/2020 no portal normativos.bcb.gov.br no vencimento",
+   "recuperacao R4: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_financeira-teoria-T03",
+  "catalog_node_id": "6b914930-9e9a-945d-8d46-9700968cf1a3",
+  "subject": "educacao_financeira",
+  "kind": "ficha",
+  "title": "Inflação, índices de preços e poder de compra",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_fisica-teoria-T01",
+  "catalog_node_id": "585e92a3-ca7d-5d22-8f77-221de40033eb",
+  "subject": "educacao_fisica",
+  "kind": "ficha",
+  "title": "Capacidades físicas: condicionantes e coordenativas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: Educação Física / treinamento esportivo)",
+   "recuperacao R4: conferir no Weineck (edição em mãos) a classificação usada e onde entram flexibilidade e reação",
+   "recuperacao R4: princípios do treinamento (da compl-03 fundida no R5) seguem fora deste texto: outro tópico"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_fisica-teoria-T02",
+  "catalog_node_id": "e3adc2ef-634f-59c6-9e71-ec8dd3a34517",
+  "subject": "educacao_fisica",
+  "kind": "ficha",
+  "title": "Lazer e esporte como direitos na Constituição de 1988",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana jurídica (vigência da norma: CF arts. 6º e 217; Lei 14.597/2023; situação da Lei 9.615/1998 após a Lei Geral do Esporte)",
+   "recuperacao R4: revisão humana (perfil: Educação Física / políticas públicas de esporte e lazer)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-educacao_fisica-teoria-T03",
+  "catalog_node_id": "56b18e30-7553-5533-a586-0126cae0fa3a",
+  "subject": "educacao_fisica",
+  "kind": "ficha",
+  "title": "Voleibol: estrutura do jogo e regras essenciais",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: Educação Física, esportes coletivos / arbitragem de voleibol)",
+   "recuperacao R4: regras de teste FIVB para 2026 (posição da equipe que recebe) não incorporadas: são experimentais",
+   "recuperacao R4: proposta de fusão da L6-T-educacao_fisica-compl-06 (mesmo nó) neste texto, não executada"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-filosofia-teoria-T01",
+  "catalog_node_id": "e02ad558-a198-5a7b-8d8e-8b565666f666",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Platão: mundo sensível, mundo inteligível e a alegoria da caverna",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-filosofia-teoria-T02",
+  "catalog_node_id": "0b283daf-de23-528e-ae67-779667037a10",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Kant: o que é Esclarecimento e a autonomia da razão",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-filosofia-teoria-T03",
+  "catalog_node_id": "140f3cc9-4b63-51f6-8116-fc2d90926190",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Contratualismo: Hobbes, Locke e Rousseau",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_pessoas-teoria-T01",
+  "catalog_node_id": "2d1d0f02-51d8-fda6-7091-d8807e4f9d54",
+  "subject": "gestao_pessoas",
+  "kind": "ficha",
+  "title": "Avaliação de desempenho: avaliação 360 graus e erros clássicos do avaliador",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "recuperacao R0: Chiavenato e Dutra conferidos como obra/edição/ISBN, não por capítulo (situação parcial); revisor pode indicar o capítulo"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_pessoas-teoria-T02",
+  "catalog_node_id": "c4e9a5e5-691b-ff85-915d-3622bd0c0efa",
+  "subject": "gestao_pessoas",
+  "kind": "ficha",
+  "title": "Treinamento e desenvolvimento: ciclo do treinamento e níveis de avaliação de Kirkpatrick",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "recuperacao R0: Chiavenato conferido como obra/edição/ISBN, não por capítulo (parcial)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_pessoas-teoria-T03",
+  "catalog_node_id": "789b7b62-4958-e590-6b7d-ed1baf56f32f",
+  "subject": "gestao_pessoas",
+  "kind": "ficha",
+  "title": "Motivação, cultura e clima organizacional: Maslow, Herzberg e o ambiente de trabalho",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "recuperacao R0: clima organizacional sustentado por Robbins e Judge (parcial, capítulo não conferido); revisor pode indicar fonte nacional específica sobre pesquisa de clima"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_projetos-teoria-T01",
+  "catalog_node_id": "07ee9a8f-7b2d-a1bf-6c6a-6dbbf2e3a47d",
+  "subject": "gestao_projetos",
+  "kind": "ficha",
+  "title": "Ciclo de vida do projeto e partes interessadas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R0: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R0: PMBOK 8. ed.: estrutura conferida só por busca (site do PMI bloqueia leitura automatizada)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_projetos-teoria-T02",
+  "catalog_node_id": "3ebace5a-e12d-1cd7-2720-ef136f763653",
+  "subject": "gestao_projetos",
+  "kind": "ficha",
+  "title": "Escopo, prazo e custo: EAP, caminho crítico e valor agregado (EVM)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R0: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R0: decidir se a referência de EVM passa para The Standard for Earned Value Management (PMI), sucessor do Practice Standard"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-gestao_projetos-teoria-T03",
+  "catalog_node_id": "e838b3f0-389a-2ae3-2004-00a25331c528",
+  "subject": "gestao_projetos",
+  "kind": "ficha",
+  "title": "Métodos ágeis e abordagens híbridas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R4: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R4: Guia de Prática Ágil: só existência conferida; Kanban sem referência primária própria (Kanban Guide não consultado)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-governanca_controle-teoria-T01",
+  "catalog_node_id": "297fa466-569b-a4a6-6430-8a50c92a8920",
+  "subject": "governanca_controle",
+  "kind": "ficha",
+  "title": "Controle externo e controle interno na Constituição: quem fiscaliza e como se articulam",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico)",
+   "recuperacao R4: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R4: vigência: renovar a conferência da CF até 2027-12-10"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-governanca_controle-teoria-T02",
+  "catalog_node_id": "8cc29e98-2bee-6f96-3a78-cb4cd9e04294",
+  "subject": "governanca_controle",
+  "kind": "ficha",
+  "title": "Gestão de riscos no setor público: processo, apetite a risco e modelo das três linhas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico)",
+   "recuperacao R4: revisão humana (perfil: contábil-auditoria) para o trecho IIA/COSO",
+   "recuperacao R4: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R4: COSO: componentes e ano do ERM conferidos só parcialmente",
+   "recuperacao R4: IN Conjunta MP/CGU 1/2016: vigência não checada; fora do corpo"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-governanca_controle-teoria-T03",
+  "catalog_node_id": "abc58d99-c8f8-4a64-e7cb-1aa820adedfd",
+  "subject": "governanca_controle",
+  "kind": "ficha",
+  "title": "Lei Anticorrupção e programa de integridade: responsabilização da pessoa jurídica",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão humana (perfil: jurídico)",
+   "recuperacao R4: revisão de IA (rodada 2) não equivale a revisão humana",
+   "recuperacao R4: guia da CGU: confirmar edição posterior a 2022, se houver",
+   "recuperacao R4: vigência: renovar conferência até 2027-12-10"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-literatura-teoria-T01",
+  "catalog_node_id": "568bb871-cde8-5186-83b7-c0d7f350c8a0",
+  "subject": "literatura",
+  "kind": "ficha",
+  "title": "Figuras de linguagem: sentido figurado e efeitos de sentido",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-literatura-teoria-T02",
+  "catalog_node_id": "acf068eb-2d0b-5e69-ba74-5c88b9811fee",
+  "subject": "literatura",
+  "kind": "ficha",
+  "title": "Barroco: contraste, culto das formas e a visão de mundo do século XVII",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R0: revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "recuperacao R0: conferir páginas do Bosi na edição física"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-literatura-teoria-T03",
+  "catalog_node_id": "ad409cff-6ca3-5a64-bef1-d6368c380c57",
+  "subject": "literatura",
+  "kind": "ficha",
+  "title": "Semana de Arte Moderna de 1922 e a primeira geração modernista",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-sociologia-teoria-T01",
+  "catalog_node_id": "213689ca-27ba-5f68-b58f-05b18725e2ee",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Durkheim: fato social, solidariedade mecânica e orgânica, anomia",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-sociologia-teoria-T02",
+  "catalog_node_id": "4d145211-b6d8-5e9f-ab2c-c7a21a1c8832",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Weber: ação social, tipos ideais, dominação legítima e racionalização",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-0006-sociologia-teoria-T03",
+  "catalog_node_id": "adfe17bf-d4bf-5102-ba03-7d02415e4efe",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Marx: materialismo histórico, classes, mais-valia e alienação",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-adm_publica-compl-04",
+  "catalog_node_id": "bcbb41fc-4524-329a-d9d7-854ef7657ebc",
+  "subject": "adm_publica",
+  "kind": "ficha",
+  "title": "Governo digital e transparência",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (paridade de revisão)",
+   "recuperacao R3: referência didática sobre evolução governo eletrônico -> digital não incluída (a seção é síntese autoral)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-artes-compl-01",
+  "catalog_node_id": "dd2eec3f-dac9-5094-bdbc-3dd7f38a6cf9",
+  "subject": "artes",
+  "kind": "exemplo_resolvido",
+  "title": "Reconhecendo o Impressionismo: resolução passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Linguagens/Artes visuais)",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-artes-compl-02",
+  "catalog_node_id": "7ddc29ff-5087-5702-bd48-8e7bb9591fbb",
+  "subject": "artes",
+  "kind": "exemplo_resolvido",
+  "title": "Elementos da música: identificando parâmetros do som",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Linguagens/Música)",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-artes-compl-04",
+  "catalog_node_id": "f5a94830-f726-5aa9-978c-da678c3ac1d1",
+  "subject": "artes",
+  "kind": "ficha",
+  "title": "Vanguardas europeias: Expressionismo, Cubismo, Futurismo, Dadaísmo e Surrealismo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Linguagens/Artes visuais)",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-artes-compl-05",
+  "catalog_node_id": "7a2b5f15-00df-55ed-872d-eef6f551eb5c",
+  "subject": "artes",
+  "kind": "ficha",
+  "title": "Barroco nas artes visuais: contraste, movimento e emoção",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Linguagens/Artes visuais, história da arte colonial brasileira)",
+   "recuperacao R3: fonte do IPHAN sobre Aleijadinho e Ataíde não localizada; datas dos profetas (c. 1800-1805) deixadas fora do texto",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-01",
+  "catalog_node_id": "84db7d0c-e725-eace-b5b0-34a63197966b",
+  "subject": "dir_ambiental",
+  "kind": "resumo",
+  "title": "SNUC (Lei 9.985/2000): grupos, categorias e regras de criação e gestão das unidades de conservação",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar a data de vigência da nova redação do art. 36, § 3º (dispositivo promulgado após derrubada de veto, DOU 8/12/2025?)",
+   "recuperacao R4: existem ADIs contra a Lei 15.190/2025 (noticiadas: 7913, 7916, 7919); acompanhar eventual cautelar"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (3)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-02",
+  "catalog_node_id": "84db7d0c-e725-eace-b5b0-34a63197966b",
+  "subject": "dir_ambiental",
+  "kind": "exemplo_resolvido",
+  "title": "Caso resolvido: reduzir os limites de um Parque Estadual e criar uma RPPN no mesmo território",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-03",
+  "catalog_node_id": "84db7d0c-e725-eace-b5b0-34a63197966b",
+  "subject": "dir_ambiental",
+  "kind": "erros_comuns",
+  "title": "Erros comuns do estudante em unidades de conservação (SNUC)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-04",
+  "catalog_node_id": "81716e62-c42f-8892-77ef-47b7b577767a",
+  "subject": "dir_ambiental",
+  "kind": "resumo",
+  "title": "Licenciamento ambiental: Lei 6.938/1981 art. 10, LC 140/2011 e Lei Geral do Licenciamento (Lei 15.190/2025)",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: confirmar data exata de início de vigência da Lei 15.190/2025 (fonte secundária: 4/2/2026) e dos dispositivos promulgados após derrubada de vetos (DOU 8/12/2025)",
+   "recuperacao R4: ADIs contra as Leis 15.190/2025 e 15.300/2025 pendentes no STF (noticiadas: 7913, 7916, 7919): verificar eventual cautelar",
+   "recuperacao R4: conferir no acórdão da ADI 4.757 a fórmula exata da interpretação conforme"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (3)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-05",
+  "catalog_node_id": "81716e62-c42f-8892-77ef-47b7b577767a",
+  "subject": "dir_ambiental",
+  "kind": "exemplo_resolvido",
+  "title": "Caso resolvido: linha de transmissão em dois Estados, licença atrasada e auto de infração duplo",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir no acórdão da ADI 4.757 a fórmula exata da interpretação conforme do art. 17, § 3º"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_ambiental-compl-06",
+  "catalog_node_id": "81716e62-c42f-8892-77ef-47b7b577767a",
+  "subject": "dir_ambiental",
+  "kind": "erros_comuns",
+  "title": "Erros comuns do estudante em licenciamento ambiental",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-dir_consumidor-compl-03",
+  "catalog_node_id": "bbc8da9f-f43a-0f9b-370a-210e603135dd",
+  "subject": "dir_consumidor",
+  "kind": "ficha",
+  "title": "Práticas comerciais e publicidade: oferta, publicidade enganosa e abusiva, cadastros",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R3: conferir enunciado oficial da Súmula 359 do STJ e eventual jurisprudência recente sobre forma da notificação (art. 43, §2º)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-01",
+  "catalog_node_id": "67b6feaf-dde4-e850-ac45-fc5ca720d6e6",
+  "subject": "direitos_humanos",
+  "kind": "resumo",
+  "title": "Sistema interamericano: Convenção Americana, Comissão e Corte IDH e o caminho de um caso",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-02",
+  "catalog_node_id": "67b6feaf-dde4-e850-ac45-fc5ca720d6e6",
+  "subject": "direitos_humanos",
+  "kind": "exemplo_resolvido",
+  "title": "Caso resolvido: por que a ONG não pode ir direto à Corte IDH?",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: competência temporal da Corte sobre violações contínuas iniciadas antes de 10/12/1998: não abordada; avaliar se convém incluir com jurisprudência da Corte"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-03",
+  "catalog_node_id": "67b6feaf-dde4-e850-ac45-fc5ca720d6e6",
+  "subject": "direitos_humanos",
+  "kind": "erros_comuns",
+  "title": "Sistema interamericano: 7 erros que derrubam o estudante",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (1)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-04",
+  "catalog_node_id": "9f1b2d4c-47a1-17ec-778f-5b90a6d12730",
+  "subject": "direitos_humanos",
+  "kind": "resumo",
+  "title": "Sistema global: DUDH (declaração) x PIDCP (tratado) e o Comitê de Direitos Humanos",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-05",
+  "catalog_node_id": "9f1b2d4c-47a1-17ec-778f-5b90a6d12730",
+  "subject": "direitos_humanos",
+  "kind": "exemplo_resolvido",
+  "title": "Caso resolvido: declaração ou tratado? Quem fiscaliza e por qual dispositivo?",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R4: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R4: conferir a natureza das manifestações do Comitê em comunicações individuais (descritas como não vinculantes como sentença)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-direitos_humanos-compl-06",
+  "catalog_node_id": "19881f9a-f0ad-bc1a-3c53-d0032b8a3df4",
+  "subject": "direitos_humanos",
+  "kind": "erros_comuns",
+  "title": "Tratados de direitos humanos e a CF/88: erros de incorporação e de rito",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R1: revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "recuperacao R1: conferir no acórdão do RE 466.343 a tese da supralegalidade (portal do STF inacessível nesta sessão)",
+   "recuperacao R1: conferir CADH art. 7.7 (não transcrito na leitura do Decreto 678/1992)"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente",
+   "verificar_fonte aberto (2)"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-01",
+  "catalog_node_id": "3b56c164-6574-838a-1f66-b6b88aa22fc4",
+  "subject": "economia",
+  "kind": "exemplo_resolvido",
+  "title": "Custo de oportunidade e fronteira de possibilidades de produção: resolução passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora",
+   "recuperacao R2: nó 'Conceitos básicos, escassez e fluxo circular' não tem ficha do tipo 'ficha'; proposta de promoção registrada no relatório do G1"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-02",
+  "catalog_node_id": "5cd34641-947e-1fe2-c120-928e76eca19c",
+  "subject": "economia",
+  "kind": "exemplo_resolvido",
+  "title": "Taxa de câmbio, câmbio real e saldo em transações correntes: cálculos comentados",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-03",
+  "catalog_node_id": "9d98639b-5e18-0168-d9f8-a705ffbe1d1e",
+  "subject": "economia",
+  "kind": "resumo",
+  "title": "Resumo: instrumentos de estabilidade macroeconômica e dinâmica da dívida pública",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: checar na data da revisão a vigência de Decreto 12.079/2024, Resolução CMN 5.141/2024 e LC 200/2023 (a LC 200 já tem alteração de 2026)",
+   "recuperacao R2: referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-04",
+  "catalog_node_id": "b25c4c05-357f-a840-78f3-6d3dc64427b5",
+  "subject": "economia",
+  "kind": "resumo",
+  "title": "Resumo: concorrência perfeita, monopólio, oligopólio e falhas de mercado — com cálculo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-05",
+  "catalog_node_id": "e3ee67b4-2edb-08c5-7b35-237949ad19fd",
+  "subject": "economia",
+  "kind": "erros_comuns",
+  "title": "Erros comuns em teoria do consumidor e da firma (custos, produto marginal, equilíbrio do consumidor)",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: coordenação: flag 'normativa' e perfil 'juridico' do CSV são falso positivo; avaliar remover o expires_at herdado do seed"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-economia-compl-06",
+  "catalog_node_id": "3b56c164-6574-838a-1f66-b6b88aa22fc4",
+  "subject": "economia",
+  "kind": "erros_comuns",
+  "title": "Erros comuns em conceitos básicos: escassez, custo de oportunidade e fluxo circular",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R2: revisão IA não equivale a revisão humana",
+   "recuperacao R2: referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora",
+   "recuperacao R2: nó 'Conceitos básicos, escassez e fluxo circular' não tem ficha do tipo 'ficha'; proposta de promoção registrada no relatório do G1"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-01",
+  "catalog_node_id": "7b8a9d1e-c135-84aa-bc13-ed9a607b4b5e",
+  "subject": "educacao_financeira",
+  "kind": "exemplo_resolvido",
+  "title": "Juros compostos, taxa real e comparação de aplicações: exemplo passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: finanças)",
+   "recuperacao R2: avaliar par com compl-05 (mesmo nó; não são duplicatas)",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-02",
+  "catalog_node_id": "0042b777-79b7-7030-a073-3fd9126e42f2",
+  "subject": "educacao_financeira",
+  "kind": "exemplo_resolvido",
+  "title": "Poupar para a aposentadoria: o custo de começar tarde (valor futuro de aportes mensais)",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: finanças)",
+   "recuperacao R2: avaliar par com compl-03 (mesmo nó; não são duplicatas)",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-03",
+  "catalog_node_id": "0042b777-79b7-7030-a073-3fd9126e42f2",
+  "subject": "educacao_financeira",
+  "kind": "resumo",
+  "title": "Seguros e previdência: o que cada instrumento faz, termos-chave e como comparar",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: finanças)",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-04",
+  "catalog_node_id": "234e6e31-2f93-0ada-ab65-a6b644951a56",
+  "subject": "educacao_financeira",
+  "kind": "resumo",
+  "title": "Consumo consciente e fraudes: decidir com números e reconhecer golpes",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: jurídico)",
+   "recuperacao R2: regras do MED/Pix mudam com frequência (MED 2.0 em 2026): reconferir no vencimento",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-05",
+  "catalog_node_id": "7b8a9d1e-c135-84aa-bc13-ed9a607b4b5e",
+  "subject": "educacao_financeira",
+  "kind": "erros_comuns",
+  "title": "Erros comuns em poupança e investimentos: por que atraem e como corrigir",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: finanças)",
+   "recuperacao R2: conferir periodicamente no site do FGC a lista de produtos cobertos",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_financeira-compl-06",
+  "catalog_node_id": "234e6e31-2f93-0ada-ab65-a6b644951a56",
+  "subject": "educacao_financeira",
+  "kind": "erros_comuns",
+  "title": "Erros comuns em consumo e fraudes: por que atraem e como corrigir",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: jurídico)",
+   "recuperacao R2: confirmar a aplicação prática do teto do art. 28 da Lei 14.690/2023 (condicionado no § 1º)",
+   "recuperacao R2: revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_fisica-compl-01",
+  "catalog_node_id": "6870efdc-6ddd-5702-b5b4-e2091f894328",
+  "subject": "educacao_fisica",
+  "kind": "exemplo_resolvido",
+  "title": "Identificando a dança urbana pelo contexto e pela técnica",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Linguagens/Educação Física, danças)",
+   "recuperacao R2: quatro elementos do hip hop sem fonte institucional lida por inteiro (apenas consenso didático)",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_fisica-compl-02",
+  "catalog_node_id": "d082e092-89d7-5436-b0fc-b90d9c512ead",
+  "subject": "educacao_fisica",
+  "kind": "exemplo_resolvido",
+  "title": "Estilos de nado: reconhecer pelo movimento",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Educação Física, esportes aquáticos)",
+   "recuperacao R2: conferir numeração SW na versão 26/11/2026 das Competition Regulations (PDF oficial grande demais para o fetch)",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_fisica-compl-04",
+  "catalog_node_id": "de64f0c8-9c09-5216-a98f-a233bf02f5a4",
+  "subject": "educacao_fisica",
+  "kind": "ficha",
+  "title": "Sistema cardiorrespiratório e exercício: respostas agudas e adaptações",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Educação Física / fisiologia do exercício)",
+   "recuperacao R3: afirmações de fisiologia geral (platô do volume sistólico, capilarização) sem livro-texto conferido; sugerido acrescentar obra didática com ISBN",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_fisica-compl-05",
+  "catalog_node_id": "2bd28a7c-96e5-5449-a63d-2df7368e4940",
+  "subject": "educacao_fisica",
+  "kind": "erros_comuns",
+  "title": "Erros comuns: alimentação e hidratação no exercício",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: nutrição esportiva / Educação Física; tema de saúde)",
+   "recuperacao R2: conferir no posicionamento conjunto de 2016 as seções de carboidrato, proteína e suplementos (só resumo lido)",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-educacao_fisica-compl-06",
+  "catalog_node_id": "56b18e30-7553-5533-a586-0126cae0fa3a",
+  "subject": "educacao_fisica",
+  "kind": "erros_comuns",
+  "title": "Erros comuns: regras e fundamentos do voleibol",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Educação Física, esportes coletivos)",
+   "recuperacao R2: proposta de fusão desta entrada na L6-0006-educacao_fisica-teoria-T03 (mesmo nó Voleibol), não executada",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-01",
+  "catalog_node_id": "e02ad558-a198-5a7b-8d8e-8b565666f666",
+  "subject": "filosofia",
+  "kind": "exemplo_resolvido",
+  "title": "Platão: alegoria da caverna e teoria das Ideias, passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-02",
+  "catalog_node_id": "dd3a9919-5d53-5c89-a0a0-e96d66435b09",
+  "subject": "filosofia",
+  "kind": "exemplo_resolvido",
+  "title": "Nietzsche: apolíneo, dionisíaco e transvaloração dos valores",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-03",
+  "catalog_node_id": "37a4df58-f99a-5218-b2c0-48a9e6371ddd",
+  "subject": "filosofia",
+  "kind": "resumo",
+  "title": "Escolas helenísticas: epicurismo, estoicismo, ceticismo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Filosofia)",
+   "recuperacao R2: conferir Diógenes Laércio X.136 numa edição impressa ou na Loeb",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-04",
+  "catalog_node_id": "a07e6784-aeb7-594e-81e8-53b90dbe31f1",
+  "subject": "filosofia",
+  "kind": "resumo",
+  "title": "Existencialismo: liberdade, angústia e responsabilidade",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-05",
+  "catalog_node_id": "c0001d9e-55ba-5e33-900d-fe980f5e511e",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Filosofia medieval: fé e razão de Agostinho a Tomás de Aquino",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Filosofia)",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-filosofia-compl-06",
+  "catalog_node_id": "79054d8c-aca7-5b49-a8ea-3009d4999c4e",
+  "subject": "filosofia",
+  "kind": "ficha",
+  "title": "Mito e logos: o nascimento da filosofia na Grécia",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Filosofia)",
+   "recuperacao R3: conferir edição brasileira de Vernant (editora, ano, ISBN) em catálogo",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-gestao_pessoas-compl-02",
+  "catalog_node_id": "59663bc8-ed15-7943-c4d3-83b635442457",
+  "subject": "gestao_pessoas",
+  "kind": "ficha",
+  "title": "Recrutamento e seleção: fontes, técnicas e critérios de escolha",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (revisão independente)",
+   "recuperacao R3: Chiavenato e Dutra conferidos como obra/edição/ISBN, não por capítulo"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-gestao_pessoas-compl-05",
+  "catalog_node_id": "95de4421-aa09-5487-3d1b-9ccf9428c6fd",
+  "subject": "gestao_pessoas",
+  "kind": "ficha",
+  "title": "Gestão estratégica de pessoas: alinhamento à estratégia, papéis do RH e competências",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 (revisão independente)",
+   "recuperacao R3: Dutra conferido como obra/edição/ISBN, não por capítulo"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-gestao_projetos-compl-04",
+  "catalog_node_id": "4ddfb6ac-b1cb-a371-df3b-2005e2c986df",
+  "subject": "gestao_projetos",
+  "kind": "ficha",
+  "title": "Riscos e qualidade em projetos: processo, respostas, reservas e custo da qualidade",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R3: revisão de IA não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 pendente",
+   "recuperacao R3: PMBOK cap. 8 e 11 não lidos diretamente (ISBN conferido)"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-governanca_controle-compl-02",
+  "catalog_node_id": "297fa466-569b-a4a6-6430-8a50c92a8920",
+  "subject": "governanca_controle",
+  "kind": "exemplo_resolvido",
+  "title": "Classificar um controle: interno, externo ou social",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-governanca_controle-compl-03",
+  "catalog_node_id": "beab410b-6a57-f3ee-1e24-fad5c9a2cc83",
+  "subject": "governanca_controle",
+  "kind": "ficha",
+  "title": "Governança pública: conceito, princípios, mecanismos e diferença para gestão",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: jurídico)",
+   "recuperacao R3: revisão humana (perfil: adm/contabilidade/economia)",
+   "recuperacao R3: revisão de IA não equivale a revisão humana",
+   "recuperacao R3: ia_rodada_2 pendente"
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-literatura-compl-01",
+  "catalog_node_id": "27e0122c-01a3-5bc8-8082-a9c24037a9b2",
+  "subject": "literatura",
+  "kind": "exemplo_resolvido",
+  "title": "Escansão e classificação do verso: passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Linguagens/Literatura — versificação)",
+   "recuperacao R2: conferir capítulo/página do manual de Goldstein na edição física",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-literatura-compl-02",
+  "catalog_node_id": "5f6a52eb-0ac7-558a-b22c-56719fa3d978",
+  "subject": "literatura",
+  "kind": "exemplo_resolvido",
+  "title": "Fernando Pessoa: ortônimo e heterônimos, passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Linguagens/Literatura portuguesa)",
+   "recuperacao R2: Arquivo Pessoa (arquivopessoa.net) recusou conexão nesta data; pode substituir a referência comercial",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-literatura-compl-03",
+  "catalog_node_id": "66f6e4dd-3c9c-5ba0-a451-81c08a2699b2",
+  "subject": "literatura",
+  "kind": "ficha",
+  "title": "Arcadismo: razão, bucolismo e os poetas de Minas",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-literatura-compl-04",
+  "catalog_node_id": "26114e06-2bfa-5d6b-8688-a7608b4b8ded",
+  "subject": "literatura",
+  "kind": "resumo",
+  "title": "Naturalismo: determinismo e crítica social",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": true,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-literatura-compl-05",
+  "catalog_node_id": "42581a85-9716-5813-9801-f58007f83a56",
+  "subject": "literatura",
+  "kind": "ficha",
+  "title": "Quinhentismo: crônica dos viajantes e literatura jesuítica",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "recuperacao R3: confirmar no Bosi a menção às quatro línguas de Anchieta (afirmação corrente na historiografia, sustentada aqui só por fonte parcial)",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-01",
+  "catalog_node_id": "4d145211-b6d8-5e9f-ab2c-c7a21a1c8832",
+  "subject": "sociologia",
+  "kind": "exemplo_resolvido",
+  "title": "Max Weber: ação social e tipos de dominação, passo a passo",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-02",
+  "catalog_node_id": "d3aafd83-12c1-56fe-852f-a5577a1f2dc6",
+  "subject": "sociologia",
+  "kind": "exemplo_resolvido",
+  "title": "Taylorismo, fordismo e toyotismo: identificando modelos",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R2: revisão humana (perfil: Sociologia/Sociologia do trabalho)",
+   "recuperacao R2: se desejar referência acadêmica brasileira sobre toyotismo e trabalho (ex.: Ricardo Antunes), conferir edição e ISBN em catálogo",
+   "recuperacao R2: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-03",
+  "catalog_node_id": "adfe17bf-d4bf-5102-ba03-7d02415e4efe",
+  "subject": "sociologia",
+  "kind": "resumo",
+  "title": "Karl Marx: conceitos essenciais",
+  "review_state": "revisada_ia",
+  "motivo": [],
+  "o_que_falta": [
+   "revisao humana pendente",
+   "referencias sem URL/ISBN"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-04",
+  "catalog_node_id": "127d36c9-d8b5-5ed9-9e60-5c366738fc54",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Surgimento da sociologia: contexto histórico, Comte e os clássicos",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Sociologia)",
+   "recuperacao R3: ano exato do 4º volume do Curso (1838 ou 1839) numa fonte bibliográfica primária (Gallica/BnF)",
+   "recuperacao R3: trechos sobre Marx sem referência própria: incluir obra primária (ex.: Manifesto, 1848) se o revisor quiser",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-05",
+  "catalog_node_id": "a2c96a7d-1839-5ccf-bb6c-efaa0aff336f",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Socialização e instituições: como aprendemos a viver em sociedade",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Sociologia)",
+   "recuperacao R3: conferir capítulo e páginas de Berger e Luckmann numa edição (original 1966 ou tradução Vozes) com ISBN",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "L6-T-sociologia-compl-06",
+  "catalog_node_id": "795e171f-7a92-5286-baef-75fa6427e532",
+  "subject": "sociologia",
+  "kind": "ficha",
+  "title": "Gênero e desigualdade: conceitos e indicadores",
+  "review_state": "revisada_ia",
+  "motivo": [
+   "recuperacao R3: revisão humana (perfil: Sociologia)",
+   "recuperacao R3: atualizar os indicadores quando o IBGE publicar nova edição das Estatísticas de Gênero",
+   "recuperacao R3: ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ],
+  "o_que_falta": [
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperado"
+ },
+ {
+  "id": "N6-criminologia-0001",
+  "catalog_node_id": "92338b69-590f-54ba-a00a-2a21b7565494",
+  "subject": "criminologia",
+  "kind": "ficha",
+  "title": "Métodos de investigação criminológica e cifra oculta",
+  "review_state": "rascunho",
+  "motivo": [
+   "Revisão independente do conteúdo e das referências; executar pipeline editorial completo; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-dir-financeiro-0001",
+  "catalog_node_id": "1dbe4eca-a7b4-7bee-f187-5bbab1978ac3",
+  "subject": "dir_financeiro",
+  "kind": "ficha",
+  "title": "Despesa pública: empenho, liquidação e pagamento",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "Executar validação editorial integral e revisão independente.",
+   "Revisão jurídica humana e conferência de vigência antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-dir-militar-0001",
+  "catalog_node_id": "c30c02f4-425f-83fb-452c-d8593195ad9e",
+  "subject": "dir_militar",
+  "kind": "ficha",
+  "title": "Hierarquia e disciplina nas Forças Armadas",
+  "review_state": "revisao_humana_pendente",
+  "motivo": [
+   "Executar validação editorial integral e revisão independente.",
+   "Revisão jurídica humana e conferência de vigência antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado revisao_humana_pendente: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-etica-empresarial-0001",
+  "catalog_node_id": "f3779641-0e71-0fbb-5ee0-9ca2eed683ca",
+  "subject": "etica_empresarial",
+  "kind": "ficha",
+  "title": "Identificação e priorização de stakeholders",
+  "review_state": "rascunho",
+  "motivo": [
+   "Revisão independente e humana; executar validação e build editorial."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0001",
+  "catalog_node_id": "e30a95d6-8c60-ded6-d0a6-bb9e1b9bf3c0",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Segmentação, público-alvo e posicionamento",
+  "review_state": "rascunho",
+  "motivo": [
+   "Revisão independente e humana; executar validação e build editorial."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0002",
+  "catalog_node_id": "b1e120f4-d056-5523-d47f-3fce869b8acd",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Ambiente de marketing e análise SWOT",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral; revisar referências e confirmar independência da redação; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0003",
+  "catalog_node_id": "fb330724-2e9e-4b20-a265-d1f6f5f577a3",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Comportamento do consumidor e decisão de compra",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validar no pipeline completo; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0004",
+  "catalog_node_id": "2cd58332-1718-60a1-21d8-973e1fa369f6",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Ciclo de vida do produto e decisões de marketing",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral; revisão independente das referências, conteúdo, classificação e originalidade; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0005",
+  "catalog_node_id": "66c8cb77-b23f-0956-7512-79422b8b9287",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Canais de distribuição e papel do varejo",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0006",
+  "catalog_node_id": "8fe53fea-8671-c913-e5f6-6f6e05372b5f",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Precificação, margem de contribuição e resposta da demanda",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validação editorial completa; revisão independente de conteúdo, vínculo e referências; verificar licenciamento e obter revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0007",
+  "catalog_node_id": "6aa7c511-0fc0-7add-eb5a-0413ba77a49b",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Comunicação integrada de marketing e composto promocional",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa e revisão independente de conteúdo, vínculo curricular, referências e originalidade; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0008",
+  "catalog_node_id": "810d9369-70a0-fd47-f05d-93cbd34265a1",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Pesquisa de mercado: dados, amostragem e métricas",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validação editorial integral; revisão independente de conteúdo, vínculo e referências; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0009",
+  "catalog_node_id": "86bc3a98-e8c9-9dc7-e3da-709e5bd0cdb1",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Marketing de serviços: capacidade, experiência e qualidade",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0010",
+  "catalog_node_id": "18d19d76-6d63-00dd-028a-ad08d1def157",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "Ética no marketing: transparência e responsabilidade social",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-marketing-0011",
+  "catalog_node_id": "a367f308-7f66-ce13-c573-45e2973b51c0",
+  "subject": "marketing",
+  "kind": "ficha",
+  "title": "CRM, fidelização e valor do cliente",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-politica-comparada-0001",
+  "catalog_node_id": "65d8c7df-a69b-d4ec-341f-abf44ff6775d",
+  "subject": "politica_comparada",
+  "kind": "ficha",
+  "title": "Estado, poder, legitimidade e regimes políticos",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral e revisão independente.",
+   "Revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0001",
+  "catalog_node_id": "95e326c5-6ce9-a423-27a1-146471e2818c",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Condicionamento operante e aprendizagem observacional",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral e revisão independente.",
+   "Revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0002",
+  "catalog_node_id": "0c05ec12-1b6c-acbf-32e3-29017bc760eb",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Desenvolvimento humano: Piaget e Erikson",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral; revisar referências e confirmar independência da redação; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0003",
+  "catalog_node_id": "95e326c5-6ce9-a423-27a1-146471e2818c",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Memória: codificação, armazenamento e recuperação",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validar no pipeline completo; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0004",
+  "catalog_node_id": "bd45e952-d550-5559-7f7b-de310915ed53",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Sensação, percepção e limiares sensoriais",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial integral; revisão independente das referências, conteúdo, classificação e originalidade; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0005",
+  "catalog_node_id": "84de3be0-045f-abc8-6c53-919684806c27",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Influência social, conformidade e obediência",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0006",
+  "catalog_node_id": "247aa6ef-133c-be78-8d93-38439b3644d0",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Neurônios, glia e comunicação sináptica",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validação editorial completa; revisão independente de conteúdo, vínculo e referências; verificar licenciamento e obter revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0007",
+  "catalog_node_id": "d8f858ab-c8ec-0385-8fd3-2f240586f074",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Sono, ritmos circadianos e estágios NREM e REM",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa e revisão independente de conteúdo, vínculo curricular, referências e originalidade; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0008",
+  "catalog_node_id": "6ba5c209-d96b-7972-689f-9e451033be22",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Estresse, avaliação cognitiva e estratégias de enfrentamento",
+  "review_state": "rascunho",
+  "motivo": [
+   "Validação editorial integral; revisão independente de conteúdo, vínculo e referências; revisão humana antes da publicação."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0009",
+  "catalog_node_id": "9f256a62-0ab6-dbab-3397-e9fcb7bcaf27",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Personalidade: o modelo dos cinco grandes fatores",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0010",
+  "catalog_node_id": "e943e46a-5347-b3d8-6798-6bf6e93b99f8",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Psicologia do trabalho: seleção e avaliação de desempenho",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ },
+ {
+  "id": "N6-psicologia-0011",
+  "catalog_node_id": "13a20ce6-9bd4-ddda-3be5-b81e6037d97d",
+  "subject": "psicologia",
+  "kind": "ficha",
+  "title": "Introdução à psicologia: escolas e métodos de pesquisa",
+  "review_state": "rascunho",
+  "motivo": [
+   "Executar validação editorial completa; revisão independente de conteúdo, referências e classificação; revisão humana antes de publicar."
+  ],
+  "o_que_falta": [
+   "estado rascunho: falta revisao IA/aprovacao",
+   "revisao humana pendente"
+  ],
+  "elegivel_publicacao": false,
+  "origem": "recuperacao/R6"
+ }
+]

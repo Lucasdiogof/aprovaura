@@ -1,0 +1,72 @@
+{
+ "batch_id": "T-psicologia-01",
+ "frente": "teoria",
+ "prioridade": "baixa",
+ "unidades_estimadas": 2,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "af99b8b0-a890-2f08-418b-34fa5287c10f",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Transtornos psicológicos: critérios e classificação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Transtornos psicológicos: critérios e classificação",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "T-psicologia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b8d4d55f-945d-850a-ee34-ab445400e794",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Terapias e tratamentos psicológicos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Terapias e tratamentos psicológicos",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-psicologia-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+[
+ {
+  "source_id": "F1",
+  "slug": "f1",
+  "subject": "matematica",
+  "kind": "ficha",
+  "level": "intermediario",
+  "title": "Equações do primeiro grau",
+  "body_md": "Texto.",
+  "catalog_node_id": "M1a",
+  "review_state": "revisada_ia",
+  "requires_human_review": false,
+  "publishability": "x",
+  "published": false,
+  "publishability_reasons": [],
+  "review": {
+   "verificar_fonte": [],
+   "reviewed_by_human": false
+  },
+  "references": [
+   {
+    "source": "Autor",
+    "citation": "Cap. 1",
+    "url": "https://ex.org/a"
+   }
+  ],
+  "word_count": 120
+ },
+ {
+  "source_id": "F2",
+  "slug": "f2",
+  "subject": "matematica",
+  "kind": "ficha",
+  "level": "intermediario",
+  "title": "Equações do primeiro grau (2)",
+  "body_md": "Texto.",
+  "catalog_node_id": "M1a",
+  "review_state": "revisada_ia",
+  "requires_human_review": false,
+  "publishability": "x",
+  "published": false,
+  "publishability_reasons": [],
+  "review": {
+   "verificar_fonte": [],
+   "reviewed_by_human": false
+  },
+  "references": [
+   {
+    "source": "Autor",
+    "citation": "Cap. 1",
+    "url": "https://ex.org/b"
+   }
+  ],
+  "word_count": 120
+ },
+ {
+  "source_id": "F3",
+  "slug": "f3",
+  "subject": "matematica",
+  "kind": "ficha",
+  "level": "intermediario",
+  "title": "Geometria plana",
+  "body_md": "Texto.",
+  "catalog_node_id": "M2",
+  "review_state": "revisao_humana_pendente",
+  "requires_human_review": true,
+  "publishability": "x",
+  "published": false,
+  "publishability_reasons": [
+   "pendente"
+  ],
+  "review": {
+   "verificar_fonte": [],
+   "reviewed_by_human": false
+  },
+  "references": [],
+  "word_count": 120
+ },
+ {
+  "source_id": "F4",
+  "slug": "f4",
+  "subject": "historia",
+  "kind": "ficha",
+  "level": "intermediario",
+  "title": "Brasil colonial",
+  "body_md": "## Texto\nREVISÃO HUMANA obrigatória",
+  "catalog_node_id": "H1",
+  "review_state": "revisao_humana_pendente",
+  "requires_human_review": true,
+  "publishability": "x",
+  "published": false,
+  "publishability_reasons": [
+   "pendente"
+  ],
+  "review": {
+   "verificar_fonte": [
+    "conferir data"
+   ],
+   "reviewed_by_human": false
+  },
+  "references": [
+   {
+    "source": "Livro",
+    "citation": "p. 3"
+   }
+  ],
+  "word_count": 120
+ }
+]

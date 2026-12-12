@@ -1,0 +1,156 @@
+{
+ "batch_id": "F-sistemas_operacionais-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 29,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Processos e threads",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Processos e threads",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L5-0005-sistemas_operacionais-teoria-T01"
+   ],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-sistemas_operacionais-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Escalonamento e memória",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Escalonamento e memória",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 113,
+   "questions_total_proprio": 113,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 34,
+    "facil": 71,
+    "medio": 8
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L1-teo-007",
+    "L5-0005-sistemas_operacionais-teoria-T02"
+   ],
+   "priority": "alta",
+   "priority_score": 113,
+   "batch_id": "F-sistemas_operacionais-01",
+   "alvo_cards": 14,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Sistemas de arquivos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistemas de arquivos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-sistemas_operacionais-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  },
+  {
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "subject_title": null,
+   "area": "TI",
+   "node_title": "Linux: comandos e permissões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Linux: comandos e permissões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 7,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L5-0005-sistemas_operacionais-teoria-T03"
+   ],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-sistemas_operacionais-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "sigla_protocolo",
+    "comparacao"
+   ]
+  }
+ ]
+}

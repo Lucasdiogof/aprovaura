@@ -1,0 +1,229 @@
+{
+ "batch_id": "T-economia-01",
+ "frente": "teoria",
+ "prioridade": "baixa",
+ "unidades_estimadas": 8,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "e611b5e9-e52d-72b7-e42d-26712abb7ffc",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Por que a ética importa; teorias éticas da Antiguidade à atualidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Por que a ética importa; teorias éticas da Antiguidade à atualidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "20615757-b6d4-b986-c4a6-5edd4f0e293f",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Cultura, tempo e ética nos negócios",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Cultura, tempo e ética nos negócios",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "7b8f2183-5bcd-1ae7-0907-5de48faa8645",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 12,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "64825345-0d1c-31da-fb35-53ce8b1f893b",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "O que o empregador deve ao empregado (condições, remuneração, não discriminação)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "O que o empregador deve ao empregado (condições, remuneração, não discriminação)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 3,
+   "questions_total_proprio": 3,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 3,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b996bccf-5cd0-8a23-06be-3ad161a2126b",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 25,
+   "questions_total_proprio": 25,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 25,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "b14eadf5-a4f9-30c8-896b-8b18aaf0d404",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Stakeholders especiais: sociedade, meio ambiente e governo",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Stakeholders especiais: sociedade, meio ambiente e governo",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 12
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "eb7e88cd-e9e2-3dfd-3506-53e6ce8fc7d6",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 42,
+   "questions_total_proprio": 42,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 36
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 42,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "0005984c-05ac-2325-a11b-f68851b5c821",
+   "subject": "etica_empresarial",
+   "subject_title": null,
+   "area": "Administracao/Contabilidade/Economia",
+   "node_title": "Ambientes de trabalho em mudança e tendências futuras",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ambientes de trabalho em mudança e tendências futuras",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 2,
+   "questions_total_proprio": 2,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 2,
+   "batch_id": "T-economia-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

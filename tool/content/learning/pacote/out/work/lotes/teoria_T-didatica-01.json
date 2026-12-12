@@ -1,0 +1,178 @@
+{
+ "batch_id": "T-didatica-01",
+ "frente": "teoria",
+ "prioridade": "media",
+ "unidades_estimadas": 7,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "2297ce61-b9a0-0608-3c55-0ce40601d912",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Fundamentos históricos e filosóficos da educação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Fundamentos históricos e filosóficos da educação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 24,
+   "questions_total_proprio": 24,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 5,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 24,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "3504acae-488f-8fd3-8d85-33437fd405ac",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Currículo e BNCC",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Currículo e BNCC",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 23,
+   "questions_total_proprio": 23,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "dc8e73b3-4731-892b-0317-08f7da3d30c2",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Avaliação da aprendizagem",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Avaliação da aprendizagem",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 30,
+   "questions_total_proprio": 30,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 7,
+    "medio": 22
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 30,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "0a87f0dd-b7b5-ae5a-9d45-4f76f4fa6224",
+   "subject": "pedagogia",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "Projeto político-pedagógico",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Projeto político-pedagógico",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "c67d23b6-650a-33d5-292e-2f38f9b25712",
+   "subject": "legislacao_educacional",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "LDB: organização da educação nacional",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "LDB: organização da educação nacional",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 74,
+   "questions_total_proprio": 74,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 21,
+    "medio": 52
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 74,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 2
+  },
+  {
+   "catalog_node_id": "f3e095e4-b795-545f-883f-da28621e5574",
+   "subject": "legislacao_educacional",
+   "subject_title": null,
+   "area": "Educacao",
+   "node_title": "ECA e direito à educação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "ECA e direito à educação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 6,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "T-didatica-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

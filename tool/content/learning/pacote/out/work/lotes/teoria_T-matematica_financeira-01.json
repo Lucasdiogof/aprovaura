@@ -1,0 +1,457 @@
+{
+ "batch_id": "T-matematica_financeira-01",
+ "frente": "teoria",
+ "prioridade": "alta",
+ "unidades_estimadas": 18,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "61b9825a-c81c-099b-0b3f-6bd56d0785c5",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Porcentagem e variação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Porcentagem e variação",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 44,
+   "questions_total_proprio": 44,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 41
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 44,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "6d9cf758-23ac-3173-5e31-1576554553bd",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Juros simples",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Juros simples",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 28,
+   "questions_total_proprio": 28,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 26,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 28,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "2c4beb05-4ddf-012c-6483-1db148857738",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Descontos simples e compostos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Descontos simples e compostos",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 18,
+   "questions_total_proprio": 18,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 16
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 18,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "4aaba1a5-a81f-ca11-86dd-ad78bfed5496",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Séries de pagamentos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Séries de pagamentos",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 11,
+    "medio": 2
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 13,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "52d630d0-805e-cd3b-614e-9c7d78ed84d9",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Sistemas de amortização (SAC, Price)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sistemas de amortização (SAC, Price)",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 5,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+   "subject": "matematica_financeira",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Valor presente líquido e taxa interna de retorno",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Valor presente líquido e taxa interna de retorno",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 7,
+    "medio": 1
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "0f469455-7265-bbf3-f732-efada4b3bc27",
+   "subject": "estatistica",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Leitura de gráficos e tabelas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Leitura de gráficos e tabelas",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 141,
+   "questions_total_proprio": 141,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 88,
+    "medio": 53
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 141,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 2
+  },
+  {
+   "catalog_node_id": "d41ce747-3446-d674-9dbf-f0a7cf2f58de",
+   "subject": "estatistica",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Probabilidade básica",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Probabilidade básica",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "d69dcc22-e9ec-2d48-e0b5-e18fe0504084",
+   "subject": "estatistica",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Distribuição binomial e normal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Distribuição binomial e normal",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "6a437235-3be0-2280-4dee-fccb3746bb05",
+   "subject": "estatistica",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Amostragem e inferência",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Amostragem e inferência",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "867ec02f-03d8-7e1d-c218-1a9a4f99ee31",
+   "subject": "estatistica",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Correlação e regressão simples",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Correlação e regressão simples",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "questions_total": 86,
+   "questions_total_proprio": 86,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 84
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 86,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 2
+  },
+  {
+   "catalog_node_id": "e65fe5f8-0c60-78a1-304c-a29c85b0a3e4",
+   "subject": "raciocinio_logico",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Negação de proposições e quantificadores",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Negação de proposições e quantificadores",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "be1a1344-631d-b6cd-7843-da02320ab1d1",
+   "subject": "raciocinio_logico",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Diagramas lógicos e conjuntos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Diagramas lógicos e conjuntos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "5c090c64-a0cd-c11f-30d2-1d919bb2664d",
+   "subject": "raciocinio_logico",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Sequências e padrões",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sequências e padrões",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 55,
+   "questions_total_proprio": 55,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 23,
+    "medio": 32
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 55,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "f6e60f70-2847-b001-093c-8eeef114fb73",
+   "subject": "raciocinio_logico",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Análise combinatória e probabilidade",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Análise combinatória e probabilidade",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "852531d2-c0e4-a592-df24-62cf59274069",
+   "subject": "raciocinio_logico",
+   "subject_title": null,
+   "area": "Exatas",
+   "node_title": "Problemas de verdade/mentira e associação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Problemas de verdade/mentira e associação",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 13,
+   "batch_id": "T-matematica_financeira-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

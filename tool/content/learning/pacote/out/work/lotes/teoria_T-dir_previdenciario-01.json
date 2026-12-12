@@ -1,0 +1,408 @@
+{
+ "batch_id": "T-dir_previdenciario-01",
+ "frente": "teoria",
+ "prioridade": "media",
+ "unidades_estimadas": 15,
+ "unidade": "fichas",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir as fichas dos topicos listados (alvo_fichas por topico) conforme contratos/schema_ficha_teorica.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote nem reescrever fichas de related_sheet_ids; registrar duvidas em vez de inventar fonte.",
+  "Traducoes seguem contratos/schema_traducao.json (outra frente)."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "3e2a2dd3-8b19-07b6-58a0-3721f3f35884",
+   "subject": "dir_previdenciario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Benefícios do RGPS",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Benefícios do RGPS",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 39,
+   "questions_total_proprio": 39,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 36
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 39,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "705b986b-2d50-49ae-6533-c0acbeb9d8a4",
+   "subject": "dir_previdenciario",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Regimes próprios de previdência",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Regimes próprios de previdência",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 14,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "ca6a4207-6b9d-a132-6886-668facd63b40",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Normas fundamentais e jurisdição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Normas fundamentais e jurisdição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "484b894b-2f2d-812c-e580-bbb5698f958a",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Partes, procuradores e litisconsórcio",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Partes, procuradores e litisconsórcio",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "dd7beacf-7292-0022-1b7a-b88467c991be",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Tutelas provisórias",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Tutelas provisórias",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 12,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "362e5816-0e75-8e87-a67a-32c12fa77fdc",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Procedimento comum",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Procedimento comum",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 4,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "0a623af4-1790-7266-b84e-b63a11df3da2",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Provas, sentença e coisa julgada",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Provas, sentença e coisa julgada",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "acda1979-4722-3af7-db3a-8b091e92900c",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Recursos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Recursos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "707e9138-d8f0-3431-6a59-2f3233275c4c",
+   "subject": "dir_proc_civil",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Cumprimento de sentença e execução",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Cumprimento de sentença e execução",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 17,
+   "questions_total_proprio": 17,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 4,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 17,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "8987b082-ac3f-60eb-11ae-be4b178eb474",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Princípios e inquérito policial",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Princípios e inquérito policial",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "94ea8d84-4b38-1461-9ca4-96b895a59b94",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Ação penal",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ação penal",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 20,
+   "questions_total_proprio": 20,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 20
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 20,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "c84a18c6-6167-bf08-6c15-0b90ce8bfdb4",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Competência e jurisdição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Competência e jurisdição",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "542dcb2a-fa11-c449-8288-0e49143a6fe6",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Provas",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Provas",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 13
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "f0a9dca7-766f-c7ec-ea57-461b11102810",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Procedimentos e Tribunal do Júri",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Procedimentos e Tribunal do Júri",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 14
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 14,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  },
+  {
+   "catalog_node_id": "34324f13-9360-50fa-bc2b-8d7e02f97c2d",
+   "subject": "dir_proc_penal",
+   "subject_title": null,
+   "area": "Direito",
+   "node_title": "Nulidades e recursos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Nulidades e recursos",
+   "categories": [
+    "concurso"
+   ],
+   "questions_total": 22,
+   "questions_total_proprio": 22,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 19
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 22,
+   "batch_id": "T-dir_previdenciario-01",
+   "alvo_fichas": 1
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "batch_id": "F-biologia-02",
+ "frente": "flashcards",
+ "prioridade": "media",
+ "unidades_estimadas": 128,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Leis de Mendel e padrões de herança",
+   "parent_id": "2c2c66ad-1bf7-4404-b071-2c92c34d5974",
+   "parent_title": "Genética e Biotecnologia",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança",
+   "categories": [],
+   "questions_total": 23,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "6ef09291-d83e-ac30-5f27-376c2c8ff9b9"
+   ],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 6,
+    "medio": 15
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 23,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "f60e7769-0be0-4a8e-b2e5-bb84e9163a6f",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Primeira Lei de Mendel",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Primeira Lei de Mendel",
+   "categories": [],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "c141235f-fa2d-4f57-92f6-9155f4e51b24",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Segunda Lei de Mendel",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Segunda Lei de Mendel",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "1c0394e3-ac5b-4b78-8e22-424c8d2eef2c",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Dominância completa",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Dominância completa",
+   "categories": [],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "medio": 1
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "58559535-fd80-4280-be81-84c7eedf4ebd",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Dominância incompleta",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Dominância incompleta",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "c0706ac2-24d8-4fc6-a9b7-a73885687e25",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Codominância",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Codominância",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "6d0f873d-1dcd-4396-a193-fbe5b4476a7d",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Herança ligada ao sexo",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Herança ligada ao sexo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "706f8471-6cd6-403b-8928-773860a47556",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Heredogramas",
+   "parent_id": "837b3e0e-7b56-4136-91f4-a129dd2eb70e",
+   "parent_title": "Leis de Mendel e padrões de herança",
+   "curricular_path": "Genética e Biotecnologia > Leis de Mendel e padrões de herança > Heredogramas",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "edb22fe5-2942-49e0-bd62-33c741f20ba3",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Ecologia",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Ecologia",
+   "categories": [],
+   "questions_total": 34,
+   "questions_total_proprio": 34,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 34
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 34,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Cadeias e teias alimentares",
+   "parent_id": "edb22fe5-2942-49e0-bd62-33c741f20ba3",
+   "parent_title": "Ecologia",
+   "curricular_path": "Ecologia > Cadeias e teias alimentares",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "2675c7d8-bb8a-43f5-ed59-71a5dc4c715c"
+   ],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "f7f37257-1f07-46d7-961d-36267d9ff9b0",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Cadeias alimentares",
+   "parent_id": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+   "parent_title": "Cadeias e teias alimentares",
+   "curricular_path": "Ecologia > Cadeias e teias alimentares > Cadeias alimentares",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "c4b861cb-2247-46b7-9b38-fe2f1295d952",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Teias alimentares",
+   "parent_id": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+   "parent_title": "Cadeias e teias alimentares",
+   "curricular_path": "Ecologia > Cadeias e teias alimentares > Teias alimentares",
+   "categories": [],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 4,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "515a6c10-a2b5-4e46-b5a1-f1dc8340ee22",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Níveis tróficos",
+   "parent_id": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+   "parent_title": "Cadeias e teias alimentares",
+   "curricular_path": "Ecologia > Cadeias e teias alimentares > Níveis tróficos",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 2,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "2d65cb2b-f381-4767-b8a3-2ccb1d4f0f90",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Pirâmides ecológicas",
+   "parent_id": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+   "parent_title": "Cadeias e teias alimentares",
+   "curricular_path": "Ecologia > Cadeias e teias alimentares > Pirâmides ecológicas",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Relações ecológicas",
+   "parent_id": "edb22fe5-2942-49e0-bd62-33c741f20ba3",
+   "parent_title": "Ecologia",
+   "curricular_path": "Ecologia > Relações ecológicas",
+   "categories": [],
+   "questions_total": 65,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "05d59551-346f-7c3a-3580-f22972b195b6"
+   ],
+   "questions_by_difficulty": {
+    "facil": 26,
+    "medio": 39
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 65,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 8,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "3723cf19-5eb3-4231-8a8a-78b127777486",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Mutualismo",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Mutualismo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "a78092ea-853a-4dea-9aff-0ad87ee76b60",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Protocooperação",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Protocooperação",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "ee473daf-bfff-422d-a764-d6234b14ffd1",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Comensalismo",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Comensalismo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "c837e759-5dad-4a7e-ba58-6bbc7b99e205",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Predatismo",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Predatismo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "4a468f5a-608c-4dc3-becb-821d451dfc9c",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Parasitismo",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Parasitismo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "93ffea02-0672-48f6-9185-9b6b1a0fdedf",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Competição",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Competição",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 1,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "599b3dba-748c-425a-b38b-411283947db3",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Amensalismo",
+   "parent_id": "8d4ad7cd-759a-4b4e-ae22-d209dcba9973",
+   "parent_title": "Relações ecológicas",
+   "curricular_path": "Ecologia > Relações ecológicas > Amensalismo",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "medio": 2
+   },
+   "difficulty_dominante": "dificil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "6bcd2a2c-cadd-435f-a5ab-ea0071614e22",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Impactos ambientais",
+   "parent_id": "edb22fe5-2942-49e0-bd62-33c741f20ba3",
+   "parent_title": "Ecologia",
+   "curricular_path": "Ecologia > Impactos ambientais",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "5a92d9e3-354a-cddc-7692-58d87bde5240"
+   ],
+   "questions_by_difficulty": {
+    "facil": 3,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "6ef61f6f-ff8b-4bc6-b064-6eeeb77d1ba7",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Aquecimento global",
+   "parent_id": "6bcd2a2c-cadd-435f-a5ab-ea0071614e22",
+   "parent_title": "Impactos ambientais",
+   "curricular_path": "Ecologia > Impactos ambientais > Aquecimento global",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "7b65a833-d7c3-44af-8168-07eb7c28bf4b",
+   "subject": "biologia",
+   "subject_title": null,
+   "area": "Naturezas",
+   "node_title": "Desmatamento",
+   "parent_id": "6bcd2a2c-cadd-435f-a5ab-ea0071614e22",
+   "parent_title": "Impactos ambientais",
+   "curricular_path": "Ecologia > Impactos ambientais > Desmatamento",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-biologia-02",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "formula",
+    "aplicacao",
+    "conceito"
+   ]
+  }
+ ]
+}

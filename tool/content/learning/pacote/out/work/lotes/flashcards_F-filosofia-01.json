@@ -1,0 +1,658 @@
+{
+ "batch_id": "F-filosofia-01",
+ "frente": "flashcards",
+ "prioridade": "media",
+ "unidades_estimadas": 100,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "67639d86-d930-5916-aae0-6836ddf062ec",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "O que é filosofia",
+   "parent_id": "398994f5-24de-5c71-a8b3-c75d696a9550",
+   "parent_title": "Introdução à filosofia",
+   "curricular_path": "Introdução à filosofia > O que é filosofia",
+   "categories": [],
+   "questions_total": 10,
+   "questions_total_proprio": 10,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 3
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 10,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "79054d8c-aca7-5b49-a8ea-3009d4999c4e",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Mito e logos",
+   "parent_id": "398994f5-24de-5c71-a8b3-c75d696a9550",
+   "parent_title": "Introdução à filosofia",
+   "curricular_path": "Introdução à filosofia > Mito e logos",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-filosofia-compl-06"
+   ],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "d8fbb194-a741-5d29-a914-55b2e2e148f3",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Pré-socráticos",
+   "parent_id": "fae53147-6a04-57df-a12a-d5ee847ddf30",
+   "parent_title": "Filosofia antiga",
+   "curricular_path": "Filosofia antiga > Pré-socráticos",
+   "categories": [],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 5,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "3c286a12-1307-5b19-8d56-2f6843ab6ec0",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Sócrates e os sofistas",
+   "parent_id": "fae53147-6a04-57df-a12a-d5ee847ddf30",
+   "parent_title": "Filosofia antiga",
+   "curricular_path": "Filosofia antiga > Sócrates e os sofistas",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "e02ad558-a198-5a7b-8d8e-8b565666f666",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Platão",
+   "parent_id": "fae53147-6a04-57df-a12a-d5ee847ddf30",
+   "parent_title": "Filosofia antiga",
+   "curricular_path": "Filosofia antiga > Platão",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-filosofia-teoria-T01",
+    "L6-T-filosofia-compl-01"
+   ],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "0add9e0b-d6ef-5a8a-aa14-e1007eb515e6",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Aristóteles",
+   "parent_id": "fae53147-6a04-57df-a12a-d5ee847ddf30",
+   "parent_title": "Filosofia antiga",
+   "curricular_path": "Filosofia antiga > Aristóteles",
+   "categories": [],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 5,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "37a4df58-f99a-5218-b2c0-48a9e6371ddd",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Escolas helenísticas",
+   "parent_id": "c3e43583-ce42-5461-95c5-74450c790463",
+   "parent_title": "Helenismo e Idade Média",
+   "curricular_path": "Helenismo e Idade Média > Escolas helenísticas",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 4,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-filosofia-compl-03"
+   ],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "c0001d9e-55ba-5e33-900d-fe980f5e511e",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Filosofia medieval",
+   "parent_id": "c3e43583-ce42-5461-95c5-74450c790463",
+   "parent_title": "Helenismo e Idade Média",
+   "curricular_path": "Helenismo e Idade Média > Filosofia medieval",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-filosofia-compl-05"
+   ],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "f8bb74a3-4f0f-5018-95ba-24d901e2d0e1",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Racionalismo",
+   "parent_id": "2c701fb2-4488-5813-887a-b072efec7341",
+   "parent_title": "Filosofia moderna",
+   "curricular_path": "Filosofia moderna > Racionalismo",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "e04660bb-584e-558f-b0ec-45c0c6d1fdd9",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Empirismo",
+   "parent_id": "2c701fb2-4488-5813-887a-b072efec7341",
+   "parent_title": "Filosofia moderna",
+   "curricular_path": "Filosofia moderna > Empirismo",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 4,
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "0b283daf-de23-528e-ae67-779667037a10",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Kant e o Iluminismo",
+   "parent_id": "2c701fb2-4488-5813-887a-b072efec7341",
+   "parent_title": "Filosofia moderna",
+   "curricular_path": "Filosofia moderna > Kant e o Iluminismo",
+   "categories": [],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-filosofia-teoria-T02"
+   ],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "9f5fa8f4-6414-5204-851f-5c3eedb44a74",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Ética e moral",
+   "parent_id": "cfcc3b3b-f297-5069-a662-6f63b15e0830",
+   "parent_title": "Ética",
+   "curricular_path": "Ética > Ética e moral",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "98e54340-cdfb-599b-9763-701186b0bf62",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Teorias éticas",
+   "parent_id": "cfcc3b3b-f297-5069-a662-6f63b15e0830",
+   "parent_title": "Ética",
+   "curricular_path": "Ética > Teorias éticas",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "b7daaf58-ae78-5323-b4de-9734deba702f",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Maquiavel e o poder",
+   "parent_id": "c230af4c-9b65-5833-8676-7e6317f142c2",
+   "parent_title": "Filosofia política",
+   "curricular_path": "Filosofia política > Maquiavel e o poder",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "140f3cc9-4b63-51f6-8116-fc2d90926190",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Contratualistas",
+   "parent_id": "c230af4c-9b65-5833-8676-7e6317f142c2",
+   "parent_title": "Filosofia política",
+   "curricular_path": "Filosofia política > Contratualistas",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-0006-filosofia-teoria-T03"
+   ],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "dd3a9919-5d53-5c89-a0a0-e96d66435b09",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Nietzsche",
+   "parent_id": "67d8be9a-580f-54ee-ba4f-7e9fe7a850b6",
+   "parent_title": "Filosofia contemporânea",
+   "curricular_path": "Filosofia contemporânea > Nietzsche",
+   "categories": [],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 4,
+    "facil": 3,
+    "medio": 7
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-filosofia-compl-02"
+   ],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "a07e6784-aeb7-594e-81e8-53b90dbe31f1",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Existencialismo",
+   "parent_id": "67d8be9a-580f-54ee-ba4f-7e9fe7a850b6",
+   "parent_title": "Filosofia contemporânea",
+   "curricular_path": "Filosofia contemporânea > Existencialismo",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L6-T-filosofia-compl-04"
+   ],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "96f3b16c-0a11-57ea-972f-15e84363cc58",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Escola de Frankfurt",
+   "parent_id": "67d8be9a-580f-54ee-ba4f-7e9fe7a850b6",
+   "parent_title": "Filosofia contemporânea",
+   "curricular_path": "Filosofia contemporânea > Escola de Frankfurt",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 4,
+    "medio": 5
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "6eb0a23e-9547-58bc-b796-bc9b105e2b92",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Lógica e argumentação",
+   "parent_id": "e2caf297-e7bb-52f1-9e9f-99bcfa04f3aa",
+   "parent_title": "Lógica e conhecimento",
+   "curricular_path": "Lógica e conhecimento > Lógica e argumentação",
+   "categories": [],
+   "questions_total": 15,
+   "questions_total_proprio": 15,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 5,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "alta",
+   "priority_score": 15,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "03fd0820-41a9-5f12-ae35-299579f84f9a",
+   "subject": "filosofia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Teoria do conhecimento",
+   "parent_id": "e2caf297-e7bb-52f1-9e9f-99bcfa04f3aa",
+   "parent_title": "Lógica e conhecimento",
+   "curricular_path": "Lógica e conhecimento > Teoria do conhecimento",
+   "categories": [],
+   "questions_total": 14,
+   "questions_total_proprio": 14,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 5,
+    "facil": 5,
+    "medio": 4
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [
+    "L2-exatas_hum_ex-teo-03"
+   ],
+   "priority": "media",
+   "priority_score": 14,
+   "batch_id": "F-filosofia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  }
+ ]
+}

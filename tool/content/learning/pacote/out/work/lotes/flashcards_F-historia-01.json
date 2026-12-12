@@ -1,0 +1,455 @@
+{
+ "batch_id": "F-historia-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 70,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "História do Brasil",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "História do Brasil",
+   "categories": [],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "4387fdad-2724-4b69-be79-970eaf8f168a",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Povos indígenas",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > Povos indígenas",
+   "categories": [],
+   "questions_total": 12,
+   "questions_total_proprio": 12,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 4,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 12,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "ad10464d-0d11-4255-9fef-d341a0f856d6",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Brasil Colonial",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > Brasil Colonial",
+   "categories": [],
+   "questions_total": 16,
+   "questions_total_proprio": 16,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 4,
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "L2-humanas_ex-teo-01"
+   ],
+   "priority": "alta",
+   "priority_score": 16,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "8e6bf89f-70bf-4ecd-b680-e2ee171d41fc",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Independência do Brasil",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > Independência do Brasil",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 8
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "f479bffd-9b8d-4b42-aa90-b17fb95862f4",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Brasil Império",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > Brasil Império",
+   "categories": [],
+   "questions_total": 13,
+   "questions_total_proprio": 13,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 4,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 13,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "602710f8-5c91-44c0-adf0-88b0cf87f333",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "República Velha",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > República Velha",
+   "categories": [],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 3,
+    "facil": 2,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "91c096b3-e30c-4b70-8317-f78ac30cddcc",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Era Vargas",
+   "parent_id": "ca6e22cd-17bf-4b83-b598-b76876f23959",
+   "parent_title": "História do Brasil",
+   "curricular_path": "História do Brasil > Era Vargas",
+   "categories": [],
+   "questions_total": 5,
+   "questions_total_proprio": 0,
+   "nos_complementares": [
+    "a3591fce-1e26-432e-5106-07f4bf664366"
+   ],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "d8a3ff73-b95d-4c49-8438-a6f562936779",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Revolução de 1930",
+   "parent_id": "91c096b3-e30c-4b70-8317-f78ac30cddcc",
+   "parent_title": "Era Vargas",
+   "curricular_path": "História do Brasil > Era Vargas > Revolução de 1930",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "b75f4f86-6f0d-4ebd-895f-5fb3118d35ca",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Governo Provisório (1930–1934)",
+   "parent_id": "91c096b3-e30c-4b70-8317-f78ac30cddcc",
+   "parent_title": "Era Vargas",
+   "curricular_path": "História do Brasil > Era Vargas > Governo Provisório (1930–1934)",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "b0581df7-1582-41b8-95f9-c2addfb47ddf",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Governo Constitucional (1934–1937)",
+   "parent_id": "91c096b3-e30c-4b70-8317-f78ac30cddcc",
+   "parent_title": "Era Vargas",
+   "curricular_path": "História do Brasil > Era Vargas > Governo Constitucional (1934–1937)",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "3a099505-6721-49f2-8633-8aa2b613a762",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Constituição de 1937",
+   "parent_id": "7b0d8c6d-b900-4411-82b6-924ff29d2697",
+   "parent_title": "Estado Novo (1937–1945)",
+   "curricular_path": "História do Brasil > Era Vargas > Estado Novo (1937–1945) > Constituição de 1937",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 3,
+    "medio": 1
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "2065151d-f988-43b0-b8d9-f784cbec1278",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Trabalhismo",
+   "parent_id": "7b0d8c6d-b900-4411-82b6-924ff29d2697",
+   "parent_title": "Estado Novo (1937–1945)",
+   "curricular_path": "História do Brasil > Era Vargas > Estado Novo (1937–1945) > Trabalhismo",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 3
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "8cdb0962-4694-476e-9c83-9cb807353e6c",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "DIP — Departamento de Imprensa e Propaganda",
+   "parent_id": "7b0d8c6d-b900-4411-82b6-924ff29d2697",
+   "parent_title": "Estado Novo (1937–1945)",
+   "curricular_path": "História do Brasil > Era Vargas > Estado Novo (1937–1945) > DIP — Departamento de Imprensa e Propaganda",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 3,
+    "medio": 2
+   },
+   "difficulty_dominante": "facil",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  },
+  {
+   "catalog_node_id": "87dcdeae-bf22-493e-a53a-6f09c878f224",
+   "subject": "historia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Intentona Comunista",
+   "parent_id": "7b0d8c6d-b900-4411-82b6-924ff29d2697",
+   "parent_title": "Estado Novo (1937–1945)",
+   "curricular_path": "História do Brasil > Era Vargas > Estado Novo (1937–1945) > Intentona Comunista",
+   "categories": [],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-historia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "data_fato",
+    "causa_consequencia",
+    "personagem_conceito"
+   ]
+  }
+ ]
+}

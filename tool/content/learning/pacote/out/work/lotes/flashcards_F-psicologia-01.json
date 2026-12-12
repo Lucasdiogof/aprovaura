@@ -1,0 +1,433 @@
+{
+ "batch_id": "F-psicologia-01",
+ "frente": "flashcards",
+ "prioridade": "baixa",
+ "unidades_estimadas": 60,
+ "unidade": "cards",
+ "contratos": [
+  "tool/content/learning/contratos/schema_ficha_teorica.json",
+  "tool/content/learning/contratos/schema_flashcard.json",
+  "tool/content/learning/contratos/schema_traducao.json",
+  "tool/content/learning/contratos/schema_trilha.json"
+ ],
+ "instrucoes": [
+  "Produzir o deck de cada topico (alvo_cards; kinds_sugeridos sao sugestao) conforme contratos/schema_flashcard.json; usar catalog_node_id exato.",
+  "Nao tocar em topicos fora deste lote; sem duplicar cards entre topicos."
+ ],
+ "registros": [
+  {
+   "catalog_node_id": "13a20ce6-9bd4-ddda-3be5-b81e6037d97d",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Introdução à psicologia: história, escolas e métodos de pesquisa",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Introdução à psicologia: história, escolas e métodos de pesquisa",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 7,
+   "questions_total_proprio": 7,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "facil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0011"
+   ],
+   "priority": "media",
+   "priority_score": 7,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "247aa6ef-133c-be78-8d93-38439b3644d0",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Biopsicologia: sistema nervoso, cérebro e comportamento",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Biopsicologia: sistema nervoso, cérebro e comportamento",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0006"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "bd45e952-d550-5559-7f7b-de310915ed53",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Sensação e percepção",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Sensação e percepção",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 2,
+    "medio": 2
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0004"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "d8f858ab-c8ec-0385-8fd3-2f240586f074",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Estados de consciência (sono, sonhos, atenção, substâncias)",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estados de consciência (sono, sonhos, atenção, substâncias)",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0007"
+   ],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "95e326c5-6ce9-a423-27a1-146471e2818c",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Aprendizagem, memória e cognição",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Aprendizagem, memória e cognição",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 8,
+   "questions_total_proprio": 8,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "facil": 1,
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0001",
+    "N6-psicologia-0003"
+   ],
+   "priority": "media",
+   "priority_score": 8,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "0c05ec12-1b6c-acbf-32e3-29017bc760eb",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Psicologia do desenvolvimento ao longo da vida",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Psicologia do desenvolvimento ao longo da vida",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0002"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "9f256a62-0ab6-dbab-3397-e9fcb7bcaf27",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Personalidade: teorias e avaliação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Personalidade: teorias e avaliação",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 6,
+   "questions_total_proprio": 6,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 6
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0009"
+   ],
+   "priority": "baixa",
+   "priority_score": 6,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "84de3be0-045f-abc8-6c53-919684806c27",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Psicologia social: influência, conformidade, atitudes e preconceito",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Psicologia social: influência, conformidade, atitudes e preconceito",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 9,
+   "questions_total_proprio": 9,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 9
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0005"
+   ],
+   "priority": "media",
+   "priority_score": 9,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "6ba5c209-d96b-7972-689f-9e451033be22",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Estresse, estilo de vida e saúde",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Estresse, estilo de vida e saúde",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 5,
+   "questions_total_proprio": 5,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 1,
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0008"
+   ],
+   "priority": "baixa",
+   "priority_score": 5,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "af99b8b0-a890-2f08-418b-34fa5287c10f",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Transtornos psicológicos: critérios e classificação",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Transtornos psicológicos: critérios e classificação",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 11,
+   "questions_total_proprio": 11,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 11
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "media",
+   "priority_score": 11,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "b8d4d55f-945d-850a-ee34-ab445400e794",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Terapias e tratamentos psicológicos",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Terapias e tratamentos psicológicos",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 4,
+   "questions_total_proprio": 4,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "medio": 4
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [],
+   "priority": "baixa",
+   "priority_score": 4,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  },
+  {
+   "catalog_node_id": "e943e46a-5347-b3d8-6798-6bf6e93b99f8",
+   "subject": "psicologia",
+   "subject_title": null,
+   "area": "Humanas",
+   "node_title": "Psicologia industrial-organizacional e do trabalho",
+   "parent_id": null,
+   "parent_title": null,
+   "curricular_path": "Psicologia industrial-organizacional e do trabalho",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "questions_total": 26,
+   "questions_total_proprio": 26,
+   "nos_complementares": [],
+   "questions_by_difficulty": {
+    "dificil": 2,
+    "medio": 24
+   },
+   "difficulty_dominante": "medio",
+   "related_sheet_ids": [
+    "N6-psicologia-0010"
+   ],
+   "priority": "alta",
+   "priority_score": 26,
+   "batch_id": "F-psicologia-01",
+   "alvo_cards": 5,
+   "flashcards_existentes": 0,
+   "kinds_sugeridos": [
+    "conceito",
+    "causa_consequencia",
+    "autor_obra"
+   ]
+  }
+ ]
+}
