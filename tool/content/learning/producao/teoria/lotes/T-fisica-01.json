@@ -499,6 +499,393 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0010",
+   "slug": "fisica-dinamica-diagrama-de-corpo-livre-e-sistemas",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Dinâmica: forças, diagrama de corpo livre e sistemas de corpos ligados",
+   "body_md": "## Ideia central\n\nA **Dinâmica** explica **por que** os corpos se movem como se movem: relaciona forças e mudanças de movimento pelas três leis de Newton. Na prática, resolver um problema de Dinâmica é quase sempre seguir o mesmo roteiro: isolar cada corpo, desenhar **todas** as forças que atuam nele (o **diagrama de corpo livre**), escolher eixos e aplicar $\\vec{F}_{res} = m\\vec{a}$. Esse roteiro resolve desde um bloco sozinho até sistemas de blocos ligados por fios e polias.\n\n## Explicação\n\n### Força\n\nForça é uma interação entre dois corpos, capaz de alterar o estado de movimento ou deformar. É **vetorial** e medida em newtons (N). As forças mais comuns em Mecânica:\n\n| Força | Origem | Direção típica |\n|---|---|---|\n| Peso $\\vec{P}$ | atração gravitacional da Terra | vertical, para baixo |\n| Normal $\\vec{N}$ | contato com uma superfície | perpendicular à superfície |\n| Atrito $\\vec{f}$ | contato com uma superfície | paralela à superfície, contra o deslizamento (ou a tendência) |\n| Tração $\\vec{T}$ | fio ou cabo esticado | ao longo do fio, \"puxando\" |\n| Elástica | mola deformada | ao longo da mola, contra a deformação ($F = kx$) |\n\nPeso atua a distância; as demais exigem contato.\n\n### Diagrama de corpo livre\n\n1. **Isole** o corpo de interesse: desenhe-o sozinho.\n2. Desenhe **apenas** as forças que outros corpos exercem **sobre ele** (não as que ele exerce).\n3. Para cada força, pergunte \"quem exerce?\". Se não houver um agente, a força não existe (não há \"força do movimento\" nem \"força centrípeta\" como força extra).\n4. Escolha eixos convenientes: um deles no sentido da aceleração esperada.\n5. Escreva a segunda lei por eixo: $\\sum F_{x} = m a_{x}$ e $\\sum F_{y} = m a_{y}$.\n\n### Sistemas de corpos ligados\n\nPara blocos encostados ou ligados por fios que se movem juntos:\n\n- **Visão do sistema**: trate todos como um corpo só, de massa total. Forças internas (tração entre os blocos, força de contato entre eles) se cancelam aos pares e não aparecem: $F_{externa,res} = (m_{1} + m_{2} + \\dots)\\,a$.\n- **Visão de cada corpo**: para achar uma força interna, aplique a segunda lei a um só bloco.\n\nCombinar as duas visões costuma ser o caminho mais rápido: o sistema dá a aceleração, um bloco isolado dá a força interna.\n\n### Fios e polias ideais\n\nHipóteses usuais, que precisam ser lembradas como **condições de validade**:\n\n- **Fio ideal**: inextensível (os corpos ligados têm a mesma aceleração em módulo) e de massa desprezível (a tração é a mesma ao longo de todo o fio).\n- **Polia ideal**: sem massa e sem atrito no eixo; só muda a direção da tração, sem mudar seu valor.\n\nCom fio de massa relevante, polia pesada ou atrito no eixo, as trações dos dois lados ficam diferentes e é preciso considerar o momento de inércia da polia, assunto além do ensino médio.\n\n### Máquina de Atwood\n\nDois corpos de massas $m_{1} > m_{2}$ pendurados por um fio que passa por uma polia ideal:\n\n$$a = \\frac{(m_{1} - m_{2})\\,g}{m_{1} + m_{2}} \\qquad T = \\frac{2\\,m_{1} m_{2}\\,g}{m_{1} + m_{2}}$$\n\nA aceleração é sempre menor que $g$, e a tração fica entre os dois pesos.\n\n### Referenciais inerciais\n\nAs leis de Newton valem na forma simples em **referenciais inerciais** (em repouso ou em MRU em relação às estrelas distantes, aproximadamente). O solo é tratado como inercial em quase todos os problemas. Dentro de um ônibus que freia, por exemplo, surgem efeitos que só se explicam com \"forças fictícias\"; no ensino médio, o mais seguro é resolver sempre a partir do solo.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Segunda lei por eixo | $\\sum F_{x} = m a_{x}$; $\\sum F_{y} = m a_{y}$ |\n| Sistema de corpos | $F_{ext,res} = m_{total}\\,a$ |\n| Atwood | $a = (m_{1} - m_{2})g/(m_{1} + m_{2})$ |\n| Força elástica | $F = kx$ (regime elástico) |\n\n$1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: blocos empurrados\n\nUma força horizontal de $30\\ \\mathrm{N}$ empurra dois blocos encostados, A ($2\\ \\mathrm{kg}$) e B ($4\\ \\mathrm{kg}$), sobre piso sem atrito, com a força aplicada em A.\n\n1. Sistema: $a = \\dfrac{30}{6} = 5\\ \\mathrm{m/s^{2}}$.\n2. Bloco B isolado: a única força horizontal é a de contato de A sobre B: $F_{AB} = 4 \\cdot 5 = 20\\ \\mathrm{N}$.\n3. Conferência no bloco A: $30 - 20 = 2 \\cdot 5$. Correto.\n\n### Exemplo 2: blocos puxados por fio\n\nUm bloco de $3\\ \\mathrm{kg}$ sobre mesa lisa está ligado, por fio ideal que passa por uma polia ideal na borda, a um bloco pendurado de $2\\ \\mathrm{kg}$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Força externa que move o sistema: o peso do bloco pendurado, $20\\ \\mathrm{N}$.\n2. $a = \\dfrac{20}{3 + 2} = 4\\ \\mathrm{m/s^{2}}$.\n3. Tração (bloco da mesa): $T = 3 \\cdot 4 = 12\\ \\mathrm{N}$.\n4. Conferência no bloco pendurado: $20 - 12 = 2 \\cdot 4$. Correto. A tração é menor que o peso pendurado, porque esse bloco acelera para baixo.\n\n### Exemplo 3: máquina de Atwood\n\nMassas de $3\\ \\mathrm{kg}$ e $2\\ \\mathrm{kg}$:\n\n$$a = \\frac{(3 - 2) \\cdot 10}{5} = 2\\ \\mathrm{m/s^{2}} \\qquad T = \\frac{2 \\cdot 3 \\cdot 2 \\cdot 10}{5} = 24\\ \\mathrm{N}$$\n\nO bloco de $3\\ \\mathrm{kg}$ desce e o de $2\\ \\mathrm{kg}$ sobe; a tração está entre $20\\ \\mathrm{N}$ e $30\\ \\mathrm{N}$.\n\n### Exemplo 4: identificando forças\n\nUm livro em repouso sobre uma mesa. Forças **sobre o livro**: peso (Terra) e normal (mesa). A força que o livro faz na mesa não entra no diagrama do livro; ela pertence ao diagrama da mesa.\n\n## Aplicações práticas\n\n- Elevadores, guindastes e teleféricos são dimensionados com cálculos de tração.\n- Composições de trem e caminhões com reboque: a força nos engates depende da massa dos vagões puxados.\n- Equipamentos de academia com cabos e polias mudam a direção da força.\n- Sistemas de contrapeso em elevadores reduzem o esforço do motor, como numa máquina de Atwood.\n\n## Erros comuns\n\n- Incluir no diagrama forças que o corpo exerce em outros.\n- Inventar uma \"força do movimento\" para um corpo que se move por inércia.\n- Achar que a tração em um fio que sustenta um corpo acelerado é sempre igual ao peso.\n- Usar as forças internas na equação do sistema.\n- Esquecer as hipóteses de fio e polia ideais e aplicá-las a situações com polias pesadas.\n\n## Pontos importantes para provas\n\n- Sistema dá a aceleração; corpo isolado dá a força interna.\n- A força de contato entre blocos empurrados depende de qual bloco recebe a força externa.\n- Em fios ideais, a tração é a mesma em todo o fio, mesmo passando por polias ideais.\n- Desenhar o diagrama de corpo livre é o passo que mais evita erros.\n\n## Em resumo\n\n- Forças são interações vetoriais; cada uma tem um agente.\n- Diagrama de corpo livre: só as forças **sobre** o corpo.\n- $\\sum \\vec{F} = m\\vec{a}$ por eixo; sistemas ligados aceleram juntos.\n- Fio e polia ideais: mesma tração e mesma aceleração em módulo.\n- Leis de Newton na forma simples valem em referenciais inerciais.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.6: Problem-Solving Strategies.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-6-problem-solving-strategies",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "9bd07167-90b3-4b80-b58c-096e5c179ff0",
+   "topic_key": "fisica.mecanica.dinamica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0011",
+   "slug": "fisica-primeira-lei-de-newton-inercia",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Primeira Lei de Newton: inércia e referenciais inerciais",
+   "body_md": "## Ideia central\n\nA **Primeira Lei de Newton** (lei da inércia) afirma que, se a força resultante sobre um corpo é **nula**, ele mantém seu estado: continua em repouso ou em **movimento retilíneo uniforme**. Não é preciso força para manter um movimento; é preciso força para **mudá-lo**. Essa lei também define os **referenciais inerciais**, aqueles em que as leis de Newton valem na forma simples.\n\n## Explicação\n\n### Enunciado\n\n**Todo corpo permanece em repouso ou em movimento retilíneo uniforme, a menos que uma força resultante não nula atue sobre ele.**\n\nEquivalentemente:\n\n$$\\vec{F}_{res} = \\vec{0} \\iff \\vec{v} = \\text{constante}$$\n\nRepouso e MRU são, para a Física, a mesma situação: **equilíbrio**. O repouso é só o caso particular com velocidade nula.\n\n### Inércia\n\n**Inércia** é a tendência de um corpo resistir a mudanças em sua velocidade. A medida da inércia é a **massa**: quanto maior a massa, mais difícil acelerar, frear ou desviar o corpo. Um caminhão carregado é mais difícil de parar do que um carro, mesmo à mesma velocidade.\n\n### De Aristóteles a Galileu e Newton\n\nPor séculos se pensou que o \"natural\" era o repouso e que todo movimento exigia uma força contínua. Galileu, observando esferas em planos inclinados cada vez mais lisos, concluiu que, sem atrito, uma esfera continuaria rolando indefinidamente no plano horizontal. Os corpos param no dia a dia porque **há** forças (atrito, resistência do ar) atuando contra o movimento. Newton incorporou essa ideia como sua primeira lei.\n\n### Equilíbrio estático e dinâmico\n\n- **Estático**: repouso com resultante nula (um quadro pendurado, uma ponte).\n- **Dinâmico**: MRU com resultante nula (um paraquedista em velocidade terminal, um carro em velocidade constante numa reta, em que a força do motor transmitida pelas rodas equilibra atrito e resistência do ar).\n\nEm ambos, $\\vec{F}_{res} = \\vec{0}$, mas as forças individuais podem ser grandes.\n\n### Referenciais inerciais\n\nA primeira lei não vale em qualquer referencial. Dentro de um ônibus que freia, um passageiro parece ser \"lançado\" para a frente sem que nenhuma força o empurre: é a inércia dele, vista de um referencial **acelerado**. Os referenciais em que a primeira lei vale são chamados **inerciais**; qualquer referencial em MRU em relação a um inercial também é inercial. O solo terrestre é uma boa aproximação para a maioria dos problemas, embora a Terra gire e orbite o Sol (esses efeitos são pequenos nas situações do cotidiano).\n\n### Situações clássicas de inércia\n\n| Situação | Explicação |\n|---|---|\n| Passageiro \"jogado\" para a frente na freada | o corpo tende a manter a velocidade que tinha |\n| Passageiro \"jogado\" contra o banco na arrancada | o corpo tende a permanecer como estava |\n| Corpo \"jogado\" para fora numa curva | ele tende a seguir em linha reta, pela tangente |\n| Toalha puxada rapidamente sem derrubar a louça | o atrito age por pouco tempo e a louça quase não ganha velocidade |\n| Martelo encaixado batendo o cabo no chão | o cabo para; a cabeça continua descendo e se encaixa |\n\n### Condições de validade\n\n- Vale em referenciais inerciais; em referenciais acelerados, surgem efeitos aparentes.\n- Fala da força **resultante**: forças podem existir, desde que se anulem.\n- Pressupõe as velocidades do cotidiano: para velocidades próximas à da luz ou para escalas atômicas, a Mecânica de Newton precisa ser substituída pela relatividade ou pela Mecânica Quântica.\n\n## Fórmulas e unidades\n\n| Condição | Consequência |\n|---|---|\n| $\\vec{F}_{res} = \\vec{0}$ | $\\vec{v}$ constante (repouso ou MRU) |\n| $\\vec{v}$ constante | $\\vec{F}_{res} = \\vec{0}$ |\n| Equilíbrio por eixos | $\\sum F_{x} = 0$ e $\\sum F_{y} = 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: carro em velocidade constante\n\nUm carro anda em linha reta a $80\\ \\mathrm{km/h}$ constantes, e a resistência do ar mais o atrito de rolamento somam $600\\ \\mathrm{N}$. Qual a força propulsora transmitida pelo solo às rodas? Como a velocidade é constante, a resultante é nula: a força propulsora vale $600\\ \\mathrm{N}$, para a frente. Não é preciso \"força a mais\" para manter o movimento.\n\n### Exemplo 2: lâmpada pendurada\n\nUma luminária de $20\\ \\mathrm{N}$ pende em repouso de um fio vertical. Equilíbrio estático: $T - P = 0$, então $T = 20\\ \\mathrm{N}$.\n\n### Exemplo 3: equilíbrio com dois fios\n\nUm quadro de peso $40\\ \\mathrm{N}$ é sustentado por dois fios simétricos, cada um a $30^\\circ$ com a vertical.\n\n1. Horizontal: as componentes $T\\sin 30^\\circ$ se cancelam por simetria.\n2. Vertical: $2T\\cos 30^\\circ = 40$, logo $T = \\dfrac{40}{2 \\cdot 0{,}866} \\approx 23{,}1\\ \\mathrm{N}$.\n3. Cada fio suporta mais que metade do peso, porque parte da tração é \"gasta\" na direção horizontal. Quanto mais abertos os fios, maior a tração.\n\n### Exemplo 4: o que acontece sem atrito\n\nUm disco de hóquei desliza sobre gelo quase sem atrito a $5\\ \\mathrm{m/s}$. Se o atrito e a resistência do ar fossem nulos, ele continuaria a $5\\ \\mathrm{m/s}$, em linha reta, indefinidamente. Ele acaba parando porque essas forças são pequenas, mas não nulas.\n\n### Exemplo 5: paraquedista\n\nEm velocidade terminal, o paraquedista de $800\\ \\mathrm{N}$ (com equipamento) cai em MRU. A força de resistência do ar vale, então, $800\\ \\mathrm{N}$, para cima. Ele continua caindo, mas sem acelerar.\n\n## Aplicações práticas\n\n- **Cinto de segurança** e **encosto de cabeça**: aplicam ao corpo a força necessária para acompanhar a freada ou a batida traseira.\n- **Cargas soltas** em veículos se tornam projéteis numa freada brusca.\n- **Sondas espaciais** viajam longos trechos sem motor, por inércia.\n- Truques de inércia (cartão sob uma moeda, toalha puxada) em demonstrações de sala de aula.\n\n## Erros comuns\n\n- Achar que um corpo em movimento precisa de uma força no sentido do movimento para continuar.\n- Dizer que, em velocidade constante, não há forças atuando. Há, mas a resultante é nula.\n- Considerar que o passageiro é empurrado para a frente por uma força na freada (do ponto de vista do solo, é o corpo que continua andando).\n- Esquecer que a lei exige movimento **retilíneo**: em curva com velocidade constante, a resultante não é nula.\n- Tratar referenciais acelerados como inerciais.\n\n## Pontos importantes para provas\n\n- Situações de ônibus freando, curvas e cinto de segurança são as mais cobradas.\n- Velocidade constante em linha reta implica resultante nula, mesmo com várias forças.\n- Massa é a medida da inércia.\n- Equilíbrio de fios: decomponha e iguale as componentes.\n\n## Em resumo\n\n- Resultante nula: repouso ou MRU (equilíbrio).\n- Força muda o movimento; não é necessária para mantê-lo.\n- Inércia é a resistência à mudança de velocidade; medida pela massa.\n- A lei define os referenciais inerciais.\n- Movimento em curva exige resultante não nula.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.2: Newton's First Law of Motion: Inertia.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "a5777654-961e-4813-9fed-c5d835825966",
+   "topic_key": "fisica.mecanica.dinamica.primeira_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0012",
+   "slug": "fisica-segunda-lei-de-newton",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Segunda Lei de Newton: força resultante, massa e aceleração",
+   "body_md": "## Ideia central\n\nA **Segunda Lei de Newton** diz que a força resultante sobre um corpo produz uma aceleração **na mesma direção e sentido** da resultante, com módulo proporcional a ela e inversamente proporcional à massa: $\\vec{F}_{res} = m\\vec{a}$. Ela transforma o estudo das forças em previsão de movimento: conhecidas as forças, calcula-se a aceleração; conhecida a aceleração, deduz-se a resultante.\n\n## Explicação\n\n### Enunciado\n\n$$\\vec{F}_{res} = m \\cdot \\vec{a}$$\n\n- A aceleração tem sempre a direção e o sentido da **resultante**, não necessariamente o da velocidade.\n- Para a mesma força, massa maior significa aceleração menor (massa é a medida da inércia).\n- Para a mesma massa, força dobrada significa aceleração dobrada.\n\n### O newton\n\nA unidade de força no SI é definida a partir da própria lei: $1\\ \\mathrm{N}$ é a força resultante que dá a um corpo de $1\\ \\mathrm{kg}$ uma aceleração de $1\\ \\mathrm{m/s^{2}}$:\n\n$$1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$$\n\n### Uso por componentes\n\nComo é uma equação vetorial, aplica-se eixo a eixo:\n\n$$\\sum F_{x} = m\\,a_{x} \\qquad \\sum F_{y} = m\\,a_{y}$$\n\nSe o corpo não se move numa direção (um bloco sobre uma mesa não sai voando nem afunda), a aceleração nessa direção é zero e a soma das forças nela também. Isso permite calcular forças como a normal.\n\n### A força resultante não indica o sentido do movimento\n\nUm carro que freia continua andando para a frente, mas a resultante (atrito dos freios) aponta para trás; por isso ele desacelera. Uma bola jogada para cima sobe com a resultante (o peso) apontando para baixo. A resultante diz para onde a velocidade **está mudando**, não para onde o corpo vai.\n\n### Gráficos e proporcionalidades\n\n- Gráfico $F_{res} \\times a$ para um mesmo corpo: reta pela origem, com inclinação igual à massa.\n- Gráfico $a \\times m$ para uma mesma força: hipérbole ($a = F/m$).\n\n### Força média e variação de velocidade\n\nCombinando com $a = \\Delta v/\\Delta t$, a lei fica $F_{res}\\,\\Delta t = m\\,\\Delta v$: a forma que relaciona força, tempo e mudança de velocidade, base do conceito de impulso.\n\n### Condições de validade\n\n- **Referencial inercial**: medida a partir do solo (aproximadamente), e não de dentro de um veículo que acelera.\n- **Massa constante**: para sistemas que ganham ou perdem massa (foguetes queimando combustível, carrinho recebendo areia), a forma geral é \"força resultante igual à taxa de variação da quantidade de movimento\".\n- **Velocidades muito menores que a da luz**: perto de $c$, a relação deixa de valer nessa forma.\n- $\\vec{F}_{res}$ é a soma de **todas** as forças externas sobre o corpo; esquecer uma força invalida o resultado.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Unidade |\n|---|---|---|\n| Segunda lei | $\\vec{F}_{res} = m\\vec{a}$ | N |\n| Por componentes | $\\sum F_{x} = m a_{x}$ | N |\n| Força média | $F_{res} = m\\,\\Delta v/\\Delta t$ | N |\n\n## Exemplo resolvido\n\n### Exemplo 1: aceleração a partir das forças\n\nUm carrinho de $20\\ \\mathrm{kg}$ é puxado com $100\\ \\mathrm{N}$ para a direita, enquanto o atrito vale $40\\ \\mathrm{N}$ para a esquerda.\n\n1. Resultante: $100 - 40 = 60\\ \\mathrm{N}$, para a direita.\n2. $a = \\dfrac{60}{20} = 3\\ \\mathrm{m/s^{2}}$, para a direita.\n\n### Exemplo 2: força para frear\n\nUm carro de $1200\\ \\mathrm{kg}$ a $20\\ \\mathrm{m/s}$ para em $4\\ \\mathrm{s}$ com desaceleração constante.\n\n1. $a = \\dfrac{0 - 20}{4} = -5\\ \\mathrm{m/s^{2}}$.\n2. $F_{res} = 1200 \\cdot (-5) = -6000\\ \\mathrm{N}$: $6000\\ \\mathrm{N}$ no sentido oposto ao movimento.\n\n### Exemplo 3: mesma força, massas diferentes\n\nUm empurrão de $300\\ \\mathrm{N}$ (resultante) acelera um carrinho vazio de $30\\ \\mathrm{kg}$ a $10\\ \\mathrm{m/s^{2}}$. Com $70\\ \\mathrm{kg}$ de carga (massa total $100\\ \\mathrm{kg}$), a aceleração cai para $3\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 4: duas forças perpendiculares\n\nSobre um disco de $2\\ \\mathrm{kg}$ num plano horizontal sem atrito atuam $6\\ \\mathrm{N}$ para o leste e $8\\ \\mathrm{N}$ para o norte.\n\n1. Resultante: $\\sqrt{36 + 64} = 10\\ \\mathrm{N}$, a cerca de $53^\\circ$ do leste para o norte.\n2. $a = \\dfrac{10}{2} = 5\\ \\mathrm{m/s^{2}}$, na mesma direção da resultante.\n\n### Exemplo 5: descobrindo a massa pelo gráfico\n\nNum experimento, forças resultantes de $2$, $4$ e $6\\ \\mathrm{N}$ produzem acelerações de $0{,}5$, $1{,}0$ e $1{,}5\\ \\mathrm{m/s^{2}}$. A razão $F/a$ é constante e vale $4\\ \\mathrm{kg}$: essa é a massa do corpo.\n\n## Aplicações práticas\n\n- Projeto de freios, motores e pneus: a força máxima disponível limita a aceleração.\n- Carros esportivos têm alta relação potência/massa e carrocerias leves para acelerar mais.\n- Caminhões carregados precisam de distâncias de frenagem maiores.\n- Medida de massa em estações espaciais, onde balanças comuns não funcionam: aplica-se uma força conhecida e mede-se a aceleração.\n\n## Erros comuns\n\n- Usar uma única força no lugar da resultante.\n- Achar que a aceleração tem o sentido da velocidade.\n- Confundir massa (kg) com peso (N).\n- Aplicar a lei de dentro de um referencial acelerado sem cuidado.\n- Somar forças em direções diferentes como números.\n\n## Pontos importantes para provas\n\n- Primeiro a resultante, depois a aceleração: $a = F_{res}/m$.\n- Em problemas com fricção, a força aplicada não é a resultante.\n- Gráfico $F \\times a$: a inclinação é a massa.\n- Velocidade constante significa $F_{res} = 0$, mesmo com motor ligado.\n\n## Em resumo\n\n- $\\vec{F}_{res} = m\\vec{a}$; aceleração no sentido da resultante.\n- $1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$.\n- Aplique por eixos; onde não há movimento, a resultante é nula.\n- A resultante indica como a velocidade muda, não para onde o corpo vai.\n- Vale em referenciais inerciais, com massa constante e velocidades muito menores que a da luz.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.3: Newton's Second Law of Motion: Concept of a System.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 1.2: Physical Quantities and Units.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/1-2-physical-quantities-and-units",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "9df1808d-9ac5-4809-8bdb-63e12480aa97",
+   "topic_key": "fisica.mecanica.dinamica.segunda_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0013",
+   "slug": "fisica-terceira-lei-de-newton-acao-e-reacao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Terceira Lei de Newton: ação e reação",
+   "body_md": "## Ideia central\n\nForças sempre aparecem **aos pares**: se um corpo A exerce uma força sobre B, então B exerce sobre A uma força de **mesmo módulo, mesma direção e sentido oposto**. É a **Terceira Lei de Newton**, de ação e reação. As duas forças do par atuam em **corpos diferentes**, por isso **nunca se anulam** entre si, e são da mesma natureza (ambas gravitacionais, ambas de contato, ambas elétricas).\n\n## Explicação\n\n### Enunciado\n\n$$\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$$\n\nCaracterísticas do par:\n\n1. Mesmo módulo e mesma direção, sentidos opostos.\n2. Atuam em corpos **diferentes**: uma em A, outra em B.\n3. São simultâneas: uma não \"causa\" a outra; os nomes ação e reação são intercambiáveis.\n4. São da **mesma natureza**: se uma é de contato, a outra também.\n\n### Por que não se anulam\n\nSó faz sentido somar forças que atuam **no mesmo corpo**. Como o par ação e reação atua em corpos distintos, cada força entra no diagrama de corpo livre de um corpo diferente. O efeito de cada uma depende da massa de quem a recebe (segunda lei): na colisão entre um caminhão e um mosquito, as forças têm o mesmo módulo, mas a aceleração do mosquito é enorme e a do caminhão é imperceptível.\n\n### Peso e normal não são par de ação e reação\n\nUm livro em repouso sobre a mesa recebe o peso (da Terra) e a normal (da mesa). Elas são iguais em módulo nesse caso, mas **não** formam um par de ação e reação:\n\n| Força sobre o livro | Agente | Reação correspondente | Onde atua a reação |\n|---|---|---|---|\n| Peso | Terra | livro puxa a Terra para cima | na Terra |\n| Normal | mesa | livro empurra a mesa para baixo | na mesa |\n\nPeso e normal atuam no mesmo corpo, têm naturezas diferentes (gravitacional e de contato) e podem ter valores diferentes (num elevador acelerado, por exemplo).\n\n### Como andamos, nadamos e voamos\n\n- **Andar**: o pé empurra o chão para trás (atrito); o chão empurra o pé para a frente. Em gelo liso, sem atrito, não há essa reação e não se consegue andar.\n- **Nadar e remar**: a mão ou o remo empurram a água para trás; a água empurra o nadador ou o barco para a frente.\n- **Foguete**: expele gases para trás; os gases empurram o foguete para a frente. Não precisa de ar para \"apoiar\".\n- **Hélices e asas**: empurram ar para trás ou para baixo; o ar empurra a aeronave para a frente ou para cima.\n\n### O paradoxo do cavalo e da carroça\n\n\"Se a carroça puxa o cavalo com a mesma força com que o cavalo puxa a carroça, como eles saem do lugar?\" A resposta está em olhar cada corpo separadamente. Sobre a **carroça** atuam a tração do cavalo (para a frente) e o atrito nas rodas (para trás); ela acelera se a tração for maior. Sobre o **cavalo** atuam a reação da carroça (para trás) e a força do chão nos cascos (para a frente); ele acelera se o chão o empurrar mais do que a carroça o segura. As forças de cada par nunca se somam no mesmo corpo.\n\n### Condições de validade\n\nA forma \"forças iguais e opostas ao longo da mesma reta\" vale para interações de contato e para forças gravitacionais e eletrostáticas entre corpos em repouso relativo, que são os casos do ensino médio. Em interações eletromagnéticas entre cargas em movimento rápido, a força é transmitida pelo campo com velocidade finita e o par pode não ser instantaneamente igual e oposto; nesses casos, o que se conserva é a quantidade de movimento total, incluindo a do campo.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Par de ação e reação | $\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$ |\n| Efeito em cada corpo | $a_{A} = F/m_{A}$; $a_{B} = F/m_{B}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: patinadores\n\nDois patinadores em repouso, de $60\\ \\mathrm{kg}$ e $40\\ \\mathrm{kg}$, empurram-se com força de $120\\ \\mathrm{N}$ por $0{,}5\\ \\mathrm{s}$ (atrito desprezível).\n\n1. Cada um recebe $120\\ \\mathrm{N}$, em sentidos opostos.\n2. Acelerações: $\\dfrac{120}{60} = 2\\ \\mathrm{m/s^{2}}$ e $\\dfrac{120}{40} = 3\\ \\mathrm{m/s^{2}}$.\n3. Velocidades finais: $1\\ \\mathrm{m/s}$ e $1{,}5\\ \\mathrm{m/s}$, em sentidos opostos. As quantidades de movimento ($60$ e $60\\ \\mathrm{kg \\cdot m/s}$) são iguais e opostas.\n\n### Exemplo 2: a Terra também é puxada\n\nUma maçã de $0{,}2\\ \\mathrm{kg}$ cai. A Terra puxa a maçã com $2\\ \\mathrm{N}$ (com $g = 10\\ \\mathrm{m/s^{2}}$), e a maçã puxa a Terra com $2\\ \\mathrm{N}$. A aceleração da Terra é $\\dfrac{2}{6 \\times 10^{24}} \\approx 3 \\times 10^{-25}\\ \\mathrm{m/s^{2}}$: real, mas imperceptível.\n\n### Exemplo 3: identificando o par correto\n\nUm ímã preso na porta da geladeira. Pares de ação e reação:\n\n- ímã atrai a porta / porta atrai o ímã (magnéticas);\n- porta empurra o ímã para fora / ímã empurra a porta para dentro (normais);\n- porta segura o ímã para cima por atrito / ímã puxa a porta para baixo por atrito;\n- Terra puxa o ímã / ímã puxa a Terra (gravitacionais).\n\nO peso do ímã e o atrito que o segura são iguais e opostos, mas atuam no mesmo corpo: equilíbrio, não ação e reação.\n\n### Exemplo 4: blocos empurrados\n\nUma pessoa empurra um bloco A, encostado num bloco B, com aceleração comum. A força que A faz em B e a força que B faz em A têm o mesmo módulo. Se A tem $2\\ \\mathrm{kg}$, B tem $4\\ \\mathrm{kg}$ e a aceleração é $5\\ \\mathrm{m/s^{2}}$ sem atrito, esse par vale $4 \\cdot 5 = 20\\ \\mathrm{N}$.\n\n## Aplicações práticas\n\n- Propulsão de foguetes, aviões a jato, barcos e drones.\n- Recuo de armas e de mangueiras de incêndio de alta pressão.\n- Calçados e pneus com boa aderência garantem a reação do chão.\n- Esportes de impulsão: saltos, largada no atletismo com bloco de partida.\n\n## Erros comuns\n\n- Dizer que peso e normal são ação e reação.\n- Achar que ação e reação se anulam e, por isso, nada se move.\n- Supor que o corpo de maior massa exerce força maior na interação.\n- Pensar que a reação surge \"depois\" da ação.\n- Colocar as duas forças do par no mesmo diagrama de corpo livre.\n\n## Pontos importantes para provas\n\n- Teste do par: corpos diferentes, mesma natureza, mesmo módulo, sentidos opostos.\n- Questões de colisões (carro e caminhão, bola e raquete): forças iguais, efeitos diferentes pelas massas.\n- Foguetes funcionam no vácuo por ação e reação com os gases expelidos.\n\n## Em resumo\n\n- Toda força tem um par: $\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$.\n- As forças do par atuam em corpos diferentes e não se anulam.\n- São simultâneas e de mesma natureza.\n- Peso e normal sobre um livro não são par.\n- Efeitos diferentes vêm das massas diferentes, não de forças diferentes.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.4: Newton's Third Law of Motion: Symmetry in Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "a1fea6a5-c59f-43d7-8ba9-0e6865d95221",
+   "topic_key": "fisica.mecanica.dinamica.terceira_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0014",
+   "slug": "fisica-forca-peso-massa-e-gravidade",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força peso: massa, peso e aceleração da gravidade",
+   "body_md": "## Ideia central\n\n**Peso** é a força com que um planeta (ou outro astro) atrai um corpo; perto da superfície da Terra, vale $P = mg$ e aponta para o centro do planeta. **Massa** é outra coisa: é a quantidade de matéria e a medida da inércia, e não muda de lugar para lugar. Um astronauta tem a mesma massa na Terra e na Lua, mas pesa cerca de seis vezes menos na Lua.\n\n## Explicação\n\n### Massa e peso\n\n| | Massa | Peso |\n|---|---|---|\n| O que é | medida da inércia (e da quantidade de matéria) | força gravitacional sobre o corpo |\n| Tipo | escalar | vetor (vertical, para baixo) |\n| Unidade no SI | quilograma (kg) | newton (N) |\n| Depende do lugar? | não | sim, depende de $g$ |\n| Instrumento | balança de pratos (compara massas) | dinamômetro (mede força) |\n\nNo dia a dia, \"peso\" costuma ser usado no sentido de massa (\"pesei 60 kg\"). Em Física, a frase correta seria \"minha massa é 60 kg\" e \"meu peso é cerca de 600 N\".\n\n### Cálculo\n\n$$\\vec{P} = m \\cdot \\vec{g}$$\n\nCom $g \\approx 9{,}8\\ \\mathrm{m/s^{2}}$ (ou $10\\ \\mathrm{m/s^{2}}$ em muitas provas), um corpo de $1\\ \\mathrm{kg}$ pesa cerca de $9{,}8\\ \\mathrm{N}$. A unidade antiga **quilograma-força** (kgf) é o peso de $1\\ \\mathrm{kg}$ sob a gravidade padrão: $1\\ \\mathrm{kgf} = 9{,}80665\\ \\mathrm{N}$. Ela não pertence ao SI.\n\n### O valor de $g$ muda\n\nA aceleração da gravidade vem da lei da gravitação universal: para um planeta esférico de massa $M$ e raio $R$, na superfície,\n\n$$g = \\frac{G M}{R^{2}}$$\n\nPor isso:\n\n- $g$ é menor no alto de montanhas e em órbita baixa (mas longe de zero: a cerca de $400\\ \\mathrm{km}$ de altitude, ainda é cerca de 90% do valor na superfície).\n- $g$ é um pouco maior nos polos que no equador, por causa do achatamento e da rotação da Terra.\n- Na Lua, $g \\approx 1{,}6\\ \\mathrm{m/s^{2}}$; em Marte, cerca de $3{,}7\\ \\mathrm{m/s^{2}}$; em Júpiter (no topo das nuvens), cerca de $25\\ \\mathrm{m/s^{2}}$.\n\n### Centro de gravidade\n\nPara efeitos de translação e equilíbrio, o peso de um corpo extenso pode ser representado por uma única força aplicada no **centro de gravidade**. Em corpos homogêneos e simétricos, ele coincide com o centro geométrico. Um corpo apoiado fica em equilíbrio estável enquanto a vertical que passa pelo centro de gravidade cai **dentro da base de apoio**; caminhões altos carregados no teto tombam com mais facilidade porque o centro de gravidade sobe.\n\n### Balança de banheiro não mede peso diretamente\n\nUma balança de banheiro mede a força que a pessoa faz sobre ela (igual, em módulo, à normal) e converte o valor em \"quilogramas\" dividindo por um $g$ de referência. Em repouso, essa força é igual ao peso; num elevador acelerado, não. Por isso a leitura muda dentro de elevadores e a mesma balança, levada à Lua, indicaria uma \"massa\" errada.\n\n### Condições de validade\n\n- $P = mg$ com $g$ constante vale perto da superfície, para alturas pequenas em comparação com o raio do planeta. Para satélites e grandes altitudes, use $F = GMm/r^{2}$.\n- O \"peso\" medido na superfície da Terra (com dinamômetro ou balança) inclui um pequeno efeito da rotação terrestre; no ensino médio, ele é desprezado ou já está embutido no valor de $g$ adotado.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Unidade |\n|---|---|---|\n| Peso | $P = mg$ | N |\n| Gravidade na superfície | $g = GM/R^{2}$ | $\\mathrm{m/s^{2}}$ |\n| Quilograma-força | $1\\ \\mathrm{kgf} = 9{,}80665\\ \\mathrm{N}$ | fora do SI |\n\n## Exemplo resolvido\n\n### Exemplo 1: na Terra e na Lua\n\nUm astronauta com traje tem $120\\ \\mathrm{kg}$.\n\n1. Na Terra ($g = 9{,}8\\ \\mathrm{m/s^{2}}$): $P = 120 \\cdot 9{,}8 = 1176\\ \\mathrm{N}$.\n2. Na Lua ($g = 1{,}6\\ \\mathrm{m/s^{2}}$): $P = 120 \\cdot 1{,}6 = 192\\ \\mathrm{N}$.\n3. A massa continua $120\\ \\mathrm{kg}$; empurrá-lo horizontalmente para acelerá-lo exige a mesma força nos dois lugares.\n\n### Exemplo 2: dinamômetro\n\nUm dinamômetro indica $24{,}5\\ \\mathrm{N}$ para um pacote em repouso. A massa é $m = \\dfrac{24{,}5}{9{,}8} = 2{,}5\\ \\mathrm{kg}$.\n\n### Exemplo 3: gravidade em outro planeta\n\nUm planeta tem o dobro da massa da Terra e o dobro do raio. Sua gravidade superficial é\n\n$$g' = \\frac{G(2M)}{(2R)^{2}} = \\frac{2}{4}\\,g = \\frac{g}{2}$$\n\n### Exemplo 4: gravidade a 400 km de altitude\n\nCom $R_{Terra} \\approx 6400\\ \\mathrm{km}$:\n\n$$\\frac{g_{400}}{g_{0}} = \\left(\\frac{6400}{6800}\\right)^{2} \\approx 0{,}89$$\n\nAstronautas na estação espacial não flutuam por falta de gravidade; flutuam porque estão em queda livre contínua junto com a estação (assunto de satélites e órbitas).\n\n## Aplicações práticas\n\n- Balanças comerciais são calibradas para o $g$ local, já que medem força.\n- Engenheiros calculam cargas de estruturas em newtons (ou quilonewtons).\n- Projeto de veículos considera a altura do centro de gravidade para evitar capotamentos.\n- Treinamento de astronautas e projetos de missões lunares e marcianas consideram o peso reduzido.\n\n## Erros comuns\n\n- Dar o peso em quilogramas.\n- Dizer que a massa diminui na Lua.\n- Afirmar que em órbita a gravidade é zero.\n- Achar que a balança de banheiro mede massa em qualquer situação.\n- Confundir quilograma-força com quilograma.\n\n## Pontos importantes para provas\n\n- $P = mg$; massa invariável, peso depende do astro.\n- Dependência $g \\propto M/R^{2}$ aparece em questões comparando planetas.\n- Situações em elevadores: a balança mede a normal, não o peso.\n- Centro de gravidade e base de apoio explicam tombamentos.\n\n## Em resumo\n\n- Massa (kg) mede inércia e não depende do lugar.\n- Peso (N) é força gravitacional: $P = mg$.\n- $g = GM/R^{2}$ varia com o astro, a altitude e a latitude.\n- Peso de corpos extensos atua no centro de gravidade.\n- Balança de banheiro mede a força de apoio, convertida em kg.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "88d296cd-2bea-41f5-ad96-3bf158827298",
+   "topic_key": "fisica.mecanica.dinamica.peso",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0015",
+   "slug": "fisica-forca-normal-e-peso-aparente",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força normal: contato, peso aparente e elevadores",
+   "body_md": "## Ideia central\n\nA **força normal** é a força de contato que uma superfície exerce sobre um corpo apoiado nela, sempre **perpendicular** à superfície. Ela se ajusta ao que for necessário para impedir que o corpo atravesse o apoio. Por isso **não é sempre igual ao peso**: depende da inclinação, de outras forças aplicadas e da aceleração vertical, como num elevador.\n\n## Explicação\n\n### Origem e características\n\nQuando um corpo se apoia numa superfície, as duas se deformam um pouco (mesmo uma mesa rígida); as forças elétricas entre os átomos das superfícies produzem uma reação perpendicular ao contato. Características:\n\n- **Direção**: perpendicular (normal) à superfície no ponto de contato.\n- **Sentido**: sempre \"empurrando\" o corpo para fora da superfície; a normal nunca puxa.\n- **Valor**: o necessário para que não haja aceleração **na direção perpendicular** à superfície (ou para produzir a aceleração que houver nessa direção).\n- Deixa de existir quando o contato termina: se o cálculo der $N < 0$, o corpo perdeu contato.\n\nPela terceira lei, o corpo exerce sobre a superfície uma força de mesmo módulo e sentido oposto. É essa força que uma balança registra.\n\n### Casos de cálculo\n\n| Situação | Normal |\n|---|---|\n| Corpo em repouso sobre piso horizontal, sem outras forças verticais | $N = P$ |\n| Força extra $F$ empurrando o corpo para baixo | $N = P + F$ |\n| Força $F$ puxando para cima (sem levantar o corpo) | $N = P - F$ |\n| Força $F$ inclinada de $\\theta$ acima da horizontal | $N = P - F\\sin\\theta$ |\n| Plano inclinado de ângulo $\\alpha$, sem outras forças perpendiculares | $N = P\\cos\\alpha$ |\n| Elevador com aceleração $a$ para cima | $N = m(g + a)$ |\n| Elevador com aceleração $a$ para baixo | $N = m(g - a)$ |\n| Queda livre ($a = g$ para baixo) | $N = 0$ |\n\n### Peso aparente\n\nA sensação de peso vem da força que o apoio faz sobre nós, isto é, da normal. Por isso a normal é chamada de **peso aparente**. Num elevador:\n\n- **acelerando para cima** (começando a subir ou freando na descida): nos sentimos mais pesados;\n- **acelerando para baixo** (começando a descer ou freando na subida): nos sentimos mais leves;\n- **em velocidade constante**, subindo ou descendo: a normal é igual ao peso, como em repouso;\n- **em queda livre** (cabo rompido): a normal é zero; é a \"imponderabilidade\".\n\nO que importa é o sentido da **aceleração**, e não o sentido do movimento.\n\n### Normal em curvas verticais\n\nNo ponto mais baixo de uma lombada côncava (uma depressão na pista) ou de um looping, a resultante centrípeta aponta para cima: $N - P = mv^{2}/R$, logo $N > P$. No alto de uma lombada convexa, a resultante aponta para baixo: $P - N = mv^{2}/R$, logo $N < P$; se $v^{2} = gR$, a normal se anula e o carro perde contato com a pista.\n\n### Condições de validade\n\n- Os valores da tabela supõem que o corpo permaneça em contato; se o resultado ficar negativo, o modelo de contato deixou de valer.\n- A normal calculada é a resultante distribuída sobre toda a área de contato; problemas de tombamento exigem também analisar torques, o que vai além desta discussão.\n- As expressões do elevador são escritas a partir do solo (referencial inercial).\n\n## Fórmulas e unidades\n\n| Situação | Expressão |\n|---|---|\n| Direção perpendicular sem aceleração | $\\sum F_{\\perp} = 0$ |\n| Elevador | $N = m(g \\pm a)$ |\n| Fundo de depressão | $N = P + mv^{2}/R$ |\n| Topo de lombada | $N = P - mv^{2}/R$ |\n\nForça em newtons (N).\n\n## Exemplo resolvido\n\n### Exemplo 1: livro empurrado contra a mesa\n\nUm livro de $2\\ \\mathrm{kg}$ sobre uma mesa é empurrado para baixo com $15\\ \\mathrm{N}$ ($g = 10\\ \\mathrm{m/s^{2}}$). Equilíbrio vertical: $N = 20 + 15 = 35\\ \\mathrm{N}$.\n\n### Exemplo 2: mala puxada em ângulo\n\nUma mala de $20\\ \\mathrm{kg}$ é puxada com $100\\ \\mathrm{N}$, a $37^\\circ$ acima da horizontal ($\\sin 37^\\circ \\approx 0{,}6$).\n\n1. Componente vertical da força: $100 \\cdot 0{,}6 = 60\\ \\mathrm{N}$, para cima.\n2. Normal: $N = 200 - 60 = 140\\ \\mathrm{N}$. A mala fica \"mais leve\" sobre o chão, o que também reduz o atrito.\n\n### Exemplo 3: elevador\n\nUma pessoa de $60\\ \\mathrm{kg}$ está sobre uma balança dentro de um elevador ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Subindo e acelerando a $2\\ \\mathrm{m/s^{2}}$: $N = 60 \\cdot 12 = 720\\ \\mathrm{N}$; a balança indica $72\\ \\mathrm{kg}$.\n2. Em velocidade constante: $N = 600\\ \\mathrm{N}$; indica $60\\ \\mathrm{kg}$.\n3. Subindo e freando a $2\\ \\mathrm{m/s^{2}}$ (aceleração para baixo): $N = 60 \\cdot 8 = 480\\ \\mathrm{N}$; indica $48\\ \\mathrm{kg}$.\n\n### Exemplo 4: carro no alto de uma lombada\n\nUm carro de $1000\\ \\mathrm{kg}$ passa a $10\\ \\mathrm{m/s}$ pelo alto de uma lombada de raio $40\\ \\mathrm{m}$.\n\n1. $N = 10\\,000 - \\dfrac{1000 \\cdot 100}{40} = 10\\,000 - 2500 = 7500\\ \\mathrm{N}$.\n2. Velocidade em que perderia contato: $v = \\sqrt{gR} = \\sqrt{400} = 20\\ \\mathrm{m/s}$ ($72\\ \\mathrm{km/h}$).\n\n## Aplicações práticas\n\n- Balanças de todo tipo medem a força normal.\n- Montanhas-russas e loopings: a sensação de \"peso\" muda conforme a curvatura e a velocidade.\n- Lombadas e valetas em ruas: em alta velocidade, o carro pode perder contato no topo.\n- Simuladores de gravidade zero em aviões que descrevem trajetórias de queda livre.\n\n## Erros comuns\n\n- Usar $N = P$ em toda situação.\n- Achar que a normal é a reação do peso.\n- Dizer que no elevador subindo a balança sempre marca mais; depende da aceleração, não do sentido do movimento.\n- Desenhar a normal vertical num plano inclinado.\n- Aceitar um valor negativo de normal como resposta.\n\n## Pontos importantes para provas\n\n- Peso aparente em elevadores é questão clássica: $N = m(g \\pm a)$.\n- Força inclinada aplicada ao corpo altera a normal e, com ela, o atrito.\n- Topo de lombada: $N = P - mv^{2}/R$; perda de contato quando $v^{2} = gR$.\n\n## Em resumo\n\n- Normal: força de contato perpendicular à superfície, sempre empurrando.\n- Seu valor é o que garante a aceleração perpendicular correta (zero, se não há movimento nessa direção).\n- Não é sempre igual ao peso e não é seu par de ação e reação.\n- Elevador: $N = m(g + a)$ acelerando para cima, $N = m(g - a)$ para baixo.\n- Balanças medem a normal (peso aparente).",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.4: Newton's Third Law of Motion: Symmetry in Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "ea8116d3-4182-4be6-a7b6-73f969adb43d",
+   "topic_key": "fisica.mecanica.dinamica.normal",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0016",
+   "slug": "fisica-forca-de-atrito-estatico-e-cinetico",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força de atrito: estático e cinético",
+   "body_md": "## Ideia central\n\nO **atrito** é a força de contato, paralela às superfícies, que se opõe ao **deslizamento** (ou à tendência de deslizamento) entre elas. Enquanto não há deslizamento, o **atrito estático** se ajusta à força aplicada, até um valor máximo. Quando o corpo desliza, atua o **atrito cinético**, aproximadamente constante e um pouco menor que o máximo estático. As leis do atrito são **empíricas**: descrevem bem muitas situações, mas são aproximações.\n\n## Explicação\n\n### Origem\n\nMesmo superfícies que parecem lisas têm irregularidades microscópicas; o contato real ocorre só em pequenos pontos, onde forças entre os átomos das duas superfícies resistem ao deslizamento. Como a área de contato real cresce com a força que comprime as superfícies, o atrito cresce com a **normal**.\n\n### Atrito estático\n\nAtua quando as superfícies **não deslizam** uma em relação à outra. Seu valor é o necessário para impedir o deslizamento, até um limite:\n\n$$f_{e} \\leq \\mu_{e} \\cdot N$$\n\nem que $\\mu_{e}$ é o coeficiente de atrito estático (adimensional) e $N$ é a força normal. Atenção: $\\mu_{e}N$ é o **máximo**, não o valor sempre presente. Um armário parado, sem ninguém empurrando, tem atrito estático **zero**; empurrado com $50\\ \\mathrm{N}$ sem se mover, tem atrito estático de $50\\ \\mathrm{N}$.\n\n### Atrito cinético\n\nAtua quando há **deslizamento**:\n\n$$f_{c} = \\mu_{c} \\cdot N$$\n\nEm geral, $\\mu_{c} < \\mu_{e}$: é mais difícil tirar um móvel do lugar do que mantê-lo deslizando.\n\n### Gráfico atrito × força aplicada\n\nÀ medida que a força horizontal aplicada cresce a partir de zero:\n\n1. O atrito estático acompanha a força (reta inclinada a 45°, em escalas iguais), e o corpo continua parado.\n2. Ao atingir $\\mu_{e}N$, o corpo começa a deslizar (iminência de movimento).\n3. O atrito cai para $\\mu_{c}N$ e permanece aproximadamente constante.\n\n### O sentido do atrito\n\nO atrito se opõe ao movimento **relativo** entre as superfícies, não necessariamente ao movimento do corpo em relação ao solo. Ao caminhar, o pé tende a escorregar para trás; o atrito estático no pé aponta **para a frente** e é a força que nos impulsiona. Nas rodas de tração de um carro que acelera, o atrito do solo também aponta para a frente.\n\n### Rolamento e freios ABS\n\nUma roda que rola sem escorregar tem o ponto de contato momentaneamente parado em relação ao chão: o atrito ali é **estático**. Se as rodas travam e derrapam, passa a valer o atrito **cinético**, menor, e o motorista perde também o controle da direção. O sistema ABS evita o travamento, mantendo as rodas perto do máximo do atrito estático.\n\n### Condições de validade\n\nAs \"leis do atrito\" seco (Amontons-Coulomb) são observacionais:\n\n- $f$ proporcional a $N$ e praticamente independente da **área aparente** de contato: vale razoavelmente para superfícies secas e rígidas, mas não para pneus macios, borrachas, superfícies adesivas ou contatos muito pequenos e pressões muito altas.\n- $\\mu_{c}$ praticamente independente da velocidade: aproximação válida em velocidades moderadas.\n- Os coeficientes dependem do **par de materiais** e do estado das superfícies (umidade, sujeira, lubrificação, temperatura) e são conhecidos com poucos algarismos significativos.\n- Não se aplicam a fluidos: a resistência do ar e da água tem outro comportamento, dependendo da velocidade.\n\n### Valores típicos (aproximados)\n\n| Superfícies | $\\mu_{e}$ | $\\mu_{c}$ |\n|---|---|---|\n| Borracha em concreto seco | cerca de 1,0 | cerca de 0,7 |\n| Borracha em concreto molhado | cerca de 0,7 | cerca de 0,5 |\n| Madeira em madeira | cerca de 0,5 | cerca de 0,3 |\n| Aço em gelo | cerca de 0,04 | cerca de 0,02 |\n| Calçado em gelo | cerca de 0,1 | cerca de 0,05 |\n\nOs números variam bastante entre fontes e condições; servem para comparar, não como constantes exatas. Para pneus em asfalto, os valores ficam na mesma faixa dos de borracha em concreto e dependem muito do pneu e do estado da pista.\n\n## Fórmulas e unidades\n\n| Tipo | Expressão |\n|---|---|\n| Estático | $f_{e} \\leq \\mu_{e}N$ (igual na iminência) |\n| Cinético | $f_{c} = \\mu_{c}N$ |\n| Aceleração máxima sem deslizar (piso horizontal, só atrito) | $a_{\\text{máx}} = \\mu_{e}g$ |\n\nCoeficientes adimensionais; forças em N.\n\n## Exemplo resolvido\n\n### Exemplo 1: o armário\n\nUm armário de $50\\ \\mathrm{kg}$ está num piso horizontal com $\\mu_{e} = 0{,}4$ e $\\mu_{c} = 0{,}3$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Normal: $500\\ \\mathrm{N}$.\n2. Atrito estático máximo: $0{,}4 \\cdot 500 = 200\\ \\mathrm{N}$.\n3. Empurrando com $150\\ \\mathrm{N}$: o armário não se move e o atrito vale $150\\ \\mathrm{N}$.\n4. Empurrando com $210\\ \\mathrm{N}$: o armário começa a deslizar; o atrito passa a $0{,}3 \\cdot 500 = 150\\ \\mathrm{N}$ e a aceleração é $\\dfrac{210 - 150}{50} = 1{,}2\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 2: frenagem com rodas travadas\n\nUm carro a $20\\ \\mathrm{m/s}$ trava as rodas numa pista seca com $\\mu_{c} \\approx 0{,}7$.\n\n1. Única força horizontal: atrito cinético, $f = \\mu_{c}mg$; logo $a = \\mu_{c}g = 7\\ \\mathrm{m/s^{2}}$.\n2. Distância: $d = \\dfrac{20^{2}}{2 \\cdot 7} \\approx 28{,}6\\ \\mathrm{m}$.\n3. Em pista molhada ($\\mu_{c} \\approx 0{,}5$): $a = 5\\ \\mathrm{m/s^{2}}$ e $d = 40\\ \\mathrm{m}$.\n4. A massa do carro se cancela nesse modelo simples.\n\n### Exemplo 3: caixa na carroceria\n\nUma caixa está sobre a carroceria de uma caminhonete, com $\\mu_{e} = 0{,}3$. Qual a maior aceleração da caminhonete sem que a caixa escorregue? O atrito estático é a única força horizontal sobre a caixa: $\\mu_{e}mg = ma$, logo $a_{\\text{máx}} = 0{,}3 \\cdot 10 = 3\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 4: força inclinada\n\nUm trenó de $30\\ \\mathrm{kg}$ é puxado com $100\\ \\mathrm{N}$ a $37^\\circ$ acima da horizontal, deslizando com $\\mu_{c} = 0{,}2$ ($\\sin 37^\\circ \\approx 0{,}6$; $\\cos 37^\\circ \\approx 0{,}8$).\n\n1. Normal: $300 - 60 = 240\\ \\mathrm{N}$.\n2. Atrito: $0{,}2 \\cdot 240 = 48\\ \\mathrm{N}$.\n3. Resultante horizontal: $80 - 48 = 32\\ \\mathrm{N}$; $a = \\dfrac{32}{30} \\approx 1{,}07\\ \\mathrm{m/s^{2}}$.\n\n## Aplicações práticas\n\n- Pneus, calçados e pisos antiderrapantes aumentam o atrito; lubrificantes e rolamentos o reduzem.\n- Freios ABS e controle de tração mantêm as rodas no regime de atrito estático.\n- Em pistas molhadas, a redução do atrito aumenta muito a distância de frenagem; aquaplanagem praticamente elimina o contato.\n- Sem atrito não seria possível andar, segurar objetos, amarrar nós ou manter parafusos apertados.\n\n## Erros comuns\n\n- Usar $\\mu_{e}N$ como valor do atrito mesmo quando o corpo está parado com força pequena aplicada.\n- Achar que o atrito sempre se opõe ao movimento do corpo em relação ao solo (ao andar, ele está a favor).\n- Calcular o atrito com $N = P$ quando há força inclinada ou plano inclinado.\n- Tratar as leis do atrito como exatas ou independentes do estado das superfícies.\n- Afirmar que o atrito depende da área de contato aparente em superfícies rígidas e secas.\n\n## Pontos importantes para provas\n\n- Estático é variável até um máximo; cinético é constante no modelo.\n- Gráfico de atrito versus força aplicada: subida, pico e patamar mais baixo.\n- Frenagem e curvas: a massa se cancela em $a = \\mu g$.\n- O atrito é a força que permite caminhar e acelerar um carro.\n\n## Em resumo\n\n- Atrito: força paralela às superfícies, contra o deslizamento relativo.\n- Estático: $f_{e} \\leq \\mu_{e}N$, ajusta-se até o máximo.\n- Cinético: $f_{c} = \\mu_{c}N$, em geral com $\\mu_{c} < \\mu_{e}$.\n- Rodas que rolam sem escorregar usam atrito estático; travadas, cinético.\n- Leis empíricas: dependem dos materiais e das condições das superfícies.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 5.1: Friction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "fea10bb2-7f2f-40f8-baaf-e398343701aa",
+   "topic_key": "fisica.mecanica.dinamica.atrito",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0017",
+   "slug": "fisica-plano-inclinado",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Plano inclinado: decomposição do peso, com e sem atrito",
+   "body_md": "## Ideia central\n\nEm um **plano inclinado** de ângulo $\\alpha$, o peso do corpo é decomposto em duas partes: $P\\sin\\alpha$, **paralela** à rampa, que tende a fazê-lo descer, e $P\\cos\\alpha$, **perpendicular** à rampa, equilibrada pela normal. Sem atrito, o corpo desce com $a = g\\sin\\alpha$, independentemente da massa. Com atrito, o ângulo a partir do qual o corpo começa a escorregar satisfaz $\\tan\\alpha = \\mu_{e}$.\n\n## Explicação\n\n### Escolha dos eixos\n\nEm vez de eixos horizontal e vertical, use um eixo **paralelo** à rampa e outro **perpendicular** a ela. Assim, a normal e o atrito ficam cada um sobre um eixo, e só o peso precisa ser decomposto.\n\n### Decomposição do peso\n\nO ângulo entre o peso (vertical) e a reta perpendicular à rampa é igual ao ângulo $\\alpha$ da rampa com a horizontal. Então:\n\n$$P_{\\parallel} = P\\sin\\alpha = mg\\sin\\alpha \\qquad P_{\\perp} = P\\cos\\alpha = mg\\cos\\alpha$$\n\nConferência rápida: com $\\alpha = 0$, a componente paralela some e a perpendicular é o peso inteiro; com $\\alpha = 90^\\circ$ (parede vertical), o peso todo é paralelo.\n\n### Normal\n\nSem outras forças perpendiculares à rampa, e como o corpo não sai da superfície:\n\n$$N = mg\\cos\\alpha$$\n\nA normal é **menor que o peso** sempre que $\\alpha > 0$.\n\n### Sem atrito\n\nA única força ao longo da rampa é $P\\sin\\alpha$:\n\n$$a = g\\sin\\alpha$$\n\nA aceleração não depende da massa e vale tanto para corpos descendo quanto subindo (neste caso, a aceleração aponta para baixo e o corpo desacelera).\n\n### Com atrito\n\n**Corpo descendo** (atrito para cima da rampa):\n\n$$a = g(\\sin\\alpha - \\mu_{c}\\cos\\alpha)$$\n\n**Corpo subindo** por inércia (atrito para baixo da rampa, somando-se à componente do peso):\n\n$$a = -g(\\sin\\alpha + \\mu_{c}\\cos\\alpha)$$\n\n**Corpo em repouso**: o atrito estático equilibra $P\\sin\\alpha$, desde que $P\\sin\\alpha \\leq \\mu_{e}P\\cos\\alpha$, ou seja,\n\n$$\\tan\\alpha \\leq \\mu_{e}$$\n\nO **ângulo crítico** (de iminência de escorregamento) satisfaz $\\tan\\alpha_{c} = \\mu_{e}$. Esse método é usado para medir o coeficiente de atrito estático: inclina-se a rampa devagar até o corpo começar a deslizar.\n\nSe o corpo desce com **velocidade constante**, a resultante é nula e $\\mu_{c} = \\tan\\alpha$.\n\n### Força para empurrar rampa acima\n\nPara levar um corpo rampa acima com velocidade constante, a força paralela aplicada deve equilibrar a componente do peso e o atrito:\n\n$$F = mg\\sin\\alpha + \\mu_{c}mg\\cos\\alpha$$\n\nSem atrito, $F = mg\\sin\\alpha$, menor que o peso: é por isso que rampas facilitam subir cargas. A rampa diminui a força necessária, mas aumenta a distância percorrida; sem atrito, o trabalho total para elevar a carga a uma altura $h$ é o mesmo que levantá-la na vertical.\n\n### Condições de validade\n\n- Corpo tratado como ponto material que **desliza**; corpos que **rolam** (esferas, cilindros) descem com aceleração menor, porque parte da energia vai para a rotação.\n- Atrito seco segundo as leis empíricas (coeficientes aproximados).\n- Rampa plana, com ângulo constante; resistência do ar desprezível.\n- Forças extras aplicadas em outra direção mudam a normal e precisam ser decompostas também.\n\n## Fórmulas e unidades\n\n| Situação | Expressão |\n|---|---|\n| Componentes do peso | $mg\\sin\\alpha$ (paralela); $mg\\cos\\alpha$ (perpendicular) |\n| Normal | $N = mg\\cos\\alpha$ |\n| Sem atrito | $a = g\\sin\\alpha$ |\n| Descendo com atrito | $a = g(\\sin\\alpha - \\mu_{c}\\cos\\alpha)$ |\n| Subindo com atrito | $\\lvert a\\rvert = g(\\sin\\alpha + \\mu_{c}\\cos\\alpha)$ |\n| Ângulo crítico | $\\tan\\alpha_{c} = \\mu_{e}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: rampa lisa\n\nUm bloco de $5\\ \\mathrm{kg}$ é solto numa rampa lisa de $30^\\circ$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Componente paralela: $50 \\cdot 0{,}5 = 25\\ \\mathrm{N}$.\n2. Normal: $50 \\cdot 0{,}866 \\approx 43{,}3\\ \\mathrm{N}$.\n3. Aceleração: $a = 10 \\cdot 0{,}5 = 5\\ \\mathrm{m/s^{2}}$.\n4. Após percorrer $10\\ \\mathrm{m}$ partindo do repouso: $v = \\sqrt{2 \\cdot 5 \\cdot 10} = 10\\ \\mathrm{m/s}$, o mesmo valor de uma queda livre da altura $10 \\cdot \\sin 30^\\circ = 5\\ \\mathrm{m}$.\n\n### Exemplo 2: com atrito\n\nMesmo bloco, agora com $\\mu_{e} = 0{,}4$ e $\\mu_{c} = 0{,}3$, numa rampa de $37^\\circ$ ($\\sin 37^\\circ \\approx 0{,}6$; $\\cos 37^\\circ \\approx 0{,}8$).\n\n1. Teste de repouso: $\\tan 37^\\circ \\approx 0{,}75 > 0{,}4$, então o bloco escorrega.\n2. Aceleração: $a = 10(0{,}6 - 0{,}3 \\cdot 0{,}8) = 10 \\cdot 0{,}36 = 3{,}6\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 3: ângulo crítico\n\nUma caixa sobre uma tábua começa a escorregar quando a tábua atinge $25^\\circ$. Então $\\mu_{e} = \\tan 25^\\circ \\approx 0{,}47$.\n\n### Exemplo 4: empurrando rampa acima\n\nQuer-se subir um carrinho de $80\\ \\mathrm{kg}$ numa rampa de $30^\\circ$, com velocidade constante e atrito de rolamento desprezível.\n\n1. $F = 800 \\cdot 0{,}5 = 400\\ \\mathrm{N}$, metade do peso.\n2. Para elevá-lo $1{,}5\\ \\mathrm{m}$, a rampa precisa ter $\\dfrac{1{,}5}{0{,}5} = 3\\ \\mathrm{m}$ de comprimento. Trabalho: $400 \\cdot 3 = 1200\\ \\mathrm{J}$, igual a $800 \\cdot 1{,}5$.\n\n### Exemplo 5: subindo por inércia\n\nUm bloco é lançado rampa acima a $6\\ \\mathrm{m/s}$, numa rampa de $37^\\circ$ com $\\mu_{c} = 0{,}25$.\n\n1. Desaceleração: $10(0{,}6 + 0{,}25 \\cdot 0{,}8) = 8\\ \\mathrm{m/s^{2}}$.\n2. Distância até parar: $\\dfrac{36}{2 \\cdot 8} = 2{,}25\\ \\mathrm{m}$.\n3. Depois de parar, ele volta a descer? $\\tan 37^\\circ \\approx 0{,}75$; se $\\mu_{e}$ for menor que $0{,}75$, sim, com aceleração $10(0{,}6 - 0{,}2) = 4\\ \\mathrm{m/s^{2}}$, diferente da subida.\n\n## Aplicações práticas\n\n- Rampas de acessibilidade: normas limitam a inclinação para que o esforço seja viável para cadeirantes.\n- Estradas de serra usam ziguezagues para reduzir a inclinação.\n- Escorregadores, rampas de carga e tobogãs.\n- Medida prática de coeficientes de atrito pelo ângulo de escorregamento.\n- Caminhões em descidas longas usam freio-motor para não depender só do atrito dos freios.\n\n## Erros comuns\n\n- Trocar seno e cosseno na decomposição.\n- Usar $N = mg$ na rampa.\n- Supor que a aceleração na subida e na descida é a mesma quando há atrito.\n- Achar que um corpo mais pesado desce mais rápido numa rampa lisa.\n- Aplicar $a = g\\sin\\alpha$ a uma bola que rola.\n\n## Pontos importantes para provas\n\n- Eixos paralelo e perpendicular à rampa simplificam tudo.\n- Ângulo crítico: $\\tan\\alpha = \\mu_{e}$; velocidade constante descendo: $\\tan\\alpha = \\mu_{c}$.\n- Na rampa lisa, a velocidade no pé depende só da altura, como na queda livre.\n- Rampa reduz força, não trabalho.\n\n## Em resumo\n\n- Decomponha o peso: $mg\\sin\\alpha$ ao longo da rampa e $mg\\cos\\alpha$ perpendicular.\n- $N = mg\\cos\\alpha$ (sem outras forças perpendiculares).\n- Sem atrito: $a = g\\sin\\alpha$, independente da massa.\n- Com atrito: subtraia (descida) ou some (subida) $\\mu_{c}g\\cos\\alpha$.\n- Escorrega se $\\tan\\alpha > \\mu_{e}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 5.1: Friction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "7e0cc321-55aa-4635-b067-8ab32d376084",
+   "topic_key": "fisica.mecanica.dinamica.plano_inclinado",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
