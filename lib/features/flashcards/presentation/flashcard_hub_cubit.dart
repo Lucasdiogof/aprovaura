@@ -14,6 +14,7 @@ class FlashcardHubState {
     this.rows = const [],
     this.stats = const {},
     this.resumeScope,
+    this.prefs = const FlashcardPrefs(),
     this.pending = 0,
     this.rejections = const {},
     this.failure,
@@ -22,6 +23,7 @@ class FlashcardHubState {
   final List<FlashcardNodeOverview> rows;
   final Map<String, dynamic> stats;
   final FlashcardScope? resumeScope;
+  final FlashcardPrefs prefs;
   final int pending;
   final Map<String, dynamic> rejections;
   final Failure? failure;
@@ -79,6 +81,24 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
     if (_current && runtime.monitor.isOnline) unawaited(load());
   }
 
+  Future<void> savePrefs(FlashcardPrefs value) async {
+    final store = runtime.storeForCurrentUser();
+    if (!_current || store == null) return;
+    await store.savePrefs(value);
+    final s = state;
+    emit(
+      FlashcardHubState(
+        rows: s.rows,
+        stats: s.stats,
+        resumeScope: s.resumeScope,
+        prefs: value,
+        pending: s.pending,
+        rejections: s.rejections,
+        failure: s.failure,
+      ),
+    );
+  }
+
   Future<void> load() async {
     if (!_current || _loading) return;
     _loading = true;
@@ -102,6 +122,7 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
       await runtime.sync();
       if (!valid()) return;
       final saved = await store.readSession(locale);
+      final prefs = await store.prefs();
       final pending = (await store.pending()).length;
       final rejected = await store.rejected();
       if (!valid()) return;
@@ -126,6 +147,7 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
               : const [],
           stats: stats is Success<Map<String, dynamic>> ? stats.data : const {},
           resumeScope: saved?.scope,
+          prefs: prefs,
           pending: pending,
           rejections: rejected,
           failure: overview is Error<List<FlashcardNodeOverview>>

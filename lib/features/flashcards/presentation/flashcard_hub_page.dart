@@ -25,6 +25,18 @@ class FlashcardHubPage extends StatelessWidget {
       body: Column(
         children: [
           ModernAppBar(title: t.hub, showBackButton: true),
+          BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
+            builder: (context, s) => Align(
+              alignment: Alignment.centerRight,
+              child: IconButton(
+                tooltip: t.settings,
+                icon: const Icon(Icons.tune),
+                onPressed: s.loading
+                    ? null
+                    : () => _editPrefs(context, cubit, t, s.prefs),
+              ),
+            ),
+          ),
           Expanded(
             child: BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
               builder: (context, s) {
@@ -125,6 +137,7 @@ class FlashcardHubPage extends StatelessWidget {
                                   FlashcardScope(
                                     category: cubit.category,
                                     mode: 'due',
+                                    limit: s.prefs.limit,
                                     newLimit: 0,
                                   ),
                                 ),
@@ -139,6 +152,8 @@ class FlashcardHubPage extends StatelessWidget {
                                   FlashcardScope(
                                     category: cubit.category,
                                     mode: 'new',
+                                    limit: s.prefs.limit,
+                                    newLimit: s.prefs.newLimit,
                                   ),
                                 ),
                         ),
@@ -245,6 +260,8 @@ class FlashcardHubPage extends StatelessWidget {
                               FlashcardScope(
                                 subject: group.key,
                                 category: cubit.category,
+                                limit: s.prefs.limit,
+                                newLimit: s.prefs.newLimit,
                               ),
                               title: subjectFromKey(group.key).label(lang),
                             ),
@@ -266,6 +283,8 @@ class FlashcardHubPage extends StatelessWidget {
                                       nodeId: row.nodeId,
                                       subject: row.subject,
                                       category: cubit.category,
+                                      limit: s.prefs.limit,
+                                      newLimit: s.prefs.newLimit,
                                     ),
                                     title: row.nodeTitle,
                                   ),
@@ -283,6 +302,56 @@ class FlashcardHubPage extends StatelessWidget {
         ],
       ),
     );
+  }
+
+  Future<void> _editPrefs(
+    BuildContext context,
+    FlashcardHubCubit cubit,
+    FlashcardStrings t,
+    FlashcardPrefs current,
+  ) async {
+    var value = current;
+    final saved = await showDialog<FlashcardPrefs>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, set) => AlertDialog(
+          title: Text(t.settings),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              _Stepper(
+                label: t.perSession,
+                value: value.limit,
+                min: FlashcardPrefs.limitRange.min,
+                max: FlashcardPrefs.limitRange.max,
+                step: 5,
+                onChanged: (v) => set(() => value = value.copyWith(limit: v)),
+              ),
+              _Stepper(
+                label: t.newPerDay,
+                value: value.newLimit,
+                min: FlashcardPrefs.newRange.min,
+                max: FlashcardPrefs.newRange.max,
+                step: 5,
+                onChanged: (v) =>
+                    set(() => value = value.copyWith(newLimit: v)),
+              ),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(ctx).pop(),
+              child: Text(t.cancel),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(ctx).pop(value),
+              child: Text(t.save),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (saved != null) await cubit.savePrefs(saved);
   }
 
   Map<String, int> _reasonCounts(Map<String, dynamic> rows) {
@@ -339,5 +408,38 @@ class _Metric extends StatelessWidget {
         ),
       ],
     ),
+  );
+}
+
+class _Stepper extends StatelessWidget {
+  const _Stepper({
+    required this.label,
+    required this.value,
+    required this.min,
+    required this.max,
+    required this.step,
+    required this.onChanged,
+  });
+  final String label;
+  final int value, min, max, step;
+  final ValueChanged<int> onChanged;
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      Expanded(child: Text(label)),
+      IconButton(
+        icon: const Icon(Icons.remove_circle_outline),
+        onPressed: value > min
+            ? () => onChanged((value - step).clamp(min, max))
+            : null,
+      ),
+      Text('$value', style: const TextStyle(fontWeight: FontWeight.w700)),
+      IconButton(
+        icon: const Icon(Icons.add_circle_outline),
+        onPressed: value < max
+            ? () => onChanged((value + step).clamp(min, max))
+            : null,
+      ),
+    ],
   );
 }

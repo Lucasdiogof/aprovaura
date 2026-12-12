@@ -295,8 +295,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       final event = _uncertain;
       bool committed = false;
       try {
-        if (event != null)
-          committed = await store.hasRecorded(s.id, event.id);
+        if (event != null) committed = await store.hasRecorded(s.id, event.id);
       } catch (_) {}
       if (_allowed && committed && event != null) {
         _uncertain = null;

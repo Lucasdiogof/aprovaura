@@ -74,6 +74,28 @@ class FlashcardOfflineStore {
       '${deckPrefixFor(owner)}$locale.$id';
   String _deckKey(String locale, String id) => deckKeyFor(owner, locale, id);
   String get _journalKey => '$journalPrefix$owner';
+  static const prefsPrefix = 'offline.v1.fc.prefs.';
+
+  /// Study sizes: not protected content, survives logout (like the journal),
+  /// removed with the account. A corrupt value falls back to the defaults.
+  Future<FlashcardPrefs> prefs() => _serial(() async {
+    final raw = _prefs.getString('$prefsPrefix$owner');
+    if (raw == null) return const FlashcardPrefs();
+    try {
+      return FlashcardPrefs.fromJson(
+        Map<String, dynamic>.from(jsonDecode(raw) as Map),
+      );
+    } catch (_) {
+      return const FlashcardPrefs();
+    }
+  });
+
+  Future<void> savePrefs(FlashcardPrefs value) => _serial(() async {
+    if (_deletedOwners.contains(owner)) {
+      throw StateError('flashcard_account_deleted');
+    }
+    await _prefs.setString('$prefsPrefix$owner', jsonEncode(value.toJson()));
+  });
 
   Future<T> _serial<T>(Future<T> Function() action) {
     final previous = _tails[owner] ?? Future<void>.value();
@@ -328,6 +350,7 @@ class FlashcardOfflineStore {
     _deletedOwners.add(owner);
     return _serial(() async {
       await _clearDeck();
+      await _prefs.remove('$prefsPrefix$owner');
       if (!await _prefs.remove(_journalKey))
         throw StateError('flashcard_journal_delete_failed');
     });

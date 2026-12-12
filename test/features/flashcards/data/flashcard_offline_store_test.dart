@@ -242,4 +242,23 @@ void main() {
       },
     );
   });
+
+  test(
+    'study preferences persist per account, clamp, and die with the account',
+    () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final a = FlashcardOfflineStore(prefs, 'fixture-A');
+      final b = FlashcardOfflineStore(prefs, 'fixture-B');
+      expect((await a.prefs()).limit, 20);
+      await a.savePrefs(
+        const FlashcardPrefs().copyWith(limit: 999, newLimit: -3),
+      );
+      expect((await a.prefs()).limit, 100);
+      expect((await a.prefs()).newLimit, 0);
+      expect((await b.prefs()).limit, 20);
+      await a.deleteAccountData();
+      expect((await a.prefs()).limit, 20);
+    },
+  );
 }

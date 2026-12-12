@@ -69,6 +69,25 @@ class Flashcard {
   final bool requestedLocaleServed;
 }
 
+/// Student-tunable study sizes, kept on the device per account. Defaults match
+/// the server's (20 per session, 10 new per day); the server still caps them.
+class FlashcardPrefs {
+  const FlashcardPrefs({this.limit = 20, this.newLimit = 10});
+  final int limit, newLimit;
+  static const limitRange = (min: 5, max: 100);
+  static const newRange = (min: 0, max: 50);
+  FlashcardPrefs copyWith({int? limit, int? newLimit}) => FlashcardPrefs(
+    limit: (limit ?? this.limit).clamp(limitRange.min, limitRange.max),
+    newLimit: (newLimit ?? this.newLimit).clamp(newRange.min, newRange.max),
+  );
+  Map<String, dynamic> toJson() => {'limit': limit, 'new_limit': newLimit};
+  factory FlashcardPrefs.fromJson(Map<String, dynamic> j) =>
+      const FlashcardPrefs().copyWith(
+        limit: j['limit'] as int?,
+        newLimit: j['new_limit'] as int?,
+      );
+}
+
 class FlashcardScope {
   const FlashcardScope({
     this.nodeId,

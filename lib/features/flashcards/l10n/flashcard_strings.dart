@@ -10,6 +10,13 @@ class FlashcardStrings {
     AppLanguage.english => en,
     AppLanguage.spanish => es,
   };
+  String get settings =>
+      _t('Preferências de estudo', 'Study settings', 'Preferencias de estudio');
+  String get perSession =>
+      _t('Cartões por sessão', 'Cards per session', 'Tarjetas por sesión');
+  String get newPerDay =>
+      _t('Novos por dia', 'New cards per day', 'Nuevas por día');
+  String get save => _t('Salvar', 'Save', 'Guardar');
   String get hub => _t('Flashcards', 'Flashcards', 'Tarjetas');
   String get due =>
       _t('Revisões pendentes', 'Due reviews', 'Repasos pendientes');
