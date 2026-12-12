@@ -1,0 +1,358 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-quimica-01",
+ "frente": "teoria-quimica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0001",
+   "slug": "quimica-fundamentos-materia-substancias-e-misturas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fundamentos da Química: matéria, substâncias, misturas e transformações",
+   "body_md": "## Ideia central\n\nA **Química** estuda a **matéria**: sua composição, sua estrutura, suas propriedades e as **transformações** que ela sofre. Para organizar esse estudo, a matéria é classificada em **substâncias** (puras) e **misturas**, as substâncias em **simples** e **compostas**, e as transformações em **físicas** e **químicas**. Esses conceitos aparecem em quase todas as questões introdutórias e servem de base para o resto da disciplina.\n\n## Matéria e seus estados físicos\n\n| Estado | Forma | Volume | Organização das partículas |\n|---|---|---|---|\n| Sólido | Definida | Definido | Partículas próximas, vibrando em posições fixas |\n| Líquido | Variável (do recipiente) | Definido | Partículas próximas, com mobilidade |\n| Gasoso | Variável | Variável | Partículas afastadas, com grande liberdade de movimento |\n\n### Mudanças de estado\n\n- **Fusão** (sólido → líquido) e **solidificação** (líquido → sólido).\n- **Vaporização** (líquido → gasoso), que pode ser **evaporação** (lenta, na superfície, em qualquer temperatura), **ebulição** (rápida, em todo o líquido, na temperatura de ebulição) ou **calefação** (contato com superfície muito quente).\n- **Condensação** ou **liquefação** (gasoso → líquido).\n- **Sublimação** (sólido → gasoso) e **ressublimação** ou **deposição** (gasoso → sólido). Exemplo: gelo-seco ($\\mathrm{CO_2}$ sólido) sublima à pressão ambiente.\n\nFusão, vaporização e sublimação **absorvem** energia; solidificação, condensação e deposição **liberam** energia.\n\n## Substâncias e misturas\n\n| Classificação | Definição | Exemplos |\n|---|---|---|\n| Substância simples | Formada por um único elemento químico | $\\mathrm{O_2}$, $\\mathrm{O_3}$, $\\mathrm{Fe}$, $\\mathrm{N_2}$ |\n| Substância composta | Formada por dois ou mais elementos | $\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{NaCl}$ |\n| Mistura homogênea | Uma fase | Ar filtrado, água com sal dissolvido, ligas metálicas |\n| Mistura heterogênea | Duas ou mais fases | Água e óleo, granito, água com areia |\n\n- **Alotropia**: um mesmo elemento formando substâncias simples diferentes. Exemplos: oxigênio ($\\mathrm{O_2}$) e ozônio ($\\mathrm{O_3}$); grafite, diamante e fulerenos (carbono); fósforo branco e vermelho.\n- Atenção: \"homogêneo\" depende da escala de observação. Leite e sangue parecem homogêneos a olho nu, mas são heterogêneos ao microscópio.\n\n### Como distinguir substância pura de mistura\n\nUma substância pura tem **temperaturas de fusão e de ebulição constantes** (a pressão constante). Em uma mistura comum, a temperatura varia durante a mudança de estado. Há exceções: misturas **eutéticas** fundem em temperatura constante, e misturas **azeotrópicas** fervem em temperatura constante (como a de cerca de 96% de etanol e 4% de água).\n\nEm um gráfico de temperatura × tempo de aquecimento, a substância pura mostra **patamares horizontais** nas mudanças de estado; a mistura comum mostra trechos inclinados.\n\n## Propriedades da matéria\n\n- **Gerais**: comuns a toda matéria (massa, volume, inércia, impenetrabilidade).\n- **Específicas**: identificam substâncias. Podem ser **físicas** (densidade, pontos de fusão e ebulição, solubilidade), **químicas** (reatividade, combustibilidade) ou **organolépticas** (cor, odor, sabor; estas nunca devem ser testadas diretamente em laboratório).\n\n### Densidade\n\n$$d = \\frac{m}{V}$$\n\nExemplo: um objeto de 54 g que ocupa 20 mL tem densidade $54/20 = 2{,}7$ g/mL, valor compatível com o alumínio. A densidade da água líquida é próxima de 1,0 g/mL; o gelo é menos denso (cerca de 0,92 g/mL) e flutua.\n\n## Fenômenos físicos e químicos\n\n| Fenômeno | O que acontece | Exemplos |\n|---|---|---|\n| Físico | A substância continua a mesma; muda estado, forma ou tamanho | Derreter gelo, quebrar vidro, dissolver açúcar |\n| Químico (reação) | Formam-se novas substâncias | Queimar papel, enferrujar ferro, cozinhar ovo, digestão |\n\nIndícios de reação química: mudança de cor, liberação de gás, formação de sólido (precipitado), liberação ou absorção de calor ou luz. Nenhum indício isolado prova uma reação: a ebulição também libera gás e é física.\n\n## Separação de misturas\n\n| Mistura | Método | Princípio |\n|---|---|---|\n| Sólido + sólido | Peneiração, catação, separação magnética, dissolução fracionada | Tamanho, propriedade magnética, solubilidade |\n| Sólido + líquido (heterogênea) | Filtração, decantação, centrifugação | Tamanho das partículas, densidade |\n| Líquidos imiscíveis | Decantação em funil de separação | Densidade |\n| Sólido dissolvido em líquido | Evaporação, destilação simples | Diferença de volatilidade |\n| Líquidos miscíveis | Destilação fracionada | Diferentes pontos de ebulição |\n| Gases | Liquefação seguida de destilação fracionada | Diferentes pontos de ebulição (separação do ar) |\n\n## Erros comuns\n\n- Confundir substância simples com substância pura: água é substância pura, mas composta.\n- Achar que toda mistura homogênea é solução líquida (o ar e as ligas também são).\n- Considerar a dissolução do sal em água uma reação química (é, em geral, tratada como fenômeno físico).\n- Concluir que houve reação só porque houve mudança de estado.\n\n## Pontos importantes para provas\n\n- Classifique substâncias e misturas e reconheça alotropia.\n- Interprete gráficos de aquecimento de substâncias e misturas.\n- Diferencie fenômenos físicos e químicos.\n- Escolha o método de separação adequado.\n\n## Em resumo\n\n- Matéria pode estar nos estados sólido, líquido e gasoso.\n- Substâncias são simples ou compostas; misturas, homogêneas ou heterogêneas.\n- Substâncias puras têm pontos de fusão e ebulição constantes (exceções: eutéticos e azeótropos).\n- Fenômeno químico forma novas substâncias; físico não.\n- Métodos de separação exploram diferenças de propriedades.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "topic_key": "quimica.fundamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0002",
+   "slug": "quimica-estrutura-atomica-visao-geral",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Estrutura atômica: partículas, número atômico e número de massa",
+   "body_md": "## Ideia central\n\nO **átomo** é formado por um **núcleo**, muito pequeno e denso, que contém **prótons** (carga positiva) e **nêutrons** (sem carga), e por uma **eletrosfera**, região muito maior onde estão os **elétrons** (carga negativa). O número de prótons, chamado **número atômico** ($Z$), identifica o elemento químico. A soma de prótons e nêutrons é o **número de massa** ($A$). Com esses dois números, é possível descrever qualquer átomo ou íon e compará-lo com outros.\n\n## As partículas\n\n| Partícula | Local | Carga relativa | Massa relativa aproximada |\n|---|---|---|---|\n| Próton | Núcleo | +1 | 1 |\n| Nêutron | Núcleo | 0 | 1 |\n| Elétron | Eletrosfera | −1 | Cerca de 1/1836 da massa do próton |\n\n- A **massa** do átomo está praticamente toda no núcleo.\n- O **volume** do átomo é ocupado quase todo pela eletrosfera: o núcleo é dezenas de milhares de vezes menor que o átomo.\n- A carga do elétron tem o mesmo valor absoluto que a do próton, cerca de $1{,}6 \\times 10^{-19}$ C.\n- Prótons e nêutrons são formados por partículas menores (quarks); para a Química do ensino médio, basta tratá-los como partículas do núcleo.\n\n## Número atômico e número de massa\n\n$$Z = p \\qquad A = p + n = Z + n$$\n\nem que $p$ é o número de prótons e $n$ o de nêutrons.\n\n### Notação\n\nO símbolo do elemento é escrito com o número de massa acima e o número atômico abaixo, à esquerda: por exemplo, ${}^{23}_{11}\\mathrm{Na}$ representa o sódio com $Z = 11$ e $A = 23$.\n\n- Em um **átomo neutro**, o número de elétrons é igual ao de prótons: $e = Z$.\n- Em um **íon**, o número de elétrons é diferente: cátions perderam elétrons e ânions ganharam (detalhes em \"Íons\").\n\n### Exemplos resolvidos\n\n**1.** Para ${}^{56}_{26}\\mathrm{Fe}$: prótons = 26; nêutrons = $56 - 26 = 30$; elétrons (átomo neutro) = 26.\n\n**2.** Para ${}^{35}_{17}\\mathrm{Cl^-}$: prótons = 17; nêutrons = $35 - 17 = 18$; elétrons = $17 + 1 = 18$.\n\n**3.** Um átomo tem 20 prótons e 20 nêutrons. $Z = 20$ (cálcio) e $A = 40$.\n\n## Elemento químico\n\n**Elemento químico** é o conjunto de átomos com o **mesmo número atômico**. Todos os átomos de carbono têm 6 prótons; se um átomo tem 7 prótons, já é nitrogênio. O número de nêutrons pode variar dentro de um mesmo elemento (isótopos), e o número de elétrons pode variar quando o átomo forma íons, mas o número de prótons não muda nas reações químicas.\n\n## Semelhanças atômicas\n\n| Relação | Igual | Diferente | Exemplo |\n|---|---|---|---|\n| Isótopos | $Z$ (prótons) | $A$ e nêutrons | ${}^{12}\\mathrm{C}$ e ${}^{14}\\mathrm{C}$ |\n| Isóbaros | $A$ | $Z$ | ${}^{40}_{18}\\mathrm{Ar}$ e ${}^{40}_{20}\\mathrm{Ca}$ |\n| Isótonos | Número de nêutrons | $Z$ e $A$ | ${}^{37}_{17}\\mathrm{Cl}$ e ${}^{40}_{20}\\mathrm{Ca}$ (20 nêutrons cada) |\n| Isoeletrônicos | Número de elétrons | Podem diferir em $Z$ | $\\mathrm{Na^+}$, $\\mathrm{Ne}$ e $\\mathrm{F^-}$ (10 elétrons cada) |\n\nIsótopos são aprofundados em \"Isótopos\".\n\n## Eletrosfera\n\nOs elétrons são organizados em **níveis de energia** (camadas), **subníveis** e **orbitais**. A forma como os elétrons se distribuem determina o comportamento químico do elemento e a posição na tabela periódica. A distribuição eletrônica é tratada em \"Elétrons\"; a evolução das ideias sobre a estrutura do átomo, em \"Modelos atômicos\".\n\n## Ordem de grandeza\n\n- Raio de um átomo: da ordem de $10^{-10}$ m (0,1 nm).\n- Raio do núcleo: da ordem de $10^{-15}$ a $10^{-14}$ m.\n- Se o núcleo tivesse o tamanho de uma bola de gude, o átomo teria o tamanho de um estádio de futebol, comparação frequente para ilustrar o \"vazio\" do átomo.\n\n## Erros comuns\n\n- Achar que o número de massa é a massa do átomo em gramas.\n- Calcular nêutrons como $Z - A$ em vez de $A - Z$.\n- Esquecer que, em íons, o número de elétrons difere do número de prótons.\n- Dizer que o número de nêutrons define o elemento.\n\n## Pontos importantes para provas\n\n- Calcule prótons, nêutrons e elétrons a partir da notação.\n- Use corretamente $Z$, $A$ e a carga do íon.\n- Diferencie isótopos, isóbaros, isótonos e isoeletrônicos.\n- Relacione massa ao núcleo e volume à eletrosfera.\n\n## Em resumo\n\n- O átomo tem núcleo (prótons e nêutrons) e eletrosfera (elétrons).\n- $Z$ = número de prótons e identifica o elemento; $A = Z + n$.\n- No átomo neutro, elétrons = prótons.\n- Quase toda a massa está no núcleo; quase todo o volume, na eletrosfera.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "topic_key": "quimica.fundamentos.estrutura_atomica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0003",
+   "slug": "quimica-protons",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Prótons: número atômico e identidade do elemento",
+   "body_md": "## Ideia central\n\nO **próton** é uma partícula do núcleo atômico com **carga elétrica positiva** e massa aproximadamente igual à do nêutron. O número de prótons de um átomo é o seu **número atômico** ($Z$), e é ele que define **qual elemento** o átomo é. Nas reações químicas, o número de prótons **não muda**: os elementos se conservam. Só processos nucleares alteram o número de prótons e transformam um elemento em outro.\n\n## Características\n\n| Propriedade | Valor aproximado |\n|---|---|\n| Carga | $+1{,}6 \\times 10^{-19}$ C (carga elementar positiva) |\n| Massa | $1{,}67 \\times 10^{-27}$ kg, cerca de 1 unidade de massa atômica (u) |\n| Localização | Núcleo |\n\nA massa do próton é cerca de 1836 vezes a do elétron.\n\n## Número atômico e identidade do elemento\n\n- Cada elemento tem um $Z$ único: hidrogênio ($Z = 1$), carbono ($Z = 6$), oxigênio ($Z = 8$), ferro ($Z = 26$), ouro ($Z = 79$).\n- A tabela periódica moderna é organizada em ordem **crescente de número atômico**.\n- Átomos com o mesmo $Z$ e números de nêutrons diferentes são **isótopos** do mesmo elemento.\n\n### Por que o próton, e não o elétron, define o elemento\n\nO número de elétrons muda quando o átomo forma íons, e o número de nêutrons varia entre isótopos. Já o número de prótons só muda em transformações nucleares. Por isso, o $Z$ é a identidade do elemento: um íon $\\mathrm{Na^+}$ continua sendo sódio, porque tem 11 prótons.\n\n## Um pouco de história\n\n- No fim do século XIX, experimentos com tubos de descarga revelaram partículas positivas, os **raios canais**, estudados por Goldstein.\n- No início do século XX, os experimentos de **Rutherford** e colaboradores mostraram que a carga positiva está concentrada em um núcleo muito pequeno. Rutherford identificou o núcleo de hidrogênio como uma partícula fundamental presente em outros núcleos e propôs o nome **próton**.\n- Em 1913, **Moseley** mostrou, a partir de espectros de raios X, que cada elemento tem um número inteiro característico, o número atômico, relacionado à carga do núcleo. Isso levou à organização da tabela periódica por $Z$, e não pela massa atômica.\n\n## Prótons e carga do núcleo\n\n- A carga do núcleo é $+Z$ (em unidades de carga elementar).\n- A atração entre o núcleo e os elétrons mantém a eletrosfera. Quanto maior o número de prótons em um mesmo período da tabela, maior a atração sobre os elétrons de valência, o que ajuda a explicar a diminuição do raio atômico ao longo do período (ver \"Propriedades periódicas\").\n\n### Por que o núcleo não se desfaz\n\nPrótons se repelem eletricamente. O núcleo se mantém unido pela **força nuclear forte**, que atua entre prótons e nêutrons em distâncias muito curtas e é mais intensa que a repulsão elétrica nessas distâncias. Os nêutrons contribuem para essa coesão.\n\n## Prótons em ácidos e bases\n\nNa química de soluções, o termo \"próton\" também é usado para o íon $\\mathrm{H^+}$, que é um átomo de hidrogênio sem seu único elétron, ou seja, um próton isolado. No modelo de Brønsted-Lowry, ácido é doador de próton e base é receptora de próton. Em água, o $\\mathrm{H^+}$ está associado a moléculas de água, e costuma ser representado como $\\mathrm{H_3O^+}$.\n\n## Exemplos resolvidos\n\n**1.** Um átomo tem $A = 32$ e 16 nêutrons. Quantos prótons? $Z = A - n = 32 - 16 = 16$ (enxofre).\n\n**2.** O íon $\\mathrm{Mg^{2+}}$ tem 10 elétrons. Quantos prótons? Um cátion 2+ perdeu 2 elétrons; portanto, $Z = 10 + 2 = 12$ (magnésio).\n\n**3.** Em uma reação química, o átomo de ferro passa de $\\mathrm{Fe}$ para $\\mathrm{Fe^{3+}}$. O número de prótons continua 26; mudou apenas o número de elétrons (de 26 para 23).\n\n## Erros comuns\n\n- Achar que perder ou ganhar prótons é o que forma íons em reações químicas.\n- Confundir número atômico com número de massa.\n- Dizer que a tabela periódica atual é organizada por massa atômica.\n- Esquecer que $\\mathrm{H^+}$ corresponde a um próton.\n\n## Pontos importantes para provas\n\n- Use $Z$ para identificar o elemento.\n- Calcule prótons a partir de $A$ e $n$, ou a partir de elétrons e da carga do íon.\n- Relacione a carga nuclear à atração sobre os elétrons.\n- Reconheça o próton no contexto de ácidos e bases.\n\n## Em resumo\n\n- O próton tem carga positiva e massa próxima de 1 u.\n- O número de prótons é o número atômico e define o elemento.\n- Reações químicas não alteram o número de prótons; processos nucleares podem alterar.\n- A tabela periódica é ordenada por número atômico, conforme os trabalhos de Moseley.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.protons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0004",
+   "slug": "quimica-neutrons",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Nêutrons: número de massa e estabilidade do núcleo",
+   "body_md": "## Ideia central\n\nO **nêutron** é uma partícula do núcleo atômico **sem carga elétrica** e com massa ligeiramente maior que a do próton. O número de nêutrons ($n$) não muda a identidade do elemento, mas altera o **número de massa** ($A = Z + n$) e a **estabilidade do núcleo**. Átomos do mesmo elemento com números diferentes de nêutrons são os **isótopos**. Do ponto de vista químico, isótopos se comportam de forma muito parecida; do ponto de vista nuclear, podem ser muito diferentes (alguns são radioativos).\n\n## Características\n\n| Propriedade | Valor aproximado |\n|---|---|\n| Carga | Zero |\n| Massa | $1{,}675 \\times 10^{-27}$ kg, cerca de 1 u (um pouco maior que a do próton) |\n| Localização | Núcleo |\n\n### Cálculo\n\n$$n = A - Z$$\n\n**Exemplo 1.** O ${}^{238}_{92}\\mathrm{U}$ tem $238 - 92 = 146$ nêutrons; o ${}^{235}_{92}\\mathrm{U}$ tem 143.\n\n**Exemplo 2.** O hidrogênio comum (${}^{1}\\mathrm{H}$, prótio) não tem nêutrons; o deutério (${}^{2}\\mathrm{H}$) tem 1; o trítio (${}^{3}\\mathrm{H}$) tem 2. O prótio é o único núcleo estável sem nêutrons.\n\n## Descoberta\n\nRutherford sugeriu, por volta de 1920, que deveria existir uma partícula neutra no núcleo, porque a massa dos núcleos era maior que a soma das massas dos prótons. Em **1932**, **James Chadwick** identificou experimentalmente o nêutron, ao estudar a radiação emitida quando o berílio era bombardeado com partículas alfa. A descoberta explicou a diferença entre número atômico e número de massa e a existência de isótopos.\n\n## Nêutrons e estabilidade do núcleo\n\n- Os nêutrons participam da **força nuclear forte**, que mantém prótons e nêutrons unidos, sem contribuir para a repulsão elétrica.\n- Em núcleos leves e estáveis, o número de nêutrons é próximo do de prótons (por exemplo, ${}^{12}\\mathrm{C}$: 6 e 6; ${}^{16}\\mathrm{O}$: 8 e 8).\n- Em núcleos mais pesados, núcleos estáveis têm **mais nêutrons que prótons** (por exemplo, ${}^{208}\\mathrm{Pb}$: 82 prótons e 126 nêutrons), porque a repulsão entre muitos prótons precisa ser compensada.\n- Núcleos com excesso ou falta de nêutrons em relação à faixa de estabilidade tendem a ser **instáveis** e podem sofrer **decaimento radioativo**. Todos os elementos com $Z$ acima de 83 têm apenas isótopos instáveis.\n\nOs detalhes do decaimento radioativo, da energia nuclear e de $E = mc^{2}$ são estudados também em Física; em Química, o foco está na composição do núcleo, nos isótopos e em aplicações.\n\n## Nêutrons e isótopos\n\n| Isótopo | Prótons | Nêutrons | Observação |\n|---|---|---|---|\n| ${}^{12}\\mathrm{C}$ | 6 | 6 | Estável; referência para a unidade de massa atômica |\n| ${}^{13}\\mathrm{C}$ | 6 | 7 | Estável; cerca de 1% do carbono natural |\n| ${}^{14}\\mathrm{C}$ | 6 | 8 | Radioativo; usado em datação |\n\nComo o comportamento químico depende sobretudo dos elétrons, o ${}^{14}\\mathrm{C}$ forma $\\mathrm{CO_2}$ e é incorporado pelos seres vivos como o ${}^{12}\\mathrm{C}$. A diferença de massa causa apenas pequenas variações em velocidades de reação e em propriedades físicas (por exemplo, a \"água pesada\", $\\mathrm{D_2O}$, tem ponto de ebulição um pouco maior que a água comum).\n\n## Aplicações\n\n- **Reatores nucleares**: nêutrons provocam a fissão de núcleos como o ${}^{235}\\mathrm{U}$, liberando energia e mais nêutrons. A água pesada e o grafite foram usados como moderadores, desacelerando nêutrons.\n- **Produção de isótopos** para medicina e indústria, por bombardeamento com nêutrons.\n- **Análises de materiais** por técnicas que usam nêutrons.\n\n## Exemplos resolvidos\n\n**3.** Um átomo tem 35 prótons e $A = 80$. Quantos nêutrons? $80 - 35 = 45$.\n\n**4.** Os átomos ${}^{40}_{19}\\mathrm{K}$ e ${}^{40}_{20}\\mathrm{Ca}$ têm o mesmo número de massa. O potássio tem 21 nêutrons e o cálcio, 20. Eles são **isóbaros**, não isótopos.\n\n## Erros comuns\n\n- Achar que o número de nêutrons define o elemento.\n- Dizer que nêutrons não têm massa.\n- Afirmar que isótopos têm propriedades químicas muito diferentes.\n- Supor que todo núcleo tem o mesmo número de prótons e nêutrons.\n\n## Pontos importantes para provas\n\n- Calcule $n = A - Z$.\n- Relacione nêutrons a isótopos e a estabilidade nuclear.\n- Reconheça a descoberta de Chadwick e sua importância.\n- Diferencie efeitos químicos (pequenos) e nucleares (grandes) da variação de nêutrons.\n\n## Em resumo\n\n- O nêutron não tem carga e tem massa próxima de 1 u.\n- $n = A - Z$; nêutrons não mudam o elemento, mas mudam o isótopo.\n- Nêutrons ajudam a manter o núcleo coeso; o excesso ou a falta leva à instabilidade.\n- Foi identificado por Chadwick em 1932.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.neutrons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0005",
+   "slug": "quimica-eletrons-distribuicao-eletronica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Elétrons: níveis, subníveis, orbitais e distribuição eletrônica",
+   "body_md": "## Ideia central\n\nOs **elétrons** são partículas de carga negativa que ocupam a **eletrosfera**. Eles não giram em trajetórias definidas como planetas: o modelo atual, da **mecânica quântica**, descreve regiões de maior probabilidade de encontrá-los, os **orbitais**, organizados em **níveis** e **subníveis** de energia. A forma como os elétrons se distribuem, a **configuração eletrônica**, explica a posição do elemento na tabela periódica e grande parte de seu comportamento químico, porque são os elétrons mais externos que participam das ligações.\n\n## Níveis, subníveis e orbitais\n\n### Níveis (camadas)\n\nNumerados por $n = 1, 2, 3, \\dots$ (ou K, L, M, N, O, P, Q). Quanto maior $n$, maior a energia média e a distância média do núcleo. O número máximo de elétrons em um nível é $2n^{2}$, mas, nos elementos conhecidos, as camadas mais externas não chegam a esse limite.\n\n| Camada | K | L | M | N | O | P | Q |\n|---|---|---|---|---|---|---|---|\n| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| Máximo teórico $2n^{2}$ | 2 | 8 | 18 | 32 | 50 | 72 | 98 |\n| Máximo nos elementos conhecidos | 2 | 8 | 18 | 32 | 32 | 18 | 8 |\n\n### Subníveis\n\n| Subnível | Número de orbitais | Máximo de elétrons |\n|---|---|---|\n| s | 1 | 2 |\n| p | 3 | 6 |\n| d | 5 | 10 |\n| f | 7 | 14 |\n\n### Orbitais e spin\n\n- Cada **orbital** comporta no máximo **2 elétrons**, com **spins opostos** (princípio da exclusão de Pauli).\n- Em orbitais de mesma energia (por exemplo, os três orbitais p), os elétrons ocupam primeiro orbitais vazios, com spins iguais, antes de formar pares (**regra de Hund**).\n\n### Números quânticos\n\n| Número quântico | Símbolo | Informa | Valores |\n|---|---|---|---|\n| Principal | $n$ | Nível | 1, 2, 3... |\n| Secundário (azimutal) | $\\ell$ | Subnível | 0 (s), 1 (p), 2 (d), 3 (f) |\n| Magnético | $m_{\\ell}$ | Orbital | de $-\\ell$ a $+\\ell$ |\n| Spin | $m_{s}$ | Orientação do spin | $+\\tfrac{1}{2}$ ou $-\\tfrac{1}{2}$ |\n\nDois elétrons de um mesmo átomo não podem ter os quatro números quânticos iguais. (A convenção de qual spin é \"positivo\" varia entre livros; siga a do enunciado.)\n\n## Distribuição eletrônica (diagrama de Linus Pauling)\n\nOs subníveis são preenchidos em ordem **crescente de energia**:\n\n$$1s \\; 2s \\; 2p \\; 3s \\; 3p \\; 4s \\; 3d \\; 4p \\; 5s \\; 4d \\; 5p \\; 6s \\; 4f \\; 5d \\; 6p \\; 7s \\; 5f \\; 6d \\; 7p$$\n\nRepare que o **4s** é preenchido antes do **3d**.\n\n### Exemplos\n\n| Elemento | $Z$ | Distribuição | Camada de valência |\n|---|---|---|---|\n| Oxigênio | 8 | $1s^{2}\\,2s^{2}\\,2p^{4}$ | 2ª camada: 6 elétrons |\n| Sódio | 11 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{1}$ | 3ª camada: 1 elétron |\n| Cloro | 17 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{5}$ | 3ª camada: 7 elétrons |\n| Ferro | 26 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}\\,4s^{2}\\,3d^{6}$ | 4ª camada: 2 elétrons |\n\nDistribuição do ferro **por camadas**: K = 2, L = 8, M = 14, N = 2.\n\nPara escrever em **ordem geométrica** (por camadas), reorganiza-se: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}\\,3d^{6}\\,4s^{2}$.\n\n### Forma abreviada\n\nUsa-se o gás nobre anterior entre colchetes: sódio = $[\\mathrm{Ne}]\\,3s^{1}$; ferro = $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{6}$.\n\n### Elétrons de valência e subnível mais energético\n\n- **Camada de valência**: a de maior $n$ ocupada. Nos elementos representativos, o número de elétrons nela relaciona-se ao grupo da tabela.\n- **Subnível mais energético**: o último a ser preenchido no diagrama (no ferro, $3d^{6}$), que indica o bloco da tabela (s, p, d ou f).\n\n### Exceções\n\nAlguns elementos de transição não seguem exatamente o diagrama. Exemplos conhecidos: o **cromo** ($Z = 24$) tem configuração $[\\mathrm{Ar}]\\,4s^{1}\\,3d^{5}$, e o **cobre** ($Z = 29$), $[\\mathrm{Ar}]\\,4s^{1}\\,3d^{10}$, e não as previstas $4s^{2}\\,3d^{4}$ e $4s^{2}\\,3d^{9}$. O diagrama de Pauling é uma ferramenta prática, não uma lei sem exceções.\n\n## Distribuição em íons\n\nRetiram-se (ou acrescentam-se) elétrons a partir da **camada mais externa**. Em metais de transição, os elétrons **4s saem antes dos 3d**:\n\n- $\\mathrm{Fe^{2+}}$: $[\\mathrm{Ar}]\\,3d^{6}$ (saíram os dois elétrons 4s).\n- $\\mathrm{Fe^{3+}}$: $[\\mathrm{Ar}]\\,3d^{5}$.\n- $\\mathrm{Cl^-}$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}$ (18 elétrons).\n\n## Elétrons e luz\n\nQuando recebem energia, elétrons podem passar a níveis mais altos; ao voltar, emitem energia na forma de luz com cores características. É o princípio do **teste de chama** e dos fogos de artifício (ver \"Modelo de Bohr\").\n\n## Erros comuns\n\n- Escrever 3d antes de 4s no preenchimento pelo diagrama.\n- Retirar elétrons do 3d antes do 4s ao formar cátions de metais de transição.\n- Confundir camada de valência com subnível mais energético.\n- Pensar que elétrons descrevem órbitas circulares definidas.\n\n## Pontos importantes para provas\n\n- Faça a distribuição pelo diagrama de Pauling e por camadas.\n- Identifique camada de valência, subnível mais energético e número de elétrons desemparelhados.\n- Distribua elétrons em íons.\n- Reconheça as exceções do cromo e do cobre.\n\n## Em resumo\n\n- Elétrons ocupam orbitais organizados em níveis e subníveis.\n- Cada orbital comporta 2 elétrons de spins opostos (Pauli); orbitais de mesma energia são preenchidos um a um primeiro (Hund).\n- O diagrama de Pauling dá a ordem de preenchimento: 1s, 2s, 2p, 3s, 3p, 4s, 3d...\n- Os elétrons de valência determinam o comportamento químico.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.eletrons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0006",
+   "slug": "quimica-ions-cations-e-anions",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Íons: formação de cátions e ânions",
+   "body_md": "## Ideia central\n\n**Íons** são átomos (ou grupos de átomos) com **carga elétrica**, porque o número de elétrons ficou diferente do número de prótons. Quando um átomo **perde elétrons**, forma um **cátion** (carga positiva); quando **ganha elétrons**, forma um **ânion** (carga negativa). O número de prótons não muda. Íons estão presentes nos compostos iônicos, como o sal de cozinha, e em soluções que conduzem eletricidade, incluindo os líquidos do corpo humano.\n\n## Cátions e ânions\n\n| Tipo | Processo | Carga | Tendência | Exemplos |\n|---|---|---|---|---|\n| Cátion | Perda de elétrons | Positiva | Metais, que têm poucos elétrons de valência | $\\mathrm{Na^+}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{Al^{3+}}$ |\n| Ânion | Ganho de elétrons | Negativa | Ametais, que têm muitos elétrons de valência | $\\mathrm{Cl^-}$, $\\mathrm{O^{2-}}$, $\\mathrm{N^{3-}}$ |\n\n### Contagem de partículas\n\n$$\\text{elétrons} = Z - \\text{carga}$$\n\n| Espécie | $Z$ | Carga | Elétrons |\n|---|---|---|---|\n| $\\mathrm{Na}$ | 11 | 0 | 11 |\n| $\\mathrm{Na^+}$ | 11 | +1 | 10 |\n| $\\mathrm{O^{2-}}$ | 8 | −2 | 10 |\n| $\\mathrm{Al^{3+}}$ | 13 | +3 | 10 |\n| $\\mathrm{Fe^{3+}}$ | 26 | +3 | 23 |\n\n$\\mathrm{Na^+}$, $\\mathrm{O^{2-}}$ e $\\mathrm{Al^{3+}}$ são **isoeletrônicos**: têm 10 elétrons, como o neônio.\n\n## Por que se formam: estabilidade e regra do octeto\n\nMuitos elementos representativos formam íons que ficam com a mesma configuração eletrônica de um **gás nobre** (oito elétrons na camada de valência, ou dois no caso de ficar como o hélio). Essa observação deu origem à **regra do octeto**, um modelo didático útil para prever cargas:\n\n| Grupo | Elétrons de valência | Íon comum |\n|---|---|---|\n| 1 (alcalinos) | 1 | +1 |\n| 2 (alcalinoterrosos) | 2 | +2 |\n| 13 | 3 | +3 (como o $\\mathrm{Al^{3+}}$) |\n| 15 | 5 | −3 (como o $\\mathrm{N^{3-}}$) |\n| 16 | 6 | −2 (como o $\\mathrm{O^{2-}}$ e o $\\mathrm{S^{2-}}$) |\n| 17 (halogênios) | 7 | −1 |\n\nA regra tem limitações: **metais de transição** formam íons de cargas variadas que, em geral, não têm configuração de gás nobre ($\\mathrm{Fe^{2+}}$ e $\\mathrm{Fe^{3+}}$; $\\mathrm{Cu^{+}}$ e $\\mathrm{Cu^{2+}}$), e há muitos compostos em que o octeto não se aplica.\n\nDo ponto de vista energético, arrancar um elétron de um átomo isolado **sempre exige energia** (energia de ionização). Compostos iônicos se formam porque a forte atração entre cátions e ânions no retículo cristalino libera energia suficiente para tornar o processo global favorável. A ideia de que o átomo \"quer\" o octeto é uma simplificação.\n\n## Distribuição eletrônica de íons\n\n- Ânions: acrescentam-se elétrons à camada de valência. $\\mathrm{S^{2-}}$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}$.\n- Cátions: retiram-se elétrons da camada **mais externa**. Para metais de transição, os elétrons $4s$ saem antes dos $3d$: $\\mathrm{Fe^{2+}} = [\\mathrm{Ar}]\\,3d^{6}$.\n\n## Tamanho dos íons\n\n- Um **cátion é menor** que o átomo de origem: perde elétrons (às vezes uma camada inteira), e a atração do núcleo sobre os restantes aumenta.\n- Um **ânion é maior** que o átomo de origem: os elétrons a mais aumentam a repulsão entre eles.\n- Em uma série isoeletrônica, quanto **maior o número de prótons, menor o raio**: $\\mathrm{O^{2-}}$ maior que $\\mathrm{F^-}$, maior que $\\mathrm{Na^+}$, maior que $\\mathrm{Mg^{2+}}$, maior que $\\mathrm{Al^{3+}}$.\n\n## Íons poliatômicos\n\nGrupos de átomos ligados covalentemente que, em conjunto, têm carga:\n\n| Íon | Nome |\n|---|---|\n| $\\mathrm{NH_4^+}$ | Amônio |\n| $\\mathrm{OH^-}$ | Hidróxido |\n| $\\mathrm{NO_3^-}$ | Nitrato |\n| $\\mathrm{SO_4^{2-}}$ | Sulfato |\n| $\\mathrm{CO_3^{2-}}$ | Carbonato |\n| $\\mathrm{PO_4^{3-}}$ | Fosfato |\n\n## Íons no cotidiano e no organismo\n\n- **Eletrólitos** do corpo: $\\mathrm{Na^+}$, $\\mathrm{K^+}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{Cl^-}$, $\\mathrm{HCO_3^-}$ participam da transmissão nervosa, da contração muscular e do equilíbrio de água.\n- Soluções com íons dissolvidos **conduzem eletricidade**; água destilada conduz muito pouco.\n- Compostos iônicos sólidos não conduzem eletricidade, porque os íons estão presos no retículo; fundidos ou dissolvidos, conduzem.\n\n## Erros comuns\n\n- Dizer que cátions se formam pelo ganho de prótons.\n- Errar o sinal: cátion perdeu elétrons e é positivo.\n- Afirmar que o cátion é maior que o átomo de origem.\n- Aplicar a regra do octeto a metais de transição sem ressalvas.\n\n## Pontos importantes para provas\n\n- Calcule elétrons em íons e identifique espécies isoeletrônicas.\n- Preveja cargas de íons de elementos representativos pelo grupo.\n- Compare raios de íons e átomos.\n- Reconheça íons poliatômicos comuns.\n\n## Em resumo\n\n- Íon é uma espécie com número de elétrons diferente do número de prótons.\n- Cátion perdeu elétrons (positivo); ânion ganhou elétrons (negativo).\n- A regra do octeto prevê cargas de muitos elementos representativos, com limitações.\n- Cátions são menores e ânions maiores que os átomos de origem.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.ions",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0007",
+   "slug": "quimica-isotopos-isobaros-isotonos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Isótopos, isóbaros, isótonos e massa atômica",
+   "body_md": "## Ideia central\n\n**Isótopos** são átomos do **mesmo elemento** (mesmo número de prótons, $Z$) com **números de massa diferentes**, porque têm números diferentes de nêutrons. Como o comportamento químico depende principalmente dos elétrons, isótopos de um elemento têm propriedades químicas muito semelhantes. Suas diferenças aparecem na massa e na estabilidade do núcleo. A **massa atômica** que aparece na tabela periódica é uma **média ponderada** das massas dos isótopos naturais de cada elemento.\n\n## Definições relacionadas\n\n| Relação | O que é igual | O que é diferente | Exemplo |\n|---|---|---|---|\n| **Isótopos** | Número de prótons ($Z$) | Número de nêutrons e $A$ | ${}^{35}_{17}\\mathrm{Cl}$ e ${}^{37}_{17}\\mathrm{Cl}$ |\n| **Isóbaros** | Número de massa ($A$) | $Z$ | ${}^{14}_{6}\\mathrm{C}$ e ${}^{14}_{7}\\mathrm{N}$ |\n| **Isótonos** | Número de nêutrons | $Z$ e $A$ | ${}^{13}_{6}\\mathrm{C}$ e ${}^{14}_{7}\\mathrm{N}$ (7 nêutrons cada) |\n\nIsóbaros e isótonos são **elementos diferentes**; só isótopos pertencem ao mesmo elemento.\n\n## Exemplos de isótopos\n\n| Elemento | Isótopos | Observações |\n|---|---|---|\n| Hidrogênio | ${}^{1}\\mathrm{H}$ (prótio), ${}^{2}\\mathrm{H}$ (deutério), ${}^{3}\\mathrm{H}$ (trítio) | Únicos isótopos com nomes próprios; o trítio é radioativo |\n| Carbono | ${}^{12}\\mathrm{C}$, ${}^{13}\\mathrm{C}$, ${}^{14}\\mathrm{C}$ | ${}^{12}\\mathrm{C}$ é a referência da unidade de massa atômica; ${}^{14}\\mathrm{C}$ é radioativo |\n| Oxigênio | ${}^{16}\\mathrm{O}$, ${}^{17}\\mathrm{O}$, ${}^{18}\\mathrm{O}$ | Todos estáveis |\n| Urânio | ${}^{235}\\mathrm{U}$, ${}^{238}\\mathrm{U}$ | O ${}^{235}\\mathrm{U}$ é físsil; no urânio natural, é minoria |\n\n## Massa atômica\n\nA **unidade de massa atômica** (u) corresponde a 1/12 da massa de um átomo de ${}^{12}\\mathrm{C}$. A massa atômica de um elemento é a média das massas de seus isótopos, ponderada por suas **abundâncias** naturais:\n\n$$\\bar{M} = \\sum (\\text{massa do isótopo} \\times \\text{fração de abundância})$$\n\n### Exemplo resolvido\n\nO cloro natural tem cerca de 75,8% de ${}^{35}\\mathrm{Cl}$ (massa ≈ 34,97 u) e 24,2% de ${}^{37}\\mathrm{Cl}$ (massa ≈ 36,97 u):\n\n$$\\bar{M} \\approx 34{,}97 \\times 0{,}758 + 36{,}97 \\times 0{,}242 \\approx 35{,}45\\ \\text{u}$$\n\nEsse é o valor que aparece na tabela periódica. Nenhum átomo individual de cloro tem massa 35,45 u: trata-se de uma média.\n\n### Exemplo inverso\n\nUm elemento tem dois isótopos, de massas 10 u e 11 u, e massa atômica média 10,8 u. Chamando de $x$ a fração do isótopo de massa 10:\n\n$$10x + 11(1 - x) = 10{,}8 \\;\\Rightarrow\\; x = 0{,}2$$\n\nLogo, 20% do isótopo 10 e 80% do isótopo 11 (valores próximos aos do boro).\n\nComo a abundância isotópica pode variar um pouco conforme a origem da amostra, a IUPAC passou a apresentar, para alguns elementos, intervalos de massa atômica; em provas, usa-se o valor indicado no enunciado ou na tabela fornecida.\n\n## Propriedades\n\n- **Químicas**: praticamente iguais, porque o número de elétrons é o mesmo. A água com deutério ($\\mathrm{D_2O}$, \"água pesada\") forma as mesmas reações que a água comum, embora com pequenas diferenças de velocidade.\n- **Físicas**: diferem levemente por causa da massa (densidade, pontos de fusão e ebulição, velocidade de difusão). Essas diferenças são exploradas no **enriquecimento de urânio**, que aumenta a proporção de ${}^{235}\\mathrm{U}$.\n- **Nucleares**: podem ser muito diferentes. Alguns isótopos são estáveis; outros, **radioativos** (radioisótopos), emitem radiação até se transformarem em núcleos estáveis.\n\n## Aplicações de isótopos\n\n| Aplicação | Isótopo | Princípio |\n|---|---|---|\n| Datação de materiais orgânicos | ${}^{14}\\mathrm{C}$ | A fração de ${}^{14}\\mathrm{C}$ diminui após a morte do organismo, em ritmo conhecido (meia-vida de cerca de 5.700 anos) |\n| Diagnóstico da tireoide | Isótopos de iodo | A tireoide concentra iodo |\n| Exames de imagem | Tecnécio-99m e outros | Emissão de radiação detectável |\n| Radioterapia | Cobalto-60 e outros | Radiação que danifica células tumorais |\n| Traçadores em pesquisa | ${}^{18}\\mathrm{O}$, ${}^{13}\\mathrm{C}$, ${}^{15}\\mathrm{N}$ | Acompanhar átomos em reações (por exemplo, a origem do $\\mathrm{O_2}$ na fotossíntese) |\n| Energia nuclear | ${}^{235}\\mathrm{U}$ | Fissão nuclear |\n\nO uso de radioisótopos exige controle rigoroso, porque a radiação ionizante pode causar danos aos tecidos. No Brasil, essa atividade é regulada por autoridade nuclear federal.\n\n## Erros comuns\n\n- Dizer que isótopos são elementos diferentes.\n- Confundir isótopos com isóbaros.\n- Achar que a massa atômica da tabela é a massa do isótopo mais comum.\n- Afirmar que todos os isótopos são radioativos.\n\n## Pontos importantes para provas\n\n- Identifique isótopos, isóbaros e isótonos.\n- Calcule massas atômicas médias e abundâncias.\n- Relacione isótopos radioativos a aplicações (datação, medicina).\n- Diferencie propriedades químicas (iguais) de nucleares (diferentes).\n\n## Em resumo\n\n- Isótopos: mesmo $Z$, diferentes números de nêutrons e de massa.\n- Têm comportamento químico praticamente igual e propriedades nucleares que podem diferir muito.\n- A massa atômica é a média ponderada das massas dos isótopos naturais.\n- Radioisótopos são usados em datação, diagnóstico, terapia e energia.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.isotopos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
