@@ -990,6 +990,136 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0021",
+   "slug": "quimica-ligacoes-ionica-covalente-metalica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Ligações químicas: iônica, covalente e metálica",
+   "body_md": "## Ideia central\n\n**Ligações químicas** são as interações que mantêm átomos unidos em substâncias. Há três modelos principais. Na **ligação iônica**, elétrons são transferidos de um átomo para outro, formando cátions e ânions que se atraem eletrostaticamente. Na **ligação covalente**, átomos compartilham pares de elétrons. Na **ligação metálica**, cátions metálicos ficam imersos em um \"mar\" de elétrons deslocalizados. O tipo de ligação explica muitas propriedades dos materiais: pontos de fusão, condutividade elétrica, dureza e solubilidade. A **regra do octeto** é um modelo didático útil para prever ligações, mas tem exceções.\n\n## Regra do octeto: modelo e limites\n\nMuitos átomos de elementos representativos, ao se ligar, ficam com **oito elétrons na camada de valência** (dois, no caso do hidrogênio), configuração semelhante à dos gases nobres.\n\nExceções importantes:\n\n| Tipo de exceção | Exemplo | O que acontece |\n|---|---|---|\n| Octeto incompleto | $\\mathrm{BF_3}$, $\\mathrm{BeCl_2}$ (em fase gasosa) | Boro com 6 elétrons; berílio com 4 |\n| Número ímpar de elétrons | $\\mathrm{NO}$, $\\mathrm{NO_2}$ | Não é possível que todos os átomos fiquem com 8 |\n| Octeto expandido | $\\mathrm{PCl_5}$, $\\mathrm{SF_6}$ | Átomos do 3º período em diante com mais de 8 elétrons ao redor |\n| Metais de transição | $\\mathrm{Fe^{3+}}$, $\\mathrm{Cu^{2+}}$ | Íons sem configuração de gás nobre |\n\n## Ligação iônica\n\n### Formação\n\nOcorre, em geral, entre **metais** (baixa energia de ionização) e **ametais** (alta afinidade eletrônica). O metal cede elétrons e forma cátion; o ametal recebe e forma ânion.\n\n$$\\mathrm{Na \\rightarrow Na^+ + e^-} \\qquad \\mathrm{Cl + e^- \\rightarrow Cl^-}$$\n\n### Fórmula\n\nO composto é **eletricamente neutro**: a soma das cargas é zero. Uma regra prática é \"cruzar\" as cargas e simplificar:\n\n| Cátion | Ânion | Fórmula |\n|---|---|---|\n| $\\mathrm{Na^+}$ | $\\mathrm{Cl^-}$ | $\\mathrm{NaCl}$ |\n| $\\mathrm{Ca^{2+}}$ | $\\mathrm{Cl^-}$ | $\\mathrm{CaCl_2}$ |\n| $\\mathrm{Al^{3+}}$ | $\\mathrm{O^{2-}}$ | $\\mathrm{Al_2O_3}$ |\n| $\\mathrm{Mg^{2+}}$ | $\\mathrm{O^{2-}}$ | $\\mathrm{MgO}$ |\n| $\\mathrm{Ca^{2+}}$ | $\\mathrm{PO_4^{3-}}$ | $\\mathrm{Ca_3(PO_4)_2}$ |\n\nA fórmula de um composto iônico indica a **proporção** entre os íons, não uma molécula: o $\\mathrm{NaCl}$ sólido é um **retículo cristalino** com bilhões de íons alternados.\n\n### Propriedades dos compostos iônicos\n\n- Sólidos à temperatura ambiente, com **pontos de fusão altos** (o NaCl funde perto de 801 °C).\n- **Duros e quebradiços**: um deslocamento das camadas aproxima íons de mesma carga, que se repelem.\n- **Não conduzem** eletricidade no estado sólido; **conduzem** quando fundidos ou dissolvidos em água, porque os íons ficam livres.\n- Muitos são solúveis em água, mas não todos (o $\\mathrm{CaCO_3}$ e o $\\mathrm{AgCl}$ são pouco solúveis).\n\n## Ligação covalente\n\n### Formação\n\nOcorre, em geral, entre **ametais** (e hidrogênio): cada ligação é um **par de elétrons compartilhado**.\n\n| Tipo | Pares compartilhados | Exemplo |\n|---|---|---|\n| Simples | 1 | $\\mathrm{H{-}H}$, $\\mathrm{H{-}Cl}$ |\n| Dupla | 2 | $\\mathrm{O{=}O}$, $\\mathrm{O{=}C{=}O}$ |\n| Tripla | 3 | $\\mathrm{N{\\equiv}N}$ |\n\n- Na **ligação covalente dativa** (coordenada), os dois elétrons do par vêm do mesmo átomo, como na formação do $\\mathrm{NH_4^+}$ a partir de $\\mathrm{NH_3}$ e $\\mathrm{H^+}$. Depois de formada, ela é igual às outras ligações N–H.\n\n### Estruturas de Lewis\n\nRepresentam os elétrons de valência como pontos ou traços. Exemplo: no $\\mathrm{H_2O}$, o oxigênio faz duas ligações simples com hidrogênios e tem **dois pares de elétrons não ligantes**; no $\\mathrm{CO_2}$, o carbono faz duas ligações duplas.\n\nContagem útil: número de ligações que um átomo costuma fazer (para completar o octeto): H = 1, O = 2, N = 3, C = 4, halogênios = 1.\n\n### Substâncias moleculares e covalentes de rede\n\n| Tipo | Estrutura | Propriedades | Exemplos |\n|---|---|---|---|\n| Moleculares | Moléculas discretas unidas por forças intermoleculares | Pontos de fusão e ebulição em geral baixos; não conduzem eletricidade (em geral) | $\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{O_2}$, açúcar |\n| Covalentes de rede (cristais covalentes) | Rede contínua de ligações covalentes | Pontos de fusão muito altos; grande dureza | Diamante, quartzo ($\\mathrm{SiO_2}$), grafite |\n\nA grafite é uma exceção: conduz eletricidade por ter elétrons deslocalizados entre as camadas.\n\n## Ligação metálica\n\nOs elétrons de valência ficam **deslocalizados** entre cátions metálicos (modelo do \"mar de elétrons\"). Isso explica:\n\n- **Condutividade** elétrica e térmica elevadas.\n- **Maleabilidade e ductilidade**: as camadas de cátions deslizam sem quebrar a ligação.\n- **Brilho** metálico.\n- Pontos de fusão variados (do mercúrio, líquido, ao tungstênio, que funde acima de 3.400 °C).\n\n## Diferença de eletronegatividade: um contínuo\n\nAs ligações não se dividem de forma rígida em iônicas e covalentes. Quanto maior a **diferença de eletronegatividade** ($\\Delta$) entre os átomos, mais polar a ligação, até se tornar predominantemente iônica.\n\n| Situação | Exemplo | Caráter |\n|---|---|---|\n| Átomos iguais ($\\Delta = 0$) | $\\mathrm{H_2}$, $\\mathrm{Cl_2}$ | Covalente apolar |\n| $\\Delta$ moderada | $\\mathrm{HCl}$, $\\mathrm{H_2O}$ | Covalente polar |\n| $\\Delta$ grande (em geral, acima de cerca de 1,7 a 2) | $\\mathrm{NaCl}$ | Predominantemente iônica |\n\nO valor de corte varia entre livros e é apenas uma orientação: há compostos de metal e ametal com caráter covalente importante (como o $\\mathrm{AlCl_3}$).\n\n## Comparação geral\n\n| Propriedade | Iônica | Covalente molecular | Covalente de rede | Metálica |\n|---|---|---|---|---|\n| Partículas | Íons | Moléculas | Átomos em rede | Cátions e elétrons livres |\n| Ponto de fusão | Alto | Em geral baixo | Muito alto | Variável |\n| Condução no sólido | Não | Não | Não (exceto grafite) | Sim |\n| Condução fundido ou em solução | Sim | Em geral não (exceto se ionizar, como o HCl em água) | Não se aplica | Sim (fundido) |\n\n## Erros comuns\n\n- Tratar a regra do octeto como lei sem exceções.\n- Dizer que o NaCl é formado por \"moléculas de NaCl\".\n- Achar que ligação metálica é compartilhamento entre dois átomos fixos.\n- Confundir ligação covalente (dentro da molécula) com interação intermolecular (entre moléculas).\n\n## Pontos importantes para provas\n\n- Preveja o tipo de ligação a partir dos elementos e da diferença de eletronegatividade.\n- Monte fórmulas de compostos iônicos.\n- Desenhe estruturas de Lewis simples.\n- Relacione tipo de ligação a propriedades dos materiais.\n\n## Em resumo\n\n- Iônica: transferência de elétrons e atração entre íons; retículo cristalino.\n- Covalente: compartilhamento de pares de elétrons; moléculas ou redes.\n- Metálica: cátions em um \"mar\" de elétrons deslocalizados.\n- A regra do octeto é útil, mas tem exceções.\n- A polaridade das ligações forma um contínuo, conforme a diferença de eletronegatividade.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "topic_key": "quimica.ligacoes.tipos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0022",
+   "slug": "quimica-geometria-polaridade-forcas-intermoleculares",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria molecular, polaridade e forças intermoleculares",
+   "body_md": "## Ideia central\n\nA forma tridimensional de uma molécula, sua **geometria**, e a distribuição de cargas determinam se ela é **polar** ou **apolar**. Essas características, por sua vez, definem as **forças intermoleculares**, isto é, as atrações **entre** moléculas. São essas forças, e não as ligações covalentes dentro das moléculas, que determinam propriedades como pontos de fusão e ebulição, solubilidade e tensão superficial de substâncias moleculares. Ligações químicas e interações intermoleculares são coisas diferentes: ferver a água separa moléculas de $\\mathrm{H_2O}$, mas não quebra as ligações O–H.\n\n## Geometria molecular (modelo da repulsão dos pares eletrônicos)\n\nOs pares de elétrons da camada de valência do átomo central (ligantes e não ligantes) **se repelem** e se afastam o máximo possível. Ligações duplas e triplas contam como uma única região de elétrons.\n\n| Regiões de elétrons no átomo central | Pares não ligantes | Geometria molecular | Ângulo aproximado | Exemplo |\n|---|---|---|---|---|\n| 2 | 0 | Linear | 180° | $\\mathrm{CO_2}$, $\\mathrm{BeCl_2}$ |\n| 3 | 0 | Trigonal plana | 120° | $\\mathrm{BF_3}$, $\\mathrm{SO_3}$ |\n| 3 | 1 | Angular | Menor que 120° | $\\mathrm{SO_2}$, $\\mathrm{O_3}$ |\n| 4 | 0 | Tetraédrica | 109,5° | $\\mathrm{CH_4}$, $\\mathrm{CCl_4}$ |\n| 4 | 1 | Piramidal | Cerca de 107° | $\\mathrm{NH_3}$ |\n| 4 | 2 | Angular | Cerca de 104,5° | $\\mathrm{H_2O}$ |\n| 5 | 0 | Bipirâmide trigonal | 90° e 120° | $\\mathrm{PCl_5}$ |\n| 6 | 0 | Octaédrica | 90° | $\\mathrm{SF_6}$ |\n\nPares não ligantes ocupam mais espaço que pares ligantes e \"comprimem\" os ângulos: por isso o ângulo do $\\mathrm{NH_3}$ e o da $\\mathrm{H_2O}$ são menores que 109,5°.\n\nMoléculas com **dois átomos** são sempre lineares.\n\n## Polaridade\n\n### Polaridade das ligações\n\nUma ligação entre átomos de **eletronegatividades diferentes** é polar: o átomo mais eletronegativo fica com carga parcial negativa ($\\delta^{-}$) e o outro com carga parcial positiva ($\\delta^{+}$).\n\n### Polaridade das moléculas\n\nDepende de duas coisas: das **ligações polares** e da **geometria**. Se os vetores de polaridade das ligações se **anulam** por simetria, a molécula é **apolar**, mesmo tendo ligações polares.\n\n| Molécula | Ligações | Geometria | Polaridade da molécula |\n|---|---|---|---|\n| $\\mathrm{H_2}$, $\\mathrm{O_2}$ | Apolares | Linear | Apolar |\n| $\\mathrm{CO_2}$ | Polares | Linear (simétrica) | **Apolar** |\n| $\\mathrm{CH_4}$, $\\mathrm{CCl_4}$ | Pouco polar / polares | Tetraédrica (simétrica) | **Apolar** |\n| $\\mathrm{BF_3}$ | Polares | Trigonal plana (simétrica) | **Apolar** |\n| $\\mathrm{H_2O}$ | Polares | Angular | **Polar** |\n| $\\mathrm{NH_3}$ | Polares | Piramidal | **Polar** |\n| $\\mathrm{HCl}$ | Polar | Linear (átomos diferentes) | **Polar** |\n| $\\mathrm{CHCl_3}$ | Polares | Tetraédrica, mas com ligantes diferentes | **Polar** |\n\nRegra prática (com exceções): se o átomo central **não tem pares não ligantes** e **todos os ligantes são iguais**, a molécula tende a ser apolar.\n\n## Forças intermoleculares\n\n| Força | Entre | Intensidade relativa | Exemplos |\n|---|---|---|---|\n| **Dispersão de London** (dipolo induzido) | Todas as moléculas; única nas apolares | Em geral fraca, mas cresce com o tamanho e a superfície da molécula | $\\mathrm{H_2}$, $\\mathrm{CH_4}$, $\\mathrm{I_2}$, gases nobres |\n| **Dipolo-dipolo** (dipolo permanente) | Moléculas polares | Intermediária | $\\mathrm{HCl}$, $\\mathrm{CH_3COCH_3}$ (acetona) |\n| **Ligação de hidrogênio** | H ligado a **F, O ou N** interagindo com F, O ou N de outra molécula | A mais forte entre as forças intermoleculares comuns | $\\mathrm{H_2O}$, $\\mathrm{NH_3}$, $\\mathrm{HF}$, álcoois, ácidos carboxílicos |\n| **Íon-dipolo** | Íons e moléculas polares | Forte | $\\mathrm{Na^+}$ e $\\mathrm{Cl^-}$ dissolvidos em água |\n\nApesar do nome, a \"ligação\" de hidrogênio é uma **interação intermolecular** (também pode ocorrer dentro de uma mesma molécula grande, como nas proteínas e no DNA), muito mais fraca que uma ligação covalente.\n\n### Efeitos sobre propriedades\n\n**Pontos de ebulição**: quanto mais intensas as forças intermoleculares, mais energia é necessária para separar as moléculas e maior o ponto de ebulição.\n\n- $\\mathrm{H_2O}$ (ebulição a 100 °C) × $\\mathrm{H_2S}$ (cerca de −60 °C): a água forma ligações de hidrogênio.\n- Nos haletos de hidrogênio, o **HF** tem ponto de ebulição anormalmente alto (cerca de 20 °C) por causa das ligações de hidrogênio; de HCl a HI, o ponto de ebulição cresce com o tamanho da molécula (forças de dispersão).\n- Para moléculas apolares semelhantes, o ponto de ebulição aumenta com a massa e o tamanho: $\\mathrm{F_2}$ e $\\mathrm{Cl_2}$ são gases, $\\mathrm{Br_2}$ é líquido e $\\mathrm{I_2}$ é sólido.\n- Entre isômeros, moléculas mais **ramificadas** (menor superfície de contato) têm pontos de ebulição menores.\n\n**Solubilidade**: \"semelhante dissolve semelhante\". Substâncias polares e iônicas tendem a se dissolver em solventes polares; apolares, em apolares. Óleo (apolar) e água (polar) não se misturam.\n\n**Outros fenômenos**:\n\n- A **tensão superficial** alta da água permite que pequenos insetos caminhem sobre ela.\n- O **gelo é menos denso** que a água líquida: as ligações de hidrogênio organizam as moléculas em uma estrutura aberta. Por isso o gelo flutua e lagos congelam de cima para baixo.\n\n## Exemplo resolvido\n\nOrdene por ponto de ebulição crescente: $\\mathrm{CH_4}$, $\\mathrm{H_2O}$, $\\mathrm{HCl}$.\n\n1. $\\mathrm{CH_4}$: apolar, só dispersão → o menor.\n2. $\\mathrm{HCl}$: polar, dipolo-dipolo.\n3. $\\mathrm{H_2O}$: ligações de hidrogênio → o maior.\n\nResposta: $\\mathrm{CH_4}$ (cerca de −162 °C), $\\mathrm{HCl}$ (cerca de −85 °C), $\\mathrm{H_2O}$ (100 °C).\n\n## Erros comuns\n\n- Achar que molécula com ligações polares é sempre polar ($\\mathrm{CO_2}$ e $\\mathrm{CCl_4}$ são apolares).\n- Dizer que a fervura da água quebra ligações O–H.\n- Considerar ligação de hidrogênio qualquer interação com H (exige H ligado a F, O ou N).\n- Esquecer os pares não ligantes ao determinar a geometria.\n\n## Pontos importantes para provas\n\n- Determine a geometria pelo número de regiões eletrônicas e pares não ligantes.\n- Decida a polaridade da molécula combinando ligações e geometria.\n- Identifique o tipo de força intermolecular e compare pontos de ebulição.\n- Explique solubilidade e fenômenos como a densidade do gelo.\n\n## Em resumo\n\n- Pares de elétrons se repelem e definem a geometria molecular.\n- Polaridade molecular depende das ligações e da simetria.\n- Forças intermoleculares: dispersão, dipolo-dipolo, ligação de hidrogênio e íon-dipolo.\n- Elas determinam pontos de ebulição e solubilidade, e não se confundem com ligações químicas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "topic_key": "quimica.ligacoes.geometria_polaridade",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
