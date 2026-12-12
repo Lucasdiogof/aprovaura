@@ -382,10 +382,15 @@ declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
  -- Aggregate published totals independently of sparse user progress; no
  -- lookup of a user's state for every published card. Both sides join at node granularity.
- with totals as (
+ -- `p_category is null or exists(...)` forces a per-row SubPlan (about 3 s at
+ -- 500k cards); the eligible ids are resolved once and joined instead.
+ with elig as (
+   select f.id from public.flashcards f where p_category is null and f.published
+   union all
+   select c.flashcard_id from public.flashcard_categories c where p_category is not null and c.category=p_category
+ ), totals as (
    select f.subject,f.catalog_node_id,count(*) as total
-   from public.flashcards f where f.published and
-   (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
+   from public.flashcards f join elig e on e.id=f.id where f.published
    group by f.subject,f.catalog_node_id
  ), personal as (
    select f.catalog_node_id,count(*) as interacted,
@@ -393,7 +398,8 @@ begin
    count(*) filter(where not s.suspended and s.due_at<=now()) as due,
    count(*) filter(where s.state='review' and not s.suspended) as learned
    from public.user_flashcard_state s join public.flashcards f on f.id=s.flashcard_id and f.published
-   where s.user_id=u and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
+   join elig e on e.id=f.id
+   where s.user_id=u
    group by f.catalog_node_id
  )
  select coalesce(jsonb_agg(jsonb_build_object('subject',a.subject,'catalog_node_id',a.catalog_node_id,

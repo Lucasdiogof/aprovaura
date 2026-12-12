@@ -3,7 +3,10 @@ import 'package:aura/features/flashcards/data/flashcard_offline_store.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'dart:convert';
+
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
 Flashcard card(String id) => Flashcard(
   id: id,
@@ -189,5 +192,54 @@ void main() {
       isEmpty,
     );
     await expectLater(deleted.pending(), throwsStateError);
+  });
+
+  group('várias abas Web (armazenamento compartilhado)', () {
+    // Simula outra aba: grava no armazenamento da plataforma, por fora do
+    // cache em memória desta instância.
+    Future<void> otherTabAddsEvent() async {
+      final j =
+          jsonDecode(prefs.getString('offline.v1.fc.journal.fixture-A')!)
+              as Map<String, dynamic>;
+      (j['pending'] as List).add(event('event-other-tab', 'FC-9').toJson());
+      await SharedPreferencesStorePlatform.instance.setValue(
+        'String',
+        'flutter.offline.v1.fc.journal.fixture-A',
+        jsonEncode(j),
+      );
+    }
+
+    test('com recarga, o evento da outra aba é preservado', () async {
+      final web = FlashcardOfflineStore(
+        prefs,
+        'fixture-A',
+        reloadBeforeEach: true,
+      );
+      await web.reveal(session);
+      await web.record(session, event('event-1', 'FC-1'), allowed: () => true);
+      await otherTabAddsEvent();
+      await web.reveal(session.cursor(1, false));
+      await web.record(
+        session.cursor(1, false),
+        event('event-2', 'FC-2'),
+        allowed: () => true,
+      );
+      final ids = [for (final e in await web.pending()) e.id];
+      expect(ids, ['event-1', 'event-other-tab', 'event-2']);
+    });
+
+    test(
+      'sem recarga (mobile) a outra aba não é vista: por isso o web recarrega',
+      () async {
+        await store.reveal(session);
+        await store.record(
+          session,
+          event('event-1', 'FC-1'),
+          allowed: () => true,
+        );
+        await otherTabAddsEvent();
+        expect([for (final e in await store.pending()) e.id], ['event-1']);
+      },
+    );
   });
 }

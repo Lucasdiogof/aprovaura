@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -54,8 +55,15 @@ class FlashcardSavedSession {
 /// the UI advances. One instance per active account; operations serialized
 /// with a process-wide per-owner lock (also covers multiple route instances).
 class FlashcardOfflineStore {
-  FlashcardOfflineStore(this._prefs, this.owner);
+  FlashcardOfflineStore(this._prefs, this.owner, {bool? reloadBeforeEach})
+    : _reload = reloadBeforeEach ?? kIsWeb;
   final SharedPreferences _prefs;
+
+  /// Web: other tabs write the same localStorage while this tab keeps an
+  /// in-memory copy; without a refresh a read-modify-write of the journal
+  /// would overwrite the other tab's events. Android uses commit() and one
+  /// process, so it does not pay the cost of a reload per operation.
+  final bool _reload;
   final String owner;
   static final Map<String, Future<void>> _tails = {};
   static const journalPrefix = 'offline.v1.fc.journal.';
@@ -69,7 +77,10 @@ class FlashcardOfflineStore {
 
   Future<T> _serial<T>(Future<T> Function() action) {
     final previous = _tails[owner] ?? Future<void>.value();
-    final result = previous.then((_) => action());
+    final result = previous.then((_) async {
+      if (_reload) await _prefs.reload();
+      return action();
+    });
     final tail = result.then<void>(
       (_) {},
       onError: (Object _, StackTrace __) {},

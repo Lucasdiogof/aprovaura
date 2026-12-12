@@ -13,6 +13,7 @@ if __name__ == "__main__":
     arqs = [os.path.join(AQUI, "bootstrap_stub.sql")] + [os.path.join(MIG, "..", b) for b in BASE] + sorted(glob.glob(os.path.join(MIG, "*.sql")))
     for f in arqs:
         rc, err = psql(open(f, encoding="utf-8").read(), f)
+        if f.endswith("bootstrap_stub.sql") and rc == 0: psql("grant usage on schema public to anon, authenticated, service_role;", "grants")  # public recriado perde o grant padrao do Supabase
         if rc != 0 and ("pg_cron" in err or "pg_net" in err):  # extensoes ausentes no Postgres de teste: so agendamento
             print("SKIP", os.path.basename(f), "(extensao de agendamento indisponivel no banco de teste)"); continue
         print(("OK  " if rc == 0 else "ERRO"), os.path.basename(f), "" if rc == 0 else err)
