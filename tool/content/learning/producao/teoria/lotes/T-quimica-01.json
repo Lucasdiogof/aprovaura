@@ -574,6 +574,422 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0013",
+   "slug": "quimica-tabela-periodica-organizacao",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Tabela periódica: organização e relação com a distribuição eletrônica",
+   "body_md": "## Ideia central\n\nA **tabela periódica** organiza os elementos químicos em ordem **crescente de número atômico** ($Z$), em linhas (**períodos**) e colunas (**grupos** ou **famílias**). Elementos do mesmo grupo têm configurações eletrônicas de valência semelhantes e, por isso, propriedades químicas parecidas. A tabela é uma ferramenta de **previsão**: a partir da posição de um elemento, é possível estimar sua configuração eletrônica, o tipo de íon que tende a formar, se é metal ou ametal e como variam propriedades como raio e eletronegatividade.\n\n## Um pouco de história\n\n- Em 1869, **Mendeleev** organizou os elementos conhecidos por **massa atômica** e propriedades, deixando lacunas para elementos ainda não descobertos e prevendo suas propriedades (como o gálio e o germânio, encontrados depois).\n- Algumas posições não seguiam a ordem das massas (como telúrio e iodo). Em 1913, **Moseley** mostrou que a ordem correta é a do **número atômico**, que corresponde à carga do núcleo.\n- Hoje, a tabela tem 118 elementos com nomes reconhecidos pela IUPAC; os de números 113, 115, 117 e 118 foram os últimos a serem nomeados, em 2016.\n\n## Estrutura\n\n| Elemento da tabela | Quantidade | Significado |\n|---|---|---|\n| Períodos (linhas) | 7 | Número de camadas eletrônicas ocupadas |\n| Grupos (colunas) | 18 | Configuração de valência semelhante |\n\nA numeração atual dos grupos, de 1 a 18, é a recomendada pela IUPAC. Livros mais antigos usam a notação com letras (1A, 2A... 8A e 1B... 8B); as duas aparecem em provas.\n\n### Os lantanídeos e actinídeos\n\nSão mostrados em duas linhas separadas, abaixo da tabela, apenas para que ela não fique muito larga. Pertencem aos períodos 6 e 7.\n\n## Relação com a distribuição eletrônica: blocos\n\nO **subnível mais energético** (último preenchido no diagrama de Pauling) indica o **bloco**:\n\n| Bloco | Grupos | Tipo de elemento |\n|---|---|---|\n| s | 1 e 2 (e o hélio) | Representativos |\n| p | 13 a 18 | Representativos |\n| d | 3 a 12 | Transição |\n| f | Lantanídeos e actinídeos | Transição interna |\n\n### Localizar um elemento pela configuração\n\n- **Período** = maior número quântico principal ($n$) ocupado.\n- **Grupo** (representativos): no bloco s, grupo = número de elétrons de valência (1 ou 2); no bloco p, grupo = 10 + número de elétrons de valência (de 13 a 18).\n\n### Exemplos resolvidos\n\n**1.** $Z = 15$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{3}$. Maior $n$ = 3 → **3º período**. Valência: 5 elétrons ($3s^{2}\\,3p^{3}$), bloco p → grupo $10 + 5 = 15$. É o **fósforo**.\n\n**2.** $Z = 20$: $[\\mathrm{Ar}]\\,4s^{2}$. **4º período**, bloco s, **grupo 2** (cálcio, um metal alcalinoterroso).\n\n**3.** $Z = 26$: $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{6}$. **4º período**, bloco d → elemento de **transição** (ferro, grupo 8).\n\n## Classificações\n\n- **Metais**, **ametais** e **semimetais** (ver \"Metais, ametais e semimetais\"). Os metais são a grande maioria.\n- **Gases nobres** (grupo 18).\n- **Hidrogênio**: colocado no grupo 1 por ter um elétron de valência, mas **não é metal alcalino**; tem propriedades próprias.\n- **Representativos** (blocos s e p) e **de transição** (blocos d e f).\n- **Naturais** e **artificiais** (sintéticos): os elementos com $Z$ acima do urânio (92), os transurânicos, foram obtidos artificialmente (alguns existem em traços na natureza).\n\n### Estado físico a 25 °C e 1 atm\n\n- A maioria dos elementos é **sólida**.\n- **Líquidos**: mercúrio (metal) e bromo (ametal). Gálio e césio fundem em temperaturas pouco acima da ambiente.\n- **Gases**: hidrogênio, nitrogênio, oxigênio, flúor, cloro e os gases nobres.\n\n## Famílias com nomes especiais\n\n| Grupo | Nome | Exemplos |\n|---|---|---|\n| 1 | Metais alcalinos (exceto H) | Li, Na, K |\n| 2 | Metais alcalinoterrosos | Be, Mg, Ca |\n| 16 | Calcogênios | O, S, Se |\n| 17 | Halogênios | F, Cl, Br, I |\n| 18 | Gases nobres | He, Ne, Ar |\n\nOs detalhes de cada família estão nos tópicos \"Famílias\", \"Metais alcalinos\", \"Halogênios\" e \"Gases nobres\"; as tendências de raio, energia de ionização e eletronegatividade, em \"Propriedades periódicas\".\n\n## Erros comuns\n\n- Dizer que a tabela atual é organizada por massa atômica.\n- Achar que o hidrogênio é metal alcalino.\n- Determinar o período pelo número de elétrons de valência (é pelo número de camadas).\n- Confundir as notações de grupo (1 a 18 e com letras).\n\n## Pontos importantes para provas\n\n- Localize elementos a partir da configuração eletrônica (período, grupo, bloco).\n- Use a posição para prever o tipo de íon e o caráter metálico.\n- Reconheça as famílias com nomes especiais e o estado físico de elementos comuns.\n\n## Em resumo\n\n- A tabela periódica ordena os elementos por número atômico.\n- Períodos indicam o número de camadas; grupos reúnem configurações de valência semelhantes.\n- Blocos s, p, d e f correspondem ao subnível mais energético.\n- A posição permite prever propriedades e comportamento químico.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "topic_key": "quimica.fundamentos.tabela_periodica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0014",
+   "slug": "quimica-tabela-periodica-periodos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Períodos da tabela periódica",
+   "body_md": "## Ideia central\n\nOs **períodos** são as **sete linhas horizontais** da tabela periódica. Todos os elementos de um mesmo período têm o **mesmo número de camadas eletrônicas ocupadas**: o número do período é igual ao maior número quântico principal ($n$) presente na configuração eletrônica. Ao longo de um período, da esquerda para a direita, o número atômico aumenta de um em um, os elétrons de valência vão sendo acrescentados à mesma camada, e as propriedades mudam de forma gradual, de metálicas para não metálicas.\n\n## Número de elementos por período\n\n| Período | Camada de valência | Subníveis preenchidos | Número de elementos |\n|---|---|---|---|\n| 1º | K ($n = 1$) | 1s | 2 |\n| 2º | L ($n = 2$) | 2s, 2p | 8 |\n| 3º | M ($n = 3$) | 3s, 3p | 8 |\n| 4º | N ($n = 4$) | 4s, 3d, 4p | 18 |\n| 5º | O ($n = 5$) | 5s, 4d, 5p | 18 |\n| 6º | P ($n = 6$) | 6s, 4f, 5d, 6p | 32 |\n| 7º | Q ($n = 7$) | 7s, 5f, 6d, 7p | 32 |\n\nO número de elementos em cada período corresponde ao número de elétrons que cabem nos subníveis preenchidos naquele período: no 4º período, por exemplo, $2 + 10 + 6 = 18$.\n\nRepare que os elementos de transição do 4º período preenchem o **3d**, e não o 4d: o subnível d fica \"atrasado\" uma camada, e o f, duas.\n\n## Determinação do período\n\n**Período = maior valor de $n$ na configuração eletrônica.**\n\n| Elemento | $Z$ | Configuração | Período |\n|---|---|---|---|\n| Lítio | 3 | $1s^{2}\\,2s^{1}$ | 2º |\n| Enxofre | 16 | $[\\mathrm{Ne}]\\,3s^{2}\\,3p^{4}$ | 3º |\n| Bromo | 35 | $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{10}\\,4p^{5}$ | 4º |\n| Prata | 47 | $[\\mathrm{Kr}]\\,5s^{2}\\,4d^{9}$ pelo diagrama (configuração real: $5s^{1}\\,4d^{10}$) | 5º |\n\nO período não depende de o último elétron entrar em um subnível d ou f: no bromo, o 3d está preenchido, mas a camada mais externa ocupada é a 4ª.\n\n## Variação de propriedades ao longo de um período\n\nDa esquerda para a direita (excluindo os gases nobres na análise de algumas propriedades):\n\n| Propriedade | Tendência geral | Motivo |\n|---|---|---|\n| Número de elétrons de valência | Aumenta | Elétrons acrescentados à mesma camada |\n| Carga nuclear | Aumenta | Mais prótons |\n| Raio atômico | Diminui | Mais prótons atraem a mesma camada com mais força |\n| Energia de ionização | Aumenta, com exceções | Elétrons mais presos |\n| Eletronegatividade | Aumenta | Maior atração por elétrons em ligações |\n| Caráter metálico | Diminui | Menor tendência a perder elétrons |\n\nExceções importantes à energia de ionização dentro de um período estão em \"Propriedades periódicas\" (por exemplo, a do boro é menor que a do berílio).\n\n### Exemplo: o 3º período\n\n| Elemento | Na | Mg | Al | Si | P | S | Cl | Ar |\n|---|---|---|---|---|---|---|---|---|\n| Classificação | Metal | Metal | Metal | Semimetal | Ametal | Ametal | Ametal | Gás nobre |\n| Óxido típico | $\\mathrm{Na_2O}$ (básico) | $\\mathrm{MgO}$ (básico) | $\\mathrm{Al_2O_3}$ (anfótero) | $\\mathrm{SiO_2}$ (ácido) | $\\mathrm{P_4O_{10}}$ (ácido) | $\\mathrm{SO_3}$ (ácido) | $\\mathrm{Cl_2O_7}$ (ácido) | — |\n\nO caráter dos óxidos muda de básico para ácido ao longo do período, acompanhando a mudança de metal para ametal.\n\n## Primeiro período\n\nTem apenas **hidrogênio** e **hélio**, porque a camada K comporta só 2 elétrons. O hidrogênio é um ametal; o hélio é um gás nobre com configuração $1s^{2}$, colocado no grupo 18 por suas propriedades, embora pertença ao bloco s.\n\n## Erros comuns\n\n- Achar que o período é dado pelo número de elétrons de valência.\n- Dizer que o raio aumenta da esquerda para a direita no período.\n- Confundir período (linha) com grupo (coluna).\n- Supor que todos os períodos têm 8 elementos.\n\n## Pontos importantes para provas\n\n- Determine o período pela camada mais externa ocupada.\n- Explique o número de elementos de cada período pelos subníveis preenchidos.\n- Descreva a variação de propriedades ao longo de um período.\n\n## Em resumo\n\n- Períodos são as 7 linhas da tabela.\n- O número do período é o número de camadas ocupadas.\n- Os períodos têm 2, 8, 8, 18, 18, 32 e 32 elementos.\n- Ao longo do período, o raio diminui e a eletronegatividade e o caráter não metálico aumentam.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "topic_key": "quimica.fundamentos.tabela_periodica.periodos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0015",
+   "slug": "quimica-tabela-periodica-familias",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Famílias (grupos) da tabela periódica",
+   "body_md": "## Ideia central\n\nAs **famílias** ou **grupos** são as **18 colunas** da tabela periódica. Elementos de um mesmo grupo têm, em geral, o **mesmo número de elétrons de valência** e a mesma configuração de valência (com $n$ diferente). Como o comportamento químico depende principalmente desses elétrons, elementos do mesmo grupo costumam ter **propriedades químicas semelhantes**, como o tipo de íon que formam e as fórmulas de seus compostos. Essa semelhança é mais forte nos grupos dos elementos representativos.\n\n## Grupos dos elementos representativos\n\n| Grupo (IUPAC) | Notação antiga | Nome | Configuração de valência | Elétrons de valência | Íon ou comportamento típico |\n|---|---|---|---|---|---|\n| 1 | 1A | Metais alcalinos (exceto H) | $ns^{1}$ | 1 | Cátion +1 |\n| 2 | 2A | Metais alcalinoterrosos | $ns^{2}$ | 2 | Cátion +2 |\n| 13 | 3A | Família do boro | $ns^{2}\\,np^{1}$ | 3 | +3 (alumínio) |\n| 14 | 4A | Família do carbono | $ns^{2}\\,np^{2}$ | 4 | Compartilha elétrons (C, Si) |\n| 15 | 5A | Família do nitrogênio | $ns^{2}\\,np^{3}$ | 5 | −3 em alguns compostos iônicos |\n| 16 | 6A | Calcogênios | $ns^{2}\\,np^{4}$ | 6 | Ânion −2 |\n| 17 | 7A | Halogênios | $ns^{2}\\,np^{5}$ | 7 | Ânion −1 |\n| 18 | 8A ou 0 | Gases nobres | $ns^{2}\\,np^{6}$ (He: $1s^{2}$) | 8 (He: 2) | Pouquíssima reatividade |\n\nOs grupos 3 a 12 reúnem os **metais de transição** (bloco d); lantanídeos e actinídeos formam a **transição interna** (bloco f). Nesses elementos, a semelhança entre membros de um mesmo grupo também existe, mas os números de elétrons de valência e as cargas dos íons são mais variados.\n\n## Elétrons de valência e fórmulas\n\nElementos do mesmo grupo formam compostos de fórmulas análogas:\n\n| Grupo | Exemplo de compostos com o cloro | Exemplo de óxidos |\n|---|---|---|\n| 1 | $\\mathrm{LiCl}$, $\\mathrm{NaCl}$, $\\mathrm{KCl}$ | $\\mathrm{Li_2O}$, $\\mathrm{Na_2O}$ |\n| 2 | $\\mathrm{MgCl_2}$, $\\mathrm{CaCl_2}$ | $\\mathrm{MgO}$, $\\mathrm{CaO}$ |\n| 16 (com H) | $\\mathrm{H_2O}$, $\\mathrm{H_2S}$, $\\mathrm{H_2Se}$ | — |\n\nIsso permite prever fórmulas: se o sódio forma $\\mathrm{NaCl}$, o potássio forma $\\mathrm{KCl}$.\n\n## Variação de propriedades em um grupo\n\nDe cima para baixo:\n\n| Propriedade | Tendência geral |\n|---|---|\n| Número de camadas | Aumenta |\n| Raio atômico | Aumenta |\n| Energia de ionização | Diminui |\n| Eletronegatividade | Diminui |\n| Caráter metálico | Aumenta |\n| Reatividade dos metais (grupos 1 e 2) | Aumenta |\n| Reatividade dos halogênios (grupo 17) | Diminui |\n\nPor isso, no grupo 14, o carbono é ametal, silício e germânio são semimetais e estanho e chumbo são metais.\n\n## Calcogênios (grupo 16)\n\n- Oxigênio, enxofre, selênio, telúrio e polônio.\n- O oxigênio é o elemento mais abundante na crosta terrestre (em massa) e forma óxidos com quase todos os elementos.\n- O enxofre aparece em sulfetos, sulfatos e em proteínas.\n- Tendem a formar ânions −2 em compostos iônicos ($\\mathrm{O^{2-}}$, $\\mathrm{S^{2-}}$) e duas ligações covalentes em moléculas ($\\mathrm{H_2O}$, $\\mathrm{H_2S}$).\n\n## Família do carbono (grupo 14) e do nitrogênio (grupo 15)\n\n- **Carbono**: base da química orgânica; alótropos como grafite e diamante.\n- **Silício**: semimetal usado em chips e células solares; o $\\mathrm{SiO_2}$ é o principal componente da areia.\n- **Nitrogênio**: cerca de 78% do ar (em volume), na forma de $\\mathrm{N_2}$, muito estável pela ligação tripla; essencial em proteínas e ácidos nucleicos.\n- **Fósforo**: presente no DNA, no ATP e em ossos; usado em fertilizantes.\n\n## Exemplos resolvidos\n\n**1.** Um elemento tem configuração de valência $4s^{2}\\,4p^{5}$. Grupo 17 (halogênio), 4º período: **bromo**. Tende a formar ânion −1.\n\n**2.** Se o magnésio forma $\\mathrm{MgO}$, qual a fórmula do óxido de bário (grupo 2)? $\\mathrm{BaO}$.\n\n## Erros comuns\n\n- Incluir o hidrogênio entre os metais alcalinos.\n- Achar que todos os elementos de um grupo têm propriedades idênticas: há variação gradual de cima para baixo.\n- Atribuir número fixo de elétrons de valência a metais de transição como se fossem representativos.\n- Confundir calcogênios (grupo 16) com halogênios (grupo 17).\n\n## Pontos importantes para provas\n\n- Relacione grupo, configuração de valência e tipo de íon.\n- Preveja fórmulas de compostos por analogia dentro do grupo.\n- Descreva a variação de propriedades de cima para baixo.\n\n## Em resumo\n\n- Grupos são as 18 colunas da tabela.\n- Elementos do mesmo grupo têm configuração de valência semelhante e propriedades químicas parecidas.\n- Grupos 1, 2, 16, 17 e 18 têm nomes especiais.\n- De cima para baixo, o raio e o caráter metálico aumentam; a eletronegatividade diminui.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "topic_key": "quimica.fundamentos.tabela_periodica.familias",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0016",
+   "slug": "quimica-metais-ametais-semimetais",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Metais, ametais e semimetais",
+   "body_md": "## Ideia central\n\nOs elementos podem ser classificados, de acordo com suas propriedades, em **metais**, **ametais** (não metais) e **semimetais** (metaloides). Os metais são a grande maioria: tendem a perder elétrons, conduzem bem eletricidade e calor e são maleáveis. Os ametais tendem a ganhar ou compartilhar elétrons e, em geral, são maus condutores. Os semimetais têm propriedades intermediárias e são importantes em eletrônica. A divisão não é absolutamente rígida: há elementos com classificação discutida entre autores.\n\n## Comparação\n\n| Propriedade | Metais | Ametais | Semimetais |\n|---|---|---|---|\n| Condutividade elétrica e térmica | Alta | Baixa (exceto a grafite) | Intermediária; semicondutores |\n| Brilho | Metálico | Em geral sem brilho metálico | Muitas vezes com brilho |\n| Maleabilidade e ductilidade | Maleáveis (lâminas) e dúcteis (fios) | Sólidos quebradiços | Quebradiços |\n| Estado a 25 °C | Sólidos (exceto mercúrio, líquido) | Sólidos, líquido (bromo) ou gases | Sólidos |\n| Tendência em reações | Perder elétrons (formar cátions) | Ganhar elétrons (ânions) ou compartilhar | Intermediária |\n| Eletronegatividade | Baixa | Alta | Intermediária |\n| Óxidos | Em geral básicos | Em geral ácidos | Muitas vezes anfóteros ou fracamente ácidos |\n\n## Localização\n\n- **Metais**: lado esquerdo e centro da tabela (grupos 1 e 2, transição, parte dos grupos 13 a 16).\n- **Ametais**: canto superior direito, mais o hidrogênio. Exemplos: C, N, O, F, P, S, Cl, Se, Br, I.\n- **Semimetais**: em uma faixa diagonal entre metais e ametais. Costumam ser incluídos boro, silício, germânio, arsênio, antimônio e telúrio; alguns autores incluem também o polônio ou o astato, e outros excluem algum dos citados.\n- **Gases nobres** costumam ser tratados como um grupo à parte.\n\nNão existe uma lista única e oficial de semimetais, e alguns livros brasileiros mais recentes deixaram de usar essa classe, distribuindo esses elementos entre metais e ametais. Muitos livros e provas ainda utilizam a classificação com semimetais; siga a convenção do enunciado.\n\n## Metais: a ligação metálica\n\nNos metais, os elétrons de valência estão **deslocalizados** em uma \"nuvem\" ou \"mar\" de elétrons que envolve os cátions metálicos. Esse modelo explica:\n\n- **Condutividade elétrica**: elétrons livres se movem sob uma diferença de potencial.\n- **Condutividade térmica**: elétrons transferem energia rapidamente.\n- **Maleabilidade**: camadas de cátions podem deslizar sem romper a ligação, porque o \"mar\" de elétrons se ajusta.\n- **Brilho**: elétrons livres interagem com a luz e a refletem.\n\n### Ligas metálicas\n\nMisturas de um metal com outros elementos, que melhoram propriedades:\n\n| Liga | Composição principal | Uso |\n|---|---|---|\n| Aço | Ferro e carbono | Construção, ferramentas |\n| Aço inoxidável | Ferro, cromo, níquel | Utensílios resistentes à corrosão |\n| Bronze | Cobre e estanho | Estátuas, sinos |\n| Latão | Cobre e zinco | Instrumentos musicais, conexões |\n| Ouro 18 quilates | 75% ouro e outros metais | Joias mais resistentes que o ouro puro |\n\n## Ametais\n\n- Formam **moléculas** com ligações covalentes ($\\mathrm{O_2}$, $\\mathrm{N_2}$, $\\mathrm{Cl_2}$, $\\mathrm{S_8}$) ou **redes covalentes** (diamante, grafite).\n- Com metais, formam **compostos iônicos** (como o $\\mathrm{NaCl}$).\n- Entre si, formam **compostos moleculares** ($\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{NH_3}$).\n- Exceção marcante: a **grafite** (carbono) conduz eletricidade, por ter elétrons deslocalizados entre as camadas.\n\n## Semimetais e semicondutores\n\n- O **silício** e o **germânio** são **semicondutores**: conduzem menos que os metais, e sua condutividade aumenta com a temperatura e com a adição controlada de pequenas quantidades de outros elementos (**dopagem**).\n- Essa propriedade é a base de transistores, chips e células solares.\n\n## Exemplos resolvidos\n\n**1.** Um elemento conduz bem a eletricidade, é maleável e forma óxido que reage com água produzindo uma base. Trata-se de um **metal** (por exemplo, sódio ou cálcio).\n\n**2.** Um elemento sólido, quebradiço, sem brilho metálico, cujo óxido reage com água formando um ácido: **ametal** (por exemplo, enxofre ou fósforo).\n\n## Erros comuns\n\n- Dizer que todo metal é sólido (o mercúrio é líquido).\n- Achar que nenhum ametal conduz eletricidade (a grafite conduz).\n- Tratar a lista de semimetais como unânime entre os autores.\n- Confundir ligação metálica com iônica.\n\n## Pontos importantes para provas\n\n- Compare propriedades de metais, ametais e semimetais.\n- Explique propriedades dos metais pelo modelo do \"mar de elétrons\".\n- Localize os grupos na tabela e reconheça as exceções.\n- Relacione semimetais à tecnologia de semicondutores.\n\n## Em resumo\n\n- Metais: maioria dos elementos, condutores, maleáveis, formam cátions.\n- Ametais: canto superior direito, maus condutores (exceto a grafite), formam ânions ou compartilham elétrons.\n- Semimetais: propriedades intermediárias; silício e germânio são semicondutores.\n- A classificação dos semimetais varia entre autores.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "topic_key": "quimica.fundamentos.tabela_periodica.classificacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0017",
+   "slug": "quimica-gases-nobres",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gases nobres",
+   "body_md": "## Ideia central\n\nOs **gases nobres** formam o **grupo 18** da tabela periódica: hélio (He), neônio (Ne), argônio (Ar), criptônio (Kr), xenônio (Xe) e radônio (Rn), além do oganessônio (Og), elemento sintético com propriedades ainda pouco conhecidas. Têm a **camada de valência completa** ($ns^{2}\\,np^{6}$, ou $1s^{2}$ no hélio), o que os torna **muito pouco reativos**. Por isso existem na natureza como **átomos isolados** (gases monoatômicos). Essa estabilidade inspirou a **regra do octeto**, mas os gases nobres não são completamente inertes: o xenônio, por exemplo, forma compostos.\n\n## Configurações e propriedades\n\n| Gás nobre | $Z$ | Configuração de valência | Ebulição aproximada |\n|---|---|---|---|\n| Hélio | 2 | $1s^{2}$ | −269 °C |\n| Neônio | 10 | $2s^{2}\\,2p^{6}$ | −246 °C |\n| Argônio | 18 | $3s^{2}\\,3p^{6}$ | −186 °C |\n| Criptônio | 36 | $4s^{2}\\,4p^{6}$ | −153 °C |\n| Xenônio | 54 | $5s^{2}\\,5p^{6}$ | −108 °C |\n| Radônio | 86 | $6s^{2}\\,6p^{6}$ | −62 °C |\n\n- São **incolores, inodoros** e, nas condições ambientes, **gasosos**.\n- As únicas forças entre seus átomos são as **forças de dispersão** (de London), muito fracas. Por isso, os pontos de ebulição são muito baixos e **aumentam de cima para baixo**, com o tamanho dos átomos.\n- Têm as **maiores energias de ionização** de seus períodos.\n- O **hélio** tem o menor ponto de ebulição de todas as substâncias e só se solidifica sob pressão.\n\n## Reatividade\n\n- Até o início da década de 1960, acreditava-se que não formavam compostos e eram chamados de \"inertes\".\n- Em 1962, Neil **Bartlett** obteve um composto de xenônio. Depois, foram preparados outros, como os fluoretos de xenônio ($\\mathrm{XeF_2}$, $\\mathrm{XeF_4}$, $\\mathrm{XeF_6}$) e óxidos.\n- O criptônio também forma alguns compostos (como o $\\mathrm{KrF_2}$).\n- Hélio, neônio e argônio praticamente não formam compostos estáveis em condições usuais.\n\nA reatividade, quando existe, aumenta de cima para baixo: átomos maiores, com energia de ionização menor, perdem ou compartilham elétrons com mais facilidade, sobretudo com elementos muito eletronegativos como o flúor e o oxigênio.\n\n## Regra do octeto: origem e limites\n\nA observação de que os gases nobres têm oito elétrons na camada de valência (dois no hélio) e são estáveis levou à ideia de que outros átomos, ao formar ligações, tenderiam a atingir configuração semelhante. Essa **regra do octeto** é um **modelo didático útil** para muitos compostos dos elementos representativos, mas tem exceções (detalhadas em \"Ligações químicas\"). A própria existência de compostos de xenônio mostra que ter oito elétrons de valência não impede a formação de ligações.\n\n## Ocorrência e obtenção\n\n- O **argônio** é o terceiro gás mais abundante no ar seco (cerca de 0,93% em volume), depois do nitrogênio e do oxigênio.\n- Neônio, criptônio e xenônio são obtidos por **destilação fracionada do ar liquefeito**.\n- O **hélio** é obtido principalmente de reservas de gás natural; forma-se no subsolo pelo decaimento radioativo de elementos como urânio e tório. É relativamente escasso na Terra, porque, por ser muito leve, escapa da atmosfera.\n- O **radônio** é **radioativo** e forma-se no decaimento do urânio presente em rochas e solos.\n\n## Aplicações\n\n| Gás | Uso | Propriedade aproveitada |\n|---|---|---|\n| Hélio | Balões e dirigíveis; resfriamento de ímãs supercondutores (ressonância magnética); misturas para mergulho profundo | Baixa densidade, não inflamável, ponto de ebulição muito baixo, baixa solubilidade no sangue |\n| Neônio | Letreiros luminosos (luz vermelho-alaranjada) | Emissão de luz quando excitado por descarga elétrica |\n| Argônio | Atmosfera inerte em lâmpadas incandescentes e em soldas | Pouca reatividade |\n| Criptônio e xenônio | Lâmpadas especiais, faróis, flashes | Emissão de luz intensa |\n| Radônio | Monitoramento como risco ambiental em ambientes fechados | Radioatividade |\n\nO acúmulo de radônio em ambientes fechados e mal ventilados, em regiões com rochas ricas em urânio, é considerado um fator de risco para câncer de pulmão; a avaliação de riscos e medidas cabe a órgãos de saúde e de radioproteção.\n\n## Erros comuns\n\n- Dizer que gases nobres nunca formam compostos.\n- Achar que o hélio tem oito elétrons de valência.\n- Considerar a regra do octeto uma lei sem exceções.\n- Afirmar que todos os gases nobres são obtidos do ar (o hélio vem principalmente do gás natural).\n\n## Pontos importantes para provas\n\n- Relacione camada de valência completa à baixa reatividade.\n- Explique por que são monoatômicos e têm pontos de ebulição baixos.\n- Associe aplicações às propriedades.\n- Reconheça os compostos de xenônio como exceção à ideia de inércia.\n\n## Em resumo\n\n- Gases nobres: grupo 18, camada de valência completa.\n- São monoatômicos, muito pouco reativos e com pontos de ebulição muito baixos.\n- Xenônio e criptônio formam compostos, sobretudo com flúor e oxigênio.\n- Usos: iluminação, atmosferas inertes, balões e criogenia.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "topic_key": "quimica.fundamentos.tabela_periodica.gases_nobres",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0018",
+   "slug": "quimica-metais-alcalinos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Metais alcalinos",
+   "body_md": "## Ideia central\n\nOs **metais alcalinos** formam o **grupo 1** da tabela periódica, com exceção do hidrogênio: lítio (Li), sódio (Na), potássio (K), rubídio (Rb), césio (Cs) e frâncio (Fr, radioativo e raríssimo). Têm **um elétron de valência** ($ns^{1}$), que perdem com facilidade, formando cátions **+1**. São os metais **mais reativos**: reagem vigorosamente com água e com o oxigênio do ar e, por isso, **não existem livres na natureza**, apenas em compostos.\n\n## Propriedades físicas\n\n| Metal | $Z$ | Configuração de valência | Fusão aproximada | Densidade aproximada (g/cm³) |\n|---|---|---|---|---|\n| Lítio | 3 | $2s^{1}$ | 181 °C | 0,53 |\n| Sódio | 11 | $3s^{1}$ | 98 °C | 0,97 |\n| Potássio | 19 | $4s^{1}$ | 63 °C | 0,86 |\n| Rubídio | 37 | $5s^{1}$ | 39 °C | 1,53 |\n| Césio | 55 | $6s^{1}$ | 28 °C | 1,93 |\n\n- São **macios** (o sódio pode ser cortado com faca) e têm **brilho prateado** quando recém-cortados, que logo escurece pela reação com o ar.\n- Têm **baixos pontos de fusão** para metais, que **diminuem de cima para baixo**.\n- Lítio, sódio e potássio são **menos densos que a água**.\n- A densidade tende a aumentar no grupo, mas o potássio é uma exceção (é menos denso que o sódio).\n\n## Reatividade\n\nA reatividade **aumenta de cima para baixo**: o átomo fica maior, o elétron de valência fica mais distante do núcleo e é perdido com mais facilidade (energia de ionização menor).\n\n### Com água\n\n$$\\mathrm{2\\,Na(s) + 2\\,H_2O(l) \\rightarrow 2\\,NaOH(aq) + H_2(g)}$$\n\n- Forma-se um **hidróxido** (base forte) e **gás hidrogênio**.\n- A reação é **exotérmica**. Com o sódio, o metal se move na superfície da água; com o potássio, o calor pode inflamar o hidrogênio; com rubídio e césio, a reação é explosiva.\n- Por isso, esses metais são guardados **imersos em querosene ou óleo mineral**, longe de água e do ar.\n\n### Com oxigênio e halogênios\n\n- Com o oxigênio, formam óxidos (como o $\\mathrm{Li_2O}$) e, no caso dos mais pesados, também peróxidos e superóxidos.\n- Com halogênios, formam **halogenetos** iônicos: $\\mathrm{2\\,Na + Cl_2 \\rightarrow 2\\,NaCl}$.\n\n### Hidrogênio no grupo 1\n\nO hidrogênio está no grupo 1 por ter configuração $1s^{1}$, mas **não é metal**: é um gás diatômico ($\\mathrm{H_2}$), forma ligações covalentes e pode também formar o ânion hidreto ($\\mathrm{H^-}$) com metais muito reativos.\n\n## Teste de chama\n\n| Metal | Cor |\n|---|---|\n| Lítio | Vermelha (carmim) |\n| Sódio | Amarela intensa |\n| Potássio | Violeta-lilás |\n\n## Obtenção\n\nComo são muito reativos, não podem ser obtidos facilmente pela redução de seus compostos com outros metais. O sódio é produzido industrialmente pela **eletrólise do cloreto de sódio fundido**:\n\n$$\\mathrm{2\\,NaCl(l) \\rightarrow 2\\,Na(l) + Cl_2(g)}$$\n\n## Compostos e aplicações\n\n| Composto | Nome | Uso |\n|---|---|---|\n| $\\mathrm{NaCl}$ | Cloreto de sódio | Sal de cozinha; matéria-prima industrial |\n| $\\mathrm{NaOH}$ | Hidróxido de sódio (soda cáustica) | Sabões, papel, desentupidores |\n| $\\mathrm{NaHCO_3}$ | Bicarbonato de sódio | Fermento químico, antiácido |\n| $\\mathrm{Na_2CO_3}$ | Carbonato de sódio (barrilha) | Fabricação de vidro |\n| $\\mathrm{KNO_3}$ | Nitrato de potássio | Fertilizantes; pólvora |\n| $\\mathrm{KCl}$ | Cloreto de potássio | Fertilizantes |\n| Compostos de lítio | — | Baterias de íons de lítio; alguns medicamentos de uso controlado |\n\nOs íons **sódio** e **potássio** são essenciais ao organismo: participam do equilíbrio de água e da transmissão do impulso nervoso (bomba de sódio e potássio).\n\nO **césio** é usado em **relógios atômicos**: a definição do segundo no Sistema Internacional se baseia em uma transição do átomo de césio-133.\n\n## Erros comuns\n\n- Achar que o hidrogênio é um metal alcalino.\n- Dizer que a reatividade diminui de cima para baixo no grupo 1.\n- Esquecer que a reação com água forma hidróxido e $\\mathrm{H_2}$.\n- Guardar esses metais em água (é extremamente perigoso).\n\n## Pontos importantes para provas\n\n- Relacione o elétron de valência $ns^{1}$ à formação de cátions +1.\n- Explique o aumento de reatividade no grupo.\n- Escreva a reação com água e identifique os produtos.\n- Associe compostos de sódio e potássio a usos cotidianos.\n\n## Em resumo\n\n- Metais alcalinos: grupo 1 (exceto H), um elétron de valência, cátions +1.\n- São macios, de baixa densidade e baixo ponto de fusão.\n- Reagem vigorosamente com água, formando hidróxido e hidrogênio.\n- A reatividade aumenta de cima para baixo.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "topic_key": "quimica.fundamentos.tabela_periodica.alcalinos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0019",
+   "slug": "quimica-halogenios",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Halogênios",
+   "body_md": "## Ideia central\n\nOs **halogênios** formam o **grupo 17**: flúor (F), cloro (Cl), bromo (Br), iodo (I), astato (At, radioativo e raro) e tenesso (Ts, sintético). Têm **sete elétrons de valência** ($ns^{2}\\,np^{5}$) e tendem a **ganhar um elétron**, formando ânions **−1**, ou a compartilhar um par de elétrons em ligações covalentes. São **ametais muito reativos**, especialmente o flúor, e existem na forma de **moléculas diatômicas** ($\\mathrm{F_2}$, $\\mathrm{Cl_2}$, $\\mathrm{Br_2}$, $\\mathrm{I_2}$). O nome significa \"formadores de sais\".\n\n## Propriedades físicas\n\n| Halogênio | Estado a 25 °C | Cor | Ebulição aproximada |\n|---|---|---|---|\n| $\\mathrm{F_2}$ | Gás | Amarelo-pálido | −188 °C |\n| $\\mathrm{Cl_2}$ | Gás | Amarelo-esverdeado | −34 °C |\n| $\\mathrm{Br_2}$ | Líquido | Vermelho-acastanhado | 59 °C |\n| $\\mathrm{I_2}$ | Sólido | Cinza-escuro, com vapor violeta | 184 °C |\n\n- Os pontos de fusão e ebulição **aumentam de cima para baixo**, porque as moléculas maiores têm forças de dispersão mais intensas.\n- O **bromo** é um dos dois elementos líquidos à temperatura ambiente (o outro é o mercúrio).\n- O **iodo** sublima com facilidade quando aquecido, formando vapor violeta.\n\n## Reatividade\n\nA reatividade **diminui de cima para baixo**: o flúor é o mais reativo e o mais eletronegativo de todos os elementos.\n\n- Átomos menores atraem mais fortemente o elétron que recebem; por isso, o flúor tem a maior tendência a ganhar elétrons.\n- Uma consequência é a **reação de deslocamento**: um halogênio mais reativo **desloca** um halogênio menos reativo de seus sais.\n\n$$\\mathrm{Cl_2 + 2\\,KBr \\rightarrow 2\\,KCl + Br_2}$$\n\n$$\\mathrm{Cl_2 + 2\\,KI \\rightarrow 2\\,KCl + I_2}$$\n\nO bromo não desloca o cloro de seus sais, porque é menos reativo.\n\n### Com metais e com hidrogênio\n\n- Com metais, formam **halogenetos** iônicos: $\\mathrm{2\\,Na + Cl_2 \\rightarrow 2\\,NaCl}$.\n- Com hidrogênio, formam **halogenetos de hidrogênio** ($\\mathrm{HF}$, $\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$), gases que, em água, formam ácidos. HCl, HBr e HI são ácidos fortes; o HF é **fraco**, apesar de o flúor ser o mais eletronegativo, por causa da ligação H–F muito forte e de outros efeitos.\n\n### Números de oxidação\n\nO flúor tem sempre Nox −1 em compostos. Os outros halogênios têm −1 em halogenetos, mas podem ter Nox positivos quando ligados a oxigênio ou a halogênios mais eletronegativos (por exemplo, +1 no $\\mathrm{HClO}$ e +7 no $\\mathrm{HClO_4}$).\n\n## Ocorrência e obtenção\n\n- Na natureza aparecem como **íons halogeneto**, em sais: cloreto de sódio na água do mar e em minas de sal, fluoreto em minerais como a fluorita, iodeto em algas e na água do mar.\n- O **cloro** é produzido industrialmente pela **eletrólise** de solução de cloreto de sódio, processo que também gera hidróxido de sódio e hidrogênio.\n\n## Aplicações\n\n| Substância | Uso |\n|---|---|\n| Cloro e hipoclorito de sódio | Desinfecção de água de abastecimento e de piscinas; alvejantes |\n| PVC (contém cloro) | Tubos, revestimentos |\n| Fluoretos | Prevenção de cáries (água fluoretada, cremes dentais) |\n| Iodo | Antissépticos; iodação do sal para prevenir distúrbios da tireoide |\n| Bromo | Retardantes de chama, alguns medicamentos e fotografia (sais de prata, no passado) |\n\n## Cuidados\n\n- Halogênios elementares são **tóxicos e corrosivos**. O cloro gasoso é muito irritante para as vias respiratórias.\n- **Nunca misturar** água sanitária (hipoclorito) com produtos ácidos ou com amônia: liberam gases tóxicos, como o próprio cloro.\n- Alguns compostos orgânicos halogenados, como os **CFCs**, foram restringidos por destruírem a camada de ozônio.\n\n## Comparação com os metais alcalinos\n\n| Característica | Metais alcalinos (grupo 1) | Halogênios (grupo 17) |\n|---|---|---|\n| Elétrons de valência | 1 | 7 |\n| Tendência | Perder 1 elétron | Ganhar 1 elétron |\n| Íon | +1 | −1 |\n| Reatividade no grupo | Aumenta de cima para baixo | Diminui de cima para baixo |\n| Juntos formam | Sais iônicos, como o NaCl | |\n\n## Erros comuns\n\n- Dizer que a reatividade dos halogênios aumenta de cima para baixo.\n- Achar que o HF é ácido forte por o flúor ser muito eletronegativo.\n- Representar os halogênios elementares como átomos isolados (são diatômicos).\n- Esquecer que cloro, bromo e iodo podem ter Nox positivos.\n\n## Pontos importantes para provas\n\n- Relacione os sete elétrons de valência ao ânion −1.\n- Explique a variação de reatividade e de estado físico no grupo.\n- Preveja reações de deslocamento entre halogênios e halogenetos.\n- Associe halogênios a desinfecção, saúde bucal e tireoide.\n\n## Em resumo\n\n- Halogênios: grupo 17, sete elétrons de valência, ânions −1.\n- São diatômicos; F₂ e Cl₂ gasosos, Br₂ líquido, I₂ sólido.\n- A reatividade diminui de cima para baixo; o flúor é o mais reativo.\n- Um halogênio mais reativo desloca outro menos reativo de seus sais.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "topic_key": "quimica.fundamentos.tabela_periodica.halogenios",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0020",
+   "slug": "quimica-propriedades-periodicas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Propriedades periódicas: raio, energia de ionização, afinidade eletrônica e eletronegatividade",
+   "body_md": "## Ideia central\n\n**Propriedades periódicas** são características dos elementos que variam de forma regular ao longo dos períodos e dos grupos da tabela periódica. As principais são **raio atômico**, **energia de ionização**, **afinidade eletrônica** e **eletronegatividade**. Elas podem ser explicadas por dois fatores: o **número de camadas** ocupadas (que aumenta de cima para baixo) e a **atração efetiva do núcleo** sobre os elétrons mais externos (que aumenta, em geral, da esquerda para a direita). As tendências são **gerais**, com exceções importantes.\n\n## Dois fatores que explicam tudo\n\n1. **Número de camadas**: mais camadas → elétrons de valência mais distantes do núcleo → menor atração.\n2. **Carga nuclear efetiva**: a atração \"sentida\" pelos elétrons externos, que é a carga do núcleo parcialmente compensada (blindada) pelos elétrons internos. Ao longo de um período, o número de prótons aumenta e a blindagem cresce pouco → maior carga efetiva → maior atração.\n\n## Raio atômico\n\nMetade da distância entre os núcleos de dois átomos iguais ligados (o átomo não tem um limite nítido, por isso o raio depende do tipo de medida).\n\n| Direção | Tendência | Motivo |\n|---|---|---|\n| Grupo (de cima para baixo) | Aumenta | Mais camadas |\n| Período (da esquerda para a direita) | Diminui | Maior carga nuclear efetiva sobre a mesma camada |\n\nExemplos: raio do Na maior que o do Cl (mesmo período); raio do K maior que o do Na (mesmo grupo).\n\n### Raio iônico\n\n- Cátion **menor** que o átomo de origem; ânion **maior**.\n- Em espécies isoeletrônicas, quanto mais prótons, **menor** o raio: $\\mathrm{O^{2-}}$ maior que $\\mathrm{F^-}$, maior que $\\mathrm{Na^+}$, maior que $\\mathrm{Mg^{2+}}$.\n\n## Energia de ionização\n\nEnergia necessária para **retirar um elétron** de um átomo **isolado, no estado gasoso**:\n\n$$\\mathrm{X(g) \\rightarrow X^+(g) + e^-}$$\n\n| Direção | Tendência geral |\n|---|---|\n| Grupo (de cima para baixo) | Diminui |\n| Período (da esquerda para a direita) | Aumenta |\n\n- Os **gases nobres** têm as maiores energias de ionização de seus períodos; os **metais alcalinos**, as menores.\n- **Sucessivas energias de ionização** aumentam sempre ($E_{1}$ menor que $E_{2}$, menor que $E_{3}$...), porque fica mais difícil retirar elétrons de um íon cada vez mais positivo. Um **salto grande** indica que se começou a retirar elétrons de uma camada interna. Para o magnésio ($[\\mathrm{Ne}]\\,3s^{2}$), há um grande aumento entre a 2ª e a 3ª energia de ionização, o que indica 2 elétrons de valência.\n\n### Exceções ao longo do período\n\n- **Berílio maior que boro**: o elétron retirado do boro está em um subnível 2p, de energia mais alta e mais blindado que o 2s do berílio.\n- **Nitrogênio maior que oxigênio**: no oxigênio, um dos orbitais 2p tem dois elétrons, e a repulsão entre eles facilita a retirada de um.\n\nO mesmo padrão aparece nos períodos seguintes (Mg maior que Al; P maior que S).\n\n## Afinidade eletrônica\n\nEnergia **liberada** (ou envolvida) quando um átomo **isolado, no estado gasoso**, **recebe um elétron**:\n\n$$\\mathrm{X(g) + e^- \\rightarrow X^-(g)}$$\n\n- Em geral, os **halogênios** têm as maiores afinidades eletrônicas (liberam mais energia ao receber um elétron).\n- A tendência geral é aumentar ao longo do período, mas há **muitas exceções**: gases nobres e alguns elementos com subníveis semipreenchidos ou completos (como o nitrogênio e o berílio) têm afinidade muito baixa ou não liberam energia.\n- O **cloro** tem afinidade eletrônica maior que o **flúor**, porque o flúor é tão pequeno que o elétron adicionado sofre forte repulsão dos outros elétrons.\n- A convenção de sinal varia entre livros (alguns apresentam os valores como positivos para energia liberada; outros, como negativos). Leia o enunciado.\n\n## Eletronegatividade\n\nTendência de um átomo **atrair os elétrons de uma ligação** química. Diferente das anteriores, refere-se a átomos **ligados**, e não isolados. A escala mais usada é a de **Pauling**.\n\n| Direção | Tendência |\n|---|---|\n| Grupo (de cima para baixo) | Diminui |\n| Período (da esquerda para a direita) | Aumenta |\n\n- O **flúor** é o elemento mais eletronegativo (cerca de 4,0 na escala de Pauling), seguido pelo **oxigênio** (cerca de 3,4); o nitrogênio e o cloro vêm logo depois (por volta de 3,0 e 3,2).\n- Uma sequência usada para memorização é F, O, N, Cl, Br, I, S, C, P, H. Ela é aproximada: os valores de alguns elementos (como N e Cl, ou C, S e I) são muito próximos, e a ordem exata depende da escala adotada.\n- Os gases nobres em geral não recebem valor na escala de Pauling.\n- A **diferença de eletronegatividade** entre dois átomos ajuda a prever o tipo e a polaridade da ligação (ver \"Ligações químicas\").\n\n### Eletropositividade e caráter metálico\n\nTendência a **perder** elétrons. Varia de forma oposta à eletronegatividade: aumenta para baixo e para a esquerda. Os metais mais reativos (como césio e frâncio) ficam no canto inferior esquerdo.\n\n## Quadro-resumo\n\n| Propriedade | No grupo (descendo) | No período (para a direita) |\n|---|---|---|\n| Raio atômico | Aumenta | Diminui |\n| Energia de ionização | Diminui | Aumenta (com exceções) |\n| Afinidade eletrônica | Tende a diminuir (com exceções) | Tende a aumentar (com muitas exceções) |\n| Eletronegatividade | Diminui | Aumenta |\n| Caráter metálico | Aumenta | Diminui |\n\n## Propriedades aperiódicas\n\nAlgumas propriedades **não** se repetem periodicamente, como a **massa atômica**, que apenas aumenta com o número atômico, e o calor específico de muitos elementos.\n\n## Erros comuns\n\n- Achar que o raio aumenta da esquerda para a direita no período.\n- Confundir afinidade eletrônica (átomo isolado ganha elétron) com eletronegatividade (atração em ligação).\n- Esquecer as exceções Be/B e N/O na energia de ionização.\n- Usar a sequência F, O, N, Cl... como se fosse uma escala exata.\n\n## Pontos importantes para provas\n\n- Explique tendências pelos dois fatores: camadas e carga nuclear efetiva.\n- Compare raios de átomos e íons, inclusive isoeletrônicos.\n- Interprete sequências de energias de ionização para descobrir o grupo.\n- Diferencie energia de ionização, afinidade eletrônica e eletronegatividade.\n\n## Em resumo\n\n- Raio aumenta para baixo e diminui para a direita.\n- Energia de ionização e eletronegatividade aumentam para cima e para a direita (com exceções na energia de ionização).\n- Afinidade eletrônica tende a ser maior nos halogênios, com muitas exceções.\n- As tendências são gerais, não leis absolutas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "topic_key": "quimica.fundamentos.tabela_periodica.propriedades",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
