@@ -9,6 +9,7 @@ import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
 import 'package:aura/features/favorites/presentation/pages/favorites_list_page.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_state.dart';
 import 'package:aura/features/mock_exam/domain/entities/active_mock_exam.dart';
@@ -40,9 +41,14 @@ class PracticeOptionsList extends StatelessWidget {
     PracticeOption option,
     ActiveMockExam? activeMockExam,
   ) {
+    if (option == PracticeOption.flashcards) {
+      unawaited(FlashcardNavigation.openHub(context));
+      return;
+    }
     final page = switch (option) {
       PracticeOption.quickPractice => const QuickPracticePage(),
       PracticeOption.reviewMistakes => const ErrorReviewListPage(),
+      PracticeOption.flashcards => throw StateError('handled above'),
       PracticeOption.favorites => const FavoritesListPage(),
       // With one in progress the card reads "Continuar simulado" and goes
       // straight back into it; otherwise it opens the setup screen.
@@ -115,7 +121,7 @@ class PracticeOptionsList extends StatelessWidget {
         ),
         null => null,
       },
-      PracticeOption.quickPractice => null,
+      PracticeOption.quickPractice || PracticeOption.flashcards => null,
     };
   }
 

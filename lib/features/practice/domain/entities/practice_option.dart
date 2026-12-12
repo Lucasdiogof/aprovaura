@@ -5,12 +5,14 @@ import 'package:aura/features/mock_exam/l10n/mock_exam_strings.dart';
 enum PracticeOption {
   quickPractice,
   reviewMistakes,
+  flashcards,
   favorites,
   mockExam;
 
   IconData get icon => switch (this) {
     PracticeOption.quickPractice => Icons.bolt_outlined,
     PracticeOption.reviewMistakes => Icons.refresh_outlined,
+    PracticeOption.flashcards => Icons.style_outlined,
     PracticeOption.favorites => Icons.bookmark_outline,
     PracticeOption.mockExam => Icons.assignment_outlined,
   };
@@ -25,6 +27,11 @@ enum PracticeOption {
       AppLanguage.portuguese => 'Revisar erros',
       AppLanguage.english => 'Review mistakes',
       AppLanguage.spanish => 'Revisar errores',
+    },
+    PracticeOption.flashcards => switch (language) {
+      AppLanguage.portuguese => 'Flashcards',
+      AppLanguage.english => 'Flashcards',
+      AppLanguage.spanish => 'Tarjetas',
     },
     PracticeOption.favorites => switch (language) {
       AppLanguage.portuguese => 'Favoritos',
@@ -46,6 +53,11 @@ enum PracticeOption {
       AppLanguage.portuguese => 'Pratique novamente questões que você errou.',
       AppLanguage.english => 'Practice questions you got wrong again.',
       AppLanguage.spanish => 'Practica de nuevo las preguntas que erraste.',
+    },
+    PracticeOption.flashcards => switch (language) {
+      AppLanguage.portuguese => 'Memorize com revisão espaçada.',
+      AppLanguage.english => 'Memorize with spaced repetition.',
+      AppLanguage.spanish => 'Memoriza con repaso espaciado.',
     },
     PracticeOption.favorites => switch (language) {
       AppLanguage.portuguese =>
