@@ -1,7 +1,7 @@
 {
  "batch_id": "T-fisica-02",
  "planejadas": 27,
- "produzidas": 24,
+ "produzidas": 27,
  "itens": [
   {
    "source_id": "TF02-fisica-0001",
@@ -394,7 +394,14 @@
    "catalog_node_id": "bf4b630c-1de1-4cdd-9cbf-f31c70007234",
    "no": "fluidos",
    "rodada": 5,
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 1080,
+   "read_minutes": 8,
+   "referencias": 4,
+   "pendencias": [
+    "categories vazio: aguarda pacote atualizado (snapshot traz [] para o no)"
+   ]
   },
   {
    "source_id": "TF02-fisica-0026",
@@ -403,7 +410,14 @@
    "catalog_node_id": "85e6f278-d298-4e1f-aca8-e602debf1051",
    "no": "moderna",
    "rodada": 5,
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 1015,
+   "read_minutes": 7,
+   "referencias": 3,
+   "pendencias": [
+    "categories vazio: aguarda pacote atualizado (snapshot traz [] para o no)"
+   ]
   },
   {
    "source_id": "TF02-fisica-0027",
@@ -412,7 +426,46 @@
    "catalog_node_id": "85e6f278-d298-4e1f-aca8-e602debf1051",
    "no": "moderna",
    "rodada": 5,
-   "status": "planejada"
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras": 1140,
+   "read_minutes": 8,
+   "referencias": 4,
+   "pendencias": [
+    "categories vazio: aguarda pacote atualizado (snapshot traz [] para o no)"
+   ]
   }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false); nao importavel ate preencher categories",
+ "validacao": {
+  "data": "2026-12-12",
+  "comando": "python validate_batch.py ../producao/teoria/lotes/T-fisica-02.json --catalogo ../pacote/out/catalogo_snapshot.json --relatorio-dir -",
+  "lote_real": {
+   "registros": 27,
+   "erros": 27,
+   "avisos": 0,
+   "unico_codigo": "LIMITE_VIOLADO em $.categories (lista vazia; o snapshot traz [] para os 18 nos)"
+  },
+  "copia_sentinela": {
+   "registros": 27,
+   "erros": 0,
+   "avisos": 0,
+   "nota": "copia temporaria fora do repo com categories=[\"enem\"] so para exercitar as demais regras (texto, Markdown, LaTeX, similaridade com lote e existentes); nao e o lote"
+  },
+  "similaridade_max_intra_lote": {
+   "jaccard_4gramas": 0.035,
+   "par": [
+    "TF02-fisica-0014",
+    "TF02-fisica-0018"
+   ]
+  },
+  "batch_to_seed_na_copia_sentinela": "OK: 27 fichas convertidas (saida descartada; nada importado)",
+  "contas": "todos os exemplos numericos recalculados por script em 2026-12-12; sem divergencias"
+ },
+ "pendencias_do_lote": [
+  "categories de todos os 27 registros: depende do pacote atualizado; reconciliar pelos catalog_node_id",
+  "revisao humana de conteudo antes de qualquer aprovacao",
+  "referencias com verified=parcial (INEP, Inmetro, CNEN): localizadas por busca, leitura integral nao feita",
+  "subject_title do no (null no pacote) nao e campo da ficha; nenhuma acao no lote"
  ]
 }

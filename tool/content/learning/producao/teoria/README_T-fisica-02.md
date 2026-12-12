@@ -26,8 +26,21 @@ python validate_batch.py ../producao/teoria/lotes/T-fisica-02.json --catalogo ..
 
 Cada texto cita 2 a 4 fontes com URL https: seções do livro aberto OpenStax College Physics 2e (cada URL aberta e título da seção conferido em 2026-12-12), Matriz de Referência do ENEM (INEP), Quadro Geral de Unidades do Inmetro, apostila de radioatividade da CNEN e artigo de revisão da revista Medicina (USP Ribeirão Preto). Fontes localizadas por busca mas não lidas na íntegra estão com `verified = parcial` e o motivo em `verificacao`.
 
+## Produção (27 de 27)
+
+| Rodada | Nó(s) | source_id | Textos |
+|---|---|---|---|
+| 1 | Eletricidade | 0001–0005 | Coulomb; campo, potencial e capacitores; corrente e Ohm; circuitos; potência e consumo |
+| 2 | Magnetismo e Eletromagnetismo; Ondulatória | 0006–0011 | campo magnético; força magnética; indução; ondas; fenômenos ondulatórios; acústica |
+| 3 | Óptica; Espelhos esféricos e 5 subnós | 0012–0018 | óptica geométrica; Gauss; côncavo; convexo; foco e centro; raios notáveis; imagens |
+| 4 | Lentes e 5 subnós | 0019–0024 | lentes; convergentes; divergentes; miopia; hipermetropia; presbiopia |
+| 5 | Fluidos; Física Moderna | 0025–0027 | hidrostática; quântica (fóton, fotoelétrico, Bohr); relatividade e nuclear |
+
+Cerca de 33 mil palavras; 70 referências. Todos os exemplos numéricos foram recalculados por script. Similaridade máxima entre dois textos do lote (4-gramas): 0,035.
+
 ## Pendências
 
 1. `categories` de todos os registros (depende do pacote atualizado).
 2. Revisão humana de conteúdo (obrigatória antes de qualquer aprovação).
-3. INEP: o PDF da Matriz foi localizado por busca, mas o servidor recusou a leitura automatizada; conferir o link.
+3. INEP: o PDF da Matriz foi localizado por busca, mas o servidor recusou a leitura automatizada; conferir o link. O mesmo vale, em menor grau, para Inmetro e CNEN (`verified = parcial`).
+4. Os nós "Questões complementares" de Espelhos esféricos e de Lentes (listados em `nos_complementares` no pacote) não receberam texto próprio, por não serem tópicos de conteúdo; os textos dos nós-pai os cobrem.
