@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-criminologia-0001",
+  "acao": "nova",
+  "motivo": "Cobertura de tópico de Criminologia sem teoria no inventário recuperado.",
+  "ficha": {
+    "slug": "criminologia-metodos-investigacao-cifra-oculta",
+    "subject": "criminologia",
+    "title": "Métodos de investigação criminológica e cifra oculta",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "92338b69-590f-54ba-a00a-2a21b7565494",
+    "body_md_arquivo": "N6-criminologia-0001.md",
+    "references": [
+      {
+        "source": "UNODC",
+        "citation": "Teaching Module Series: Organized Crime. Module 5: Conceptualizing and Measuring Organized Crime — How much organized crime is there?",
+        "url": "https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-5/key-issues/how-much-organized-crime.html",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Leitura da página institucional",
+          "nota": "Discussão sobre cifra oculta, perspectivas de medição e comparabilidade; seção consultada integralmente."
+        }
+      },
+      {
+        "source": "Banco Interamericano de Desenvolvimento — Mary Vriniotis",
+        "citation": "Victimization Surveys 101: Recommendations for Funding and Implementing a Victimization Survey. 2015. DOI 10.18235/0000156.",
+        "url": "https://publications.iadb.org/en/victimization-surveys-101-recommendations-funding-and-implementing-victimization-survey",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Leitura do resumo institucional",
+          "nota": "Resumo confirma finalidade e limitações gerais das pesquisas; publicação integral não conferida."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Revisão independente do conteúdo e das referências; executar pipeline editorial completo; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original e consulta a duas fontes institucionais."
+    }
+  ]
+}

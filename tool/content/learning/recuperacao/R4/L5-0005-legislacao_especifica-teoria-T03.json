@@ -1,0 +1,80 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-legislacao_especifica-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo + referências); ficha curta (148 palavras) expandida até a estrutura mínima, ANPD atualizada, preparada para revisor jurídico",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-legislacao_especifica-teoria-T03.md",
+  "references": [
+   {
+    "source": "Planalto — Lei 13.709/2018 (LGPD), texto compilado",
+    "citation": "Lei 13.709/2018, arts. 5º (I, II, V-IX), 6º, 7º, 11, 18, 23 e 55-A",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+     ],
+     "nota": "URL abre. Conferidos: 5º I, II, V-IX (VI e VIII com redação da Lei 13.853/2019); 6º (dez princípios); 7º I-X (VIII com redação da Lei 13.853/2019); 11 I e II a-g; 18 I-IX; 23 caput; 55-A na redação vigente (Agência Nacional de Proteção de Dados, autarquia especial vinculada ao MJSP) e histórico (Lei 13.853/2019 órgão da Presidência, transitório; Lei 14.460/2022 autarquia especial; MP 1.317/2025 e Lei 15.352/2026). Página do compilado traz em um cabeçalho 'Lei 15.452/2026' com link para a Lei 15.352/2026: o número correto foi confirmado na própria Lei 15.352. Art. 65 (vigência) não lido (trecho truncado)."
+    }
+   },
+   {
+    "source": "Planalto — Lei 15.352/2026",
+    "citation": "Lei 15.352, de 25/02/2026 (conversão da MP 1.317/2025), art. 1º: nova redação do art. 55-A da LGPD",
+    "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15352.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15352.htm",
+      "https://www.camara.leg.br/noticias/1248401-entra-em-vigor-lei-que-cria-a-agencia-nacional-de-protecao-de-dados/"
+     ],
+     "nota": "URL abre. Conferidos ementa, data, vigência na publicação (art. 21) e a redação dada ao art. 55-A: autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, com autonomia funcional, técnica, decisória, administrativa e financeira, nos termos da Lei 13.848/2019."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-legislacao_especifica-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "palavras: 148 -> 953",
+   "reescrita e expansão de 148 palavras para estrutura completa (Ideia central, conceitos, princípios, bases legais, direitos, autoridade nacional, Exemplo resolvido, Erros comuns, Em resumo)",
+   "lista do art. 5º II completada (filiação sindical/organização religiosa, filosófica ou política)",
+   "dez princípios do art. 6º e dez bases do art. 7º listados; art. 11 (dados sensíveis) e art. 23 (poder público) incluídos",
+   "natureza jurídica da ANPD atualizada: Agência Nacional de Proteção de Dados, autarquia especial vinculada ao MJSP (Lei 15.352/2026, conversão da MP 1.317/2025), com histórico Lei 13.853/2019 e Lei 14.460/2022",
+   "exemplo resolvido de escolha de base legal (comum x sensível; consentimento x política pública)",
+   "mantida separada da ficha de LAI do mesmo nó, sem texto em comum"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "confirmar com o revisor jurídico a redação vigente do art. 55-A após a Lei 15.352/2026 e se há regulamentação posterior relevante (mudança recente, de 2026)",
+   "art. 65 (vigência escalonada da LGPD) não lido; não citado no corpo",
+   "exemplo resolvido usa art. 11 II b para laudo de aluno: revisor pode avaliar se tutela da saúde (II f) ou obrigação legal (II a, legislação de acessibilidade) seria fundamento mais preciso",
+   "revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências; normas conferidas no Planalto por webfetch; ficha reescrita/expandida; revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  }
+ ]
+}

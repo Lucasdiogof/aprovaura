@@ -1,0 +1,120 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-adm_publica-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo e bibliografia), resolvendo verificações de fonte e preparando para revisor humano jurídico",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-adm_publica-teoria-T02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 37, caput (eficiência incluída pela EC 19/1998), §3º, I a III, e §8º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "texto compilado lido em 2026-12-10; §8º regulamentado pela Lei 13.934/2019"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 9.637/1998 (Organizações Sociais), arts. 1º, 5º, 12, 14 e 20",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "cessão de servidores no art. 14 (não no 12); redação do art. 14, §3º dada pela MP 850/2018 perdeu eficácia"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 9.790/1999 (OSCIP), art. 9º (termo de parceria)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9790.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "verificada na rodada R5 (2026-12-10)"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 9.649/1998, arts. 51 e 52 (qualificação de Agência Executiva)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9649cons.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Presidência da República, Câmara da Reforma do Estado",
+    "citation": "Plano Diretor da Reforma do Aparelho do Estado. Brasília: Presidência da República, nov. 1995 (formas de administração pública; setores do Estado)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=2200411",
+      "https://repositorio.ipea.gov.br/bitstream/11058/10548/1/O_PDRAE_%c3%a0_luz_da_literatura_brasileira_cap1.pdf",
+      "https://pesquisa-eaesp.fgv.br/sites/gvpesquisa.fgv.br/files/arquivos/bresser_-_reforma_gerencial_1995-rap.pdf"
+     ],
+     "nota": "existência, autoria e data conferidas por busca e pelo artigo de Bresser-Pereira (2000); a cópia da Biblioteca da Presidência não abriu (certificado TLS inválido) e a cópia da USP não abriu sem login; capítulos não conferidos no original: pendência de conferência humana"
+    }
+   },
+   {
+    "source": "Bresser-Pereira, Luiz Carlos (artigo acadêmico)",
+    "citation": "BRESSER-PEREIRA, L. C. A reforma gerencial do Estado de 1995. Revista de Administração Pública, Rio de Janeiro, v. 34, n. 4, p. 7-26, jul./ago. 2000 (seções 5 e 6)",
+    "url": "https://pesquisa-eaesp.fgv.br/sites/gvpesquisa.fgv.br/files/arquivos/bresser_-_reforma_gerencial_1995-rap.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "PDF lido: cabeçalho RAP 34(4):7-26, 2000; sumário com 'Reforma burocrática e reforma gerencial' e 'O modelo da reforma'; trata de núcleo estratégico, agências executivas e reguladoras, organizações sociais e Plano Diretor de 1995"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-adm_publica-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-adm_publica-compl-03",
+   "L6-T-adm_publica-compl-06"
+  ],
+  "mudancas": [
+   "CF art. 37 conferida no texto compilado; §8º descrito pela letra da Constituição (contrato com metas), com 'contrato de gestão' como denominação doutrinária",
+   "agências executivas fundamentadas na Lei 9.649/1998, arts. 51 e 52 (nova referência verificada)",
+   "Lei 9.637/1998: arts. 12, 14 e 20 acrescentados (recursos, cessão de servidores, Programa Nacional de Publicização)",
+   "novo 'Exemplo resolvido' (situação 2: agência executiva) e 'Como cai na prova'",
+   "nova referência didática: Bresser-Pereira, RAP 34(4), 2000",
+   "expires_at e expiry_policy 'norma'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "conferir no original do Plano Diretor de 1995 a descrição dos quatro setores e das formas de gestão",
+   "confirmar a caracterização das agências reguladoras (lei própria; Lei 13.848/2019 não conferida nesta rodada)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente do conteúdo e da bibliografia; normas conferidas no Planalto/gov.br por webfetch; conteúdo ampliado e corrigido; volta para revisão humana"
+  }
+ ]
+}

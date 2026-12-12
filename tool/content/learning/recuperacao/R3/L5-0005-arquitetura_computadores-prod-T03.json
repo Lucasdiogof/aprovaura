@@ -1,0 +1,87 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-arquitetura_computadores-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 68 palavras reescrito como unidade completa do nó 'Entrada/saída e barramentos', usando o texto anterior só como roteiro",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-arquitetura_computadores-prod-T03.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Computer Organization and Design RISC-V Edition: the hardware/software interface. 2nd ed. Morgan Kaufmann/Elsevier, 2020",
+    "citation": "cap. 1 (desempenho, equação do tempo de CPU, Lei de Amdahl), cap. 4 (pipeline e conflitos), cap. 5 (hierarquia de memória, cache, RAID)",
+    "url": "https://shop.elsevier.com/books/computer-organization-and-design/patterson/978-0-12-820331-6",
+    "isbn": "978-0-12-820331-6",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra, edição e ISBN conferidos no catálogo da Elsevier; conteúdo por capítulo não conferido online"
+    }
+   },
+   {
+    "source": "TANENBAUM, A. S.; AUSTIN, T. Structured Computer Organization. 6th ed. Pearson, 2013 (ed. pt: Organização Estruturada de Computadores)",
+    "citation": "barramentos, E/S, interrupções e DMA; discos e RAID",
+    "url": "https://www.pearson.com/store/en-ca/p/structured-computer-organization/P200000003183",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "rodada_refs_2026-12-10",
+     "nota": "obra conferida na rodada anterior; seções sobre E/S não conferidas"
+    }
+   },
+   {
+    "source": "PATTERSON, D. A.; GIBSON, G.; KATZ, R. H. A case for redundant arrays of inexpensive disks (RAID). Proceedings of ACM SIGMOD, 1988. DOI 10.1145/50202.50214",
+    "citation": "artigo que propôs os níveis de RAID",
+    "url": "https://doi.org/10.1145/50202.50214",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "http_status",
+     "nota": "DOI resolve para a ACM Digital Library; página do artigo não lida"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-arquitetura_computadores-prod-T03",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa (68 → ~900 palavras): polling, interrupção, DMA, barramentos e vazão, tempo de acesso a disco, RAID 0/1/5/6",
+   "fórmulas em LaTeX (latência rotacional antes como '60/rpm/2')",
+   "4 exemplos conferidos em Python (1,6 GB/s; 9,19 ms; 0,04% da CPU; 8/6/4 TB)",
+   "alerta de que RAID não substitui backup; nota sobre SSD e PCI Express",
+   "referência só de banca trocada por Patterson-Hennessy, Tanenbaum-Austin e o artigo original do RAID; categoria 'concurso' preenchida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI)",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

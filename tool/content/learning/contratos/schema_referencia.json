@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aprovaura.app/contratos/learning/1/schema_referencia.json",
+  "title": "Referência bibliográfica/normativa",
+  "description": "Objeto usado em `references[]` de fichas e flashcards. Espelha o que o importador grava (`source`, `citation`, `url`); `isbn`, `type`, `verified` e `verificacao` são preservados no jsonb `refs` pelo importador.",
+  "x-contract-version": "1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source",
+    "citation"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 600,
+      "description": "Nome da obra/norma/órgão."
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 600,
+      "description": "Citação precisa (artigo, página, capítulo)."
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 600,
+      "x-codigo": "REF_URL_NAO_HTTPS",
+      "description": "URL https. Obrigatória para type legislacao|norma_oficial|site_oficial|artigo."
+    },
+    "type": {
+      "enum": [
+        "legislacao",
+        "norma_oficial",
+        "site_oficial",
+        "artigo",
+        "livro",
+        "curricular",
+        "outro"
+      ],
+      "x-since": "1.0",
+      "description": "Tipo da fonte; define se `url` é obrigatória. Padrão: outro."
+    },
+    "verified": {
+      "enum": [
+        "nao_verificada",
+        "verificada",
+        "parcial"
+      ],
+      "description": "Se a fonte foi conferida (não substitui revisão humana)."
+    },
+    "verificacao": {
+      "type": "object",
+      "description": "Registro da conferencia (formato real dos seeds): data (AAAA-MM-DD), metodo (websearch|webfetch|...), situacao (verificada|parcial|...), nota e evidencia[] (URLs). Preservado integralmente pelo importador em theory_sheets.refs.",
+      "properties": {
+        "data": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "metodo": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "situacao": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "nota": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "evidencia": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 600
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "isbn": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "ISBN quando a fonte e livro (aceito como alternativa a URL, como no importador)."
+    }
+  }
+}

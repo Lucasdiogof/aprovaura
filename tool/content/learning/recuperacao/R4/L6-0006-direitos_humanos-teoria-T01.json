@@ -1,0 +1,70 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-direitos_humanos-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima (exemplos, erros, resumo), referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-direitos_humanos-teoria-T01.md",
+  "references": [
+   {
+    "source": "Declaração Universal dos Direitos Humanos (ONU, Res. 217 A (III), 10/12/1948)",
+    "citation": "arts. 1, 2, 3 e 7",
+    "url": "https://brasil.un.org/pt-br/91601-declara%C3%A7%C3%A3o-universal-dos-direitos-humanos",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://brasil.un.org/pt-br/91601-declara%C3%A7%C3%A3o-universal-dos-direitos-humanos"
+     ],
+     "nota": "data e resolução confirmadas na página da ONU Brasil; texto dos artigos não exibido na página (un.org e ohchr.org retornaram 403); conteúdo dos artigos não conferido nesta sessão"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "arts. 1º, III; 4º, II; 5º, §§2º e 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "redação vigente conferida; §3º incluído pela EC 45/2004"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-direitos_humanos-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "incluídos 'Exemplos resolvidos' (3), 'Erros comuns' (5) e 'Em resumo'",
+   "explicada a distinção declaração x tratado; data e resolução da DUDH (10/12/1948, Res. 217 A (III))",
+   "removido o trecho de escopo ('não trata do status...') que era meta-texto"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "conferir paráfrase dos arts. 1, 2, 3 e 7 da DUDH no texto oficial em português"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo da CF no Planalto; DUDH parcial; estrutura completada"
+  }
+ ]
+}

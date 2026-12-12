@@ -1,0 +1,62 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-gestao_pessoas-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_pessoas-teoria-T02.md",
+  "references": [
+   {
+    "source": "CHIAVENATO, I. Gestão de Pessoas: o novo papel da gestão do talento humano. Barueri: Atlas/GEN",
+    "citation": "Treinamento e desenvolvimento",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_*.json)",
+     "nota": "obra conferida; capítulo e edição não"
+    }
+   },
+   {
+    "source": "KIRKPATRICK, D. L.; KIRKPATRICK, J. D. Evaluating Training Programs: The Four Levels. 3. ed. San Francisco: Berrett-Koehler, 2006",
+    "citation": "Os quatro níveis de avaliação",
+    "isbn": "9781576753484",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_*.json)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_pessoas-teoria-T02",
+  "base": "theory_seed_final.json",
+  "fundidas": [
+   "L6-T-gestao_pessoas-compl-03"
+  ],
+  "mudancas": [
+   "'Exemplo resolvido' (Kirkpatrick + LNT), 'Erros comuns' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

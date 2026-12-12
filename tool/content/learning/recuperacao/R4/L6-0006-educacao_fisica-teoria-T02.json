@@ -1,0 +1,76 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-educacao_fisica-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão de conteúdo normativo; CF arts. 6º e 217 conferidos no texto compilado do Planalto; Lei Geral do Esporte (Lei 14.597/2023) incorporada; meta-texto removido da referência; estrutura mínima completada",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-educacao_fisica-teoria-T02.md",
+  "references": [
+   {
+    "source": "BRASIL. Constituição da República Federativa do Brasil de 1988 (texto compilado). Planalto",
+    "citation": "Art. 6º, caput (lazer entre os direitos sociais; redação da EC nº 90/2015) e art. 217, caput, incisos I a IV e § 3º (fomento a práticas desportivas formais e não formais; incentivo ao lazer como promoção social)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"],
+     "nota": "texto compilado lido nesta data: art. 6º caput com a nota da EC 90/2015; art. 217 caput, incisos I-IV e §§ 1º-3º"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 14.597, de 14 de junho de 2023. Institui a Lei Geral do Esporte. Planalto",
+    "citation": "Art. 3º, caput e § 1º (direito à prática esportiva; promoção de atividades físicas como dever do Estado) e arts. 4º a 7º (níveis: formação esportiva, excelência esportiva, esporte para toda a vida)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14597.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14597.htm"],
+     "nota": "texto do Planalto lido nesta data (arts. 1º a 7º); há vetos e vetos derrubados em outros dispositivos e alterações posteriores (Leis 14.911/2024 e 15.041/2024) que não afetam os artigos citados"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 9.615, de 24 de março de 1998 (texto consolidado). Planalto",
+    "citation": "Art. 3º: manifestações do desporto (educacional, de participação, de rendimento e de formação), divisão ainda usada em livros",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9615consol.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/leis/l9615consol.htm"],
+     "nota": "art. 3º lido sem anotação de revogação no trecho; a relação de vigência com a Lei 14.597/2023 (revogações nas disposições finais) não foi lida, por isso o corpo não afirma revogação"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-educacao_fisica-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "meta-texto 'REVISÃO HUMANA NECESSÁRIA' removido da referência; BNCC genérica sem URL substituída por normas oficiais",
+   "art. 6º completado (lista de direitos sociais com transporte, EC 90/2015); art. 217 detalhado (incisos I-IV e § 3º)",
+   "Lei Geral do Esporte (2023) incorporada: direito à prática e níveis formação/excelência/esporte para toda a vida",
+   "classificação educacional/participação/rendimento atribuída à Lei 9.615/1998, sem afirmar revogação",
+   "Exemplo resolvido, Erros comuns e Em resumo novos; expires_at do seed mantido"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana jurídica (vigência da norma: CF arts. 6º e 217; Lei 14.597/2023; situação da Lei 9.615/1998 após a Lei Geral do Esporte)",
+   "revisão humana (perfil: Educação Física / políticas públicas de esporte e lazer)"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "normas conferidas no Planalto nesta data; Lei Geral do Esporte incluída; volta para revisão humana jurídica"}
+ ]
+}

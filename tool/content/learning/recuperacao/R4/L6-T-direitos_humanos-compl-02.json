@@ -1,0 +1,70 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-direitos_humanos-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência dos dispositivos da CADH, estrutura de exemplo resolvido (exemplo, erros, dica)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-direitos_humanos-compl-02.md",
+  "references": [
+   {
+    "source": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992)",
+    "citation": "arts. 5.2, 7.5, 25.1, 44, 45, 46.1, 61.1, 61.2, 62",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"
+     ],
+     "nota": "texto da Convenção anexo ao decreto lido; dispositivos citados conferidos; data 6/11/1992 e declaração interpretativa (art. 2º) confirmadas"
+    }
+   },
+   {
+    "source": "Decreto 4.463/2002 (reconhecimento da competência da Corte IDH)",
+    "citation": "art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm"
+     ],
+     "nota": "data 8/11/2002, reserva de reciprocidade, fatos posteriores a 10/12/1998 e depósito em 10/12/1998 confirmados"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-direitos_humanos-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "estrutura ajustada: 'Exemplo resolvido', 'Erros comuns', 'Dica de prova'",
+   "removida a menção a conexões com outros nós (meta-texto)",
+   "variação temporal reescrita sem afirmar a tese de violações contínuas (não verificada)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "competência temporal da Corte sobre violações contínuas iniciadas antes de 10/12/1998: não abordada; avaliar se convém incluir com jurisprudência da Corte"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "CADH e Decreto 4.463/2002 conferidos no Planalto"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-gestao_projetos-compl-04",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "nó 'Riscos e qualidade' sem ficha-mãe: o resumo é promovido a ficha completa do nó (kind ficha, novo título), cobrindo também qualidade",
+ "ficha": {
+  "body_md_arquivo": "L6-T-gestao_projetos-compl-04.md",
+  "kind": "ficha",
+  "title": "Riscos e qualidade em projetos: processo, respostas, reservas e custo da qualidade",
+  "references": [
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE. Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK). 6. ed. Newtown Square: PMI, 2017",
+    "citation": "Cap. 11 (gerenciamento dos riscos: processos, respostas a ameaças e oportunidades, reservas) e cap. 8 (gerenciamento da qualidade)",
+    "isbn": "978-1-62825-192-0",
+    "url": "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=5006329"
+     ],
+     "nota": "ISBN da edição em português conferido em ficha catalográfica (USP) e catálogo do PMI; capítulos não lidos página a página; há 7. ed. (2021) e 8. ed. (2025)"
+    }
+   },
+   {
+    "source": "TRIBUNAL DE CONTAS DA UNIÃO. Referencial Básico de Gestão de Riscos. Brasília: TCU/Segecex, 2018",
+    "citation": "Conceitos de risco inerente e residual, respostas a riscos e glossário",
+    "url": "https://portal.tcu.gov.br/data/files/21/96/61/6E/05A1F6107AD96FE6F18818A8/Referencial_basico_gestao_riscos.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://portal.tcu.gov.br/data/files/21/96/61/6E/05A1F6107AD96FE6F18818A8/Referencial_basico_gestao_riscos.pdf"
+     ],
+     "nota": "PDF oficial lido nos trechos de respostas e glossário"
+    }
+   },
+   {
+    "source": "Material de apoio sobre o Guia PMBOK 6. ed. (respostas a riscos)",
+    "citation": "Estratégias para ameaças (escalar, prevenir, transferir, mitigar, aceitar) e oportunidades (escalar, explorar, compartilhar, melhorar, aceitar)",
+    "url": "https://oreilly.com/library/view/q-as/9781628254624/q_chapter11.xhtml",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://oreilly.com/library/view/q-as/9781628254624/q_chapter11.xhtml"
+     ],
+     "nota": "fonte secundária (livro de questões do PMI); lista das estratégias coincide em várias fontes; texto do PMBOK não lido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-gestao_projetos-compl-04",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita como ficha completa (resumo de 64 palavras usado só como roteiro)",
+   "correção: respostas do PMBOK 6 incluem 'escalar' (ameaças e oportunidades), ausente no rascunho",
+   "reservas: contingência dentro da linha de base de custos, gerencial fora",
+   "seção de qualidade nova (qualidade x grau, 3 processos, custo da qualidade), pois o nó é 'Riscos e qualidade'",
+   "exemplos com VME e priorização (contas conferidas com Python) e custo da qualidade"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão de IA não equivale a revisão humana",
+   "ia_rodada_2 pendente",
+   "PMBOK cap. 8 e 11 não lidos diretamente (ISBN conferido)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R3: resumo promovido a ficha do nó (reclassificar resumo → ficha); nenhum outro complemento curto no nó 'Riscos e qualidade' nos lotes"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "não normativa → estado revisada_ia"
+  }
+ ]
+}

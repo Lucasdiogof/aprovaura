@@ -1,0 +1,116 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L5-0005-logistica-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "retida por referência só de banca: referências didáticas verificáveis, revisão do conteúdo e estrutura completa",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-logistica-teoria-T01.md",
+  "references": [
+   {
+    "source": "BALLOU, Ronald H. Gerenciamento da cadeia de suprimentos/logística empresarial. 5. ed. Porto Alegre: Bookman, 2006",
+    "citation": "conceito de logística e de gerenciamento da cadeia de suprimentos; fluxos e etapas (suprimentos, produção, distribuição)",
+    "isbn": "9788560031467",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/73180/gerenciamento-da-cadeia-de-suprimentos"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos no catálogo Minha Biblioteca (ISBN impresso 9788560031467; digital 9788536305912)"
+    }
+   },
+   {
+    "source": "LEE, Hau L.; PADMANABHAN, V.; WHANG, Seungjin. The bullwhip effect in supply chains. Sloan Management Review, v. 38, n. 3, p. 93-102, 1997",
+    "citation": "causas do efeito chicote (previsão sobre pedidos, lotes, flutuação de preços, racionamento) e formas de mitigação",
+    "url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains",
+      "https://www.proquest.com/scholarly-journals/bullwhip-effect-supply-chains/docview/1302988731/se-2"
+     ],
+     "nota": "periódico, volume, número e páginas conferidos (MIT Sloan Review e ProQuest)"
+    }
+   },
+   {
+    "source": "FISHER, Marshall L. What is the right supply chain for your product? Harvard Business Review, v. 75, n. 2, mar./abr. 1997",
+    "citation": "produtos funcionais x inovadores e cadeias eficientes x responsivas",
+    "url": "https://hbr.org/1997/03/what-is-the-right-supply-chain-for-your-product",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://hbr.org/1997/03/what-is-the-right-supply-chain-for-your-product"
+     ],
+     "nota": "autor, título e edição (mar./abr. 1997) conferidos na página da HBR; o resumo público não detalha o quadro funcional x inovador, conferido pelo conhecimento da obra"
+    }
+   },
+   {
+    "source": "CHOPRA, Sunil; MEINDL, Peter. Gestão da cadeia de suprimentos: estratégia, planejamento e operações. 6. ed. São Paulo: Pearson, 2016",
+    "citation": "ajuste estratégico entre incerteza da demanda e responsividade da cadeia; coordenação e efeito chicote",
+    "isbn": "9788543004747",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/gestao-da-cadeia-de-suprimentos-estrategia-planejamento-e-operacoes-6-ed-2016-chopra-sunil-meindl-peter-9788543004747"
+     ],
+     "nota": "conferido por busca (listagem de livraria); pendência de conferência humana no catálogo do editor"
+    }
+   },
+   {
+    "source": "BOWERSOX, Donald J.; CLOSS, David J.; COOPER, M. Bixby; BOWERSOX, John C. Gestão logística da cadeia de suprimentos. 4. ed. Porto Alegre: AMGH, 2014",
+    "citation": "desempenho logístico e pedido perfeito",
+    "isbn": "9788580553178",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/gestao-logistica-da-cadeia-de-suprimentos-4-ed-2014-cooper-m-bixby-closs-david-j-bowersox-donald-j-bowersox-john-c-9788580553178"
+     ],
+     "nota": "ISBN e edição conferidos por busca em listagens de livrarias; editora/ano sem página do editor; pendência de conferência humana na folha de rosto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-logistica-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "referência só de banca removida (parecer refs: 'remover'); 5 referências didáticas/primárias com edição, ISBN ou periódico",
+   "estrutura completa: Ideia central, desenvolvimento em 3 seções, 2 exemplos resolvidos com cálculo, erros comuns, como cai, resumo",
+   "parágrafos densos quebrados em listas (problema apontado no parecer)",
+   "exemplos novos: amplificação do efeito chicote e fill rate/pedido perfeito, contas conferidas em Python",
+   "título sem alteração"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/logística)",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "recuperação R2 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-dir-financeiro-0001",
+  "acao": "nova",
+  "motivo": "Cobrir matéria ainda sem conteúdo teórico no inventário recuperado.",
+  "ficha": {
+    "slug": "direito-financeiro-estagios-despesa-publica",
+    "subject": "dir_financeiro",
+    "title": "Despesa pública: empenho, liquidação e pagamento",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "1dbe4eca-a7b4-7bee-f187-5bbab1978ac3",
+    "body_md_arquivo": "N6-dir-financeiro-0001.md",
+    "expires_at": "2027-12-10",
+    "references": [
+      {
+        "source": "Presidência da República",
+        "citation": "Lei nº 4.320/1964, arts. 58 a 65, texto compilado.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Conferência de trechos pertinentes da página institucional",
+          "nota": "Conferida a disciplina legal da execução da despesa; revisão jurídica independente pendente."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "revisao_humana_pendente",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial integral e revisão independente.",
+      "Revisão jurídica humana e conferência de vigência antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original com referências institucionais verificadas."
+    }
+  ]
+}

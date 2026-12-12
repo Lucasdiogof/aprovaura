@@ -1,0 +1,94 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-contabilidade_custos-prod-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 62 palavras reescrito como ficha completa do nó Custeio por absorção e variável",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-contabilidade_custos-prod-T02.md",
+  "references": [
+   {
+    "source": "Comitê de Pronunciamentos Contábeis (CPC)",
+    "citation": "Pronunciamento Técnico CPC 16 (R1) — Estoques (correlação IAS 2; aprovado pela CVM e pelo CFC como NBC TG 16 (R1)): custos de transformação, alocação dos custos fixos indiretos pela capacidade normal e ociosidade no resultado",
+    "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47"
+     ],
+     "nota": "página oficial do pronunciamento conferida (CPC 16 (R1), Deliberação CVM 575/09, NBC TG 16 (R1)); o texto dos itens sobre capacidade normal foi conferido só por busca em fontes secundárias, não no PDF oficial"
+    }
+   },
+   {
+    "source": "Livro didático (GEN Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 12. ed. São Paulo: GEN Atlas, 2025. 584 p.",
+    "isbn": "9786559776542",
+    "url": "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos em catálogo de livraria; capítulos não lidos (obra protegida)"
+    }
+   },
+   {
+    "source": "Livro didático (Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 11. ed. São Paulo: Atlas, 2018.",
+    "isbn": "9788597017816",
+    "url": "https://openlibrary.org/books/OL35665452M",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://openlibrary.org/books/OL35665452M",
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-847343/p"
+     ],
+     "nota": "ISBN 9788597017816 conferido no Open Library e no catálogo da livraria (11ª ed., 2018); edição anterior à 12ª"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-contabilidade_custos-prod-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa",
+   "base normativa do custeio por absorção pelo CPC 16 (R1), com capacidade normal e ociosidade no resultado",
+   "fórmula geral da diferença de lucros pelo custo fixo nos estoques (corrige a regra simplificada do texto anterior, que valia só com custo fixo unitário constante)",
+   "2 exemplos numéricos (produção > vendas e vendas > produção) conferidos em Python",
+   "expires_at por citar pronunciamento contábil",
+   "palavras 62 -> 743"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "conferir no PDF oficial do CPC 16 (R1) os itens 12, 13 e 16 (capacidade normal, ociosidade, desperdícios anormais)",
+   "legislação fiscal (custo integrado de produção no RIR/2018) não citada; avaliar se o nó deve tratá-la",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "reescrita como ficha completa do nó; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisao_humana_pendente"
+  }
+ ]
+}

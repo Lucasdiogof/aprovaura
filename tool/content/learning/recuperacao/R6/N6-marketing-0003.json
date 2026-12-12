@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-marketing-0003",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura de conteúdo teórico.",
+  "ficha": {
+    "slug": "marketing-comportamento-consumidor-decisao-compra",
+    "subject": "marketing",
+    "title": "Comportamento do consumidor e decisão de compra",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "fb330724-2e9e-4b20-a265-d1f6f5f577a3",
+    "body_md_arquivo": "N6-marketing-0003.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Principles of Marketing, seção 3.3 — The Consumer Purchasing Decision Process.",
+        "url": "https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da seção institucional; redação original, sem transcrição",
+          "nota": "Modelo de cinco etapas e possibilidade de simplificação do processo."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Principles of Marketing, seção 3.2 — Factors That Influence Consumer Buying Behavior.",
+        "url": "https://openstax.org/books/principles-marketing/pages/3-2-factors-that-influence-consumer-buying-behavior",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da seção institucional; redação original, sem transcrição",
+          "nota": "Influências sociais, pessoais, culturais e psicológicas."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Validar no pipeline completo; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação de explicação e exemplo originais; consulta parcial a fontes institucionais."
+    }
+  ]
+}

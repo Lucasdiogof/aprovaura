@@ -1,0 +1,13 @@
+{
+ "rpc": "record_track_step_progress",
+ "as": "aluno_1",
+ "note": "PostgREST 14.18 real; etapa 3 bloqueada (pre-requisitos 1 e 2 pendentes)",
+ "params": {
+  "p_step_id": "fd43890c-405c-4f52-b008-0a77cb295468",
+  "p_event": "theory_done",
+  "p_locale": "pt-BR"
+ },
+ "status": 409,
+ "content_type": "application/json; charset=utf-8",
+ "raw": "{\"code\":\"PT409\",\"details\":\"missing_positions=1,2\",\"hint\":null,\"message\":\"step_locked\"}"
+}

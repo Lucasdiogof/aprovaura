@@ -1,0 +1,87 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-sociologia-compl-06",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o complemento curto de erros comuns a texto completo do nó Gênero e desigualdade, com dados oficiais datados e referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-sociologia-compl-06.md",
+  "title": "Gênero e desigualdade: conceitos e indicadores",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "IBGE, Agência de Notícias: Mulheres pretas ou pardas gastam mais tempo em tarefas domésticas, participam menos do mercado de trabalho e são mais afetadas pela pobreza (08/03/2024), sobre Estatísticas de Gênero: indicadores sociais das mulheres no Brasil, 3ª edição",
+    "citation": "dados de 2022: 21,3 horas semanais de afazeres domésticos e/ou cuidado de pessoas para mulheres e 11,7 para homens; rendimento das mulheres equivalente a 78,9% do dos homens; recortes por cor ou raça",
+    "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-noticias/39358-mulheres-pretas-ou-pardas-gastam-mais-tempo-em-tarefas-domesticas-participam-menos-do-mercado-de-trabalho-e-sao-mais-afetadas-pela-pobreza.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://agenciadenoticias.ibge.gov.br/pt/agencia-noticias/39358-mulheres-pretas-ou-pardas-gastam-mais-tempo-em-tarefas-domesticas-participam-menos-do-mercado-de-trabalho-e-sao-mais-afetadas-pela-pobreza.html?lang=pt-BR",
+      "https://educa.ibge.gov.br/jovens/materias-especiais/22052-as-mulheres-do-brasil",
+      "https://www.ibge.gov.br/estatisticas/multidominio/genero/20163-estatisticas-de-genero-indicadores-sociais-das-mulheres-no-brasil.html"
+     ],
+     "nota": "valores 21,3 h, 11,7 h e 78,9% (ano de referência 2022) conferidos nos trechos do próprio IBGE (Agência e IBGE Educa) exibidos na busca; páginas do IBGE retornam 403 a acesso automatizado."
+    }
+   },
+   {
+    "source": "Scott, Joan W. Gender: A Useful Category of Historical Analysis. The American Historical Review, v. 91, n. 5, p. 1053-1075, dez. 1986. DOI 10.2307/1864376",
+    "citation": "gênero como categoria de análise das relações de poder, com dimensões simbólica, normativa, institucional/política e de identidade",
+    "url": "https://doi.org/10.2307/1864376",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.ias.edu/ideas/2014/plumauzille-scott"
+     ],
+     "nota": "volume, número, páginas e identificador JSTOR 1864376 conferidos por busca; o DOI não foi aberto diretamente"
+    }
+   },
+   {
+    "source": "Crenshaw, Kimberlé. Demarginalizing the Intersection of Race and Sex. University of Chicago Legal Forum, v. 1989, n. 1",
+    "citation": "origem do termo interseccionalidade (1989)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "nenhum",
+     "nota": "artigo clássico, citado amplamente; página do periódico não aberta nesta data"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-sociologia-compl-06",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; texto reescrito como explicação completa do nó, em tom descritivo",
+   "seções novas: gênero como categoria de análise (Scott, 1986), divisão sexual do trabalho, indicadores oficiais do IBGE com ano de referência, interseccionalidade (Crenshaw, 1989)",
+   "dados numéricos apenas do IBGE (3ª ed., 2024, dados de 2022)",
+   "exemplo resolvido autoral, Como cai na prova e Em resumo",
+   "3 referências (1 verificada, 2 parciais)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Sociologia)",
+   "atualizar os indicadores quando o IBGE publicar nova edição das Estatísticas de Gênero",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; indicadores conferidos em publicações do IBGE"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-governanca_controle-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA (nunca passou) sobre a versão fundida do R5 e resolução dos verificar_fonte (TCU, IIA, normas federais)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-governanca_controle-teoria-T02.md",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "TRIBUNAL DE CONTAS DA UNIÃO. Referencial Básico de Gestão de Riscos. Brasília: TCU/Segecex, 2018",
+    "citation": "Respostas a riscos (evitar, mitigar, compartilhar/transferir, aceitar/tolerar); risco inerente e residual; apetite a risco",
+    "url": "https://portal.tcu.gov.br/data/files/21/96/61/6E/05A1F6107AD96FE6F18818A8/Referencial_basico_gestao_riscos.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://portal.tcu.gov.br/data/files/21/96/61/6E/05A1F6107AD96FE6F18818A8/Referencial_basico_gestao_riscos.pdf"
+     ],
+     "nota": "PDF oficial (abril de 2018, 154 p.) baixado e lido nos trechos de respostas a riscos e glossário"
+    }
+   },
+   {
+    "source": "THE INSTITUTE OF INTERNAL AUDITORS (IIA). Modelo das Três Linhas: Avaliação e Consultoria em Apoio à Governança Eficaz. Declaração de Posicionamento, 2026",
+    "citation": "Papéis da primeira, segunda e terceira linhas; prestadores externos fora das linhas (publicada em 8/7/2026; substitui o position paper de 2020)",
+    "url": "https://www.theiia.org/en/resources/statements-of-position/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.theiia.org/en/resources/statements-of-position/",
+      "https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_br.pdf"
+     ],
+     "nota": "página de declarações e PDF em português lidos (sumário executivo e seção de outros prestadores)"
+    }
+   },
+   {
+    "source": "COSO. Internal Control: Integrated Framework (2013); Enterprise Risk Management: Integrating with Strategy and Performance",
+    "citation": "Cinco componentes do controle interno; integração de riscos à estratégia",
+    "url": "https://www.coso.org/guidance-on-ic",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.coso.org/guidance-on-ic",
+      "https://www.coso.org/enterprise-risk-management"
+     ],
+     "nota": "títulos e ano de 2013 confirmados nas páginas do COSO; lista dos cinco componentes e ano do ERM (2017) não exibidos nas páginas lidas"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto nº 9.203, de 22 de novembro de 2017 (política de governança da administração pública federal), art. 17",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm"
+     ],
+     "nota": "texto compilado lido; dispositivos citados sem nota de alteração (o Decreto 9.901/2019 alterou outros artigos); decreto vigente"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos), art. 169, I a III e §§1º a 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm"
+     ],
+     "nota": "art. 169 lido; sem nota de alteração"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-governanca_controle-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L2-gestao_lic-teo-02",
+   "L6-T-governanca_controle-compl-01"
+  ],
+  "mudancas": [
+   "verificar_fonte resolvidos: Referencial de Gestão de Riscos do TCU (2018) lido; Decreto 9.203 art. 17 e Lei 14.133 art. 169 relidos",
+   "IIA atualizado: Declaração de Posicionamento de julho de 2026 substitui o paper de 2020 (a nota do R5 dizia apenas 'substituída')",
+   "respostas a riscos alinhadas ao TCU (aceitar/tolerar, combináveis); art. 17 com princípios; art. 169 §3º",
+   "parágrafo sobre COSO (2013 e ERM) e ISO 31000; exemplo 5 (terceira linha do IIA)",
+   "IN Conjunta MP/CGU 1/2016 não usada no corpo (não conferida nesta rodada)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico)",
+   "revisão humana (perfil: contábil-auditoria) para o trecho IIA/COSO",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "COSO: componentes e ano do ERM conferidos só parcialmente",
+   "IN Conjunta MP/CGU 1/2016: vigência não checada; fora do corpo"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R4); base = recuperacao/R5; fundidas copiadas do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte_2 resolvido: TCU 2018 e IIA 2026 lidos; decisão de não citar a IN 1/2016 por falta de checagem de vigência"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "correção: referência ao IIA de 2020 substituída pela declaração de 2026, mantendo a nota histórica no corpo"
+  }
+ ]
+}

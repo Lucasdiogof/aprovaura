@@ -1,0 +1,78 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-literatura-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (Orpheu 1915, Mensagem 1934) e estrutura de exemplo resolvido",
+ "ficha": {
+  "body_md_arquivo": "L6-T-literatura-compl-02.md",
+  "references": [
+   {
+    "source": "GAGLIARDI, Caio (org.). Introdução a: PESSOA, Fernando. Mensagem. São Paulo: Hedra. PDF no portal Estudos Pessoanos (FFLCH-USP)",
+    "citation": "Cronologia: colaboração em Orpheu; heterônimos Caeiro, Campos e Reis e o ortônimo; Mensagem (Lisboa, Parceria António Maria Pereira, 1934) como único livro publicado em vida em português, além dos English poems (1918, 1921)",
+    "url": "https://estudospessoanos.fflch.usp.br/sites/estudospessoanos.fflch.usp.br/files/CG_Intro_Mensagem.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "PDF aberto e texto extraído nesta data; confirma Mensagem 1934, os livros em inglês e a criação dos heterônimos"
+    }
+   },
+   {
+    "source": "Biblioteca Nacional de Portugal. Orpheu: revista trimestral de literatura, n. 1 (jan.–mar. 1915) e n. 2 (abr.–jun. 1915). BND, purl.pt/12089",
+    "citation": "Datação da revista Orpheu (dois números em 1915)",
+    "url": "https://bndigital.bnportugal.gov.pt/en/serials/item/7044-orpheu",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "registro do catálogo da BNP localizado nesta data com as datas dos dois números; digitalização de acesso restrito à rede interna da BNP"
+    }
+   },
+   {
+    "source": "MOISÉS, Massaud. A literatura portuguesa. São Paulo: Cultrix",
+    "citation": "Capítulo sobre o Modernismo português: Pessoa ortônimo e heterônimos",
+    "isbn": "978-85-316-0231-3",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra e ISBN (edição de 2010) localizados só em listagem comercial/catalográfica; capítulo e página não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-literatura-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "datas conferidas (Orpheu 1915, Mensagem 1934); acrescentado que Pessoa publicou também livros em inglês",
+   "Campos: incluída a fase inicial decadentista",
+   "exemplos reescritos como trechos autorais (paráfrase, sem verso literal) e exemplo 3 (Reis) novo",
+   "erros comuns ampliados para 4; 'Estratégia' virou 'Dica de prova'",
+   "referência genérica 'Mensagem (1934)' substituída por fontes verificáveis"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Literatura portuguesa)",
+   "Arquivo Pessoa (arquivopessoa.net) recusou conexão nesta data; pode substituir a referência comercial",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "datas e caracterização dos heterônimos conferidas por web; estrutura completada"
+  }
+ ]
+}

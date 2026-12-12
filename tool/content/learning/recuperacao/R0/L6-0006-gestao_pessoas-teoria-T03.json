@@ -1,0 +1,113 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-gestao_pessoas-teoria-T03",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "R0 reaberto pelo R5 (alvo de fusão): rodada 2 de revisão IA; título passa a cobrir o nó (comportamento organizacional e clima), não só motivação",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_pessoas-teoria-T03.md",
+  "title": "Motivação, cultura e clima organizacional: Maslow, Herzberg e o ambiente de trabalho",
+  "references": [
+   {
+    "source": "MASLOW, A. H.",
+    "citation": "A Theory of Human Motivation. Psychological Review, v. 50, n. 4, p. 370-396, 1943",
+    "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://psychclassics.yorku.ca/Maslow/motivation.htm"
+     ],
+     "nota": "título, periódico, volume, páginas e ano conferidos na reprodução da York University"
+    }
+   },
+   {
+    "source": "HERZBERG, F.; MAUSNER, B.; SNYDERMAN, B. B.",
+    "citation": "The Motivation to Work. 2. ed. New York: Wiley, 1959",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://econbiz.de/Record/the-motivation-to-work-herzberg-frederick/10000052347",
+      "https://libcat.library.tamu.edu/Record/in00004804277"
+     ],
+     "nota": "obra, editora e ano conferidos em catálogos de biblioteca (registros indicam 2. ed., 1959); teoria dos dois fatores é o objeto da obra"
+    }
+   },
+   {
+    "source": "SCHEIN, E. H.; SCHEIN, P. Organizational Culture and Leadership. 5. ed. Hoboken: Wiley, 2017",
+    "citation": "Conceito de cultura organizacional e os três níveis (artefatos, valores declarados, pressupostos básicos)",
+    "isbn": "9781119212041",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.oreilly.com/library/view/organizational-culture-and/9781119212041/",
+      "https://lib.ecu.edu/catalog-preview/catalog/2528879"
+     ],
+     "nota": "ISBN, edição e ano conferidos em catálogos; resolve a pendência do R5 (clima/cultura sem referência específica) para a parte de cultura"
+    }
+   },
+   {
+    "source": "ROBBINS, S. P.; JUDGE, T. A. Organizational Behavior. 18. ed. Hoboken: Pearson, 2019",
+    "citation": "Motivação (teorias de conteúdo e de processo), cultura e atitudes no trabalho",
+    "isbn": "9780136879619",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://pearson.com/store/p/organizational-behavior/P200000006036/9780136879619"
+     ],
+     "nota": "edição e ISBN conferidos na página da editora; capítulos não conferidos; há tradução brasileira (Pearson, 18. ed.) com ISBN não localizado"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_pessoas-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-gestao_pessoas-compl-04"
+  ],
+  "mudancas": [
+   "título alterado para refletir o nó: motivação, cultura e clima",
+   "seção de cultura expandida (definição e três camadas: artefatos, valores declarados, pressupostos básicos) e de clima (pesquisa de clima, sinais, devolutiva)",
+   "teorias de processo (expectativa, equidade) explicadas; passo 5 do exemplo distingue clima e cultura",
+   "Chiavenato genérico substituído por Schein (cultura) e Robbins e Judge (comportamento organizacional), resolvendo a pendência do R5"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R0"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "clima organizacional sustentado por Robbins e Judge (parcial, capítulo não conferido); revisor pode indicar fonte nacional específica sobre pesquisa de clima"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 independente sobre a versão fundida do R5 (recuperacao/R5): conteúdo revisado e enriquecido até a faixa de ficha intermediária"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "bibliografia refeita com ISBN/URL conferidos por web (pedido do R0: URL/ISBN nas referências); fundidas do R5 copiadas sem alteração"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "pendência do R5 'clima/cultura sem referência específica' tratada com Schein (verificada) e Robbins e Judge (parcial)"
+  }
+ ]
+}

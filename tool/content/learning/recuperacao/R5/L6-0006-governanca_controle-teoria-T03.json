@@ -1,0 +1,79 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-governanca_controle-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-governanca_controle-teoria-T03.md",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Lei 12.846/2013 (Lei Anticorrupção), arts. 1º, 2º, 3º, 5º, 6º, 7º, VIII, 16 e 19",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto 11.129/2022 (regulamenta a Lei 12.846/2013), arts. 56, 57 e 70",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11129.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Controladoria-Geral da União",
+    "citation": "Programa de Integridade: diretrizes para empresas privadas",
+    "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/programa-de-integridade-diretrizes-para-empresas-privadas.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "http_status",
+     "nota": "documento oficial disponível (HTTP 200); edição e conteúdo não lidos"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-governanca_controle-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-governanca_controle-compl-05"
+  ],
+  "mudancas": [
+   "artigos da Lei 12.846 citados (atendendo ao verificar_fonte)",
+   "Decreto 11.129/2022 (revogou o 8.420/2015)",
+   "efeitos da leniência corrigidos conforme art. 16 §2º",
+   "'Exemplo resolvido', 'Erros comuns' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão jurídica humana (conteúdo normativo)",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-educ_redoficial-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo e referências), inclusão dos dispositivos apontados pela revisão anterior e expansão até a estrutura mínima",
+ "ficha": {
+  "body_md_arquivo": "L2-educ_redoficial-teo-02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado, Planalto)",
+    "citation": "CF/88, arts. 205; 206, VI; 208, I, III, IV, VII, §§ 1º e 2º; 211, §§ 1º a 4º; 212, caput, §§ 3º e 5º; 212-A; 214, caput e VI",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "conferidos no texto compilado: 205; 206 VI; 208 I (EC 59/2009), III, IV (EC 53/2006), §§1º-2º; 211 §§1º-3º (EC 14/1996); 212 caput e §5º (EC 53/2006); 212-A XI; 214 caput (EC 59/2009). 208 VII, 211 §4º, 212 §3º e 214 VI conferidos no texto da EC 59/2009."
+    }
+   },
+   {
+    "source": "Emenda Constitucional 59, de 11 de novembro de 2009",
+    "citation": "nova redação dos arts. 208, I e VII; 211, § 4º; 212, § 3º; 214",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc59.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc59.htm"
+     ],
+     "nota": "conferido no Planalto."
+    }
+   },
+   {
+    "source": "Lei 14.934, de 25 de julho de 2024",
+    "citation": "prorroga o PNE da Lei 13.005/2014 até 31/12/2025 (art. 1º)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14934.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14934.htm"
+     ],
+     "nota": "conferido no Planalto."
+    }
+   },
+   {
+    "source": "Lei 15.388, de 14 de abril de 2026 (PNE)",
+    "citation": "art. 1º: PNE com duração de 10 anos a partir da publicação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm"
+     ],
+     "nota": "art. 1º e art. 37 (vigência na publicação) conferidos; a lei não menciona nem revoga expressamente a Lei 13.005/2014 no trecho lido (o PNE anterior já havia expirado em 31/12/2025)."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L2-educ_redoficial-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "ia_problemas atendido: art. 208, III e § 2º agora citados no texto e na referência",
+   "acrescentados art. 206, VI; art. 208, VII; art. 211, § 4º; art. 212, §§ 3º e 5º; art. 212-A (EC 108/2020); art. 214 (EC 59/2009)",
+   "PNE vigente em 12/2026: Lei 15.388/2026; PNE de 2014 prorrogado pela Lei 14.934/2024 até 31/12/2025",
+   "novas seções: Exemplo resolvido (vaga em creche/pré-escola e cálculo de 25% de R$ 10 bi), Em resumo; Erros comuns ampliado",
+   "detalhes do Fundeb deixados para a matéria de financiamento (gestão escolar) para evitar duplicidade"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "texto do art. 208, III ainda usa 'portadores de deficiência'; revisor decide se mantém a observação",
+   "jurisprudência do STF sobre creche como direito exigível não incluída (não pesquisada nesta rodada)",
+   "revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "Conteúdo correto, mas incompleto e sem PNE atualizado; normas conferidas no Planalto. revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente."
+  }
+ ]
+}

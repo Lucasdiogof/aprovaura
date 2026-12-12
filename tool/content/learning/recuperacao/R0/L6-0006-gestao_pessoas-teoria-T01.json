@@ -1,0 +1,80 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-gestao_pessoas-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R0 reaberto pelo R5 (alvo de fusão): rodada 2 de revisão IA do conteúdo fundido e bibliografia com URL/ISBN",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_pessoas-teoria-T01.md",
+  "references": [
+   {
+    "source": "CHIAVENATO, I.; CHIAVENATO, L.; BAZZOLA, C. Gestão de pessoas: o novo papel da gestão do talento humano. 6. ed. Barueri: Atlas (GEN), 2025",
+    "citation": "Avaliação do desempenho humano: métodos, fontes de avaliação e vieses do avaliador",
+    "isbn": "9786559777501",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---o-novo-papel-da-gestao-do-talento-humano-1153947/p"
+     ],
+     "nota": "edição (6. ed., 2025), editora e ISBN conferidos em catálogo de livraria; capítulo e paginação não conferidos"
+    }
+   },
+   {
+    "source": "DUTRA, J. S. Gestão de pessoas: modelo, processos, tendências e perspectivas. 2. ed. São Paulo: Atlas (GEN), 2016",
+    "citation": "Avaliação de desempenho e desenvolvimento de pessoas",
+    "isbn": "9788597003659",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---modelo--processos--tendencias-e-perspectivas-775741/p",
+      "https://www6g.senado.gov.br/institucional/biblioteca/arquivo-sumario-publicacao/A/10823"
+     ],
+     "nota": "edição (2. ed., 2016) e ISBN conferidos em catálogo de livraria; sumário no acervo do Senado; capítulo não conferido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_pessoas-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-gestao_pessoas-compl-01",
+   "L6-T-gestao_pessoas-compl-06"
+  ],
+  "mudancas": [
+   "seções novas 'Quem avalia' (chefia, autoavaliação, pares, 360 graus) e 'Métodos mais cobrados' (escalas gráficas, escolha forçada, incidentes críticos, objetivos, competências)",
+   "quinto exemplo resolvido (avaliação por objetivos) e ligação recência → incidentes críticos",
+   "'Erros comuns' reescritos no formato erro / por que atrai / correção; 'Como cai na prova' nova",
+   "referência Chiavenato com edição (6. ed., 2025) e ISBN; Dutra (2. ed., 2016) com ISBN; removida a citação sem edição"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R0"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "Chiavenato e Dutra conferidos como obra/edição/ISBN, não por capítulo (situação parcial); revisor pode indicar o capítulo"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 independente sobre a versão fundida do R5 (recuperacao/R5): conteúdo revisado e enriquecido até a faixa de ficha intermediária"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "bibliografia refeita com ISBN/URL conferidos por web (pedido do R0: URL/ISBN nas referências); fundidas do R5 copiadas sem alteração"
+  }
+ ]
+}

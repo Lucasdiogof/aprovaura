@@ -1,0 +1,36 @@
+{
+  "source_id": "EXEMPLO-adm_geral-modelo-01",
+  "slug": "exemplo-modelo-de-ficha-nao-importar",
+  "subject": "adm_geral",
+  "kind": "ficha",
+  "level": "intermediario",
+  "level_assumed": false,
+  "title": "EXEMPLO — modelo de teoria (não importar)",
+  "body_md": "## Ideia central\n\nTexto de EXEMPLO. Resuma o conceito em 2–3 frases.\n\n## Explicação\n\nExplique com linguagem didática. Fórmula em LaTeX: $a^2 + b^2 = c^2$.\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\n## Exemplo resolvido\n\nEXEMPLO: resolva passo a passo.\n\n## Erros comuns\n\n- EXEMPLO de erro frequente.\n\n## Em resumo\n\n- Ponto 1 (EXEMPLO).\n",
+  "locale": "pt-BR",
+  "categories": [
+    "concurso"
+  ],
+  "references": [
+    {
+      "source": "EXEMPLO — substitua por fonte real",
+      "citation": "SOBRENOME, Nome. Título. Cidade: Editora, ano.",
+      "url": "https://example.org/exemplo",
+      "verified": "nao_verificada"
+    }
+  ],
+  "reference_date": "2026-11-27",
+  "reference_date_assumed": false,
+  "expires_at": null,
+  "expiry_policy": null,
+  "read_minutes": 1,
+  "word_count": 60,
+  "catalog_node_id": "cc048e8a-5969-7d36-8589-df0fca226532",
+  "node_title": "Teorias da administração",
+  "topic_key": "adm_geral.teorias_administrativas",
+  "lote": "EXEMPLO",
+  "published": false,
+  "review_state": "rascunho",
+  "requires_human_review": true,
+  "_comentario": "MODELO. catalog_node_id deve ser um id real de out/catalog_nodes_cache.json. Estados: rascunho|revisada_ia|revisao_humana_pendente|aprovada (so humano). published sempre false no seed."
+}

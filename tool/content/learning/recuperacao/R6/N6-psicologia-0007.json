@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0007",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular por tópico.",
+  "ficha": {
+    "slug": "psicologia-sono-ritmos-circadianos-estagios",
+    "subject": "psicologia",
+    "title": "Sono, ritmos circadianos e estágios NREM e REM",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "d8f858ab-c8ec-0385-8fd3-2f240586f074",
+    "body_md_arquivo": "N6-psicologia-0007.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 4.1 — What Is Consciousness?",
+        "url": "https://openstax.org/books/psychology-2e/pages/4-1-what-is-consciousness",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta dos trechos pertinentes; redação e exemplo próprios.",
+          "nota": "Conferidos os ritmos circadianos e sua sincronização ambiental."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 4.3 — Stages of Sleep.",
+        "url": "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta dos trechos pertinentes; redação e exemplo próprios.",
+          "nota": "Conferidas as características gerais dos estágios NREM e REM."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial completa e revisão independente de conteúdo, vínculo curricular, referências e originalidade; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original e consulta direta de referências institucionais."
+    }
+  ]
+}

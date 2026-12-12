@@ -1,0 +1,86 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-governanca_ti-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "paridade de revisão (IA rodada 2 + bibliografia com web) e resposta aos 2 verificar_fonte (cadeia de valor ITIL 4; ISO/IEC 20000-1)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-governanca_ti-teoria-T02.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "AXELOS. ITIL Foundation: ITIL 4 Edition. London: TSO, 2019",
+    "citation": "sistema de valor de serviço, princípios orientadores, quatro dimensões, cadeia de valor de seis atividades e práticas (incidente, problema, mudança, requisição, configuração, nível de serviço)",
+    "isbn": "978-0-11-331607-6",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra, ano e ISBN conferidos em catálogos de livrarias e biblioteca; conteúdo conferido só por fontes secundárias"
+    }
+   },
+   {
+    "source": "PeopleCert. ITIL (Version 5) explained",
+    "citation": "lançamento do ITIL Versão 5 em 2026 como evolução do ITIL 4, em fases",
+    "url": "https://www.peoplecert.org/news-and-announcements/itil-version-5-explained",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "página oficial localizada por busca e não lida; data de lançamento varia entre fontes (jan-fev/2026)"
+    }
+   },
+   {
+    "source": "ISO/IEC 20000-1:2018. Information technology — Service management — Part 1: Service management system requirements",
+    "citation": "norma de requisitos certificável para sistemas de gestão de serviços",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "norma paga; edição vigente não conferida nesta rodada; citada só pelo título e número"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-governanca_ti-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "estrutura mínima: SVS, cadeia de valor, conceitos, exemplo com 5 classificações (incidente, problema, erro conhecido, mudança, requisição), erros comuns e 'Em resumo'",
+   "verificar_fonte 1 respondido: seis atividades da cadeia de valor e 34 práticas (fontes secundárias, parcial)",
+   "princípios orientadores e quatro dimensões explicitados; tipos de mudança (padrão, normal, emergencial)",
+   "menção datada ao ITIL Versão 5 (2026)",
+   "lista em linha corrida (marcadores quebrados) refeita como lista; categoria 'concurso' preenchida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI/ITSM)",
+   "conferir no livro oficial as definições do ITIL 4 e a edição vigente da ISO/IEC 20000-1",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

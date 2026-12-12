@@ -1,0 +1,59 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-dir_consumidor-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_consumidor-teoria-T02.md",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 12, caput e §3º; 13; 14, caput, §§3º e 4º; 17; 18, caput e §1º; 26, I, II, §§1º e 3º; 27",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "redação vigente relida nesta rodada, incluindo as excludentes dos arts. 12, §3º, e 14, §3º"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_consumidor-teoria-T02",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-dir_consumidor-compl-02",
+   "L6-T-dir_consumidor-compl-06"
+  ],
+  "mudancas": [
+   "excludentes separadas: 'não colocou o produto no mercado' só existe para produto (art. 12, §3º, I); no serviço, 'tendo prestado o serviço, o defeito inexiste' (art. 14, §3º, I)",
+   "art. 26, §3º (vício oculto: prazo conta de quando o defeito se evidencia) acrescentado",
+   "art. 26, §1º: 'término da execução do serviço' conforme a redação legal"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "revisão humana do conteúdo fundido (compl-02 e compl-06)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CDC conferido no Planalto; excludentes corrigidas e vício oculto incluído"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-governanca_ti-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "paridade de revisão (IA rodada 2 + bibliografia com web) e resposta aos 2 verificar_fonte (estrutura do COBIT; ISO/IEC 38500)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-governanca_ti-teoria-T01.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "ISACA. COBIT (página oficial do framework)",
+    "citation": "COBIT como framework de governança e gestão de informação e tecnologia corporativas; objetivos de governança e de gestão",
+    "url": "https://www.isaca.org/resources/cobit",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página oficial conferida; apresenta o COBIT 7 como versão atual e a seção 'Governance and Management Objectives'. A divisão de 40 objetivos em 5 domínios é a do COBIT 2019"
+    }
+   },
+   {
+    "source": "ISACA. Press release: ISACA launches updated COBIT 7 with enhanced assessment model and modern digital platform, 19 nov. 2026",
+    "citation": "novidades do COBIT 7: módulo de avaliação de desempenho, fluxo de desenho em 3 etapas, dois novos fatores de desenho, objetivos atualizados",
+    "url": "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "comunicado oficial lido"
+    }
+   },
+   {
+    "source": "ISO/IEC 38500:2024. Information technology — Governance of IT for the organization",
+    "citation": "tarefas do corpo diretivo: avaliar, dirigir e monitorar; norma de orientação",
+    "url": "https://www.iso.org/standard/81684.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "iso.org recusou acesso automático (403); edição de 2024 e modelo avaliar-dirigir-monitorar confirmados por fontes secundárias; norma paga, só título e número citados"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-governanca_ti-teoria-T01",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "estrutura mínima: tabela governança x gestão, exemplo com 5 classificações, erros comuns e 'Em resumo'",
+   "verificar_fonte 1 respondido: estrutura do COBIT 2019 (40 objetivos, domínios EDM/APO/BAI/DSS/MEA, cascata, fatores de desenho, componentes, capacidade 0-5) e lançamento do COBIT 7 (nov/2026) conferido na ISACA",
+   "verificar_fonte 2 respondido: ISO/IEC 38500 (edição 2024) com avaliar, dirigir e monitorar, como parcial",
+   "referências ganharam URL; ABNT NBR (texto pago) citada pela norma ISO de origem; categoria 'concurso' preenchida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI/governança)",
+   "confirmar no material do COBIT 7 se a contagem de objetivos e domínios mudou em relação ao COBIT 2019",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

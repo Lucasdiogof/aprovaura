@@ -1,0 +1,84 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-contab_afo-teo-02",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA; reclassificada no título porque o texto anterior só tratava de despesa e o nó é Receita e despesa orçamentárias",
+ "ficha": {
+  "body_md_arquivo": "L2-contab_afo-teo-02.md",
+  "title": "Receita e despesa orçamentárias: estágios e restos a pagar",
+  "references": [
+   {
+    "source": "Planalto — Lei 4.320/1964 (compilada)",
+    "citation": "Lei 4.320/1964, arts. 11, 35, 36, 39, 52, 53, 56, 58 a 65 e 92",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+     ],
+     "nota": "texto compilado lido em 2026-12-10; artigos citados em vigor com as redações indicadas no Planalto"
+    }
+   },
+   {
+    "source": "Secretaria do Tesouro Nacional — MCASP",
+    "citation": "Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª ed., STN, dez. 2024, Parte I — Procedimentos Contábeis Orçamentários (etapas e estágios da receita e da despesa)",
+    "url": "https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp",
+      "https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26"
+     ],
+     "nota": "Tesouro Transparente lista a 11ª edição (publicada em 23/12/2024) como a mais recente; o trecho da Parte I não foi lido nesta rodada (PDF de 6,7 MB)"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L2-contab_afo-teo-02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "título alterado de 'Estágios da despesa e restos a pagar' para cobrir o nó",
+   "acrescentada a receita: categorias econômicas (art. 11) e estágios previsão, lançamento, arrecadação e recolhimento (arts. 52, 53 e 56)",
+   "despesa: tipos de empenho (art. 60, §§ 2º e 3º), nota de empenho (art. 61), liquidação (art. 63, §§) e ordem de pagamento (art. 64)",
+   "restos a pagar na dívida flutuante (art. 92)",
+   "2 exemplos numéricos conferidos em Python",
+   "MCASP 11ª ed. acrescentado",
+   "palavras 226 -> 766"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico/contábil)",
+   "conferir no MCASP 11ª ed. a nomenclatura das etapas da receita (planejamento, execução e controle) e dos estágios",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 de revisão IA independente do conteúdo e da bibliografia; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisao_humana_pendente"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "ação mudada de recuperar para reclassificar: título ajustado ao nó (o CSV previa só revisão)"
+  }
+ ]
+}

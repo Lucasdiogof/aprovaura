@@ -1,0 +1,81 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-gestao_pessoas-compl-05",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "nó 'Gestão estratégica de pessoas' sem ficha-mãe: complemento curto (84 palavras, erros_comuns) promovido a ficha completa do nó",
+ "ficha": {
+  "body_md_arquivo": "L6-T-gestao_pessoas-compl-05.md",
+  "kind": "ficha",
+  "title": "Gestão estratégica de pessoas: alinhamento à estratégia, papéis do RH e competências",
+  "references": [
+   {
+    "source": "ULRICH, D. Human Resource Champions: The Next Agenda for Adding Value and Delivering Results. Boston: Harvard Business School Press, 1997",
+    "citation": "Os quatro papéis do RH (parceiro estratégico, especialista administrativo, defensor dos funcionários, agente de mudança)",
+    "isbn": "9780875847191",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://search.worldcat.org/oclc/34704904",
+      "https://openlibrary.org/books/OL971927M"
+     ],
+     "nota": "obra, editora, ano e ISBN conferidos em catálogos; os papéis do RH são o modelo central da obra"
+    }
+   },
+   {
+    "source": "DUTRA, J. S. Gestão de pessoas: modelo, processos, tendências e perspectivas. 2. ed. São Paulo: Atlas (GEN), 2016",
+    "citation": "Modelo de gestão de pessoas e gestão por competências",
+    "isbn": "9788597003659",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---modelo--processos--tendencias-e-perspectivas-775741/p",
+      "https://www6g.senado.gov.br/institucional/biblioteca/arquivo-sumario-publicacao/A/10823"
+     ],
+     "nota": "edição (2. ed., 2016) e ISBN conferidos em catálogo de livraria; sumário no acervo do Senado; capítulo não conferido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-gestao_pessoas-compl-05",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; título novo",
+   "reescrita completa: evolução DP → RH → GP, alinhamento vertical e horizontal, papéis do RH (Ulrich), linha e staff, gestão por competências",
+   "dois exemplos resolvidos novos",
+   "os 5 erros do rascunho mantidos e reescritos no formato erro / por que atrai / correção"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "ia_rodada_2 (revisão independente)",
+   "Dutra conferido como obra/edição/ISBN, não por capítulo"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "rascunho usado só como roteiro (lista de erros); reescrita como ficha completa"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "acao reclassificar por mudança de kind e título"
+  }
+ ]
+}

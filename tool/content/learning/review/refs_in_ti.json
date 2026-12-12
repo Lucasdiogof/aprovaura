@@ -1,0 +1,357 @@
+[
+ {
+  "source_id": "L1-teo-008",
+  "subject": "arquitetura_computadores",
+  "title": "Representação numérica: binário, hexadecimal e complemento de dois",
+  "references": [
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Organização e Projeto de Computadores: a interface hardware/software",
+    "citation": "Capítulo sobre aritmética computacional: representação binária, hexadecimal, complemento de dois e overflow."
+   },
+   {
+    "source": "TANENBAUM, A. S.; AUSTIN, T. Organização Estruturada de Computadores",
+    "citation": "Apêndice/capítulo de sistemas de numeração: binário, octal, hexadecimal e complemento de dois."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Sistemas de numeração e representação"
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-01",
+  "subject": "banco_dados",
+  "title": "Transações e propriedades ACID",
+  "references": [
+   {
+    "source": "SILBERSCHATZ, A.; KORTH, H. F.; SUDARSHAN, S. Sistema de Banco de Dados",
+    "citation": "Capítulos de transações: propriedades ACID, isolamento, controle de concorrência e deadlock."
+   },
+   {
+    "source": "PostgreSQL Documentation: Transaction Isolation",
+    "citation": "Níveis de isolamento e anomalias (leitura suja, não repetível, fantasma).",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Transações e ACID"
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T01",
+  "subject": "ciencia_dados_ia",
+  "title": "Mineração de dados: processo CRISP-DM e tarefas principais",
+  "references": [
+   {
+    "source": "Chapman, P. et al. CRISP-DM 1.0: Step-by-step data mining guide (2000)",
+    "citation": "Define as seis fases do CRISP-DM: entendimento do negócio, dos dados, preparação, modelagem, avaliação e implantação."
+   },
+   {
+    "source": "Fayyad, U.; Piatetsky-Shapiro, G.; Smyth, P. From Data Mining to Knowledge Discovery in Databases. AI Magazine, 1996",
+    "citation": "Apresenta o KDD como processo e a mineração como uma de suas etapas."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Mineração de dados e BI"
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T02",
+  "subject": "ciencia_dados_ia",
+  "title": "Aprendizado de máquina: paradigmas, sobreajuste e métricas",
+  "references": [
+   {
+    "source": "scikit-learn. User Guide: Model evaluation (metrics.precision_score, recall_score, f1_score)",
+    "citation": "Definições de precisão, recall e F1 a partir da matriz de confusão.",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+   },
+   {
+    "source": "Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016, cap. 5 (Machine Learning Basics)",
+    "citation": "Paradigmas de aprendizado, capacidade, sobreajuste e subajuste."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Aprendizado de máquina"
+ },
+ {
+  "source_id": "L1-teo-005",
+  "subject": "computacao_nuvem",
+  "title": "Computação em nuvem: IaaS, PaaS e SaaS",
+  "references": [
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+    "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Modelos de serviço e implantação"
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T01",
+  "subject": "computacao_nuvem",
+  "title": "Características essenciais e modelos de serviço (SaaS, PaaS, IaaS)",
+  "references": [
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Define 5 características essenciais, 3 modelos de serviço (SaaS, PaaS, IaaS) e 4 modelos de implantação."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Modelos de serviço e implantação"
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T03",
+  "subject": "computacao_nuvem",
+  "title": "Virtualização com hipervisor e contêineres: diferenças",
+  "references": [
+   {
+    "source": "NIST SP 800-190, Application Container Security Guide (2017)",
+    "citation": "Contêineres como virtualização em nível de sistema operacional, em contraste com VMs.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/190/final"
+   },
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "Seção de virtualização: hipervisores tipo 1 e 2."
+   },
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+    "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Virtualização e contêineres"
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T03",
+  "subject": "engenharia_software",
+  "title": "Requisitos funcionais e não funcionais",
+  "references": [
+   {
+    "source": "SWEBOK Guide (IEEE Computer Society)",
+    "citation": "Área de conhecimento Software Requirements"
+   },
+   {
+    "source": "ISO/IEC/IEEE 29148 (Requirements Engineering)",
+    "citation": "Características de bons requisitos e processos"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Engenharia de requisitos"
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T02",
+  "subject": "engenharia_software",
+  "title": "Níveis e técnicas de teste de software",
+  "references": [
+   {
+    "source": "ISO/IEC/IEEE 29119 (Software Testing)",
+    "citation": "Terminologia e processos de teste de software"
+   },
+   {
+    "source": "SWEBOK Guide (IEEE Computer Society)",
+    "citation": "Área de conhecimento Software Testing: níveis e técnicas"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Testes de software"
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T01",
+  "subject": "engenharia_software",
+  "title": "Scrum: papéis, eventos e artefatos",
+  "references": [
+   {
+    "source": "The Scrum Guide (Schwaber e Sutherland, nov. 2020), licença CC BY-SA 4.0",
+    "citation": "Time Scrum, eventos e artefatos com seus compromissos; texto resumido/adaptado com atribuição.",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Métodos ágeis e DevOps"
+ },
+ {
+  "source_id": "L6-T-governanca_controle-compl-02",
+  "subject": "governanca_controle",
+  "title": "Classificar um controle: interno, externo ou social",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988",
+    "citation": "Arts. 31, § 3º; 70; 71; 74.",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+   },
+   {
+    "source": "Lei 12.527/2011 (Lei de Acesso à Informação)",
+    "citation": "Transparência como base do controle social.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": "2027-11-27",
+  "node_title": "Controle interno e externo"
+ },
+ {
+  "source_id": "L2-ti_basica-teo-01",
+  "subject": "informatica",
+  "title": "Planilhas: referências e funções essenciais",
+  "references": [
+   {
+    "source": "Microsoft Support (pt-BR): funções do Excel (SOMA, MÉDIA, SE, SOMASE, CONT.SE, CONT.NÚM)",
+    "citation": "Sintaxe e comportamento das funções e dos tipos de referência (relativa, absoluta, mista)."
+   },
+   {
+    "source": "LibreOffice Calc Guide (The Document Foundation)",
+    "citation": "Funções e referências equivalentes em planilhas livres."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Planilhas eletrônicas e fórmulas"
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-03",
+  "subject": "logica_programacao",
+  "title": "Complexidade de algoritmos",
+  "references": [
+   {
+    "source": "CORMEN, T. H. et al. Algoritmos: teoria e prática (Introduction to Algorithms)",
+    "citation": "Cap. 3 (crescimento de funções, O, Ω, Θ) e capítulos de ordenação e recorrências."
+   },
+   {
+    "source": "SEDGEWICK, R.; WAYNE, K. Algorithms, 4th ed.",
+    "citation": "Análise de algoritmos e classes de crescimento."
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Complexidade de algoritmos"
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-02",
+  "subject": "redes",
+  "title": "Endereçamento IPv4 e sub-redes",
+  "references": [
+   {
+    "source": "RFC 791, Internet Protocol",
+    "citation": "Formato do endereço e do datagrama IPv4.",
+    "url": "https://www.rfc-editor.org/rfc/rfc791"
+   },
+   {
+    "source": "RFC 1918, Address Allocation for Private Internets",
+    "citation": "Blocos 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.",
+    "url": "https://www.rfc-editor.org/rfc/rfc1918"
+   },
+   {
+    "source": "RFC 4632, CIDR",
+    "citation": "Notação de prefixo e agregação; roteamento por prefixo mais longo.",
+    "url": "https://www.rfc-editor.org/rfc/rfc4632"
+   },
+   {
+    "source": "RFC 3021, /31 em enlaces ponto a ponto",
+    "citation": "Uso de prefixos /31.",
+    "url": "https://www.rfc-editor.org/rfc/rfc3021"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Endereçamento IP e sub-redes"
+ },
+ {
+  "source_id": "L2-ti_basica-teo-02",
+  "subject": "seguranca_informacao",
+  "title": "Criptografia, hash e assinatura digital",
+  "references": [
+   {
+    "source": "NIST FIPS 197, Advanced Encryption Standard (AES)",
+    "citation": "AES: bloco de 128 bits, chaves de 128/192/256.",
+    "url": "https://csrc.nist.gov/pubs/fips/197/final"
+   },
+   {
+    "source": "NIST FIPS 180-4, Secure Hash Standard",
+    "citation": "SHA-1 e família SHA-2.",
+    "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+   },
+   {
+    "source": "NIST FIPS 186-5, Digital Signature Standard",
+    "citation": "RSA, ECDSA e EdDSA em assinaturas.",
+    "url": "https://csrc.nist.gov/pubs/fips/186-5/final"
+   },
+   {
+    "source": "Medida Provisória 2.200-2/2001",
+    "citation": "Institui a ICP-Brasil.",
+    "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Criptografia, hash e certificação digital"
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T01",
+  "subject": "sistemas_operacionais",
+  "title": "Processos e threads: conceitos e estados",
+  "references": [
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "capítulo sobre processos e threads (conceitos gerais)"
+   },
+   {
+    "source": "SILBERSCHATZ, A.; GALVIN, P. B.; GAGNE, G. Fundamentos de Sistemas Operacionais",
+    "citation": "capítulos de processos, threads e deadlocks"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Processos e threads"
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T02",
+  "subject": "sistemas_operacionais",
+  "title": "Escalonamento de CPU e gerência de memória",
+  "references": [
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "capítulos de escalonamento e gerenciamento de memória"
+   },
+   {
+    "source": "SILBERSCHATZ, A.; GALVIN, P. B.; GAGNE, G. Fundamentos de Sistemas Operacionais",
+    "citation": "capítulos de escalonamento de CPU, memória principal e memória virtual"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Escalonamento e memória"
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T03",
+  "subject": "sistemas_operacionais",
+  "title": "Linux: comandos essenciais e permissões",
+  "references": [
+   {
+    "source": "The Open Group. POSIX.1-2017 (IEEE Std 1003.1)",
+    "citation": "Utilitários (chmod, ln, ls, kill, ps) e permissões de arquivo.",
+    "url": "https://pubs.opengroup.org/onlinepubs/9699919799/"
+   },
+   {
+    "source": "GNU Coreutils Manual",
+    "citation": "chmod, chown, ln, ls, umask.",
+    "url": "https://www.gnu.org/software/coreutils/manual/"
+   },
+   {
+    "source": "Filesystem Hierarchy Standard 3.0 (Linux Foundation)",
+    "citation": "Estrutura de diretórios.",
+    "url": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html"
+   }
+  ],
+  "reference_date": "2026-11-27",
+  "expires_at": null,
+  "node_title": "Linux: comandos e permissões"
+ }
+]

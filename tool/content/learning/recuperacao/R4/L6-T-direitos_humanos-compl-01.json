@@ -1,0 +1,70 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-direitos_humanos-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: remoção de meta-texto, conferência dos dispositivos da CADH e dos Decretos 678/1992 e 4.463/2002, redução ao tamanho de resumo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-direitos_humanos-compl-01.md",
+  "references": [
+   {
+    "source": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992)",
+    "citation": "arts. 1.1, 2, 4.1, 5.1, 5.2, 7, 8.1, 25.1, 26, 33, 34, 41, 44, 45.1, 46.1, 48 a 50, 61, 62, 63.1, 68.1; Decreto, art. 2º (declaração interpretativa)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"
+     ],
+     "nota": "texto da Convenção anexo ao decreto lido; dispositivos citados conferidos; data 6/11/1992 e declaração interpretativa (art. 2º) confirmadas"
+    }
+   },
+   {
+    "source": "Decreto 4.463/2002 (reconhecimento da competência da Corte IDH)",
+    "citation": "art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm"
+     ],
+     "nota": "data 8/11/2002, reserva de reciprocidade, fatos posteriores a 10/12/1998 e depósito em 10/12/1998 confirmados"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-direitos_humanos-compl-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "removidas a linha de progressão e a seção de temas relacionados (meta-texto)",
+   "incluída a declaração interpretativa do Brasil sobre visitas in loco (arts. 43 e 48, 'd'), confirmada no art. 2º do Decreto 678/1992",
+   "data de depósito do reconhecimento (10/12/1998) explicada",
+   "texto reduzido para a faixa de resumo"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "Decretos 678/1992 e 4.463/2002 lidos no Planalto; meta-texto removido"
+  }
+ ]
+}

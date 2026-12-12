@@ -1,0 +1,102 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_empresarial-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_empresarial-teoria-T03.md",
+  "references": [
+   {
+    "source": "Código Civil (Lei 10.406/2002)",
+    "citation": "CC arts. 887; 889, caput e §§1º a 3º; 897 e parágrafo único; 899, caput e §§1º e 2º; 903; 916",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+     ],
+     "nota": "redação vigente lida no compilado"
+    }
+   },
+   {
+    "source": "Lei 7.357/1985 (Lei do Cheque)",
+    "citation": "art. 29 (aval no todo ou em parte)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7357.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l7357.htm"
+     ],
+     "nota": "art. 29 lido; sem nota de alteração"
+    }
+   },
+   {
+    "source": "Lei 5.474/1968 (Lei da Duplicata)",
+    "citation": "art. 25 (aplicação, no que couber, das normas da letra de câmbio)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5474.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l5474.htm"
+     ],
+     "nota": "arts. 12 e 25 lidos; sem nota de alteração"
+    }
+   },
+   {
+    "source": "Decreto 57.663/1966 (Lei Uniforme de Genebra, Anexo I)",
+    "citation": "art. 30 (aval de toda ou de parte da quantia)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm",
+      "https://periodicos.usp.br/rfdusp/article/download/67076/69686/88486"
+     ],
+     "nota": "página do decreto confirmada no Planalto, mas o texto do Anexo I fica em PDF que retornou 404; art. 30 confirmado só em fonte secundária (artigo da Revista da FD-USP)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_empresarial-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "subsidiariedade do CC atribuída ao art. 903 (a ficha antiga a punha no art. 887)",
+   "aval parcial: vedação do CC (art. 897, parágrafo único) limitada aos títulos atípicos; LUG (art. 30) e Lei do Cheque (art. 29) admitem",
+   "art. 899: equiparação sem indicação (emitente ou devedor final) e regresso (§1º) acrescentados",
+   "inoponibilidade das exceções pessoais (art. 916) e requisitos do art. 889, §§2º e 3º, acrescentados",
+   "fontes especiais (Decreto 57.663/1966, Lei 7.357/1985, Lei 5.474/1968) indicadas",
+   "estrutura mínima: ideia central, exemplos resolvidos (3), erros comuns (6) e resumo novos"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "conferir na fonte oficial o art. 30 da LUG (Anexo I do Decreto 57.663/1966) e as reservas do Anexo II quanto a aval"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CC, Lei do Cheque e Lei da Duplicata conferidos no Planalto; erro de atribuição do art. 903 e regra do aval parcial corrigidos"
+  }
+ ]
+}

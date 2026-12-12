@@ -1,0 +1,117 @@
+{
+  "slug": "exemplo-modelo-de-trilha-nao-importar",
+  "title": "EXEMPLO — modelo de trilha (não importar)",
+  "description": "Trilha de EXEMPLO.",
+  "objectives": [
+    "Objetivo 1 (EXEMPLO)",
+    "Objetivo 2 (EXEMPLO)"
+  ],
+  "subjects": [
+    "matematica"
+  ],
+  "category": "enem",
+  "est_minutes": 60,
+  "status": "rascunho",
+  "published": false,
+  "version": 1,
+  "steps": [
+    {
+      "position": 1,
+      "kind": "mixed",
+      "title": "Tópico A: teoria e prática (EXEMPLO)",
+      "objective": "Ler a ficha e praticar.",
+      "node_ids": [
+        "9751f8f3-54ba-466d-9ff2-1369e393ee4f"
+      ],
+      "sheet_source_ids": [
+        "EXEMPLO-adm_geral-modelo-01"
+      ],
+      "practice_target": 10,
+      "est_minutes": 20,
+      "prerequisite_positions": [],
+      "config": {}
+    },
+    {
+      "position": 2,
+      "kind": "practice",
+      "title": "Tópico B: prática (EXEMPLO)",
+      "objective": "Praticar.",
+      "node_ids": [
+        "9751f8f3-54ba-466d-9ff2-1369e393ee4f"
+      ],
+      "sheet_source_ids": [],
+      "practice_target": 8,
+      "est_minutes": 10,
+      "prerequisite_positions": [
+        1
+      ],
+      "config": {
+        "only_practice": true
+      }
+    },
+    {
+      "position": 3,
+      "kind": "review",
+      "title": "Revisão: etapas 1 a 2 (EXEMPLO)",
+      "objective": "Revisar.",
+      "node_ids": [
+        "9751f8f3-54ba-466d-9ff2-1369e393ee4f"
+      ],
+      "sheet_source_ids": [],
+      "practice_target": 10,
+      "est_minutes": 15,
+      "prerequisite_positions": [],
+      "config": {}
+    },
+    {
+      "position": 4,
+      "kind": "assessment",
+      "title": "Avaliação final (EXEMPLO)",
+      "objective": "Verificar domínio.",
+      "node_ids": [
+        "9751f8f3-54ba-466d-9ff2-1369e393ee4f"
+      ],
+      "sheet_source_ids": [],
+      "practice_target": 20,
+      "est_minutes": 20,
+      "prerequisite_positions": [],
+      "config": {
+        "positions": [
+          1,
+          2
+        ],
+        "question_count": 20,
+        "pass_pct": 70
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "EXAMPLE track",
+      "description": "EXAMPLE",
+      "objectives": [
+        "Objective 1",
+        "Objective 2"
+      ],
+      "steps": {
+        "1": {
+          "title": "Topic A",
+          "objective": "Read and practise."
+        },
+        "2": {
+          "title": "Topic B",
+          "objective": "Practise."
+        },
+        "3": {
+          "title": "Review",
+          "objective": "Review."
+        },
+        "4": {
+          "title": "Final assessment",
+          "objective": "Check mastery."
+        }
+      }
+    }
+  },
+  "_comentario": "MODELO. 4 etapas = trilha compacta (D4: 4-5). Fichas citadas em sheet_source_ids precisam existir no seed (senao o importador falha). Publicar so via admin_set_learning_track_status e somente com D3 ok."
+}

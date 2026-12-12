@@ -1,0 +1,115 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-artes-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo e referências) com datas 1917, 1924 e 1928 resolvidas por fonte primária ou institucional",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-artes-teoria-T01.md",
+  "references": [
+   {
+    "source": "Revista de Antropofagia, São Paulo, ano I, n. 1, maio de 1928 (exemplar digitalizado pela Biblioteca Brasiliana Guita e José Mindlin, USP)",
+    "citation": "Publicação do Manifesto Antropófago de Oswald de Andrade no primeiro número (maio de 1928), com desenho de Tarsila datado de 1928",
+    "url": "https://digital.bbm.usp.br/bitstream/bbm/7064/2/Anno.1_n.01_45000033273.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "PDF aberto e texto extraído: cabeçalho 'Anno I - Numero I, Maio - 1928', Manifesto Antropófago e legenda 'Desenho de Tarsila 1928'"
+    }
+   },
+   {
+    "source": "SOUZA, Roberto Acízelo Quelha de. Manifestos oswaldianos: edições anotadas. Matraga, Rio de Janeiro, v. 29, n. 57, p. 579-592, set./dez. 2022",
+    "citation": "Primeiras edições: Manifesto da Poesia Pau-Brasil no Correio da Manhã (Rio de Janeiro, 18 mar. 1924, Letras & Artes, p. 5) e Manifesto Antropófago na Revista de Antropofagia (ano 1, n. 1, maio 1928)",
+    "url": "https://www.e-publicacoes.uerj.br/matraga/article/download/70332/43884/250282",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "PDF aberto e texto extraído; DOI 10.12957/matraga.2022.70332"
+    }
+   },
+   {
+    "source": "Museu de Arte Moderna de São Paulo. Anita Malfatti: 100 anos de arte moderna (publicação da exposição, curadoria de Regina Teixeira de Barros, 2017)",
+    "citation": "Exposição de Anita Malfatti de 12 dez. 1917 a 10 jan. 1918 (53 obras); crítica de Monteiro Lobato 'A propósito da exposição Malfatti', O Estado de S. Paulo, edição da noite, 20 dez. 1917",
+    "url": "https://mam.org.br/wp-content/uploads/2017/04/ANITA_MODERNO_EXTRA.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://revistas.ufpr.br/vernaculo/article/download/36507/25633/157702"
+     ],
+     "nota": "PDF do MAM aberto e texto extraído; o título 'Paranoia ou mistificação?' da republicação em livro (1919) foi conferido em fonte acadêmica na busca"
+    }
+   },
+   {
+    "source": "Agência Senado",
+    "citation": "22: a semana que recriou o Brasil (infomaterial, 2022): conferência de abertura de Graça Aranha, vaias, participantes, Pau-Brasil (1924), Antropófago (1928), Abaporu (1928) e Macunaíma (1928)",
+    "url": "https://www12.senado.leg.br/noticias/infomaterias/2022/01/22-a-semana-que-recriou-o-brasil",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; a página traz datas divergentes para os dias do festival (11 a 18 fev. no texto, 13/15/17 no programa); o texto usa 13, 15 e 17, confirmados pela Câmara de SP"
+    }
+   },
+   {
+    "source": "Câmara Municipal de São Paulo, Apartes",
+    "citation": "Semana de Arte Moderna: três noites entre 13 e 17 de fevereiro de 1922, no Theatro Municipal; vaias; participantes",
+    "url": "https://www.saopaulo.sp.leg.br/apartes/?p=97287",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; não cita a exposição de 1917 nem a conferência de Graça Aranha"
+    }
+   },
+   {
+    "source": "MoMA, Tarsila do Amaral: Inventing Modern Art in Brazil (exposição, 2018)",
+    "citation": "Abaporu (1928), presente de aniversário de Tarsila a Oswald de Andrade; coleção MALBA, Buenos Aires",
+    "url": "https://www.moma.org/calendar/exhibitions/3871",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "dados obtidos de trechos da página do MoMA na busca; página não aberta"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-artes-teoria-T01",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-artes-compl-06"
+  ],
+  "mudancas": [
+   "datas conferidas em fonte primária/institucional: exposição de Anita (12/12/1917 a 10/01/1918), artigo de Lobato (20/12/1917), Pau-Brasil (Correio da Manhã, 18/03/1924), Antropófago (Revista de Antropofagia n. 1, maio 1928), Abaporu e Macunaíma (1928)",
+   "nova seção sobre o antecedente de 1917 com o título original do artigo de Lobato e o título da republicação (1919)",
+   "conferência de abertura de Graça Aranha nomeada; Paulo Prado como financiador",
+   "referência genérica da BNCC removida (não sustentava as datas)",
+   "erros comuns no formato erro → por que atrai → correção; 'Como cai na prova' adicionada"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes e Literatura brasileira, Modernismo)",
+   "exposição de artes plásticas no saguão do Theatro Municipal mantida da versão anterior sem fonte específica conferida nesta rodada"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências verificadas pela web; volta para revisão humana"
+  }
+ ]
+}

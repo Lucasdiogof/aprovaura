@@ -1,0 +1,78 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-literatura-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o resumo curto a texto completo do nó Arcadismo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-literatura-compl-03.md",
+  "title": "Arcadismo: razão, bucolismo e os poetas de Minas",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. 50. ed. São Paulo: Cultrix, 2015",
+    "citation": "Parte 'Arcádia e Ilustração' (Cláudio Manuel da Costa, Gonzaga, Basílio da Gama, Santa Rita Durão)",
+    "isbn": "978-85-316-0189-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "ISBN e divisão do livro em partes confirmados em catálogo; edição física e páginas não conferidas"
+    }
+   },
+   {
+    "source": "GAMA, José Basílio da. O Uraguay. Lisboa: Regia Officina Typografica, 1769. Biblioteca Brasiliana Guita e José Mindlin (USP), digitalização",
+    "citation": "Data e forma de O Uraguai (1769), fonte primária em domínio público",
+    "url": "https://digital.bbm.usp.br/bitstream/bbm/4357/1/008921_COMPLETO.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "PDF da BBM-USP localizado com folha de rosto 'O Uraguay, poema, José Basilio da Gama'; imprenta 1769 confirmada no registro da Open Library"
+    }
+   },
+   {
+    "source": "ANJOS, Carlos Versiani dos. Glauceste Saturnio e a Real Mesa Censória: uma crítica genética das Obras de Cláudio Manuel da Costa. Revista de História (USP), n. 170, p. 261-290, 2014. DOI 10.11606/issn.2316-9141.v0i170p261-290",
+    "citation": "Publicação das Obras de Cláudio Manuel da Costa em 1768 e o pseudônimo Glauceste Satúrnio",
+    "url": "https://revistas.usp.br/revhistoria/article/view/82574",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página do artigo aberta nesta data; confirma Obras publicadas em 1768 e o pseudônimo; não trata da periodização do Arcadismo, que vem de Bosi"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-literatura-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind resumo → ficha; título novo",
+   "texto reescrito com ideia central, características (incl. inutilia truncat), autores e obras datadas, exemplo resolvido, erros comuns, como cai e resumo",
+   "datas conferidas: Obras 1768 (marco convencional), O Uraguai 1769, Caramuru 1781, Marília de Dirceu 1ª parte 1792",
+   "referências novas (antes sem referência)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; fatos conferidos por web"
+  }
+ ]
+}

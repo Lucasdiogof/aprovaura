@@ -1,0 +1,74 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_publico-teo-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima (exemplos, erros, resumo), referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_publico-teo-01.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado)",
+    "citation": "arts. 1º (caput, I a V e parágrafo único), 2º, 3º (I a IV) e 4º (I a X e parágrafo único)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "redação dos arts. 1º a 4º lida no compilado do Planalto; sem alteração por emenda"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (texto compilado)",
+    "citation": "art. 60, § 4º, III; art. 14, I a III",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "nenhum",
+     "evidencia": [],
+     "nota": "citados de passagem (cláusula pétrea da separação dos Poderes; plebiscito, referendo e iniciativa popular); trecho não relido nesta sessão"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_publico-teo-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "listas mantidas e conferidas com os incisos vigentes",
+   "acrescentados: indissolubilidade (sem secessão), soberania popular direta, freios e contrapesos",
+   "'Exemplos resolvidos' (4) e 'Em resumo' criados; 'Estratégia' convertida",
+   "erros comuns ampliados de 3 para 6 (dignidade x prevalência dos direitos humanos; América Latina x Mercosul)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito constitucional): conferir vigência e redação dos dispositivos citados",
+   "conferir arts. 14 e 60, § 4º, III, citados de passagem"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência dos arts. 1º a 4º no compilado do Planalto: sem divergência"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "ficha completada com exemplos, erros e resumo"
+  }
+ ]
+}

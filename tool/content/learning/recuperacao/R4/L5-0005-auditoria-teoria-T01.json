@@ -1,0 +1,110 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-auditoria-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA: conteúdo e bibliografia; resolve verificar_fonte (NBC TA 200, 315 e 320) com textos oficiais do CFC",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-auditoria-teoria-T01.md",
+  "references": [
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 300 (R1) — Planejamento da Auditoria de Demonstrações Contábeis (DOU 05/09/2016), itens 7 a 10",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA300(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA300(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: estratégia global, plano de auditoria e atualização contínua"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 315 (R2) — Identificação e Avaliação dos Riscos de Distorção Relevante (DOU 02/09/2021), itens 5 e 12",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA315(R2).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA315(R2).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: avaliação separada do risco inerente e de controle no nível da afirmação; espectro de risco inerente; risco significativo"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 320 (R1) — Materialidade no Planejamento e na Execução da Auditoria (DOU 05/09/2016), itens 9 a 12 e A8",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA320(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA320(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: materialidade para execução, revisão e exemplos de 5% do lucro e 1% da receita (A8); norma em vigor segundo o sistema do CFC"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 200 (R1) — Objetivos Gerais do Auditor Independente (DOU 05/09/2016), itens 13 e A38-A39",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: definições de risco de detecção, inerente e de controle; modelo matemático como abordagem possível (A38)"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-auditoria-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "corrigido: a NBC TA 315 (R2) exige avaliação separada de risco inerente e de controle no nível da afirmação (o texto anterior dizia 'em conjunto ou separados')",
+   "acrescentados espectro de risco inerente e risco significativo",
+   "estratégia global x plano de auditoria (NBC TA 300 (R1))",
+   "exemplos ilustrativos da NBC TA 320 (R1) A8 com ressalva de julgamento",
+   "2 exemplos numéricos (materialidade e risco de detecção) conferidos em Python",
+   "seções Exemplo resolvido, Como cai e Em resumo criadas; erros comuns ampliados",
+   "referências genéricas (portais TCU/CGU) substituídas por NBC TA oficiais do CFC",
+   "palavras 329 -> 869"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "verificar_fonte resolvido por leitura dos textos oficiais; aguarda confirmação humana",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 de revisão IA independente do conteúdo e da bibliografia; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisao_humana_pendente"
+  }
+ ]
+}

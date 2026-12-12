@@ -1,0 +1,93 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-conhecimentos_bancarios-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão (conteúdo + bibliografia), resolução dos verificar_fonte e preparação para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-conhecimentos_bancarios-teoria-T02.md",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 4.595, de 31 de dezembro de 1964 (texto compilado)",
+    "citation": "art. 17 (conceito de instituição financeira) e art. 10, X (autorização de funcionamento pelo BCB)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10, com notas de revogação pela LC 179/2021"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 12.865, de 9 de outubro de 2013",
+    "citation": "art. 6º, I, III, IV e § 2º (arranjos, instituições e contas de pagamento; vedação de atividade privativa de instituição financeira); art. 12 (patrimônio separado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12865.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12865.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "CONSELHO MONETÁRIO NACIONAL. Resolução nº 3.919, de 25 de novembro de 2010 (versão consolidada)",
+    "citation": "arts. 1º (previsão contratual da tarifa) e 2º (serviços essenciais gratuitos a pessoas naturais)",
+    "url": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49514/Res_3919_v7_P.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49514/Res_3919_v7_P.pdf"
+     ],
+     "nota": "versão consolidada v7 lida (alterações até Res. CMN 4.925/2021 e Res. BCB 96/2021); sem revogação integral encontrada"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-conhecimentos_bancarios-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "título mantido; conteúdo reorganizado em passivas, ativas, serviços/tarifas e instituições de pagamento",
+   "serviços essenciais (Res. CMN 3.919/2010, art. 2º) e instituições de pagamento (Lei 12.865/2013) acrescentados com dispositivos",
+   "2 exemplos com cálculo (spread e saques tarifáveis); erros comuns e resumo novos",
+   "aviso de conteúdo informativo, sem recomendação de produto, mantido"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico (direito bancário/regulatório))",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "vigência dos dispositivos citados até expires_at (2027-12-10)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "recuperação R4 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisao_humana_pendente"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte resolvidos: 'conta de pagamento e IP não usam saldos para conceder crédito': reformulado com base na Lei 12.865/2013 (art. 6º, § 2º, vedação de atividade privativa de IF; art. 12, patrimônio separado) | 'regras de tarifas (normas CMN/BCB a identificar)': resolvido com Resolução CMN 3.919/2010 consolidada, arts. 1º e 2º | ia_verificar 'Lei 4.595 art. 17 e art. 10, X': conferidos no texto compilado"
+  }
+ ]
+}

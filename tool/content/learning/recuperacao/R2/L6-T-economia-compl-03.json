@@ -1,0 +1,119 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-economia-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências didáticas verificáveis, converter fórmulas para LaTeX, conferir contas e revisar o conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-economia-compl-03.md",
+  "references": [
+   {
+    "source": "GIAMBIAGI, Fabio; CASTRO, Lavínia; HERMANN, Jennifer; VILLELA, André (org.). Economia brasileira contemporânea: 1945-2015. 3. ed. Rio de Janeiro: Elsevier (Campus), 2017",
+    "citation": "Capítulos sobre o Plano Real, a adoção do tripé (metas de inflação, câmbio flutuante, metas fiscais) e a política fiscal nos anos 2000 e 2010",
+    "url": "https://shop.elsevier.com/books/economia-brasileira-contemporanea/giambiagi/978-85-352-6793-8",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://shop.elsevier.com/books/economia-brasileira-contemporanea/giambiagi/978-85-352-6793-8"
+     ],
+     "nota": "edição, ano (2017), selo e autores conferidos por busca na página da editora; ISBN impresso não confirmado, por isso omitido; numeração de capítulos não conferida"
+    }
+   },
+   {
+    "source": "BRASIL. Decreto nº 12.079, de 26 de junho de 2024",
+    "citation": "Arts. 1º a 6º: meta para a inflação fixada pelo CMN, apuração em 12 meses calculada mês a mês, descumprimento por seis meses consecutivos fora do intervalo, nota no Relatório de Política Monetária e carta aberta; art. 8º revoga o Decreto nº 3.088/1999 a partir de 1º/1/2025",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm"
+     ],
+     "nota": "texto compilado no Planalto lido em 2026-12-10; vigente"
+    }
+   },
+   {
+    "source": "CONSELHO MONETÁRIO NACIONAL. Resolução CMN nº 5.141, de 26 de junho de 2024",
+    "citation": "Arts. 1º e 2º: IPCA como índice; meta de 3,00% para a variação em 12 meses, calculada mensalmente, com tolerância de 1,50 p.p., a partir de 1º/1/2025",
+    "url": "https://www.bcb.gov.br/content/about/legislation_norms_docs/CMN-Resolution-5141-June-26-2024.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/about/legislation_norms_docs/CMN-Resolution-5141-June-26-2024.pdf"
+     ],
+     "nota": "lida a tradução oficial em inglês publicada pelo BCB; texto em português no DOU de 27/6/2024 não aberto"
+    }
+   },
+   {
+    "source": "BRASIL. Lei Complementar nº 200, de 30 de agosto de 2023 (regime fiscal sustentável)",
+    "citation": "Arts. 2º a 5º e 11: meta de resultado primário com banda de 0,25 p.p. do PIB; crescimento real do limite de despesa de 70% (50% se descumprida a meta) do crescimento real da receita, entre 0,6% e 2,5% ao ano",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+     ],
+     "nota": "texto compilado lido em 2026-12-10; a página mostra alteração posterior (§ 5º do art. 5º incluído pela LC nº 239/2026), não detalhada na ficha"
+    }
+   },
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Parte de macroeconomia: inflação, política fiscal e dívida pública",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-T-economia-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências acrescentadas (Giambiagi et al., Decreto 12.079/2024, Resolução CMN 5.141/2024, LC 200/2023, Vasconcellos/Braga)",
+   "fórmulas de Fisher e da dinâmica da dívida em LaTeX (antes texto plano com subscritos unicode)",
+   "regime de metas atualizado: meta contínua desde 2025 (3% para o IPCA em 12 meses, tolerância 1,5 p.p.)",
+   "metas fiscais vinculadas à LC 200/2023",
+   "novo erro comum (meta de ano-calendário); 'Comparações', 'Estratégia' e 'Progressão' removidas; mantido como resumo (até 500 palavras)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana",
+   "checar na data da revisão a vigência de Decreto 12.079/2024, Resolução CMN 5.141/2024 e LC 200/2023 (a LC 200 já tem alteração de 2026)",
+   "referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas em Python (71,64%; 2,64%; 74,28%; 5,28%; 5,74%); fatos institucionais conferidos no Planalto e no BCB; conteúdo normativo: expires_at e estado revisao_humana_pendente; palavras 461 -> 367; estado revisao_humana_pendente"
+  }
+ ]
+}

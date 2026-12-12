@@ -1,0 +1,71 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-artes-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências e estrutura (exemplos, erros comuns, dica de prova)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-artes-compl-02.md",
+  "references": [
+   {
+    "source": "MEC, Base Nacional Comum Curricular (versão final, 2018), Arte, Ensino Fundamental, unidade temática Música",
+    "citation": "Habilidade EF15AR14: perceber e explorar os elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo etc.)",
+    "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+     ],
+     "nota": "PDF oficial baixado e texto da habilidade EF15AR14 localizado (página 205 do arquivo)"
+    }
+   },
+   {
+    "source": "BENNETT, Roy. Elementos básicos da música. Rio de Janeiro: Zahar",
+    "citation": "Obra didática sobre o som, ritmo, compasso, acordes e escalas (propriedades do som, pulsação, compasso, melodia e harmonia)",
+    "isbn": "978-85-7110-144-9",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.companhiadasletras.com.br/livro/9788571101449/elementos-basicos-da-musica"
+     ],
+     "nota": "página da editora aberta: autor, selo Zahar, ISBN e sumário temático (som, ritmo, acordes, escalas) conferidos; edição e capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-artes-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências oficial (BNCC EF15AR14) e didática (Bennett) adicionadas",
+   "separação entre propriedades do som e elementos de organização musical; andamento definido",
+   "exemplo resolvido 3 (andamento) e erros comuns ampliados para 4 no formato erro → por que atrai → correção",
+   "seção 'Estratégia' renomeada para 'Dica de prova'"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Música)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "revisão de conteúdo e referências verificadas pela web; revisada"
+  }
+ ]
+}

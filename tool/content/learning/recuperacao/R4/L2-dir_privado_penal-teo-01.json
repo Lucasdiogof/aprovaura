@@ -1,0 +1,52 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_privado_penal-teo-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo (CP arts. 14-17 e 29-31), cobertura do nó (iter criminis e concurso de pessoas), estrutura mínima e referência verificada",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_privado_penal-teo-01.md",
+  "title": "Iter criminis, tentativa, desistência e concurso de pessoas",
+  "references": [
+   {
+    "source": "Código Penal (Decreto-Lei 2.848/1940)",
+    "citation": "arts. 14, I, II e parágrafo único; 15; 16; 17; 29, caput, §§ 1º e 2º; 30; 31",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"],
+     "nota": "redação vigente dos arts. 14 a 17 e 29 a 31 conferida no texto compilado (todas pela Lei 7.209/1984, sem alteração posterior)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_privado_penal-teo-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "título ampliado para refletir o nó (iter criminis e concurso de pessoas)",
+   "incluídos iter criminis, crime impossível (art. 17) e concurso de pessoas (arts. 29, §§ 1º e 2º, 30 e 31)",
+   "seção 'Exemplos resolvidos' (4 casos) e 'Em resumo' criadas; 'Erros comuns' ampliada para 6 itens",
+   "conteúdo original dos arts. 14 a 16 conferido: sem erro material"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito penal): conferir vigência e redação dos dispositivos citados",
+   "conferir o exemplo 4 (comunicabilidade da condição de funcionário público no peculato) e o critério de dosagem da tentativa (proximidade da consumação), que são de construção doutrinária/jurisprudencial"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "CP arts. 14-17 e 29-31 conferidos no Planalto; ficha ampliada para cobrir o nó e completada com exemplos, erros e resumo"}
+ ]
+}

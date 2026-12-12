@@ -1,0 +1,92 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-gestao_processos_qualidade-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 46 palavras reescrito como ficha completa do nó 'Indicadores e melhoria contínua'",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-gestao_processos_qualidade-prod-T03.md",
+  "references": [
+   {
+    "source": "BAHIA, L. O. Guia referencial para construção e análise de indicadores. Brasília: Enap, 2021",
+    "citation": "Construção de indicadores: atributos, ficha do indicador, cadeia de valor e riscos de mau uso",
+    "url": "https://repositorio.enap.gov.br/handle/1/6154",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://repositorio.enap.gov.br/handle/1/6154?mode=full"
+     ],
+     "nota": "metadados conferidos no repositório da Enap (autor, editora, ano, 44 p.)"
+    }
+   },
+   {
+    "source": "KAPLAN, R. S.; NORTON, D. P. The Balanced Scorecard: Translating Strategy into Action. Boston: Harvard Business School Press, 1996",
+    "citation": "As quatro perspectivas do BSC e o equilíbrio entre indicadores de resultado e vetores de desempenho",
+    "isbn": "9780875846514",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.publishersweekly.com/9780875846514",
+      "https://www.librarything.com/work/183177"
+     ],
+     "nota": "ISBN, editora e ano conferidos em catálogos; o BSC é o objeto da obra"
+    }
+   },
+   {
+    "source": "DEFEO, J. A. (ed.). Juran's Quality Handbook: The Complete Guide to Performance Excellence. 7. ed. New York: McGraw-Hill Education, 2016",
+    "citation": "Melhoria da qualidade, princípio de Pareto (poucos vitais, muitos triviais) e medição de desempenho",
+    "isbn": "9781259643613",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.asq.org/quality-press/display-item?item=P1620",
+      "https://libcat.library.tamu.edu/Record/in00005503986/Description"
+     ],
+     "nota": "edição e ISBN conferidos em catálogos (algumas fichas datam de 2017); capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-gestao_processos_qualidade-prod-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa: atributos de um bom indicador, eficiência/eficácia/efetividade (e economicidade), cadeia de valor, BSC, kaizen, PDCA, DMAIC, benchmarking e contraste com reengenharia",
+   "dois exemplos resolvidos com cálculo (eficácia 90%, custo unitário R$ 50 previsto x R$ 45 realizado, índice 1,11; taxa de retrabalho 4%), contas conferidas em Python",
+   "referência de banca removida; guia da Enap, Kaplan e Norton e Juran"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "ia_rodada_2 (revisão independente)",
+   "Juran conferido por edição/ISBN, não por capítulo (parcial)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "rascunho usado como roteiro; título mantido (já coincide com o nó)"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas com Python"
+  }
+ ]
+}

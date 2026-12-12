@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R1",
+ "source_id": "L1-teo-004",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "aplicar o parecer IA 'ajustar': tirar a categoria enem, matizar phishing x confidencialidade/autenticidade e citar publicação NIST concreta",
+ "ficha": {
+  "body_md_arquivo": "L1-teo-004.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "NIST. SP 800-12 Rev. 1: An Introduction to Information Security. Gaithersburg: NIST, 2017. DOI 10.6028/NIST.SP.800-12r1",
+    "citation": "conceitos básicos de segurança da informação: confidencialidade, integridade e disponibilidade",
+    "url": "https://csrc.nist.gov/pubs/sp/800/12/r1/final",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página oficial, título, data (jun/2017) e DOI conferidos; o trio CID foi conferido na definição do glossário do CSRC, que cita esta publicação",
+     "evidencia": [
+      "https://csrc.nist.gov/glossary/term/information_security"
+     ]
+    }
+   },
+   {
+    "source": "NIST CSRC. Glossary: phishing",
+    "citation": "definições de phishing (obter dados sensíveis passando-se por entidade confiável), com as publicações de origem",
+    "url": "https://csrc.nist.gov/glossary/term/phishing",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "definições conferidas; sustentam o caráter de falsificação de identidade do golpe"
+    }
+   },
+   {
+    "source": "CERT.br/NIC.br. Cartilha de Segurança para Internet: fascículos Códigos Maliciosos, Golpes e Backup",
+    "citation": "pragas (vírus, worm, cavalo de troia, ransomware), golpes como phishing e cópias de segurança",
+    "url": "https://cartilha.cert.br/fasciculos/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "nota": "site e lista de fascículos conferidos (licença CC BY-NC-ND 4.0: só citar); o conteúdo de cada fascículo não foi lido nesta rodada"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L1-teo-004",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "categoria 'enem' removida (segurança da informação não consta da matriz do ENEM)",
+   "phishing descrito como engenharia social com identidade falsa (autenticidade) cujo alvo é a confidencialidade; exemplo ajustado",
+   "autenticidade e não repúdio explicados; nota de que definições oficiais os incluem na integridade",
+   "'Ideia central', exemplo com 3 situações e raciocínio, erros com correção e 'Em resumo' novos; backup desconectado contra ransomware",
+   "referência genérica (página de publicações do CSRC) trocada por NIST SP 800-12 Rev. 1, glossário do CSRC e Cartilha do CERT.br"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI)",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

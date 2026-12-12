@@ -1,0 +1,144 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-dir_ambiental-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web; resolvido verificar_fonte_3 (Lei 15.190/2025, ADI 4.757, relação com o art. 10 da Lei 6.938)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_ambiental-compl-04.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 23, VI, VII e parágrafo único; art. 24, VI, VIII e §§ 1º a 4º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "lidos no Planalto (trecho 55000+)"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 225, § 1º, IV",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "página compilada do Planalto lida em vários trechos, mas a conversão truncou no art. 222; redação do art. 225 conferida só pelo conhecimento consolidado, não na fonte nesta sessão"
+    }
+   },
+   {
+    "source": "Política Nacional do Meio Ambiente (Lei 6.938/1981)",
+    "citation": "Lei 6.938/1981, art. 10, caput e § 1º (redação da LC 140/2011); §§ 2º a 4º revogados",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm"
+     ],
+     "nota": "lidos; a página não indica alteração do art. 10 pela Lei 15.190/2025"
+    }
+   },
+   {
+    "source": "Lei Complementar 140/2011",
+    "citation": "LC 140/2011, arts. 7º, XIV; 8º, XIV e XV; 9º, XIV; 13, caput e §§ 1º e 2º; 14, §§ 3º e 4º; 15; 17, caput e § 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+     ],
+     "nota": "lidos no Planalto; arts. 14, § 4º e 17, § 3º com nota 'Vide ADI 4757'"
+    }
+   },
+   {
+    "source": "STF, ADI 4.757/DF, Pleno, rel. Min. Rosa Weber, j. 12/12/2022",
+    "citation": "interpretação conforme à LC 140/2011, arts. 14, § 4º, e 17, § 3º",
+    "url": "https://legis.senado.leg.br/norma/36605838",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://legis.senado.leg.br/norma/36605838"
+     ],
+     "nota": "procedência parcial com interpretação conforme confirmada por ementa em fonte secundária; texto do acórdão no STF não lido (403)"
+    }
+   },
+   {
+    "source": "Lei 15.190/2025 (Lei Geral do Licenciamento Ambiental)",
+    "citation": "Lei 15.190/2025, arts. 5º, 6º, 8º, 9º, 47, § 3º, e 67",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+     ],
+     "nota": "lidos no Planalto: tipos de licença, validade, não sujeição, prazos de análise (sem licença tácita) e vigência de 180 dias"
+    }
+   },
+   {
+    "source": "Lei 15.300/2025 (Licença Ambiental Especial)",
+    "citation": "ementa; arts. 2º a 5º e 10",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15300.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15300.htm"
+     ],
+     "nota": "lidos no Planalto: conversão da MP 1.308/2025, prazo máximo de 12 meses, vigência na publicação"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_ambiental-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "Lei 15.190/2025: data, vigência (art. 67), tipos (art. 5º), validade (art. 6º), não sujeição (arts. 8º e 9º) e prazos sem licença tácita (art. 47, § 3º)",
+   "LAE e Lei 15.300/2025 acrescentadas",
+   "ADI 4.757 (interpretação conforme dos arts. 14, § 4º, e 17, § 3º, da LC 140) acrescentada",
+   "art. 7º, XIV completado (país limítrofe); art. 8º, XV e art. 23, VI e VII citados",
+   "removidas seções 'Progressão' e 'Temas relacionados'; reduzido para <500 palavras"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "confirmar data exata de início de vigência da Lei 15.190/2025 (fonte secundária: 4/2/2026) e dos dispositivos promulgados após derrubada de vetos (DOU 8/12/2025)",
+   "ADIs contra as Leis 15.190/2025 e 15.300/2025 pendentes no STF (noticiadas: 7913, 7916, 7919): verificar eventual cautelar",
+   "conferir no acórdão da ADI 4.757 a fórmula exata da interpretação conforme"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

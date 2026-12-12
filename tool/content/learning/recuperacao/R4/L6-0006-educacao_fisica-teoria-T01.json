@@ -1,0 +1,67 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-educacao_fisica-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo + referências) sobre a versão do R5, preparando para revisor humano; resolver o item do parecer (classificação condicionantes/coordenativas em obra de referência)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-educacao_fisica-teoria-T01.md",
+  "references": [
+   {
+    "source": "WEINECK, Jürgen. Treinamento ideal. São Paulo: Manole, 1999. 740 p. ISBN 85-204-0872-9",
+    "citation": "Capacidades motoras condicionais (força, resistência, velocidade, flexibilidade/mobilidade) e coordenativas",
+    "isbn": "85-204-0872-9",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": ["https://www.touchelivros.com.br/treinamento-ideal/"],
+     "nota": "autor, título, editora, ano (1999), 740 p. e ISBN confirmados em catálogo; número da edição e capítulos não conferidos"
+    }
+   },
+   {
+    "source": "BRASIL. Ministério da Saúde. Guia de Atividade Física para a População Brasileira. Brasília: Ministério da Saúde, 2021. ISBN 978-85-334-2885-0",
+    "citation": "Capacidades físicas ligadas à saúde: aptidão cardiorrespiratória, força, flexibilidade e equilíbrio",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+    "isbn": "978-85-334-2885-0",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf"],
+     "nota": "PDF oficial lido; lista e definições das quatro capacidades conferidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-educacao_fisica-teoria-T01",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-educacao_fisica-compl-03"
+  ],
+  "mudancas": [
+   "ressalva sobre a reação (aparece tanto na velocidade quanto nas coordenativas, conforme o autor)",
+   "nova seção 'Saúde e desempenho' com as capacidades do Guia de Atividade Física (MS, 2021)",
+   "erros comuns no formato erro, por que atrai, correção; seção 'Como cai na prova' nova",
+   "BNCC genérica (não verificada) substituída por fonte oficial verificada; Weineck completado com ano e páginas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Educação Física / treinamento esportivo)",
+   "conferir no Weineck (edição em mãos) a classificação usada e onde entram flexibilidade e reação",
+   "princípios do treinamento (da compl-03 fundida no R5) seguem fora deste texto: outro tópico"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "rodada 2 sobre a versão R5: sem erro factual; ressalvas e fonte oficial acrescentadas; volta para revisão humana"}
+ ]
+}

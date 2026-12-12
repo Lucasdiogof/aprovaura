@@ -1,0 +1,99 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_financeira-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências verificáveis, converter fórmulas para LaTeX, conferir contas e revisar conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_financeira-compl-01.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 3 (3.2 Valor do dinheiro no tempo; 3.3 Atenção aos juros) e Módulo 5 (5.3 Componentes do investimento: rentabilidade, risco e liquidez)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Banco Central do Brasil. Calculadora do Cidadão",
+    "citation": "Aplicação com depósitos regulares (depósitos mensais no início de cada mês; número de meses, taxa mensal, depósito e valor final)",
+    "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/exibirFormAplicacaoDepositosRegulares.do?method=exibirFormAplicacaoDepositosRegulares",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www3.bcb.gov.br/CALCIDADAO/publico/exibirFormAplicacaoDepositosRegulares.do?method=exibirFormAplicacaoDepositosRegulares"
+     ],
+     "nota": "página pública acessada; confirma depósitos no início de cada mês, o que fundamenta a variação com fator (1+i)"
+    }
+   },
+   {
+    "source": "Fundo Garantidor de Créditos (FGC). Material de apoio, versão dezembro/2025",
+    "citation": "Produtos cobertos pela garantia ordinária, limite por CPF/CNPJ e por instituição ou conglomerado; PGBL/VGBL e fundos não cobertos",
+    "url": "https://fgc.org.br/documents/d/guest/material-para-corretoras_versao-dezembro2025",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://fgc.org.br/documents/d/guest/material-para-corretoras_versao-dezembro2025",
+      "https://www.fgc.org.br/"
+     ],
+     "nota": "conferido por busca no domínio fgc.org.br (documento não aberto); ficha cita só a regra, sem valor do limite, para não depender de dado volátil"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_financeira-compl-01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "fórmulas e contas do passo a passo convertidas para LaTeX (antes em texto plano)",
+   "contas recalculadas em Python (5634,13; 12,6825%; 4,9070%; 7,4118%; 5370,59/5361,89; 0,9864% a.m.): todas conferem",
+   "novo 'Exemplo resolvido 2' (taxa mensal equivalente a 12,5% a.a.) explicando o item (d)",
+   "seções 'Comparações' e 'Progressão e temas relacionados' (com 'Conexões') removidas; 'Em resumo' novo",
+   "referências: Caderno de Educação Financeira do BCB (2. ed., 2026, módulos 3 e 5), Calculadora do Cidadão e FGC"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: finanças)",
+   "avaliar par com compl-05 (mesmo nó; não são duplicatas)",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R2: contas recalculadas com Python; LaTeX aplicado; referências verificadas por WebFetch/WebSearch"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "decisão: kind exemplo_resolvido mantido; seção 'Em resumo' adicionada para cumprir a estrutura mínima"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "par compl-01/compl-05 avaliado: complementares (exemplo resolvido x catálogo de erros), mantidos separados"
+  }
+ ]
+}

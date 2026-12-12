@@ -1,0 +1,54 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-literatura-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-literatura-teoria-T02.md",
+  "references": [
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. São Paulo: Cultrix",
+    "citation": "Capítulo sobre o Barroco",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_*.json)",
+     "nota": "seção Barroco confirmada na estrutura do livro; edição não indicada"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-literatura-teoria-T02",
+  "base": "theory_seed_final.json",
+  "fundidas": [
+   "L6-T-literatura-compl-06"
+  ],
+  "mudancas": [
+   "'Exemplo resolvido' e 'Em resumo' novos",
+   "erros comuns da compl-06 (sátira, autoria dos sermões, dualismo)",
+   "referência à Matriz do ENEM removida (só estrutura de temas)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

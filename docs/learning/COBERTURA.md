@@ -1,0 +1,90 @@
+# Cobertura de teoria (seed recuperado)
+
+223 fichas; 75/82 matérias com alguma ficha; nós com ficha: 198/998. Nenhuma ficha aprovada por humano ou publicada (D2: só `aprovada` publica).
+
+| matéria | nós | nós com ficha | fichas | revisada_ia | revisão humana pendente |
+|---|---|---|---|---|---|
+| adm_geral | 6 | 1 | 1 | 1 | 0 |
+| adm_materiais | 3 | 3 | 3 | 2 | 1 |
+| adm_publica | 4 | 4 | 4 | 0 | 4 |
+| afo | 7 | 1 | 1 | 0 | 1 |
+| arquitetura_computadores | 3 | 3 | 3 | 2 | 1 |
+| arquivologia | 3 | 1 | 1 | 0 | 1 |
+| artes | 28 | 7 | 7 | 4 | 3 |
+| atualidades | 5 | 1 | 1 | 1 | 0 |
+| auditoria | 5 | 3 | 3 | 0 | 3 |
+| banco_dados | 6 | 1 | 1 | 1 | 0 |
+| biologia | 84 | 1 | 1 | 1 | 0 |
+| ciencia_dados_ia | 3 | 3 | 3 | 2 | 1 |
+| computacao_nuvem | 2 | 2 | 4 | 4 | 0 |
+| conhecimentos_bancarios | 4 | 3 | 3 | 0 | 3 |
+| contabilidade_custos | 4 | 3 | 3 | 2 | 1 |
+| contabilidade_geral | 6 | 1 | 1 | 1 | 0 |
+| contabilidade_publica | 5 | 1 | 1 | 0 | 1 |
+| criminologia | 16 | 0 | 0 | 0 | 0 |
+| didatica | 3 | 3 | 3 | 0 | 3 |
+| dir_administrativo | 10 | 1 | 1 | 0 | 1 |
+| dir_ambiental | 5 | 5 | 9 | 0 | 9 |
+| dir_civil | 8 | 1 | 1 | 0 | 1 |
+| dir_constitucional | 10 | 2 | 2 | 0 | 2 |
+| dir_consumidor | 4 | 4 | 4 | 0 | 4 |
+| dir_eleitoral | 5 | 3 | 3 | 0 | 3 |
+| dir_empresarial | 5 | 3 | 3 | 0 | 3 |
+| dir_financeiro | 19 | 0 | 0 | 0 | 0 |
+| dir_internacional_publico | 3 | 3 | 3 | 0 | 3 |
+| dir_militar | 15 | 0 | 0 | 0 | 0 |
+| dir_penal | 8 | 1 | 1 | 0 | 1 |
+| dir_previdenciario | 5 | 3 | 3 | 0 | 3 |
+| dir_proc_civil | 8 | 1 | 1 | 0 | 1 |
+| dir_proc_penal | 7 | 1 | 1 | 0 | 1 |
+| dir_proc_trabalho | 6 | 3 | 3 | 0 | 3 |
+| dir_trabalho | 7 | 1 | 1 | 0 | 1 |
+| dir_tributario | 7 | 1 | 1 | 0 | 1 |
+| direitos_humanos | 5 | 5 | 9 | 0 | 9 |
+| economia | 8 | 8 | 10 | 8 | 2 |
+| educacao_financeira | 6 | 6 | 9 | 6 | 3 |
+| educacao_fisica | 28 | 7 | 8 | 5 | 3 |
+| educacao_inclusiva | 2 | 2 | 3 | 0 | 3 |
+| engenharia_software | 5 | 3 | 3 | 3 | 0 |
+| espanhol | 28 | 1 | 1 | 1 | 0 |
+| estatistica | 8 | 3 | 3 | 3 | 0 |
+| etica_empresarial | 9 | 0 | 0 | 0 | 0 |
+| etica_servico_publico | 3 | 1 | 1 | 0 | 1 |
+| filosofia | 28 | 9 | 10 | 10 | 0 |
+| fisica | 41 | 1 | 1 | 1 | 0 |
+| geografia | 130 | 1 | 1 | 1 | 0 |
+| gestao_escolar | 2 | 2 | 3 | 0 | 3 |
+| gestao_pessoas | 5 | 5 | 5 | 2 | 3 |
+| gestao_processos_qualidade | 3 | 3 | 3 | 3 | 0 |
+| gestao_projetos | 4 | 4 | 4 | 1 | 3 |
+| governanca_controle | 4 | 4 | 5 | 1 | 4 |
+| governanca_ti | 3 | 3 | 3 | 0 | 3 |
+| historia | 29 | 1 | 1 | 1 | 0 |
+| informatica | 7 | 2 | 2 | 2 | 0 |
+| ingles | 28 | 1 | 1 | 1 | 0 |
+| legislacao_educacional | 3 | 1 | 1 | 0 | 1 |
+| legislacao_especifica | 3 | 2 | 3 | 0 | 3 |
+| licitacoes_contratos | 6 | 1 | 1 | 0 | 1 |
+| literatura | 28 | 8 | 8 | 7 | 1 |
+| logica_programacao | 6 | 1 | 1 | 1 | 0 |
+| logistica | 3 | 3 | 3 | 3 | 0 |
+| marketing | 12 | 0 | 0 | 0 | 0 |
+| matematica | 41 | 2 | 2 | 2 | 0 |
+| matematica_financeira | 8 | 2 | 2 | 2 | 0 |
+| pedagogia | 5 | 1 | 1 | 1 | 0 |
+| politica_comparada | 10 | 0 | 0 | 0 | 0 |
+| politicas_publicas | 3 | 3 | 3 | 3 | 0 |
+| portugues | 28 | 1 | 1 | 1 | 0 |
+| psicologia | 12 | 0 | 0 | 0 | 0 |
+| psicologia_educacao | 2 | 2 | 3 | 3 | 0 |
+| quimica | 47 | 1 | 1 | 1 | 0 |
+| raciocinio_logico | 8 | 3 | 3 | 3 | 0 |
+| redacao | 10 | 3 | 3 | 1 | 2 |
+| redacao_oficial | 2 | 1 | 1 | 0 | 1 |
+| redes | 5 | 1 | 1 | 1 | 0 |
+| saude_publica_sus | 3 | 3 | 3 | 0 | 3 |
+| seguranca_informacao | 6 | 2 | 2 | 1 | 1 |
+| sistemas_operacionais | 4 | 3 | 4 | 3 | 1 |
+| sociologia | 28 | 7 | 9 | 9 | 0 |
+
+Matérias sem ficha: criminologia, dir_financeiro, dir_militar, etica_empresarial, marketing, politica_comparada, psicologia

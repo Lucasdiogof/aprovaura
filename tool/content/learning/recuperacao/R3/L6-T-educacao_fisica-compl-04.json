@@ -1,0 +1,75 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-educacao_fisica-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o resumo curto a texto completo do nó Sistema cardiorrespiratório e exercício (estrutura mínima, débito cardíaco em LaTeX, FC máxima com ressalva e alternativa com DOI, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_fisica-compl-04.md",
+  "title": "Sistema cardiorrespiratório e exercício: respostas agudas e adaptações",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "TANAKA, H.; MONAHAN, K. D.; SEALS, D. R. Age-predicted maximal heart rate revisited. Journal of the American College of Cardiology, v. 37, n. 1, p. 153-156, 2001. DOI 10.1016/s0735-1097(00)01054-8",
+    "citation": "Meta-análise e estudo de laboratório: FC máxima estimada por 208 - 0,7 x idade em adultos saudáveis; erro individual de cerca de 10 bpm",
+    "url": "https://doi.org/10.1016/s0735-1097(00)01054-8",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://pubmed.ncbi.nlm.nih.gov/11153730/"
+     ],
+     "nota": "registro PubMed (PMID 11153730), periódico, volume, páginas, DOI e equação conferidos em resultados de busca; artigo integral não lido"
+    }
+   },
+   {
+    "source": "BRASIL. Ministério da Saúde. Guia de Atividade Física para a População Brasileira. Brasília: Ministério da Saúde, 2021. ISBN 978-85-334-2885-0",
+    "citation": "Intensidade leve, moderada e vigorosa pela respiração, batimentos e percepção de esforço (moderada: conversar com dificuldade, sem cantar); aptidão cardiorrespiratória",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+    "isbn": "978-85-334-2885-0",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf"
+     ],
+     "nota": "PDF oficial lido; definições de intensidade e teste da fala conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_fisica-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind resumo -> ficha; título novo; texto antigo usado só como roteiro",
+   "débito cardíaco em LaTeX ($\\mathrm{DC} = \\mathrm{FC} \\cdot \\mathrm{VS}$) com exemplo numérico",
+   "FC máxima: 220 - idade com ressalva e alternativa de Tanaka (208 - 0,7 x idade) com DOI",
+   "teste da fala do Guia de Atividade Física; seções Ideia central, Exemplo resolvido, Erros comuns, Como cai na prova e Em resumo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Educação Física / fisiologia do exercício)",
+   "afirmações de fisiologia geral (platô do volume sistólico, capilarização) sem livro-texto conferido; sugerido acrescentar obra didática com ISBN",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "resumo promovido a texto completo do nó; referências com DOI e fonte oficial"
+  }
+ ]
+}

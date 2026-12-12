@@ -1,0 +1,3318 @@
+{
+ "gerado_em": "2026-12-10",
+ "catalogo": "banco (SELECT readonly)",
+ "sem_catalog_node": [
+  {
+   "source_id": "L5-0005-redacao-prod-T01",
+   "slug": "redacao-as-cinco-competencias-da-redacao-do-enem",
+   "subject": "redacao",
+   "title": "As cinco competências da redação do ENEM",
+   "topic_key": "redacao.competencias_enem",
+   "motivo": "nenhum no do catalogo com este titulo na materia"
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T02",
+   "slug": "redacao-elementos-de-uma-proposta-de-intervencao-completa",
+   "subject": "redacao",
+   "title": "Elementos de uma proposta de intervenção completa",
+   "topic_key": "redacao.proposta_intervencao",
+   "motivo": "nenhum no do catalogo com este titulo na materia"
+  }
+ ],
+ "no_nao_folha": [],
+ "no_fora_da_matriz": [
+  {
+   "source_id": "L2-humanas_ex-teo-03",
+   "slug": "atualidades-clima-e-acordos-internacionais-do-protocolo-de-montreal-ao-acordo-de-paris",
+   "subject": "atualidades",
+   "title": "Clima e acordos internacionais: do Protocolo de Montreal ao Acordo de Paris",
+   "topic_key": "atualidades.Meio ambiente e clima",
+   "node_title": "Meio ambiente e clima",
+   "node_match": "derivado do slug do topico (fora da matriz)"
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T03",
+   "slug": "redacao-argumentos-e-falacias-comuns",
+   "subject": "redacao",
+   "title": "Argumentos e falácias comuns",
+   "topic_key": "redacao.argumentacao",
+   "node_title": "Argumentação",
+   "node_match": "derivado do slug do topico (fora da matriz)"
+  }
+ ],
+ "revisao_humana_pendente": [
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T01",
+   "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
+   "subject": "adm_publica",
+   "title": "Patrimonialismo, burocracia e gerencialismo: como distinguir os modelos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T02",
+   "slug": "adm-publica-reforma-gerencial-de-1995-plano-diretor-ec-19-1998-e-novas-formas-de-gestao",
+   "subject": "adm_publica",
+   "title": "Reforma gerencial de 1995: Plano Diretor, EC 19/1998 e novas formas de gestão",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-03",
+   "slug": "adm-publica-reforma-gerencial-resumo",
+   "subject": "adm_publica",
+   "title": "Reforma gerencial: resumo",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T03",
+   "slug": "adm-publica-accountability-e-controle-social-na-administracao-publica",
+   "subject": "adm_publica",
+   "title": "Accountability e controle social na administração pública",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-contab_afo-teo-03",
+   "slug": "afo-creditos-adicionais-especies-e-fontes-de-recursos",
+   "subject": "afo",
+   "title": "Créditos adicionais: espécies e fontes de recursos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-adm_arq-teo-02",
+   "slug": "arquivologia-teoria-das-tres-idades-e-gestao-de-documentos",
+   "subject": "arquivologia",
+   "title": "Teoria das três idades e gestão de documentos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-artes-teoria-T02",
+   "slug": "artes-renascimento-humanismo-perspectiva-e-os-grandes-mestres",
+   "subject": "artes",
+   "title": "Renascimento: humanismo, perspectiva e os grandes mestres",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-artes-teoria-T01",
+   "slug": "artes-modernismo-brasileiro-semana-de-22-e-antropofagia",
+   "subject": "artes",
+   "title": "Modernismo brasileiro: Semana de 22 e Antropofagia",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-artes-teoria-T03",
+   "slug": "artes-linguagem-cinematografica-planos-angulos-movimentos-e-montagem",
+   "subject": "artes",
+   "title": "Linguagem cinematográfica: planos, ângulos, movimentos e montagem",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-auditoria-teoria-T01",
+   "slug": "auditoria-planejamento-risco-de-auditoria-e-materialidade",
+   "subject": "auditoria",
+   "title": "Planejamento, risco de auditoria e materialidade",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-auditoria-teoria-T02",
+   "slug": "auditoria-evidencia-de-auditoria-e-papeis-de-trabalho",
+   "subject": "auditoria",
+   "title": "Evidência de auditoria e papéis de trabalho",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-auditoria-teoria-T03",
+   "slug": "auditoria-relatorio-de-auditoria-e-tipos-de-opiniao",
+   "subject": "auditoria",
+   "title": "Relatório de auditoria e tipos de opinião",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-ciencia_dados_ia-teoria-T03",
+   "slug": "ciencia-dados-ia-etica-e-uso-responsavel-de-ia-vies-transparencia-privacidade-e-governanca",
+   "subject": "ciencia_dados_ia",
+   "title": "Ética e uso responsável de IA: viés, transparência, privacidade e governança",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T01",
+   "slug": "conhecimentos-bancarios-sfn-orgaos-normativos-supervisores-e-operadores",
+   "subject": "conhecimentos_bancarios",
+   "title": "SFN: órgãos normativos, supervisores e operadores",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_3_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T02",
+   "slug": "conhecimentos-bancarios-instituicao-financeira-e-produtos-bancarios-basicos",
+   "subject": "conhecimentos_bancarios",
+   "title": "Instituição financeira e produtos bancários básicos",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T03",
+   "slug": "conhecimentos-bancarios-prevencao-a-lavagem-de-dinheiro-pld-ft-no-sistema-bancario",
+   "subject": "conhecimentos_bancarios",
+   "title": "Prevenção à lavagem de dinheiro (PLD/FT) no sistema bancário",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-contab_afo-teo-02",
+   "slug": "contabilidade-publica-estagios-da-despesa-e-restos-a-pagar",
+   "subject": "contabilidade_publica",
+   "title": "Estágios da despesa e restos a pagar",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-didatica-teoria-T01",
+   "slug": "didatica-planejamento-de-ensino-objetivos-conteudos-metodologia-e-avaliacao-alinhados",
+   "subject": "didatica",
+   "title": "Planejamento de ensino: objetivos, conteúdos, metodologia e avaliação alinhados",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-didatica-teoria-T02",
+   "slug": "didatica-metodos-e-estrategias-de-ensino-como-escolher-e-combinar",
+   "subject": "didatica",
+   "title": "Métodos e estratégias de ensino: como escolher e combinar",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-didatica-teoria-T03",
+   "slug": "didatica-mediacao-pedagogica-e-relacao-professor-aluno",
+   "subject": "didatica",
+   "title": "Mediação pedagógica e relação professor-aluno",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_publico-teo-03",
+   "slug": "dir-administrativo-principios-da-administracao-publica-art-37-e-lei-9-784",
+   "subject": "dir_administrativo",
+   "title": "Princípios da Administração Pública (art. 37 e Lei 9.784)",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T01",
+   "slug": "dir-ambiental-art-225-da-cf-o-direito-ao-meio-ambiente-equilibrado-e-os-deveres-do-poder",
+   "subject": "dir_ambiental",
+   "title": "Art. 225 da CF: o direito ao meio ambiente equilibrado e os deveres do Poder Público",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T02",
+   "slug": "dir-ambiental-politica-nacional-do-meio-ambiente-lei-6-938-1981-conceitos-instrumentos-e",
+   "subject": "dir_ambiental",
+   "title": "Política Nacional do Meio Ambiente (Lei 6.938/1981): conceitos, instrumentos e Sisnama",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-04",
+   "slug": "dir-ambiental-licenciamento-ambiental-lei-6-938-1981-art-10-lc-140-2011-e-lei-geral-do",
+   "subject": "dir_ambiental",
+   "title": "Licenciamento ambiental: Lei 6.938/1981 art. 10, LC 140/2011 e Lei Geral do Licenciamento (Lei 15.190/2025)",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_3_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-05",
+   "slug": "dir-ambiental-caso-resolvido-linha-de-transmissao-em-dois-estados-licenca-atrasada-e-auto",
+   "subject": "dir_ambiental",
+   "title": "Caso resolvido: linha de transmissão em dois Estados, licença atrasada e auto de infração duplo",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-06",
+   "slug": "dir-ambiental-erros-comuns-do-estudante-em-licenciamento-ambiental",
+   "subject": "dir_ambiental",
+   "title": "Erros comuns do estudante em licenciamento ambiental",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-01",
+   "slug": "dir-ambiental-snuc-lei-9-985-2000-grupos-categorias-e-regras-de-criacao-e-gestao-das",
+   "subject": "dir_ambiental",
+   "title": "SNUC (Lei 9.985/2000): grupos, categorias e regras de criação e gestão das unidades de conservação",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_3_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-02",
+   "slug": "dir-ambiental-caso-resolvido-reduzir-os-limites-de-um-parque-estadual-e-criar-uma-rppn-no",
+   "subject": "dir_ambiental",
+   "title": "Caso resolvido: reduzir os limites de um Parque Estadual e criar uma RPPN no mesmo território",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-03",
+   "slug": "dir-ambiental-erros-comuns-do-estudante-em-unidades-de-conservacao-snuc",
+   "subject": "dir_ambiental",
+   "title": "Erros comuns do estudante em unidades de conservação (SNUC)",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T03",
+   "slug": "dir-ambiental-triplice-responsabilidade-ambiental-e-responsabilidade-civil-objetiva",
+   "subject": "dir_ambiental",
+   "title": "Tríplice responsabilidade ambiental e responsabilidade civil objetiva",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-03",
+   "slug": "dir-civil-prescricao-e-decadencia-regras-gerais",
+   "subject": "dir_civil",
+   "title": "Prescrição e decadência: regras gerais",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_publico-teo-01",
+   "slug": "dir-constitucional-principios-fundamentais-da-cf-88-arts-1o-a-4o",
+   "subject": "dir_constitucional",
+   "title": "Princípios fundamentais da CF/88 (arts. 1º a 4º)",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_publico-teo-02",
+   "slug": "dir-constitucional-controle-de-constitucionalidade-difuso-e-concentrado",
+   "subject": "dir_constitucional",
+   "title": "Controle de constitucionalidade: difuso e concentrado",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T01",
+   "slug": "dir-consumidor-relacao-de-consumo-consumidor-fornecedor-e-vulnerabilidade",
+   "subject": "dir_consumidor",
+   "title": "Relação de consumo: consumidor, fornecedor e vulnerabilidade",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T02",
+   "slug": "dir-consumidor-fato-e-vicio-responsabilidade-solidariedade-decadencia-e-prescricao",
+   "subject": "dir_consumidor",
+   "title": "Fato e vício: responsabilidade, solidariedade, decadência e prescrição",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T03",
+   "slug": "dir-consumidor-protecao-contratual-arrependimento-clausulas-abusivas-e-cobranca",
+   "subject": "dir_consumidor",
+   "title": "Proteção contratual: arrependimento, cláusulas abusivas e cobrança",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T01",
+   "slug": "dir-empresarial-empresario-e-estabelecimento-empresarial",
+   "subject": "dir_empresarial",
+   "title": "Empresário e estabelecimento empresarial",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T02",
+   "slug": "dir-empresarial-sociedades-simples-empresaria-em-comum-e-responsabilidade-dos-socios",
+   "subject": "dir_empresarial",
+   "title": "Sociedades: simples, empresária, em comum e responsabilidade dos sócios",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T03",
+   "slug": "dir-empresarial-titulos-de-credito-conceito-principios-e-aval",
+   "subject": "dir_empresarial",
+   "title": "Títulos de crédito: conceito, princípios e aval",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T01",
+   "slug": "dir-internacional-publico-fontes-do-dip-e-tratados-estatuto-da-cij-e-convencao-de-viena",
+   "subject": "dir_internacional_publico",
+   "title": "Fontes do DIP e tratados: Estatuto da CIJ e Convenção de Viena de 1969",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T02",
+   "slug": "dir-internacional-publico-sujeitos-do-dip-estado-organizacoes-internacionais-e-individuo",
+   "subject": "dir_internacional_publico",
+   "title": "Sujeitos do DIP: Estado, organizações internacionais e indivíduo",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T03",
+   "slug": "dir-internacional-publico-responsabilidade-internacional-do-estado-artigos-da-cdi-de-2001",
+   "subject": "dir_internacional_publico",
+   "title": "Responsabilidade internacional do Estado (Artigos da CDI de 2001)",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-01",
+   "slug": "dir-penal-tentativa-desistencia-voluntaria-e-arrependimento",
+   "subject": "dir_penal",
+   "title": "Tentativa, desistência voluntária e arrependimento",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T01",
+   "slug": "dir-previdenciario-seguridade-social-conceito-e-objetivos-do-art-194-da-cf",
+   "subject": "dir_previdenciario",
+   "title": "Seguridade social: conceito e objetivos do art. 194 da CF",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T02",
+   "slug": "dir-previdenciario-dependentes-do-rgps-classes-e-prova-da-dependencia-lei-8-213-art-16",
+   "subject": "dir_previdenciario",
+   "title": "Dependentes do RGPS: classes e prova da dependência (Lei 8.213, art. 16)",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T03",
+   "slug": "dir-previdenciario-financiamento-da-seguridade-e-regras-do-art-195-da-cf",
+   "subject": "dir_previdenciario",
+   "title": "Financiamento da seguridade e regras do art. 195 da CF",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-dir_demais-teo-03",
+   "slug": "dir-proc-civil-prazos-processuais-dias-uteis-contagem-e-prazo-em-dobro",
+   "subject": "dir_proc_civil",
+   "title": "Prazos processuais: dias úteis, contagem e prazo em dobro",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-02",
+   "slug": "dir-proc-penal-prisao-preventiva-requisitos-e-fundamentos",
+   "subject": "dir_proc_penal",
+   "title": "Prisão preventiva: requisitos e fundamentos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T02",
+   "slug": "dir-proc-trabalho-audiencia-trabalhista-ausencia-das-partes-arquivamento-e-revelia",
+   "subject": "dir_proc_trabalho",
+   "title": "Audiência trabalhista: ausência das partes, arquivamento e revelia",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T01",
+   "slug": "dir-proc-trabalho-recursos-trabalhistas-cabimento-e-prazos",
+   "subject": "dir_proc_trabalho",
+   "title": "Recursos trabalhistas: cabimento e prazos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_demais-teo-02",
+   "slug": "dir-trabalho-jornada-intervalos-e-fracionamento-de-ferias",
+   "subject": "dir_trabalho",
+   "title": "Jornada, intervalos e fracionamento de férias",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-dir_demais-teo-01",
+   "slug": "dir-tributario-credito-tributario-suspensao-extincao-e-prazos-de-decadencia-e-prescricao",
+   "subject": "dir_tributario",
+   "title": "Crédito tributário: suspensão, extinção e prazos de decadência e prescrição",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T01",
+   "slug": "direitos-humanos-dignidade-igualdade-e-nao-discriminacao-na-dudh-e-a-abertura-da-cf-88",
+   "subject": "direitos_humanos",
+   "title": "Dignidade, igualdade e não discriminação na DUDH e a abertura da CF/88 aos tratados",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-04",
+   "slug": "direitos-humanos-sistema-global-dudh-declaracao-x-pidcp-tratado-e-o-comite-de-direitos",
+   "subject": "direitos_humanos",
+   "title": "Sistema global: DUDH (declaração) x PIDCP (tratado) e o Comitê de Direitos Humanos",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-05",
+   "slug": "direitos-humanos-caso-resolvido-declaracao-ou-tratado-quem-fiscaliza-e-por-qual",
+   "subject": "direitos_humanos",
+   "title": "Caso resolvido: declaração ou tratado? Quem fiscaliza e por qual dispositivo?",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-01",
+   "slug": "direitos-humanos-sistema-interamericano-convencao-americana-comissao-e-corte-idh-e-o",
+   "subject": "direitos_humanos",
+   "title": "Sistema interamericano: Convenção Americana, Comissão e Corte IDH e o caminho de um caso",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-02",
+   "slug": "direitos-humanos-caso-resolvido-por-que-a-ong-nao-pode-ir-direto-a-corte-idh",
+   "subject": "direitos_humanos",
+   "title": "Caso resolvido: por que a ONG não pode ir direto à Corte IDH?",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-03",
+   "slug": "direitos-humanos-sistema-interamericano-7-erros-que-derrubam-o-estudante",
+   "subject": "direitos_humanos",
+   "title": "Sistema interamericano: 7 erros que derrubam o estudante",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T03",
+   "slug": "direitos-humanos-vedacao-da-tortura-da-dudh-a-constituicao-de-1988",
+   "subject": "direitos_humanos",
+   "title": "Vedação da tortura: da DUDH à Constituição de 1988",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T02",
+   "slug": "direitos-humanos-protecao-integral-e-prioridade-absoluta-de-criancas-e-adolescentes",
+   "subject": "direitos_humanos",
+   "title": "Proteção integral e prioridade absoluta de crianças e adolescentes",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-economia-teoria-T03",
+   "slug": "economia-como-a-taxa-basica-de-juros-atua-sobre-a-inflacao-o-canal-da-politica-monetaria",
+   "subject": "economia",
+   "title": "Como a taxa básica de juros atua sobre a inflação: o canal da política monetária",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-educacao_financeira-teoria-T02",
+   "slug": "educacao-financeira-credito-juros-e-custo-efetivo-de-uma-divida",
+   "subject": "educacao_financeira",
+   "title": "Crédito, juros e custo efetivo de uma dívida",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-educacao_fisica-teoria-T01",
+   "slug": "educacao-fisica-capacidades-fisicas-condicionantes-e-coordenativas",
+   "subject": "educacao_fisica",
+   "title": "Capacidades físicas: condicionantes e coordenativas",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-educacao_fisica-teoria-T02",
+   "slug": "educacao-fisica-lazer-e-esporte-como-direitos-na-constituicao-de-1988",
+   "subject": "educacao_fisica",
+   "title": "Lazer e esporte como direitos na Constituição de 1988",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-educacao_fisica-teoria-T03",
+   "slug": "educacao-fisica-voleibol-estrutura-do-jogo-e-regras-essenciais",
+   "subject": "educacao_fisica",
+   "title": "Voleibol: estrutura do jogo e regras essenciais",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T01",
+   "slug": "educacao-inclusiva-lbi-conceito-de-pessoa-com-deficiencia-e-direito-a-educacao-inclusiva",
+   "subject": "educacao_inclusiva",
+   "title": "LBI: conceito de pessoa com deficiência e direito à educação inclusiva",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T03",
+   "slug": "educacao-inclusiva-aee-e-adaptacoes-razoaveis-conceitos-e-aplicacao",
+   "subject": "educacao_inclusiva",
+   "title": "AEE e adaptações razoáveis: conceitos e aplicação",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-adm_arq-teo-03",
+   "slug": "etica-servico-publico-codigo-de-etica-do-servidor-decreto-1-171-1994-ideias-chave",
+   "subject": "etica_servico_publico",
+   "title": "Código de Ética do Servidor (Decreto 1.171/1994): ideias-chave",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T01",
+   "slug": "gestao-escolar-gestao-democratica-do-ensino-publico-base-legal-e-instrumentos",
+   "subject": "gestao_escolar",
+   "title": "Gestão democrática do ensino público: base legal e instrumentos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T02",
+   "slug": "gestao-escolar-projeto-politico-pedagogico-e-a-incumbencia-dos-estabelecimentos-de-ensino",
+   "subject": "gestao_escolar",
+   "title": "Projeto político-pedagógico e a incumbência dos estabelecimentos de ensino",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T03",
+   "slug": "gestao-escolar-financiamento-da-educacao-vinculacao-constitucional-e-fundeb",
+   "subject": "gestao_escolar",
+   "title": "Financiamento da educação: vinculação constitucional e Fundeb",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-gestao_projetos-teoria-T03",
+   "slug": "gestao-projetos-metodos-ageis-e-abordagens-hibridas",
+   "subject": "gestao_projetos",
+   "title": "Métodos ágeis e abordagens híbridas",
+   "motivos": [
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-gestao_lic-teo-02",
+   "slug": "governanca-controle-linhas-de-defesa-e-respostas-aos-riscos",
+   "subject": "governanca_controle",
+   "title": "Linhas de defesa e respostas aos riscos",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-0006-governanca_controle-teoria-T02",
+   "slug": "governanca-controle-gestao-de-riscos-no-setor-publico-processo-apetite-a-risco-e-modelo",
+   "subject": "governanca_controle",
+   "title": "Gestão de riscos no setor público: processo, apetite a risco e modelo das três linhas",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-governanca_controle-teoria-T01",
+   "slug": "governanca-controle-controle-externo-e-controle-interno-na-constituicao-quem-fiscaliza-e",
+   "subject": "governanca_controle",
+   "title": "Controle externo e controle interno na Constituição: quem fiscaliza e como se articulam",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-governanca_controle-teoria-T03",
+   "slug": "governanca-controle-lei-anticorrupcao-e-programa-de-integridade-responsabilizacao-da",
+   "subject": "governanca_controle",
+   "title": "Lei Anticorrupção e programa de integridade: responsabilização da pessoa jurídica",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-governanca_ti-teoria-T01",
+   "slug": "governanca-ti-governanca-versus-gestao-de-ti-principio-do-cobit",
+   "subject": "governanca_ti",
+   "title": "Governança versus gestão de TI (princípio do COBIT)",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-governanca_ti-teoria-T02",
+   "slug": "governanca-ti-itil-4-valor-cadeia-de-valor-e-praticas-de-gestao-de-servicos",
+   "subject": "governanca_ti",
+   "title": "ITIL 4: valor, cadeia de valor e práticas de gestão de serviços",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-governanca_ti-teoria-T03",
+   "slug": "governanca-ti-contratacao-de-solucoes-de-ti-na-administracao-publica-fases-e-documentos",
+   "subject": "governanca_ti",
+   "title": "Contratação de soluções de TI na Administração Pública: fases e documentos",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-educ_redoficial-teo-02",
+   "slug": "legislacao-educacional-a-educacao-na-constituicao-deveres-vinculacao-de-receitas-e",
+   "subject": "legislacao_educacional",
+   "title": "A educação na Constituição: deveres, vinculação de receitas e federalismo",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T01",
+   "slug": "legislacao-especifica-lei-8-112-1990-penalidades-disciplinares-e-prescricao",
+   "subject": "legislacao_especifica",
+   "title": "Lei 8.112/1990: penalidades disciplinares e prescrição",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T02",
+   "slug": "legislacao-especifica-lei-de-acesso-a-informacao-lei-12-527-2011-prazos-e-classificacao",
+   "subject": "legislacao_especifica",
+   "title": "Lei de Acesso à Informação (Lei 12.527/2011): prazos e classificação",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T03",
+   "slug": "legislacao-especifica-lgpd-lei-13-709-2018-conceitos-agentes-e-direitos-do-titular",
+   "subject": "legislacao_especifica",
+   "title": "LGPD (Lei 13.709/2018): conceitos, agentes e direitos do titular",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-gestao_lic-teo-01",
+   "slug": "licitacoes-contratos-contratacao-direta-dispensa-e-inexigibilidade",
+   "subject": "licitacoes_contratos",
+   "title": "Contratação direta: dispensa e inexigibilidade",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L2-educ_redoficial-teo-03",
+   "slug": "redacao-oficial-pronomes-de-tratamento-e-fechos-na-correspondencia-oficial",
+   "subject": "redacao_oficial",
+   "title": "Pronomes de tratamento e fechos na correspondência oficial",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T01",
+   "slug": "saude-publica-sus-principios-e-diretrizes-do-sus-universalidade-integralidade-equidade-e",
+   "subject": "saude_publica_sus",
+   "title": "Princípios e diretrizes do SUS: universalidade, integralidade, equidade e organização",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T02",
+   "slug": "saude-publica-sus-vigilancia-sanitaria-vigilancia-epidemiologica-e-saude-do-trabalhador",
+   "subject": "saude_publica_sus",
+   "title": "Vigilância sanitária, vigilância epidemiológica e saúde do trabalhador no campo do SUS",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T03",
+   "slug": "saude-publica-sus-controle-social-e-financiamento-do-sus-lei-8-142-90-e-lc-141-2012",
+   "subject": "saude_publica_sus",
+   "title": "Controle social e financiamento do SUS: Lei 8.142/90 e LC 141/2012",
+   "motivos": [
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L2-ti_basica-teo-03",
+   "slug": "seguranca-informacao-lgpd-conceitos-papeis-e-direitos-do-titular",
+   "subject": "seguranca_informacao",
+   "title": "LGPD: conceitos, papéis e direitos do titular",
+   "motivos": [
+    "requer_revisao_humana"
+   ]
+  }
+ ],
+ "rascunho": [
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T01",
+   "slug": "adm-materiais-classificacao-abc-e-xyz",
+   "subject": "adm_materiais",
+   "title": "Classificação ABC e XYZ",
+   "motivos": [
+    "curta_71_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T02",
+   "slug": "adm-materiais-lote-economico-ponto-de-pedido-e-estoque-de-seguranca",
+   "subject": "adm_materiais",
+   "title": "Lote econômico, ponto de pedido e estoque de segurança",
+   "motivos": [
+    "curta_71_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T03",
+   "slug": "adm-materiais-compras-recebimento-e-gestao-patrimonial",
+   "subject": "adm_materiais",
+   "title": "Compras, recebimento e gestão patrimonial",
+   "motivos": [
+    "curta_68_palavras"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-01",
+   "slug": "adm-publica-reconhecendo-o-modelo-de-gestao-pelo-traco-dominante",
+   "subject": "adm_publica",
+   "title": "Reconhecendo o modelo de gestão pelo traço dominante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-05",
+   "slug": "adm-publica-erros-comuns-modelos-de-administracao-publica",
+   "subject": "adm_publica",
+   "title": "Erros comuns: modelos de administração pública",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-06",
+   "slug": "adm-publica-erros-comuns-reforma-gerencial-e-agencias",
+   "subject": "adm_publica",
+   "title": "Erros comuns: reforma gerencial e agências",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-04",
+   "slug": "adm-publica-governo-digital-e-transparencia-resumo",
+   "subject": "adm_publica",
+   "title": "Governo digital e transparência: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-02",
+   "slug": "adm-publica-accountability-vertical-e-horizontal",
+   "subject": "adm_publica",
+   "title": "Accountability vertical e horizontal",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T01",
+   "slug": "arquitetura-computadores-bases-numericas-complemento-de-2-e-ieee-754",
+   "subject": "arquitetura_computadores",
+   "title": "Bases numéricas, complemento de 2 e IEEE 754",
+   "motivos": [
+    "curta_80_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T02",
+   "slug": "arquitetura-computadores-desempenho-pipeline-e-cache",
+   "subject": "arquitetura_computadores",
+   "title": "Desempenho, pipeline e cache",
+   "motivos": [
+    "curta_66_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T03",
+   "slug": "arquitetura-computadores-e-s-dma-interrupcoes-e-barramentos",
+   "subject": "arquitetura_computadores",
+   "title": "E/S, DMA, interrupções e barramentos",
+   "motivos": [
+    "curta_68_palavras"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-03",
+   "slug": "artes-renascimento-resumo-para-revisao",
+   "subject": "artes",
+   "title": "Renascimento: resumo para revisão",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-02",
+   "slug": "artes-elementos-da-musica-identificando-parametros-do-som",
+   "subject": "artes",
+   "title": "Elementos da música: identificando parâmetros do som",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-05",
+   "slug": "artes-barroco-erros-comuns-do-estudante",
+   "subject": "artes",
+   "title": "Barroco: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-01",
+   "slug": "artes-reconhecendo-o-impressionismo-resolucao-passo-a-passo",
+   "subject": "artes",
+   "title": "Reconhecendo o Impressionismo: resolução passo a passo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-06",
+   "slug": "artes-modernismo-brasileiro-erros-comuns-do-estudante",
+   "subject": "artes",
+   "title": "Modernismo brasileiro: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-artes-compl-04",
+   "slug": "artes-vanguardas-europeias-quadro-resumo",
+   "subject": "artes",
+   "title": "Vanguardas europeias: quadro-resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L5-0005-computacao_nuvem-teoria-T02",
+   "slug": "computacao-nuvem-modelos-de-implantacao-privada-comunitaria-publica-e-hibrida",
+   "subject": "computacao_nuvem",
+   "title": "Modelos de implantação: privada, comunitária, pública e híbrida",
+   "motivos": [
+    "parecer_ia_ajustar"
+   ]
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T01",
+   "slug": "contabilidade-custos-classificacao-de-custos",
+   "subject": "contabilidade_custos",
+   "title": "Classificação de custos",
+   "motivos": [
+    "curta_81_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T02",
+   "slug": "contabilidade-custos-custeio-por-absorcao-variavel",
+   "subject": "contabilidade_custos",
+   "title": "Custeio por absorção × variável",
+   "motivos": [
+    "curta_62_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T03",
+   "slug": "contabilidade-custos-ponto-de-equilibrio-e-margem-de-contribuicao",
+   "subject": "contabilidade_custos",
+   "title": "Ponto de equilíbrio e margem de contribuição",
+   "motivos": [
+    "curta_79_palavras"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-03",
+   "slug": "didatica-avaliacao-da-aprendizagem-resumo",
+   "subject": "didatica",
+   "title": "Avaliação da aprendizagem: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-01",
+   "slug": "didatica-alinhando-objetivo-conteudo-metodo-e-avaliacao",
+   "subject": "didatica",
+   "title": "Alinhando objetivo, conteúdo, método e avaliação",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-02",
+   "slug": "didatica-escolhendo-a-estrategia-pelo-objetivo",
+   "subject": "didatica",
+   "title": "Escolhendo a estratégia pelo objetivo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-05",
+   "slug": "didatica-erros-comuns-metodos-e-estrategias-de-ensino",
+   "subject": "didatica",
+   "title": "Erros comuns: métodos e estratégias de ensino",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-04",
+   "slug": "didatica-mediacao-pedagogica-resumo",
+   "subject": "didatica",
+   "title": "Mediação pedagógica: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-didatica-compl-06",
+   "slug": "didatica-erros-comuns-mediacao-e-relacao-professor-aluno",
+   "subject": "didatica",
+   "title": "Erros comuns: mediação e relação professor-aluno",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-05",
+   "slug": "dir-consumidor-erros-comuns-relacao-de-consumo-e-principios",
+   "subject": "dir_consumidor",
+   "title": "Erros comuns: relação de consumo e princípios",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-02",
+   "slug": "dir-consumidor-fato-ou-vicio-do-produto-distinguindo",
+   "subject": "dir_consumidor",
+   "title": "Fato ou vício do produto: distinguindo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-06",
+   "slug": "dir-consumidor-erros-comuns-responsabilidade-por-fato-e-vicio",
+   "subject": "dir_consumidor",
+   "title": "Erros comuns: responsabilidade por fato e vício",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-03",
+   "slug": "dir-consumidor-publicidade-e-praticas-comerciais-resumo",
+   "subject": "dir_consumidor",
+   "title": "Publicidade e práticas comerciais: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-04",
+   "slug": "dir-consumidor-protecao-contratual-resumo",
+   "subject": "dir_consumidor",
+   "title": "Proteção contratual: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T01",
+   "slug": "dir-eleitoral-orgaos-da-justica-eleitoral-e-recursos",
+   "subject": "dir_eleitoral",
+   "title": "Órgãos da Justiça Eleitoral e recursos",
+   "motivos": [
+    "curta_94_palavras",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T02",
+   "slug": "dir-eleitoral-condicoes-de-elegibilidade-e-inelegibilidade-reflexa",
+   "subject": "dir_eleitoral",
+   "title": "Condições de elegibilidade e inelegibilidade reflexa",
+   "motivos": [
+    "curta_105_palavras",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T03",
+   "slug": "dir-eleitoral-propaganda-eleitoral-e-financiamento-regras-chave-da-lei-9-504-97",
+   "subject": "dir_eleitoral",
+   "title": "Propaganda eleitoral e financiamento: regras-chave da Lei 9.504/97",
+   "motivos": [
+    "curta_119_palavras",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T03",
+   "slug": "dir-proc-trabalho-execucao-trabalhista-citacao-garantia-do-juizo-e-embargos",
+   "subject": "dir_proc_trabalho",
+   "title": "Execução trabalhista: citação, garantia do juízo e embargos",
+   "motivos": [
+    "parecer_ia_ajustar",
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-06",
+   "slug": "direitos-humanos-tratados-de-direitos-humanos-e-a-cf-88-erros-de-incorporacao-e-de-rito",
+   "subject": "direitos_humanos",
+   "title": "Tratados de direitos humanos e a CF/88: erros de incorporação e de rito",
+   "motivos": [
+    "parecer_ia_ajustar",
+    "requer_revisao_humana",
+    "verificar_fonte_2_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-01",
+   "slug": "economia-custo-de-oportunidade-e-fronteira-de-possibilidades-de-producao-resolucao-passo",
+   "subject": "economia",
+   "title": "Custo de oportunidade e fronteira de possibilidades de produção: resolução passo a passo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-06",
+   "slug": "economia-erros-comuns-em-conceitos-basicos-escassez-custo-de-oportunidade-e-fluxo-circular",
+   "subject": "economia",
+   "title": "Erros comuns em conceitos básicos: escassez, custo de oportunidade e fluxo circular",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-04",
+   "slug": "economia-resumo-concorrencia-perfeita-monopolio-oligopolio-e-falhas-de-mercado-com-calculo",
+   "subject": "economia",
+   "title": "Resumo: concorrência perfeita, monopólio, oligopólio e falhas de mercado — com cálculo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-05",
+   "slug": "economia-erros-comuns-em-teoria-do-consumidor-e-da-firma-custos-produto-marginal",
+   "subject": "economia",
+   "title": "Erros comuns em teoria do consumidor e da firma (custos, produto marginal, equilíbrio do consumidor)",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-02",
+   "slug": "economia-taxa-de-cambio-cambio-real-e-saldo-em-transacoes-correntes-calculos-comentados",
+   "subject": "economia",
+   "title": "Taxa de câmbio, câmbio real e saldo em transações correntes: cálculos comentados",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-03",
+   "slug": "economia-resumo-instrumentos-de-estabilidade-macroeconomica-e-dinamica-da-divida-publica",
+   "subject": "economia",
+   "title": "Resumo: instrumentos de estabilidade macroeconômica e dinâmica da dívida pública",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L1-teo-006",
+   "slug": "educacao-financeira-credito-e-juros-como-entender-o-custo-de-uma-divida",
+   "subject": "educacao_financeira",
+   "title": "Crédito e juros: como entender o custo de uma dívida",
+   "motivos": [
+    "parecer_ia_ajustar"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-01",
+   "slug": "educacao-financeira-juros-compostos-taxa-real-e-comparacao-de-aplicacoes-exemplo-passo-a",
+   "subject": "educacao_financeira",
+   "title": "Juros compostos, taxa real e comparação de aplicações: exemplo passo a passo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-05",
+   "slug": "educacao-financeira-erros-comuns-em-poupanca-e-investimentos-por-que-atraem-e-como",
+   "subject": "educacao_financeira",
+   "title": "Erros comuns em poupança e investimentos: por que atraem e como corrigir",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-03",
+   "slug": "educacao-financeira-seguros-e-previdencia-o-que-cada-instrumento-faz-termos-chave-e-como",
+   "subject": "educacao_financeira",
+   "title": "Seguros e previdência: o que cada instrumento faz, termos-chave e como comparar",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-02",
+   "slug": "educacao-financeira-poupar-para-a-aposentadoria-o-custo-de-comecar-tarde-valor-futuro-de",
+   "subject": "educacao_financeira",
+   "title": "Poupar para a aposentadoria: o custo de começar tarde (valor futuro de aportes mensais)",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-04",
+   "slug": "educacao-financeira-consumo-consciente-e-fraudes-decidir-com-numeros-e-reconhecer-golpes",
+   "subject": "educacao_financeira",
+   "title": "Consumo consciente e fraudes: decidir com números e reconhecer golpes",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-06",
+   "slug": "educacao-financeira-erros-comuns-em-consumo-e-fraudes-por-que-atraem-e-como-corrigir",
+   "subject": "educacao_financeira",
+   "title": "Erros comuns em consumo e fraudes: por que atraem e como corrigir",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-03",
+   "slug": "educacao-fisica-capacidades-fisicas-resumo",
+   "subject": "educacao_fisica",
+   "title": "Capacidades físicas: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-04",
+   "slug": "educacao-fisica-resposta-do-sistema-cardiorrespiratorio-ao-exercicio",
+   "subject": "educacao_fisica",
+   "title": "Resposta do sistema cardiorrespiratório ao exercício",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-01",
+   "slug": "educacao-fisica-identificando-a-danca-urbana-pelo-contexto-e-pela-tecnica",
+   "subject": "educacao_fisica",
+   "title": "Identificando a dança urbana pelo contexto e pela técnica",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-02",
+   "slug": "educacao-fisica-estilos-de-nado-reconhecer-pelo-movimento",
+   "subject": "educacao_fisica",
+   "title": "Estilos de nado: reconhecer pelo movimento",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-06",
+   "slug": "educacao-fisica-erros-comuns-regras-e-fundamentos-do-voleibol",
+   "subject": "educacao_fisica",
+   "title": "Erros comuns: regras e fundamentos do voleibol",
+   "motivos": [
+    "sem_referencia",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_fisica-compl-05",
+   "slug": "educacao-fisica-erros-comuns-alimentacao-e-hidratacao-no-exercicio",
+   "subject": "educacao_fisica",
+   "title": "Erros comuns: alimentação e hidratação no exercício",
+   "motivos": [
+    "sem_referencia",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T02",
+   "slug": "educacao-inclusiva-educacao-especial-na-ldb-e-no-sistema-regular-de-ensino",
+   "subject": "educacao_inclusiva",
+   "title": "Educação especial na LDB e no sistema regular de ensino",
+   "motivos": [
+    "parecer_ia_ajustar",
+    "requer_revisao_humana",
+    "verificar_fonte_1_afirmacao(oes)"
+   ]
+  },
+  {
+   "source_id": "L6-T-filosofia-compl-03",
+   "slug": "filosofia-escolas-helenisticas-epicurismo-estoicismo-ceticismo",
+   "subject": "filosofia",
+   "title": "Escolas helenísticas: epicurismo, estoicismo, ceticismo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-filosofia-compl-05",
+   "slug": "filosofia-filosofia-medieval-erros-comuns-do-estudante",
+   "subject": "filosofia",
+   "title": "Filosofia medieval: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-filosofia-compl-06",
+   "slug": "filosofia-mito-e-logos-erros-comuns-do-estudante",
+   "subject": "filosofia",
+   "title": "Mito e logos: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-05",
+   "slug": "gestao-pessoas-erros-comuns-gestao-estrategica-de-pessoas",
+   "subject": "gestao_pessoas",
+   "title": "Erros comuns: gestão estratégica de pessoas",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-02",
+   "slug": "gestao-pessoas-recrutamento-interno-ou-externo-qual-escolher",
+   "subject": "gestao_pessoas",
+   "title": "Recrutamento interno ou externo: qual escolher",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-03",
+   "slug": "gestao-pessoas-treinamento-e-desenvolvimento-resumo",
+   "subject": "gestao_pessoas",
+   "title": "Treinamento e desenvolvimento: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-01",
+   "slug": "gestao-pessoas-identificando-erros-do-avaliador-na-avaliacao-de-desempenho",
+   "subject": "gestao_pessoas",
+   "title": "Identificando erros do avaliador na avaliação de desempenho",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-06",
+   "slug": "gestao-pessoas-erros-comuns-avaliacao-de-desempenho",
+   "subject": "gestao_pessoas",
+   "title": "Erros comuns: avaliação de desempenho",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_pessoas-compl-04",
+   "slug": "gestao-pessoas-clima-e-cultura-organizacional-resumo",
+   "subject": "gestao_pessoas",
+   "title": "Clima e cultura organizacional: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T01",
+   "slug": "gestao-processos-qualidade-mapeamento-e-bpmn",
+   "subject": "gestao_processos_qualidade",
+   "title": "Mapeamento e BPMN",
+   "motivos": [
+    "curta_65_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T02",
+   "slug": "gestao-processos-qualidade-pdca-e-ferramentas-basicas",
+   "subject": "gestao_processos_qualidade",
+   "title": "PDCA e ferramentas básicas",
+   "motivos": [
+    "curta_47_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T03",
+   "slug": "gestao-processos-qualidade-indicadores-e-melhoria-continua",
+   "subject": "gestao_processos_qualidade",
+   "title": "Indicadores e melhoria contínua",
+   "motivos": [
+    "curta_46_palavras"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-05",
+   "slug": "gestao-projetos-erros-comuns-ciclo-de-vida-e-partes-interessadas",
+   "subject": "gestao_projetos",
+   "title": "Erros comuns: ciclo de vida e partes interessadas",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-01",
+   "slug": "gestao-projetos-evm-calculando-cpi-spi-e-interpretando",
+   "subject": "gestao_projetos",
+   "title": "EVM: calculando CPI, SPI e interpretando",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-02",
+   "slug": "gestao-projetos-caminho-critico-duracao-e-folga",
+   "subject": "gestao_projetos",
+   "title": "Caminho crítico: duração e folga",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-06",
+   "slug": "gestao-projetos-erros-comuns-escopo-eap-e-cronograma",
+   "subject": "gestao_projetos",
+   "title": "Erros comuns: escopo, EAP e cronograma",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-04",
+   "slug": "gestao-projetos-riscos-de-projeto-resumo",
+   "subject": "gestao_projetos",
+   "title": "Riscos de projeto: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-gestao_projetos-compl-03",
+   "slug": "gestao-projetos-metodos-ageis-e-scrum-resumo",
+   "subject": "gestao_projetos",
+   "title": "Métodos ágeis e Scrum: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-03",
+   "slug": "governanca-controle-governanca-publica-resumo-conceitual",
+   "subject": "governanca_controle",
+   "title": "Governança pública: resumo conceitual",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-06",
+   "slug": "governanca-controle-erros-comuns-governanca-e-controle",
+   "subject": "governanca_controle",
+   "title": "Erros comuns: governança e controle",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-01",
+   "slug": "governanca-controle-tratamento-de-riscos-escolher-a-resposta-adequada",
+   "subject": "governanca_controle",
+   "title": "Tratamento de riscos: escolher a resposta adequada",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-04",
+   "slug": "governanca-controle-tres-linhas-de-defesa-resumo",
+   "subject": "governanca_controle",
+   "title": "Três linhas de defesa: resumo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-05",
+   "slug": "governanca-controle-erros-comuns-integridade-e-compliance",
+   "subject": "governanca_controle",
+   "title": "Erros comuns: integridade e compliance",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L1-teo-004",
+   "slug": "informatica-seguranca-da-informacao-conceitos-e-ameacas-basicas",
+   "subject": "informatica",
+   "title": "Segurança da informação: conceitos e ameaças básicas",
+   "motivos": [
+    "parecer_ia_ajustar"
+   ]
+  },
+  {
+   "source_id": "L6-T-literatura-compl-05",
+   "slug": "literatura-quinhentismo-erros-comuns-do-estudante",
+   "subject": "literatura",
+   "title": "Quinhentismo: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-literatura-compl-06",
+   "slug": "literatura-barroco-literario-erros-comuns-do-estudante",
+   "subject": "literatura",
+   "title": "Barroco literário: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-literatura-compl-03",
+   "slug": "literatura-arcadismo-resumo-para-revisao",
+   "subject": "literatura",
+   "title": "Arcadismo: resumo para revisão",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-literatura-compl-01",
+   "slug": "literatura-escansao-e-classificacao-do-verso-passo-a-passo",
+   "subject": "literatura",
+   "title": "Escansão e classificação do verso: passo a passo",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L1-teo-002",
+   "slug": "raciocinio-logico-proposicoes-e-conectivos-logicos",
+   "subject": "raciocinio_logico",
+   "title": "Proposições e conectivos lógicos",
+   "motivos": [
+    "parecer_ia_ajustar"
+   ]
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T03",
+   "slug": "redacao-argumentos-e-falacias-comuns",
+   "subject": "redacao",
+   "title": "Argumentos e falácias comuns",
+   "motivos": [
+    "curta_70_palavras"
+   ]
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T01",
+   "slug": "redacao-as-cinco-competencias-da-redacao-do-enem",
+   "subject": "redacao",
+   "title": "As cinco competências da redação do ENEM",
+   "motivos": [
+    "sem_catalog_node",
+    "curta_89_palavras",
+    "requer_revisao_humana"
+   ]
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T02",
+   "slug": "redacao-elementos-de-uma-proposta-de-intervencao-completa",
+   "subject": "redacao",
+   "title": "Elementos de uma proposta de intervenção completa",
+   "motivos": [
+    "sem_catalog_node",
+    "curta_84_palavras"
+   ]
+  },
+  {
+   "source_id": "L1-teo-007",
+   "slug": "sistemas-operacionais-escalonamento-de-processos-fcfs-sjf-e-round-robin",
+   "subject": "sistemas_operacionais",
+   "title": "Escalonamento de processos: FCFS, SJF e Round Robin",
+   "motivos": [
+    "parecer_ia_ajustar"
+   ]
+  },
+  {
+   "source_id": "L6-T-sociologia-compl-04",
+   "slug": "sociologia-surgimento-da-sociologia-contexto-e-fundadores",
+   "subject": "sociologia",
+   "title": "Surgimento da sociologia: contexto e fundadores",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-sociologia-compl-02",
+   "slug": "sociologia-taylorismo-fordismo-e-toyotismo-identificando-modelos",
+   "subject": "sociologia",
+   "title": "Taylorismo, fordismo e toyotismo: identificando modelos",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-sociologia-compl-05",
+   "slug": "sociologia-socializacao-e-instituicoes-erros-comuns-do-estudante",
+   "subject": "sociologia",
+   "title": "Socialização e instituições: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  },
+  {
+   "source_id": "L6-T-sociologia-compl-06",
+   "slug": "sociologia-genero-e-desigualdade-erros-comuns-do-estudante",
+   "subject": "sociologia",
+   "title": "Gênero e desigualdade: erros comuns do estudante",
+   "motivos": [
+    "sem_referencia"
+   ]
+  }
+ ],
+ "meta_texto_remanescente": [],
+ "limpeza_meta_texto_aplicada": [
+  {
+   "source_id": "L6-T-dir_ambiental-compl-04",
+   "itens": [
+    "id interno 'dir_ambiental.pnma_sisnama' -> 'PNMA e SISNAMA'",
+    "id interno 'dir_ambiental.areas_protegidas' -> 'Unidades de conservação e áreas protegidas'",
+    "id interno 'dir_ambiental.responsabilidade_ambiental' -> 'Responsabilidade civil, administrativa e penal ambiental'",
+    "secao 'Estratégia para questões' -> 'Estratégia'",
+    "secao 'Progressão' -> 'Progressão e temas relacionados'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-05",
+   "itens": [
+    "id interno 'dir_ambiental.pnma_sisnama' -> 'PNMA e SISNAMA'",
+    "id interno 'dir_ambiental.responsabilidade_ambiental' -> 'Responsabilidade civil, administrativa e penal ambiental'",
+    "id interno 'dir_ambiental.areas_protegidas' -> 'Unidades de conservação e áreas protegidas'",
+    "secao 'Progressão' -> 'Progressão e temas relacionados'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-06",
+   "itens": [
+    "id interno 'dir_ambiental.pnma_sisnama' -> 'PNMA e SISNAMA'",
+    "id interno 'dir_ambiental.responsabilidade_ambiental' -> 'Responsabilidade civil, administrativa e penal ambiental'",
+    "id interno 'dir_ambiental.areas_protegidas' -> 'Unidades de conservação e áreas protegidas'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-01",
+   "itens": [
+    "id interno 'dir_ambiental.principios_ambientais' -> 'Princípios e art. 225 da CF'",
+    "id interno 'dir_ambiental.licenciamento' -> 'Licenciamento ambiental'",
+    "id interno 'dir_ambiental.pnma_sisnama' -> 'PNMA e SISNAMA'",
+    "id interno 'dir_ambiental.responsabilidade_ambiental' -> 'Responsabilidade civil, administrativa e penal ambiental'",
+    "secao 'Estratégia para questões' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade' -> 'Progressão e temas relacionados'",
+    "secao 'Conexões com a matriz' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-02",
+   "itens": [
+    "id interno 'dir_ambiental.principios_ambientais' -> 'Princípios e art. 225 da CF'",
+    "id interno 'dir_ambiental.licenciamento' -> 'Licenciamento ambiental'",
+    "secao 'Progressão' -> 'Progressão e temas relacionados'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-03",
+   "itens": [
+    "id interno 'dir_ambiental.principios_ambientais' -> 'Princípios e art. 225 da CF'",
+    "id interno 'dir_ambiental.licenciamento' -> 'Licenciamento ambiental'",
+    "id interno 'dir_ambiental.responsabilidade_ambiental' -> 'Responsabilidade civil, administrativa e penal ambiental'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T01",
+   "itens": [
+    "'\\b(n)esta ficha\\b' -> 'neste texto' (1x)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T02",
+   "itens": [
+    "'\\b(d)esta ficha\\b' -> 'deste texto' (1x)"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T01",
+   "itens": [
+    "'\\bEsta ficha\\b' -> 'Este texto' (1x)",
+    "secao 'Para fixar' -> 'Resumo'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-04",
+   "itens": [
+    "id interno 'direitos_humanos.sistema_interamericano' -> 'Sistema interamericano'",
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'",
+    "id interno 'direitos_humanos.sistema_interamericano' -> 'Sistema interamericano'",
+    "id interno 'direitos_humanos.dh_brasil' -> 'Direitos humanos na ordem constitucional brasileira'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão' -> 'Progressão e temas relacionados'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-05",
+   "itens": [
+    "id interno 'direitos_humanos.sistema_interamericano' -> 'Sistema interamericano'",
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'",
+    "id interno 'direitos_humanos.dh_brasil' -> 'Direitos humanos na ordem constitucional brasileira'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-01",
+   "itens": [
+    "id interno 'direitos_humanos.sistema_global' -> 'Sistema global (ONU)'",
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'",
+    "id interno 'direitos_humanos.sistema_global' -> 'Sistema global (ONU)'",
+    "id interno 'direitos_humanos.dh_brasil' -> 'Direitos humanos na ordem constitucional brasileira'",
+    "secao 'Conexões com a matriz' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-02",
+   "itens": [
+    "id interno 'direitos_humanos.dh_brasil' -> 'Direitos humanos na ordem constitucional brasileira'",
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-03",
+   "itens": [
+    "id interno 'direitos_humanos.sistema_global' -> 'Sistema global (ONU)'",
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'",
+    "id interno 'direitos_humanos.dh_brasil' -> 'Direitos humanos na ordem constitucional brasileira'",
+    "secao 'Comparação rápida' -> 'Comparações'",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T03",
+   "itens": [
+    "'\\bEsta ficha\\b' -> 'Este texto' (1x)",
+    "secao 'Para fixar' -> 'Resumo'"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-06",
+   "itens": [
+    "id interno 'direitos_humanos.teoria_geral_dh' -> 'Teoria geral e gerações de direitos'",
+    "id interno 'direitos_humanos.sistema_global' -> 'Sistema global (ONU)'",
+    "id interno 'direitos_humanos.sistema_interamericano' -> 'Sistema interamericano'",
+    "'\\b(n)esta ficha\\b' -> 'neste texto' (1x)",
+    "secao 'Conexões' -> 'Temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-01",
+   "itens": [
+    "id interno 'economia.conceitos_escassez' -> 'Conceitos básicos, escassez e fluxo circular'",
+    "id interno 'economia.setor_externo' -> 'Setor externo e câmbio'",
+    "id interno 'economia.oferta_demanda' -> 'Oferta, demanda e elasticidade'",
+    "secao 'Erros comuns do estudante' -> 'Erros comuns'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-06",
+   "itens": [
+    "id interno 'economia.conceitos_escassez' -> 'Conceitos básicos, escassez e fluxo circular'",
+    "id interno 'economia.oferta_demanda' -> 'Oferta, demanda e elasticidade'",
+    "id interno 'economia.contas_nacionais' -> 'Contas nacionais, PIB e inflação'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-04",
+   "itens": [
+    "id interno 'economia.estruturas_mercado' -> 'Estruturas e falhas de mercado'",
+    "id interno 'economia.oferta_demanda' -> 'Oferta, demanda e elasticidade'",
+    "id interno 'economia.teoria_consumidor_firma' -> 'Teoria do consumidor e da firma'",
+    "id interno 'economia.politica_monetaria_fiscal' -> 'Política monetária e fiscal'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-05",
+   "itens": [
+    "id interno 'economia.oferta_demanda' -> 'Oferta, demanda e elasticidade'",
+    "id interno 'economia.estruturas_mercado' -> 'Estruturas e falhas de mercado'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-02",
+   "itens": [
+    "id interno 'economia.setor_externo' -> 'Setor externo e câmbio'",
+    "id interno 'economia.contas_nacionais' -> 'Contas nacionais, PIB e inflação'",
+    "id interno 'economia.politica_monetaria_fiscal' -> 'Política monetária e fiscal'",
+    "id interno 'economia.economia_brasileira' -> 'Economia brasileira'",
+    "secao 'Erros comuns do estudante' -> 'Erros comuns'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-economia-compl-03",
+   "itens": [
+    "id interno 'economia.politica_monetaria_fiscal' -> 'Política monetária e fiscal'",
+    "id interno 'economia.politica_monetaria_fiscal' -> 'Política monetária e fiscal'",
+    "id interno 'economia.contas_nacionais' -> 'Contas nacionais, PIB e inflação'",
+    "id interno 'economia.setor_externo' -> 'Setor externo e câmbio'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-01",
+   "itens": [
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-05",
+   "itens": [
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia para questões' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-03",
+   "itens": [
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "secao 'Estratégia para questões' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-02",
+   "itens": [
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-04",
+   "itens": [
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "secao 'Erros comuns do estudante' -> 'Erros comuns'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-06",
+   "itens": [
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.inflacao_poder_compra' -> 'Inflação e poder de compra'",
+    "id interno 'educacao_financeira.consumo_consciente' -> 'Consumo consciente e fraudes'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.orcamento' -> 'Orçamento e planejamento'",
+    "id interno 'educacao_financeira.credito_juros' -> 'Crédito, juros e endividamento'",
+    "id interno 'educacao_financeira.poupanca_investimentos' -> 'Poupança e investimentos'",
+    "id interno 'educacao_financeira.previdencia_seguros' -> 'Previdência e seguros'",
+    "secao 'Comparações entre conceitos próximos' -> 'Comparações'",
+    "secao 'Estratégia de resolução' -> 'Estratégia'",
+    "secao 'Progressão de dificuldade e conexões' -> 'Progressão e temas relacionados'"
+   ]
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T03",
+   "itens": [
+    "'\\b(n)esta ficha\\b' -> 'neste texto' (1x)"
+   ]
+  }
+ ],
+ "decimais_com_ponto_conferir": [
+  {
+   "source_id": "L6-T-educacao_financeira-compl-03",
+   "trecho": "a de R\\$ 2.000. Sem seguro: 0.03 x 20.000 = "
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-04",
+   "trecho": "= 1, 2, 3) e obtém-se i ≈ **8.1% ao mês**. "
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-05",
+   "trecho": " correto é 1,01^12 − 1 = 12.68% ao ano. - **C"
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-06",
+   "trecho": " item de R\\$ 2.800 à vista: 28.6% acima do p"
+  }
+ ],
+ "formulas_conferir": [
+  {
+   "source_id": "L2-estat_econ-teo-02",
+   "original": "P(A | B) = P(A ∩ B) / P(B)",
+   "latex": "P(A \\mid B) = P(A \\cap B) / P(B)",
+   "check": [
+    "barra_condicional"
+   ]
+  },
+  {
+   "source_id": "L2-estat_econ-teo-02",
+   "original": "P(Bᵢ | A) = P(Bᵢ)·P(A | Bᵢ) / P(A)",
+   "latex": "P(B_{i} \\mid A) = P(B_{i}) \\cdot P(A \\mid B_{i}) / P(A)",
+   "check": [
+    "barra_condicional"
+   ],
+   "display": true
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-01",
+   "original": "x = (−b ± √Δ) / (2a)",
+   "latex": "x = (-b \\pm \\sqrt{\\Delta }) / (2a)",
+   "check": [
+    "sqrt_token"
+   ]
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-02",
+   "original": "P(A | B) = P(A ∩ B) / P(B)",
+   "latex": "P(A \\mid B) = P(A \\cap B) / P(B)",
+   "check": [
+    "barra_condicional"
+   ]
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-02",
+   "original": "P(A) = P(B1)·P(A | B1) + P(B2)·P(A | B2) + ...",
+   "latex": "P(A) = P(B1) \\cdot P(A \\mid B1) + P(B2) \\cdot P(A \\mid B2) + \\ldots",
+   "check": [
+    "barra_condicional"
+   ],
+   "display": true
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-02",
+   "original": "P(Bi | A) = P(Bi)·P(A | Bi) / P(A)",
+   "latex": "P(\\mathrm{Bi} \\mid A) = P(\\mathrm{Bi}) \\cdot P(A \\mid \\mathrm{Bi}) / P(A)",
+   "check": [
+    "barra_condicional",
+    "identificador_2_letras",
+    "identificador_2_letras",
+    "identificador_2_letras"
+   ],
+   "display": true
+  },
+  {
+   "source_id": "L2-natureza_ex-teo-02",
+   "original": "W = F . d . cos(theta)",
+   "latex": "W = F \\cdot d \\cdot \\cos(\\theta )",
+   "check": [
+    "ponto_como_produto"
+   ],
+   "display": true
+  },
+  {
+   "source_id": "L2-natureza_ex-teo-02",
+   "original": "Em = Ec + Ep",
+   "latex": "\\mathrm{Em} = \\mathrm{Ec} + \\mathrm{Ep}",
+   "check": [
+    "identificador_2_letras"
+   ]
+  }
+ ],
+ "formulas_ignoradas_com_prosa": [
+  {
+   "source_id": "L1-teo-001",
+   "original": "(1 + i_anual) = (1 + i_mensal)^12",
+   "latex": null,
+   "skipped": "prosa: anual"
+  },
+  {
+   "source_id": "L2-estat_econ-teo-03",
+   "original": "E = variação % da quantidade / variação % do preço",
+   "latex": null,
+   "skipped": "conectivo em portugues"
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-01",
+   "original": "soma = −b/a",
+   "latex": null,
+   "skipped": "prosa: soma"
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-01",
+   "original": "produto = c/a",
+   "latex": null,
+   "skipped": "prosa: produto"
+  },
+  {
+   "source_id": "L2-exatas_hum_ex-teo-01",
+   "original": "x = 1 e x = 5",
+   "latex": null,
+   "skipped": "conectivo em portugues"
+  },
+  {
+   "source_id": "L6-T-economia-compl-01",
+   "original": "CO = (perda de Y) / (ganho de X)",
+   "latex": null,
+   "skipped": "conectivo em portugues"
+  },
+  {
+   "source_id": "L6-T-economia-compl-02",
+   "original": "Saldo em conta corrente = (X − M) + serviços + renda primária + renda secundária.",
+   "latex": null,
+   "skipped": "conectivo em portugues"
+  },
+  {
+   "source_id": "L6-T-economia-compl-03",
+   "original": "Dinâmica da dívida (razão d = dívida/PIB)",
+   "latex": null,
+   "skipped": "conectivo em portugues"
+  }
+ ],
+ "referencia_so_de_banca": [
+  {
+   "source_id": "L2-adm_arq-teo-01",
+   "slug": "adm-geral-teorias-da-administracao-do-trabalho-a-burocracia",
+   "subject": "adm_geral",
+   "title": "Teorias da administração: do trabalho à burocracia"
+  },
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T01",
+   "slug": "adm-materiais-classificacao-abc-e-xyz",
+   "subject": "adm_materiais",
+   "title": "Classificação ABC e XYZ"
+  },
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T02",
+   "slug": "adm-materiais-lote-economico-ponto-de-pedido-e-estoque-de-seguranca",
+   "subject": "adm_materiais",
+   "title": "Lote econômico, ponto de pedido e estoque de segurança"
+  },
+  {
+   "source_id": "L5-0005-adm_materiais-prod-T03",
+   "slug": "adm-materiais-compras-recebimento-e-gestao-patrimonial",
+   "subject": "adm_materiais",
+   "title": "Compras, recebimento e gestão patrimonial"
+  },
+  {
+   "source_id": "L1-teo-008",
+   "slug": "arquitetura-computadores-representacao-numerica-binario-hexadecimal-e-complemento-de-dois",
+   "subject": "arquitetura_computadores",
+   "title": "Representação numérica: binário, hexadecimal e complemento de dois"
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T01",
+   "slug": "arquitetura-computadores-bases-numericas-complemento-de-2-e-ieee-754",
+   "subject": "arquitetura_computadores",
+   "title": "Bases numéricas, complemento de 2 e IEEE 754"
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T02",
+   "slug": "arquitetura-computadores-desempenho-pipeline-e-cache",
+   "subject": "arquitetura_computadores",
+   "title": "Desempenho, pipeline e cache"
+  },
+  {
+   "source_id": "L5-0005-arquitetura_computadores-prod-T03",
+   "slug": "arquitetura-computadores-e-s-dma-interrupcoes-e-barramentos",
+   "subject": "arquitetura_computadores",
+   "title": "E/S, DMA, interrupções e barramentos"
+  },
+  {
+   "source_id": "L2-ti_tecnica-teo-01",
+   "slug": "banco-dados-transacoes-e-propriedades-acid",
+   "subject": "banco_dados",
+   "title": "Transações e propriedades ACID"
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T01",
+   "slug": "contabilidade-custos-classificacao-de-custos",
+   "subject": "contabilidade_custos",
+   "title": "Classificação de custos"
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T02",
+   "slug": "contabilidade-custos-custeio-por-absorcao-variavel",
+   "subject": "contabilidade_custos",
+   "title": "Custeio por absorção × variável"
+  },
+  {
+   "source_id": "L5-0005-contabilidade_custos-prod-T03",
+   "slug": "contabilidade-custos-ponto-de-equilibrio-e-margem-de-contribuicao",
+   "subject": "contabilidade_custos",
+   "title": "Ponto de equilíbrio e margem de contribuição"
+  },
+  {
+   "source_id": "L2-estat_econ-teo-03",
+   "slug": "economia-oferta-demanda-e-elasticidade-como-o-preco-se-forma",
+   "subject": "economia",
+   "title": "Oferta, demanda e elasticidade: como o preço se forma"
+  },
+  {
+   "source_id": "L6-0006-economia-teoria-T01",
+   "slug": "economia-elasticidade-preco-da-demanda-o-que-mede-e-como-ler-a-receita-total",
+   "subject": "economia",
+   "title": "Elasticidade-preço da demanda: o que mede e como ler a receita total"
+  },
+  {
+   "source_id": "L2-linguagens_ex-teo-03",
+   "slug": "espanhol-ser-e-estar-dois-verbos-para-o-portugues-ser-estar",
+   "subject": "espanhol",
+   "title": "Ser e estar: dois verbos para o português ser/estar"
+  },
+  {
+   "source_id": "L1-teo-003",
+   "slug": "estatistica-media-mediana-e-moda-medidas-de-tendencia-central",
+   "subject": "estatistica",
+   "title": "Média, mediana e moda: medidas de tendência central"
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T01",
+   "slug": "gestao-processos-qualidade-mapeamento-e-bpmn",
+   "subject": "gestao_processos_qualidade",
+   "title": "Mapeamento e BPMN"
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T02",
+   "slug": "gestao-processos-qualidade-pdca-e-ferramentas-basicas",
+   "subject": "gestao_processos_qualidade",
+   "title": "PDCA e ferramentas básicas"
+  },
+  {
+   "source_id": "L5-0005-gestao_processos_qualidade-prod-T03",
+   "slug": "gestao-processos-qualidade-indicadores-e-melhoria-continua",
+   "subject": "gestao_processos_qualidade",
+   "title": "Indicadores e melhoria contínua"
+  },
+  {
+   "source_id": "L6-0006-gestao_projetos-teoria-T01",
+   "slug": "gestao-projetos-ciclo-de-vida-do-projeto-e-partes-interessadas",
+   "subject": "gestao_projetos",
+   "title": "Ciclo de vida do projeto e partes interessadas"
+  },
+  {
+   "source_id": "L2-gestao_lic-teo-03",
+   "slug": "gestao-projetos-caminho-critico-e-gerenciamento-do-valor-agregado",
+   "subject": "gestao_projetos",
+   "title": "Caminho crítico e gerenciamento do valor agregado"
+  },
+  {
+   "source_id": "L6-0006-gestao_projetos-teoria-T02",
+   "slug": "gestao-projetos-escopo-prazo-e-custo-eap-caminho-critico-e-valor-agregado-evm",
+   "subject": "gestao_projetos",
+   "title": "Escopo, prazo e custo: EAP, caminho crítico e valor agregado (EVM)"
+  },
+  {
+   "source_id": "L6-0006-gestao_projetos-teoria-T03",
+   "slug": "gestao-projetos-metodos-ageis-e-abordagens-hibridas",
+   "subject": "gestao_projetos",
+   "title": "Métodos ágeis e abordagens híbridas"
+  },
+  {
+   "source_id": "L2-ti_basica-teo-01",
+   "slug": "informatica-planilhas-referencias-e-funcoes-essenciais",
+   "subject": "informatica",
+   "title": "Planilhas: referências e funções essenciais"
+  },
+  {
+   "source_id": "L2-linguagens_ex-teo-02",
+   "slug": "ingles-tempos-verbais-em-ingles-simple-past-present-perfect-e-past-perfect",
+   "subject": "ingles",
+   "title": "Tempos verbais em inglês: simple past, present perfect e past perfect"
+  },
+  {
+   "source_id": "L2-ti_tecnica-teo-03",
+   "slug": "logica-programacao-complexidade-de-algoritmos",
+   "subject": "logica_programacao",
+   "title": "Complexidade de algoritmos"
+  },
+  {
+   "source_id": "L5-0005-logistica-teoria-T01",
+   "slug": "logistica-cadeia-de-suprimentos-fluxos-agentes-e-efeito-chicote",
+   "subject": "logistica",
+   "title": "Cadeia de suprimentos: fluxos, agentes e efeito chicote"
+  },
+  {
+   "source_id": "L5-0005-logistica-teoria-T02",
+   "slug": "logistica-modais-de-transporte-caracteristicas-escolha-e-custo-de-frete",
+   "subject": "logistica",
+   "title": "Modais de transporte: características, escolha e custo de frete"
+  },
+  {
+   "source_id": "L5-0005-logistica-teoria-T03",
+   "slug": "logistica-armazenagem-estoques-e-distribuicao-layout-giro-cross-docking",
+   "subject": "logistica",
+   "title": "Armazenagem, estoques e distribuição: layout, giro, cross-docking"
+  },
+  {
+   "source_id": "L1-teo-001",
+   "slug": "matematica-financeira-juros-compostos-o-juro-que-rende-juro",
+   "subject": "matematica_financeira",
+   "title": "Juros compostos: o juro que rende juro"
+  },
+  {
+   "source_id": "L2-exatas_concurso-teo-03",
+   "slug": "matematica-financeira-taxas-equivalentes-nominais-e-reais",
+   "subject": "matematica_financeira",
+   "title": "Taxas equivalentes, nominais e reais"
+  },
+  {
+   "source_id": "L2-educ_redoficial-teo-01",
+   "slug": "pedagogia-teorias-da-aprendizagem-piaget-vygotsky-skinner-e-ausubel",
+   "subject": "pedagogia",
+   "title": "Teorias da aprendizagem: Piaget, Vygotsky, Skinner e Ausubel"
+  },
+  {
+   "source_id": "L2-linguagens_ex-teo-01",
+   "slug": "portugues-concordancia-verbal-o-verbo-acompanha-o-sujeito",
+   "subject": "portugues",
+   "title": "Concordância verbal: o verbo acompanha o sujeito"
+  },
+  {
+   "source_id": "L1-teo-002",
+   "slug": "raciocinio-logico-proposicoes-e-conectivos-logicos",
+   "subject": "raciocinio_logico",
+   "title": "Proposições e conectivos lógicos"
+  },
+  {
+   "source_id": "L2-exatas_concurso-teo-01",
+   "slug": "raciocinio-logico-tabelas-verdade-e-equivalencias-logicas",
+   "subject": "raciocinio_logico",
+   "title": "Tabelas-verdade e equivalências lógicas"
+  },
+  {
+   "source_id": "L2-exatas_concurso-teo-02",
+   "slug": "raciocinio-logico-argumentos-validade-modus-ponens-e-falacias",
+   "subject": "raciocinio_logico",
+   "title": "Argumentos: validade, modus ponens e falácias"
+  },
+  {
+   "source_id": "L5-0005-redacao-prod-T03",
+   "slug": "redacao-argumentos-e-falacias-comuns",
+   "subject": "redacao",
+   "title": "Argumentos e falácias comuns"
+  },
+  {
+   "source_id": "L1-teo-007",
+   "slug": "sistemas-operacionais-escalonamento-de-processos-fcfs-sjf-e-round-robin",
+   "subject": "sistemas_operacionais",
+   "title": "Escalonamento de processos: FCFS, SJF e Round Robin"
+  }
+ ],
+ "atualizacao_vigencia": [
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T01",
+   "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
+   "subject": "adm_publica",
+   "title": "Patrimonialismo, burocracia e gerencialismo: como distinguir os modelos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T02",
+   "slug": "adm-publica-reforma-gerencial-de-1995-plano-diretor-ec-19-1998-e-novas-formas-de-gestao",
+   "subject": "adm_publica",
+   "title": "Reforma gerencial de 1995: Plano Diretor, EC 19/1998 e novas formas de gestão",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-T-adm_publica-compl-03",
+   "slug": "adm-publica-reforma-gerencial-resumo",
+   "subject": "adm_publica",
+   "title": "Reforma gerencial: resumo",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-adm_publica-teoria-T03",
+   "slug": "adm-publica-accountability-e-controle-social-na-administracao-publica",
+   "subject": "adm_publica",
+   "title": "Accountability e controle social na administração pública",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-contab_afo-teo-03",
+   "slug": "afo-creditos-adicionais-especies-e-fontes-de-recursos",
+   "subject": "afo",
+   "title": "Créditos adicionais: espécies e fontes de recursos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-adm_arq-teo-02",
+   "slug": "arquivologia-teoria-das-tres-idades-e-gestao-de-documentos",
+   "subject": "arquivologia",
+   "title": "Teoria das três idades e gestão de documentos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-humanas_ex-teo-03",
+   "slug": "atualidades-clima-e-acordos-internacionais-do-protocolo-de-montreal-ao-acordo-de-paris",
+   "subject": "atualidades",
+   "title": "Clima e acordos internacionais: do Protocolo de Montreal ao Acordo de Paris",
+   "expires_at": "2027-05-26",
+   "politica": "atualidades",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T01",
+   "slug": "conhecimentos-bancarios-sfn-orgaos-normativos-supervisores-e-operadores",
+   "subject": "conhecimentos_bancarios",
+   "title": "SFN: órgãos normativos, supervisores e operadores",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "BCB também edita normas próprias (Resoluções BCB) dentro das diretrizes do CMN",
+    "Meta de inflação fixada pelo CMN e conduzida pelo Copom via meta da Selic",
+    "Competência da CVM sobre valores mobiliários"
+   ]
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T02",
+   "slug": "conhecimentos-bancarios-instituicao-financeira-e-produtos-bancarios-basicos",
+   "subject": "conhecimentos_bancarios",
+   "title": "Instituição financeira e produtos bancários básicos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Conta de pagamento e instituições de pagamento não usam saldos para conceder crédito como o banco",
+    "Regras de tarifas de serviços bancários"
+   ]
+  },
+  {
+   "source_id": "L5-0005-conhecimentos_bancarios-teoria-T03",
+   "slug": "conhecimentos-bancarios-prevencao-a-lavagem-de-dinheiro-pld-ft-no-sistema-bancario",
+   "subject": "conhecimentos_bancarios",
+   "title": "Prevenção à lavagem de dinheiro (PLD/FT) no sistema bancário",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Comunicação de boa-fé ao COAF não gera responsabilidade para a instituição",
+    "Sigilo bancário com exceção para comunicação ao COAF"
+   ]
+  },
+  {
+   "source_id": "L2-contab_afo-teo-02",
+   "slug": "contabilidade-publica-estagios-da-despesa-e-restos-a-pagar",
+   "subject": "contabilidade_publica",
+   "title": "Estágios da despesa e restos a pagar",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-didatica-teoria-T01",
+   "slug": "didatica-planejamento-de-ensino-objetivos-conteudos-metodologia-e-avaliacao-alinhados",
+   "subject": "didatica",
+   "title": "Planejamento de ensino: objetivos, conteúdos, metodologia e avaliação alinhados",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Papel da escola e do docente no plano de trabalho; verificação contínua e cumulativa do rendimento",
+    "Revisão da taxonomia de Bloom por Anderson e Krathwohl em 2001"
+   ]
+  },
+  {
+   "source_id": "L2-dir_publico-teo-03",
+   "slug": "dir-administrativo-principios-da-administracao-publica-art-37-e-lei-9-784",
+   "subject": "dir_administrativo",
+   "title": "Princípios da Administração Pública (art. 37 e Lei 9.784)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T01",
+   "slug": "dir-ambiental-art-225-da-cf-o-direito-ao-meio-ambiente-equilibrado-e-os-deveres-do-poder",
+   "subject": "dir_ambiental",
+   "title": "Art. 225 da CF: o direito ao meio ambiente equilibrado e os deveres do Poder Público",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T02",
+   "slug": "dir-ambiental-politica-nacional-do-meio-ambiente-lei-6-938-1981-conceitos-instrumentos-e",
+   "subject": "dir_ambiental",
+   "title": "Política Nacional do Meio Ambiente (Lei 6.938/1981): conceitos, instrumentos e Sisnama",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-04",
+   "slug": "dir-ambiental-licenciamento-ambiental-lei-6-938-1981-art-10-lc-140-2011-e-lei-geral-do",
+   "subject": "dir_ambiental",
+   "title": "Licenciamento ambiental: Lei 6.938/1981 art. 10, LC 140/2011 e Lei Geral do Licenciamento (Lei 15.190/2025)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Vigência da Lei 15.190/2025, numeração dos artigos, tipos de licença, validade e prazos de análise",
+    "Alcance do art. 14, § 4º e do art. 17, § 3º da LC 140 após a ADI 4757",
+    "Relação entre a Lei 15.190/2025 e o art. 10 da Lei 6.938/1981"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-05",
+   "slug": "dir-ambiental-caso-resolvido-linha-de-transmissao-em-dois-estados-licenca-atrasada-e-auto",
+   "subject": "dir_ambiental",
+   "title": "Caso resolvido: linha de transmissão em dois Estados, licença atrasada e auto de infração duplo",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Alcance atual do art. 17, § 3º da LC 140 (prevalência do auto do órgão licenciador) após a ADI 4757"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-06",
+   "slug": "dir-ambiental-erros-comuns-do-estudante-em-licenciamento-ambiental",
+   "subject": "dir_ambiental",
+   "title": "Erros comuns do estudante em licenciamento ambiental",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Se e em que medida a Lei 15.190/2025 alterou ou revogou o art. 10 da Lei 6.938/1981",
+    "Exceção da APA na competência para licenciar UC (alínea do art. 7º, XIV, e arts. 8º e 9º)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-01",
+   "slug": "dir-ambiental-snuc-lei-9-985-2000-grupos-categorias-e-regras-de-criacao-e-gestao-das",
+   "subject": "dir_ambiental",
+   "title": "SNUC (Lei 9.985/2000): grupos, categorias e regras de criação e gestão das unidades de conservação",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Percentual mínimo de compensação ambiental do art. 36, § 1º, e seus efeitos após a ADI 3.378 (STF)",
+    "Redação vigente do art. 36, § 3º, após a Lei 15.190/2025",
+    "Numeração exata de incisos e parágrafos dos arts. 21, 22, 25 e 27"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-02",
+   "slug": "dir-ambiental-caso-resolvido-reduzir-os-limites-de-um-parque-estadual-e-criar-uma-rppn-no",
+   "subject": "dir_ambiental",
+   "title": "Caso resolvido: reduzir os limites de um Parque Estadual e criar uma RPPN no mesmo território",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Numeração de parágrafos dos arts. 11, 21 e 22 da Lei 9.985/2000 (§§ 4º, 2º, 5º e 7º)"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_ambiental-compl-03",
+   "slug": "dir-ambiental-erros-comuns-do-estudante-em-unidades-de-conservacao-snuc",
+   "subject": "dir_ambiental",
+   "title": "Erros comuns do estudante em unidades de conservação (SNUC)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Possibilidade de cumprimento da compensação em UC de Uso Sustentável (art. 36, § 4º, Lei 13.668/2018)",
+    "Alteração do art. 36, § 3º pela Lei 15.190/2025 e efeitos da ADI 3.378"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_ambiental-teoria-T03",
+   "slug": "dir-ambiental-triplice-responsabilidade-ambiental-e-responsabilidade-civil-objetiva",
+   "subject": "dir_ambiental",
+   "title": "Tríplice responsabilidade ambiental e responsabilidade civil objetiva",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Sanções do art. 14, caput, incisos I a IV, e responsabilidade objetiva do §1º"
+   ]
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-03",
+   "slug": "dir-civil-prescricao-e-decadencia-regras-gerais",
+   "subject": "dir_civil",
+   "title": "Prescrição e decadência: regras gerais",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-dir_publico-teo-01",
+   "slug": "dir-constitucional-principios-fundamentais-da-cf-88-arts-1o-a-4o",
+   "subject": "dir_constitucional",
+   "title": "Princípios fundamentais da CF/88 (arts. 1º a 4º)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-dir_publico-teo-02",
+   "slug": "dir-constitucional-controle-de-constitucionalidade-difuso-e-concentrado",
+   "subject": "dir_constitucional",
+   "title": "Controle de constitucionalidade: difuso e concentrado",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T01",
+   "slug": "dir-consumidor-relacao-de-consumo-consumidor-fornecedor-e-vulnerabilidade",
+   "subject": "dir_consumidor",
+   "title": "Relação de consumo: consumidor, fornecedor e vulnerabilidade",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Teoria do destinatário final (finalista/mitigada) e extensão a pessoas jurídicas vulneráveis",
+    "Conceitos dos arts. 2º, 3º, 4º I e 6º VIII"
+   ]
+  },
+  {
+   "source_id": "L6-T-dir_consumidor-compl-01",
+   "slug": "dir-consumidor-ha-relacao-de-consumo-identificando-os-elementos",
+   "subject": "dir_consumidor",
+   "title": "Há relação de consumo? Identificando os elementos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T02",
+   "slug": "dir-consumidor-fato-e-vicio-responsabilidade-solidariedade-decadencia-e-prescricao",
+   "subject": "dir_consumidor",
+   "title": "Fato e vício: responsabilidade, solidariedade, decadência e prescrição",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Prazos de 30/90 dias (decadência) e cinco anos (prescrição); regime dos arts. 12, 14 e 18 §1º"
+   ]
+  },
+  {
+   "source_id": "L6-0006-dir_consumidor-teoria-T03",
+   "slug": "dir-consumidor-protecao-contratual-arrependimento-clausulas-abusivas-e-cobranca",
+   "subject": "dir_consumidor",
+   "title": "Proteção contratual: arrependimento, cláusulas abusivas e cobrança",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Fonte corpo doze no art. 54 §3º (Lei 11.785/2008); alcance da devolução em dobro do art. 42, parágrafo único"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T01",
+   "slug": "dir-eleitoral-orgaos-da-justica-eleitoral-e-recursos",
+   "subject": "dir_eleitoral",
+   "title": "Órgãos da Justiça Eleitoral e recursos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T02",
+   "slug": "dir-eleitoral-condicoes-de-elegibilidade-e-inelegibilidade-reflexa",
+   "subject": "dir_eleitoral",
+   "title": "Condições de elegibilidade e inelegibilidade reflexa",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_eleitoral-prod-T03",
+   "slug": "dir-eleitoral-propaganda-eleitoral-e-financiamento-regras-chave-da-lei-9-504-97",
+   "subject": "dir_eleitoral",
+   "title": "Propaganda eleitoral e financiamento: regras-chave da Lei 9.504/97",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T01",
+   "slug": "dir-empresarial-empresario-e-estabelecimento-empresarial",
+   "subject": "dir_empresarial",
+   "title": "Empresário e estabelecimento empresarial",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T02",
+   "slug": "dir-empresarial-sociedades-simples-empresaria-em-comum-e-responsabilidade-dos-socios",
+   "subject": "dir_empresarial",
+   "title": "Sociedades: simples, empresária, em comum e responsabilidade dos sócios",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_empresarial-teoria-T03",
+   "slug": "dir-empresarial-titulos-de-credito-conceito-principios-e-aval",
+   "subject": "dir_empresarial",
+   "title": "Títulos de crédito: conceito, princípios e aval",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T01",
+   "slug": "dir-internacional-publico-fontes-do-dip-e-tratados-estatuto-da-cij-e-convencao-de-viena",
+   "subject": "dir_internacional_publico",
+   "title": "Fontes do DIP e tratados: Estatuto da CIJ e Convenção de Viena de 1969",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T02",
+   "slug": "dir-internacional-publico-sujeitos-do-dip-estado-organizacoes-internacionais-e-individuo",
+   "subject": "dir_internacional_publico",
+   "title": "Sujeitos do DIP: Estado, organizações internacionais e indivíduo",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_internacional_publico-teoria-T03",
+   "slug": "dir-internacional-publico-responsabilidade-internacional-do-estado-artigos-da-cdi-de-2001",
+   "subject": "dir_internacional_publico",
+   "title": "Responsabilidade internacional do Estado (Artigos da CDI de 2001)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-01",
+   "slug": "dir-penal-tentativa-desistencia-voluntaria-e-arrependimento",
+   "subject": "dir_penal",
+   "title": "Tentativa, desistência voluntária e arrependimento",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T01",
+   "slug": "dir-previdenciario-seguridade-social-conceito-e-objetivos-do-art-194-da-cf",
+   "subject": "dir_previdenciario",
+   "title": "Seguridade social: conceito e objetivos do art. 194 da CF",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Incisos do parágrafo único do art. 194 (objetivos) e caráter contributivo da previdência no art. 201"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T02",
+   "slug": "dir-previdenciario-dependentes-do-rgps-classes-e-prova-da-dependencia-lei-8-213-art-16",
+   "subject": "dir_previdenciario",
+   "title": "Dependentes do RGPS: classes e prova da dependência (Lei 8.213, art. 16)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Classes de dependentes e redação do art. 16 após a Lei 13.846/2019"
+   ]
+  },
+  {
+   "source_id": "L5-0005-dir_previdenciario-teoria-T03",
+   "slug": "dir-previdenciario-financiamento-da-seguridade-e-regras-do-art-195-da-cf",
+   "subject": "dir_previdenciario",
+   "title": "Financiamento da seguridade e regras do art. 195 da CF",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Entidades beneficentes são isentas (imunes, segundo a jurisprudência) das contribuições",
+    "Art. 195 caput, I a IV e §§4º a 7º; arts. 165, §5º; 154, I; 150, III, b"
+   ]
+  },
+  {
+   "source_id": "L2-dir_demais-teo-03",
+   "slug": "dir-proc-civil-prazos-processuais-dias-uteis-contagem-e-prazo-em-dobro",
+   "subject": "dir_proc_civil",
+   "title": "Prazos processuais: dias úteis, contagem e prazo em dobro",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-dir_privado_penal-teo-02",
+   "slug": "dir-proc-penal-prisao-preventiva-requisitos-e-fundamentos",
+   "subject": "dir_proc_penal",
+   "title": "Prisão preventiva: requisitos e fundamentos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T02",
+   "slug": "dir-proc-trabalho-audiencia-trabalhista-ausencia-das-partes-arquivamento-e-revelia",
+   "subject": "dir_proc_trabalho",
+   "title": "Audiência trabalhista: ausência das partes, arquivamento e revelia",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T01",
+   "slug": "dir-proc-trabalho-recursos-trabalhistas-cabimento-e-prazos",
+   "subject": "dir_proc_trabalho",
+   "title": "Recursos trabalhistas: cabimento e prazos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-dir_proc_trabalho-teoria-T03",
+   "slug": "dir-proc-trabalho-execucao-trabalhista-citacao-garantia-do-juizo-e-embargos",
+   "subject": "dir_proc_trabalho",
+   "title": "Execução trabalhista: citação, garantia do juízo e embargos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Redação do art. 878 da CLT após a Lei 13.467/2017",
+    "Prazos de 48 horas, 5 dias e 8 dias; protesto e BNDT"
+   ]
+  },
+  {
+   "source_id": "L2-dir_demais-teo-02",
+   "slug": "dir-trabalho-jornada-intervalos-e-fracionamento-de-ferias",
+   "subject": "dir_trabalho",
+   "title": "Jornada, intervalos e fracionamento de férias",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-dir_demais-teo-01",
+   "slug": "dir-tributario-credito-tributario-suspensao-extincao-e-prazos-de-decadencia-e-prescricao",
+   "subject": "dir_tributario",
+   "title": "Crédito tributário: suspensão, extinção e prazos de decadência e prescrição",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T01",
+   "slug": "direitos-humanos-dignidade-igualdade-e-nao-discriminacao-na-dudh-e-a-abertura-da-cf-88",
+   "subject": "direitos_humanos",
+   "title": "Dignidade, igualdade e não discriminação na DUDH e a abertura da CF/88 aos tratados",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Textos dos arts. 1, 2, 3 e 7 da DUDH e dos arts. 1º, 4º II e 5º §§2º-3º da CF"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-04",
+   "slug": "direitos-humanos-sistema-global-dudh-declaracao-x-pidcp-tratado-e-o-comite-de-direitos",
+   "subject": "direitos_humanos",
+   "title": "Sistema global: DUDH (declaração) x PIDCP (tratado) e o Comitê de Direitos Humanos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Adesão do Brasil ao Primeiro Protocolo Facultativo do PIDCP e sua promulgação interna",
+    "Texto dos arts. 1, 2 e 7 da DUDH"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-05",
+   "slug": "direitos-humanos-caso-resolvido-declaracao-ou-tratado-quem-fiscaliza-e-por-qual",
+   "subject": "direitos_humanos",
+   "title": "Caso resolvido: declaração ou tratado? Quem fiscaliza e por qual dispositivo?",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Adesão do Brasil ao Primeiro Protocolo Facultativo do PIDCP e natureza das manifestações do Comitê",
+    "Texto dos arts. 5 e 9 da DUDH"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-01",
+   "slug": "direitos-humanos-sistema-interamericano-convencao-americana-comissao-e-corte-idh-e-o",
+   "subject": "direitos_humanos",
+   "title": "Sistema interamericano: Convenção Americana, Comissão e Corte IDH e o caminho de um caso",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Declaração interpretativa do Brasil sobre visitas in loco da Comissão (arts. 43 e 48, d, CADH) constante do Decreto 678/1992",
+    "Datas e conteúdo do Decreto 4.463/2002 e corte temporal de 10/12/1998"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-02",
+   "slug": "direitos-humanos-caso-resolvido-por-que-a-ong-nao-pode-ir-direto-a-corte-idh",
+   "subject": "direitos_humanos",
+   "title": "Caso resolvido: por que a ONG não pode ir direto à Corte IDH?",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Competência temporal da Corte IDH sobre violações de caráter contínuo que persistam após 10/12/1998"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-03",
+   "slug": "direitos-humanos-sistema-interamericano-7-erros-que-derrubam-o-estudante",
+   "subject": "direitos_humanos",
+   "title": "Sistema interamericano: 7 erros que derrubam o estudante",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Tratamento de violações contínuas em relação ao corte temporal de 10/12/1998"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T03",
+   "slug": "direitos-humanos-vedacao-da-tortura-da-dudh-a-constituicao-de-1988",
+   "subject": "direitos_humanos",
+   "title": "Vedação da tortura: da DUDH à Constituição de 1988",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Textos do art. 5º, III e XLIII da CF e do art. 5 da DUDH"
+   ]
+  },
+  {
+   "source_id": "L6-T-direitos_humanos-compl-06",
+   "slug": "direitos-humanos-tratados-de-direitos-humanos-e-a-cf-88-erros-de-incorporacao-e-de-rito",
+   "subject": "direitos_humanos",
+   "title": "Tratados de direitos humanos e a CF/88: erros de incorporação e de rito",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Tratados de direitos humanos sem o rito do §3º têm status supralegal; aplicação à prisão civil do depositário infiel",
+    "Origem do art. 5º, §3º na EC 45/2004 e cronologia em relação aos decretos de 1992"
+   ]
+  },
+  {
+   "source_id": "L6-0006-direitos_humanos-teoria-T02",
+   "slug": "direitos-humanos-protecao-integral-e-prioridade-absoluta-de-criancas-e-adolescentes",
+   "subject": "direitos_humanos",
+   "title": "Proteção integral e prioridade absoluta de crianças e adolescentes",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-T-economia-compl-05",
+   "slug": "economia-erros-comuns-em-teoria-do-consumidor-e-da-firma-custos-produto-marginal",
+   "subject": "economia",
+   "title": "Erros comuns em teoria do consumidor e da firma (custos, produto marginal, equilíbrio do consumidor)",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-04",
+   "slug": "educacao-financeira-consumo-consciente-e-fraudes-decidir-com-numeros-e-reconhecer-golpes",
+   "subject": "educacao_financeira",
+   "title": "Consumo consciente e fraudes: decidir com números e reconhecer golpes",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-T-educacao_financeira-compl-06",
+   "slug": "educacao-financeira-erros-comuns-em-consumo-e-fraudes-por-que-atraem-e-como-corrigir",
+   "subject": "educacao_financeira",
+   "title": "Erros comuns em consumo e fraudes: por que atraem e como corrigir",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-educacao_fisica-teoria-T02",
+   "slug": "educacao-fisica-lazer-e-esporte-como-direitos-na-constituicao-de-1988",
+   "subject": "educacao_fisica",
+   "title": "Lazer e esporte como direitos na Constituição de 1988",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T01",
+   "slug": "educacao-inclusiva-lbi-conceito-de-pessoa-com-deficiencia-e-direito-a-educacao-inclusiva",
+   "subject": "educacao_inclusiva",
+   "title": "LBI: conceito de pessoa com deficiência e direito à educação inclusiva",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T02",
+   "slug": "educacao-inclusiva-educacao-especial-na-ldb-e-no-sistema-regular-de-ensino",
+   "subject": "educacao_inclusiva",
+   "title": "Educação especial na LDB e no sistema regular de ensino",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Redação vigente dos arts. 58 (§§1º a 3º) e 59 da LDB após as alterações legislativas"
+   ]
+  },
+  {
+   "source_id": "L5-0005-educacao_inclusiva-teoria-T03",
+   "slug": "educacao-inclusiva-aee-e-adaptacoes-razoaveis-conceitos-e-aplicacao",
+   "subject": "educacao_inclusiva",
+   "title": "AEE e adaptações razoáveis: conceitos e aplicação",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L2-adm_arq-teo-03",
+   "slug": "etica-servico-publico-codigo-de-etica-do-servidor-decreto-1-171-1994-ideias-chave",
+   "subject": "etica_servico_publico",
+   "title": "Código de Ética do Servidor (Decreto 1.171/1994): ideias-chave",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T01",
+   "slug": "gestao-escolar-gestao-democratica-do-ensino-publico-base-legal-e-instrumentos",
+   "subject": "gestao_escolar",
+   "title": "Gestão democrática do ensino público: base legal e instrumentos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T02",
+   "slug": "gestao-escolar-projeto-politico-pedagogico-e-a-incumbencia-dos-estabelecimentos-de-ensino",
+   "subject": "gestao_escolar",
+   "title": "Projeto político-pedagógico e a incumbência dos estabelecimentos de ensino",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-gestao_escolar-teoria-T03",
+   "slug": "gestao-escolar-financiamento-da-educacao-vinculacao-constitucional-e-fundeb",
+   "subject": "gestao_escolar",
+   "title": "Financiamento da educação: vinculação constitucional e Fundeb",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Percentuais de complementação da União ao Fundeb",
+    "Mínimo de 70% para remuneração dos profissionais; exemplos de MDE"
+   ]
+  },
+  {
+   "source_id": "L2-gestao_lic-teo-02",
+   "slug": "governanca-controle-linhas-de-defesa-e-respostas-aos-riscos",
+   "subject": "governanca_controle",
+   "title": "Linhas de defesa e respostas aos riscos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L6-0006-governanca_controle-teoria-T01",
+   "slug": "governanca-controle-controle-externo-e-controle-interno-na-constituicao-quem-fiscaliza-e",
+   "subject": "governanca_controle",
+   "title": "Controle externo e controle interno na Constituição: quem fiscaliza e como se articulam",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Competências do art. 71, finalidades do art. 74 e abrangência do art. 70"
+   ]
+  },
+  {
+   "source_id": "L6-T-governanca_controle-compl-02",
+   "slug": "governanca-controle-classificar-um-controle-interno-externo-ou-social",
+   "subject": "governanca_controle",
+   "title": "Classificar um controle: interno, externo ou social",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-governanca_ti-teoria-T03",
+   "slug": "governanca-ti-contratacao-de-solucoes-de-ti-na-administracao-publica-fases-e-documentos",
+   "subject": "governanca_ti",
+   "title": "Contratação de soluções de TI na Administração Pública: fases e documentos",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Vigência da IN SGD/ME 94/2022 e qual norma anterior ela revogou",
+    "Fases e documentos (DOD, ETP, TR) e vedações de remuneração por horas/postos"
+   ]
+  },
+  {
+   "source_id": "L2-educ_redoficial-teo-02",
+   "slug": "legislacao-educacional-a-educacao-na-constituicao-deveres-vinculacao-de-receitas-e",
+   "subject": "legislacao_educacional",
+   "title": "A educação na Constituição: deveres, vinculação de receitas e federalismo",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T01",
+   "slug": "legislacao-especifica-lei-8-112-1990-penalidades-disciplinares-e-prescricao",
+   "subject": "legislacao_especifica",
+   "title": "Lei 8.112/1990: penalidades disciplinares e prescrição",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Penalidades, prazos prescricionais e marcos do art. 142"
+   ]
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T02",
+   "slug": "legislacao-especifica-lei-de-acesso-a-informacao-lei-12-527-2011-prazos-e-classificacao",
+   "subject": "legislacao_especifica",
+   "title": "Lei de Acesso à Informação (Lei 12.527/2011): prazos e classificação",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Prazos de resposta, recurso e classificação; 100 anos para informações pessoais"
+   ]
+  },
+  {
+   "source_id": "L5-0005-legislacao_especifica-teoria-T03",
+   "slug": "legislacao-especifica-lgpd-lei-13-709-2018-conceitos-agentes-e-direitos-do-titular",
+   "subject": "legislacao_especifica",
+   "title": "LGPD (Lei 13.709/2018): conceitos, agentes e direitos do titular",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Conceitos do art. 5º, bases legais do art. 7º, princípios do art. 6º e direitos do art. 18"
+   ]
+  },
+  {
+   "source_id": "L2-gestao_lic-teo-01",
+   "slug": "licitacoes-contratos-contratacao-direta-dispensa-e-inexigibilidade",
+   "subject": "licitacoes_contratos",
+   "title": "Contratação direta: dispensa e inexigibilidade",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T01",
+   "slug": "saude-publica-sus-principios-e-diretrizes-do-sus-universalidade-integralidade-equidade-e",
+   "subject": "saude_publica_sus",
+   "title": "Princípios e diretrizes do SUS: universalidade, integralidade, equidade e organização",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T02",
+   "slug": "saude-publica-sus-vigilancia-sanitaria-vigilancia-epidemiologica-e-saude-do-trabalhador",
+   "subject": "saude_publica_sus",
+   "title": "Vigilância sanitária, vigilância epidemiológica e saúde do trabalhador no campo do SUS",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Definições de vigilância sanitária, epidemiológica e saúde do trabalhador"
+   ]
+  },
+  {
+   "source_id": "L5-0005-saude_publica_sus-teoria-T03",
+   "slug": "saude-publica-sus-controle-social-e-financiamento-do-sus-lei-8-142-90-e-lc-141-2012",
+   "subject": "saude_publica_sus",
+   "title": "Controle social e financiamento do SUS: Lei 8.142/90 e LC 141/2012",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": [
+    "Regra vigente do piso de aplicação da União em saúde",
+    "Percentuais de 12% (Estados/DF) e 15% (Municípios); Conferência a cada 4 anos; condições para transferências"
+   ]
+  },
+  {
+   "source_id": "L2-ti_basica-teo-03",
+   "slug": "seguranca-informacao-lgpd-conceitos-papeis-e-direitos-do-titular",
+   "subject": "seguranca_informacao",
+   "title": "LGPD: conceitos, papéis e direitos do titular",
+   "expires_at": "2027-11-27",
+   "politica": "norma",
+   "verificar": []
+  }
+ ],
+ "reference_date_assumida": [
+  "L6-0006-artes-teoria-T01",
+  "L5-0005-auditoria-teoria-T01",
+  "L5-0005-computacao_nuvem-teoria-T02",
+  "L5-0005-conhecimentos_bancarios-teoria-T01",
+  "L5-0005-conhecimentos_bancarios-teoria-T02",
+  "L5-0005-conhecimentos_bancarios-teoria-T03",
+  "L6-0006-didatica-teoria-T01",
+  "L6-T-didatica-compl-03",
+  "L6-0006-dir_ambiental-teoria-T03",
+  "L6-0006-dir_consumidor-teoria-T01",
+  "L6-0006-dir_consumidor-teoria-T02",
+  "L6-0006-dir_consumidor-teoria-T03",
+  "L5-0005-dir_previdenciario-teoria-T01",
+  "L5-0005-dir_previdenciario-teoria-T02",
+  "L5-0005-dir_previdenciario-teoria-T03",
+  "L5-0005-dir_proc_trabalho-teoria-T03",
+  "L6-0006-direitos_humanos-teoria-T01",
+  "L6-0006-direitos_humanos-teoria-T03",
+  "L6-T-direitos_humanos-compl-06",
+  "L6-0006-educacao_financeira-teoria-T02",
+  "L5-0005-educacao_inclusiva-teoria-T02",
+  "L2-estat_econ-teo-01",
+  "L6-T-filosofia-compl-03",
+  "L5-0005-gestao_escolar-teoria-T03",
+  "L6-0006-gestao_projetos-teoria-T03",
+  "L6-0006-governanca_controle-teoria-T02",
+  "L6-0006-governanca_controle-teoria-T01",
+  "L6-0006-governanca_controle-teoria-T03",
+  "L5-0005-governanca_ti-teoria-T01",
+  "L5-0005-governanca_ti-teoria-T02",
+  "L5-0005-governanca_ti-teoria-T03",
+  "L5-0005-legislacao_especifica-teoria-T01",
+  "L5-0005-legislacao_especifica-teoria-T02",
+  "L5-0005-legislacao_especifica-teoria-T03",
+  "L6-T-literatura-compl-01",
+  "L2-educ_redoficial-teo-03",
+  "L2-ti_tecnica-teo-02",
+  "L5-0005-saude_publica_sus-teoria-T02",
+  "L5-0005-saude_publica_sus-teoria-T03"
+ ],
+ "nivel_assumido": 210
+}

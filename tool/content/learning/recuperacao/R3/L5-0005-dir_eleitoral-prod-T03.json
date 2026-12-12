@@ -1,0 +1,90 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-dir_eleitoral-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rascunho curto reescrito como ficha completa do nó; dispositivos conferidos na fonte oficial",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_eleitoral-prod-T03.md",
+  "references": [
+   {
+    "source": "Lei 9.504/1997 (Lei das Eleições)",
+    "citation": "arts. 16-C, 16-D, 22, 23 § 1º, 24, 30-A e § 2º, 36, 36-A, 37, 39 § 1º e § 8º, 41-A e 44",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm"
+     ],
+     "nota": "lida em dois blocos (offset 0 e 100000); art. 36 com redação da Lei 13.165/2015; FEFC 2/35/48/15"
+    }
+   },
+   {
+    "source": "STF, ADI 4.650/DF (Plenário, j. 17/9/2015)",
+    "citation": "inconstitucionalidade das doações de pessoas jurídicas a campanhas e partidos",
+    "url": "https://www.stf.jus.br/arquivo/cms/publicacaoBOInternet/anexo/link_download/casos_relevantes/pt/ADI_4650.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/?p=38778",
+      "https://www.stf.jus.br/arquivo/cms/publicacaoBOInternet/anexo/link_download/casos_relevantes/pt/ADI_4650.pdf"
+     ],
+     "nota": "data e resultado vistos em resultados de busca (STF e imprensa); acórdão não lido"
+    }
+   },
+   {
+    "source": "TSE, legislação e resoluções eleitorais",
+    "citation": "resoluções do TSE por eleição (propaganda, arrecadação e prestação de contas)",
+    "url": "https://www.tse.jus.br/legislacao",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "evidencia": [],
+     "nota": "página índice; resolução específica do pleito não conferida"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_eleitoral-prod-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "data da propaganda corrigida: 'após 15 de agosto' (art. 36), isto é, a partir de 16 de agosto",
+   "acrescentados: vedação de doação de PJ (ADI 4.650), fontes vedadas (art. 24), FEFC (arts. 16-C e 16-D)",
+   "referência principal trocada do índice do TSE para a Lei 9.504 no Planalto",
+   "exemplos resolvidos (3), erros comuns (7) e resumo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito eleitoral): conferir vigência e redação dos dispositivos citados",
+   "conferir revogação do art. 81 da Lei 9.504 pela Lei 13.165/2015 (não lido nesta sessão)",
+   "conferir resoluções do TSE para a próxima eleição (2026 já ocorrida; 2028 municipal)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "Lei 9.504 conferida no Planalto; ADI 4.650 por fonte secundária"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "ficha completa escrita a partir do rascunho"
+  }
+ ]
+}

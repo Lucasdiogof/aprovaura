@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_fisica-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (registro sem nenhuma) com as regras oficiais da World Aquatics; corrigir simplificações; completar erros comuns e dica de prova",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_fisica-compl-02.md",
+  "references": [
+   {
+    "source": "World Aquatics, Competition Regulations, Part Two: Swimming Rules (SW)",
+    "citation": "SW 5.1 (livre: qualquer estilo; no medley, exceto costas, peito e borboleta); SW 6.1 (largada do costas dentro da água, segurando as pegadas); SW 6.3 (submerso até 15 m); SW 7.3-7.6 (peito: braços e pernas simultâneos, mãos não passam da linha do quadril, pés para fora); SW 8.3-8.4 (borboleta: braços à frente por cima da água, pernada de peito proibida); SW 9.1-9.2 (ordem do medley individual e do revezamento)",
+    "url": "https://www.worldaquatics.com/rules/competition-regulations",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.worldaquatics.com/rules/competition-regulations",
+      "https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/World-Aquatics-Swimming-Rules-EN.pdf"
+     ],
+     "nota": "texto das regras SW 5-9 lido em cópia integral do capítulo de natação (PDF hospedado pela Special Olympics); a página oficial lista as Competition Regulations versão 26/11/2026, cujo PDF (> 10 MB) não pôde ser baixado; numeração SW pode mudar entre versões"
+    }
+   },
+   {
+    "source": "World Aquatics, Swimming Reference Card (em vigor a partir de 13 mar. 2026)",
+    "citation": "Infrações de ordem do medley individual e do revezamento; trecho livre do medley nadado em outro estilo",
+    "url": "https://resources.fina.org/fina/document/2026/03/16/b5e32601-4fdf-4943-9879-947b42f79c56/Swimming-Reference-Card-13.03.2026.docx",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://resources.fina.org/fina/document/2026/03/16/b5e32601-4fdf-4943-9879-947b42f79c56/Swimming-Reference-Card-13.03.2026.docx"
+     ],
+     "nota": "documento oficial baixado e lido; confirma as categorias de infração do medley, não a ordem dos estilos (esta vem da SW 9)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_fisica-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "erro de conteúdo corrigido: 'só o borboleta tem recuperação aérea' (SW 7.4 permite levar as mãos à frente por cima da água no peito); critério trocado pelo caminho do braço e pela pernada",
+   "erro de conteúdo corrigido: 'no costas o rosto fica fora da água o tempo todo' (SW 6.3 permite fase submersa até 15 m após largada e viradas)",
+   "medley detalhado: ordem do individual (borboleta, costas, peito, livre) e do revezamento (costas, peito, borboleta, livre)",
+   "regra do livre no medley; terceiro exemplo; erros comuns de 2 para 4; 'Dica de prova' nova"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Educação Física, esportes aquáticos)",
+   "conferir numeração SW na versão 26/11/2026 das Competition Regulations (PDF oficial grande demais para o fetch)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "regras SW 5-9 lidas; duas simplificações erradas corrigidas; corpo ampliado"
+  }
+ ]
+}

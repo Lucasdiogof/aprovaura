@@ -1,0 +1,111 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-ciencia_dados_ia-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "paridade de revisão (IA rodada 2 + bibliografia com web): estrutura mínima, artigos da LGPD citados (pendência do parecer: arts. 20 e 13 §4º) e referências com URL",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-ciencia_dados_ia-teoria-T03.md",
+  "categories": [
+   "concurso"
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 13.709, de 14 de agosto de 2018 (LGPD), texto compilado",
+    "citation": "arts. 6º (princípios, inclusive não discriminação), 7º (bases legais), 12 (dado anonimizado), 13, §4º (pseudonimização) e 20 (revisão de decisões automatizadas)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "redação vigente conferida no Planalto; o art. 20 não exige mais revisão 'por pessoa natural' (redação da Lei 13.853/2019)"
+    }
+   },
+   {
+    "source": "UNESCO. Recommendation on the Ethics of Artificial Intelligence. Paris, 2021",
+    "citation": "valores e princípios: proporcionalidade, segurança, privacidade, responsabilidade, transparência e explicabilidade, supervisão humana, justiça e não discriminação",
+    "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "adoção em nov/2021 e princípios conferidos na página oficial"
+    }
+   },
+   {
+    "source": "NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, 2023. DOI 10.6028/NIST.AI.100-1",
+    "citation": "funções governar, mapear, medir e gerenciar",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "nota": "página oficial e DOI conferidos; as quatro funções só aparecem na legenda da figura da página; PDF não lido"
+    }
+   },
+   {
+    "source": "UNIÃO EUROPEIA. Regulamento (UE) 2024/1689 (Regulamento da Inteligência Artificial)",
+    "citation": "abordagem baseada em risco: práticas proibidas, alto risco e deveres de transparência",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "EUR-Lex não devolveu conteúdo à leitura automática; existência e proposta de adiamento de prazos (Digital Omnibus, 2025-2026) confirmadas só por fontes secundárias"
+    }
+   },
+   {
+    "source": "BRASIL. Senado Federal. Projeto de Lei nº 2338, de 2023 (regulação da inteligência artificial)",
+    "citation": "aprovação no Senado (dez/2024) e remessa à Câmara (mar/2025)",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "tramitação vista em resultados de busca da página do Senado; situação na Câmara em dez/2026 não conferida"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-ciencia_dados_ia-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "estrutura mínima: 'Ideia central', seções por tema, exemplo resolvido (auditoria de crédito com proxy CEP), erros comuns e 'Em resumo'",
+   "artigos da LGPD citados (6º, 7º, 12, 13 §4º, 20), respondendo ao parecer IA",
+   "observação genérica 'normas em evolução devem ser conferidas' trocada por situação datada do PL 2338/2023 e do regulamento europeu",
+   "referências ganharam URL e situação de verificação; categoria 'concurso' e vigência (norma, 365 dias) preenchidas",
+   "sigla de inteligência artificial escrita por extenso no corpo (o validador rejeita a sigla isolada)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti + jurídico (LGPD)"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI) com conferência jurídica dos trechos da LGPD",
+   "reconferir a situação do PL 2338/2023 e dos prazos do Regulamento (UE) 2024/1689 na data da revisão",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

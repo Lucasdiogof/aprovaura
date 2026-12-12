@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-etica-empresarial-0001",
+  "acao": "nova",
+  "motivo": "Cobertura de matéria sem teoria no inventário recuperado.",
+  "ficha": {
+    "slug": "etica-empresarial-definicao-priorizacao-stakeholders",
+    "subject": "etica_empresarial",
+    "title": "Identificação e priorização de stakeholders",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "f3779641-0e71-0fbb-5ee0-9ca2eed683ca",
+    "body_md_arquivo": "N6-etica-empresarial-0001.md",
+    "references": [
+      {
+        "source": "OCDE",
+        "citation": "Responsible Business Conduct for a Just Transition. 2026. Cap. 2, seção 2.3: Engaging meaningfully with impacted stakeholders.",
+        "url": "https://www.oecd.org/en/publications/responsible-business-conduct-for-a-just-transition_ea041d32-en/full-report/component-4.html",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Leitura da seção 2.3",
+          "nota": "Sustenta participação dos grupos afetados, priorização por gravidade de impacto e comunicação acessível; exemplo próprio."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Revisão independente e humana; executar validação e build editorial."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Conteúdo original e consulta bibliográfica institucional."
+    }
+  ]
+}

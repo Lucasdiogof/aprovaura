@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-contabilidade_custos-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 79 palavras reescrito como ficha completa do nó Ponto de equilíbrio e margem de contribuição",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-contabilidade_custos-prod-T03.md",
+  "references": [
+   {
+    "source": "Livro didático (GEN Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 12. ed. São Paulo: GEN Atlas, 2025. 584 p.",
+    "isbn": "9786559776542",
+    "url": "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos em catálogo de livraria; capítulos não lidos (obra protegida)"
+    }
+   },
+   {
+    "source": "Livro didático (Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 11. ed. São Paulo: Atlas, 2018.",
+    "isbn": "9788597017816",
+    "url": "https://openlibrary.org/books/OL35665452M",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://openlibrary.org/books/OL35665452M",
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-847343/p"
+     ],
+     "nota": "ISBN 9788597017816 conferido no Open Library e no catálogo da livraria (11ª ed., 2018); edição anterior à 12ª"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-contabilidade_custos-prod-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa",
+   "margem de contribuição, índice de margem e pontos contábil, econômico e financeiro em LaTeX",
+   "margem de segurança, GAO e relação GAO = 1/MS",
+   "2 exemplos numéricos conferidos em Python",
+   "referência de banca substituída por Martins (12ª e 11ª ed.)",
+   "palavras 79 -> 583"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "variação de autores no ponto financeiro (amortização de dívidas) apenas mencionada",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "reescrita como ficha completa do nó; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

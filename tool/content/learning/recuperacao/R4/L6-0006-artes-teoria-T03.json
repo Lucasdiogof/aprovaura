@@ -1,0 +1,92 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-artes-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão; meta-texto removido da referência, Kuleshov/Eisenstein/Potemkin conferidos e estrutura mínima completada",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-artes-teoria-T03.md",
+  "references": [
+   {
+    "source": "BORDWELL, David; THOMPSON, Kristin; SMITH, Jeff. Film Art: An Introduction. 12. ed. New York: McGraw-Hill Education, 2020",
+    "citation": "Capítulos sobre mise-en-scène, cinematografia (planos, ângulos, movimentos de câmera), montagem (efeito Kuleshov, montagem soviética) e som (diegético e não diegético)",
+    "isbn": "978-1-260-05608-2",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.bookshare.org/browse/book/4261288",
+      "https://search.worldcat.org/oclc/1054262030"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos em registro de biblioteca/catálogo; capítulos não conferidos"
+    }
+   },
+   {
+    "source": "BARRATT, Daniel et al. Does the Kuleshov Effect Really Exist? Revisiting a Classic Film Experiment on Facial Expressions and Emotional Contexts. Perception, v. 45, n. 8, p. 847-874, 2016",
+    "citation": "Descrição do experimento de Kuleshov (rosto neutro interpretado conforme o contexto), perda do filme original, replicações conflitantes e indícios de que o efeito existe",
+    "url": "https://doi.org/10.1177/0301006616638595",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://api.crossref.org/works/10.1177/0301006616638595"
+     ],
+     "nota": "metadados e resumo conferidos no registro do DOI (Crossref)"
+    }
+   },
+   {
+    "source": "EBSCO Research Starters, Eisenstein's Potemkin Introduces New Film Editing Techniques",
+    "citation": "O Encouraçado Potemkin (1925); montagem na sequência da escadaria de Odessa; Eisenstein trabalhou com Kuleshov; massacre na escadaria como criação do filme",
+    "url": "https://www.ebsco.com/research-starters/film/eisensteins-potemkin-introduces-new-film-editing-techniques",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; fonte secundária de referência acadêmica; estreia geral em Moscou em jan. 1926 segundo a página"
+    }
+   },
+   {
+    "source": "EISENSTEIN, Sergei. A forma do filme. Tradução de Teresa Ottoni; apresentação e notas de José Carlos Avellar. Rio de Janeiro: Jorge Zahar, 1990",
+    "citation": "Ensaios teóricos de Eisenstein sobre a montagem como conflito entre planos",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "edição (Jorge Zahar, 1990, reimpr. 2002) localizada em registro bibliográfico na busca; ISBN e páginas não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-artes-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "meta-texto removido da referência; BNCC genérica substituída por referências de cinema (Bordwell et al., Barratt et al. 2016, EBSCO, Eisenstein)",
+   "seções 'Exemplo resolvido', 'Erros comuns', 'Como cai na prova' e 'Em resumo' adicionadas",
+   "efeito Kuleshov explicado com o experimento e a ressalva sobre replicações; Potemkin (1925) e escadaria de Odessa",
+   "ângulos e movimentos de câmera reunidos em uma seção; zoom definido como mudança de distância focal"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes, cinema)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências verificadas pela web; volta para revisão humana"
+  }
+ ]
+}

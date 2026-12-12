@@ -6,6 +6,13 @@ import padrao_editorial as P
 def n(p, o, e="Explicação.", loc="pt-BR", qid=""): return P.normalizar(p, o, e, loc, qid)
 
 class Padrao(unittest.TestCase):
+    def test_inicial_minuscula_rejeita_sempre_mas_excecoes_passam(self):
+        q = {"id": "t", "idioma": "pt-BR", "enunciado": "Qual teoria explica esse quadro?", "explicacao": "Explicação.",
+             "alternativas": ["a anomia, de Durkheim", "O controle social", "A associação diferencial", "A subcultura delinquente"]}
+        self.assertIn("editorial:maiuscula_alternativa", P.avaliar(q)[0])
+        ok = {**q, "enunciado": "Qual é o resultado?", "alternativas": ["x² + 2x", "x² − 1", "2x", "x"]}
+        self.assertEqual(P.avaliar(ok)[0], [])
+
     def test_capitaliza_independentes(self):
         r = n("Qual teoria explica esse quadro?", ["a anomia, de Durkheim", "o controle social", "a associação diferencial", "a subcultura delinquente"])
         self.assertEqual([x[0] for x in r["options"]], list("AOAA"))
@@ -74,7 +81,7 @@ class Padrao(unittest.TestCase):
     def test_gancho_pipeline(self):
         q = {"enunciado": "Qual é?", "alternativas": ["o valor um do total", "o valor dois do total", "o valor três do total", "o valor quatro do total"], "explicacao": "ok", "idioma": "pt-BR"}
         err, avi = P.avaliar(q)
-        self.assertTrue(avi and not err)
+        self.assertIn("editorial:maiuscula_alternativa", err)  # permanente: não depende de AURA_EDITORIAL_ESTRITO
         self.assertEqual(P.avaliar(P.normalizar_q(q)), ([], []))
 
 if __name__ == "__main__": unittest.main()

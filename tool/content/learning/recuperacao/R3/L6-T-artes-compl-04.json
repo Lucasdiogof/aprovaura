@@ -1,0 +1,111 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-artes-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o quadro-resumo curto a texto completo do nó Vanguardas europeias",
+ "ficha": {
+  "body_md_arquivo": "L6-T-artes-compl-04.md",
+  "title": "Vanguardas europeias: Expressionismo, Cubismo, Futurismo, Dadaísmo e Surrealismo",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Tate, Art Terms: Futurism",
+    "citation": "Manifesto do Futurismo de Marinetti publicado na primeira página do Le Figaro em 20 de fevereiro de 1909; máquina, velocidade, ataque aos museus",
+    "url": "https://www.tate.org.uk/art/art-terms/f/futurism",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; data, jornal e temas conferidos"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Cubism",
+    "citation": "Picasso e Braque, c. 1907-1908; planos e pontos de vista simultâneos; fase analítica (c. 1908-1912) e sintética (c. 1912-1914) com colagem",
+    "url": "https://www.tate.org.uk/art/art-terms/c/cubism",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; datas das fases e colagem conferidas"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Dada",
+    "citation": "Zurique, 1916, Cabaret Voltaire de Hugo Ball; reação à Primeira Guerra; Duchamp como figura central",
+    "url": "https://www.tate.org.uk/art/art-terms/d/dada",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Readymade",
+    "citation": "Ready-made de Duchamp; Fountain (1917), mictório assinado com nome falso",
+    "url": "https://www.tate.org.uk/art/art-terms/r/readymade",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Surrealism",
+    "citation": "Manifesto do Surrealismo de André Breton (1924): automatismo psíquico, inconsciente e sonho; artistas do movimento (Dalí, Magritte, Miró, Ernst)",
+    "url": "https://www.tate.org.uk/art/art-terms/s/surrealism",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; ano do manifesto e definição conferidos"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Expressionism",
+    "citation": "Expressionismo alemão do início do século XX, grupos Die Brücke e Der Blaue Reiter, Munch como inspiração",
+    "url": "https://www.tate.org.uk/art/art-terms/e/expressionism",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; a página não dá o ano de fundação dos grupos, por isso o texto não o cita"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-artes-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "promovida de resumo a texto completo: ideia central, duas seções de desenvolvimento, exemplo resolvido, 5 erros comuns, como cai na prova, em resumo",
+   "datas conferidas: Marinetti/Le Figaro 20/02/1909, Cubismo c. 1907-1908 e fases, Dadá Zurique 1916, A Fonte 1917, Manifesto de Breton 1924",
+   "definição de Breton parafraseada (autor sob direito autoral)",
+   "título novo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes visuais)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "revisão de conteúdo e referências verificadas pela web; revisada"
+  }
+ ]
+}

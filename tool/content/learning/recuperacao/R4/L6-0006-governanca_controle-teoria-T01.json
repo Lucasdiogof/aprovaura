@@ -1,0 +1,88 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-governanca_controle-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA (nunca passou) sobre a versão fundida do R5; pendência do R5: CF arts. 70, 71 e 74 não reconferidos",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-governanca_controle-teoria-T01.md",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "Constituição da República Federativa do Brasil de 1988 (texto compilado, Planalto)",
+    "citation": "CF/88, arts. 70 (caput e parágrafo único), 71 (I, II, III, IV, VIII e §3º) e 74 (I a IV, §§1º e 2º)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "texto compilado lido nesta data; art. 70, parágrafo único, com redação da EC 19/1998; sem nota de emenda nos demais dispositivos citados"
+    }
+   },
+   {
+    "source": "TRIBUNAL DE CONTAS DA UNIÃO. Referencial Básico de Governança Organizacional para organizações públicas e outros entes jurisdicionados ao TCU. 3. ed. Brasília: TCU, 2020",
+    "citation": "Aprovado pela Portaria-TCU nº 170, de 12/11/2020 (BTCU Especial, ano 39, n. 30, 13/11/2020): conceito, governança x gestão, mecanismos e instâncias",
+    "url": "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/66327976",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/66327976",
+      "https://portal.tcu.gov.br/imprensa/noticias/tcu-publica-a-3-edicao-do-referencial-basico-de-governanca-organizacional.htm"
+     ],
+     "nota": "PDF oficial baixado e lido nos trechos usados (portaria, conceito, governança direcionadora x gestão realizadora, instâncias)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-governanca_controle-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-governanca_controle-compl-04"
+  ],
+  "mudancas": [
+   "CF arts. 70, 71 e 74 conferidos no Planalto (pendência do R5 resolvida); referência passou de nao_verificada a verificada",
+   "art. 71 detalhado por inciso (I, II, III com exceção dos cargos em comissão, IV, VIII) e §3º (título executivo)",
+   "art. 74: quatro finalidades completas; art. 70: entidades da administração direta e indireta, EC 19/1998",
+   "exemplo 5 (entidade privada presta contas) e erro sobre cargos em comissão",
+   "expires_at 2027-12-10 e expiry_policy norma; referência do TCU (governança organizacional)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico)",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "vigência: renovar a conferência da CF até 2027-12-10"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R4); base = recuperacao/R5; fundidas copiadas do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte_1 resolvido: incisos dos arts. 70, 71 e 74 lidos no texto compilado do Planalto"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "nenhum erro na versão do R5; ampliada com incisos e título executivo"
+  }
+ ]
+}

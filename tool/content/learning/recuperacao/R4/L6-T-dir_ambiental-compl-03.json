@@ -1,0 +1,82 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-dir_ambiental-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web; resolvido verificar_fonte_2 (art. 36, § 4º e § 3º; ADI 3.378) e incluída a Lei 12.651/2012 nas referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_ambiental-compl-03.md",
+  "references": [
+   {
+    "source": "Lei 9.985/2000 (SNUC)",
+    "citation": "Lei 9.985/2000, arts. 8º; 9º a 21; 22, §§ 2º, 4º e 7º; 25; 27, § 1º; 36, caput e §§ 1º, 3º e 4º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+     ],
+     "nota": "lidos no Planalto; § 4º do art. 36 incluído pela Lei 13.668/2018; § 3º com redação da Lei 15.190/2025"
+    }
+   },
+   {
+    "source": "STF, ADI 3.378/DF, Pleno, rel. Min. Carlos Ayres Britto, j. 09/04/2008",
+    "citation": "inconstitucionalidade do piso de 0,5% do art. 36, § 1º, da Lei 9.985/2000",
+    "url": "https://noticias.stf.jus.br/?p=16142",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/?p=16142"
+     ],
+     "nota": "resultado e data confirmados por fonte secundária e nota 'Vide ADIN 3.378' no texto da lei; acórdão não lido (portal STF retornou 403); alcance exato da expressão declarada inconstitucional a conferir no acórdão"
+    }
+   },
+   {
+    "source": "Código Florestal (Lei 12.651/2012)",
+    "citation": "reserva legal e área de preservação permanente (institutos fora do SNUC)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "evidencia": [],
+     "nota": "citada só para distinguir institutos; dispositivos não conferidos nesta sessão"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_ambiental-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "erro sobre compensação: piso de 0,5% declarado inconstitucional (ADI 3.378)",
+   "novo erro: destinação da compensação a UC de Uso Sustentável (§§ 3º e 4º do art. 36)",
+   "visitação: Estação Ecológica e Reserva Biológica com 'visitação proibida, salvo objetivo educacional'",
+   "Lei 12.651/2012 incluída nas referências"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

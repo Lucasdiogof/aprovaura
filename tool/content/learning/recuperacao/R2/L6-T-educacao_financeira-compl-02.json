@@ -1,0 +1,93 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_financeira-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências verificáveis, LaTeX, conferir contas e revisar conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_financeira-compl-02.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 6 (6.5 Importância do planejamento da aposentadoria; 6.7 Opções financeiras para a aposentadoria) e Módulo 3 (3.2 Valor do dinheiro no tempo)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Banco Central do Brasil. Calculadora do Cidadão",
+    "citation": "Aplicação com depósitos regulares (depósitos mensais no início de cada mês; número de meses, taxa mensal, depósito e valor final)",
+    "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/exibirFormAplicacaoDepositosRegulares.do?method=exibirFormAplicacaoDepositosRegulares",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www3.bcb.gov.br/CALCIDADAO/publico/exibirFormAplicacaoDepositosRegulares.do?method=exibirFormAplicacaoDepositosRegulares"
+     ],
+     "nota": "página pública acessada; confirma depósitos no início de cada mês, o que fundamenta a variação com fator (1+i)"
+    }
+   },
+   {
+    "source": "Superintendência de Seguros Privados (SUSEP). Portal Meu Futuro Seguro",
+    "citation": "PGBL & VGBL: natureza (PGBL previdência complementar aberta; VGBL seguro de pessoas), tributação no resgate e ausência de rentabilidade mínima garantida na acumulação",
+    "url": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl"
+     ],
+     "nota": "página oficial lida (publicada 15/09/2022, modificada 22/09/2022); valores de dedução não reproduzidos na ficha por serem voláteis"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_financeira-compl-02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "passo a passo (montantes, renda, aporte) convertido para LaTeX em blocos $$",
+   "contas recalculadas em Python (802,1475; 401,6750; 240.644,24; 120.502,51; 0,698084; 1.378,88; 690,48; 599,10): todas conferem",
+   "item (c) virou 'Exemplo resolvido 2'; nova variação com aportes no início do mês (fator 1+i, 241.606,82), ligada à Calculadora do Cidadão",
+   "novo erro comum: ignorar se o aporte é no início ou no fim",
+   "'Comparações' e 'Progressão e temas relacionados' removidas; 'Em resumo' novo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: finanças)",
+   "avaliar par com compl-03 (mesmo nó; não são duplicatas)",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R2: contas recalculadas; LaTeX; referências BCB e SUSEP verificadas"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "decisão: sem regras tributárias ou tetos do INSS no corpo (voláteis); remete à fonte oficial"
+  }
+ ]
+}

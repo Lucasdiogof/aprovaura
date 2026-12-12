@@ -1,0 +1,35 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-T-didatica-compl-05",
+ "acao": "fundir",
+ "alvo": "L6-0006-didatica-teoria-T02",
+ "secao_destino": "Erros comuns",
+ "motivo": "erros comuns curtos no mesmo nó",
+ "aproveitado": "erros 1, 2 e 4",
+ "descartado": "erros 3 e 5 (já na mãe)",
+ "ficha": null,
+ "procedencia": {
+  "origem": "L6-T-didatica-compl-05",
+  "fundidas": [],
+  "mudancas": [
+   "aposentada; conteúdo útil levado a L6-0006-didatica-teoria-T02"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "aposentada",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": []
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fundir: erros comuns curtos no mesmo nó"
+  }
+ ]
+}

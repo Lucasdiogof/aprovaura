@@ -1,0 +1,94 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_financeira-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências verificáveis, converter fórmulas para LaTeX, conferir contas e revisar conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_financeira-compl-05.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 5 (5.2 Poupança e investimento; 5.3 Componentes do investimento; 5.4 O que você precisa saber antes de investir)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Fundo Garantidor de Créditos (FGC). Material de apoio, versão dezembro/2025",
+    "citation": "Produtos cobertos pela garantia ordinária, limite por CPF/CNPJ e por instituição ou conglomerado; PGBL/VGBL e fundos não cobertos",
+    "url": "https://fgc.org.br/documents/d/guest/material-para-corretoras_versao-dezembro2025",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://fgc.org.br/documents/d/guest/material-para-corretoras_versao-dezembro2025",
+      "https://www.fgc.org.br/"
+     ],
+     "nota": "conferido por busca no domínio fgc.org.br (documento não aberto); ficha cita só a regra, sem valor do limite, para não depender de dado volátil"
+    }
+   },
+   {
+    "source": "Comissão de Valores Mobiliários (CVM). Proteção ao investidor: alertas",
+    "citation": "Ofertas / Atuações irregulares (verificação do registro do ofertante; pirâmides e esquemas Ponzi)",
+    "url": "https://www.gov.br/cvm/pt-br/assuntos/protecao/alertas/ofertas-atuacoes-irregulares",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/cvm/pt-br/assuntos/protecao/alertas/ofertas-atuacoes-irregulares"
+     ],
+     "nota": "página oficial lida (modificada em 08/08/2025)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_financeira-compl-05",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "fórmulas em texto plano (1,01^12; razão de Fisher; fatores) convertidas para LaTeX; decimais com vírgula (antes 12.68%, 3.77%)",
+   "contas recalculadas em Python (12,68%; 3,77%; -25%): conferem",
+   "novo erro sobre a cobertura do FGC (regra sem valor volátil) e menção a registro do ofertante (CVM)",
+   "erro de diversificação incorporado ao erro de reserva/dívida cara para caber na faixa de tamanho",
+   "'Comparações', 'Estratégia' e 'Progressão e temas relacionados' removidas; 'Em resumo' novo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: finanças)",
+   "conferir periodicamente no site do FGC a lista de produtos cobertos",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R2: LaTeX, contas conferidas, referências BCB/FGC/CVM"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "decisão: limite em reais do FGC omitido (dado volátil); só a regra"
+  }
+ ]
+}

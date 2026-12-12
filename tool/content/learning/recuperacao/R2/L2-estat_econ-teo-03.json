@@ -1,0 +1,91 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L2-estat_econ-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências didáticas verificáveis, converter fórmulas para LaTeX, conferir contas e revisar o conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L2-estat_econ-teo-03.md",
+  "references": [
+   {
+    "source": "PINDYCK, Robert S.; RUBINFELD, Daniel L. Microeconomia. 8. ed. São Paulo: Pearson Education do Brasil, 2013",
+    "citation": "Cap. 2, Os fundamentos da oferta e da demanda (deslocamentos, equilíbrio, controles de preço, elasticidades)",
+    "isbn": "978-85-430-0028-2",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://edisciplinas.usp.br/pluginfile.php/6537636/mod_resource/content/1/Pindyck%20e%20Rubinfeld_cap1%20e%202.pdf",
+      "https://www.touchelivros.com.br/microeconomia-8/"
+     ],
+     "nota": "edição, editora e ano conferidos na folha de rosto reproduzida em material da USP; ISBN pelo catálogo de livraria (a ficha catalográfica da mesma cópia traz também 978-85-430-1378-7, provável reimpressão); capítulos citados pelo título"
+    }
+   },
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Parte de microeconomia: demanda, oferta, equilíbrio de mercado e elasticidades",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   },
+   {
+    "source": "MANKIW, N. Gregory. Introdução à economia. São Paulo: Cengage Learning, 2019",
+    "citation": "Capítulos sobre as forças de mercado da oferta e da demanda e sobre oferta, demanda e políticas do governo (preço máximo e mínimo)",
+    "isbn": "978-85-221-2791-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.skoob.com.br/book/862450",
+      "https://www.martinsfontespaulista.com.br/introducao-a-economia-861814/p"
+     ],
+     "nota": "obra, editora, ano (2019), 720 p. e ISBN conferidos por busca em catálogo de leitores (página bloqueada ao fetch); edição norte-americana traduzida não confirmada; pendente conferência humana da folha de rosto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-estat_econ-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referência de banca (página genérica, veredito 'remover' no parecer de referências) substituída por Pindyck/Rubinfeld 8. ed. (cap. 2), Vasconcellos/Braga 7. ed. e Mankiw (2019)",
+   "fórmulas em LaTeX (antes texto plano: E, Qd, Qs)",
+   "ficha expandida para a estrutura completa: leis da oferta e da demanda, determinantes, deslocamento simultâneo (efeito indeterminado), desequilíbrio, piso com cálculo, deslocamento da demanda com novo equilíbrio",
+   "elasticidade reduzida a um parágrafo com remissão à ficha de elasticidade do mesmo nó, para manter as duas distintas",
+   "erros comuns com por que atrai/como corrigir; 'Como cai na prova' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana",
+   "referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora",
+   "decidir com a ficha de elasticidade do mesmo nó a ordem de leitura (esta como base, aquela como aprofundamento)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas em Python (equilíbrio P=20,Q=60; teto 15: 70/40; piso 25: 50/80; nova demanda: P=25,Q=80; |E|=0,75); referências verificadas por web; mantida separada da ficha de elasticidade do mesmo nó (esta é a base oferta/demanda/equilíbrio); palavras 251 -> 788; estado revisada_ia"
+  }
+ ]
+}

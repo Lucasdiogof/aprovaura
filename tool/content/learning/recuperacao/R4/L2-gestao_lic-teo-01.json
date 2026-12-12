@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-gestao_lic-teo-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima (exemplos, erros, resumo), referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-gestao_lic-teo-01.md",
+  "references": [
+   {
+    "source": "Lei 14.133/2021 (Licitações e Contratos)",
+    "citation": "arts. 72; 73; 74, I a V e § 5º; 75, I, II, III, VIII, §§ 1º e 7º; 182",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm"
+     ],
+     "nota": "texto lido em três blocos (offset 0/100000/200000); sem 'redação dada' nos arts. 72-75; art. 75 VIII com nota 'Vide ADI 6890'"
+    }
+   },
+   {
+    "source": "Decreto 12.807/2025 (atualiza valores da Lei 14.133 para 2026)",
+    "citation": "art. 75, I: R$ 130.984,20; II: R$ 65.492,11; § 7º: R$ 10.478,74; vigência 1º/1/2026; revoga o Decreto 12.343/2024",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12807.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12807.htm"
+     ],
+     "nota": "valores e vigência lidos no Planalto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-gestao_lic-teo-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 182 citado (problema do parecer anterior): atualização anual pelo IPCA-E, divulgação no PNCP",
+   "valores de dispensa para 2026 pelo Decreto 12.807/2025 incluídos, com os valores originais da lei",
+   "incisos I a V do art. 74 detalhados; art. 75, III e § 1º (soma por natureza) acrescentados; emergência: prazo de 1 ano contado da ocorrência",
+   "exemplos resolvidos (3) e 'Em resumo' criados; erros comuns de 3 para 6; menção à revogação da Lei 8.666/1993"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, licitações e contratos): conferir vigência e redação dos dispositivos citados",
+   "valores do art. 75 mudam a cada 1º de janeiro: atualizar a ficha quando sair o decreto para 2027 (expires_at 2027-11-27)",
+   "verificar o que foi decidido na ADI 6890 sobre o art. 75, VIII (vedação de recontratação)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "Lei 14.133 conferida no Planalto (arts. 72-75 e 182); decreto vigente para 2026 identificado (12.807/2025)"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "ficha completada com exemplos, erros e resumo"
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+[
+ {
+  "source_id": "L2-natureza_ex-teo-01",
+  "decisao": "aprovar",
+  "problemas": [
+   "Referência INEP genérica (página do ENEM), apenas indica que o tópico consta na matriz; não suporta o texto em si."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": "Conteúdo correto: números de cromossomos/cromátides/DNA do exemplo conferidos (46/92; 23/46; 23/23). Texto original. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L1-teo-003",
+  "decisao": "aprovar",
+  "problemas": [
+   "Referência CEBRASPE é página genérica de concursos e a citação fala da matriz do ENEM (incoerência fraca); não suporta o conteúdo."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": "Cálculos conferidos: média 5; mediana 4; moda 4; mediana par 6; 23,2; ponderada 8 (simples 7,5); tabela 4,2 e mediana 5. Texto original. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-estat_econ-teo-01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência IBGE (portal de dados) não suporta o conteúdo teórico.",
+   "Notação mista (Unicode combinado x̄, σ², texto) pode renderizar mal; padronizada em LaTeX."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nDuas turmas podem ter a mesma média e comportamentos muito diferentes: em uma, todos têm notas parecidas; na outra, há notas muito altas e muito baixas. A **dispersão** mede esse espalhamento em torno da média.\n\n## Passo a passo\n\n1. Calcule a média $\\bar{x}$.\n2. Calcule o desvio de cada valor: $x - \\bar{x}$.\n3. Eleve os desvios ao quadrado (para que não se anulem).\n4. Some os quadrados: $\\mathrm{SQ} = \\sum (x - \\bar{x})^{2}$.\n5. Divida:\n   - **população inteira**: variância $\\sigma^{2} = \\mathrm{SQ} / n$;\n   - **amostra**: variância $s^{2} = \\mathrm{SQ} / (n - 1)$.\n6. O **desvio padrão** é a raiz quadrada da variância e tem a mesma unidade dos dados.\n\n## Exemplo resolvido\n\nDados: 3, 5, 7, 9, 11 (toda a população). Média 7; desvios −4, −2, 0, 2, 4; quadrados 16, 4, 0, 4, 16; SQ = 40.\n\n- Variância populacional: 40/5 = 8.\n- Se fosse amostra: 40/4 = 10.\n- Desvio padrão populacional: √8 ≈ 2,83.\n\n## Atalho útil\n\n$\\mathrm{SQ} = \\sum x^{2} - (\\sum x)^{2}/n$. Nos mesmos dados (n = 5): Σx = 35 e Σx² = 9 + 25 + 49 + 81 + 121 = 285, logo SQ = 285 − 35²/5 = 285 − 245 = 40, o mesmo resultado.\n\n## Efeito de transformações\n\nSe $y = a x + b$: a média vira $a\\bar{x} + b$; o desvio padrão vira $|a|\\,s$ (somar constante não altera a dispersão); a variância vira $a^{2} s^{2}$.\n\n## Erros comuns\n\n1. Dividir por n quando os dados são amostra (ou o contrário).\n2. Confundir variância (unidade ao quadrado) com desvio padrão.\n3. Somar uma constante e achar que o desvio padrão muda.\n4. Esquecer de elevar ao quadrado e obter soma de desvios igual a zero.\n\n## Dica de prova\n\nLeia se o enunciado diz 'população' ou 'amostra' e se pede variância ou desvio padrão. Verifique a unidade da resposta.\n",
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e (medidas de dispersão: variância e desvio padrão)",
+     "citation": "Livro-texto aberto (CC BY) que trata de desvio padrão populacional e amostral; texto e exemplos desta ficha criados pelo autor.",
+     "url": "https://openstax.org/details/books/introductory-statistics-2e"
+    },
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Estatística (medidas de dispersão) consta da Matriz de Referência de Matemática do ENEM; texto e exemplos criados pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "title": "Variância e desvio padrão: medindo o quanto os dados se espalham",
+   "mudancas": [
+    "Notação em LaTeX consistente",
+    "Referências trocadas (OpenStax + INEP)"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Cálculos conferidos: média 7, SQ 40, 8, 10, √8≈2,83, atalho 285−245=40. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-estat_econ-teo-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Teorema da probabilidade total enunciado sem a condição de partição (exclusivos e exaustivos).",
+   "Referência IBGE não suporta o conteúdo.",
+   "Duplicidade conceitual com L2-exatas_hum_ex-teo-02 (mesmo título, outra matéria/nível, exemplos diferentes)."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nA **probabilidade condicional** P(A | B) é a chance de A ocorrer sabendo que B já ocorreu. A informação de B **reduz o espaço amostral** ao próprio B.\n\n## Fórmula\n\n$P(A \\mid B) = P(A \\cap B) / P(B)$, com P(B) > 0.\n\nEm tabelas de contingência, basta contar: casos de A e B dividido pelos casos de B.\n\n## Probabilidade total e Bayes\n\nSe os eventos $B_{1}, B_{2}, \\ldots$ formam uma **partição** do espaço amostral (são mutuamente exclusivos, cobrem todo o espaço e têm probabilidade positiva), então $P(A) = \\sum P(B_{i}) \\cdot P(A \\mid B_{i})$. O **teorema de Bayes** inverte a condição:\n\n$$P(B_{i} \\mid A) = P(B_{i}) \\cdot P(A \\mid B_{i}) / P(A)$$\n\n## Exemplo resolvido\n\nUma doença atinge 2% da população; o exame dá positivo em 90% dos doentes e em 10% dos saudáveis.\n\n- Doente e positivo: 0,02 × 0,90 = 0,018.\n- Saudável e positivo: 0,98 × 0,10 = 0,098.\n- P(doente | positivo) = 0,018 / 0,116 ≈ 15,5%.\n\nMesmo com exame \"bom\", o resultado positivo isoladamente pode indicar baixa chance de doença se a doença for rara.\n\n## Independência\n\nA e B são independentes quando P(A | B) = P(A), ou seja, P(A ∩ B) = P(A)·P(B).\n\n## Erros comuns\n\n1. Trocar P(A | B) por P(B | A).\n2. Esquecer de dividir pelo total (probabilidade conjunta não é condicional).\n3. Ignorar a probabilidade inicial (prevalência) ao interpretar um teste.\n4. Supor independência sem que o enunciado a garanta.\n\n## Dica de prova\n\nMonte uma tabela ou árvore de probabilidades; identifique o que é \"dado\" (depois da barra) e use-o como denominador.\n",
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e (probabilidade condicional, independência, tabelas e diagramas de árvore)",
+     "citation": "Livro-texto aberto (CC BY); texto e exemplos desta ficha criados pelo autor.",
+     "url": "https://openstax.org/details/books/introductory-statistics-2e"
+    },
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Estatística (medidas de dispersão) consta da Matriz de Referência de Matemática do ENEM; texto e exemplos criados pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "title": "Probabilidade condicional e teorema de Bayes",
+   "mudancas": [
+    "Partição explicitada",
+    "Referências trocadas"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Exemplo recalculado: 0,018/0,116=15,5%. Se a equipe quiser evitar duplicidade, diferenciar títulos (ex.: aplicação a testes diagnósticos vs. controle de qualidade). Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-natureza_ex-teo-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Fórmulas fora do padrão LaTeX (theta, v^2, raiz(2 g h), \"x\" como multiplicação, $v = 6 m/s$ sem unidade formatada).",
+   "Faltava explicitar trabalho negativo e exemplo numérico de W = F d cos θ.",
+   "Conservação: faltava justificar por que a normal não realiza trabalho."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nO **trabalho** mede a energia transferida por uma força ao longo de um deslocamento. Para força constante:\n\n$$W = F \\cdot d \\cdot \\cos\\theta$$\n\nem que $\\theta$ é o ângulo entre a força e o deslocamento. Unidade no SI: joule (J). Se a força é perpendicular ao deslocamento ($\\theta = 90^\\circ$), o trabalho é nulo; se $\\theta > 90^\\circ$ (força \"contra\" o movimento, como o atrito), o trabalho é negativo.\n\nExemplo: $F = 10\\ \\mathrm{N}$, $d = 5\\ \\mathrm{m}$, $\\theta = 60^\\circ$: $W = 10 \\cdot 5 \\cdot 0{,}5 = 25\\ \\mathrm{J}$.\n\n## Energias\n\n- **Cinética**: $E_{c} = \\dfrac{m v^{2}}{2}$\n- **Potencial gravitacional** (perto da superfície): $E_{p} = m g h$\n- **Potencial elástica**: $E_{el} = \\dfrac{k x^{2}}{2}$\n\n**Teorema trabalho-energia**: o trabalho da força resultante é igual à variação da energia cinética, $W_{res} = \\Delta E_{c}$.\n\n## Conservação da energia mecânica\n\nSe só forças conservativas (peso, elástica) realizam trabalho (as demais, como a normal numa superfície lisa, são perpendiculares ao deslocamento e não realizam), a energia mecânica $E_{m} = E_{c} + E_{p}$ se mantém constante. Sem atrito, um corpo solto do repouso de altura $h$ chega à base com $v = \\sqrt{2 g h}$, independente da massa.\n\n## Exemplo resolvido\n\nBloco de 2 kg solto do repouso de $h = 1{,}8\\ \\mathrm{m}$, sem atrito, $g = 10\\ \\mathrm{m/s^{2}}$: $m g h = \\dfrac{m v^{2}}{2}$, logo $v^{2} = 2 \\cdot 10 \\cdot 1{,}8 = 36$ e $v = 6\\ \\mathrm{m/s}$. A massa se cancela.\n\n## Erros comuns\n\n1. Esquecer o cosseno (ou usar seno no lugar).\n2. Dar $v^{2}$ como se fosse $v$ (faltou a raiz).\n3. Achar que a massa influencia a velocidade na queda sem atrito.\n4. Ignorar a energia dissipada quando há atrito: nesse caso $E_{m}$ diminui.\n\n## Dica de prova\n\nAntes de usar equações de movimento, veja se a conservação da energia resolve de uma vez: costuma ser o caminho mais curto.\n",
+   "title": "Trabalho de uma força e conservação da energia mecânica",
+   "references": [
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Tópico consta na Matriz de Referência do ENEM (Ciências da Natureza); texto e exemplos criados pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "mudancas": [
+    "Tudo em LaTeX",
+    "Trabalho negativo e exemplo adicionados",
+    "Condição \"do repouso\" explicitada"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Física correta; v=6 m/s conferido; novo exemplo 10·5·0,5=25 J recalculado. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-exatas_hum_ex-teo-01",
+  "decisao": "corrigir",
+  "problemas": [
+   "xv e yv em LaTeX renderizam como produto x·v / y·v; devem ser x_v e y_v.",
+   "Título do nó (\"Funções\") é mais amplo que o conteúdo (só função quadrática) — aceitável, mas cobre só parte do tópico."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nUma **função quadrática** tem a forma $f(x) = ax^{2} + bx + c$, com $a \\neq 0$. Seu gráfico é uma **parábola**. Se $a > 0$, a concavidade é para cima e a função tem **mínimo**; se $a < 0$, a concavidade é para baixo e a função tem **máximo**.\n\n## Raízes\n\nAs raízes são os valores de x em que f(x) = 0. Usa-se a fórmula de Bhaskara:\n\n- $\\Delta = b^{2} - 4ac$\n- $x = (-b \\pm \\sqrt{\\Delta }) / (2a)$\n\nO discriminante diz quantas raízes reais existem: $\\Delta > 0$, duas raízes distintas; $\\Delta = 0$, uma raiz dupla (a parábola toca o eixo x); $\\Delta < 0$, nenhuma raiz real.\n\nRelações entre raízes e coeficientes: **soma = −b/a** e **produto = c/a**.\n\n## Vértice\n\nO vértice é o ponto de máximo ou de mínimo:\n\n- $x_{v} = -b / (2a)$\n- $y_{v} = -\\Delta / (4a)$\n\nO eixo de simetria da parábola é a reta $x = x_{v}$. Esse é o caminho mais rápido em problemas de **otimização** (lucro máximo, altura máxima, área máxima).\n\n## Exemplo resolvido\n\nSeja f(x) = −x² + 6x − 5.\n\n- Δ = 36 − 20 = 16, então as raízes são x = (−6 ± 4)/(−2), isto é, **x = 1 e x = 5**.\n- Vértice: $x_{v} = -6/(-2) = 3$ e $y_{v} = -9 + 18 - 5 = $ **4** (igual a $-\\Delta/(4a) = -16/(-4)$).\n- Como a < 0, o valor máximo da função é **4**, atingido em x = 3 (ponto médio entre as raízes).\n- Conferência: soma das raízes $1 + 5 = 6 = -b/a$ e produto $1 \\cdot 5 = 5 = c/a$.\n\n## Erros comuns\n\n- Esquecer de dividir por **2a** inteiro (e não só por 2).\n- Usar Δ/(2a) no lugar de $\\Delta /(4a)$ para o valor extremo.\n- Confundir o **valor máximo** ($y_{v}$) com o **ponto** onde ele ocorre ($x_{v}$).\n- Errar o sinal de b ao calcular −b.\n",
+   "title": "Função quadrática: parábola, raízes e vértice",
+   "references": [
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Álgebra e funções constam da Matriz de Referência de Matemática do ENEM; conteúdo clássico de vestibulares e concursos; exemplo criado pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "mudancas": [
+    "Subíndices do vértice",
+    "Conferência soma/produto no exemplo"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Cálculos conferidos: Δ=16, raízes 1 e 5, vértice (3,4), soma 6 e produto 5. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-exatas_hum_ex-teo-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Índices B1/Bi em LaTeX sem subscrito (Bi aparecia como palavra).",
+   "Nível \"avancado\" incompatível com o conteúdo (introdutório/intermediário).",
+   "Duplicidade conceitual com L2-estat_econ-teo-02 (mesmo título)."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nA **probabilidade condicional** de A dado que B ocorreu é a chance de A olhando só para o universo em que B é verdadeiro:\n\n$P(A \\mid B) = P(A \\cap B) / P(B)$, com P(B) > 0.\n\nDois eventos são **independentes** quando saber de um não altera a chance do outro: $P(A \\cap B) = P(A) \\cdot P(B)$.\n\n## Probabilidade total\n\nSe os eventos $B_{1}, B_{2}, \\ldots$ formam uma partição do espaço amostral (são exclusivos e cobrem tudo), então\n\n$$P(A) = P(B_{1}) \\cdot P(A \\mid B_{1}) + P(B_{2}) \\cdot P(A \\mid B_{2}) + \\ldots$$\n\n## Teorema de Bayes\n\nEle inverte a condição: conhecendo $P(A \\mid B_{i})$, obtém-se $P(B_{i} \\mid A)$:\n\n$$P(B_{i} \\mid A) = \\frac{P(B_{i}) \\cdot P(A \\mid B_{i})}{P(A)}$$\n\n## Exemplo resolvido\n\nUma fábrica tem duas máquinas. A máquina 1 produz 60% das peças, com 2% de defeito. A máquina 2 produz 40%, com 5% de defeito. Uma peça sorteada está defeituosa. Qual a chance de vir da máquina 1?\n\n- P(defeito e M1) = 0,60 · 0,02 = 0,012\n- P(defeito e M2) = 0,40 · 0,05 = 0,020\n- P(defeito) = 0,012 + 0,020 = 0,032\n- P(M1 | defeito) = 0,012 / 0,032 = $0{,}375 = 3/8$\n\nApesar de a máquina 1 produzir mais peças, a máquina 2 contribui com mais defeitos, por isso a resposta é menor que 50%.\n\n## Erros comuns\n\n- Confundir **P(A | B)** com **P(B | A)**.\n- Esquecer de dividir pelo total P(A), usando só a probabilidade conjunta.\n- Supor independência sem que o enunciado a garanta.\n- Somar probabilidades de eventos que não são exclusivos.\n",
+   "title": "Probabilidade condicional e teorema de Bayes",
+   "references": [
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Probabilidade consta da Matriz de Referência de Matemática do ENEM (estatística e probabilidade); conteúdo clássico de vestibulares e concursos; exemplo criado pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "mudancas": [
+    "Subscritos corrigidos",
+    "Fração em \\frac"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Exemplo recalculado: 0,012/0,032 = 3/8 = 0,375. Sugere-se rebaixar o nível para intermediário ou diferenciar o título. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L1-teo-001",
+  "decisao": "corrigir",
+  "problemas": [
+   "Potências escritas com ^ fora do LaTeX (renderização inconsistente).",
+   "Referência CEBRASPE é página genérica; não suporta o conteúdo.",
+   "Seção \"Taxa equivalente\" antecipa o tema da ficha L2-exatas_concurso-teo-03 (sobreposição leve, aceitável como introdução)."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nNos **juros compostos**, o juro de cada período é calculado sobre o saldo do período anterior, e não só sobre o capital inicial. Por isso o valor cresce de forma exponencial.\n\n## Fórmula\n\n$$M = C \\cdot (1 + i)^{n}$$\n\n- **M**: montante (valor final);\n- **C**: capital (valor inicial);\n- **i**: taxa por período, em forma decimal (10% = 0,10);\n- **n**: número de períodos.\n\nO juro total é $J = M - C$.\n\n## Exemplo resolvido\n\nUm capital de R\\$ 1.000,00 é aplicado a 10% ao mês por 3 meses, a juros compostos.\n\n- Mês 1: 1.000 × 1,10 = 1.100\n- Mês 2: 1.100 × 1,10 = 1.210\n- Mês 3: 1.210 × 1,10 = 1.331\n\nPela fórmula: 1.000 × 1,10³ = 1.331. Os juros foram R\\$ 331,00. Em juros simples (10% sobre 1.000 em cada mês), seriam R\\$ 300,00 e o montante, R\\$ 1.300,00. A diferença de R\\$ 31,00 é o \"juro sobre juros\".\n\n## Taxa e prazo precisam estar na mesma unidade\n\nSe a taxa é mensal, **n** deve ser em meses. Se o enunciado dá taxa anual e prazo em meses, converta antes. Taxas compostas **não** se convertem dividindo ou multiplicando: 10% ao mês **não** equivale a 120% ao ano. A taxa anual equivalente é $(1{,}10)^{12} - 1$, aproximadamente 213,8%.\n\n## Taxa equivalente\n\nPara trocar de período, eleve o fator: $(1 + i_{anual}) = (1 + i_{mensal})^{12}$. Exemplo: 2% ao mês equivale a $1{,}02^{12} - 1 \\approx 26{,}8\\%$ ao ano.\n\n## Erros comuns\n\n1. Usar a taxa em porcentagem na fórmula (colocar 10 em vez de 0,10).\n2. Misturar unidades de taxa e de tempo.\n3. Somar taxas de períodos diferentes (dois reajustes de 10% dão 21%, não 20%).\n4. Confundir montante com juros: a fórmula entrega M; os juros são M − C.\n5. Aplicar juros simples por hábito quando o enunciado diz \"compostos\" ou \"capitalização\".\n\n## Dica de prova\n\nQuando o prazo é curto (um período), juros simples e compostos coincidem. Para n maior que 1 e taxa positiva, os compostos rendem mais. Use essa lógica para eliminar alternativas.\n",
+   "title": "Juros compostos: o juro que rende juro",
+   "references": [
+    {
+     "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+     "citation": "Tópico de juros compostos consta nos programas de matemática financeira de bancas de concurso e na matriz de matemática do ENEM (estrutura de conteúdo); exemplos criados pelo autor.",
+     "url": "https://www.cebraspe.org.br/concursos"
+    }
+   ],
+   "mudancas": [
+    "Potências em LaTeX"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Conferidos: 1,10³=1,331; juros 331; simples 300; 1,1^12−1=213,8%; 1,02^12−1=26,8%; 1,1·1,1=21%. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-03",
+  "decisao": "corrigir",
+  "problemas": [
+   "Título cita \"reais\" mas o nó é \"nominais e efetivas\": título ajustado para cobrir os quatro tipos.",
+   "Taxa real apresentada só como fórmula, sem exemplo; adicionado exemplo (12% e 5% → 6,67%).",
+   "Potências fora do LaTeX.",
+   "Referência CEBRASPE genérica; não suporta o conteúdo."
+  ],
+  "correcao": {
+   "title": "Taxas equivalentes, nominais, efetivas e reais",
+   "body_md": "## Ideia central\n\nEm juros compostos, taxas de períodos diferentes são **equivalentes** quando, aplicadas ao mesmo capital pelo mesmo prazo total, produzem o mesmo montante. A conversão se faz pelos **fatores** $(1 + i)$, nunca somando ou multiplicando as taxas.\n\n## Fórmulas\n\n- **Equivalência**: $(1 + i_{maior}) = (1 + i_{menor})^{k}$, em que $k$ é o número de períodos menores dentro do maior. Exemplo: de mensal para anual, $1 + i_{a} = (1 + i_{m})^{12}$.\n- **Taxa nominal**: é declarada para um período e capitalizada em período menor, usando a taxa **proporcional**. 24% ao ano com capitalização mensal significa 2% ao mês.\n- **Taxa efetiva**: a que realmente age no período. No exemplo, $1{,}02^{12} - 1 \\approx 26{,}82\\%$ ao ano.\n- **Taxa real**: $(1 + i_{real}) = \\dfrac{1 + i_{nominal}}{1 + i_{inflação}}$.\n\n## Exemplo resolvido\n\n5% ao trimestre equivale a $(1{,}05)^{4} - 1 \\approx 21{,}55\\%$ ao ano. Dizer \"20% ao ano\" seria multiplicar 5 por 4, o que só vale em juros simples.\n\nTaxa real: rendimento nominal de 12% ao ano com inflação de 5% ao ano. $1{,}12 / 1{,}05 \\approx 1{,}0667$, logo a taxa real é cerca de **6,67% ao ano** (e não 12% − 5% = 7%).\n\n## Erros comuns\n\n1. Converter taxas compostas por multiplicação ou divisão simples.\n2. Tomar o fator (1,2155) como se fosse a taxa, esquecendo de subtrair 1.\n3. Calcular a taxa real subtraindo a inflação da taxa nominal, em vez de dividir os fatores.\n4. Tratar a taxa nominal como efetiva.\n\n## Dica de prova\n\nEscreva sempre o **fator** primeiro $(1 + i)$, converta o período com a potência e só no fim volte à porcentagem. Confira se o prazo e a taxa estão na mesma unidade antes de usar qualquer fórmula.\n",
+   "references": [
+    {
+     "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+     "citation": "Taxas equivalentes, nominais, efetivas e reais constam nos programas de matemática financeira de bancas de concurso e na matriz de matemática do ENEM (estrutura de conteúdo); texto e exemplos criados pelo autor.",
+     "url": "https://www.cebraspe.org.br/concursos"
+    }
+   ],
+   "mudancas": [
+    "Título",
+    "Exemplo de taxa real",
+    "LaTeX"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Recalculados: 1,05^4−1=21,55%; 1,02^12−1=26,82%; 1,12/1,05=1,0667. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-natureza_ex-teo-03",
+  "decisao": "corrigir",
+  "problemas": [
+   "Erro comum 3 (\"dividir pelo rendimento em vez de multiplicar\") é enganoso: em problemas que pedem reagente necessário para uma massa real, divide-se pelo rendimento.",
+   "Fórmulas químicas e equação fora de formatação (H2, ->, x).",
+   "Reagente limitante sem exemplo numérico; adicionado (3 mol H2 + 1 mol O2).",
+   "Exemplo de 112 g de massa teórica estava solto, sem contexto."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nA equação balanceada fornece a **proporção em mols** entre reagentes e produtos. O mol é a ponte entre massa e quantidade de partículas: $n = \\dfrac{m}{M}$ (M é a massa molar em g/mol).\n\n## Roteiro de resolução\n\n1. Escreva e **balanceie** a equação.\n2. Converta a massa dada em mols ($n = m / M$).\n3. Use a **proporção dos coeficientes** para achar os mols do que se pede.\n4. Converta para massa ($m = n \\cdot M$) ou volume.\n\n## Exemplo resolvido\n\n$2\\,\\mathrm{H_2} + \\mathrm{O_2} \\rightarrow 2\\,\\mathrm{H_2O}$. De 4 g de $\\mathrm{H_2}$ ($M = 2$ g/mol): $n = 2$ mol. Proporção 2:2, então 2 mol de $\\mathrm{H_2O}$, ou $2 \\cdot 18 = $ **36 g**.\n\n## Rendimento\n\nO **rendimento** compara o real com o teórico: rendimento = massa obtida / massa teórica. Se a massa teórica de um produto é 112 g e o rendimento é 80%, obtêm-se $0{,}8 \\cdot 112 = $ **89,6 g**. O valor real é sempre menor ou igual ao teórico. Para saber quanto reagente é necessário para obter certa massa real, o raciocínio se inverte: calcula-se a massa teórica correspondente (real dividida pelo rendimento).\n\n## Reagente limitante\n\nÉ o reagente que acaba primeiro e determina a quantidade de produto. Para achá-lo, divida os mols de cada reagente pelo seu coeficiente: o menor quociente indica o limitante. O outro está em excesso.\n\nExemplo: 3 mol de $\\mathrm{H_2}$ e 1 mol de $\\mathrm{O_2}$. Quocientes: $3/2 = 1{,}5$ e $1/1 = 1$. O $\\mathrm{O_2}$ é o limitante e formam-se 2 mol de $\\mathrm{H_2O}$ (sobram 1 mol de $\\mathrm{H_2}$).\n\n## Erros comuns\n\n1. Usar a equação sem balancear.\n2. Comparar massas diretamente, em vez de mols.\n3. Aplicar o rendimento no sentido errado (multiplicar a massa teórica para obter a real; dividir a real para obter a teórica).\n4. Calcular produto a partir do reagente em excesso.\n\n## Dica de prova\n\nMonte uma tabela com coeficiente, massa molar e dado do problema; o cálculo vira regra de três entre mols.\n",
+   "title": "Estequiometria: mol, proporção, rendimento e limitante",
+   "references": [
+    {
+     "source": "INEP — Matriz de Referência do ENEM",
+     "citation": "Tópico consta na Matriz de Referência do ENEM (Ciências da Natureza); texto e exemplos criados pelo autor.",
+     "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+    }
+   ],
+   "mudancas": [
+    "Rendimento nos dois sentidos",
+    "Exemplo de limitante",
+    "Formatação química"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Recalculados: 4 g/2=2 mol→36 g; 0,8·112=89,6; limitante O2 (1<1,5) → 2 mol de água. Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Cabeçalho \"Falso somente quando\" impreciso para a conjunção (\"pelo menos uma falsa\"); trocado por \"exatamente quando\".",
+   "Dica de prova generalizava a \"tautologia/equivalência\"; o atalho da linha única vale para condicionais.",
+   "Referência CEBRASPE genérica; não suporta o conteúdo."
+  ],
+  "correcao": {
+   "body_md": "## Ideia central\n\nUma **tabela-verdade** lista todas as combinações de valores V/F das proposições simples e mostra o valor da proposição composta em cada uma. Com **n** proposições simples há $2^{n}$ linhas.\n\n## Conectivos\n\n| Conectivo | Símbolo | É falso exatamente quando |\n|---|---|---|\n| Negação | ¬p | p é verdadeira |\n| Conjunção (\"e\") | p ∧ q | pelo menos uma é falsa (verdadeira só se as duas forem V) |\n| Disjunção inclusiva (\"ou\") | p ∨ q | as duas são falsas |\n| Condicional (\"se p, então q\") | p → q | p é V e q é F |\n| Bicondicional (\"p se e somente se q\") | p ↔ q | p e q têm valores diferentes |\n\n## Equivalências essenciais\n\n- **Condicional**: p → q ≡ ¬p ∨ q ≡ ¬q → ¬p (contrapositiva).\n- **De Morgan**: ¬(p ∧ q) ≡ ¬p ∨ ¬q e ¬(p ∨ q) ≡ ¬p ∧ ¬q.\n- **Negação da condicional**: ¬(p → q) ≡ p ∧ ¬q.\n- **Bicondicional**: p ↔ q ≡ (p → q) ∧ (q → p).\n\n## Exemplo resolvido\n\nMostrar que p → q ≡ ¬p ∨ q. Linhas (p, q): VV, VF, FV, FF. A condicional dá V, F, V, V. Já ¬p ∨ q dá V, F, V, V. As colunas coincidem, logo são equivalentes.\n\n## Classificação\n\n- **Tautologia**: todas as linhas V.\n- **Contradição**: todas as linhas F.\n- **Contingência**: há linhas V e linhas F.\n\n## Erros comuns\n\n1. Confundir a recíproca (q → p) e a inversa (¬p → ¬q) com a contrapositiva: só a contrapositiva é equivalente à original.\n2. Esquecer que condicional com antecedente falso é verdadeira.\n3. Ler \"ou\" como exclusivo sem que o enunciado diga \"ou... ou\".\n\n## Dica de prova\n\nPara testar uma condicional (ou uma equivalência, vista como duas condicionais), procure a **única linha** que a falsificaria (antecedente V e consequente F): se ela for impossível, a condicional vale sem montar a tabela inteira.\n",
+   "title": "Tabelas-verdade e equivalências lógicas",
+   "references": [
+    {
+     "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+     "citation": "Lógica proposicional (tabelas-verdade, conectivos e equivalências) consta nos programas de raciocínio lógico de bancas de concurso (estrutura de temas); texto e exemplos criados pelo autor.",
+     "url": "https://www.cebraspe.org.br/concursos"
+    }
+   ],
+   "mudancas": [
+    "Cabeçalho da tabela",
+    "Dica de prova precisa"
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Tabela do exemplo p→q ≡ ¬p∨q conferida (V,F,V,V). Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-02",
+  "decisao": "aprovar",
+  "problemas": [
+   "Referência CEBRASPE genérica; não suporta o conteúdo.",
+   "Termo \"recíproca da cadeia\" é informal (não padrão), mas a forma citada é de fato inválida."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": "Formas válidas e falácias conferidas; exemplo de modus tollens correto. Poderia mencionar validade vs. solidez (opcional). Revisão por IA (não humana); sem consulta web: conferência por recálculo de todos os exemplos e conhecimento de livros-texto."
+ }
+]

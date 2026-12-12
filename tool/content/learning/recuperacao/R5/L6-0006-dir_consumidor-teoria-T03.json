@@ -1,0 +1,69 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-dir_consumidor-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_consumidor-teoria-T03.md",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 39, I e V; 42; 46; 47; 49; 51, I, IV, XV e §2º; 54, §§3º e 4º (redação da Lei 11.785/2008)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "STJ",
+    "citation": "EAREsp 676.608/RS, Corte Especial, rel. Min. Og Fernandes, j. 21/10/2020, DJe 30/03/2021 (repetição em dobro independe de má-fé)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.conjur.com.br/2020-out-21/devolucao-dobro-cobranca-indevida-nao-exige-ma-fe-stj"
+     ],
+     "nota": "tese confirmada em fontes secundárias; ementa oficial e modulação de efeitos não lidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_consumidor-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-dir_consumidor-compl-04"
+  ],
+  "mudancas": [
+   "arts. 46, 47, 51 I e §2º, 54 §4º adicionados",
+   "tese do EAREsp 676.608 sobre devolução em dobro",
+   "'Exemplo resolvido' integrado e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão jurídica humana (conteúdo normativo)",
+   "conferir ementa oficial e modulação do EAREsp 676.608 (Tema 929)",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

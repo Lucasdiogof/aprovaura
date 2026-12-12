@@ -1,0 +1,88 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-sociologia-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (estava sem nenhuma), conferir datas e ampliar a estrutura de exemplo resolvido",
+ "ficha": {
+  "body_md_arquivo": "L6-T-sociologia-compl-02.md",
+  "references": [
+   {
+    "source": "Taylor, Frederick Winslow. The Principles of Scientific Management. Nova York: Harper & Brothers, 1911 (Project Gutenberg, ebook 6435)",
+    "citation": "administração científica: estudo de tempos e movimentos, divisão de tarefas, separação entre planejamento e execução; data da obra (1911)",
+    "url": "https://www.gutenberg.org/ebooks/6435",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gutenberg.org/ebooks/6435"
+     ],
+     "nota": "título, autor e ano de publicação original (1911) conferidos na página do Project Gutenberg; texto integral em domínio público"
+    }
+   },
+   {
+    "source": "Ford Motor Company, Our History: Moving Assembly Line",
+    "citation": "linha de montagem móvel em uso na fábrica de Highland Park em 1913",
+    "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://corporate.ford.com/articles/history/moving-assembly-line/",
+      "https://www.archives.gov/exhibits/twww/assets/html/4.6.html"
+     ],
+     "nota": "trecho da página corporativa ('em 1913 ... Highland Park') visto no resultado de busca; página não aberta. National Archives (EUA) também registra a linha de magnetos de 1913. Fontes secundárias datam a linha do chassi em 7/10/1913; o corpo cita só o ano"
+    }
+   },
+   {
+    "source": "Toyota Motor Corporation, Toyota Production System",
+    "citation": "pilares just-in-time e jidoka; papel de Sakichi e Kiichiro Toyoda e de Taiichi Ohno (1912-1990) na construção do sistema",
+    "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+     ],
+     "nota": "definições dos dois pilares e papel de Ohno conferidos; a página não dá uma data única de criação (fala em evolução ao longo de anos)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-sociologia-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "datas precisadas: livro de Taylor (1911) e linha móvel da Ford em Highland Park (1913)",
+   "toyotismo: jidoka e Taiichi Ohno acrescentados; 'pós-guerra' mantido como período de consolidação",
+   "terceiro exemplo resolvido (taylorismo puro) e raciocínio passo a passo nos três exemplos",
+   "erros comuns ampliados para 4 no formato erro → por que atrai → correção; 'Estratégia' virou 'Dica de prova'",
+   "3 referências (2 verificadas, 1 parcial)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Sociologia/Sociologia do trabalho)",
+   "se desejar referência acadêmica brasileira sobre toyotismo e trabalho (ex.: Ricardo Antunes), conferir edição e ISBN em catálogo",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "datas conferidas por web (Gutenberg, Ford, Toyota); corpo ampliado com terceiro exemplo"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_empresarial-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_empresarial-teoria-T02.md",
+  "references": [
+   {
+    "source": "Código Civil (Lei 10.406/2002)",
+    "citation": "CC arts. 980-A (revogado); 982 e parágrafo único; 985; 986; 988; 989; 990; 1.023; 1.024; 1.052, caput e §§1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+     ],
+     "nota": "redação vigente lida no compilado; art. 980-A revogado pela Lei 14.382/2022; §§1º e 2º do art. 1.052 com redação da Lei 13.874/2019"
+    }
+   },
+   {
+    "source": "Lei 14.195/2021",
+    "citation": "art. 41 e parágrafo único (transformação das EIRELIs em sociedades limitadas unipessoais)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14195.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14195.htm"
+     ],
+     "nota": "art. 41 lido; sem nota de alteração ou revogação"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_empresarial-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "sociedade limitada unipessoal (art. 1.052, §§1º e 2º, Lei 13.874/2019) acrescentada",
+   "EIRELI: registrada a conversão em limitada unipessoal (Lei 14.195/2021, art. 41) e a revogação do art. 980-A (Lei 14.382/2022)",
+   "arts. 985, 988, 989 e 1.024 acrescentados; benefício de ordem explicado (art. 990 exclui só o sócio que contratou)",
+   "dica antiga 'limitação de responsabilidade exige sociedade personificada' substituída por explicação com base nos arts. 985 e 990",
+   "estrutura mínima: ideia central, exemplos resolvidos (3), erros comuns (6) e resumo novos"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "exemplo 2 (limitada): conferir ressalva sobre hipóteses legais de responsabilização pessoal (desconsideração etc.), mantida genérica"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CC e Lei 14.195/2021 conferidos no Planalto; EIRELI e limitada unipessoal atualizadas; estrutura completada"
+  }
+ ]
+}

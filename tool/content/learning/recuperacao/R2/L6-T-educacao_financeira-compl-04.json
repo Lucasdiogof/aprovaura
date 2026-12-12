@@ -1,0 +1,108 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_financeira-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2 (normativa): completar referências oficiais, LaTeX, conferir contas e revisar conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_financeira-compl-04.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 4 (4.1 Planejando o consumo; 4.2 Recomendações para o consumo; 4.3 Dicas para o consumidor; 4.4 Consumo consciente)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Brasil. Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), texto compilado",
+    "citation": "Arts. 49 (direito de arrependimento em 7 dias fora do estabelecimento) e 52, I a V e § 2º (informação prévia no crédito; liquidação antecipada com redução proporcional de juros)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "artigos lidos no texto compilado; arts. 49 e 52 sem alteração pela Lei 14.181/2021"
+    }
+   },
+   {
+    "source": "Banco Central do Brasil. Guia de implementação dos procedimentos de devolução no Pix, com ênfase no Mecanismo Especial de Devolução, versão 4.4",
+    "citation": "MED: devolução em caso de fundada suspeita de fraude, acionamento pelo usuário pagador (inclusive autoatendimento no aplicativo); controvérsias comerciais e recursos destinados a terceiro de boa-fé não são hipótese de MED por fraude",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf"
+     ],
+     "nota": "PDF baixado e lido (versão 4.4, arquivo de 29/07/2026); erro de digitação de chave é tratado como devolução iniciada pelo recebedor, não pelo MED"
+    }
+   },
+   {
+    "source": "Comissão de Valores Mobiliários (CVM). Proteção ao investidor: alertas",
+    "citation": "Ofertas / Atuações irregulares (verificação do registro do ofertante; pirâmides e esquemas Ponzi)",
+    "url": "https://www.gov.br/cvm/pt-br/assuntos/protecao/alertas/ofertas-atuacoes-irregulares",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/cvm/pt-br/assuntos/protecao/alertas/ofertas-atuacoes-irregulares"
+     ],
+     "nota": "página oficial lida (modificada em 08/08/2025)"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_financeira-compl-04",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "somatório da taxa implícita em LaTeX; decimais com vírgula (antes 8.1%, 17.7%, 24.00/kg, 23.33/kg)",
+   "contas recalculadas em Python (taxa implícita 8,12% e 17,70% a.m.; 24,00 e 23,33 por kg; 28%): conferem",
+   "nova seção 'Direitos que ajudam a decidir' (CDC arts. 49 e 52) e menção ao MED do Pix (regra, sem prazos)",
+   "tabela de fraudes enxugada; 'Comparações', 'Estratégia' e 'Progressão e temas relacionados' removidas; 'Em resumo' novo; abaixo de 500 palavras"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico)",
+   "regras do MED/Pix mudam com frequência (MED 2.0 em 2026): reconferir no vencimento",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R2: referências Planalto/BCB/CVM verificadas; contas conferidas"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "decisão: prazos operacionais do MED omitidos (voláteis); expires_at 2027-12-10 política norma"
+  }
+ ]
+}

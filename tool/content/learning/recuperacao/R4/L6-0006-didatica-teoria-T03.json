@@ -1,0 +1,122 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-didatica-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA independente (conteúdo + referências) sobre a versão fundida do R5, preparando para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-didatica-teoria-T03.md",
+  "references": [
+   {
+    "source": "VIGOTSKI, L. S. A formação social da mente. São Paulo: Martins Fontes",
+    "citation": "Conceito de zona de desenvolvimento proximal (desenvolvimento real e potencial)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.estantevirtual.com.br/livro/a-formacao-social-da-mente-FU8-0279-000-BK",
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=4763055"
+     ],
+     "nota": "obra e editora confirmadas por fontes secundárias (anúncio de livreiro e material acadêmico); edição de 2007 com ISBN 9788533622647 segundo livreiro, não conferido na editora; há edições anteriores (4. ed. 1991; 1996); capítulo não conferido"
+    }
+   },
+   {
+    "source": "WOOD, D.; BRUNER, J. S.; ROSS, G.",
+    "citation": "The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, v. 17, n. 2, p. 89-100, 1976",
+    "url": "https://doi.org/10.1111/j.1469-7610.1976.tb00381.x",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://pubmed.ncbi.nlm.nih.gov/932126/"
+     ],
+     "nota": "registro bibliográfico e DOI confirmados no PubMed (PMID 932126); origem do termo scaffolding (andaime)"
+    }
+   },
+   {
+    "source": "PIAGET, J. A equilibração das estruturas cognitivas: problema central do desenvolvimento. Rio de Janeiro: Zahar, 1976",
+    "citation": "Assimilação, acomodação e equilibração",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://cursosextensao.usp.br/pluginfile.php/774976/mod_resource/content/2/Publica%C3%A7%C3%B5es%20Piaget%20no%20Brasil.pdf"
+     ],
+     "nota": "edição brasileira (Zahar, 1976, trad. Álvaro Cabral) confirmada por bibliografia da USP; ISBN não localizado"
+    }
+   },
+   {
+    "source": "FREIRE, P. Pedagogia da Autonomia: saberes necessários à prática educativa. São Paulo: Paz e Terra, 1996",
+    "citation": "Ensinar como criação de possibilidades de produção do conhecimento",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://attena.ufpe.br/bitstream/123456789/54579/2/freire-pedagogia-da-autonomia.pdf"
+     ],
+     "nota": "obra, editora e ano da 1ª edição (1996, Coleção Leitura) confirmados por fonte secundária; ISBN 85-219-0243-3 relatado em ficha catalográfica reproduzida em cópia digital, não conferido na editora; trecho não conferido"
+    }
+   },
+   {
+    "source": "FREIRE, P. Pedagogia do Oprimido. Rio de Janeiro: Paz e Terra",
+    "citation": "Crítica à educação bancária (cap. 2)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/pedagogia-do-oprimido-892192/p",
+      "https://www.pucsp.br/paulofreire/english/about-works.php"
+     ],
+     "nota": "obra e editora confirmadas; muitas edições com ISBNs distintos (ex.: 2019, ISBN 9788577534180, segundo livreiro); edição de referência e capítulo não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-didatica-teoria-T03",
+  "base": "recuperacao/R5/L6-0006-didatica-teoria-T03 (R5, ia_rodada_1)",
+  "fundidas": [
+   "L6-T-didatica-compl-04",
+   "L6-T-didatica-compl-06"
+  ],
+  "mudancas": [
+   "referências conferidas pela web: Vigotski, Piaget e as duas obras de Freire como parciais; Wood, Bruner e Ross (1976) adicionada e verificada (DOI)",
+   "Piaget ganhou referência própria e foi caracterizado como construtivista, com a distinção de ênfase em relação a Vigotski",
+   "sociointeracionismo, desenvolvimento real/potencial, assimilação, acomodação e andaime definidos na primeira menção; mediação por instrumentos culturais (linguagem)",
+   "generalização 'tarefas além do alcance frustram' reformulada",
+   "exemplo resolvido com raciocínio em três passos e conta conferida (1/2 + 1/3 = 3/6 + 2/6 = 5/6)",
+   "erro comum novo: confundir ênfases de Piaget e Vigotski"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: educação/pedagogia (psicologia da educação)",
+   "fixar edições/ISBNs de Vigotski, Piaget e Freire na fonte primária",
+   "revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA independente de conteúdo e referências (web); correções aplicadas; segue para revisão humana (revisão IA não equivale a humana)"
+  }
+ ]
+}

@@ -11,6 +11,7 @@ import 'package:aura/features/home/presentation/cubit/home_summary_state.dart';
 import 'package:aura/features/home/presentation/widgets/daily_goal_card.dart';
 import 'package:aura/features/home/presentation/widgets/home_hero.dart';
 import 'package:aura/features/home/presentation/widgets/streak_card.dart';
+import 'package:aura/features/learning/presentation/widgets/learning_home_section.dart';
 import 'package:aura/features/practice/presentation/widgets/practice_options_list.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
@@ -113,6 +114,7 @@ class _HomePageState extends State<HomePage> {
                       },
                     ),
                     const SizedBox(height: AppSpacing.xxl),
+                    const LearningHomeSection(),
                     Text(
                       t.homeActionsHeading,
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(

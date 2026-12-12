@@ -1,0 +1,58 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_empresarial-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_empresarial-teoria-T01.md",
+  "references": [
+   {
+    "source": "Código Civil (Lei 10.406/2002)",
+    "citation": "CC arts. 966, caput e parágrafo único; 967; 1.142, caput e §§1º e 2º; 1.143 a 1.149",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+     ],
+     "nota": "redação vigente lida no compilado; §§1º a 3º do art. 1.142 incluídos pela Lei 14.382/2022; arts. 1.143 a 1.149 sem alteração"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_empresarial-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 1.142, §§1º e 2º (Lei 14.382/2022: estabelecimento não se confunde com o local, físico ou virtual) acrescentados",
+   "art. 1.147: incluída a regra do arrendamento/usufruto (proibição pelo prazo do contrato)",
+   "arts. 1.148 (sub-rogação nos contratos, rescisão em 90 dias com justa causa) e 1.149 (cessão de créditos) acrescentados",
+   "elementos do art. 966 (profissionalidade, atividade econômica, organização) explicados; elemento de empresa exemplificado",
+   "estrutura mínima: ideia central, exemplos resolvidos (3), erros comuns (6) e resumo novos"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito empresarial): conferir vigência e redação dos dispositivos citados",
+   "conferir a afirmação de que a falta de registro não afasta a condição de empresário (irregularidade) segundo a doutrina e os enunciados adotados no material"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CC conferido no Planalto; Lei 14.382/2022 incorporada ao art. 1.142; estrutura completada"
+  }
+ ]
+}

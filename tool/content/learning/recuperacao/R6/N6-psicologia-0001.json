@@ -1,0 +1,66 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0001",
+  "acao": "nova",
+  "motivo": "Cobrir matéria ainda sem conteúdo teórico no inventário recuperado.",
+  "ficha": {
+    "slug": "psicologia-condicionamento-operante-aprendizagem-observacional",
+    "subject": "psicologia",
+    "title": "Condicionamento operante e aprendizagem observacional",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "95e326c5-6ce9-a423-27a1-146471e2818c",
+    "body_md_arquivo": "N6-psicologia-0001.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 6.3 — Operant Conditioning.",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Conferência de trechos pertinentes da página institucional",
+          "nota": "Conferidos os conceitos de reforçamento, punição e esquemas de reforçamento."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 6.4 — Observational Learning (Modeling).",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Conferência de trechos pertinentes da página institucional",
+          "nota": "Conferidos os mecanismos de aprendizagem observacional."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial integral e revisão independente.",
+      "Revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original com referências institucionais verificadas."
+    }
+  ]
+}

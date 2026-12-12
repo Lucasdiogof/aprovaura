@@ -1,0 +1,66 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_proc_trabalho-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_proc_trabalho-teoria-T01.md",
+  "references": [
+   {
+    "source": "CLT (Decreto-Lei 5.452/1943)",
+    "citation": "CLT, arts. 775, 893, 895, 896, 896-A, 897, 897-A e 899 (§§1º, 4º, 9º, 10 e 11)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11925.htm",
+      "https://www.planalto.gov.br/ccivil_03/mpv/2226.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13015.htm"
+     ],
+     "nota": "art. 775 caput, 896-A §§1º-6º e 899 §§4º, 9º, 10 e 11 lidos na Lei 13.467/2017; art. 895 na Lei 11.925/2009; 896-A caput na MP 2.226/2001; 897-A §§1º-3º e 896, a, na Lei 13.015/2014. Arts. 893, 896, b e c, 897, a e b, 897-A caput e 899 caput/§1º não lidos em fonte oficial (a página compilada da CLT no Planalto é truncada pela ferramenta de leitura a partir do art. 682; dispositivos posteriores foram conferidos pelas leis que lhes deram redação)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_proc_trabalho-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 775: explicitada a contagem em dias úteis (Lei 13.467/2017)",
+   "art. 896: alíneas a, b e c detalhadas; art. 896-A (transcendência, §§1º e 6º) acrescido",
+   "art. 897-A: hipóteses, §1º (erro material) e §3º (interrupção do prazo e exceções) acrescidos",
+   "art. 899: depósito recursal com §§4º, 9º, 10 e 11 da Lei 13.467/2017",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "confirmar na CLT compilada a redação vigente dos arts. 893, 896 (alíneas b e c), 897 (a e b), 897-A caput e 899 caput e §1º"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo e estrutura mínima completada"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "referências conferidas pelas leis modificadoras no Planalto"
+  }
+ ]
+}

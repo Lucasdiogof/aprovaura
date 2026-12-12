@@ -1,0 +1,67 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L1-teo-007",
+ "acao": "reclassificar",
+ "alvo": "L5-0005-sistemas_operacionais-teoria-T02",
+ "motivo": "sobrepunha a ficha T02 do seed final; o cálculo FCFS/SJF é bom e falta exemplo resolvido no nó",
+ "ficha": {
+  "title": "Escalonamento de CPU na prática: tempos médios com FCFS, SJF e Round Robin",
+  "kind": "exemplo_resolvido",
+  "level": "intermediario",
+  "body_md_arquivo": "L1-teo-007.md",
+  "references": [
+   {
+    "source": "SILBERSCHATZ, A.; GALVIN, P. B.; GAGNE, G. Fundamentos de Sistemas Operacionais",
+    "citation": "Capítulo de escalonamento da CPU (FCFS, SJF, RR, tempo de espera e de retorno)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "obra clássica; edição não conferida nesta rodada"
+    }
+   },
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "Capítulo de processos e threads: escalonamento",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "obra clássica; edição não conferida nesta rodada"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L1-teo-007",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "reclassificada de 'ficha' para 'exemplo_resolvido' e de 'avancado' para 'intermediario' (parecer IA)",
+   "título sem 'memória'",
+   "cálculo de Round Robin (quantum 2) e tempos de retorno acrescentados",
+   "ressalva: SJF minimiza a espera média com chegadas simultâneas",
+   "referência de banca trocada por manuais de SO"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão)",
+   "revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "reclassificar: sobrepunha a ficha T02 do seed final; o cálculo FCFS/SJF é bom e falta exemplo resolvido no nó"
+  }
+ ]
+}

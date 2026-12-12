@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-literatura-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R0: rodada 2 de revisão IA (conteúdo + referências) da ficha-mãe do Barroco, a partir da versão do R5",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-literatura-teoria-T02.md",
+  "references": [
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. 50. ed. São Paulo: Cultrix, 2015",
+    "citation": "Parte 'Barroco' (Gregório de Matos, Vieira; Prosopopeia como marco)",
+    "isbn": "978-85-316-0189-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "ISBN, edição e divisão em partes (inclui 'Barroco') confirmados em catálogo; páginas não conferidas"
+    }
+   },
+   {
+    "source": "TEIXEIRA, Bento. Prosopopea. Reprodução fac-similar da edição de Lisboa, 1601, org. Ramiz Galvão. Rio de Janeiro, 1873. Biblioteca Brasiliana Guita e José Mindlin (USP)",
+    "citation": "Data de 1601 da Prosopopeia (marco convencional)",
+    "url": "https://digital.bbm.usp.br/bitstream/bbm/4060/1/019046_COMPLETO.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "PDF da BBM-USP localizado; a folha de rosto de 1873 declara reproduzir a edição de 1601"
+    }
+   },
+   {
+    "source": "VIEIRA, Antônio. Sermão da Sexagésima [1655]. In: Sermões escolhidos, v. 2. São Paulo: Edameris, 1965. Texto em domínio público (espelho da UEL do acervo Domínio Público)",
+    "citation": "Sermão pregado na Capela Real em 1655 (fonte primária)",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/bv000034.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "PDF localizado com a indicação 'Pregado na Capela Real, no ano de 1655'; não aberto integralmente"
+    }
+   },
+   {
+    "source": "MATOS, Gregório de. Obras poéticas de Gregorio de Mattos Guerra, tomo I. Project Gutenberg, ebook 71724",
+    "citation": "Poesia lírica, religiosa e satírica (fonte primária em domínio público)",
+    "url": "https://www.gutenberg.org/ebooks/71724",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "ebook localizado no Gutenberg nesta data"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-literatura-teoria-T02",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-literatura-compl-06"
+  ],
+  "mudancas": [
+   "rodada 2: datas conferidas (Prosopopeia 1601; Vieira 1608–1697; Sexagésima 1655 na Capela Real; Santo Antônio aos Peixes 1654 em São Luís)",
+   "Contrarreforma, antítese, paradoxo e hipérbato definidos na 1ª menção; Quevedo identificado",
+   "acrescentados: circulação manuscrita e autoria discutida da obra de Gregório; origem de Vieira; 'Como cai na prova'",
+   "Bosi com ISBN/edição; três fontes primárias em domínio público"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "conferir páginas do Bosi na edição física"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: conteúdo revisado e referências verificadas por web; aguarda revisão humana"
+  }
+ ]
+}

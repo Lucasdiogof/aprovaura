@@ -1,0 +1,75 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_previdenciario-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: correção do §2º (Lei 15.108/2025), conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_previdenciario-teoria-T02.md",
+  "references": [
+   {
+    "source": "Benefícios da Previdência Social (Lei 8.213/1991)",
+    "citation": "Lei 8.213/1991, art. 16, I a III e §§1º a 7º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+     ],
+     "nota": "redação vigente lida: I e III (Lei 13.146/2015), §2º (Lei 15.108/2025), §§5º a 7º (Lei 13.846/2019)"
+    }
+   },
+   {
+    "source": "Lei 15.108/2025",
+    "citation": "Lei 15.108/2025, art. 1º (nova redação do art. 16, §2º, da Lei 8.213/1991)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15108.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15108.htm"
+     ],
+     "nota": "lei de 13/3/2025, vigente na publicação (DOU 14/3/2025)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_previdenciario-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 16 §2º corrigido: redação da Lei 15.108/2025 (inclui menor sob guarda judicial; exige ausência de condições de sustento, no lugar de 'comprovação da dependência econômica')",
+   "acrescidos §3º (companheiro), §5º (início de prova material em 24 meses, Lei 13.846/2019), §6º e §7º (homicídio doloso)",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados",
+   "conferir a redação do art. 77, §2º, V, c, da Lei 8.213/1991, citado no §6º"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência do art. 16 e da Lei 15.108/2025 no Planalto"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "correção do §2º e estrutura mínima completada"
+  }
+ ]
+}

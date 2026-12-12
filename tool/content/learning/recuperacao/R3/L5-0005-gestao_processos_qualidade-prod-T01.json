@@ -1,0 +1,98 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-gestao_processos_qualidade-prod-T01",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "esqueleto de 65 palavras reescrito como ficha completa do nó 'Mapeamento e modelagem de processos'",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-gestao_processos_qualidade-prod-T01.md",
+  "title": "Mapeamento e modelagem de processos: AS-IS, TO-BE, SIPOC e BPMN",
+  "references": [
+   {
+    "source": "OBJECT MANAGEMENT GROUP (OMG). Business Process Model and Notation (BPMN), versão 2.0.2. Documento formal/13-12-09, 2014",
+    "citation": "Elementos da notação: eventos, atividades, gateways, fluxos de sequência e de mensagem, pools e lanes, artefatos",
+    "url": "https://www.omg.org/spec/BPMN/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.omg.org/spec/BPMN/",
+      "https://www.iso.org/standard/62652.html"
+     ],
+     "nota": "página da especificação na OMG (versão 2.0.2, formal/13-12-09, adotada em jan. 2014) conferida por busca, pois o site bloqueia leitura automatizada; publicada também como ISO/IEC 19510:2013 (correspondente à 2.0.1)"
+    }
+   },
+   {
+    "source": "BRASIL. Ministério do Planejamento e Orçamento. Guia Metodológico de Gestão de Processos, Caderno 1: Fundamentos e a Metodologia de Gestão de Processos. Versão 1. Brasília: MPO, nov. 2024",
+    "citation": "Fundamentos de gestão de processos, ciclo de mapeamento e modelagem com notação BPMN (caderno-anexo de modelagem)",
+    "url": "https://www.gov.br/planejamento/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-estrategica/documentos/caderno-1-processos.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/planejamento/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-estrategica/documentos/caderno-1-processos.pdf"
+     ],
+     "nota": "PDF baixado e lido: capa com título, versão 1 e data nov./2024; menciona modelagem segundo a notação BPMN"
+    }
+   },
+   {
+    "source": "ABPMP (Association of Business Process Management Professionals). BPM CBOK: Guia para o Gerenciamento de Processos de Negócio, Corpo Comum de Conhecimento. Versão 3.0. 2013",
+    "citation": "Ciclo de vida de BPM, modelagem e análise de processos (AS-IS e TO-BE)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.edoc.ufam.edu.br/handle/123456789/8498?mode=full"
+     ],
+     "nota": "obra e versão (3.0, 2013) confirmadas em registro de repositório universitário; ISBN da edição em português não localizado; capítulo não conferido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-gestao_processos_qualidade-prod-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "título ampliado",
+   "reescrita completa: AS-IS/TO-BE, ciclo de gestão de processos, SIPOC, elementos da BPMN (eventos, atividades, gateways, fluxos, pools, lanes, artefatos)",
+   "três exemplos resolvidos (modelagem com gateways exclusivo e paralelo, erro de fluxo entre pools, SIPOC)",
+   "referência de banca removida; OMG BPMN, guia do MPO e BPM CBOK"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "ia_rodada_2 (revisão independente)",
+   "OMG conferida por busca (site bloqueia leitura automatizada)",
+   "BPM CBOK em português sem ISBN localizado (parcial)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "rascunho usado como roteiro"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "acao reclassificar por mudança de título"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referência genérica de banca (cebraspe.org.br) descartada por não sustentar o conteúdo"
+  }
+ ]
+}

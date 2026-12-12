@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0003",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura de conteúdo teórico.",
+  "ficha": {
+    "slug": "psicologia-memoria-codificacao-armazenamento-recuperacao",
+    "subject": "psicologia",
+    "title": "Memória: codificação, armazenamento e recuperação",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "95e326c5-6ce9-a423-27a1-146471e2818c",
+    "body_md_arquivo": "N6-psicologia-0003.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 8.1 — How Memory Functions.",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da seção institucional; redação original, sem transcrição",
+          "nota": "Funções da memória, distinção entre sistemas e tipos de memória."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 8.3 — Problems with Memory.",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta de trechos da seção institucional; redação original, sem transcrição",
+          "nota": "Falhas de codificação e dificuldades de recuperação."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Validar no pipeline completo; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação de explicação e exemplo originais; consulta parcial a fontes institucionais."
+    }
+  ]
+}

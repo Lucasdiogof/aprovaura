@@ -22,7 +22,7 @@ Não padronizado de propósito (decisão, não esquecimento): aspas retas vs. cu
 
 ## Pipeline (novas questões)
 
-- `qc.estrutura` chama `padrao_editorial.avaliar(q)`: devolve avisos `editorial:<regra>`. Com `AURA_EDITORIAL_ESTRITO=1` as regras objetivas (espaços, caixa inicial, ponto final) viram ERRO (rejeição). Padrão = aviso, para não quebrar lotes em andamento; vire `ESTRITO=1` quando a geração em curso acabar.
+- `qc.estrutura` chama `padrao_editorial.avaliar(q)`: devolve avisos `editorial:<regra>`. Com `AURA_EDITORIAL_ESTRITO=1` as regras objetivas (espaços, caixa inicial, ponto final) viram ERRO (rejeição). **Exceção permanente:** `maiuscula_alternativa` é sempre ERRO (inicial minúscula em alternativa de texto comum rejeita o lote, também na tradução e na importação que passam por `qc.estrutura`; as exceções da tabela acima continuam passando). As demais regras: padrão = aviso, para não quebrar lotes em andamento; vire `ESTRITO=1` quando a geração em curso acabar.
 - Antes de validar um lote: `python tool/content/pipeline/padrao_editorial.py normalizar entrada.jsonl saida.jsonl` (formato do pipeline: `enunciado/alternativas/explicacao/idioma`).
 - Texto equivalente está nas instruções dos agentes especialistas (`tool/content/agents/gen_agents.py`, seção "Padrão editorial"; regenerar com `python tool/content/agents/gen_agents.py`).
 - Testes: `python -m unittest discover -s tool/content/pipeline -p "test_padrao_editorial.py"`.

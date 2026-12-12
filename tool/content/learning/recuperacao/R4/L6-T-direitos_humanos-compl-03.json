@@ -1,0 +1,98 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-direitos_humanos-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: remoção de meta-texto, conferência dos dispositivos, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-T-direitos_humanos-compl-03.md",
+  "references": [
+   {
+    "source": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992)",
+    "citation": "arts. 34, 41, 44, 46.1, 61.1, 62.1, 68.1",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"
+     ],
+     "nota": "texto da Convenção anexo ao decreto lido; dispositivos citados conferidos; data 6/11/1992 e declaração interpretativa (art. 2º) confirmadas"
+    }
+   },
+   {
+    "source": "Decreto 4.463/2002 (reconhecimento da competência da Corte IDH)",
+    "citation": "art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4463.htm"
+     ],
+     "nota": "data 8/11/2002, reserva de reciprocidade, fatos posteriores a 10/12/1998 e depósito em 10/12/1998 confirmados"
+    }
+   },
+   {
+    "source": "Pacto Internacional sobre Direitos Civis e Políticos (Decreto 592/1992)",
+    "citation": "art. 28",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm"
+     ],
+     "nota": "data 6/7/1992 e dispositivos citados conferidos no texto anexo"
+    }
+   },
+   {
+    "source": "Decreto 11.777/2023 (promulga o Protocolo Facultativo e o Segundo Protocolo ao PIDCP)",
+    "citation": "art. 1º; Decreto Legislativo 311/2009 citado no preâmbulo",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11777.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11777.htm"
+     ],
+     "nota": "data 9/11/2023, aprovação pelo DL 311/2009 e competência do Comitê para comunicações individuais (art. 1º do Protocolo) confirmadas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-direitos_humanos-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "removidas a linha de progressão e a seção de temas relacionados (meta-texto)",
+   "erro 3: data do depósito (10/12/1998) e decreto de promulgação distinguidos",
+   "erro 7: recomendações da Comissão ancoradas no art. 41, 'b'",
+   "quadro: denúncia individual ao Comitê condicionada ao Protocolo Facultativo (Brasil: Decreto 11.777/2023)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "CADH, PIDCP e Decretos 4.463/2002 e 11.777/2023 conferidos no Planalto"
+  }
+ ]
+}

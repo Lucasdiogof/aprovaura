@@ -1,0 +1,60 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L5-0005-redacao-prod-T01",
+ "acao": "mapear",
+ "alvo": "645dfc70-a441-32b6-a1e5-7edacd8fb218",
+ "motivo": "sem catalog_node_id; esqueleto de 89 palavras",
+ "ficha": {
+  "catalog_node_id": "645dfc70-a441-32b6-a1e5-7edacd8fb218",
+  "node_title": "Competências do ENEM",
+  "title": "As cinco competências da redação do ENEM",
+  "body_md_arquivo": "L5-0005-redacao-prod-T01.md",
+  "references": [
+   {
+    "source": "Inep",
+    "citation": "A Redação do Enem 2026: Cartilha do(a) Participante. Brasília: Inep, 2026 (competências I a V, níveis de desempenho, nota zero)",
+    "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/a-redacao-do-enem-2026-cartilha-do-a-participante"
+     ],
+     "nota": "texto do PDF lido: nomes das competências, seis níveis, situações de nota zero e elementos da proposta (agente, ação, meio, finalidade, detalhamento)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-redacao-prod-T01",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "mapeada no nó Redação > Competências do ENEM",
+   "reescrita completa (89 → ~690 palavras) a partir da cartilha 2026",
+   "nota zero, níveis e exemplo de revisão por competência"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão)",
+   "regras mudam a cada edição: revisar com a cartilha do ano",
+   "revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "mapear: sem catalog_node_id; esqueleto de 89 palavras"
+  }
+ ]
+}

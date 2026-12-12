@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-dir_consumidor-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_consumidor-teoria-T01.md",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 2º, caput e parágrafo único; 3º, caput e §2º; 4º, caput, I e III; 6º, VIII",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "redação vigente relida nesta rodada; art. 4º caput com redação da Lei 9.008/1995"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 5º, XXXII, e art. 170, caput e V",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "art. 5º, XXXII ('o Estado promoverá, na forma da lei, a defesa do consumidor') e art. 170, V ('defesa do consumidor') lidos no texto compilado"
+    }
+   },
+   {
+    "source": "STJ",
+    "citation": "REsp 476.428/SC, 3ª Turma, rel. Min. Nancy Andrighi, j. 19/04/2005, DJ 09/05/2005 (finalismo mitigado: pessoa jurídica vulnerável como consumidora)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.migalhas.com.br/depeso/67330/o-conceito-de-consumidor-na-otica-do-stj",
+      "https://www.migalhas.com.br/arquivo_artigo/art20130524-02.pdf"
+     ],
+     "nota": "dados do acórdão (turma, relatora, julgamento, DJ) confirmados só em fontes secundárias; a pesquisa de jurisprudência do STJ (scon) devolveu 403 e a ementa oficial não foi lida"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_consumidor-teoria-T01",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-dir_consumidor-compl-01",
+   "L6-T-dir_consumidor-compl-05"
+  ],
+  "mudancas": [
+   "CF arts. 5º, XXXII, e 170, V: conferidos no Planalto (eram nao_verificada no R5)",
+   "art. 6º, VIII: acrescentados 'no processo civil' e 'segundo as regras ordinárias de experiência'; requisitos alternativos explicitados",
+   "art. 2º, parágrafo único (coletividade equiparada a consumidor) acrescentado",
+   "REsp 476.428/SC citado no corpo como precedente do finalismo mitigado"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "conferir ementa oficial do REsp 476.428/SC (não acessível por via automatizada)",
+   "revisão humana do conteúdo fundido (compl-01 e compl-05)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CDC e CF conferidos no Planalto; ementa do REsp 476.428/SC não acessível (scon 403)"
+  }
+ ]
+}

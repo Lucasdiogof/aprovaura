@@ -1,0 +1,81 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L1-teo-008",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L1-teo-008.md",
+  "references": [
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Organização e Projeto de Computadores: a interface hardware/software. 5. ed. Rio de Janeiro: Elsevier, 2017",
+    "citation": "Capítulo de aritmética computacional: binário, complemento de dois, overflow e ponto flutuante IEEE 754",
+    "isbn": "978-85-352-8793-6",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_*.json)",
+     "evidencia": [
+      "https://shop.elsevier.com/books/organizacao-e-projeto-de-computadores/patterson/978-85-352-8793-6"
+     ],
+     "nota": "obra e edição conferidas; capítulo não conferido"
+    }
+   },
+   {
+    "source": "TANENBAUM, A. S.; AUSTIN, T. Structured Computer Organization, 6th ed. Pearson, 2013 (ed. pt: Organização Estruturada de Computadores)",
+    "citation": "Seções 2.2.1 (Bits) e 5.2.1 (Numeric Data Types)",
+    "url": "https://www.pearson.com/store/en-ca/p/structured-computer-organization/P200000003183",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_*.json)",
+     "nota": "obra conferida; seções indicadas pela rodada anterior"
+    }
+   },
+   {
+    "source": "IEEE",
+    "citation": "IEEE 754-2019, IEEE Standard for Floating-Point Arithmetic (ativa; substitui a 754-2008)",
+    "url": "https://standards.ieee.org/ieee/754/6210/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página do padrão; o texto da norma é pago, formatos binary32/binary64 conferidos pela literatura didática"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L1-teo-008",
+  "base": "theory_seed_final.json",
+  "fundidas": [
+   "L5-0005-arquitetura_computadores-prod-T01"
+  ],
+  "mudancas": [
+   "seção IEEE 754 nova (vinda da arquitetura_computadores-prod-T01) com exemplo -6,5 = C0D00000",
+   "regra de overflow por sinal",
+   "fórmulas em LaTeX (antes superscritos unicode)",
+   "'Ideia central', 'Exemplos resolvidos' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

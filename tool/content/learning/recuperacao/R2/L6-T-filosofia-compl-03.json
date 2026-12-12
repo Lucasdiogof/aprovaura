@@ -1,0 +1,100 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-filosofia-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (estava sem nenhuma) e estrutura de resumo (faltava Dica de prova; erros comuns sem formato erro → por que atrai → correção)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-filosofia-compl-03.md",
+  "references": [
+   {
+    "source": "Konstan, David. Epicurus. Stanford Encyclopedia of Philosophy",
+    "citation": "datas de Epicuro (341-270 a.C.), o Jardim, ataraxia, classificação dos desejos e valor da amizade",
+    "url": "https://plato.stanford.edu/entries/epicurus/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/epicurus/"
+     ],
+     "nota": "datas, Jardim, ataraxia, desejos naturais/necessários/vazios e amizade conferidos; o verbete não usa o termo aponia"
+    }
+   },
+   {
+    "source": "Diógenes Laércio, Vidas e doutrinas dos filósofos ilustres, livro X (Epicuro), §136",
+    "citation": "ataraxia e aponia como prazeres catastemáticos (estáveis), em oposição a alegria e deleite, que são prazeres em movimento",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://sites.temple.edu/dwolf/files/2020/06/Epicurus-euphrosyne.pdf"
+     ],
+     "nota": "passagem localizada por estudo acadêmico (D. Wolfsdorf) que a cita; texto grego/tradução Hicks (Loeb) não aberto (Perseus retornou erro 500)"
+    }
+   },
+   {
+    "source": "Baltzly, Dirk. Stoicism. Stanford Encyclopedia of Philosophy",
+    "citation": "Zenão de Cítio, c. 300 a.C., Stoa Poikilé; viver de acordo com a natureza; só a virtude é boa; indiferentes preferíveis; apatheia não é ausência de sentimento (eupatheiai); Sêneca, Epicteto, Marco Aurélio",
+    "url": "https://plato.stanford.edu/entries/stoicism/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/stoicism/"
+     ],
+     "nota": "todos os pontos citados conferidos no verbete"
+    }
+   },
+   {
+    "source": "Vogt, Katja. Ancient Skepticism. Stanford Encyclopedia of Philosophy",
+    "citation": "Pirro de Élida (c. 365/60-275/70 a.C.), que nada escreveu; Timon; suspensão do juízo levando à ataraxia; Sexto Empírico",
+    "url": "https://plato.stanford.edu/entries/skepticism-ancient/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/skepticism-ancient/"
+     ],
+     "nota": "datas e doutrina conferidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-filosofia-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "datas de Epicuro, Zenão (c. 300 a.C., Stoa Poikilé) e Pirro acrescentadas e conferidas na SEP",
+   "'apatia' trocada por 'apatheia', com a precisão de que não é ausência de sentimento (eupatheiai)",
+   "classificação epicurista dos desejos e papel de Timon/Sexto Empírico acrescentados",
+   "erros comuns no formato erro → por que atrai → correção; seção Dica de prova nova",
+   "4 referências (3 verificadas, 1 parcial)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Filosofia)",
+   "conferir Diógenes Laércio X.136 numa edição impressa ou na Loeb",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "corpo reestruturado e ampliado; referências conferidas na Stanford Encyclopedia of Philosophy"
+  }
+ ]
+}

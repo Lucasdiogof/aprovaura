@@ -1,0 +1,107 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-saude_publica_sus-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA; ficha curta (252 palavras) que omitia o piso da União e tinha imprecisão sobre o DF; verificar_fonte atendido com conferência da CF, EC 126, LC 141 e Lei 8.142",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-saude_publica_sus-teoria-T03.md",
+  "references": [
+   {
+    "source": "Lei 8.142/1990",
+    "citation": "Arts. 1º (§§1º a 5º), 2º, 3º (§2º) e 4º (I a VI e parágrafo único)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+     ],
+     "nota": "Texto no Planalto conferido em 2026-12-10; sem notas de alteração nos arts. 1º a 4º (cabeçalho remete à Lei 8.689/1993). Conferência a cada 4 anos (§1º), Conselho permanente e deliberativo (§2º), paridade dos usuários (§4º), 70% aos Municípios (art. 3º, §2º), requisitos do art. 4º."
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988",
+    "citation": "Art. 198, §§1º a 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "Texto compilado conferido em 2026-12-10: §2º I = 15% da RCL do exercício (redação EC 86/2015); §2º II e III com redação da EC 132/2023 (incluem art. 156-A)."
+    }
+   },
+   {
+    "source": "Emenda Constitucional 126/2022",
+    "citation": "Arts. 6º e 9º (revogação dos arts. 106, 107, 109, 110, 111, 111-A, 112 e 114 do ADCT após a sanção da lei complementar do novo regime fiscal)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc126.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc126.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+      "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2023/nt-n-20-de-2023-pisos-da-saude-e-da-educacao-coma-ec-n126-de-2022-e-a-lc-200-de-2023-1"
+     ],
+     "nota": "EC 126 conferida no Planalto em 2026-12-10. A LC 200/2023 (30/8/2023) é a lei do art. 6º; com sua sanção, o art. 110 do ADCT (teto da EC 95/2016 aplicado ao piso) ficou revogado e voltou o piso de 15% da RCL. Texto da LC 200 e nota técnica da Câmara localizados por busca, não lidos integralmente. Debate de 2026 sobre a base da RCL (LC 235/2026, PLP 299/2026) não altera o percentual e não foi incluído no corpo."
+    }
+   },
+   {
+    "source": "Lei Complementar 141/2012",
+    "citation": "Arts. 2º, 4º, 6º, 7º e 8º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+     ],
+     "nota": "Texto no Planalto conferido em 2026-12-10. Arts. 6º e 7º com acréscimo da LC 227/2026 (parcela do art. 156-A na base); art. 3º com incisos XIII (LC 209/2024) e XIV (LC 234/2026); art. 4º com incisos XI (LC 209/2024) e XII (LC 234/2026). O art. 5º (regra antiga da União, variação do PIB) continua no texto sem nota de revogação, mas foi superado pela EC 86/2015 — o corpo usa a regra constitucional."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-saude_publica_sus-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "piso da União definido com fonte: 15% da RCL (CF art. 198, §2º, I, EC 86/2015), suspensão pelo art. 110 do ADCT (EC 95/2016) e revogação pela EC 126/2022 com a LC 200/2023; versão anterior dizia que o piso 'não é detalhado'",
+   "correção: DF não aplica só 12%; aplica 12% na base estadual e 15% na municipal (LC 141, arts. 6º a 8º)",
+   "Lei 8.142 completada: convocação da Conferência, homologação das decisões do Conselho, 70% aos Municípios, prazo de 2 anos do PCCS e consequência do descumprimento do art. 4º",
+   "menção à EC 132/2023 e LC 227/2026 (IBS na base dos pisos)",
+   "Exemplo resolvido com conta conferida (base R$ 200 mi, piso R$ 30 mi, aplicado efetivo 13%), Erros comuns e Em resumo adicionados"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "revisor jurídico deve confirmar a leitura de que, desde a LC 200/2023, vale integralmente o piso de 15% da RCL (houve discussão sobre a transição em 2023 e a apuração de 2026 está sob análise do TCU por reclassificação de despesas)",
+   "LC 141 art. 5º permanece no texto compilado sem nota de revogação: confirmar como tratar em prova",
+   "bases exatas dos arts. 6º e 7º da LC 141 (lista de transferências) parafraseadas de forma genérica no corpo"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA rodada 2: corpo reescrito (992 palavras), normas reconferidas por webfetch/websearch; estado revisao_humana_pendente (revisão IA não substitui a humana)"
+  }
+ ]
+}

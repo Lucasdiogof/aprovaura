@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0005",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura de conteúdo teórico.",
+  "ficha": {
+    "slug": "psicologia-social-conformidade-influencia-obediencia",
+    "subject": "psicologia",
+    "title": "Influência social, conformidade e obediência",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "84de3be0-045f-abc8-6c53-919684806c27",
+    "body_md_arquivo": "N6-psicologia-0005.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 12.4 — Conformity, Compliance, and Obedience.",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Leitura de trechos pertinentes na página institucional; explicação e exemplo próprios.",
+          "nota": "Consulta direta: distinções entre influência normativa e informacional, conformidade e obediência."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial completa; revisão independente das referências, conteúdo e vínculo curricular; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original e leitura de trechos bibliográficos."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-literatura-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover a lista curta de erros comuns a texto completo do nó Quinhentismo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-literatura-compl-05.md",
+  "title": "Quinhentismo: crônica dos viajantes e literatura jesuítica",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. 50. ed. São Paulo: Cultrix, 2015",
+    "citation": "Parte 'A condição colonial': Caminha, Gândavo, Nóbrega e Anchieta (línguas e gêneros)",
+    "isbn": "978-85-316-0189-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "ISBN e divisão do livro confirmados em catálogo; páginas não conferidas"
+    }
+   },
+   {
+    "source": "CAMINHA, Pero Vaz de. A carta de Pero Vaz de Caminha [1500]. Texto em domínio público (acervo Domínio Público/MEC, espelho da UEL)",
+    "citation": "Fonte primária: carta ao rei D. Manuel sobre a chegada à terra em 1500",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/ua000283.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "PDF com o identificador ua000283 do acervo Domínio Público localizado no espelho da UEL; a página original no dominiopublico.gov.br não foi aberta"
+    }
+   },
+   {
+    "source": "ASSUNÇÃO, Carlos; FONSECA, Maria do Céu. The Arte de Grammatica da Lingoa mais vsada na costa do Brasil from José de Anchieta and some epochal linguistics notes. Repositório da Universidade de Évora",
+    "citation": "Gramática do tupi de Anchieta (Coimbra, 1595)",
+    "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/6504/1/TheArtedaGrammaticadaLingoaAnchieta.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "PDF aberto e texto extraído nesta data; confirma Coimbra, 1595"
+    }
+   },
+   {
+    "source": "GÂNDAVO, Pero de Magalhães. Historia da prouincia sancta Cruz. Lisboa: A. Gonsaluez, 1576. Reimpressão da Academia Real das Ciências, 1858 (Internet Archive)",
+    "citation": "Data e local de impressão da História da província Santa Cruz",
+    "url": "https://archive.org/download/historiadaprouin00ganduoft/historiadaprouin00ganduoft.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "registro de catálogo (Penn Libraries) e reimpressão de 1858 no Internet Archive localizados nesta data"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-literatura-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; título novo",
+   "texto reescrito com ideia central, vertentes informativa e catequética, exemplo resolvido, 5 erros comuns, como cai e resumo",
+   "fatos conferidos: carta a D. Manuel I (1500), Gândavo 1576, gramática de Anchieta 1595; acrescentados Nóbrega e a chegada dos jesuítas (1549)",
+   "referências novas (antes sem referência)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Literatura brasileira)",
+   "confirmar no Bosi a menção às quatro línguas de Anchieta (afirmação corrente na historiografia, sustentada aqui só por fonte parcial)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; fatos conferidos por web"
+  }
+ ]
+}

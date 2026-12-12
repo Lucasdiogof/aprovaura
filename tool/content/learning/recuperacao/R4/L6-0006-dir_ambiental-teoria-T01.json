@@ -1,0 +1,72 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-dir_ambiental-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_ambiental-teoria-T01.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 225, caput, § 1º, I a VII, §§ 2º, 3º e 7º (EC 96/2017)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "página compilada do Planalto lida em vários trechos, mas a conversão truncou no art. 222; redação do art. 225 conferida só pelo conhecimento consolidado, não na fonte nesta sessão"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 170, VI (redação da EC 42/2003); art. 186, II",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "lidos no Planalto (trecho 440000+): art. 170, VI com redação da EC 42/2003; art. 186, II confere"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_ambiental-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "caput: acrescentada a qualificação 'bem de uso comum do povo'",
+   "§ 1º, III: acrescentada a vedação de uso que comprometa os atributos que justificam a proteção",
+   "§ 3º e § 7º (EC 96/2017) acrescentados",
+   "novas seções 'Exemplos resolvidos' (3) e 'Em resumo'; erros comuns ampliados para 6"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "art. 225 não pôde ser lido no Planalto nesta sessão (página truncada): conferir redação de § 1º, I a VII, §§ 2º, 3º e 7º",
+   "avaliar se convém mencionar o § 1º, VIII (EC 123/2022, biocombustíveis) e os §§ 4º a 6º"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

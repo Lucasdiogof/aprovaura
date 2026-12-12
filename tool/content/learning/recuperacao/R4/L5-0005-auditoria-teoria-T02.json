@@ -1,0 +1,95 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-auditoria-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA: conteúdo e bibliografia (NBC TA 500, 530 e 230)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-auditoria-teoria-T02.md",
+  "references": [
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 500 (R1) — Evidência de Auditoria (DOU 05/09/2016), itens 5, A31 e A54-A55",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA500(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA500(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: generalizações sobre confiabilidade, indagação insuficiente sozinha, seleção de itens específicos não é amostragem"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 230 (R1) — Documentação de Auditoria (DOU 05/09/2016), itens 8, 14, 15, A21 e A23",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA230(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA230(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: auditor experiente, montagem do arquivo final (60 dias, A21), retenção não inferior a cinco anos (A23), vedação de descarte (item 15)"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 530 — Amostragem em Auditoria (Resolução CFC 1.222/2009)",
+    "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001222",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001222",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "norma e resolução conferidas na lista oficial do CFC; texto dos itens não lido nesta rodada"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-auditoria-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "generalizações de confiabilidade alinhadas à NBC TA 500 (R1) A31",
+   "indagação sozinha insuficiente e seleção de itens específicos não é amostragem (A54-A55)",
+   "documentação: auditor experiente, montagem do arquivo (60 dias) e retenção (5 anos) pela NBC TA 230 (R1)",
+   "removida afirmação não sustentada pelas normas lidas sobre propriedade dos papéis",
+   "2 exemplos (escolha de evidência e projeção de distorção) conferidos em Python",
+   "seções Ideia central, Exemplo resolvido e Em resumo criadas",
+   "referências genéricas substituídas por NBC TA oficiais",
+   "palavras 254 -> 781"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "NBC TA 530: texto oficial não lido (só lista do CFC)",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 de revisão IA independente do conteúdo e da bibliografia; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisao_humana_pendente"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_fisica-compl-06",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (registro sem nenhuma) com as Regras Oficiais da FIVB 2025-2028; resolver o item do parecer (toque de bloqueio e restrições do líbero); padronizar erros",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_fisica-compl-06.md",
+  "references": [
+   {
+    "source": "FIVB. Official Volleyball Rules 2025-2028. Aprovadas pelo 39º Congresso Mundial da FIVB (2024); publicadas em 2025",
+    "citation": "Regra 6.1.3 (ponto por jogada), 7.6.2 (rodízio horário ao recuperar o saque), 9.1 (três toques além do bloqueio), 14.4.1-14.4.2 (bloqueio não conta como toque; bloqueador pode dar o toque seguinte), 19.3 (líbero: só fundo, não saca, não bloqueia, não ataca bola acima da rede; trocas não contam como substituição)",
+    "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/",
+      "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf"
+     ],
+     "nota": "PDF oficial (89 p.) baixado da FIVB e texto das regras 6, 7, 9, 14 e 19 lido"
+    }
+   },
+   {
+    "source": "FIVB. Volleyball Glossary (página The Game)",
+    "citation": "Ratificação do sistema de ponto por jogada (rally point) pelo Congresso Mundial da FIVB em outubro de 1998",
+    "url": "https://www.fivb.com/volleyball/the-game/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.fivb.com/volleyball/the-game/"
+     ],
+     "nota": "página lida; sustenta o erro 1 (sistema antigo só a sacadora pontuava)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_fisica-compl-06",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "item do parecer resolvido: toque de bloqueio (14.4.1) e restrições do líbero (19.3) conferidos e descritos sem a ressalva 'depende do regulamento'",
+   "erros reescritos no formato erro, por que atrai, correção; de 5 para 7 (novos: levantador x atacante, rodízio a cada ponto)",
+   "fundamentos (manchete x toque) movidos para um erro comum próprio; texto sem frases repetidas da T03",
+   "'Estratégia' convertida em 'Dica de prova'; 2 referências oficiais"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Educação Física, esportes coletivos)",
+   "proposta de fusão desta entrada na L6-0006-educacao_fisica-teoria-T03 (mesmo nó Voleibol), não executada",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "regras FIVB 2025-2028 lidas no PDF oficial; erros reescritos; fusão com a T03 proposta ao orquestrador"
+  }
+ ]
+}

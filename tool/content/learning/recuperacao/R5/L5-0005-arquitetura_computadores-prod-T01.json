@@ -1,0 +1,35 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L5-0005-arquitetura_computadores-prod-T01",
+ "acao": "descartar",
+ "alvo": "L1-teo-008",
+ "secao_destino": "IEEE 754 (seção nova)",
+ "motivo": "80 palavras, repete a L1-teo-008 (seed final) exceto IEEE 754; só referência de banca",
+ "aproveitado": "IEEE 754 simples (1/8/23, viés 127) e regra de overflow por sinal",
+ "descartado": "bases e complemento de dois (duplicados)",
+ "ficha": null,
+ "procedencia": {
+  "origem": "L5-0005-arquitetura_computadores-prod-T01",
+  "fundidas": [],
+  "mudancas": [
+   "aposentada; conteúdo útil levado a L1-teo-008"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "aposentada",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": []
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "descartar: 80 palavras, repete a L1-teo-008 (seed final) exceto IEEE 754; só referência de banca"
+  }
+ ]
+}

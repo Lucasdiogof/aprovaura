@@ -1,0 +1,114 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-direitos_humanos-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, inclusão da Lei 9.455/1997 e dos tratados, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-direitos_humanos-teoria-T03.md",
+  "references": [
+   {
+    "source": "Declaração Universal dos Direitos Humanos (ONU, Res. 217 A (III), 10/12/1948)",
+    "citation": "art. 5",
+    "url": "https://brasil.un.org/pt-br/91601-declara%C3%A7%C3%A3o-universal-dos-direitos-humanos",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://brasil.un.org/pt-br/91601-declara%C3%A7%C3%A3o-universal-dos-direitos-humanos"
+     ],
+     "nota": "data e resolução confirmadas na página da ONU Brasil; texto dos artigos não exibido na página (un.org e ohchr.org retornaram 403); conteúdo dos artigos não conferido nesta sessão"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "art. 5º, III e XLIII",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "redação vigente conferida"
+    }
+   },
+   {
+    "source": "Lei 9.455/1997 (crimes de tortura)",
+    "citation": "arts. 1º (I a III, §§1º a 6º) e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"
+     ],
+     "nota": "redação vigente conferida; inciso III incluído pela Lei 15.410/2026; §4º, II, com redação da Lei 10.741/2003"
+    }
+   },
+   {
+    "source": "Pacto Internacional sobre Direitos Civis e Políticos (Decreto 592/1992)",
+    "citation": "art. 7",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm"
+     ],
+     "nota": "data 6/7/1992 e dispositivos citados conferidos no texto anexo"
+    }
+   },
+   {
+    "source": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992)",
+    "citation": "art. 5.2",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"
+     ],
+     "nota": "texto da Convenção anexo ao decreto lido; dispositivos citados conferidos; data 6/11/1992 e declaração interpretativa (art. 2º) confirmadas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-direitos_humanos-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "acrescentada a Lei 9.455/1997 (tipos, omissão, qualificadoras, aumento, efeitos, extraterritorialidade), incluindo o inciso III (Lei 15.410/2026)",
+   "acrescentados PIDCP art. 7 e CADH art. 5.2",
+   "art. 5º, XLIII: redação ajustada ('a lei considerará')",
+   "removida a seção 'Escopo' (meta-texto); incluídos exemplos, erros comuns e 'Em resumo'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "confirmar a Lei 15.410/2026 (novo inciso III do art. 1º da Lei 9.455/1997) no DOU",
+   "conferir a paráfrase do art. 5 da DUDH no texto oficial"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência no Planalto (CF, Lei 9.455/1997, Decretos 592 e 678); estrutura completada; sem sobreposição com a ficha de erros do mesmo nó"
+  }
+ ]
+}

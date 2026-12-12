@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-adm_materiais-prod-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto curto reescrito como ficha completa do nó (rascunho usado como roteiro), com LaTeX e exemplos com cálculo conferido",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-adm_materiais-prod-T01.md",
+  "references": [
+   {
+    "source": "DIAS, Marco Aurélio P. Administração de materiais: princípios, conceitos e gestão. 7. ed. Barueri: Atlas, 2023",
+    "citation": "classificação e codificação de materiais; curva ABC",
+    "isbn": "9786559774784",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/98746/administra-o-de-materiais"
+     ],
+     "nota": "edição, ano, editora e ISBN impresso conferidos no catálogo Minha Biblioteca; capítulos indicados por assunto, sem número de página"
+    }
+   },
+   {
+    "source": "BALLOU, Ronald H. Gerenciamento da cadeia de suprimentos/logística empresarial. 5. ed. Porto Alegre: Bookman, 2006",
+    "citation": "classificação ABC de produtos e lei de Pareto aplicada a estoques",
+    "isbn": "9788560031467",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/73180/gerenciamento-da-cadeia-de-suprimentos"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos no catálogo Minha Biblioteca (ISBN impresso 9788560031467; digital 9788536305912)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-adm_materiais-prod-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita como ficha completa a partir do rascunho de 71 palavras",
+   "critérios de classificação (abrangência, flexibilidade, praticidade) e codificação",
+   "passo a passo da curva ABC com fórmulas em LaTeX; ABC x XYZ/criticidade",
+   "2 exemplos com tabela e recálculo após mudança de preço (contas conferidas em Python)",
+   "referência só de banca substituída por manuais didáticos com ISBN",
+   "título mantido no seed (Classificação ABC e XYZ)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/logística)",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "recuperação R3 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

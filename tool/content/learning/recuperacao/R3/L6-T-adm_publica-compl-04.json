@@ -1,0 +1,69 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-adm_publica-compl-04",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "nó 'Governo digital e transparência' sem ficha-mãe: complemento curto (resumo, 83 palavras) promovido a ficha completa do nó",
+ "ficha": {
+  "body_md_arquivo": "L6-T-adm_publica-compl-04.md",
+  "title": "Governo digital e transparência",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Lei 14.129/2021 (Governo Digital), arts. 1º a 4º, 20 a 22, 28, 29 e 44",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 12.527/2011 (Lei de Acesso à Informação), arts. 8º e 10",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-T-adm_publica-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind resumo -> ficha; título sem o sufixo ': resumo'",
+   "reescrita completa usando o rascunho só como roteiro (dimensões, transparência ativa/passiva, dados abertos, desafios, dica sobre digitalizar processo ruim)",
+   "Lei 14.129/2021 detalhada por artigo (objeto, abrangência, princípios, definições, plataformas, CPF, dados abertos, laboratórios)",
+   "referências primárias acrescentadas (antes: nenhuma); expires_at e expiry_policy 'norma'",
+   "não havia outros complementos curtos no mesmo nó para absorver"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "ia_rodada_2 (paridade de revisão)",
+   "referência didática sobre evolução governo eletrônico -> digital não incluída (a seção é síntese autoral)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "nó sem ficha-mãe: complemento promovido a ficha (reclassificar); Lei 14.129/2021 e LAI conferidas no Planalto por webfetch; normativa, vai para revisão humana"
+  }
+ ]
+}

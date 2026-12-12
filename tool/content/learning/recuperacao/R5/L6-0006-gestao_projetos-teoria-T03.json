@@ -1,0 +1,64 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-gestao_projetos-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_projetos-teoria-T03.md",
+  "references": [
+   {
+    "source": "SCHWABER, K.; SUTHERLAND, J. The Scrum Guide",
+    "citation": "Guia do Scrum, versão de novembro de 2020 (responsabilidades, eventos, artefatos e compromissos)",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Manifesto para Desenvolvimento Ágil de Software (2001)",
+    "citation": "Valores do Manifesto Ágil (versão em português)",
+    "url": "https://agilemanifesto.org/iso/ptbr/manifesto.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_projetos-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-gestao_projetos-compl-03"
+  ],
+  "mudancas": [
+   "referência de banca trocada pelo Guia do Scrum 2020 e pelo Manifesto (verificados)",
+   "compromissos dos artefatos (Meta do Produto, Meta da Sprint, Definição de Pronto)",
+   "'Exemplo resolvido' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

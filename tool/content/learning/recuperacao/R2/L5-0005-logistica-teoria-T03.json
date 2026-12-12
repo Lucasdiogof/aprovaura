@@ -1,0 +1,87 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L5-0005-logistica-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "retida por referência só de banca: referências didáticas verificáveis, revisão do conteúdo e estrutura completa",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-logistica-teoria-T03.md",
+  "references": [
+   {
+    "source": "BALLOU, Ronald H. Gerenciamento da cadeia de suprimentos/logística empresarial. 5. ed. Porto Alegre: Bookman, 2006",
+    "citation": "armazenagem e manuseio de materiais; decisões de localização e número de instalações",
+    "isbn": "9788560031467",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/73180/gerenciamento-da-cadeia-de-suprimentos"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos no catálogo Minha Biblioteca (ISBN impresso 9788560031467; digital 9788536305912)"
+    }
+   },
+   {
+    "source": "BOWERSOX, Donald J.; CLOSS, David J.; COOPER, M. Bixby; BOWERSOX, John C. Gestão logística da cadeia de suprimentos. 4. ed. Porto Alegre: AMGH, 2014",
+    "citation": "armazenagem, cross-docking e projeto de rede logística",
+    "isbn": "9788580553178",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/gestao-logistica-da-cadeia-de-suprimentos-4-ed-2014-cooper-m-bixby-closs-david-j-bowersox-donald-j-bowersox-john-c-9788580553178"
+     ],
+     "nota": "ISBN e edição conferidos por busca em listagens de livrarias; editora/ano sem página do editor; pendência de conferência humana na folha de rosto"
+    }
+   },
+   {
+    "source": "DIAS, Marco Aurélio P. Administração de materiais: princípios, conceitos e gestão. 7. ed. Barueri: Atlas, 2023",
+    "citation": "indicadores de estoque (giro, cobertura) e acuracidade de inventário",
+    "isbn": "9786559774784",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/98746/administra-o-de-materiais"
+     ],
+     "nota": "edição, ano, editora e ISBN impresso conferidos no catálogo Minha Biblioteca; capítulos indicados por assunto, sem número de página"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-logistica-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "referência só de banca removida (parecer refs: 'remover'); 3 referências didáticas com edição e ISBN",
+   "correção do parecer: queda de custo com mais CDs qualificada como transporte de distribuição; transferência, estoque e instalações sobem",
+   "fórmulas de giro, cobertura, acuracidade e ocupação em LaTeX; período (360/365) explicitado",
+   "2 exemplos resolvidos com cálculo conferido; erros comuns e resumo novos",
+   "ponto de pedido removido desta ficha (tratado no nó de gestão de estoques) para evitar sobreposição"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/logística)",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "recuperação R2 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

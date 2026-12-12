@@ -1,0 +1,152 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-conhecimentos_bancarios-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão (conteúdo + bibliografia), resolução dos verificar_fonte e preparação para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-conhecimentos_bancarios-teoria-T01.md",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 4.595, de 31 de dezembro de 1964 (texto compilado)",
+    "citation": "arts. 1º (composição do SFN), 2º (criação e finalidade do CMN), 10, I, IX e X (competências privativas do BCB); art. 6º revogado pela LC 179/2021",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10, com notas de revogação pela LC 179/2021"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 9.069, de 29 de junho de 1995 (texto compilado)",
+    "citation": "art. 8º (composição do CMN), com redação da Lei 14.600/2023",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm"
+     ],
+     "nota": "composição vigente: Ministro da Fazenda (presidente), Ministro do Planejamento e Orçamento e Presidente do BCB; MP 1.158/2023 com vigência encerrada"
+    }
+   },
+   {
+    "source": "BRASIL. Lei Complementar nº 179, de 24 de fevereiro de 2021",
+    "citation": "arts. 1º (objetivo fundamental do BCB), 4º (mandatos) e 6º (autarquia sem vinculação a ministério)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm"
+     ],
+     "nota": "texto do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 6.385, de 7 de dezembro de 1976",
+    "citation": "arts. 5º (natureza da CVM) e 8º (competências, observada a política do CMN)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6385.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l6385.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BRASIL. Decreto nº 12.079, de 26 de junho de 2024",
+    "citation": "arts. 1º a 4º (meta de inflação fixada pelo CMN, execução pelo BCB, descumprimento após seis meses consecutivos)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm"
+     ],
+     "nota": "texto do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BANCO CENTRAL DO BRASIL. Composição do Sistema Financeiro Nacional",
+    "citation": "órgãos normativos (CMN, CNSP, CNPC), supervisores (BCB, CVM, Susep, Previc) e operadores",
+    "url": "https://www.bcb.gov.br/pre/composicao/composicao.asp?frame=1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.bcb.gov.br/pre/composicao/composicao.asp?frame=1"
+     ],
+     "nota": "página dinâmica não lida pelo fetch; conferido por busca. Pendência de conferência humana"
+    }
+   },
+   {
+    "source": "BANCO CENTRAL DO BRASIL. Copom: definição e histórico",
+    "citation": "atribuição do Copom de definir a meta da taxa Selic",
+    "url": "https://www.bcb.gov.br/htms/copom_normas/a-hist.asp?frame=1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.bcb.gov.br/htms/copom_normas/a-hist.asp?frame=1"
+     ],
+     "nota": "conferido por busca (trecho oficial citado no resultado); pendência de conferência humana"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-conhecimentos_bancarios-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "ERRO CORRIGIDO: finalidade do CMN atribuída ao art. 3º; correto é o art. 2º da Lei 4.595/1964",
+   "composição atual do CMN incluída (Lei 9.069/1995, art. 8º, redação da Lei 14.600/2023) e alerta sobre o art. 6º revogado",
+   "autonomia do BCB (LC 179/2021), CNSP/CNPC/Susep/Previc e regime de metas (Decreto 12.079/2024) acrescentados",
+   "exemplo resolvido (certo/errado), erros comuns e resumo novos",
+   "referências: 7 (5 normas verificadas no Planalto; 2 páginas do BCB parciais)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico (direito bancário/regulatório))",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "conferir na fonte as referências marcadas como parcial (edição/ISBN ou página dinâmica)",
+   "vigência dos dispositivos citados até expires_at (2027-12-10)",
+   "conferir se houve nova mudança na composição do CMN após a Lei 14.600/2023"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "recuperação R4 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisao_humana_pendente"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte resolvidos: 'BCB edita normas próprias (Resoluções BCB)': resolvido; ficha cita Resoluções BCB e Circulares, existência conferida (ex.: Resoluções BCB 119/2021 e 591/2026 alterando a Circular 3.978) | 'meta de inflação fixada pelo CMN e conduzida pelo Copom via Selic': resolvido com Decreto 12.079/2024 (CMN fixa, BCB executa) e página do Copom (meta da Selic) | 'competência da CVM': resolvido com Lei 6.385/1976, arts. 5º e 8º | ia_verificar 'art. 3º': corrigido; finalidade de formular a política está no art. 2º; art. 3º, I a III, revogados pela LC 179/2021"
+  }
+ ]
+}

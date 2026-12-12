@@ -1,0 +1,51 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_internacional_publico-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo dos Artigos da CDI de 2001 (arts. 1-5, 8, 20-26, 30-32, 34-37), estrutura mínima e URL oficial (flag ref_sem_url)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_internacional_publico-teoria-T03.md",
+  "references": [
+   {
+    "source": "Artigos da CDI sobre Responsabilidade do Estado por Atos Internacionalmente Ilícitos (2001), anexos à Resolução A/RES/56/83 da Assembleia Geral da ONU",
+    "citation": "arts. 1º, 2º, 3º, 4º, 5º, 8º, 20 a 26, 30, 31, 32, 34 a 37",
+    "url": "https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf"],
+     "nota": "PDF oficial da CDI baixado e texto extraído localmente: arts. 2, 3, 4, 5, 8, 20 a 26, 30, 31, 34 e 35 lidos; nota do documento confirma o anexo à Resolução 56/83, de 12/12/2001. Arts. 36, 37 e 32 resumidos conforme o mesmo documento, sem releitura literal"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_internacional_publico-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "URL oficial (legal.un.org) e data da Resolução 56/83 (12/12/2001) incluídas",
+   "excludentes detalhadas com seus requisitos (art. 24: perigo extremo para salvar vidas; art. 25: interesse essencial, perigo grave e iminente)",
+   "incluídos art. 1º, art. 31, § 2º (dano material ou moral), art. 32 e o conteúdo de cada forma de reparação (arts. 35 a 37)",
+   "estrutura mínima criada: 'Ideia central', 'Exemplos resolvidos' (5), 'Erros comuns' (6) e 'Em resumo'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito internacional público): conferir vigência e redação dos dispositivos citados",
+   "conferir a afirmação de que os Artigos refletem em grande parte o costume internacional (doutrinária)"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "texto oficial da CDI (legal.un.org) conferido artigo a artigo; URL incluída; ficha completada com exemplos, erros e resumo"}
+ ]
+}

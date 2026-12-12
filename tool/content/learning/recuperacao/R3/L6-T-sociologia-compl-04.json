@@ -1,0 +1,106 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-sociologia-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o resumo curto a texto completo do nó Surgimento da sociologia, com datas conferidas e referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-sociologia-compl-04.md",
+  "title": "Surgimento da sociologia: contexto histórico, Comte e os clássicos",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Auguste Comte'",
+    "citation": "Comte cunhou a palavra 'sociologia'; a ciência foi chamada antes de 'física social'; volumes do Curso de filosofia positiva publicados em 1830, 1835, 1838, 1839, 1841 e 1842; positivismo e lei dos três estados",
+    "url": "https://plato.stanford.edu/entries/comte/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/comte/"
+     ],
+     "nota": "autoria do termo, 'física social' e anos dos seis volumes conferidos; o verbete não indica a lição em que o termo aparece"
+    }
+   },
+   {
+    "source": "Arnaud, Pierre. Le mot sociologie chez Auguste Comte. Organon, t. 7, 1970, p. 247-258",
+    "citation": "o termo 'sociologia' não está na 46ª lição e é introduzido na 47ª lição do Curso, depois de anos de uso de 'física social'",
+    "url": "https://bazhum.muzhp.pl/media/texts/organon/1970-tom-7/organon-r1970-t7-s247-258.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://bazhum.muzhp.pl/media/texts/organon/1970-tom-7/organon-r1970-t7-s247-258.pdf",
+      "https://www.universalis.fr/encyclopedie/cours-de-philosophie-positive/"
+     ],
+     "nota": "47ª lição confirmada por este artigo e pela Encyclopaedia Universalis nos trechos da busca; título do artigo conforme a busca, PDF não aberto. Fontes divergem entre 1838 e 1839 para o 4º volume; o corpo diz 'fim da década de 1830'"
+    }
+   },
+   {
+    "source": "Durkheim, Émile. Les Règles de la méthode sociologique. Paris: Félix Alcan, 1895 (ed. 1919 em Wikisource)",
+    "citation": "cap. I, 'Qu'est-ce qu'un fait social?': exterioridade em relação às consciências individuais e ação coercitiva do fato social",
+    "url": "https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique"
+     ],
+     "nota": "sumário do cap. I (exterioridade e coerção) conferido na edição Alcan 1919; ano 1895 da 1ª edição em livro confirmado por busca; fórmula final do capítulo não lida"
+    }
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Max Weber'",
+    "citation": "datas (1864-1920), compreensão interpretativa da ação, A ética protestante e o espírito do capitalismo (1904-1905)",
+    "url": "https://plato.stanford.edu/entries/weber/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/weber/"
+     ],
+     "nota": "datas e conceito de ação interpretada conferidos; o verbete não traz a definição formal de ação social"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-sociologia-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind resumo → ficha; texto reescrito como explicação completa do nó",
+   "Comte: 'física social', Curso de filosofia positiva (6 volumes, 1830-1842), termo 'sociologia' na 47ª lição do 4º volume; lei dos três estados",
+   "datas de vida de Comte, Durkheim, Marx e Weber; As regras (1895) e A ética protestante (1904-1905)",
+   "'generalidade' do fato social reformulada como 'difundida no grupo' (Durkheim recusa a generalidade sozinha como critério)",
+   "exemplo resolvido autoral, erros comuns no formato padrão, Como cai na prova e Em resumo",
+   "4 referências (3 verificadas, 1 parcial)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Sociologia)",
+   "ano exato do 4º volume do Curso (1838 ou 1839) numa fonte bibliográfica primária (Gallica/BnF)",
+   "trechos sobre Marx sem referência própria: incluir obra primária (ex.: Manifesto, 1848) se o revisor quiser",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; datas de Comte, Durkheim e Weber conferidas por web"
+  }
+ ]
+}

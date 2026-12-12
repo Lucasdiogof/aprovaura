@@ -4,6 +4,12 @@ Atualizado em 29/11/2026 (nova ordem de prioridades). Página para ler no navega
 
 Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pendente** (planejado, não iniciado), **Pausado** (decidido adiar, trabalho preservado), **Bloqueado** (depende de terceiro ou decisão do dono).
 
+## Decisão de produto 11/12/2026: plataforma educacional completa (decisão do dono)
+O AprovAura deixa de ser só banco de questões. O aluno deve poder aprender teoria, resolver questões e simulados, seguir trilhas, memorizar com flashcards, revisar por repetição espaçada, acompanhar progresso e dificuldades e estudar fórmulas e resumos, para ENEM, vestibulares e concursos, tudo integrado e **sem prejudicar quem só quer questões** (abas e recursos aparecem só conforme a disponibilidade real; Questões continua sendo a aba padrão).
+- Divisão: a frente técnica (app, banco, importadores, validadores, testes) fica no repositório; a produção de conteúdo (fichas, flashcards, traduções, trilhas) vem de sessões Work/ChatGPT pelos contratos em `tool/content/learning/contratos/` e pelo pacote em `tool/content/learning/pacote/`.
+- Estado e plano: `docs/learning/plataforma/` (arquitetura de flashcards e revisão espaçada, integração, auditoria de outros recursos, procedimento de implantação). Teoria e trilhas: branch `feat/learning-theory-and-trails` (migration `20270110000100` NÃO aplicada em produção; nada publicado).
+- Regras que continuam: só `aprovada` por humano publica; `revisada_ia` não é revisão humana; migrations só com autorização; mesmo catálogo e mesmo gate (`content_access_ok()`) das questões.
+
 ## Em andamento: prioridade atual, expansão educacional (ordem definida em 29/11/2026)
 1. **20 mil ou mais questões únicas e publicáveis**, sem contar duplicatas, versões antigas, rejeitadas nem traduções (números reais no painel abaixo).
 2. Cobertura das **82 matérias** (16 existentes + 66 novas; inventário local `tool/content/curriculum/curriculum.json`; o "75" era o plano anterior, 16 + 59) e dos **617 tópicos curriculares**.
@@ -38,7 +44,7 @@ Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada d
 - **Homologado na Web em produção (30/11, conta Oblivion, leitura do banco):** cadastro Google concluído; nome e usuário persistidos; identidade Google verificada; 1 conta (sem duplicatas de conta ou usuário); aceite da política vigente (`privacy 2026-09-28`, origem signup); vínculo com a professora (`SAMPROF`, origem signup) com histórico registrado; cadastro social marcado como concluído. Sem teste grátis (modelo comercial desativado, como esperado).
 - **Ainda NÃO homologado:** exibição de nome/usuário em Minha conta (conferir na tela), criar senha (conta sem senha, correto até criar), Google Android/iOS, portal, Apple (desativada).
 
-- Foco do app: só questões, alternativas, gabaritos e explicações (sem aulas/flashcards/trilhas). Expansão de conteúdo encerrada (9.259 aptas).
+- ~~Foco do app: só questões~~ **SUPERADO em 11/12/2026** (ver "Decisão de produto 11/12"). Expansão de questões encerrada (9.259 aptas).
 - Implementado: "Continuar com Google/Apple" em Entrar e Criar conta (Android, iOS e Web; nativo Apple/iOS e Google/Android, OAuth PKCE nos demais), vinculação segura ao mesmo `user.id`, "Contas conectadas" em Minha conta, cancelamento sem travar, deep link `com.lucasdiogof.aprovaura://login-callback`, pt/en/es, tema claro/escuro. Compila em Web e Android (debug); iOS não compilável neste Windows.
 - Segurança: migrations locais `20261211000100_social_login.sql` e `20261211000200_apple_signin_tokens.sql` (prova de e-mail do provedor, guarda anti pré-sequestro, trial por identidade estável com hash e retenção, inclusive "Ocultar meu e-mail"). Testadas só em Postgres local (41 asserções) — NÃO aplicadas em QA/produção.
 - Concluído nesta rodada: nome pré-preenchido no onboarding; revogação do token Apple na exclusão (`apple-token-store` + `delete-account`, Deno 3 testes, não testado contra a Apple real); 5 falhas antigas da suíte corrigidas (fake de auth desatualizado; cards da grade de Práticas cortavam texto — altura recalculada e viewport de teste ajustado); suíte completa 1223 testes verdes.
@@ -51,7 +57,7 @@ Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada d
 ## Encerramento da etapa de expansão (30/11/2026)
 
 - **Meta revista:** 10 mil deixou de ser obrigatória; etapa encerrada com **9.259 aptas** (2.609 produção + 6.650 novas publicáveis). Publicadas em produção: 0.
-- **Escopo do app:** apenas questões, alternativas, gabaritos e explicações. Aulas, flashcards, resumos, fichas, trilhas, fórmulas e cursos NÃO serão implementados agora. Pacote teórico do ChatGPT Work preservado, sem integração.
+- ~~**Escopo do app:** apenas questões~~ **SUPERADO em 11/12/2026** pela decisão de produto abaixo.
 - **Gate de fontes refinado** (aprovado pelo dono): cálculo/gramática/idiomas/conceito consolidado dispensam fonte externa se objetivamente verificáveis; normativas, fatos específicos e atribuições continuam bloqueadas (476 bloqueadas de fonte; 483 no total).
 - **Reparos:** 9 rótulos de dificuldade corrigidos por Python e reativados. Demais "ajustar" e 91 em aberto ficam pendentes (custo/benefício).
 - **Pendências humanas:** `docs/content/PENDENCIAS_REVISAO_HUMANA.md` (896 aguardando especialista, bloqueadas, externos, ENEM). Caminho: `docs/content/CAMINHO_10MIL.md`.
