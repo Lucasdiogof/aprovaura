@@ -465,6 +465,7 @@ as $$
            where n.id = s.catalog_node_id)
   from theory_sheets s
   left join theory_sheet_translations t on t.sheet_id = s.id and t.locale = p_locale
+    and coalesce(t.source_version, 0) >= s.content_version  -- traducao desatualizada nao e servida: cai no portugues vigente
   left join user_theory_progress up on up.sheet_id = s.id and up.user_id = auth.uid()
   left join user_theory_favorites uf on uf.sheet_id = s.id and uf.user_id = auth.uid()
   where s.published
@@ -488,7 +489,8 @@ declare
 begin
   select * into s from theory_sheets x where x.slug = p_slug and x.published;
   if not found then return null; end if;
-  select * into t from theory_sheet_translations x where x.sheet_id = s.id and x.locale = p_locale;
+  select * into t from theory_sheet_translations x where x.sheet_id = s.id and x.locale = p_locale
+     and coalesce(x.source_version, 0) >= s.content_version;  -- desatualizada: serve o portugues vigente (requested_locale_served = false)
   select coalesce(nt.title, n.title) into v_node_title
     from catalog_nodes n left join catalog_node_translations nt on nt.catalog_node_id = n.id and nt.locale = p_locale
    where n.id = s.catalog_node_id;
@@ -513,7 +515,8 @@ begin
     'is_read', exists (select 1 from user_theory_progress p where p.sheet_id = s.id and p.user_id = auth.uid() and p.read_at is not null),
     'is_favorite', exists (select 1 from user_theory_favorites f where f.sheet_id = s.id and f.user_id = auth.uid()),
     'requested_locale_served', p_locale = 'pt-BR' or t.sheet_id is not null,
-    'translation_stale', t.sheet_id is not null and coalesce(t.source_version, 0) < s.content_version);
+    'translation_stale', exists (select 1 from theory_sheet_translations x where x.sheet_id = s.id and x.locale = p_locale
+                                  and coalesce(x.source_version, 0) < s.content_version));
 end $$;
 
 drop function if exists list_learning_tracks(text, text, text);  -- retorno ganhou pending_new_steps (reexecucao segura)
@@ -613,6 +616,7 @@ begin
     join catalog_nodes n on n.id = s.catalog_node_id
     left join catalog_node_translations nt on nt.catalog_node_id = n.id and nt.locale = p_locale
     left join theory_sheet_translations st on st.sheet_id = s.id and st.locale = p_locale
+      and coalesce(st.source_version, 0) >= s.content_version
    where p.user_id = auth.uid() and p.read_at is null and p.last_opened_at is not null
      and (p_category is null
           or exists (select 1 from theory_sheet_categories c where c.sheet_id = s.id and c.category = p_category)

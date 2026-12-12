@@ -133,8 +133,11 @@ select t_as(null, 'service_role');
 select content_upsert_theory_sheet('T1', 'ficha-t1', '2e000000-0000-0000-0000-00000000a001', 'Ficha T1', 'corpo v2', p_review_state => 'aprovada', p_published => true);
 select t_ok((select content_version from theory_sheets where id = :'t1') = 2, 'corpo mudou: content_version 2');
 select t_as('2e000000-0000-0000-0000-000000000001', 'authenticated');
-select t_ok((get_theory_sheet('ficha-t1', 'en')->>'translation_stale')::boolean and get_theory_sheet('ficha-t1', 'en')->>'title' = 'Sheet T1'
-  and (get_theory_sheet('ficha-t1', 'en')->>'requested_locale_served')::boolean, 'traducao da v1 sobre ficha v2: translation_stale = true (continua servida)');
+select t_ok((get_theory_sheet('ficha-t1', 'en')->>'translation_stale')::boolean and get_theory_sheet('ficha-t1', 'en')->>'title' = 'Ficha T1'
+  and get_theory_sheet('ficha-t1', 'en')->>'body_md' = 'corpo v2'
+  and not (get_theory_sheet('ficha-t1', 'en')->>'requested_locale_served')::boolean
+  and (select title from list_theory_sheets(null, null, null, 'en', null) where slug = 'ficha-t1') = 'Ficha T1',
+  'traducao da v1 sobre ficha v2: translation_stale = true e serve o portugues vigente (requested_locale_served = false)');
 select t_ok((get_theory_sheet('ficha-t1', 'pt-BR')->>'translation_stale')::boolean is false, 'pt-BR nunca e stale');
 select t_as(null, 'service_role');
 select content_upsert_theory_translation('T1', 'en', 'Sheet T1', 'body v2', 2);

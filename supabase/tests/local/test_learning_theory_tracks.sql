@@ -143,6 +143,11 @@ select t_ok((select count(*) from list_theory_sheets(p_catalog_node_id => '1e000
 select t_ok((select count(*) from list_theory_sheets(p_kind => 'resumo')) = 1 and (select count(*) from list_theory_sheets(p_subject => 'outra')) = 0, 'filtros kind/subject');
 select t_ok((select count(*) from list_theory_sheets(p_category => 'concurso')) = 3 and (select count(*) from list_theory_sheets(p_category => 'enem')) = 4,
   'categoria: ficha so-enem some em concurso; sem categoria e neutra');
+-- a ficha foi para v3: a traducao v1 esta desatualizada e NAO e servida (cai no portugues vigente)
+select t_ok((select title from list_theory_sheets(p_locale => 'en') where slug = 'ficha-raiz-1') = 'Ficha 1', 'list: traducao desatualizada cai no portugues');
+select t_as(null, 'service_role');
+select content_upsert_theory_translation('S1', 'en', 'Sheet 1', 'body 1', 3);
+select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 select t_ok((select title from list_theory_sheets(p_locale => 'en') where slug = 'ficha-raiz-1') = 'Sheet 1'
   and (select title from list_theory_sheets(p_locale => 'en') where slug = 'ficha-raiz-2') = 'Ficha 2', 'list: traducao en com fallback pt-BR por ficha');
 select t_ok((select node_title from list_theory_sheets() where slug = 'ficha-raiz-1') = 'Raiz' and (select node_title from list_theory_sheets(p_locale => 'en') where slug = 'ficha-raiz-1') = 'Root'

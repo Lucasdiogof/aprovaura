@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Onde o diário de revisões (um JSON por dono) é lido e gravado. O diário é o
@@ -61,11 +63,31 @@ class MigratingJournalBackend implements FlashcardJournalBackend {
   final TransactionalKv _primary;
   final SharedPreferences _legacy;
 
+  /// Os dois armazenamentos só coexistem se houve gravação no antigo DEPOIS da
+  /// última no novo (IndexedDB indisponível numa sessão e de volta na seguinte):
+  /// devolve a união dos eventos pendentes, para nenhuma avaliação sumir.
   @override
   Future<String?> read(String owner) async {
     await _legacy.reload();
-    return await _primary.get(owner) ??
-        _legacy.getString('$flashcardJournalPrefix$owner');
+    final fresh = await _primary.get(owner);
+    final old = _legacy.getString('$flashcardJournalPrefix$owner');
+    if (fresh == null || old == null) return fresh ?? old;
+    final a = jsonDecode(fresh) as Map<String, dynamic>;
+    final b = jsonDecode(old) as Map<String, dynamic>;
+    final seen = {for (final e in a['pending'] as List) (e as Map)['id']};
+    return jsonEncode({
+      ...a,
+      ...b,
+      'pending': [
+        ...a['pending'] as List,
+        for (final e in b['pending'] as List)
+          if (!seen.contains((e as Map)['id'])) e,
+      ],
+      'rejected': {
+        ...Map<String, dynamic>.from(a['rejected'] as Map),
+        ...Map<String, dynamic>.from(b['rejected'] as Map),
+      },
+    });
   }
 
   @override

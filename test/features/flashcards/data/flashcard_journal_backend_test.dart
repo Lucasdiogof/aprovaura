@@ -79,4 +79,33 @@ void main() {
     expect(kv.m, isEmpty);
     expect(prefs.getString(key), isNull);
   });
+
+  test(
+    'IndexedDB indisponivel numa sessao e de volta na seguinte: nenhuma avaliacao some',
+    () async {
+      // Sessao 1 (IndexedDB ok): evento pendente "ev-idb" gravado no novo armazenamento.
+      kv.m['mig-A'] =
+          '{"pending":[{"id":"ev-idb","flashcard_id":"FC-x-2","grade":3,"reviewed_at":"2027-01-01T09:00:00.000Z","content_version":1,"owner_id":"mig-A"}],"rejected":{}}';
+      // Sessao 2 (sem IndexedDB): avaliacao "old-1" caiu no armazenamento antigo.
+      final b = MigratingJournalBackend(kv, prefs);
+      final merged = await b.read('mig-A');
+      expect(merged, contains('ev-idb'));
+      expect(merged, contains('old-1'));
+      // Sessao 3 (IndexedDB de volta): a primeira gravacao grava a uniao e limpa o antigo.
+      final store = FlashcardOfflineStore(prefs, 'mig-A', journal: b);
+      expect(
+        [for (final e in await store.pending()) e.id],
+        ['ev-idb', 'old-1'],
+      );
+      await store.reconcile(
+        const FlashcardReviewReceipt(
+          accepted: {},
+          duplicates: {},
+          rejected: {},
+        ),
+      );
+      expect(prefs.getString(key), isNull);
+      expect(kv.m['mig-A'], allOf(contains('ev-idb'), contains('old-1')));
+    },
+  );
 }
