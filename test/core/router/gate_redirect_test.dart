@@ -14,12 +14,15 @@ void main() {
     expect(r(AccessGate.paywall, '/minha-assinatura'), isNull);
   });
 
-  test('gate suave: sem acesso a Home segue aberta; verificando volta a ela', () {
-    expect(r(AccessGate.paywall, '/home'), isNull);
-    expect(r(AccessGate.paywall, '/onboarding'), isNull);
-    expect(r(AccessGate.paywall, '/verificando', to: '/home'), '/home');
-    expect(r(AccessGate.paywall, '/verificando'), '/home');
-  });
+  test(
+    'gate suave: sem acesso a Home segue aberta; verificando volta a ela',
+    () {
+      expect(r(AccessGate.paywall, '/home'), isNull);
+      expect(r(AccessGate.paywall, '/onboarding'), isNull);
+      expect(r(AccessGate.paywall, '/verificando', to: '/home'), '/home');
+      expect(r(AccessGate.paywall, '/verificando'), '/home');
+    },
+  );
 
   test('portal nunca é barrado pelo paywall', () {
     expect(r(AccessGate.paywall, '/partners/finance'), isNull);

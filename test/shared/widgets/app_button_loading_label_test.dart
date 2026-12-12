@@ -29,7 +29,9 @@ void main() {
     expect(taps, 0);
   });
 
-  testWidgets('loader grande cresce em tela grande, com limite', (tester) async {
+  testWidgets('loader grande cresce em tela grande, com limite', (
+    tester,
+  ) async {
     Future<double> sizeAt(Size s) async {
       tester.view.physicalSize = s;
       tester.view.devicePixelRatio = 1;

@@ -87,9 +87,7 @@ void main() {
         ],
       });
       expect(c.isEnabled(PayProvider.apple), isTrue);
-      expect(c.catalog.map((o) => o.productId), [
-        'aprovaura_premium_annual',
-      ]);
+      expect(c.catalog.map((o) => o.productId), ['aprovaura_premium_annual']);
     });
 
     test('resposta vazia: sem catálogo e sem provedores', () {
@@ -147,9 +145,7 @@ void main() {
       // Limpar dados de usuário não toca chaves antigas nem de outros prefixos.
       await cache.clearUserData();
       expect(
-        (await SharedPreferences.getInstance()).getString(
-          'focus_subjects.u1',
-        ),
+        (await SharedPreferences.getInstance()).getString('focus_subjects.u1'),
         isNotNull,
       );
     });
@@ -160,7 +156,10 @@ void main() {
         'content_category.anon': '',
       });
       final prefs = await SharedPreferences.getInstance();
-      expect(ContentCategoryCubit(prefs, () => 'u1').state, ContentCategory.enem);
+      expect(
+        ContentCategoryCubit(prefs, () => 'u1').state,
+        ContentCategory.enem,
+      );
       expect(
         ContentCategoryCubit(prefs, () => null).state,
         ContentCategory.enem,

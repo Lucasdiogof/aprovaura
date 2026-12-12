@@ -9,21 +9,24 @@ import 'package:shared_preferences/shared_preferences.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('chaves legadas desconhecidas e valores inválidos são ignorados', () async {
-    SharedPreferences.setMockInitialValues({
-      'interested_subjects': <String>['Matemática', 'Física'],
-      'preferred_subjects': 'Matemática',
-      'theme_mode': 'valor-que-nao-existe',
-      'app_language': 'klingon',
-    });
-    final theme = ThemeCubit();
-    final locale = LocaleCubit();
-    await pumpEventQueue();
-    expect(theme.state, ThemeMode.system);
-    expect(locale.state, isNotNull);
-    await theme.close();
-    await locale.close();
-  });
+  test(
+    'chaves legadas desconhecidas e valores inválidos são ignorados',
+    () async {
+      SharedPreferences.setMockInitialValues({
+        'interested_subjects': <String>['Matemática', 'Física'],
+        'preferred_subjects': 'Matemática',
+        'theme_mode': 'valor-que-nao-existe',
+        'app_language': 'klingon',
+      });
+      final theme = ThemeCubit();
+      final locale = LocaleCubit();
+      await pumpEventQueue();
+      expect(theme.state, ThemeMode.system);
+      expect(locale.state, isNotNull);
+      await theme.close();
+      await locale.close();
+    },
+  );
 
   test('chaves legadas não interferem nos valores válidos atuais', () async {
     SharedPreferences.setMockInitialValues({

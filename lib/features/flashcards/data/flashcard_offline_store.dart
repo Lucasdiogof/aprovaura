@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:aura/features/flashcards/data/flashcard_tab_lock.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -55,8 +56,17 @@ class FlashcardSavedSession {
 /// the UI advances. One instance per active account; operations serialized
 /// with a process-wide per-owner lock (also covers multiple route instances).
 class FlashcardOfflineStore {
-  FlashcardOfflineStore(this._prefs, this.owner, {bool? reloadBeforeEach})
-    : _reload = reloadBeforeEach ?? kIsWeb;
+  FlashcardOfflineStore(
+    this._prefs,
+    this.owner, {
+    bool? reloadBeforeEach,
+    Future<T> Function<T>(String name, Future<T> Function() action)? tabLock,
+  }) : _reload = reloadBeforeEach ?? kIsWeb,
+       _tabLock = tabLock ?? (kIsWeb ? withTabLock : _noLock);
+  static Future<T> _noLock<T>(String name, Future<T> Function() action) =>
+      action();
+  final Future<T> Function<T>(String name, Future<T> Function() action)
+  _tabLock;
   final SharedPreferences _prefs;
 
   /// Web: other tabs write the same localStorage while this tab keeps an
@@ -98,18 +108,23 @@ class FlashcardOfflineStore {
   });
 
   Future<T> _serial<T>(Future<T> Function() action) {
-    final previous = _tails[owner] ?? Future<void>.value();
-    final result = previous.then((_) async {
-      if (_reload) await _prefs.reload();
-      return action();
-    });
+    // Chain per SharedPreferences instance (= per tab) and owner; the tab lock
+    // then excludes other tabs for the whole reload + read-modify-write.
+    final key = '${identityHashCode(_prefs)}:$owner';
+    final previous = _tails[key] ?? Future<void>.value();
+    final result = previous.then(
+      (_) => _tabLock('aura-fc-journal:$owner', () async {
+        if (_reload) await _prefs.reload();
+        return action();
+      }),
+    );
     final tail = result.then<void>(
       (_) {},
       onError: (Object _, StackTrace __) {},
     );
-    _tails[owner] = tail;
+    _tails[key] = tail;
     tail.whenComplete(() {
-      if (identical(_tails[owner], tail)) _tails.remove(owner);
+      if (identical(_tails[key], tail)) _tails.remove(key);
     });
     return result;
   }
