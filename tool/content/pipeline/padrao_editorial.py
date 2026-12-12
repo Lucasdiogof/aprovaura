@@ -297,12 +297,16 @@ ESTRITO = os.environ.get("AURA_EDITORIAL_ESTRITO") == "1"
 OBJETIVAS = {"caractere_invisivel", "nbsp_espaco", "espaco_duplo", "espaco_antes_pontuacao", "espaco_borda", "maiuscula_alternativa", "ponto_final_frase", "ponto_final_removido"}
 
 
+# Permanente (independe do ambiente): texto comum de alternativa começa com maiúscula; as exceções (código, fórmula, símbolo, variável) já saem de auditar().
+SEMPRE_ERRO = {"maiuscula_alternativa"}
+
+
 def avaliar(q):
     """(erros, avisos) para o dict do pipeline. Por padrão tudo é AVISO (normalize antes de validar: `padrao_editorial.py normalizar`);
     com AURA_EDITORIAL_ESTRITO=1 as regras objetivas (espaços, caixa inicial, ponto final) REJEITAM."""
     r = auditar(q.get("enunciado", ""), q.get("alternativas", []), q.get("explicacao"), q.get("idioma", "pt-BR"), str(q.get("id", "")))
     err, avi = [], []
-    for c in r: (err if ESTRITO and c in OBJETIVAS else avi).append(f"editorial:{c}")
+    for c in r: (err if c in SEMPRE_ERRO or (ESTRITO and c in OBJETIVAS) else avi).append(f"editorial:{c}")
     return err, avi
 
 
