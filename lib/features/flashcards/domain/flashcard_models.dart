@@ -78,6 +78,8 @@ class FlashcardNodeOverview {
   const FlashcardNodeOverview({
     required this.subject,
     required this.nodeId,
+    required this.nodeTitle,
+    required this.studied,
     required this.total,
     required this.due,
     required this.newAvailable,
@@ -88,14 +90,16 @@ class FlashcardNodeOverview {
       FlashcardNodeOverview(
         subject: json['subject'] as String,
         nodeId: json['catalog_node_id'] as String,
+        nodeTitle: json['node_title'] as String,
+        studied: (json['studied'] as num).toInt(),
         total: (json['total'] as num).toInt(),
         due: (json['due'] as num).toInt(),
         newAvailable: (json['new_available'] as num).toInt(),
         learned: (json['learned'] as num).toInt(),
       );
 
-  final String subject, nodeId;
-  final int total, due, newAvailable, learned;
+  final String subject, nodeId, nodeTitle;
+  final int total, due, newAvailable, learned, studied;
 }
 
 class FlashcardReviewEvent {

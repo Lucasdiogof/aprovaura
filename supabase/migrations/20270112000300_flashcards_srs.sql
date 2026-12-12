@@ -26,6 +26,7 @@ create table public.flashcards (
 );
 create index flashcards_node_published_idx on public.flashcards(catalog_node_id,id) where published;
 create index flashcards_subject_published_idx on public.flashcards(subject,id) where published;
+create index flashcards_published_id_idx on public.flashcards(id) where published;
 create table public.flashcard_categories (
   flashcard_id text not null references public.flashcards(id) on delete cascade,
   category text not null references public.content_categories(code),
@@ -373,14 +374,29 @@ create function public.get_flashcard_overview(p_category text default null,p_loc
 language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
 declare u uuid:=app_private.flashcard_require_access(); result jsonb;
 begin
- select coalesce(jsonb_agg(to_jsonb(q) order by q.subject,q.catalog_node_id),'[]') into result from (
- select f.subject,f.catalog_node_id,count(*) as total,
- count(*) filter(where not s.suspended and s.due_at<=now()) as due,
- count(*) filter(where s.flashcard_id is null) as new_available,
- count(*) filter(where s.state='review' and not s.suspended) as learned
- from public.flashcards f left join public.user_flashcard_state s on s.user_id=u and s.flashcard_id=f.id
- where f.published and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
- group by f.subject,f.catalog_node_id) q;
+ -- Aggregate published totals independently of sparse user progress; no
+ -- lookup of a user's state for every published card. Both sides join at node granularity.
+ with totals as (
+   select f.subject,f.catalog_node_id,count(*) as total
+   from public.flashcards f where f.published and
+   (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
+   group by f.subject,f.catalog_node_id
+ ), personal as (
+   select f.catalog_node_id,count(*) as interacted,
+   count(*) filter(where s.first_reviewed_at is not null) as studied,
+   count(*) filter(where not s.suspended and s.due_at<=now()) as due,
+   count(*) filter(where s.state='review' and not s.suspended) as learned
+   from public.user_flashcard_state s join public.flashcards f on f.id=s.flashcard_id and f.published
+   where s.user_id=u and (p_category is null or exists(select 1 from public.flashcard_categories c where c.flashcard_id=f.id and c.category=p_category))
+   group by f.catalog_node_id
+ )
+ select coalesce(jsonb_agg(jsonb_build_object('subject',a.subject,'catalog_node_id',a.catalog_node_id,
+ 'node_title',coalesce(tr.title,n.title),'total',a.total,'due',coalesce(p.due,0),
+ 'new_available',a.total-coalesce(p.interacted,0),'studied',coalesce(p.studied,0),'learned',coalesce(p.learned,0))
+ order by a.subject,coalesce(tr.title,n.title),a.catalog_node_id),'[]') into result
+ from totals a join public.catalog_nodes n on n.id=a.catalog_node_id
+ left join public.catalog_node_translations tr on tr.catalog_node_id=n.id and tr.locale=p_locale
+ left join personal p on p.catalog_node_id=a.catalog_node_id;
  return result;
 end $$;
 

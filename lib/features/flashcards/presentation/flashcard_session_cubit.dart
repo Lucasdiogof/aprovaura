@@ -41,6 +41,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       if(uid!=_store?.owner) invalidate(AuthFailure());
     });
     _access=runtime.access.stream.listen(_accessChanged);
+    _language=runtime.repository.localeChanges.listen((l) {if(l!=_locale) invalidate(AuthFailure());});
     runtime.monitor.addListener(_connectionChanged);
   }
   final FlashcardRuntime runtime;
@@ -51,6 +52,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   final String Function() _eventId;
   late final StreamSubscription<String?> _account;
   late final StreamSubscription<AccessState> _access;
+  late final StreamSubscription<String> _language;
   FlashcardSavedSession? _session;
   int _generation=0;
   bool _busy=false;
@@ -62,7 +64,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   bool get _allowed => _same && runtime.allowed(_store!.owner,offline:!runtime.monitor.isOnline);
   void _accessChanged(AccessState s) {
     if(!_same) {invalidate(AuthFailure()); return;}
-    if(_checking || s.loading) return;
+    if(_checking || s.loading || (!runtime.monitor.isOnline && _busy)) return;
     if(!runtime.allowed(_store!.owner,offline:!runtime.monitor.isOnline)) {
       invalidate(PremiumRequiredFailure());
     }
@@ -148,7 +150,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       if(_allowed) {_session=s.cursor(s.index,true); _show();}
     } catch (_) {
       if(_allowed) _show(failure:UnexpectedFailure());
-    } finally {_busy=false;}
+    } finally {_busy=false; if(_same && !_allowed) unawaited(load());}
   }
 
   Future<void> grade(FlashcardGrade grade) async {
@@ -168,7 +170,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       if(_allowed) _show(failure:UnexpectedFailure());
     } finally {
       _busy=false;
-      if(_same && !_allowed) invalidate(PremiumRequiredFailure());
+      if(_same && !_allowed) unawaited(load());
     }
   }
 
@@ -187,6 +189,6 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   Future<void> close() async {
     _invalidated=true;_generation++;_session=null;
     runtime.monitor.removeListener(_connectionChanged);
-    await _account.cancel(); await _access.cancel(); await super.close();
+    await _account.cancel(); await _access.cancel(); await _language.cancel(); await super.close();
   }
 }

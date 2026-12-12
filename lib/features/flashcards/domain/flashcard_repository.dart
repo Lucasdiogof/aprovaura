@@ -5,6 +5,7 @@ abstract interface class FlashcardRepository {
   String? get userId;
   Stream<String?> get accountChanges;
   String get locale;
+  Stream<String> get localeChanges;
   Future<Result<bool>> validateSession(List<Flashcard> cards);
   Future<Result<Map<String,dynamic>>> stats({String? category});
   Future<Result<List<Flashcard>>> session(FlashcardScope scope);

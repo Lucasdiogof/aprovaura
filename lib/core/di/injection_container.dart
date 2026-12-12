@@ -83,7 +83,7 @@ void registerSupabaseDependencies() {
   );
   sl.registerLazySingleton<OfflineCache>(() => OfflineCache(sl()));
   sl.registerLazySingleton<FlashcardRepository>(() => FlashcardRepositoryImpl(sl(),sl()));
-  sl.registerLazySingleton<FlashcardRuntime>(() => FlashcardRuntime(sl(),sl(),sl(),sl()));
+  sl.registerLazySingleton<FlashcardRuntime>(() => FlashcardRuntime(sl(),sl(),sl(),sl(),sl()));
   sl.registerLazySingleton<ConnectionMonitor>(() => ConnectionMonitor(sl()));
   sl.registerLazySingleton<PendingSyncQueue>(
     () => PendingSyncQueue(sl(), sl()),

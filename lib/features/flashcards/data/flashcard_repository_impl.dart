@@ -17,6 +17,9 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
   String get locale => _locale.state.databaseLocale;
 
   @override
+  Stream<String> get localeChanges => _locale.stream.map((l)=>l.databaseLocale).distinct();
+
+  @override
   Future<Result<bool>> validateSession(List<Flashcard> cards) => _call(
     'validate_flashcard_session',
     {'p_cards': cards.map((c)=>c.identity).toList(), 'p_locale': locale},
