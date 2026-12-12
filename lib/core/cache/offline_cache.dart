@@ -102,78 +102,7 @@ class OfflineCache {
   Future<void> clearProtectedContent() async {
     final prefixes = [for (final p in _protectedPrefixes) publicKey(p)];
     for (final key in _prefs.getKeys().toList()) {
-      if (RegExp(r'^offline\.v1\.usr\.[^.]+\.fc\.session
-          prefixes.any((p) => key == '$_indexPrefix$p')) {
-        await _prefs.remove(key);
-      }
-    }
-  }
-
-  /// Saved questions belong to one content version of the server (it moves
-  /// when questions are published, removed, quarantined or changed). When the
-  /// server reports another one, what was saved may include a question that
-  /// no longer exists, so it is dropped; the first version seen only records.
-  Future<void> syncContentVersion(int? serverVersion) async {
-    if (serverVersion == null) return;
-    final known = _prefs.getInt(_contentVersionKey);
-    if (known == serverVersion) return;
-    if (known != null) await clearProtectedContent();
-    await _prefs.setInt(_contentVersionKey, serverVersion);
-  }
-
-  /// Removes every personal entry (all accounts). Public content stays.
-  Future<void> clearUserData() async {
-    for (final key in _prefs.getKeys().toList()) {
-      if (key.startsWith(_userPrefix)) await _prefs.remove(key);
-    }
-  }
-
-  /// Flashcard review journal contains no card bodies; keep it on logout,
-  /// purge only when the account is deleted. Owner must be captured before
-  /// the deletion request changes the auth session.
-  Future<void> clearFlashcardJournal(String userId) async {
-    await _prefs.remove('offline.v1.fc.journal.$userId');
-  }
-
-  /// Every full key that starts with [prefix] (used to find saved decks).
-  List<String> keysWithPrefix(String prefix) => [
-    for (final key in _prefs.getKeys())
-      if (key.startsWith(prefix)) key,
-  ];
-
-  /// Network first, saved copy as the fallback: returns fresh [fetch] rows
-  /// (and saves them) or, when the failure is the connection itself, the
-  /// last saved rows under [fullKey]. Any other failure (server refused,
-  /// unexpected) is returned as is, so real errors are never hidden behind
-  /// stale data. Empty answers are returned but not saved.
-  Future<Result<List<Map<String, dynamic>>>> rowsWithFallback(
-    String fullKey,
-    Future<List<dynamic>> Function() fetch, {
-    Duration timeout = kRequestTimeout,
-  }) async {
-    try {
-      final rows = (await fetch().timeout(
-        timeout,
-      )).cast<Map<String, dynamic>>();
-      if (rows.isNotEmpty) await write(fullKey, rows);
-      return Success(rows);
-    } catch (error) {
-      final failure = failureFromError(error);
-      if (isConnectionFailure(failure)) {
-        final raw = read(fullKey);
-        if (raw is List && raw.isNotEmpty) {
-          try {
-            return Success([
-              for (final row in raw) Map<String, dynamic>.from(row as Map),
-            ]);
-          } catch (_) {}
-        }
-      }
-      return Error(failure);
-    }
-  }
-}
-).hasMatch(key) ||
+      if ((key.startsWith(_userPrefix) && key.endsWith('.fc.session')) ||
           prefixes.any(key.startsWith) ||
           prefixes.any((p) => key == '$_indexPrefix$p')) {
         await _prefs.remove(key);
@@ -198,6 +127,11 @@ class OfflineCache {
     for (final key in _prefs.getKeys().toList()) {
       if (key.startsWith(_userPrefix)) await _prefs.remove(key);
     }
+  }
+
+  /// Review journal contains no protected body; survives logout, not deletion.
+  Future<void> clearFlashcardJournal(String userId) async {
+    await _prefs.remove('offline.v1.fc.journal.$userId');
   }
 
   /// Every full key that starts with [prefix] (used to find saved decks).
