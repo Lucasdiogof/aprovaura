@@ -46,3 +46,9 @@ Lock entre abas Web (Web Locks, 400/400 em Chrome real); critérios verificávei
 
 ## Fechamento da frente (12/12/2026)
 Lock Web com fallback seguro (lease em localStorage que FALHA em vez de seguir sem exclusão) e pausa de 15 ms dentro do lock; prova em Chrome real com o código do app (149/299 sem lock; 299 em 16/16 rodadas com lock); diário pré-existente preservado; consultas do painel e do Memorizar medidas (Memorizar agora 1 consulta por abertura); QA com GoTrue+PostgREST reais (14/14) e teste Dart de contrato; `test_apply_to_db.py` explicado (fixture, não regressão). Detalhes e pendências reais em `FLASHCARDS_HOMOLOGACAO_LOCAL.md`.
+
+## Acabamento (12/12)
+- Hub compacto (ações lado a lado, desempenho antes das matérias), pergunta em destaque (`TheoryMarkdown.scale`), notas coloridas com ícone (error/warning/success + azul local, sem token info), CTA "Ver assinatura" no bloqueio Premium (`/assinatura`).
+- Histórico: datas no idioma do app (o harness não definia `locale`; o app já definia). Testes de idioma/fallback em `flashcard_locale_test.dart`.
+- Diário Web agora em IndexedDB (`flashcard_idb_web.dart`) com migração do diário antigo de localStorage (`MigratingJournalBackend`): grava, lê de volta e só então apaga a chave antiga; gravação não confirmada lança. Prova com 2 abas reais (`tool/device_probe/web_probe_journal.dart`): 10/10 rodadas, pending == avaliações confirmadas (60).
+- Não feito: app autenticado no emulador contra Auth/PostgREST locais (exige proxy /auth/v1,/rest/v1 + APK + semeadura); segue só o probe e o teste de contrato real.

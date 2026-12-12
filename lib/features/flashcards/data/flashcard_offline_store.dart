@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:aura/features/flashcards/data/flashcard_idb.dart';
+import 'package:aura/features/flashcards/data/flashcard_journal_backend.dart';
 import 'package:aura/features/flashcards/data/flashcard_tab_lock.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -61,13 +63,25 @@ class FlashcardOfflineStore {
     this.owner, {
     bool? reloadBeforeEach,
     Future<T> Function<T>(String name, Future<T> Function() action)? tabLock,
-  }) : _reload = reloadBeforeEach ?? kIsWeb,
+    FlashcardJournalBackend? journal,
+  }) : _journalBackend = journal ?? _defaultJournal(_prefs),
+       _reload = reloadBeforeEach ?? kIsWeb,
        _tabLock = tabLock ?? (kIsWeb ? withTabLock : _noLock);
   static Future<T> _noLock<T>(String name, Future<T> Function() action) =>
       action();
   final Future<T> Function<T>(String name, Future<T> Function() action)
   _tabLock;
   final SharedPreferences _prefs;
+  final FlashcardJournalBackend _journalBackend;
+
+  /// Web: IndexedDB (transacional, consistente entre abas) com migração do
+  /// diário antigo; demais plataformas e Web sem IndexedDB: SharedPreferences.
+  static FlashcardJournalBackend _defaultJournal(SharedPreferences prefs) {
+    final kv = kIsWeb ? openFlashcardKv() : null;
+    return kv == null
+        ? PrefsJournalBackend(prefs)
+        : MigratingJournalBackend(kv, prefs);
+  }
 
   /// Web: other tabs write the same localStorage while this tab keeps an
   /// in-memory copy; without a refresh a read-modify-write of the journal
@@ -76,14 +90,13 @@ class FlashcardOfflineStore {
   final bool _reload;
   final String owner;
   static final Map<String, Future<void>> _tails = {};
-  static const journalPrefix = 'offline.v1.fc.journal.';
+  static const journalPrefix = flashcardJournalPrefix;
   static final Set<String> _deletedOwners = {};
   static String deckPrefixFor(String owner) =>
       'offline.v1.usr.$owner.fc.session.';
   static String deckKeyFor(String owner, String locale, String id) =>
       '${deckPrefixFor(owner)}$locale.$id';
   String _deckKey(String locale, String id) => deckKeyFor(owner, locale, id);
-  String get _journalKey => '$journalPrefix$owner';
   static const prefsPrefix = 'offline.v1.fc.prefs.';
   static const rrPrefix = 'offline.v1.fc.rr.';
 
@@ -140,10 +153,10 @@ class FlashcardOfflineStore {
     return result;
   }
 
-  Map<String, dynamic> _journal() {
+  Future<Map<String, dynamic>> _readJournal() async {
     if (_deletedOwners.contains(owner))
       throw StateError('flashcard_account_deleted');
-    final raw = _prefs.getString(_journalKey);
+    final raw = await _journalBackend.read(owner);
     if (raw == null)
       return {'pending': <Object>[], 'rejected': <String, dynamic>{}};
     // A corrupt journal is NOT silently replaced; stop and surface a failure.
@@ -156,22 +169,14 @@ class FlashcardOfflineStore {
   Future<void> _writeJournal(Map<String, dynamic> j) async {
     if (_deletedOwners.contains(owner))
       throw StateError('flashcard_account_deleted');
-    try {
-      if (!await _prefs.setString(_journalKey, jsonEncode(j)))
-        throw StateError('flashcard_journal_write_failed');
-    } catch (_) {
-      // SharedPreferences updates its in-memory cache optimistically. Reload
-      // before treating an uncertain write as committed or retrying.
-      await _prefs.reload();
-      rethrow;
-    }
+    await _journalBackend.write(owner, jsonEncode(j));
   }
 
   Future<FlashcardSavedSession?> readSession(
     String locale, {
     FlashcardScope? scope,
   }) => _serial(() async {
-    final j = _journal();
+    final j = await _readJournal();
     final cursor = j['cursor'];
     if (cursor is! Map || cursor['locale'] != locale || cursor['id'] is! String)
       return null;
@@ -222,7 +227,7 @@ class FlashcardOfflineStore {
       throw StateError('flashcard_cache_write_failed');
     try {
       if (!allowed()) throw StateError('flashcard_access_revoked');
-      final j = _journal();
+      final j = await _readJournal();
       j['cursor'] = {
         'id': session.id,
         'locale': session.locale,
@@ -235,7 +240,7 @@ class FlashcardOfflineStore {
     } catch (_) {
       // If the journal was actually committed before an uncertain write
       // result, keep the deck for recovery (only if still authorized).
-      final current = _journal()['cursor'];
+      final current = (await _readJournal())['cursor'];
       if (!allowed() || current is! Map || current['id'] != session.id)
         await _prefs.remove(key);
       rethrow;
@@ -249,7 +254,7 @@ class FlashcardOfflineStore {
   });
 
   Future<void> reveal(FlashcardSavedSession session) => _serial(() async {
-    final j = _journal();
+    final j = await _readJournal();
     _checkCursor(j, session);
     j['cursor'] = {
       ...Map<String, dynamic>.from(j['cursor'] as Map),
@@ -276,7 +281,7 @@ class FlashcardOfflineStore {
   }) => _serial(() async {
     if (!allowed() || event.ownerId != owner)
       throw StateError('flashcard_access_revoked');
-    final j = _journal();
+    final j = await _readJournal();
     _checkCursor(j, session);
     final pending = List<Object?>.from(j['pending'] as List);
     if (pending.length >= 10000)
@@ -301,21 +306,23 @@ class FlashcardOfflineStore {
     await _writeJournal(j);
   });
 
-  Future<List<FlashcardReviewEvent>> pending() => _serial(
-    () async => [
-      for (final p in _journal()['pending'] as List)
+  Future<List<FlashcardReviewEvent>> pending() => _serial(() async {
+    final j = await _readJournal();
+    return [
+      for (final p in j['pending'] as List)
         FlashcardReviewEvent.fromJson(Map<String, dynamic>.from(p as Map)),
-    ],
-  );
+    ];
+  });
 
   Future<Map<String, dynamic>> rejected() => _serial(
-    () async => Map<String, dynamic>.from(_journal()['rejected'] as Map),
+    () async =>
+        Map<String, dynamic>.from((await _readJournal())['rejected'] as Map),
   );
 
   /// Remove only explicit acknowledgements. Permanent failures go into a
   /// visible rejection ledger, never silently dropped or retried forever.
   Future<void> reconcile(FlashcardReviewReceipt receipt) => _serial(() async {
-    final j = _journal();
+    final j = await _readJournal();
     final rejected = Map<String, dynamic>.from(j['rejected'] as Map);
     final remaining = <Object?>[];
     for (final raw in j['pending'] as List) {
@@ -354,7 +361,7 @@ class FlashcardOfflineStore {
   }
 
   Future<void> complete(FlashcardSavedSession session) => _serial(() async {
-    final cursor = _journal()['cursor'];
+    final cursor = (await _readJournal())['cursor'];
     if (cursor is Map &&
         cursor['id'] == session.id &&
         (cursor['index'] as int) >= session.cards.length) {
@@ -363,7 +370,7 @@ class FlashcardOfflineStore {
   });
   Future<bool> hasRecorded(String sessionId, String eventId) =>
       _serial(() async {
-        final cursor = _journal()['cursor'];
+        final cursor = (await _readJournal())['cursor'];
         return cursor is Map &&
             cursor['id'] == sessionId &&
             (cursor['ratings'] as List? ?? const []).any(
@@ -380,8 +387,7 @@ class FlashcardOfflineStore {
       for (final k in _prefs.getKeys().toList()) {
         if (k.startsWith('$rrPrefix$owner.')) await _prefs.remove(k);
       }
-      if (!await _prefs.remove(_journalKey))
-        throw StateError('flashcard_journal_delete_failed');
+      await _journalBackend.delete(owner);
     });
   }
 }
