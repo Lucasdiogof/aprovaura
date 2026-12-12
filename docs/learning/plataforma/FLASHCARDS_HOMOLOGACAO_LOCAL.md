@@ -34,7 +34,10 @@ Meta de 200 ms: **atingida** para sessão (mista/nova), histórico e `due_summar
 
 ### Persistência offline
 - Android: o diário usa `SharedPreferences` com `commit()` síncrono (verificado no plugin 2.5.5), então fechamento abrupto e force-stop não perdem eventos já gravados. Um lock serial por conta protege read-modify-write no processo.
-- Web com várias abas: cada operação do diário roda dentro de `navigator.locks` (Web Locks, import condicional; sem a API, cai para o lock serial + `reload()` anterior). Teste em Chrome real com duas abas escrevendo ao mesmo tempo: **206/400** escritas sobreviviam sem lock e **400/400** com lock (`tool/perf/web_tabs_race.html`). Testes Dart com lock simulado e latência aleatória: gravação×sincronização, mesma carta avaliada duas vezes (só uma vence), recibos fora de ordem, aba fechada no meio da sincronização, logout×avaliação e troca de conta (25 rodadas cada).
+- Web com várias abas: toda operação do diário roda dentro de `navigator.locks` (Web Locks, exclusivo; import condicional). **Sem a API** (navegador antigo ou origem sem HTTPS) usa um *lease* em `localStorage` (`flashcard_lease_lock.dart`) e, se não obtiver o lease em 5 s, **lança `flashcard_lock_unavailable`**: a avaliação falha de forma visível e nunca segue sem exclusão (sem perda silenciosa). O lease é melhor esforço (localStorage não tem compare-and-swap); 3 abas × 15 operações em Dart sem perda de atualização.
+  - Descoberta na prova em Chrome real: só o lock deixava passar ~1 perda a cada ~8 rodadas, porque o `localStorage` propaga entre processos do navegador de forma assíncrona. A correção é segurar o lock 15 ms depois de cada operação (propagação). Resultado com a implementação real do app (`FlashcardOfflineStore.nextRoundRobin` → `_serial` → `withTabLock`, sonda `tool/device_probe/web_probe.dart`, duas abas, 2×150 operações por rodada, esperado 299): **sem lock 149**; lock sem a pausa: 299 ×7 e 298 ×1 (de 8); **lock com a pausa: 299 em 16/16 rodadas**. O experimento antigo `tool/perf/web_tabs_race.html` (206/400 → 400/400) usava localStorage e `navigator.locks` isolados; foi substituído por esta prova com o código do app.
+  - Limite aceito: sem o lock/lease a Web ainda tem a janela de corrida do `localStorage`; a solução definitiva seria migrar o diário para IndexedDB (fora do escopo, sem nova dependência).
+  - Migração do diário local existente: o formato e as chaves (`offline.v1.fc.journal.<dono>`, `pending`/`rejected`/`cursor`) **não mudaram** desde o commit 7bac991a; teste com um diário no formato antigo (pendentes + rejeitado) lido pelo store com lock, reconciliado, sem perder a rejeição.
 - Testes novos: timeout/offline mantém os eventos; resposta parcial retira só o UUID confirmado; resposta de duplicado confirma; rejeição permanente fica visível e nunca some; perda de Premium apaga os cartões e preserva as revisões; logout apaga o baralho e devolve a fila ao mesmo usuário; outra conta nunca vê fila nem baralho; preferências por conta, com limites, e apagadas com a conta; duas abas Web (com e sem recarga).
 - Emulador Android (Medium_Phone, porta 5590) com `tool/device_probe/probe.dart` (dados sintéticos): 3 avaliações offline, `adb shell am force-stop`, reabertura → sessão retomada no cartão 4, os 3 UUIDs idênticos e na ordem, outro dono sem sessão nem fila, conclusão offline (5 pendentes), recibo parcial (1 aceito, 1 duplicado, 1 rejeitado visível, 2 permanecem) e perda de acesso apagando o baralho e mantendo a fila. Não coberto em aparelho: expiração de grant com a tela aberta, volta do segundo plano, troca de idioma e despublicação (cobertos só por testes Dart do runtime/cubit); aparelho físico e iOS não testados.
 
@@ -45,11 +48,40 @@ Meta de 200 ms: **atingida** para sessão (mista/nova), histórico e `due_summar
 - **Preferências**: cartões por sessão (5–100, padrão 20) e novos por dia (0–50, padrão 10), por conta; o servidor continua limitando.
 - **Editorial (painel `/partners/flashcard-review`)**: lista paginada (20, por chave), filtros por estado/matéria/idioma, Markdown + LaTeX, referências, histórico de versões e de traduções, aprovar/retirar a versão exata exibida (confirmação), aprovação de tradução independente, tradução desatualizada sinalizada e não aprovável; só RPCs `admin_*` autenticadas, sem aprovação automática por IA.
 
+### Critério de conclusão das etapas `flashcards` e `error_review` (implementado e testado no banco)
+Fonte única: `app_private.study_step_status(user, step)`; o cliente só lê (`get_study_step_status`) e pede (`complete_study_step`). A conclusão **não** acontece por abrir tela, revelar resposta, ver histórico, estado vazio, sessão abandonada ou evento inválido; **não dá XP e não altera a sequência** (`register_activity_completion` não é chamado).
+
+| Tipo | Estado | Regra |
+|---|---|---|
+| `flashcards` | `unavailable` | nenhum cartão publicado nos tópicos da etapa (etapa vazia nunca conclui) |
+| | `pending` | algum tópico com cartões publicados ainda sem nenhum cartão estudado (cobertura), **ou** total estudado < min(10, publicados disponíveis) |
+| | `met` | todo tópico com cartões tem ≥ 1 estudado **e** total estudado ≥ min(10, disponíveis); "estudado" = primeira revisão válida no log |
+| `error_review` | `unavailable` | etapa sem tópicos/escopo, ou aluno sem nenhuma resposta nos nós da etapa |
+| | `pending` | ao menos uma questão do escopo da etapa cuja última resposta está errada (`is_correct=false`) |
+| | `met` | respondeu ao menos uma e não restou erro pendente no escopo (matérias/tópicos da etapa) |
+
+Proteções: gatilho `user_track_step_progress_study_guard` barra gravar `completed_at` nesses dois tipos sem `met` (inclusive escrita direta do dono) e o evento `theory_done` do cliente (`PT422 study_step_criteria_not_met`); `complete_study_step` é idempotente; só `authenticated`. No cliente o botão "Marcar etapa como concluída" só existe com `state=='met'`.
+
+**Rodízio entre tópicos** (`next_flashcard_node(step)`, só contagens, sem baixar cartões): 1) tópico ainda sem cobertura (primeiro por id); 2) senão o tópico com o vencido mais antigo; 3) senão o de menor proporção estudada que ainda tenha cartões novos; devolve `null` quando não há nada a estudar agora. Tópicos sem cartões publicados são ignorados sem travar a etapa, e nenhum tópico fica ignorado para sempre (rodada 2 do teste vai ao tópico antes ignorado). Sessão interrompida da mesma etapa é retomada antes de consultar o servidor; offline usa rodízio local persistido (`nextRoundRobin`, chave por dono e etapa) e respeita os limites de sessão/diário das preferências.
+
+Resultado do `test_flashcards_trail_steps.sql` (26 asserções, tudo em rollback, PASSARAM): anônimo/etapa de outro tipo; `theory_done` e RPC sem estudo → PT422 e nada gravado; etapa vazia = `unavailable` e não conclui; `error_review` sem histórico e sem escopo = `unavailable`; `next_flashcard_node` em etapa de outro tipo → PT409; rodízio 1 (T1 e T2 sem cobertura → T1) e 2 (T1 coberto parcialmente → T2); cobertura parcial não conclui; cumprido → conclui e é idempotente; sem nada vencido/novo → `null`; outro usuário não herda progresso nem conclui; `error_review` pendente bloqueia e sem pendência conclui; gatilho barra escrita direta; nenhuma linha em `user_streaks`. Suíte SQL completa: 28 grupos PASSARAM.
+
+### QA integrado com Auth/PostgREST reais (local, descartável)
+`supabase/tests/local/real_stack_flashcards.py` sobe Postgres Supabase + **GoTrue real** + **PostgREST real** (Docker, nunca remoto), cria um aluno sintético pelo signup real e chama as RPCs pelo PostgREST com o JWT do aluno: overview, sessão, envio de 5 avaliações (recibo), reenvio idempotente (5 duplicados), stats, histórico, `get_due_summary`, disponibilidade do tópico, `validate_flashcard_session`; o aluno **não** lista a revisão editorial (admin) nem lê a tabela `flashcards`; anônimo bloqueado; com o gate Premium ligado o PostgREST responde **402**. 14/14 verificações. As respostas reais são gravadas e `flashcard_real_contract_test.dart` (com `FC_REAL_OUT=<dir>`; ignorado na suíte oficial) prova que `FlashcardNodeOverview`, `Flashcard`, `FlashcardReviewReceipt`, histórico/stats e o mapeamento do 402 para `PremiumRequiredFailure` leem o formato real. **Isto valida o contrato cliente×servidor, não o aplicativo autenticado rodando num aparelho**: o app completo (login, onboarding, gate comercial, UI) apontado para essa pilha não foi executado; a sonda do emulador testa só o diário local. Painel administrativo com administrador real não foi exercitado pela pilha (só a recusa ao aluno).
+
+### Consultas do painel e do botão Memorizar
+Painel: 1 chamada ao abrir (20 itens), 1 por "Carregar mais", 1 por troca de filtro, 1 por histórico aberto (sob demanda) e 1 (limit 1) para atualizar só o cartão alterado; nenhum carregamento automático de histórico/tradução extra. Botão Memorizar: 1 contagem por abertura da ficha (o leitor reconstrói a cada rolagem; a consulta fica no `State`, teste cobre), sem baixar cartões; falha de rede/plano ⇒ sem botão (o hub explica). Home não consulta nada.
+
+### Limitações do QA visual
+Capturas em testes de widget com repositórios falsos: não usam backend real. A fonte de teste (Roboto + MaterialIcons do SDK) não tem os glifos de matemática, então fórmulas LaTeX aparecem como blocos; o teste não prova a renderização real do KaTeX. Capturas de 390×844 (320 px e fonte 150% em alguns casos), sem teste em tablet/desktop do app do aluno; o painel foi capturado em 1100 px e 390 px. O harness fica fora da suíte oficial (`tool/visual_qa/`, não versionado) para não gerar falhas por golden defasado; ZIP em `C:\dev\backups\fc_visual_qa.zip`.
+
 ### Pendências reais
-1. Aparelho físico e iOS não testados; no emulador só a sonda de durabilidade do diário (ver acima), não o app autenticado.
-2. Capturas visuais feitas com repositórios falsos em teste de widget (fixtures sintéticas; PT/EN/ES, claro/escuro, 320 px, fonte 150%); **não** houve QA com backend local de Auth/PostgREST nem com conteúdo real. Fórmulas aparecem como blocos nas capturas por limitação da fonte de teste.
-3. Aplicação da migração em produção, publicação de conteúdo real, deploy e homologação do painel com um administrador real ficam fora desta etapa.
-4. `test_apply_to_db.py` (importador de teoria) não foi reexecutado contra o banco descartável desta rodada; o importador de flashcards (3 testes) passou.
+1. Aparelho físico e iOS não testados; o aplicativo autenticado não foi executado contra a pilha local (só contrato por HTTP + sonda de durabilidade no emulador).
+2. Expiração do grant com a tela aberta, volta do segundo plano, troca de idioma e despublicação cobertas apenas por testes Dart do runtime/cubit.
+3. Painel editorial não exercitado com administrador real; fórmulas LaTeX não validadas com fonte real.
+4. Web sem Web Locks: lease em localStorage é melhor esforço (falha visível se não obtido); solução definitiva seria IndexedDB.
+5. Aplicar a migração em produção (rollback testado), importar e aprovar conteúdo real, e deploy ficam para a implantação, com autorização.
+6. `test_apply_to_db.py` falhava com `catalog_node_not_found` no banco descartável: **fixture/ambiente**, não regressão (ver `FLASHCARDS_RELATORIO_IMPORTADOR_TEORIA.md`).
 
 
 ## 1. Preparação e dependências
