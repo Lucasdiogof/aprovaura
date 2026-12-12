@@ -101,12 +101,11 @@ Testes: **263 passaram, 1 pulado** (pré-existente), 0 falhas. 6 testes novos do
   - **cores do vídeo:** o `pack_pilot.sh` convertia para YUV depois de o `maskedmerge` negociar YUV, e o vídeo saía escuro e dessaturado (azul médio 193 → 154). Os clipes foram refeitos com `format=rgb24` antes do `yuv420p`;
   - **repouso vivo:** flutuação contínua e suave no palco (±2,5% da altura, leve inclinação), desligada com movimento reduzido;
   - **segundo plano:** o player tira o vídeo da tela ao sair do primeiro plano, libera os decoders depois de um quadro sem ele e, na volta, mostra só o repouso.
-- **Risco aberto (Android, Impeller GLES):** no emulador, ir para o segundo plano no meio do gesto derruba o app (SIGSEGV no raster) em cerca de 1 de 4 tentativas.
-  - Sem o `AnimatedSampler` foram 0 crashes em 8, e com o mascote anterior 0 em 6. A causa é o `Scene.toImageSync` da camada com a textura de vídeo.
-  - A mitigação reduz a janela, mas não elimina o crash.
-  - Aparelhos com Impeller Vulkan (a maioria dos Android 10+) usam outro caminho, ainda não verificado.
-  - **Validar no celular físico** (ir para a tela inicial durante a comemoração, 5 vezes) antes de enviar o AAB.
-  - Se travar, a opção imediata é gerar o AAB com `--dart-define=AURUDO2=false`. A correção definitiva é compor com `ImageFilter.shader`, sem snapshot.
+- **Crash em segundo plano resolvido trocando o formato (12/12):** com o H.264, ir para o segundo plano no meio do gesto derrubava o app (SIGSEGV no raster do Impeller GLES, ~1 em 4). A causa era o `Scene.toImageSync` do `AnimatedSampler` sobre a textura de vídeo.
+  - O app passou a tocar **WebP animado 480 px** (`aurudo2_pilot/webp/`, ~12 MB, versionado) pelo `AurudoClipPlayer`: imagens comuns, sem textura nem snapshot. Vale para Android e iOS.
+  - O H.264 saiu da escada automática (WebP → imagem estática → mascote anterior) e só roda se o laboratório o forçar.
+  - Validação no app real (emulador): 20 interrupções (10 durante o gesto, 2 delas bloqueando a tela, e 10 durante a flutuação), 0 crash do app, nenhum ExoPlayer aberto e memória estável (184–190 MB PSS); temas claro/escuro e movimento reduzido conferidos.
+  - Corrigido junto: o player WebP só atendia o primeiro pedido depois de um ciclo do repouso (5,2 s); agora a comemoração entra na hora.
 
 ## 7. Android físico
 

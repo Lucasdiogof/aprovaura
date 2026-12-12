@@ -455,7 +455,11 @@ void main() {
   });
 
   group('Aurudo2Reaction (palco de resultado e conquistas)', () {
-    setUp(AurudoFormats.reset);
+    setUp(() {
+      AurudoFormats.reset();
+      Aurudo2Reaction.backendOverride = AurudoBackend.stackedVideo;
+    });
+    tearDown(() => Aurudo2Reaction.backendOverride = null);
 
     Widget stage({
       AurudoReactionType type = AurudoReactionType.great,
@@ -568,24 +572,50 @@ void main() {
       expect(fake.alive, 0);
     });
 
-    testWidgets('vídeo indisponível no aparelho: o palco volta ao mascote '
-        'anterior', (tester) async {
-      fake.failing.addAll({'celebrate', 'idle'});
-      await boot(
-        tester,
+    testWidgets('padrão do app: WebP, nenhum decoder de vídeo aberto', (
+      tester,
+    ) async {
+      Aurudo2Reaction.backendOverride = null;
+      await tester.runAsync(() => AurudoFormats.available());
+      await tester.pumpWidget(
         MaterialApp(
           theme: AppTheme.light,
           home: const Center(
-            child: AurudoMascotView(type: AurudoReactionType.great),
+            child: AurudoMascotView(type: AurudoReactionType.perfectFarmAura),
           ),
         ),
       );
-      await settle(tester);
-      expect(find.byType(Aurudo2Reaction), findsNothing);
-      expect(find.byType(AurudoCelebratingAnimation), findsOneWidget);
+      await tester.runAsync(() => Future<void>.delayed(Duration.zero));
+      await tester
+          .pump(); // formato escolhido; o teste não decodifica o WebP animado
+      expect(find.byType(Aurudo2Reaction), findsOneWidget);
+      expect(find.byType(AurudoClipPlayer), findsOneWidget);
+      expect(find.byType(AurudoVideoPlayer), findsNothing);
+      expect(fake.created, isEmpty);
       await leave(tester);
-      expect(fake.alive, 0);
     });
+
+    testWidgets(
+      'Aurudo animado indisponível (só a imagem parada): o palco volta '
+      'ao mascote anterior',
+      (tester) async {
+        Aurudo2Reaction.backendOverride = AurudoBackend.still;
+        await boot(
+          tester,
+          MaterialApp(
+            theme: AppTheme.light,
+            home: const Center(
+              child: AurudoMascotView(type: AurudoReactionType.great),
+            ),
+          ),
+        );
+        await settle(tester);
+        expect(find.byType(Aurudo2Reaction), findsNothing);
+        expect(find.byType(AurudoCelebratingAnimation), findsOneWidget);
+        await leave(tester);
+        expect(fake.alive, 0);
+      },
+    );
 
     testWidgets('segundo plano no meio do gesto libera os decoders; na volta '
         'só o repouso, sem reencenar', (tester) async {

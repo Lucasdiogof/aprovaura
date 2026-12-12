@@ -4,7 +4,7 @@
 #   aurudo2_lab/    laboratório (versionado, fora do pubspec): entradas, aceno, farm, idle_e2
 # Em cada set:
 #   <px>/<clipe>.mp4  H.264 com alfa empilhado (cor em cima, máscara embaixo), 360 e 480 px, sem áudio
-#   webp/<clipe>.webp WebP animado 360 px: fora do git e do bundle (laboratório, estudo da web)
+#   webp/<clipe>.webp WebP animado (piloto 480 px, versionado: é o que o app usa; lab 360 px)
 #   manifest.json     tamanhos, quadros e sha256 (manifest.py)
 # still.webp: quadro 0 do idle, 480 px (último recurso). Versionados desde a fase 9: MP4, still e
 # manifestos. Um checkout limpo compila sem este script;
@@ -25,7 +25,8 @@ pack() { name=$1; src=$2; fps=$3
       "[0:v]scale=$px:$px:flags=area,format=rgba,split=3[c][m][k];[c]format=rgb24,split[rgb][z];[z]lutrgb=r=0:g=0:b=0[black];[k]alphaextract,lut=c0='if(gt(val,0),255,0)',format=rgb24[bin];[black][rgb][bin]maskedmerge[col];[m]alphaextract,format=gray,format=rgb24[mask];[col][mask]vstack,format=rgb24,format=yuv420p" \
       -an -c:v libx264 -profile:v main -crf 23 -preset slow -movflags +faststart "$OUT/$px/$name.mp4"
   done
-  ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -vf "scale=360:360:flags=area" \
+  wpx=360; [ "$OUT" = "$MASCOT/aurudo2_pilot" ] && wpx=480
+  ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -vf "scale=$wpx:$wpx:flags=area" \
     -c:v libwebp_anim -lossless 0 -quality 75 -loop 0 -pix_fmt yuva420p "$OUT/webp/$name.webp"
   echo "$name ok"; }
 pack idle "$F6/e1n_idle" 60

@@ -4,7 +4,7 @@
 
 ## Contexto
 
-O AprovAura (Flutter) tem um mascote novo, o **Aurudo 2.0**, já **ligado por padrão na `main`**. Ele aparece nos resultados de bloco e nas conquistas; na web e com `--dart-define=AURUDO2=false` volta o Aurudo anterior. Foi testado no app real no emulador Android e **nunca rodou no iOS**. A sua tarefa é só **validar e reportar**:
+O AprovAura (Flutter) tem um mascote novo, o **Aurudo 2.0**, já **ligado por padrão na `main`**. Ele aparece nos resultados de bloco e nas conquistas; na web e com `--dart-define=AURUDO2=false` volta o Aurudo anterior. Ele é tocado como **WebP animado (480 px)** pelo `AurudoClipPlayer`, em Android e iOS. O H.264 com alfa empilhado saiu do app em 12/12, porque o `toImageSync` sobre a textura de vídeo derrubava o Android ao ir para o segundo plano. Foi testado no app real no emulador Android e **nunca rodou no iOS**. A sua tarefa é só **validar e reportar**:
 - sem mudar o design;
 - sem regerar clipes;
 - sem merge, push, deploy ou publicação;
@@ -33,15 +33,17 @@ Tudo versionado. Não depende de arquivos temporários nem de modelos de IA.
 - `lib/features/aurudo_lab/aurudo_fase9_lab.dart`: o laboratório (Questões, Conquistas, Resultado 100%, Medição e o interruptor 2.0/atual).
 - `lib/features/aurudo_character/`:
   - `aurudo2_flag.dart` (flag);
-  - `presentation/aurudo_video_player.dart` (player H.264);
-  - `aurudo_character.dart` (escada de formatos);
+  - `presentation/aurudo_clip_player.dart` (player WebP, o do app);
+  - `aurudo_character.dart` (escada de formatos: WebP → imagem estática → mascote anterior);
+  - `presentation/aurudo_video_player.dart` (player H.264, só se o lab forçar);
   - `aurudo_catalog.dart`;
   - `aurudo2_scenes.dart`.
 - `lib/assets/mascot/aurudo2_pilot/`: assets de produção.
-  - `360/` e `480/`: idle, correct, comfort e celebrate em `.mp4`;
+  - `webp/`: idle, correct, comfort e celebrate em WebP animado 480 px (o que o app usa, ~12 MB);
+  - `360/` e `480/`: os mesmos em `.mp4` (só laboratório);
   - `still.webp` e `manifest.json`.
 - Conferência: `python3 tool/aurudo2/e/manifest.py check` (precisa de `ffprobe` só para o `write`).
-- Dependências do player: `video_player 2.14.1` (`video_player_avfoundation`) e `flutter_shaders 0.1.5`. Já estão no `pubspec.lock`.
+- O player WebP usa só o decodificador de imagens do Flutter (`ui.ImageDescriptor`/`Codec`): sem `video_player`, sem textura, sem shader.
 
 ## Build isolado (não substituir o AprovAura do aparelho)
 
@@ -70,21 +72,22 @@ Depois do lab, valide também o **app real** (o mesmo bundle id trocado, para n�
 - ir para o segundo plano no meio do gesto e voltar.
 
 - O profile não roda no simulador. No simulador, use `flutter run -t lib/main_aurudo_fase9.dart` (debug) só para checagem funcional, nunca para desempenho.
-- No Android (Impeller GLES do emulador), ir para o segundo plano no meio do gesto derruba o app em cerca de 1 de 4 tentativas. A causa é o `toImageSync` do `AnimatedSampler` sobre a textura de vídeo. No iOS (Metal), repita esse teste 5 vezes e reporte qualquer crash com o log do Xcode. Não troque a técnica de composição sem pedido.
+- No Android, com o WebP, 20 interrupções no app real (segundo plano e bloqueio de tela, durante o gesto e durante a flutuação) não deram nenhum crash. No iOS, repita 10 vezes (Home e bloqueio) e reporte qualquer crash com o log do Xcode.
 - Ao terminar: `git checkout -- ios/Runner.xcodeproj/project.pbxproj ios/Runner/Info.plist` (desfaz só a sua troca local).
 
 ## O que validar
 
 | Área | Como | Critério |
 |---|---|---|
-| Player H.264 / AVPlayer | Abra Conquistas e troque os chips; abra Resultado 100% | O gesto toca do começo ao fim, volta ao repouso, sem travar; o log `AURUDO_VIDEO na tela … ms` aparece no console do Xcode |
-| AnimatedSampler no Metal (Impeller) | Mesmos palcos | O alfa empilhado recorta certo: sem metade de baixo (máscara cinza) aparecendo, sem desalinhamento entre a cor e a máscara, sem halo escuro na borda |
+| Player WebP | Abra Conquistas e troque os chips; abra Resultado 100% no app real | A comemoração começa logo ao abrir o resultado (não depois de um ciclo do repouso), toca até o fim, volta ao repouso e o Aurudo segue flutuando de leve |
+| Cores e nitidez | Mesmos palcos | Cores vivas (iguais às do Android), sem serrilhado nem borrão no tamanho do resultado |
+| Nenhum vídeo | Console do Xcode | Nenhum AVPlayer criado no app real |
 | Transparência | Tema claro e escuro (Ajustes → Tela) | Nenhuma caixa ou borda preta em volta do Aurudo nos dois temas |
-| Desempenho | Instruments: Time Profiler e Core Animation, com a tela Medição (cerca de 160 s) e depois Conquistas | Anote o primeiro quadro frio e pré-carregado (linhas `AURUDO_BENCH` no console), quadros acima de 16,7 ms e a memória com o palco aberto (até 2 decoders na troca, 1 em repouso) |
-| Fallback | Localmente, renomeie `lib/assets/mascot/aurudo2_pilot/360/celebrate.mp4` e `480/celebrate.mp4` e rode | A reação falha em silêncio e o Aurudo fica no repouso, sem travar; com o idle renomeado, aparece a imagem estática. Desfaça depois. |
+| Desempenho | Instruments: Time Profiler, Core Animation e Allocations com o resultado aberto (gesto + 30 s de repouso) | Quadros acima de 16,7 ms, CPU do decode do WebP e memória com o palco aberto (no emulador Android o app ficou em 184–190 MB PSS, estável) |
+| Fallback | Localmente, renomeie `lib/assets/mascot/aurudo2_pilot/webp/celebrate.webp` e rode | A reação falha em silêncio e o Aurudo fica no repouso; com `webp/idle.webp` renomeado, o resultado mostra o mascote anterior. Desfaça depois. |
 | Segundo plano | No meio de um gesto, vá para a Home e volte | O repouso volta a tocar, sem quadro preto |
 | Movimento reduzido | Ajustes → Acessibilidade → Movimento → Reduzir | Nenhum gesto toca; o Aurudo fica parado no repouso |
-| Áudio | Toque música no app Música e abra o lab | A música não para (os clipes não têm áudio; `mixWithOthers`) |
+| Áudio | Toque música no app Música e abra um resultado | A música não para (WebP não tem áudio) |
 | Rollback | Interruptor 2.0 → atual | O Aurudo de hoje volta na hora |
 
 ## Testes automatizados (rodam no Mac também)
@@ -93,7 +96,7 @@ Depois do lab, valide também o **app real** (o mesmo bundle id trocado, para n�
 flutter test test/features/aurudo_character test/features/aurudo_reaction test/features/questions test/features/onboarding
 ```
 
-No Windows deu: 263 passaram, 1 pulado.
+No Windows deu: 290 passaram, 1 pulado.
 
 ## Entrega esperada
 

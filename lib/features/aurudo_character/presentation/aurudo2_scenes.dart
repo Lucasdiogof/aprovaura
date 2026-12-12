@@ -138,9 +138,13 @@ class Aurudo2Reaction extends StatefulWidget {
   final double size;
   final bool instant;
 
-  /// O vídeo não serve neste aparelho (sem o clipe ou o decoder falhou): o palco volta ao
+  /// O Aurudo animado não carregou (sem o clipe ou o decoder falhou): o palco volta ao
   /// mascote anterior em vez de ficar só na imagem parada.
   final VoidCallback? onUnavailable;
+
+  /// Força o formato do palco (testes da lógica do palco com o player de vídeo simulado).
+  @visibleForTesting
+  static AurudoBackend? backendOverride;
 
   @override
   State<Aurudo2Reaction> createState() => _Aurudo2ReactionState();
@@ -222,8 +226,9 @@ class _Aurudo2ReactionState extends State<Aurudo2Reaction>
         controller: _c,
         size: widget.size,
         maxReady: 1,
+        backend: Aurudo2Reaction.backendOverride,
         onBackend: (b) {
-          if (b != AurudoBackend.stackedVideo) widget.onUnavailable?.call();
+          if (b == AurudoBackend.still) widget.onUnavailable?.call();
         },
       ),
     ),

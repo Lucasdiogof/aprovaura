@@ -49,12 +49,14 @@ void main() {
         AurudoBackend.webp,
         AurudoBackend.still,
       };
-      expect(AurudoCharacter.pick(all), AurudoBackend.stackedVideo);
-      // mobile da fase 9: MP4 + still, sem biblioteca WebP
-      const mobile = {AurudoBackend.stackedVideo, AurudoBackend.still};
+      // o vídeo H.264 nunca entra sozinho (crash do toImageSync no Impeller GLES)
+      expect(AurudoCharacter.pick(all), AurudoBackend.webp);
+      const noWebp = {AurudoBackend.stackedVideo, AurudoBackend.still};
+      expect(AurudoCharacter.pick(noWebp), AurudoBackend.still);
+      // laboratório forçou o vídeo e ele falhou: desce para o WebP
       expect(
-        AurudoCharacter.pick(mobile, AurudoBackend.webp),
-        AurudoBackend.still,
+        AurudoCharacter.pick(all, AurudoBackend.stackedVideo),
+        AurudoBackend.webp,
       );
       // web: o player empilhado não existe; sem WebP empacotado fica a imagem
       expect(
@@ -191,6 +193,7 @@ void main() {
         '- lib/assets/mascot/aurudo2_pilot/',
         '- lib/assets/mascot/aurudo2_pilot/360/',
         '- lib/assets/mascot/aurudo2_pilot/480/',
+        '- lib/assets/mascot/aurudo2_pilot/webp/',
       });
     });
   });

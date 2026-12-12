@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/features/aurudo_character/presentation/aurudo_catalog.dart';
@@ -40,10 +42,12 @@ abstract final class AurudoFormats {
 
 /// O Aurudo numa tela: escolhe o formato e desce a escada de fallback sozinho.
 ///
-/// 1. H.264 com alfa empilhado ([AurudoVideoPlayer]) fora da web (Android e iOS); resolução 360
-///    ou 480 px pelo tamanho físico na tela.
-/// 2. WebP animado ([AurudoClipPlayer]), só se a biblioteca WebP estiver empacotada (laboratório).
-/// 3. Imagem estática; se nem ela carregar, espaço vazio. O mascote nunca trava a tela.
+/// 1. WebP animado ([AurudoClipPlayer], 480 px): decodifica imagens comuns, sem textura de vídeo.
+/// 2. Imagem estática; se nem ela carregar, espaço vazio. O mascote nunca trava a tela.
+///
+/// O H.264 com alfa empilhado ([AurudoVideoPlayer]) fica fora da escada automática, só quando
+/// [backend] o força (laboratório): no Android (Impeller GLES) o `toImageSync` da composição
+/// sobre a textura de vídeo derrubava o app ao ir para o segundo plano no meio do gesto.
 ///
 /// Os comandos vão para o [controller] ([AurudoCatalog.play]); a troca de formato no meio de uma
 /// sessão reaproveita o mesmo controller.
@@ -74,18 +78,14 @@ class AurudoCharacter extends StatefulWidget {
   /// é uma entrada (o palco começa vazio).
   final bool stillWhileLoading;
 
-  static const _ladder = [
-    AurudoBackend.stackedVideo,
-    AurudoBackend.webp,
-    AurudoBackend.still,
-  ];
+  static const _ladder = [AurudoBackend.webp, AurudoBackend.still];
 
   /// Primeiro formato da escada, a partir de [from], que está empacotado.
   static AurudoBackend pick(
     Set<AurudoBackend> available, [
-    AurudoBackend from = AurudoBackend.stackedVideo,
+    AurudoBackend from = AurudoBackend.webp,
   ]) => _ladder
-      .skip(_ladder.indexOf(from))
+      .skip(max(0, _ladder.indexOf(from)))
       .firstWhere(available.contains, orElse: () => AurudoBackend.still);
 
   @override

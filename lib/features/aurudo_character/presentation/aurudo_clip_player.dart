@@ -446,7 +446,20 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     // O primeiro clipe só começa aqui, já sabendo se o movimento está reduzido.
     if (!_started) {
       _started = true;
-      _start(AurudoRequest(widget.controller.restClip, const {}));
+      // comando dado antes de o player existir entra direto, sem esperar um ciclo do repouso
+      final c = widget.controller;
+      final pending = c.take();
+      if (pending != null && _reduceMotion) {
+        for (final cue in pending.cues.values) {
+          cue();
+        }
+        while (c.take() != null) {}
+      }
+      _start(
+        pending != null && !_reduceMotion
+            ? pending
+            : AurudoRequest(c.restClip, const {}),
+      );
     }
   }
 

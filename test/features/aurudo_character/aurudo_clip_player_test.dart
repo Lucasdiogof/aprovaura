@@ -30,6 +30,30 @@ void main() {
     c.dispose();
   });
 
+  testWidgets('comando dado antes do player existir entra antes do repouso', (
+    tester,
+  ) async {
+    const rest = AurudoClip('repouso', set: 'nao_existe', loop: true);
+    final c = AurudoClipController(restClip: rest, idleVariations: const []);
+    final stats = AurudoPlayerStats();
+    c.play(const AurudoClip('gesto', set: 'nao_existe'));
+    await tester.pumpWidget(
+      Directionality(
+        textDirection: TextDirection.ltr,
+        child: AurudoClipPlayer(controller: c, stats: stats),
+      ),
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 200)),
+    );
+    await tester.pump();
+    // tentou o gesto pedido primeiro e só depois o repouso (antes: só o repouso, ~5 s de atraso)
+    expect(stats.failures, 2);
+    expect(stats.lastError, contains('repouso'));
+    await tester.pumpWidget(const SizedBox());
+    c.dispose();
+  });
+
   testWidgets(
     'troca rápida de clipes decodifica sem erro e volta ao repouso',
     skip: !generated,
