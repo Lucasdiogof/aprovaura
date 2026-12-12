@@ -299,6 +299,372 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0006",
+   "slug": "fisica-imas-campo-magnetico-e-campos-gerados-por-correntes",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Ímãs, campo magnético e campos gerados por correntes",
+   "body_md": "## Ideia central\n\nÍmãs e correntes elétricas criam ao seu redor um **campo magnético** $\\vec{B}$, que orienta bússolas e exerce forças sobre outros ímãs e sobre cargas em movimento. A descoberta de que **toda corrente gera campo magnético** (experimento de Oersted, 1820) uniu eletricidade e magnetismo em uma só teoria e permitiu construir eletroímãs, motores e alto-falantes.\n\n## Explicação\n\n### Ímãs e polos\n\n- Todo ímã tem dois polos, **norte** e **sul**. Polos de mesmo nome se repelem; de nomes diferentes se atraem.\n- Os polos são **inseparáveis**: ao quebrar um ímã ao meio, cada pedaço vira um ímã completo, com norte e sul. Não existe \"monopolo\" magnético isolado.\n- Materiais **ferromagnéticos** (ferro, níquel, cobalto e algumas ligas) são fortemente atraídos e podem ser imantados. Aquecidos acima de uma temperatura característica (ponto de Curie), perdem a magnetização.\n\n### A Terra como ímã\n\nA agulha da bússola é um pequeno ímã que se alinha ao campo terrestre. O polo da agulha que aponta para o **norte geográfico** é chamado de polo norte da agulha; como polos opostos se atraem, perto do norte geográfico existe um **polo sul magnético**. Os polos magnéticos não coincidem exatamente com os geográficos: o ângulo entre o norte da bússola e o norte verdadeiro é a **declinação magnética**, que muda com o lugar e com o tempo. O campo da Terra na superfície tem intensidade da ordem de dezenas de microtesla.\n\n### Campo magnético e linhas de indução\n\nO vetor $\\vec{B}$ em um ponto tem a direção em que uma bússola se alinha ali, e o sentido é aquele para onde aponta o norte da agulha. As linhas de indução:\n\n- **saem do polo norte e entram no polo sul**, do lado de fora do ímã;\n- são **fechadas** (continuam por dentro do ímã, do sul para o norte);\n- nunca se cruzam e ficam mais próximas onde o campo é mais intenso.\n\nA unidade de $\\vec{B}$ no SI é o **tesla** (T). Valores típicos: ímã de geladeira, alguns milésimos de tesla; aparelhos de ressonância magnética, de 1,5 a 3 T.\n\n### Campo de um fio retilíneo longo\n\nAs linhas formam **circunferências concêntricas** ao fio. O sentido é dado pela **regra da mão direita**: o polegar aponta no sentido da corrente, e os dedos curvados indicam o sentido de $\\vec{B}$. O módulo, a uma distância $d$ do fio, é\n\n$$B = \\frac{\\mu_{0} \\cdot i}{2\\pi \\cdot d}$$\n\nem que $\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\mathrm{T \\cdot m/A}$ é a permeabilidade magnética do vácuo. Note que $\\dfrac{\\mu_{0}}{2\\pi} = 2 \\times 10^{-7}$, o que simplifica as contas.\n\n### Campo no centro de uma espira circular\n\nUma espira de raio $R$ percorrida por corrente $i$ produz no seu centro um campo perpendicular ao plano da espira:\n\n$$B = \\frac{\\mu_{0} \\cdot i}{2R}$$\n\nCom $N$ espiras justapostas (bobina chata), o campo é multiplicado por $N$. O sentido vem da mesma regra: curvando os dedos no sentido da corrente, o polegar aponta o campo no centro. Uma espira se comporta como um pequeno ímã: a face de onde as linhas saem é o polo norte.\n\n### Campo no interior de um solenoide\n\nUm solenoide (bobina longa) de comprimento $L$ e $N$ espiras produz, em seu interior, um campo praticamente **uniforme** e paralelo ao eixo:\n\n$$B = \\mu_{0} \\cdot \\frac{N}{L} \\cdot i$$\n\nPor fora, o campo é parecido com o de um ímã em barra. Colocando um núcleo de ferro dentro do solenoide, o campo fica centenas ou milhares de vezes mais intenso: é o **eletroímã**, que pode ser ligado e desligado e tem a força controlada pela corrente.\n\n### Superposição\n\nCom vários fios ou espiras, o campo resultante é a **soma vetorial** dos campos de cada um. Dois fios paralelos com correntes **opostas** reforçam o campo no ponto médio entre eles; com correntes de **mesmo sentido**, os campos no ponto médio se anulam (se as correntes forem iguais).\n\n## Fórmulas e unidades\n\n| Fonte | Módulo de $B$ | Observação |\n|---|---|---|\n| Fio retilíneo longo | $\\mu_{0} i/(2\\pi d)$ | linhas circulares |\n| Centro de espira | $\\mu_{0} i/(2R)$ | multiplicar por $N$ espiras |\n| Interior de solenoide | $\\mu_{0} N i/L$ | campo uniforme |\n\n- Tesla (T); $1\\ \\mathrm{G}$ (gauss) $= 10^{-4}\\ \\mathrm{T}$.\n- $\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\mathrm{T \\cdot m/A}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: fio retilíneo\n\nUm fio longo conduz $10\\ \\mathrm{A}$. Qual o campo a $5\\ \\mathrm{cm}$ dele?\n\n$$B = \\frac{4\\pi \\times 10^{-7} \\cdot 10}{2\\pi \\cdot 0{,}05} = \\frac{2 \\times 10^{-7} \\cdot 10}{0{,}05} = 4 \\times 10^{-5}\\ \\mathrm{T}$$\n\nÉ um valor comparável ao campo da Terra; por isso um fio com corrente perto de uma bússola desvia a agulha.\n\n### Exemplo 2: espira\n\nUma espira de raio $10\\ \\mathrm{cm}$ conduz $5\\ \\mathrm{A}$.\n\n$$B = \\frac{4\\pi \\times 10^{-7} \\cdot 5}{2 \\cdot 0{,}1} = \\pi \\times 10^{-5} \\approx 3{,}1 \\times 10^{-5}\\ \\mathrm{T}$$\n\nCom $100$ espiras iguais, o campo seria $100$ vezes maior, cerca de $3{,}1 \\times 10^{-3}\\ \\mathrm{T}$.\n\n### Exemplo 3: solenoide\n\nUm solenoide de $20\\ \\mathrm{cm}$ com $500$ espiras conduz $2\\ \\mathrm{A}$.\n\n$$B = 4\\pi \\times 10^{-7} \\cdot \\frac{500}{0{,}2} \\cdot 2 = 2\\pi \\times 10^{-3} \\approx 6{,}3 \\times 10^{-3}\\ \\mathrm{T}$$\n\n### Exemplo 4: dois fios\n\nDois fios paralelos, separados por $20\\ \\mathrm{cm}$, conduzem $5\\ \\mathrm{A}$ cada.\n\n1. No ponto médio, cada fio está a $0{,}1\\ \\mathrm{m}$: $B_{1} = B_{2} = \\dfrac{2 \\times 10^{-7} \\cdot 5}{0{,}1} = 10^{-5}\\ \\mathrm{T}$.\n2. Correntes **opostas**: pela regra da mão direita, os dois campos apontam no mesmo sentido no ponto médio: $B = 2 \\times 10^{-5}\\ \\mathrm{T}$.\n3. Correntes de **mesmo sentido**: os campos se opõem e $B = 0$ no ponto médio.\n\n## Aplicações práticas\n\n- **Eletroímãs** em guindastes de sucata, travas de portas e relés.\n- **Campainhas, alto-falantes e fones** usam bobinas que interagem com ímãs.\n- **Ressonância magnética** usa solenoides supercondutores com campos de alguns teslas.\n- **Bússolas e navegação**, e a migração de animais que percebem o campo terrestre.\n- **Discos rígidos e cartões de tarja** gravam informação em regiões magnetizadas.\n\n## Erros comuns\n\n- Achar que quebrar um ímã separa o norte do sul.\n- Dizer que o polo norte da bússola aponta para o polo norte **magnético** da Terra. Ele aponta para o polo sul magnético, que fica perto do norte geográfico.\n- Confundir a regra da mão direita do campo (polegar na corrente) com a regra usada para a força magnética.\n- Esquecer o fator $2\\pi$ do fio ou o fator $2$ da espira, ou trocar raio por diâmetro.\n- Usar o comprimento do fio do solenoide no lugar do comprimento do próprio solenoide.\n- Desenhar linhas de campo que começam ou terminam no meio do espaço: elas são fechadas.\n\n## Pontos importantes para provas\n\n- O experimento de Oersted (bússola desviada por um fio com corrente) é a prova de que corrente gera campo magnético.\n- O campo do fio cai com $1/d$, não com $1/d^{2}$.\n- Os símbolos ⊙ (saindo do papel) e ⊗ (entrando no papel) aparecem em quase todas as figuras.\n- Questões sobre bússolas perto de fios exigem somar o campo do fio com o da Terra.\n- Um eletroímã com mais espiras, mais corrente ou núcleo de ferro produz campo mais intenso.\n\n## Em resumo\n\n- Polos iguais se repelem, opostos se atraem; polos são inseparáveis.\n- Linhas de $\\vec{B}$ saem do norte, entram no sul e são fechadas; unidade: tesla.\n- Fio: $B = \\mu_{0} i/(2\\pi d)$; espira: $B = \\mu_{0} i/(2R)$; solenoide: $B = \\mu_{0} N i/L$.\n- Regra da mão direita: polegar na corrente, dedos no sentido do campo.\n- Núcleo de ferro intensifica o campo do solenoide (eletroímã).",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 22.1: Magnets.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/22-1-magnets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 22.9: Magnetic Fields Produced by Currents: Ampere's Law.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "2678423c-4c04-4815-aea0-c4568078732e",
+   "topic_key": "fisica.magnetismo.campo_magnetico",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0007",
+   "slug": "fisica-forca-magnetica-sobre-cargas-e-condutores",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força magnética sobre cargas em movimento e sobre fios",
+   "body_md": "## Ideia central\n\nUm campo magnético **não age sobre cargas paradas**: ele só exerce força sobre cargas em movimento e, portanto, sobre fios percorridos por corrente. Essa força é sempre **perpendicular** à velocidade e ao campo. Por isso ela muda a direção do movimento sem mudar a rapidez, o que explica trajetórias circulares de partículas, o funcionamento dos motores elétricos e a atração entre fios paralelos.\n\n## Explicação\n\n### Força sobre uma carga em movimento (força de Lorentz magnética)\n\nUma carga $q$ com velocidade $\\vec{v}$ em um campo $\\vec{B}$ sofre força de módulo\n\n$$F = |q| \\cdot v \\cdot B \\cdot \\sin\\theta$$\n\nem que $\\theta$ é o ângulo entre $\\vec{v}$ e $\\vec{B}$.\n\n- $\\theta = 0^\\circ$ ou $180^\\circ$ (movimento paralelo às linhas): $F = 0$.\n- $\\theta = 90^\\circ$: força máxima, $F = |q|vB$.\n- Carga parada ($v = 0$): $F = 0$.\n\n**Direção e sentido**: a força é perpendicular ao plano formado por $\\vec{v}$ e $\\vec{B}$. Uma forma prática é a **regra da mão direita espalmada** (\"regra do tapa\"): polegar no sentido de $\\vec{v}$, demais dedos no sentido de $\\vec{B}$, e a palma empurra no sentido da força **para carga positiva**. Para carga negativa, o sentido se inverte. (Muitos livros usam a regra da mão esquerda, com outra disposição dos dedos; o resultado é o mesmo.)\n\n### Por que a força magnética não realiza trabalho\n\nComo $\\vec{F}$ é sempre perpendicular a $\\vec{v}$, o trabalho é nulo e a energia cinética não muda. A força magnética é uma **força centrípeta**: altera a direção, mas mantém o módulo da velocidade.\n\n### Movimento circular uniforme\n\nSe a carga entra perpendicularmente a um campo uniforme, descreve um MCU. Igualando a força magnética à resultante centrípeta:\n\n$$|q|vB = \\frac{mv^{2}}{R} \\quad\\Longrightarrow\\quad R = \\frac{m \\cdot v}{|q| \\cdot B}$$\n\nO período não depende da velocidade:\n\n$$T = \\frac{2\\pi m}{|q| B}$$\n\nPartículas mais rápidas fazem círculos maiores, mas levam o mesmo tempo para dar uma volta. Se a velocidade forma um ângulo qualquer com o campo, a componente paralela não sofre força e a trajetória vira uma **hélice**.\n\n### Força sobre um fio com corrente\n\nUm trecho reto de fio de comprimento $L$, com corrente $i$, em campo uniforme, sofre\n\n$$F = B \\cdot i \\cdot L \\cdot \\sin\\theta$$\n\ncom $\\theta$ entre o fio e o campo. Use a mesma regra da mão, colocando o polegar no sentido da corrente convencional.\n\n### Força entre fios paralelos\n\nCada fio está no campo magnético do outro. Para fios longos e paralelos separados por $d$, a força por unidade de comprimento é\n\n$$\\frac{F}{L} = \\frac{\\mu_{0} \\cdot i_{1} \\cdot i_{2}}{2\\pi \\cdot d}$$\n\n- Correntes de **mesmo sentido**: os fios se **atraem**.\n- Correntes de **sentidos opostos**: os fios se **repelem**.\n\nAtenção: é o contrário da regra das cargas elétricas, em que sinais iguais se repelem.\n\n### Motor elétrico\n\nUma espira com corrente dentro de um campo magnético sofre forças opostas em lados opostos, o que gera um **torque** e faz a espira girar. Um comutador (ou a própria corrente alternada) inverte o sentido da corrente a cada meia volta, mantendo o giro sempre no mesmo sentido. O motor converte energia elétrica em energia mecânica; o gerador faz o caminho inverso, por indução eletromagnética.\n\n## Fórmulas e unidades\n\n| Situação | Expressão | Unidade |\n|---|---|---|\n| Carga em movimento | $F = \\lvert q\\rvert vB\\sin\\theta$ | N |\n| Raio da trajetória | $R = mv/(\\lvert q\\rvert B)$ | m |\n| Período | $T = 2\\pi m/(\\lvert q\\rvert B)$ | s |\n| Fio em campo | $F = BiL\\sin\\theta$ | N |\n| Fios paralelos | $F/L = \\mu_{0} i_{1} i_{2}/(2\\pi d)$ | N/m |\n\nPela fórmula da força em fio, $1\\ \\mathrm{T} = 1\\ \\mathrm{N/(A \\cdot m)}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: próton em campo uniforme\n\nUm próton ($q = 1{,}6 \\times 10^{-19}\\ \\mathrm{C}$, $m = 1{,}67 \\times 10^{-27}\\ \\mathrm{kg}$) entra com $v = 2 \\times 10^{6}\\ \\mathrm{m/s}$ perpendicularmente a um campo de $0{,}5\\ \\mathrm{T}$.\n\n1. Força: $F = 1{,}6 \\times 10^{-19} \\cdot 2 \\times 10^{6} \\cdot 0{,}5 = 1{,}6 \\times 10^{-13}\\ \\mathrm{N}$.\n2. Raio: $R = \\dfrac{1{,}67 \\times 10^{-27} \\cdot 2 \\times 10^{6}}{1{,}6 \\times 10^{-19} \\cdot 0{,}5} = \\dfrac{3{,}34 \\times 10^{-21}}{8 \\times 10^{-20}} \\approx 4{,}2 \\times 10^{-2}\\ \\mathrm{m}$, ou cerca de $4{,}2\\ \\mathrm{cm}$.\n3. Um elétron com a mesma velocidade faria um círculo cerca de 1840 vezes menor (massa menor) e giraria no sentido oposto (carga negativa).\n\n### Exemplo 2: efeito do ângulo\n\nSe o mesmo próton entrasse formando $30^\\circ$ com o campo, a força seria $F = 1{,}6 \\times 10^{-13} \\cdot \\sin 30^\\circ = 8 \\times 10^{-14}\\ \\mathrm{N}$, e a trajetória seria uma hélice.\n\n### Exemplo 3: fio em campo\n\nUm fio de $0{,}5\\ \\mathrm{m}$ com $4\\ \\mathrm{A}$ está perpendicular a um campo de $0{,}2\\ \\mathrm{T}$:\n\n$$F = 0{,}2 \\cdot 4 \\cdot 0{,}5 = 0{,}4\\ \\mathrm{N}$$\n\nSe o fio for girado até ficar paralelo ao campo, a força cai a zero.\n\n### Exemplo 4: dois fios paralelos\n\nDois fios longos, a $2\\ \\mathrm{cm}$ um do outro, conduzem $10\\ \\mathrm{A}$ cada, no mesmo sentido.\n\n$$\\frac{F}{L} = \\frac{2 \\times 10^{-7} \\cdot 10 \\cdot 10}{0{,}02} = 1 \\times 10^{-3}\\ \\mathrm{N/m}$$\n\nA força é de **atração**. Invertendo uma das correntes, o módulo é o mesmo, mas a força passa a ser de repulsão.\n\n## Aplicações práticas\n\n- **Motores elétricos** de ventiladores, liquidificadores, carros elétricos e elevadores.\n- **Alto-falantes**: a bobina presa ao cone fica no campo de um ímã; a corrente variável do sinal de áudio produz forças que fazem o cone vibrar.\n- **Espectrômetro de massa**: íons de massas diferentes descrevem círculos de raios diferentes, o que permite separar isótopos.\n- **Aceleradores circulares** (cíclotrons e síncrotrons) usam campos magnéticos para curvar partículas.\n- **Auroras polares**: partículas do vento solar seguem hélices em torno das linhas do campo terrestre e colidem com a atmosfera perto dos polos.\n\n## Erros comuns\n\n- Achar que o campo magnético acelera ou freia a partícula. Ele só desvia.\n- Calcular força magnética sobre carga parada ou sobre carga que se move paralelamente ao campo.\n- Esquecer de inverter o sentido da força para elétrons.\n- Inverter a regra dos fios: correntes de mesmo sentido se **atraem**.\n- Usar $\\cos\\theta$ no lugar de $\\sin\\theta$.\n- Achar que o período da órbita aumenta com a velocidade.\n\n## Pontos importantes para provas\n\n- Figuras com ⊗ (campo entrando) e ⊙ (campo saindo) pedem o sentido do desvio inicial da partícula.\n- O raio $R = mv/(\\lvert q\\rvert B)$ é usado para comparar partículas: mais massa ou mais velocidade, maior raio; mais carga ou campo mais forte, menor raio.\n- Em seletores de velocidade, os campos elétrico e magnético perpendiculares se equilibram quando $qE = qvB$, isto é, $v = E/B$.\n- O motor transforma energia elétrica em mecânica; o gerador, mecânica em elétrica.\n\n## Em resumo\n\n- $F = \\lvert q\\rvert vB\\sin\\theta$: nula para carga parada ou velocidade paralela ao campo.\n- A força é perpendicular à velocidade: não realiza trabalho e produz MCU, com $R = mv/(\\lvert q\\rvert B)$.\n- Fio em campo: $F = BiL\\sin\\theta$.\n- Fios paralelos: correntes no mesmo sentido se atraem; opostas se repelem.\n- O torque sobre espiras com corrente é o princípio do motor elétrico.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 22.4: Magnetic Field Strength: Force on a Moving Charge in a Magnetic Field.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/22-4-magnetic-field-strength-force-on-a-moving-charge-in-a-magnetic-field",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 22.7: Magnetic Force on a Current-Carrying Conductor.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/22-7-magnetic-force-on-a-current-carrying-conductor",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "2678423c-4c04-4815-aea0-c4568078732e",
+   "topic_key": "fisica.magnetismo.forca_magnetica",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0008",
+   "slug": "fisica-inducao-eletromagnetica-geradores-e-transformadores",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Indução eletromagnética: Faraday, Lenz, geradores e transformadores",
+   "body_md": "## Ideia central\n\nSempre que o **fluxo magnético** através de um circuito varia, surge nele uma força eletromotriz induzida e, se o circuito estiver fechado, uma corrente induzida. Essa é a **indução eletromagnética**, descrita pelas leis de **Faraday** (quanto se induz) e de **Lenz** (em que sentido). Ela é a base de quase toda a eletricidade que usamos: usinas geradoras, transformadores, carregadores sem fio e fogões de indução.\n\n## Explicação\n\n### Fluxo magnético\n\nO fluxo mede \"quantas linhas de campo\" atravessam uma superfície de área $A$:\n\n$$\\Phi = B \\cdot A \\cdot \\cos\\theta$$\n\nem que $\\theta$ é o ângulo entre $\\vec{B}$ e a **reta normal** (perpendicular) à superfície. A unidade é o **weber** ($1\\ \\mathrm{Wb} = 1\\ \\mathrm{T \\cdot m^{2}}$).\n\nO fluxo pode variar de três maneiras:\n\n1. mudando a intensidade do campo $B$ (aproximar ou afastar um ímã, ligar ou desligar um eletroímã);\n2. mudando a área $A$ (barra deslizando sobre trilhos, espira sendo deformada);\n3. mudando o ângulo $\\theta$ (espira girando dentro do campo, como em um gerador).\n\n### Lei de Faraday\n\nA força eletromotriz média induzida em uma bobina de $N$ espiras é\n\n$$\\varepsilon = -N \\cdot \\frac{\\Delta\\Phi}{\\Delta t}$$\n\nQuanto **mais rápida** a variação do fluxo, maior a fem. Se o fluxo for grande mas constante, não há indução: um ímã parado dentro de uma bobina não gera corrente.\n\n### Lei de Lenz\n\nO sinal negativo da lei de Faraday expressa a lei de Lenz: **a corrente induzida tem sentido tal que seu campo magnético se opõe à variação do fluxo que a produziu**.\n\n- Ímã com o polo norte **se aproximando** de uma espira: o fluxo aumenta; a espira cria um polo norte voltado para o ímã, repelindo-o.\n- O mesmo ímã **se afastando**: o fluxo diminui; a espira cria um polo sul voltado para ele, atraindo-o.\n\nA lei de Lenz é uma consequência da conservação da energia: para gerar corrente, é preciso realizar trabalho contra essa oposição. Se a corrente induzida ajudasse a variação, haveria energia criada do nada.\n\n### Força eletromotriz de movimento\n\nUma barra condutora de comprimento $L$ que se move com velocidade $v$, perpendicular a um campo $B$, tem entre suas pontas a fem\n\n$$\\varepsilon = B \\cdot L \\cdot v$$\n\nFechando o circuito com resistência $R$, circula $i = \\varepsilon/R$, e a barra sofre uma força magnética $F = BiL$ contrária ao movimento: é preciso empurrá-la para manter a velocidade.\n\n### Geradores\n\nEm um gerador, uma bobina gira dentro de um campo magnético (ou um ímã gira dentro de bobinas). O ângulo $\\theta$ muda continuamente, o fluxo oscila e a fem induzida é **alternada**, com a mesma frequência da rotação. Em uma hidrelétrica, a energia potencial da água vira energia cinética da turbina, que gira o gerador; em termelétricas e usinas nucleares, quem gira a turbina é o vapor; em usinas eólicas, o vento. Painéis fotovoltaicos são a exceção: convertem luz em eletricidade sem indução.\n\n### Transformadores\n\nUm transformador tem duas bobinas (primário e secundário) enroladas em um mesmo núcleo de ferro. A corrente **alternada** no primário cria um fluxo variável, que induz tensão no secundário. Para um transformador ideal:\n\n$$\\frac{U_{1}}{U_{2}} = \\frac{N_{1}}{N_{2}} \\qquad P_{1} = P_{2} \\Rightarrow U_{1} i_{1} = U_{2} i_{2}$$\n\n- Mais espiras no secundário: **eleva** a tensão (e reduz a corrente).\n- Menos espiras no secundário: **abaixa** a tensão (e aumenta a corrente).\n- Com corrente **contínua** constante, o fluxo não varia e o transformador não funciona.\n\n### Por que transmitir em alta tensão\n\nA perda de energia nos cabos é $P_{perda} = R \\cdot i^{2}$. Para entregar a mesma potência $P = Ui$, aumentar a tensão diminui a corrente e reduz as perdas com o quadrado da corrente. Por isso as usinas elevam a tensão para centenas de milhares de volts, e transformadores perto das cidades e dos postes a reduzem para os valores de uso.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Fluxo magnético | $\\Phi = BA\\cos\\theta$ | weber (Wb) |\n| Lei de Faraday | $\\varepsilon = -N\\,\\Delta\\Phi/\\Delta t$ | volt (V) |\n| Fem de movimento | $\\varepsilon = BLv$ | V |\n| Transformador ideal | $U_{1}/U_{2} = N_{1}/N_{2}$ | adimensional |\n| Perda na linha | $P = Ri^{2}$ | W |\n\n## Exemplo resolvido\n\n### Exemplo 1: fem em uma bobina\n\nUma bobina de $200$ espiras e área de $0{,}01\\ \\mathrm{m^{2}}$ está perpendicular a um campo que passa de $0$ a $0{,}5\\ \\mathrm{T}$ em $0{,}1\\ \\mathrm{s}$.\n\n1. Variação do fluxo por espira: $\\Delta\\Phi = 0{,}5 \\cdot 0{,}01 = 5 \\times 10^{-3}\\ \\mathrm{Wb}$.\n2. Fem média: $|\\varepsilon| = 200 \\cdot \\dfrac{5 \\times 10^{-3}}{0{,}1} = 10\\ \\mathrm{V}$.\n3. Se o mesmo aumento ocorresse em $0{,}01\\ \\mathrm{s}$, a fem seria de $100\\ \\mathrm{V}$.\n\n### Exemplo 2: barra sobre trilhos\n\nUma barra de $0{,}5\\ \\mathrm{m}$ desliza a $4\\ \\mathrm{m/s}$ sobre trilhos, perpendicular a um campo de $0{,}2\\ \\mathrm{T}$. O circuito tem resistência de $2\\ \\Omega$.\n\n1. Fem: $\\varepsilon = 0{,}2 \\cdot 0{,}5 \\cdot 4 = 0{,}4\\ \\mathrm{V}$.\n2. Corrente: $i = \\dfrac{0{,}4}{2} = 0{,}2\\ \\mathrm{A}$.\n3. Força magnética na barra: $F = 0{,}2 \\cdot 0{,}2 \\cdot 0{,}5 = 0{,}02\\ \\mathrm{N}$, contrária ao movimento (Lenz).\n4. Potência para mantê-la em velocidade constante: $Fv = 0{,}08\\ \\mathrm{W}$, igual à potência dissipada $Ri^{2} = 2 \\cdot 0{,}04 = 0{,}08\\ \\mathrm{W}$. A energia se conserva.\n\n### Exemplo 3: transformador\n\nUm carregador reduz $220\\ \\mathrm{V}$ para $12\\ \\mathrm{V}$, e seu primário tem $1100$ espiras.\n\n1. Secundário: $N_{2} = 1100 \\cdot \\dfrac{12}{220} = 60$ espiras.\n2. Se o secundário fornecer $2\\ \\mathrm{A}$, a potência é $24\\ \\mathrm{W}$.\n3. Corrente no primário (ideal): $i_{1} = \\dfrac{24}{220} \\approx 0{,}11\\ \\mathrm{A}$.\n\n### Exemplo 4: perdas na transmissão\n\nUma linha de $5\\ \\Omega$ transmite $100\\ \\mathrm{kW}$.\n\n| Tensão | Corrente $P/U$ | Perda $Ri^{2}$ | Fração perdida |\n|---|---|---|---|\n| $10\\ \\mathrm{kV}$ | $10\\ \\mathrm{A}$ | $500\\ \\mathrm{W}$ | $0{,}5\\%$ |\n| $1\\ \\mathrm{kV}$ | $100\\ \\mathrm{A}$ | $50\\ \\mathrm{kW}$ | $50\\%$ |\n\nMultiplicar a tensão por 10 dividiu a perda por 100.\n\n## Aplicações práticas\n\n- **Usinas** hidrelétricas, termelétricas, nucleares e eólicas geram eletricidade por indução.\n- **Transformadores** em subestações, postes e carregadores.\n- **Fogão de indução**: um campo magnético alternado induz correntes na base metálica da panela, que esquenta por efeito Joule.\n- **Carregadores sem fio** de celular e escovas de dente elétricas: bobinas próximas trocam energia por indução.\n- **Freios magnéticos** de trens e de brinquedos de parques usam correntes induzidas que se opõem ao movimento; um ímã cai devagar dentro de um tubo de cobre pelo mesmo motivo.\n- **Dínamo de bicicleta** e lanternas que se carregam ao serem sacudidas.\n- **Microfone dinâmico**: o som move uma bobina perto de um ímã e gera um sinal elétrico.\n\n## Erros comuns\n\n- Achar que basta haver campo magnético para induzir corrente. É preciso **variação** de fluxo.\n- Usar o ângulo entre o campo e o plano da espira no lugar do ângulo com a normal.\n- Aplicar a lei de Lenz como \"a corrente se opõe ao campo\". Ela se opõe à **variação** do fluxo.\n- Dizer que transformadores funcionam com pilhas ou baterias.\n- Achar que o transformador que eleva a tensão também aumenta a potência. Idealmente, a potência se mantém; tensão sobe e corrente desce.\n- Pensar que transmitir em alta tensão serve para \"a energia chegar mais rápido\".\n\n## Pontos importantes para provas\n\n- A cadeia de transformações de energia em usinas (potencial, cinética, elétrica) é tema recorrente.\n- Questões sobre ímã caindo por um anel ou tubo condutor: ele cai com aceleração menor que $g$, por causa da oposição prevista por Lenz.\n- A razão entre espiras é igual à razão entre tensões, e inversa da razão entre correntes.\n- Indução exige movimento relativo ou variação: ímã e bobina parados um em relação ao outro não geram corrente.\n\n## Em resumo\n\n- Fluxo $\\Phi = BA\\cos\\theta$; variá-lo induz fem.\n- Faraday: $\\varepsilon = -N\\,\\Delta\\Phi/\\Delta t$; mais rápido, mais fem.\n- Lenz: a corrente induzida se opõe à variação do fluxo (conservação da energia).\n- Gerador: rotação produz fem alternada; transformador: $U_{1}/U_{2} = N_{1}/N_{2}$, só com corrente alternada.\n- Alta tensão na transmissão reduz a corrente e as perdas $Ri^{2}$.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 23.2: Faraday's Law of Induction: Lenz's Law.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 23.5: Electric Generators.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 23.7: Transformers.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "2678423c-4c04-4815-aea0-c4568078732e",
+   "topic_key": "fisica.magnetismo.inducao",
+   "order_index": 2,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0009",
+   "slug": "fisica-ondas-classificacao-grandezas-e-equacao-fundamental",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Ondas: classificação, grandezas e equação fundamental",
+   "body_md": "## Ideia central\n\nUma **onda** é uma perturbação que se propaga transportando **energia** e quantidade de movimento, **sem transportar matéria**. A boia sobe e desce quando a onda do mar passa, mas não viaja com ela. Toda onda periódica obedece à **equação fundamental** $v = \\lambda f$: a velocidade depende do meio, e a frequência depende da fonte.\n\n## Explicação\n\n### Classificação quanto à natureza\n\n- **Mecânicas**: precisam de um meio material (som, ondas em cordas, ondas na água, ondas sísmicas). Não se propagam no vácuo.\n- **Eletromagnéticas**: oscilações de campos elétrico e magnético que se propagam inclusive no vácuo, onde todas têm a mesma velocidade, $c \\approx 3 \\times 10^{8}\\ \\mathrm{m/s}$ (luz, rádio, micro-ondas, raios X).\n\n### Classificação quanto à direção de vibração\n\n- **Transversais**: as partículas do meio vibram **perpendicularmente** à direção de propagação (onda em corda; todas as ondas eletromagnéticas).\n- **Longitudinais**: vibram **na mesma direção** da propagação, formando compressões e rarefações (som no ar, mola comprimida).\n- **Mistas**: as ondas na superfície da água combinam os dois movimentos.\n\nTambém se classificam pelo número de dimensões em que se propagam: unidimensionais (corda), bidimensionais (superfície de um lago) e tridimensionais (som e luz no espaço).\n\n### Grandezas de uma onda periódica\n\n| Grandeza | Significado | Unidade |\n|---|---|---|\n| Amplitude $A$ | afastamento máximo em relação à posição de equilíbrio; ligada à energia transportada | m |\n| Comprimento de onda $\\lambda$ | distância entre duas cristas (ou dois vales) consecutivas | m |\n| Período $T$ | tempo de uma oscilação completa | s |\n| Frequência $f$ | oscilações por segundo, $f = 1/T$ | hertz (Hz) |\n| Velocidade $v$ | rapidez de propagação da perturbação | m/s |\n\nEm um período, a onda avança exatamente um comprimento de onda. Daí:\n\n$$v = \\frac{\\lambda}{T} = \\lambda \\cdot f$$\n\n### O que depende de quê\n\n- A **frequência** é imposta pela **fonte** e não muda quando a onda passa para outro meio.\n- A **velocidade** depende do **meio** (e de suas condições, como temperatura e tração).\n- O **comprimento de onda** se ajusta: $\\lambda = v/f$.\n\nEm uma corda tensionada com força $T$ e densidade linear $\\mu$ (massa por comprimento), a velocidade é dada pela **fórmula de Taylor**:\n\n$$v = \\sqrt{\\frac{T}{\\mu}}$$\n\nCordas mais esticadas ou mais leves transmitem ondas mais rápidas.\n\n### O espectro eletromagnético\n\nAs ondas eletromagnéticas são todas do mesmo tipo e diferem pela frequência (e, portanto, pelo comprimento de onda). Em ordem **crescente de frequência**:\n\n| Faixa | Exemplos de uso |\n|---|---|\n| Ondas de rádio | AM, FM, TV |\n| Micro-ondas | forno, wi-fi, telefonia celular, radar |\n| Infravermelho | controle remoto, câmeras térmicas, calor radiante |\n| Luz visível | do vermelho (cerca de 700 nm) ao violeta (cerca de 400 nm) |\n| Ultravioleta | bronzeamento, esterilização, lâmpadas germicidas |\n| Raios X | radiografia |\n| Raios gama | radioterapia, emissão de núcleos radioativos |\n\nQuanto maior a frequência, maior a energia transportada por cada fóton. Por isso ultravioleta, raios X e raios gama são **ionizantes** ou próximos disso e exigem cuidados, enquanto ondas de rádio não são.\n\n### Ondas sísmicas\n\nTerremotos geram ondas **P** (primárias, longitudinais, mais rápidas, atravessam sólidos e líquidos) e ondas **S** (secundárias, transversais, mais lentas, só atravessam sólidos). O atraso entre a chegada das duas permite calcular a distância até o foco. O fato de as ondas S não atravessarem o núcleo externo da Terra é uma das evidências de que ele é líquido.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Frequência e período | $f = 1/T$ |\n| Equação fundamental | $v = \\lambda f$ |\n| Velocidade em corda | $v = \\sqrt{T/\\mu}$ |\n| Ondas eletromagnéticas no vácuo | $c = \\lambda f \\approx 3 \\times 10^{8}\\ \\mathrm{m/s}$ |\n\nPrefixos de frequência: $1\\ \\mathrm{kHz} = 10^{3}\\ \\mathrm{Hz}$; $1\\ \\mathrm{MHz} = 10^{6}\\ \\mathrm{Hz}$; $1\\ \\mathrm{GHz} = 10^{9}\\ \\mathrm{Hz}$. Comprimento: $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: rádio FM\n\nUma emissora transmite em $100\\ \\mathrm{MHz}$. Qual o comprimento de onda?\n\n$$\\lambda = \\frac{c}{f} = \\frac{3 \\times 10^{8}}{1 \\times 10^{8}} = 3\\ \\mathrm{m}$$\n\n### Exemplo 2: onda em uma corda\n\nEm uma corda, a distância entre duas cristas consecutivas é $40\\ \\mathrm{cm}$, e passam $5$ cristas por segundo em um ponto fixo.\n\n1. $\\lambda = 0{,}4\\ \\mathrm{m}$ e $f = 5\\ \\mathrm{Hz}$ (logo $T = 0{,}2\\ \\mathrm{s}$).\n2. $v = \\lambda f = 0{,}4 \\cdot 5 = 2\\ \\mathrm{m/s}$.\n\n### Exemplo 3: frequência da luz vermelha\n\nPara $\\lambda = 700\\ \\mathrm{nm} = 7 \\times 10^{-7}\\ \\mathrm{m}$:\n\n$$f = \\frac{3 \\times 10^{8}}{7 \\times 10^{-7}} \\approx 4{,}3 \\times 10^{14}\\ \\mathrm{Hz}$$\n\n### Exemplo 4: fórmula de Taylor\n\nUma corda com densidade linear $0{,}01\\ \\mathrm{kg/m}$ está tracionada com $100\\ \\mathrm{N}$:\n\n$$v = \\sqrt{\\frac{100}{0{,}01}} = \\sqrt{10\\,000} = 100\\ \\mathrm{m/s}$$\n\nQuadruplicando a tração, a velocidade dobra.\n\n### Exemplo 5: distância de um terremoto\n\nEm uma estação, as ondas P (a $6\\ \\mathrm{km/s}$) chegam $20\\ \\mathrm{s}$ antes das ondas S (a $3{,}5\\ \\mathrm{km/s}$). Qual a distância $d$ até o foco?\n\n1. Tempos de viagem: $d/3{,}5$ e $d/6$.\n2. Diferença: $\\dfrac{d}{3{,}5} - \\dfrac{d}{6} = 20$.\n3. $d \\cdot \\dfrac{6 - 3{,}5}{21} = 20$, então $d = \\dfrac{20 \\cdot 21}{2{,}5} = 168\\ \\mathrm{km}$.\n\n## Aplicações práticas\n\n- **Telecomunicações**: a escolha da frequência define o tamanho das antenas (próximo de frações de $\\lambda$) e o alcance do sinal.\n- **Ultrassonografia** e **sonar** usam ondas mecânicas de alta frequência.\n- **Sismógrafos** detectam ondas P e S e localizam terremotos.\n- **Forno de micro-ondas** usa ondas eletromagnéticas absorvidas principalmente pela água dos alimentos.\n- **Proteção solar** contra ultravioleta e blindagem de chumbo contra raios X refletem a energia maior das altas frequências.\n\n## Erros comuns\n\n- Achar que a onda leva a água ou o ar junto com ela.\n- Pensar que a frequência muda quando a onda troca de meio. O que muda é a velocidade e o comprimento de onda.\n- Confundir amplitude com comprimento de onda.\n- Dizer que o som se propaga no vácuo ou que a luz precisa de meio.\n- Achar que \"ondas eletromagnéticas mais rápidas\" têm frequência maior. No vácuo, todas têm a mesma velocidade.\n- Medir o comprimento de onda de crista a vale (isso é meio comprimento de onda).\n\n## Pontos importantes para provas\n\n- Gráficos de posição da corda (forma da onda) fornecem $\\lambda$ e $A$; gráficos de oscilação de um ponto no tempo fornecem $T$ e $A$.\n- O ENEM costuma contextualizar com rádio, celular, wi-fi, raios X e radiação solar: conheça a ordem do espectro.\n- Mais frequência significa menor comprimento de onda para a mesma velocidade.\n- Ondas sísmicas, ondas no mar e \"ola\" em estádios são exemplos de transporte de energia sem transporte de matéria.\n\n## Em resumo\n\n- Ondas transportam energia, não matéria.\n- Mecânicas precisam de meio; eletromagnéticas se propagam no vácuo a $c$.\n- Transversais vibram perpendicularmente; longitudinais, na direção da propagação.\n- $v = \\lambda f$; a fonte define $f$, o meio define $v$.\n- Espectro eletromagnético: rádio, micro-ondas, infravermelho, visível, ultravioleta, raios X, gama, em ordem crescente de frequência e energia.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 16.9: Waves.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/16-9-waves",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 24.3: The Electromagnetic Spectrum.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "8f3b95a7-93f3-4d62-b383-d9b66d005f08",
+   "topic_key": "fisica.ondulatoria.fundamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0010",
+   "slug": "fisica-fenomenos-ondulatorios",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fenômenos ondulatórios: reflexão, refração, difração, interferência, ressonância e efeito Doppler",
+   "body_md": "## Ideia central\n\nAo encontrar obstáculos, fronteiras entre meios ou outras ondas, uma onda pode ser **refletida**, **refratada**, **difratada**, sofrer **interferência**, ser **polarizada** ou provocar **ressonância**. Quando fonte e observador se movem, a frequência percebida muda (**efeito Doppler**). Esses fenômenos explicam o eco, o arco-íris, o som que contorna paredes, os fones com cancelamento de ruído e o radar de velocidade.\n\n## Explicação\n\n### Reflexão\n\nA onda volta para o meio de onde veio, com o ângulo de reflexão igual ao de incidência. Velocidade, frequência e comprimento de onda não mudam.\n\n- Em uma corda com **extremidade fixa**, o pulso volta **invertido**; com extremidade livre, volta sem inversão.\n- O **eco** é a reflexão do som. O ouvido humano separa dois sons se o intervalo entre eles for de pelo menos cerca de $0{,}1\\ \\mathrm{s}$; com o som a $340\\ \\mathrm{m/s}$, isso exige um obstáculo a pelo menos $17\\ \\mathrm{m}$ (ida e volta de $34\\ \\mathrm{m}$). Abaixo disso, ocorre **reverberação**, o prolongamento do som.\n\n### Refração\n\nÉ a mudança de velocidade ao passar de um meio para outro. A **frequência não muda**; velocidade e comprimento de onda mudam na mesma proporção. Se a incidência for oblíqua, a direção também muda:\n\n$$\\frac{\\sin\\theta_{1}}{\\sin\\theta_{2}} = \\frac{v_{1}}{v_{2}} = \\frac{\\lambda_{1}}{\\lambda_{2}}$$\n\nOndas na água ficam mais lentas em regiões rasas; por isso as ondas do mar tendem a chegar quase paralelas à praia.\n\n### Difração\n\nÉ a capacidade de **contornar obstáculos** e se espalhar depois de passar por fendas. É mais intensa quando o tamanho da fenda ou do obstáculo é **comparável ao comprimento de onda**. O som (comprimentos de onda de centímetros a metros) difrata facilmente em portas e esquinas: ouvimos quem fala no corredor sem vê-lo. A luz visível (centenas de nanômetros) só mostra difração em fendas muito finas.\n\n### Interferência\n\nQuando duas ondas se encontram, a perturbação resultante é a **soma** das perturbações (princípio da superposição). Depois do encontro, cada onda segue sem alteração.\n\n- **Construtiva**: crista com crista; a amplitude resultante aumenta.\n- **Destrutiva**: crista com vale; a amplitude diminui (e se anula, se as amplitudes forem iguais).\n\nPara duas fontes **em fase**, com diferença de caminho $\\Delta$ até um ponto:\n\n$$\\text{construtiva: } \\Delta = n\\lambda \\qquad \\text{destrutiva: } \\Delta = (2n + 1)\\frac{\\lambda}{2} \\qquad (n = 0, 1, 2, \\dots)$$\n\n**Ondas estacionárias** resultam da interferência entre uma onda e sua reflexão: formam **nós** (pontos parados) e **ventres** (pontos de vibração máxima), com distância de $\\lambda/2$ entre nós consecutivos. São a base dos instrumentos musicais.\n\n**Batimento**: duas ondas sonoras de frequências próximas produzem um som cuja intensidade oscila, com frequência $f_{bat} = |f_{1} - f_{2}|$. Músicos usam isso para afinar instrumentos.\n\n### Polarização\n\nPolarizar é selecionar uma única direção de vibração. **Só ondas transversais podem ser polarizadas**. Por isso a luz pode ser polarizada (prova de que é transversal), mas o som no ar não. Óculos de sol polarizados bloqueiam a luz refletida horizontalmente na água e no asfalto; telas de cristal líquido também usam filtros polarizadores.\n\n### Ressonância\n\nTodo sistema tem **frequências naturais** de vibração. Quando é excitado periodicamente em uma dessas frequências, absorve energia com máxima eficiência e a amplitude cresce muito. Exemplos: empurrar um balanço no ritmo certo, sintonizar uma estação de rádio, uma taça que se quebra com uma nota cantada na frequência certa, estruturas que oscilam com o vento ou com a marcha de pessoas.\n\n### Efeito Doppler\n\nSe fonte e observador se **aproximam**, a frequência percebida é **maior** (som mais agudo); se se **afastam**, é **menor** (mais grave). Para o som:\n\n$$f' = f \\cdot \\frac{v \\pm v_{o}}{v \\mp v_{f}}$$\n\nem que $v$ é a velocidade do som, $v_{o}$ a do observador e $v_{f}$ a da fonte. Use o sinal de cima para aproximação e o de baixo para afastamento. A frequência emitida pela fonte não muda; muda a percebida.\n\nO efeito também ocorre com a luz: galáxias que se afastam têm o espectro deslocado para o vermelho, uma das evidências da expansão do Universo.\n\n## Fórmulas e unidades\n\n| Fenômeno | Relação |\n|---|---|\n| Refração | $\\sin\\theta_{1}/\\sin\\theta_{2} = v_{1}/v_{2} = \\lambda_{1}/\\lambda_{2}$ |\n| Interferência construtiva | $\\Delta = n\\lambda$ |\n| Interferência destrutiva | $\\Delta = (2n+1)\\lambda/2$ |\n| Batimento | $f_{bat} = \\lvert f_{1} - f_{2}\\rvert$ |\n| Doppler (som) | $f' = f(v \\pm v_{o})/(v \\mp v_{f})$ |\n| Eco | distância $= v\\,\\Delta t/2$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: eco\n\nUma pessoa grita diante de um paredão e ouve o eco $0{,}6\\ \\mathrm{s}$ depois. Com o som a $340\\ \\mathrm{m/s}$:\n\n$$d = \\frac{340 \\cdot 0{,}6}{2} = 102\\ \\mathrm{m}$$\n\nDivide-se por 2 porque o som vai e volta.\n\n### Exemplo 2: refração na cuba de ondas\n\nNa parte funda de uma cuba, as ondas têm $v = 0{,}4\\ \\mathrm{m/s}$ e $\\lambda = 2\\ \\mathrm{cm}$; na parte rasa, $v = 0{,}2\\ \\mathrm{m/s}$.\n\n1. Frequência (fixa): $f = \\dfrac{0{,}4}{0{,}02} = 20\\ \\mathrm{Hz}$.\n2. Na parte rasa: $\\lambda' = \\dfrac{0{,}2}{20} = 0{,}01\\ \\mathrm{m} = 1\\ \\mathrm{cm}$.\n\n### Exemplo 3: dois alto-falantes\n\nDois alto-falantes em fase emitem $680\\ \\mathrm{Hz}$ ($v = 340\\ \\mathrm{m/s}$). Um ouvinte está $0{,}75\\ \\mathrm{m}$ mais perto de um deles.\n\n1. $\\lambda = \\dfrac{340}{680} = 0{,}5\\ \\mathrm{m}$.\n2. $\\Delta = 0{,}75\\ \\mathrm{m} = 1{,}5\\,\\lambda = 3 \\cdot \\dfrac{\\lambda}{2}$: múltiplo ímpar de meio comprimento de onda.\n3. Interferência **destrutiva**: o som fica fraco nesse ponto.\n\n### Exemplo 4: sirene de ambulância\n\nUma ambulância emite $680\\ \\mathrm{Hz}$ e se move a $20\\ \\mathrm{m/s}$; o observador está parado; $v = 340\\ \\mathrm{m/s}$.\n\n1. Aproximando: $f' = 680 \\cdot \\dfrac{340}{340 - 20} = 680 \\cdot \\dfrac{340}{320} = 722{,}5\\ \\mathrm{Hz}$.\n2. Afastando: $f' = 680 \\cdot \\dfrac{340}{340 + 20} \\approx 642\\ \\mathrm{Hz}$.\n\n### Exemplo 5: afinando um violão\n\nUma corda vibrando junto com um diapasão de $440\\ \\mathrm{Hz}$ produz $4$ batimentos por segundo. A corda está em $436\\ \\mathrm{Hz}$ ou $444\\ \\mathrm{Hz}$; ajusta-se a tensão até os batimentos sumirem.\n\n## Aplicações práticas\n\n- **Sonar e ecolocalização** de morcegos e golfinhos usam reflexão.\n- **Fones com cancelamento ativo de ruído** emitem uma onda invertida que interfere destrutivamente com o ruído externo.\n- **Radar de trânsito** e **ultrassom Doppler** medem velocidades (de carros e do sangue) pela variação de frequência.\n- **Películas antirreflexo** em lentes usam interferência em camadas finas; as cores de bolhas de sabão também.\n- **Arquitetura acústica** controla reverberação em teatros e auditórios.\n\n## Erros comuns\n\n- Achar que a frequência muda na refração.\n- Dizer que o som não sofre difração ou que a luz não sofre difração. Ambos sofrem; a diferença está na escala.\n- Achar que no efeito Doppler a fonte passa a emitir outra frequência.\n- Esquecer de dividir por 2 no cálculo do eco.\n- Afirmar que o som pode ser polarizado.\n- Confundir ressonância (excitação na frequência natural) com simples reflexão.\n\n## Pontos importantes para provas\n\n- Identificar o fenômeno em situações do cotidiano é a cobrança mais comum: eco (reflexão), ouvir atrás do muro (difração), cancelamento de ruído (interferência), óculos polarizados (polarização), taça quebrando e sintonia de rádio (ressonância), sirene mudando de tom (Doppler).\n- Polarização distingue ondas transversais de longitudinais.\n- Em interferência, compare a diferença de caminho com múltiplos de $\\lambda/2$: par é construtiva, ímpar é destrutiva.\n\n## Em resumo\n\n- Reflexão: volta ao meio, sem mudar $v$, $f$ e $\\lambda$.\n- Refração: muda $v$ e $\\lambda$, mantém $f$.\n- Difração: contorno de obstáculos, forte quando o obstáculo é comparável a $\\lambda$.\n- Interferência: superposição construtiva ou destrutiva; ondas estacionárias e batimentos.\n- Polarização só em ondas transversais; ressonância na frequência natural; Doppler altera a frequência percebida.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 16.10: Superposition and Interference.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 17.4: Doppler Effect and Sonic Booms.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "8f3b95a7-93f3-4d62-b383-d9b66d005f08",
+   "topic_key": "fisica.ondulatoria.fenomenos",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0011",
+   "slug": "fisica-acustica-som-nivel-sonoro-cordas-e-tubos",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Acústica: qualidades do som, nível sonoro, cordas e tubos",
+   "body_md": "## Ideia central\n\nO **som** é uma onda mecânica longitudinal: uma sucessão de compressões e rarefações do meio. Ele não se propaga no vácuo e é mais rápido em sólidos do que em gases. Percebemos três qualidades: **altura** (frequência), **intensidade** (energia, medida em decibéis pelo nível sonoro) e **timbre** (forma da onda). Em cordas e tubos, o som se organiza em **ondas estacionárias** com frequências bem definidas, os **harmônicos**.\n\n## Explicação\n\n### Propagação do som\n\n- Precisa de meio material: no vácuo não há som.\n- No ar, a cerca de $20\\ ^\\circ\\mathrm{C}$, a velocidade é próxima de $340\\ \\mathrm{m/s}$ (aumenta com a temperatura). Na água, cerca de $1500\\ \\mathrm{m/s}$; no aço, cerca de $5000\\ \\mathrm{m/s}$.\n- Ouvido humano: aproximadamente de $20\\ \\mathrm{Hz}$ a $20\\ 000\\ \\mathrm{Hz}$. Abaixo, **infrassom** (terremotos, grandes máquinas); acima, **ultrassom** (morcegos, golfinhos, ultrassonografia).\n\n### As três qualidades fisiológicas\n\n| Qualidade | Grandeza física | Percepção |\n|---|---|---|\n| Altura | frequência | grave (baixa) ou agudo (alta) |\n| Intensidade | potência por área, ligada à amplitude | fraco ou forte |\n| Timbre | forma da onda (combinação de harmônicos) | distingue instrumentos e vozes |\n\nNa linguagem do dia a dia, \"falar mais alto\" significa falar com mais intensidade; em Física, um som **alto** é um som **agudo**. A voz feminina costuma ser mais aguda (frequência maior) que a masculina.\n\nDuas fontes tocando a mesma nota, com a mesma intensidade, ainda soam diferentes por causa do **timbre**: cada instrumento soma à frequência fundamental um conjunto próprio de harmônicos.\n\n### Intensidade e nível sonoro\n\nA intensidade é a potência que atravessa cada unidade de área perpendicular à propagação:\n\n$$I = \\frac{P}{A} \\qquad \\text{fonte puntiforme: } I = \\frac{P}{4\\pi r^{2}}$$\n\nComo o ouvido percebe intensidades de forma aproximadamente logarítmica, usa-se o **nível sonoro**, em decibéis (dB):\n\n$$\\beta = 10 \\cdot \\log\\frac{I}{I_{0}} \\qquad I_{0} = 10^{-12}\\ \\mathrm{W/m^{2}}$$\n\n$I_{0}$ é o limiar de audição (corresponde a $0\\ \\mathrm{dB}$). Consequências práticas:\n\n- **+10 dB** significa intensidade **10 vezes** maior; +20 dB, 100 vezes.\n- Dobrar a intensidade acrescenta cerca de **3 dB**.\n- Dobrar a distância de uma fonte puntiforme divide a intensidade por 4: cerca de **−6 dB**.\n\nExposição prolongada a níveis elevados (a partir de cerca de 85 dB por várias horas) pode causar perda auditiva irreversível.\n\n### Cordas vibrantes\n\nEm uma corda presa nas duas pontas, só se mantêm ondas estacionárias com **nós nas extremidades**. O comprimento $L$ precisa conter um número inteiro de meios comprimentos de onda:\n\n$$L = n\\frac{\\lambda_{n}}{2} \\quad\\Longrightarrow\\quad f_{n} = n \\cdot \\frac{v}{2L} \\qquad (n = 1, 2, 3, \\dots)$$\n\nO modo $n = 1$ é o **fundamental**; os demais são **harmônicos**, múltiplos inteiros dele. A velocidade na corda vem de $v = \\sqrt{T/\\mu}$: apertar a tarraxa (mais tração) deixa o som mais agudo; cordas mais grossas (maior $\\mu$) soam mais graves; pressionar a corda no braço do violão encurta $L$ e aumenta a frequência.\n\n### Tubos sonoros\n\nO ar dentro de um tubo também forma ondas estacionárias.\n\n- **Tubo aberto** nas duas pontas (ventres nas extremidades): todos os harmônicos,\n\n$$f_{n} = n \\cdot \\frac{v}{2L} \\qquad (n = 1, 2, 3, \\dots)$$\n\n- **Tubo fechado** em uma ponta (nó na ponta fechada, ventre na aberta): só harmônicos **ímpares**,\n\n$$f_{n} = n \\cdot \\frac{v}{4L} \\qquad (n = 1, 3, 5, \\dots)$$\n\nPara o mesmo comprimento, o fundamental do tubo fechado é **metade** do aberto (uma oitava abaixo).\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Intensidade | $I = P/A$ | $\\mathrm{W/m^{2}}$ |\n| Nível sonoro | $\\beta = 10\\log(I/I_{0})$ | decibel (dB) |\n| Corda (pontas fixas) | $f_{n} = nv/(2L)$ | Hz |\n| Tubo aberto | $f_{n} = nv/(2L)$ | Hz |\n| Tubo fechado | $f_{n} = nv/(4L)$, $n$ ímpar | Hz |\n\n## Exemplo resolvido\n\n### Exemplo 1: nível sonoro\n\nUma rua movimentada tem intensidade de $10^{-5}\\ \\mathrm{W/m^{2}}$.\n\n$$\\beta = 10 \\cdot \\log\\frac{10^{-5}}{10^{-12}} = 10 \\cdot \\log 10^{7} = 70\\ \\mathrm{dB}$$\n\n### Exemplo 2: comparação em decibéis\n\nUm som de $80\\ \\mathrm{dB}$ comparado com um de $60\\ \\mathrm{dB}$: a diferença é de $20\\ \\mathrm{dB}$, então a intensidade é $10^{2} = 100$ vezes maior (e não apenas \"um terço maior\").\n\n### Exemplo 3: corda de violão\n\nA corda Lá de um violão tem $0{,}65\\ \\mathrm{m}$ de comprimento vibrante e fundamental de $110\\ \\mathrm{Hz}$.\n\n1. $v = 2L f_{1} = 2 \\cdot 0{,}65 \\cdot 110 = 143\\ \\mathrm{m/s}$.\n2. Segundo harmônico: $220\\ \\mathrm{Hz}$; terceiro: $330\\ \\mathrm{Hz}$.\n3. Pressionando a corda na metade, o novo fundamental é $220\\ \\mathrm{Hz}$ (uma oitava acima).\n\n### Exemplo 4: tubos de mesmo comprimento\n\nTubo de $25\\ \\mathrm{cm}$, com $v = 340\\ \\mathrm{m/s}$.\n\n1. Fechado: $f_{1} = \\dfrac{340}{4 \\cdot 0{,}25} = 340\\ \\mathrm{Hz}$; o harmônico seguinte é $3 f_{1} = 1020\\ \\mathrm{Hz}$.\n2. Aberto: $f_{1} = \\dfrac{340}{2 \\cdot 0{,}25} = 680\\ \\mathrm{Hz}$; seguintes: $1360\\ \\mathrm{Hz}$, $2040\\ \\mathrm{Hz}$.\n\n### Exemplo 5: afastando-se de uma fonte\n\nUma pessoa a $10\\ \\mathrm{m}$ de uma caixa de som mede $90\\ \\mathrm{dB}$. Indo para $20\\ \\mathrm{m}$, a intensidade cai a $1/4$:\n\n$$\\Delta\\beta = 10 \\cdot \\log\\frac{1}{4} \\approx -6\\ \\mathrm{dB}$$\n\nO nível passa a cerca de $84\\ \\mathrm{dB}$ (desprezando reflexões e absorção do ar).\n\n## Aplicações práticas\n\n- **Ultrassonografia** médica e **sonar** em navios.\n- **Isolamento acústico** com materiais porosos e paredes duplas reduz o nível sonoro.\n- **Afinação de instrumentos** por tração das cordas e comprimento de tubos (flautas, órgãos).\n- **Protetores auriculares** em ambientes industriais e controle de ruído urbano.\n- Medidores de nível sonoro em celulares usam a escala em decibéis.\n\n## Erros comuns\n\n- Confundir altura (frequência) com intensidade (volume).\n- Somar decibéis como intensidades: dois sons de $60\\ \\mathrm{dB}$ juntos dão cerca de $63\\ \\mathrm{dB}$, não $120\\ \\mathrm{dB}$.\n- Achar que o som é mais rápido no ar do que na água ou em sólidos.\n- Usar a fórmula do tubo aberto para tubo fechado ou incluir harmônicos pares no tubo fechado.\n- Achar que timbre depende só da intensidade.\n\n## Pontos importantes para provas\n\n- Questões sobre poluição sonora usam a escala logarítmica: cada 10 dB multiplica a intensidade por 10.\n- Instrumentos de corda: mais tração, menos massa por comprimento e menor comprimento vibrante deixam o som mais agudo.\n- Diferenciar som de ultrassom e infrassom pela faixa de frequência é cobrado com contexto biológico (morcegos, elefantes, cães).\n- Voz e instrumentos diferentes na mesma nota: a diferença é o timbre.\n\n## Em resumo\n\n- Som: onda mecânica longitudinal; não se propaga no vácuo; cerca de $340\\ \\mathrm{m/s}$ no ar.\n- Altura (frequência), intensidade (energia) e timbre (forma da onda).\n- $\\beta = 10\\log(I/I_{0})$; +10 dB é intensidade 10 vezes maior.\n- Cordas e tubos abertos: $f_{n} = nv/(2L)$, todos os harmônicos.\n- Tubo fechado: $f_{n} = nv/(4L)$, só harmônicos ímpares.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 17.3: Sound Intensity and Sound Level.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 17.5: Sound Interference and Resonance: Standing Waves in Air Columns.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "8f3b95a7-93f3-4d62-b383-d9b66d005f08",
+   "topic_key": "fisica.ondulatoria.acustica",
+   "order_index": 2,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
