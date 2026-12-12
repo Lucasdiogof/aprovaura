@@ -867,6 +867,287 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0014",
+   "slug": "raciocinio-logico-negacao-de-proposicoes-e-quantificadores",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Negação de proposições compostas e de quantificadores",
+   "body_md": "## Ideia central\n\nNegar uma proposição é construir outra que seja **verdadeira exatamente quando a original é falsa**, e falsa quando a original é verdadeira. Para proposições compostas, a negação segue regras fixas: as **leis de De Morgan** trocam \"e\" por \"ou\" e negam as partes; a negação de \"se $p$, então $q$\" é \"$p$ e não $q$\". Para quantificadores, \"todo\" vira \"algum... não\" e \"nenhum\" vira \"algum\". Negar não é dizer o contrário em sentido coloquial, e não é formar a recíproca nem a contrapositiva.\n\n## Explicação\n\n### Negação, contrário e contraditório\n\nA negação lógica é o **contraditório**: das duas, sempre exatamente uma é verdadeira. O **contrário** (ou antônimo) é outra coisa. A negação de \"o resultado foi positivo\" é \"o resultado não foi positivo\", que inclui o caso \"foi nulo\". Afirmar \"o resultado foi negativo\" é dizer o contrário, e as duas frases podem ser falsas ao mesmo tempo. O mesmo vale para comparações: a negação de \"$x$ é maior que 5\" é \"$x$ é menor ou igual a 5\".\n\n### Negações de proposições compostas\n\n| Proposição | Negação |\n|---|---|\n| $p \\wedge q$ ($p$ e $q$) | $\\neg p \\vee \\neg q$ (não $p$ ou não $q$) |\n| $p \\vee q$ ($p$ ou $q$) | $\\neg p \\wedge \\neg q$ (não $p$ e não $q$) |\n| $p \\to q$ (se $p$, então $q$) | $p \\wedge \\neg q$ ($p$ e não $q$) |\n| $p \\leftrightarrow q$ ($p$ se e somente se $q$) | $(p \\wedge \\neg q) \\vee (q \\wedge \\neg p)$, ou seja, \"ou $p$ ou $q$\" (exclusivo) |\n| ou $p$ ou $q$ (exclusivo) | $p \\leftrightarrow q$ |\n| $\\neg p$ | $p$ (dupla negação) |\n\nAs duas primeiras linhas são as **leis de De Morgan**. A terceira decorre de que uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Por isso a negação de uma condicional **não é outra condicional**.\n\n### Negação versus recíproca, inversa e contrapositiva\n\nDada $p \\to q$:\n\n| Forma | Estrutura | Relação com $p \\to q$ |\n|---|---|---|\n| Contrapositiva | $\\neg q \\to \\neg p$ | **Equivalente** |\n| Recíproca | $q \\to p$ | Não equivalente |\n| Inversa | $\\neg p \\to \\neg q$ | Não equivalente (equivale à recíproca) |\n| Negação | $p \\wedge \\neg q$ | Tem sempre o valor oposto |\n\nUma alternativa que apresenta a recíproca ou a contrapositiva como \"negação\" está errada.\n\n### Quantificadores\n\nO **quantificador universal** (\"todo\", \"qualquer\", \"para todo\") afirma algo sobre todos os elementos; o **existencial** (\"algum\", \"existe\", \"pelo menos um\") afirma sobre pelo menos um.\n\n| Proposição | Negação |\n|---|---|\n| Todo A é B | Algum A não é B (existe A que não é B) |\n| Nenhum A é B | Algum A é B |\n| Algum A é B | Nenhum A é B |\n| Algum A não é B | Todo A é B |\n\nEm símbolos: $\\neg(\\forall x\\, P(x)) \\equiv \\exists x\\, \\neg P(x)$ e $\\neg(\\exists x\\, P(x)) \\equiv \\forall x\\, \\neg P(x)$. Para negar \"todo\", basta **um** contraexemplo; por isso \"nenhum A é B\" **não** é a negação de \"todo A é B\".\n\n### Quantificador com condicional\n\n\"Todo cliente que paga em dia recebe desconto\" tem a estrutura \"para todo $x$, se $x$ paga em dia, então $x$ recebe desconto\". A negação troca o quantificador e nega a condicional: \"existe um cliente que paga em dia **e** não recebe desconto\".\n\n### Quantificadores encadeados\n\nQuando há mais de um quantificador, cada um é trocado e a negação passa para dentro, mantendo a ordem: $\\neg(\\forall x\\, \\exists y\\, P(x, y)) \\equiv \\exists x\\, \\forall y\\, \\neg P(x, y)$.\n\n## Fórmulas e condições\n\n$$\\neg(p \\wedge q) \\equiv \\neg p \\vee \\neg q \\qquad \\neg(p \\vee q) \\equiv \\neg p \\wedge \\neg q \\qquad \\neg(p \\to q) \\equiv p \\wedge \\neg q$$\n\n$$\\neg(\\forall x\\, P(x)) \\equiv \\exists x\\, \\neg P(x) \\qquad \\neg(\\exists x\\, P(x)) \\equiv \\forall x\\, \\neg P(x)$$\n\n**Condições**: antes de negar, identifique o conectivo principal (o que \"governa\" a frase inteira) e os quantificadores; negue de fora para dentro.\n\n## Exemplo resolvido\n\n### Exemplo 1: conjunção\n\n\"Pedro é engenheiro e Marta é advogada.\" Negação: \"Pedro não é engenheiro **ou** Marta não é advogada\". Basta uma das partes falhar para a conjunção ser falsa.\n\n### Exemplo 2: disjunção\n\n\"O relatório foi entregue ou a reunião foi adiada.\" Negação: \"O relatório não foi entregue **e** a reunião não foi adiada\".\n\n### Exemplo 3: condicional e suas parentes\n\n\"Se o sistema cai, o suporte é acionado.\"\n\n- Negação: \"O sistema cai e o suporte não é acionado\".\n- Contrapositiva (equivalente): \"Se o suporte não é acionado, o sistema não cai\".\n- Recíproca (não equivalente): \"Se o suporte é acionado, o sistema cai\".\n\n### Exemplo 4: bicondicional\n\n\"Viajo se e somente se recebo o bônus.\" Negação: \"Viajo e não recebo o bônus, ou recebo o bônus e não viajo\", o mesmo que \"ou viajo, ou recebo o bônus\" (exatamente uma das duas).\n\n### Exemplo 5: quantificadores\n\n- \"Todo servidor do setor tem acesso ao sistema.\" Negação: \"Algum servidor do setor não tem acesso ao sistema\".\n- \"Nenhum processo foi arquivado.\" Negação: \"Algum processo foi arquivado\".\n- \"Algum candidato faltou.\" Negação: \"Nenhum candidato faltou\".\n\n### Exemplo 6: composição com condicional e conjunção\n\nNegar \"Se chover, o jogo será adiado, e o ingresso será devolvido\". O conectivo principal é o \"e\": $(p \\to q) \\wedge r$. Pela lei de De Morgan, a negação é $\\neg(p \\to q) \\vee \\neg r$, ou seja: \"Chove e o jogo não é adiado, ou o ingresso não é devolvido\". As equivalências foram conferidas por tabela-verdade.\n\n## Aplicações práticas\n\n- Questões de concursos que pedem a negação ou a equivalência de frases do cotidiano administrativo.\n- Leitura precisa de normas e contratos, em que \"todo\", \"nenhum\" e \"se... então\" mudam o sentido.\n- Construção de contraexemplos para refutar afirmações gerais.\n\n## Erros comuns\n\n- Negar \"todo A é B\" como \"nenhum A é B\".\n- Negar uma condicional com outra condicional.\n- Confundir negação com o antônimo (\"aprovado\" e \"reprovado\" podem não esgotar os casos).\n- Esquecer de trocar o conectivo nas leis de De Morgan.\n- Negar uma parte da frase sem identificar o conectivo principal.\n\n## Pontos importantes para provas\n\n- Negação de condicional: mantenha o antecedente, use \"e\", negue o consequente.\n- Equivalência de condicional: contrapositiva ($\\neg q \\to \\neg p$) ou disjunção ($\\neg p \\vee q$).\n- Para quantificadores: \"todo\" e \"algum... não\" se negam mutuamente; \"nenhum\" e \"algum\" também.\n- Em frases longas, marque o conectivo principal antes de começar.\n\n## Em resumo\n\nA negação inverte o valor lógico. Conjunções viram disjunções das negações e vice-versa; a condicional se nega com \"$p$ e não $q$\"; a bicondicional se nega com o \"ou exclusivo\". Quantificadores se trocam: \"todo\" por \"algum... não\" e \"nenhum\" por \"algum\". Recíproca, inversa e contrapositiva não são negações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 2.6: De Morgan’s Laws.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-6-de-morgans-laws",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e65fe5f8-0c60-78a1-304c-a29c85b0a3e4",
+   "topic_key": "raciocinio_logico.negacao_quantificadores",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0015",
+   "slug": "raciocinio-logico-diagramas-logicos-e-conjuntos",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Diagramas lógicos: proposições categóricas, silogismos e contagem com conjuntos",
+   "body_md": "## Ideia central\n\n**Diagramas lógicos** (de Venn ou de Euler) transformam frases com \"todo\", \"nenhum\" e \"algum\" em relações entre conjuntos, o que permite testar se uma conclusão é **necessariamente** verdadeira, **possivelmente** verdadeira ou **necessariamente** falsa. A mesma ferramenta, com números nas regiões, resolve problemas de contagem com dois ou três grupos pelo **princípio da inclusão-exclusão**. A estratégia central é procurar um diagrama que satisfaça as premissas e contrarie a conclusão.\n\n## Explicação\n\n### As quatro proposições categóricas\n\n| Frase | Relação entre conjuntos | Diagrama |\n|---|---|---|\n| Todo A é B | $A \\subset B$ | A inteiramente dentro de B |\n| Nenhum A é B | $A \\cap B = \\varnothing$ | A e B separados |\n| Algum A é B | $A \\cap B \\neq \\varnothing$ | região comum com pelo menos um elemento |\n| Algum A não é B | $A - B \\neq \\varnothing$ | parte de A fora de B |\n\n\"Algum\" significa \"pelo menos um\", e não exclui a possibilidade de todos. \"Algum A é B\" é compatível com \"todo A é B\". Em questões de concursos, costuma-se supor que os conjuntos mencionados não são vazios; quando o enunciado não diz isso, vale tomar cuidado com conclusões que dependem da existência de elementos.\n\n### Testando uma conclusão\n\n1. Represente as premissas da forma **menos restritiva** possível: só marque como certo o que as premissas obrigam.\n2. Verifique se existe algum desenho compatível com as premissas em que a conclusão falhe.\n3. Se existe, a conclusão **não decorre** das premissas (o argumento é inválido), ainda que possa ser verdadeira em alguns casos.\n4. Se todo desenho possível satisfaz a conclusão, ela é **necessária**.\n\n### Silogismos clássicos\n\n- \"Todo A é B\" e \"Nenhum B é C\" garantem \"Nenhum A é C\".\n- \"Algum A é B\" e \"Todo B é C\" garantem \"Algum A é C\".\n- \"Todo A é B\" e \"Algum B é C\" **não** garantem \"Algum A é C\": a parte de B que encontra C pode estar fora de A.\n\n### Contagem com diagramas\n\nQuando o diagrama recebe números, as regiões devem ser preenchidas **de dentro para fora**: primeiro a interseção de todos os conjuntos, depois as interseções de dois, por fim as partes exclusivas. Para três conjuntos:\n\n$$n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C)$$\n\nExpressões frequentes e o que significam:\n\n- \"apenas A\" ou \"somente A\": só a região de A fora de B e de C;\n- \"exatamente dois\": soma das três regiões que pertencem a dois conjuntos e não ao terceiro;\n- \"pelo menos um\": a união;\n- \"nenhum\": total pesquisado menos a união.\n\n### Conferência de consistência\n\nToda região deve ter contagem maior ou igual a zero, e a soma de todas as regiões, mais os que estão fora, deve dar o total. Um valor negativo indica dados inconsistentes ou erro de interpretação.\n\n## Fórmulas e condições\n\n$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$\n\n$$n(\\text{somente } A) = n(A) - n(A \\cap B) - n(A \\cap C) + n(A \\cap B \\cap C)$$\n\n**Condições**: identificar se a pergunta é lógica (o que é necessário ou possível) ou de contagem (quantos); em contagem, preencher do centro para fora e conferir se nenhuma região fica negativa.\n\n## Exemplo resolvido\n\n### Exemplo 1: conclusão que não decorre\n\nPremissas: \"Todo médico é estudioso\" e \"Algum estudioso é atleta\". Conclusão proposta: \"Algum médico é atleta\".\n\nDesenhe \"médicos\" dentro de \"estudiosos\". A parte de \"estudiosos\" que encontra \"atletas\" pode ficar fora do círculo dos médicos. Nesse desenho, as premissas valem e nenhum médico é atleta. A conclusão **não decorre**: pode ser verdadeira, mas não é garantida. (A busca por força bruta em conjuntos pequenos confirma: há uma configuração com médicos {1, 2}, estudiosos {0, 1, 2} e atletas {0}.)\n\n### Exemplo 2: conclusão necessária\n\nPremissas: \"Todo auditor é contador\" e \"Nenhum contador é estagiário\". Como os auditores estão dentro dos contadores e os contadores estão separados dos estagiários, **nenhum auditor é estagiário**. Não há desenho que respeite as premissas e contrarie essa conclusão.\n\n### Exemplo 3: o que se pode afirmar\n\nPremissa única: \"Algum servidor é professor\". Pode-se afirmar que \"algum professor é servidor\" (a interseção é a mesma). **Não** se pode afirmar que \"algum servidor não é professor\": todos os servidores poderiam ser professores.\n\n### Exemplo 4: três conjuntos\n\nNuma pesquisa fictícia com 100 pessoas sobre três serviços de assinatura: 45 assinam A, 38 assinam B, 30 assinam C; 15 assinam A e B, 12 assinam A e C, 10 assinam B e C; 5 assinam os três.\n\nPreenchendo do centro para fora:\n\n- os três: 5;\n- só A e B: $15 - 5 = 10$; só A e C: $12 - 5 = 7$; só B e C: $10 - 5 = 5$;\n- só A: $45 - 10 - 7 - 5 = 23$; só B: $38 - 10 - 5 - 5 = 18$; só C: $30 - 7 - 5 - 5 = 13$.\n\nUnião: $23 + 18 + 13 + 10 + 7 + 5 + 5 = 81$, o mesmo resultado da fórmula de inclusão-exclusão. Não assinam nenhum: $100 - 81 = 19$. Assinam exatamente um: $23 + 18 + 13 = 54$. Assinam exatamente dois: $10 + 7 + 5 = 22$.\n\n## Aplicações práticas\n\n- Questões de argumentação em concursos (\"conclui-se corretamente que...\").\n- Análise de pesquisas com respostas múltiplas.\n- Organização de critérios de elegibilidade com várias condições simultâneas.\n\n## Erros comuns\n\n- Ler \"algum A é B\" como \"algum A não é B\".\n- Desenhar as premissas de forma mais restritiva do que elas exigem e, com isso, \"provar\" conclusões que não decorrem.\n- Começar a preencher o diagrama de três conjuntos pelas regiões exclusivas.\n- Esquecer de subtrair a interseção tripla ao calcular \"somente dois\".\n- Confundir \"pelo menos um\" com \"exatamente um\".\n\n## Pontos importantes para provas\n\n- Para mostrar que uma conclusão não é necessária, basta um diagrama compatível com as premissas em que ela falha.\n- \"Nenhum A é B\" é simétrico: equivale a \"nenhum B é A\". \"Todo A é B\" não é simétrico.\n- Em contagem, comece sempre pela interseção de todos os conjuntos.\n- Some todas as regiões no fim para verificar o total.\n\n## Em resumo\n\nDiagramas lógicos traduzem proposições categóricas em relações entre conjuntos e permitem decidir se uma conclusão é necessária, possível ou impossível. Para contagem, a inclusão-exclusão e o preenchimento do centro para fora organizam os dados e revelam inconsistências.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 1.3: Understanding Venn Diagrams.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-3-understanding-venn-diagrams",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 1.5: Set Operations with Three Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-5-set-operations-with-three-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "be1a1344-631d-b6cd-7843-da02320ab1d1",
+   "topic_key": "raciocinio_logico.diagramas_conjuntos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0016",
+   "slug": "raciocinio-logico-sequencias-e-padroes",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sequências e padrões: estratégias para descobrir a regra",
+   "body_md": "## Ideia central\n\nEm questões de sequências, o objetivo é descobrir uma **regra** que gere os termos dados e aplicá-la para obter o termo pedido. Um ponto lógico fundamental: **uma lista finita de termos nunca determina uma única regra**. Infinitas regras produzem os mesmos primeiros termos. A resolução, portanto, busca a regra **mais simples e coerente com o enunciado e com as alternativas**, testando hipóteses de forma organizada: diferenças, razões, posições alternadas, recorrências e ciclos.\n\n## Explicação\n\n### Por que a resposta depende do contexto\n\nOs termos 1, 2, 4 podem continuar com 8 (cada termo é o dobro do anterior) ou com 7 (as diferenças são 1, 2, 3). As duas regras são legítimas. Por isso, numa prova, o enunciado, a quantidade de termos fornecidos e as alternativas são parte da informação: se só uma das alternativas é coerente com uma regra simples, essa é a resposta esperada. Fora desse contexto, afirmar que existe \"o\" próximo termo é um erro lógico.\n\n### Roteiro de investigação\n\n1. **Diferenças** entre termos consecutivos. Diferença constante indica progressão aritmética. Se as diferenças formam uma PA, calcule as **segundas diferenças**; se elas são constantes, o termo geral é um polinômio de grau 2 na posição.\n2. **Razões** entre termos consecutivos. Razão constante indica progressão geométrica. Razões que crescem de forma regular (×2, ×3, ×4) também aparecem.\n3. **Posições alternadas**: a sequência pode intercalar duas ou mais sequências (termos de posição ímpar e de posição par).\n4. **Recorrência**: cada termo depende de termos anteriores, como na soma dos dois anteriores.\n5. **Ciclos**: padrões que se repetem com período fixo; o termo de posição $n$ depende do **resto** de $n$ pelo período.\n6. **Termo geral pela posição**: relações como $n^{2}$, $2^{n}$, $n(n+1)$ ou combinações delas.\n\n### Ciclos e restos\n\nSe um padrão se repete a cada $k$ termos, o termo de posição $n$ é igual ao termo de posição $r$, em que $r$ é o resto da divisão de $n$ por $k$ (com a convenção de que resto zero corresponde à posição $k$). Essa ideia resolve problemas de dias da semana, de figuras que se repetem e de algarismos finais de potências.\n\n### Sequências de letras\n\nLetras são convertidas na **posição no alfabeto**. Pelo Acordo Ortográfico de 1990, o alfabeto da língua portuguesa passou a ter 26 letras, incluindo K, W e Y. Algumas questões ainda usam o alfabeto de 23 letras; quando a resposta depende disso, o enunciado deveria indicar qual considerar, e vale verificar as duas hipóteses contra as alternativas.\n\n### Sequências figurais\n\nQuando cada figura é formada por palitos, quadrados ou pontos, conte os elementos das primeiras figuras, monte a sequência numérica e procure a regra. Em geral, cada nova figura acrescenta uma quantidade fixa (PA) ou uma quantidade que cresce de forma regular.\n\n### Diferença em relação às progressões\n\nProgressões aritméticas e geométricas são casos particulares, com fórmulas próprias para o termo geral e para a soma. Em raciocínio lógico, a tarefa principal é **identificar** o padrão, que muitas vezes não é uma progressão simples.\n\n## Fórmulas e condições\n\n| Padrão | Sinal | Termo geral típico |\n|---|---|---|\n| PA | diferença constante $r$ | $a_{n} = a_{1} + (n - 1)r$ |\n| PG | razão constante $q$ | $a_{n} = a_{1} q^{n-1}$ |\n| Segundas diferenças constantes | diferenças em PA | $a_{n} = \\alpha n^{2} + \\beta n + \\gamma$ |\n| Ciclo de período $k$ | repetição | $a_{n} = a_{r}$, $r$ resto de $n$ por $k$ |\n\n**Condições**: confirme a regra com **todos** os termos dados, não só com os primeiros; quando mais de uma regra for coerente, use o enunciado e as alternativas para decidir e registre a hipótese adotada.\n\n## Exemplo resolvido\n\n### Exemplo 1: segundas diferenças\n\nSequência: 3, 5, 9, 15, 23, ?\n\nDiferenças: 2, 4, 6, 8. Segundas diferenças constantes (2). Próxima diferença: 10. Próximo termo: $23 + 10 = 33$. O termo geral $a_{n} = n^{2} - n + 3$ reproduz todos os termos dados e dá $a_{6} = 33$.\n\n### Exemplo 2: duas sequências intercaladas\n\nSequência: 2, 10, 4, 20, 6, 30, ?\n\nPosições ímpares: 2, 4, 6 (somam 2). Posições pares: 10, 20, 30 (somam 10). O 7º termo está numa posição ímpar: 8.\n\n### Exemplo 3: razões variáveis\n\nSequência: 3, 6, 18, 72, ?\n\nRazões: ×2, ×3, ×4. Próxima: ×5, logo $72 \\times 5 = 360$.\n\n### Exemplo 4: recorrência\n\nSequência: 1, 3, 4, 7, 11, 18, ?\n\nA partir do terceiro, cada termo é a soma dos dois anteriores. Próximo: $11 + 18 = 29$.\n\n### Exemplo 5: ciclo\n\nAs letras A, B, C, D, E se repetem nessa ordem: A, B, C, D, E, A, B, ... Qual é a letra da posição 2026? O resto de 2026 por 5 é 1, então a letra é a da posição 1: A.\n\nDa mesma forma, se hoje é sábado, daqui a 100 dias será: resto de 100 por 7 é 2; dois dias depois de sábado, **segunda-feira**.\n\n### Exemplo 6: letras\n\nSequência: A, C, F, J, O, ?\n\nPosições no alfabeto de 26 letras: 1, 3, 6, 10, 15 (diferenças 2, 3, 4, 5). Próxima posição: 21, letra U. Com o alfabeto de 23 letras (sem K, W e Y), a letra O ocupa a posição 14, e a sequência dada já não seguiria o mesmo padrão; por isso é importante saber qual alfabeto o enunciado considera.\n\n### Exemplo 7: figuras de palitos\n\nUma fileira de $n$ quadrados lado a lado, feita de palitos, usa 4, 7, 10, ... palitos para $n = 1, 2, 3$. Cada quadrado novo acrescenta 3 palitos: $a_{n} = 3n + 1$. Para 10 quadrados: 31 palitos.\n\n### Exemplo 8: a mesma lista, duas regras\n\nPara 1, 2, 4, ?, a regra \"dobro do anterior\" dá 8 e a regra \"diferenças 1, 2, 3\" dá 7. Se as alternativas incluem 7 e 8, a questão está mal formulada, a menos que o enunciado dê mais termos ou indique a regra.\n\n## Aplicações práticas\n\n- Questões de raciocínio sequencial em concursos.\n- Problemas de periodicidade: calendários, escalas de plantão, rodízios.\n- Contagem de elementos em padrões geométricos.\n\n## Erros comuns\n\n- Testar a regra só nos dois primeiros termos.\n- Ignorar a possibilidade de sequências intercaladas.\n- Errar o resto em problemas de ciclo (em especial quando o resto é zero).\n- Presumir o alfabeto de 23 ou de 26 letras sem verificar.\n- Afirmar que uma lista finita determina uma única regra.\n\n## Pontos importantes para provas\n\n- Comece pelas diferenças; depois razões; depois posições alternadas.\n- Em ciclos, divida a posição pelo período e use o resto.\n- Confira a regra encontrada contra todos os termos e contra as alternativas.\n- Quando houver figuras, transforme-as em números antes de buscar o padrão.\n\n## Em resumo\n\nResolver sequências é formular e testar hipóteses de regra: diferenças, razões, intercalação, recorrência e ciclos. Como uma lista finita admite várias regras, a resposta depende das condições do enunciado e das alternativas, e toda regra escolhida deve ser verificada contra todos os termos dados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 3.10: Arithmetic Sequences.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-10-arithmetic-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 3.11: Geometric Sequences.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-11-geometric-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "5c090c64-a0cd-c11f-30d2-1d919bb2664d",
+   "topic_key": "raciocinio_logico.sequencias_padroes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0017",
+   "slug": "raciocinio-logico-combinatoria-e-probabilidade",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória e probabilidade em problemas de raciocínio lógico",
+   "body_md": "## Ideia central\n\nEm raciocínio lógico, análise combinatória e probabilidade aparecem juntas porque muitas probabilidades são calculadas como **casos favoráveis sobre casos possíveis**, e os dois números vêm de contagens. O desafio quase nunca está na fórmula, e sim na **modelagem**: decidir se a ordem importa, se há repetição, quais restrições existem e se é mais fácil contar o que se quer ou o que **não** se quer. Esta abordagem propõe um roteiro de decisão para transformar o enunciado em contagem.\n\n## Explicação\n\n### Roteiro de modelagem\n\n1. **O que está sendo formado?** Uma fila, uma senha, um grupo, uma distribuição?\n2. **A ordem importa?** Trocar dois elementos de lugar gera um resultado diferente? Se sim, pense em princípio multiplicativo, arranjos ou permutações; se não, em combinações.\n3. **Há repetição?** Um mesmo elemento pode aparecer mais de uma vez?\n4. **Há restrições?** Posições proibidas, elementos que devem ficar juntos ou separados, quantidades mínimas.\n5. **Contar direto ou pelo complemento?** Expressões como \"pelo menos um\" ou \"não juntos\" costumam ser mais simples pelo complemento.\n\n### Ferramentas e quando usar\n\n| Situação | Ferramenta | Contagem |\n|---|---|---|\n| Etapas sucessivas e independentes | princípio multiplicativo | produto das possibilidades |\n| Casos que não se sobrepõem | princípio aditivo | soma dos casos |\n| Ordenar $n$ elementos distintos | permutação | $n!$ |\n| Escolher $p$ de $n$, ordem importa | arranjo | $\\frac{n!}{(n-p)!}$ |\n| Escolher $p$ de $n$, ordem não importa | combinação | $\\binom{n}{p} = \\frac{n!}{p!\\,(n-p)!}$ |\n| Distribuir $k$ objetos **idênticos** em $m$ caixas | combinação com repetição | $\\binom{k + m - 1}{m - 1}$ |\n\n### Restrições primeiro\n\nQuando há posições restritas, comece por elas. Numa senha cujo primeiro dígito não pode ser zero, decida o primeiro dígito antes dos outros. Elementos que devem ficar **juntos** podem ser tratados como um bloco único, multiplicando depois pelas ordenações internas do bloco.\n\n### Probabilidade por contagem\n\nSe todos os resultados são igualmente prováveis:\n\n$$P = \\frac{\\text{número de casos favoráveis}}{\\text{número de casos possíveis}}$$\n\nO ponto crítico é **contar favoráveis e possíveis com o mesmo critério**: se o total foi contado sem ordem (combinações), os favoráveis também devem ser contados sem ordem. Alternativamente, em sorteios sucessivos **sem reposição**, pode-se multiplicar probabilidades passo a passo, ajustando o total a cada retirada.\n\n### Sem reposição versus com reposição\n\nSem reposição, cada retirada altera as quantidades restantes, e as retiradas não são independentes. Com reposição, as condições se repetem e as probabilidades se multiplicam diretamente.\n\n## Fórmulas e condições\n\n$$A_{n,p} = \\frac{n!}{(n-p)!} \\qquad C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!\\,(n-p)!} \\qquad P = \\frac{\\text{favoráveis}}{\\text{possíveis}}$$\n\n**Condições**: elementos distintos nas fórmulas de arranjo e combinação simples; resultados equiprováveis na probabilidade clássica; mesmo critério de contagem (com ou sem ordem) no numerador e no denominador.\n\n## Exemplo resolvido\n\n### Exemplo 1: restrição na primeira posição\n\nQuantas senhas de 4 algarismos **distintos** existem com o primeiro algarismo diferente de zero? Primeira posição: 9 opções (1 a 9). Segunda: 9 (inclui o zero, exclui o já usado). Terceira: 8. Quarta: 7.\n\n$$9 \\times 9 \\times 8 \\times 7 = 4536$$\n\n### Exemplo 2: \"pelo menos um\" pelo complemento\n\nDe 6 homens e 4 mulheres, formam-se comissões de 3 pessoas. Quantas têm pelo menos uma mulher?\n\n$$\\binom{10}{3} - \\binom{6}{3} = 120 - 20 = 100$$\n\nSorteando uma comissão ao acaso, a probabilidade de ter pelo menos uma mulher é $\\frac{100}{120} = \\frac{5}{6}$.\n\n### Exemplo 3: ordem importa ou não?\n\nEntre 8 candidatos, escolher presidente e vice: $A_{8,2} = 8 \\times 7 = 56$ (os cargos são diferentes). Escolher 2 representantes com a mesma função: $\\binom{8}{2} = 28$ (trocar a ordem não muda o grupo).\n\n### Exemplo 4: separados\n\nDe quantas formas 5 pessoas podem formar uma fila de modo que Ana e Beto **não** fiquem lado a lado? Total: $5! = 120$. Juntos (bloco Ana-Beto, 2 ordens internas): $2 \\times 4! = 48$. Separados: $120 - 48 = 72$.\n\n### Exemplo 5: probabilidade sem reposição\n\nNuma caixa há 8 lâmpadas, 3 delas defeituosas. Retiram-se 2 ao acaso, sem reposição.\n\n- Ambas boas: $\\frac{\\binom{5}{2}}{\\binom{8}{2}} = \\frac{10}{28} = \\frac{5}{14}$.\n- Exatamente uma defeituosa: $\\frac{3 \\times 5}{28} = \\frac{15}{28}$.\n\nPasso a passo, a primeira boa e a segunda boa: $\\frac{5}{8} \\times \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$, o mesmo resultado.\n\n### Exemplo 6: objetos idênticos em caixas\n\nDe quantas formas 7 bolas idênticas podem ser distribuídas em 3 caixas distintas, podendo haver caixas vazias? Cada distribuição corresponde a uma fila de 7 bolas e 2 divisórias:\n\n$$\\binom{9}{2} = 36$$\n\nSe cada caixa precisa ter pelo menos uma bola, coloca-se uma bola em cada caixa e distribuem-se as 4 restantes: $\\binom{6}{2} = 15$.\n\n## Aplicações práticas\n\n- Cálculo de possibilidades de senhas, placas e códigos.\n- Formação de equipes e comissões com regras de composição.\n- Probabilidades em sorteios, inspeções por amostragem e jogos.\n\n## Erros comuns\n\n- Usar combinação quando os papéis são diferentes (ordem importa).\n- Contar o total sem ordem e os favoráveis com ordem.\n- Somar quando deveria multiplicar (etapas sucessivas) ou multiplicar quando deveria somar (casos alternativos).\n- Esquecer as ordenações internas de um bloco de elementos juntos.\n- Tratar retiradas sem reposição como independentes.\n\n## Pontos importantes para provas\n\n- Pergunte sempre: \"se eu trocar dois elementos de lugar, o resultado muda?\".\n- \"Pelo menos um\" e \"não juntos\": pense no complemento.\n- Resolva primeiro as posições com restrição.\n- Confira o resultado com um caso pequeno contado à mão quando houver dúvida.\n\n## Em resumo\n\nCombinatória e probabilidade em raciocínio lógico exigem modelar antes de calcular: identificar se a ordem importa, se há repetição e quais restrições existem, e decidir entre contagem direta e complemento. A probabilidade clássica divide casos favoráveis por possíveis, sempre com o mesmo critério de contagem nos dois.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 7.1: The Multiplication Rule for Counting.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 7.3: Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 7.6: Probability with Permutations and Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-6-probability-with-permutations-and-combinations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "f6e60f70-2847-b001-093c-8eeef114fb73",
+   "topic_key": "raciocinio_logico.combinatoria_probabilidade",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0018",
+   "slug": "raciocinio-logico-verdade-mentira-e-associacao",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Problemas de verdade e mentira e de associação: métodos sistemáticos",
+   "body_md": "## Ideia central\n\nProblemas de **verdade e mentira** e de **associação** pedem dedução a partir de restrições. Nos de verdade e mentira, algumas pessoas dizem sempre a verdade, outras sempre mentem, ou se sabe quantas afirmações são verdadeiras; o método é **supor** um cenário, deduzir as consequências e **descartar** os que geram contradição. Nos de associação, cada elemento de um grupo corresponde a exatamente um de outro; o método é organizar as informações numa **tabela** e eliminar possibilidades. Nos dois casos, a resolução só termina quando se verifica que a solução encontrada satisfaz todas as condições e, se a questão pressupõe resposta única, que **não há outra**.\n\n## Explicação\n\n### Verdade e mentira: tipos de enunciado\n\n- **Tipos fixos**: cada pessoa é sempre verdadeira ou sempre mentirosa. Uma afirmação de um verdadeiro é verdadeira; de um mentiroso, é falsa.\n- **Contagem de verdades**: o enunciado informa quantas afirmações são verdadeiras (\"apenas um diz a verdade\", \"exatamente um mente\").\n- **Afirmações sobre outras afirmações**: \"X está mentindo\" é verdadeira exatamente quando a afirmação de X é falsa.\n\n### Método das hipóteses\n\n1. Liste as afirmações e traduza cada uma em condição lógica.\n2. Escolha uma variável que gere poucos casos (por exemplo, quem é o culpado, ou se a primeira pessoa diz a verdade).\n3. Para cada caso, calcule o valor lógico de todas as afirmações.\n4. Mantenha só os casos compatíveis com as regras do enunciado (tipos fixos ou contagem de verdades).\n5. Verifique se sobrou exatamente um caso.\n\nUma ajuda útil: afirmações **contraditórias** entre si (uma é a negação da outra) têm sempre exatamente uma verdadeira. Se o enunciado diz que só uma pessoa fala a verdade e duas afirmações são contraditórias, a verdadeira está entre essas duas, e todas as demais são falsas.\n\n### Associação: a tabela de dupla entrada\n\nQuando há três categorias (por exemplo, pessoas, cargos e cidades), monte uma tabela que cruze cada par de categorias. Marque \"não\" em cada combinação excluída por uma pista e \"sim\" quando só sobrar uma possibilidade numa linha ou coluna. Cada \"sim\" elimina as demais opções da mesma linha e da mesma coluna.\n\n### Pistas indiretas\n\nAlgumas pistas não citam pessoas, e sim características: \"o técnico mora em Belém\". Elas ligam duas categorias e precisam ser propagadas: se alguém não mora em Belém, não é o técnico.\n\n### Unicidade\n\nAo final, há três situações possíveis:\n\n- **uma única solução**: o problema está bem formulado;\n- **nenhuma solução**: as pistas são contraditórias ou houve erro de leitura;\n- **várias soluções**: faltam pistas. A questão só pode perguntar o que é comum a todas as soluções.\n\nTestar todos os casos (ou deduzir de forma completa) é a única forma de garantir unicidade.\n\n## Fórmulas e condições\n\nUma afirmação \"se $p$, então $q$\" feita por um mentiroso é falsa, o que exige $p$ verdadeira e $q$ falsa. \"X mente\" equivale a negar a afirmação de X. Para $n$ pessoas com tipos fixos, há $2^{n}$ cenários; para associar $n$ pessoas a $n$ cargos e $n$ cidades, há $(n!)^{2}$ combinações.\n\n**Condições**: interpretar cada afirmação com precisão; usar todas as pistas; verificar a solução final contra todas as condições e checar se ela é única.\n\n## Exemplo resolvido\n\n### Exemplo 1: verdadeiros e mentirosos\n\nAna, Bia e Caio são, cada um, sempre verdadeiro ou sempre mentiroso. Ana diz: \"Bia mente\". Bia diz: \"Caio mente\". Caio diz: \"Ana e Bia mentem\".\n\nSuponha que Ana diga a verdade. Então Bia mente, logo é falso que \"Caio mente\": Caio diz a verdade. Mas Caio afirma que Ana mente, o que contradiz a hipótese. Descartado.\n\nEntão Ana mente. Logo Bia diz a verdade, e Caio mente. Conferência: Caio diz \"Ana e Bia mentem\", o que é falso, porque Bia diz a verdade; coerente com Caio mentir. Solução única: **Ana e Caio mentem; Bia diz a verdade**. A verificação dos 8 cenários possíveis confirma que não há outra.\n\n### Exemplo 2: o vaso quebrado\n\nUm vaso foi quebrado por exatamente uma de quatro pessoas. Ana: \"Foi o Bruno\". Bruno: \"Foi a Dani\". Carla: \"Não fui eu\". Dani: \"O Bruno está mentindo\".\n\nBruno e Dani fazem afirmações contraditórias: exatamente uma delas é verdadeira.\n\n- Se o enunciado diz que **apenas uma pessoa fala a verdade**, ela é Bruno ou Dani; então Ana e Carla mentem. Carla mentir significa que **foi a Carla**. Conferência: com Carla culpada, só a afirmação de Dani é verdadeira.\n- Se o enunciado diz que **apenas uma pessoa mente**, a mentirosa é Bruno ou Dani; então Ana e Carla dizem a verdade, e **foi o Bruno**. Conferência: Bruno mente, e as outras três afirmações são verdadeiras.\n\nAs mesmas falas levam a culpados diferentes conforme a condição. Testando os quatro culpados possíveis em cada caso, cada condição tem solução única.\n\n### Exemplo 3: associação\n\nRita, Saulo e Tânia têm cargos diferentes (analista, técnico, auditor) e moram em cidades diferentes (Goiânia, Recife, Belém). Pistas:\n\n1. Rita não é auditora e não mora em Recife.\n2. O técnico mora em Belém.\n3. Saulo não é técnico.\n4. Tânia não mora em Goiânia.\n5. O analista não mora em Recife.\n\nCom essas cinco pistas, a análise completa mostra **duas** soluções possíveis. Uma sexta pista resolve: \"Saulo não mora em Goiânia\".\n\n- Rita não mora em Recife, Saulo não mora em Goiânia e Tânia não mora em Goiânia; então Rita mora em Goiânia.\n- Pela pista 5, quem mora em Recife não é analista; pela pista 2, também não é técnico (o técnico mora em Belém). Então quem mora em Recife é o auditor.\n- Restam Saulo e Tânia para Recife e Belém. Saulo não é técnico, então não mora em Belém: Saulo mora em Recife e é auditor; Tânia mora em Belém e é técnica.\n- Rita é analista, em Goiânia. A pista 1 se confirma.\n\nSolução única: Rita, analista, Goiânia; Saulo, auditor, Recife; Tânia, técnica, Belém.\n\n## Aplicações práticas\n\n- Questões de lógica de argumentação em concursos.\n- Organização de informações em investigações, escalas e alocação de tarefas.\n- Treino de dedução sistemática e verificação de hipóteses.\n\n## Erros comuns\n\n- Parar no primeiro cenário que parece funcionar, sem testar os outros.\n- Esquecer que um mentiroso que diz \"X e Y\" pode ter apenas uma das partes falsa.\n- Ignorar pistas indiretas que ligam duas características.\n- Concluir algo que vale em uma solução quando o problema admite mais de uma.\n- Não conferir a solução final contra todas as pistas.\n\n## Pontos importantes para provas\n\n- Procure primeiro pares de afirmações contraditórias.\n- Em \"apenas um diz a verdade\", teste quem pode ser o único verdadeiro; em \"apenas um mente\", teste quem pode ser o único mentiroso.\n- Na associação, preencha a tabela a cada pista e propague os \"sim\".\n- Antes de marcar a alternativa, confira a solução com todas as condições.\n\n## Em resumo\n\nProblemas de verdade e mentira se resolvem com hipóteses, dedução e descarte de contradições; os de associação, com tabelas e eliminação. Em ambos, a resposta só está garantida depois de verificar que satisfaz todas as condições e que é a única nas condições propostas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 2.3: Constructing Truth Tables.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Pirnot et al.), livro aberto",
+     "citation": "Seção 2.7: Logical Arguments.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "852531d2-c0e4-a592-df24-62cf59274069",
+   "topic_key": "raciocinio_logico.verdade_mentira_associacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
