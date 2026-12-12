@@ -575,10 +575,139 @@ revoke all on function public.admin_list_flashcard_reviews(text,integer),public.
 grant execute on function public.admin_list_flashcard_reviews(text,integer),public.admin_review_flashcard(text,integer,boolean),
  public.admin_review_flashcard_translation(text,text,integer,integer,boolean) to authenticated;
 
--- Etapas de trilha com flashcards e revisao de erros. Sem fichas nem questoes alvo, a etapa conclui pelo evento 'theory_done'
--- ja existente (etapa sem fichas), entao nenhuma regra de progresso nova.
+-- Etapas de trilha com flashcards e revisao de erros. A conclusao NUNCA vem de abrir tela, revelar resposta, historico,
+-- estado vazio ou evento do cliente: e calculada aqui, por usuario, a partir do que ele realmente fez.
+--  * flashcards: >=1 cartao estudado em CADA topico da etapa que tem cartao publicado (cobertura) e, no total, estudados >=
+--    min(10, cartoes publicados). Sem nenhum cartao publicado a etapa fica 'unavailable' (nao conclui por vazio).
+--  * error_review: ha historico de respostas nos topicos da etapa e nenhum erro pendente neles. Sem escopo (etapa sem
+--    topicos) ou sem nenhuma resposta nos topicos fica 'unavailable' (nada a revisar ainda: nao conclui por vazio).
+-- Concluir e um marco curricular, definitivo (como nas demais etapas); nao tira o direito de revisar os cartoes depois.
 alter table public.learning_track_steps drop constraint if exists learning_track_steps_kind_check;
 alter table public.learning_track_steps add constraint learning_track_steps_kind_check
   check (kind in ('theory','practice','mixed','review','assessment','mock','flashcards','error_review'));
+
+create function app_private.study_step_status(p_user uuid,p_step uuid) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+declare k text; r jsonb;
+begin
+ select kind into k from public.learning_track_steps where id=p_step;
+ if k='flashcards' then
+  with sn as (select catalog_node_id n from public.learning_track_step_nodes where step_id=p_step),
+  per as (
+   select sn.n,count(f.id) total,
+    count(s.flashcard_id) filter(where s.first_reviewed_at is not null) studied,
+    count(s.flashcard_id) filter(where not s.suspended and s.due_at<=now()) due
+   from sn left join public.flashcards f on f.catalog_node_id=sn.n and f.published
+   left join public.user_flashcard_state s on s.flashcard_id=f.id and s.user_id=p_user
+   group by sn.n)
+  select jsonb_build_object('kind',k,'nodes',count(*) filter(where total>0),'nodes_covered',count(*) filter(where total>0 and studied>0),
+   'available',coalesce(sum(total),0),'studied',coalesce(sum(studied),0),'due',coalesce(sum(due),0),
+   'required',least(10,coalesce(sum(total),0))) into r from per;
+  r:=r||jsonb_build_object('state',case
+   when (r->>'available')::int=0 then 'unavailable'
+   when (r->>'nodes_covered')::int=(r->>'nodes')::int and (r->>'studied')::int>=(r->>'required')::int then 'met'
+   else 'pending' end);
+ elsif k='error_review' then
+  with sn as (select catalog_node_id n from public.learning_track_step_nodes where step_id=p_step),
+  q as (select up.is_correct from public.user_question_progress up join public.servable_questions sq on sq.id=up.question_id
+        where up.user_id=p_user and sq.catalog_node_id in (select n from sn))
+  select jsonb_build_object('kind',k,'nodes',(select count(*) from sn),'answered',count(*),
+   'pending',count(*) filter(where not is_correct)) into r from q;
+  r:=r||jsonb_build_object('state',case
+   when (r->>'nodes')::int=0 or (r->>'answered')::int=0 then 'unavailable'
+   when (r->>'pending')::int=0 then 'met'
+   else 'pending' end);
+ else
+  r:=jsonb_build_object('kind',k,'state','not_applicable');
+ end if;
+ return r;
+end $$;
+
+create function app_private.guard_study_step_completion() returns trigger
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
+declare k text;
+begin
+ if new.completed_at is not null and (tg_op='INSERT' or old.completed_at is null) then
+  select kind into k from public.learning_track_steps where id=new.step_id;
+  if k in ('flashcards','error_review') and app_private.study_step_status(new.user_id,new.step_id)->>'state'<>'met' then
+   raise sqlstate 'PT422' using message='study_step_criteria_not_met',
+    detail=format('state=%s',app_private.study_step_status(new.user_id,new.step_id)->>'state');
+  end if;
+ end if;
+ return new;
+end $$;
+create trigger user_track_step_progress_study_guard before insert or update on public.user_track_step_progress
+ for each row execute function app_private.guard_study_step_completion();
+
+create function public.get_study_step_status(p_step_id uuid) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+declare u uuid:=app_private.flashcard_require_access();
+begin
+ if not exists(select 1 from public.learning_track_steps s join public.learning_tracks t on t.id=s.track_id
+   where s.id=p_step_id and t.published and s.kind in ('flashcards','error_review')) then
+  raise sqlstate 'PT409' using message='step_unavailable';
+ end if;
+ return app_private.study_step_status(u,p_step_id);
+end $$;
+
+-- Proximo topico da etapa de flashcards, sem baixar cartao algum: 1) topico ainda sem cobertura (o que falta para concluir),
+-- o de menos cartoes estudados primeiro; 2) com tudo coberto, o de revisoes vencidas mais antigas; 3) o de menor
+-- proporcao estudada que ainda tem cartao novo. Topico sem cartao publicado nunca e escolhido; null = nada a estudar agora.
+create function public.next_flashcard_node(p_step_id uuid) returns jsonb
+language plpgsql stable security definer set search_path=pg_catalog,public,pg_temp as $$
+declare u uuid:=app_private.flashcard_require_access(); v_nodes jsonb; v_pick uuid; v_left int;
+begin
+ if not exists(select 1 from public.learning_track_steps s join public.learning_tracks t on t.id=s.track_id
+   where s.id=p_step_id and t.published and s.kind='flashcards') then
+  raise sqlstate 'PT409' using message='step_unavailable';
+ end if;
+ with sn as (select catalog_node_id n from public.learning_track_step_nodes where step_id=p_step_id),
+ per as (
+  select sn.n,count(f.id)::int total,
+   count(s.flashcard_id) filter(where s.first_reviewed_at is not null)::int studied,
+   count(s.flashcard_id) filter(where not s.suspended and s.due_at<=now())::int due,
+   min(s.due_at) filter(where not s.suspended and s.due_at<=now()) oldest_due,
+   count(f.id) filter(where s.flashcard_id is null)::int fresh
+  from sn left join public.flashcards f on f.catalog_node_id=sn.n and f.published
+  left join public.user_flashcard_state s on s.flashcard_id=f.id and s.user_id=u
+  group by sn.n)
+ select coalesce(jsonb_agg(jsonb_build_object('node_id',n,'total',total,'studied',studied,'due',due) order by n),'[]'),
+  coalesce((select n from per where total>0 and studied=0 order by n limit 1),
+   (select n from per where due>0 order by oldest_due,n limit 1),
+   (select n from per where fresh>0 order by studied::numeric/total,n limit 1)),
+  count(*) filter(where total>0 and studied=0)::int into v_nodes,v_pick,v_left from per;
+ return jsonb_build_object('step_id',p_step_id,'node_id',v_pick,'uncovered_nodes',v_left,'nodes',v_nodes);
+end $$;
+
+-- Conclui a etapa so se o criterio acima estiver cumprido; nao concede XP nem mexe em sequencia (sem register_activity_completion).
+create function public.complete_study_step(p_step_id uuid,p_locale text default 'pt-BR') returns jsonb
+language plpgsql security definer set search_path=pg_catalog,public,pg_temp as $$
+declare u uuid:=app_private.flashcard_require_access(); v_track public.learning_tracks; st jsonb; r record;
+begin
+ select t.* into v_track from public.learning_track_steps s join public.learning_tracks t on t.id=s.track_id
+  where s.id=p_step_id and t.published and s.kind in ('flashcards','error_review');
+ if not found then raise sqlstate 'PT409' using message='step_unavailable'; end if;
+ insert into public.user_track_enrollments(user_id,track_id) values(u,v_track.id) on conflict do nothing;
+ select * into r from app_private.learning_steps(v_track.id,p_locale,v_track.category,p_step_id);
+ if r.completed_at is null then
+  if not r.unlocked then raise sqlstate 'PT409' using message='step_locked'; end if;
+  st:=app_private.study_step_status(u,p_step_id);
+  if st->>'state'<>'met' then
+   raise sqlstate 'PT422' using message='study_step_criteria_not_met',
+    detail=format('state=%s;kind=%s',st->>'state',st->>'kind');
+  end if;
+  insert into public.user_track_step_progress(user_id,step_id,completed_at) values(u,p_step_id,now())
+   on conflict(user_id,step_id) do update set completed_at=excluded.completed_at;
+  update public.user_track_enrollments set last_step_id=p_step_id,last_activity_at=now(),
+   completed_at=case when not exists(select 1 from public.learning_track_steps s where s.track_id=v_track.id and not exists(
+     select 1 from public.user_track_step_progress p where p.user_id=u and p.step_id=s.id and p.completed_at is not null))
+    then coalesce(completed_at,now()) else completed_at end
+   where user_id=u and track_id=v_track.id;
+ end if;
+ return (select ls.step from app_private.learning_steps(v_track.id,p_locale,v_track.category,p_step_id) ls);
+end $$;
+revoke all on function app_private.study_step_status(uuid,uuid),app_private.guard_study_step_completion() from public,anon,authenticated,service_role;
+revoke all on function public.get_study_step_status(uuid),public.next_flashcard_node(uuid),public.complete_study_step(uuid,text) from public,anon,authenticated,service_role;
+grant execute on function public.get_study_step_status(uuid),public.next_flashcard_node(uuid),public.complete_study_step(uuid,text) to authenticated;
 
 notify pgrst,'reload schema';

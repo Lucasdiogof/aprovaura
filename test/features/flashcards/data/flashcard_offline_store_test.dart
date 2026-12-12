@@ -248,8 +248,8 @@ void main() {
     () async {
       SharedPreferences.setMockInitialValues({});
       final prefs = await SharedPreferences.getInstance();
-      final a = FlashcardOfflineStore(prefs, 'fixture-A');
-      final b = FlashcardOfflineStore(prefs, 'fixture-B');
+      final a = FlashcardOfflineStore(prefs, 'prefs-A');
+      final b = FlashcardOfflineStore(prefs, 'prefs-B');
       expect((await a.prefs()).limit, 20);
       await a.savePrefs(
         const FlashcardPrefs().copyWith(limit: 999, newLimit: -3),
@@ -259,6 +259,21 @@ void main() {
       expect((await b.prefs()).limit, 20);
       await a.deleteAccountData();
       expect((await a.prefs()).limit, 20);
+    },
+  );
+
+  test(
+    'offline round-robin visits every topic of a step, per account',
+    () async {
+      final a = FlashcardOfflineStore(prefs, 'rr-A');
+      final b = FlashcardOfflineStore(prefs, 'rr-B');
+      final seen = [
+        for (var i = 0; i < 6; i++) await a.nextRoundRobin('step-1', 3),
+      ];
+      expect(seen, [0, 1, 2, 0, 1, 2]);
+      expect(await b.nextRoundRobin('step-1', 3), 0);
+      await a.deleteAccountData();
+      expect(await a.nextRoundRobin('step-1', 3), 0);
     },
   );
 }

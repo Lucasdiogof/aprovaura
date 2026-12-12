@@ -339,7 +339,10 @@ class AuthRepositoryImpl implements AuthRepository {
       await _queue?.clearForCurrentUser();
       if (deletingUid != null) {
         if (GetIt.instance.isRegistered<SharedPreferences>()) {
-          await FlashcardOfflineStore(GetIt.instance<SharedPreferences>(), deletingUid).deleteAccountData();
+          await FlashcardOfflineStore(
+            GetIt.instance<SharedPreferences>(),
+            deletingUid,
+          ).deleteAccountData();
         } else {
           await _cache?.clearFlashcardJournal(deletingUid);
         }

@@ -85,6 +85,17 @@ class FlashcardOfflineStore {
   String _deckKey(String locale, String id) => deckKeyFor(owner, locale, id);
   String get _journalKey => '$journalPrefix$owner';
   static const prefsPrefix = 'offline.v1.fc.prefs.';
+  static const rrPrefix = 'offline.v1.fc.rr.';
+
+  /// Offline fallback for a multi-topic trail step: plain round-robin so no
+  /// topic is ignored while there is no server to rank them. Not protected
+  /// content (an index only); removed with the account.
+  Future<int> nextRoundRobin(String stepId, int count) => _serial(() async {
+    final key = '$rrPrefix$owner.$stepId';
+    final next = ((_prefs.getInt(key) ?? -1) + 1) % count;
+    await _prefs.setInt(key, next);
+    return next;
+  });
 
   /// Study sizes: not protected content, survives logout (like the journal),
   /// removed with the account. A corrupt value falls back to the defaults.
@@ -366,6 +377,9 @@ class FlashcardOfflineStore {
     return _serial(() async {
       await _clearDeck();
       await _prefs.remove('$prefsPrefix$owner');
+      for (final k in _prefs.getKeys().toList()) {
+        if (k.startsWith('$rrPrefix$owner.')) await _prefs.remove(k);
+      }
       if (!await _prefs.remove(_journalKey))
         throw StateError('flashcard_journal_delete_failed');
     });

@@ -25,6 +25,7 @@ Future<void> showTrailStepSheet(
   required void Function(List<String> nodeIds, String stepId) onPractice,
   required RecordStepEvent onRecord,
   void Function(TrackStep step)? onOpenResource,
+  Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus,
   String? Function()? failureText,
 }) {
   return AppSheetFrame.show(
@@ -36,6 +37,7 @@ Future<void> showTrailStepSheet(
       onPractice: onPractice,
       onRecord: onRecord,
       onOpenResource: onOpenResource,
+      onStudyStatus: onStudyStatus,
       failureText: failureText,
     ),
   );
@@ -48,6 +50,7 @@ class TrailStepSheetContent extends StatefulWidget {
     required this.onOpenSheet,
     required this.onPractice,
     this.onOpenResource,
+    this.onStudyStatus,
     required this.onRecord,
     this.failureText,
     super.key,
@@ -58,6 +61,7 @@ class TrailStepSheetContent extends StatefulWidget {
   final ValueChanged<String> onOpenSheet;
   final void Function(List<String> nodeIds, String stepId) onPractice;
   final void Function(TrackStep step)? onOpenResource;
+  final Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus;
   final RecordStepEvent onRecord;
 
   /// Texto da recusa quando [onRecord] falha; null = mensagem genérica.
@@ -69,8 +73,27 @@ class TrailStepSheetContent extends StatefulWidget {
 
 class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
   late TrackStep _step = widget.step;
+  Map<String, dynamic>? _study;
   bool _busy = false;
   String? _error;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadStudy();
+  }
+
+  Future<void> _loadStudy() async {
+    final load = widget.onStudyStatus;
+    final s = _step;
+    if (load == null ||
+        s.state == StepState.completed ||
+        (s.kind != StepKind.flashcards && s.kind != StepKind.errorReview)) {
+      return;
+    }
+    final st = await load(s);
+    if (mounted) setState(() => _study = st);
+  }
 
   Future<void> _mark(String event) async {
     setState(() {
@@ -188,13 +211,20 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
                 : t.openErrorReview,
             onPressed: () => widget.onOpenResource!(s),
           ),
-          if (s.state != StepState.completed) ...[
-            const SizedBox(height: AppSpacing.sm),
-            _SheetAction(
-              icon: Icons.task_alt,
-              label: t.markStepDone,
-              onTap: _busy ? null : () => _mark('theory_done'),
+          if (s.state != StepState.completed && _study != null) ...[
+            const SizedBox(height: AppSpacing.md),
+            Text(
+              t.studyStatus(_study!),
+              style: TextStyle(color: colors.textSecondary),
             ),
+            if (_study!['state'] == 'met') ...[
+              const SizedBox(height: AppSpacing.sm),
+              _SheetAction(
+                icon: Icons.task_alt,
+                label: t.markStepDone,
+                onTap: _busy ? null : () => _mark('study_done'),
+              ),
+            ],
           ],
         ],
         if (s.hasPractice) ...[

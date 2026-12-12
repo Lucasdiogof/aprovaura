@@ -1,7 +1,10 @@
 import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/error/result.dart';
+import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
+import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_history_page.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_hub_cubit.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_hub_page.dart';
@@ -44,6 +47,55 @@ class FlashcardNavigation {
         ),
       ),
     );
+  }
+
+  /// Trail step with several topics: resume the interrupted session of this
+  /// step, else ask the server which topic still needs study (no cards are
+  /// downloaded to decide), else a local round-robin when offline.
+  static Future<void> openStepSession(
+    BuildContext context,
+    String stepId,
+    List<String> nodeIds, {
+    String? title,
+  }) async {
+    if (openPaywallIfBlocked(context)) return;
+    final runtime = sl<FlashcardRuntime>();
+    final store = runtime.storeForCurrentUser();
+    final lang = context.read<LocaleCubit>().state;
+    FlashcardScope? scope;
+    if (store != null) {
+      final saved = await store.readSession(runtime.repository.locale);
+      final n = saved?.scope.nodeId;
+      if (n != null && nodeIds.contains(n)) scope = saved!.scope;
+    }
+    if (scope == null) {
+      String? node;
+      final next = runtime.monitor.isOnline
+          ? await runtime.repository.nextStepNode(stepId)
+          : null;
+      if (next is Success<String?>) {
+        node = next.data;
+        if (node == null) {
+          if (context.mounted) {
+            ScaffoldMessenger.of(context).showSnackBar(
+              SnackBar(content: Text(FlashcardStrings(lang).nothingNow)),
+            );
+          }
+          return;
+        }
+      } else if (store != null && nodeIds.isNotEmpty) {
+        node = nodeIds[await store.nextRoundRobin(stepId, nodeIds.length)];
+      }
+      if (node == null) return;
+      final prefs = await store?.prefs() ?? const FlashcardPrefs();
+      scope = FlashcardScope(
+        nodeId: node,
+        limit: prefs.limit,
+        newLimit: prefs.newLimit,
+      );
+    }
+    if (!context.mounted) return;
+    await openSession(context, scope, title: title);
   }
 
   static Future<void> openHistory(BuildContext context) async {

@@ -231,6 +231,62 @@ class TrailsStrings {
     AppLanguage.english => 'Review mistakes',
     AppLanguage.spanish => 'Repasar errores',
   };
+  String studyStatus(Map<String, dynamic> st) {
+    int n(String k) => (st[k] as num?)?.toInt() ?? 0;
+    final flash = st['kind'] == 'flashcards';
+    switch (st['state']) {
+      case 'unavailable':
+        return flash
+            ? switch (language) {
+                AppLanguage.portuguese =>
+                  'Ainda não há cartões publicados nesta etapa.',
+                AppLanguage.english =>
+                  'There are no published cards in this step yet.',
+                AppLanguage.spanish =>
+                  'Aún no hay tarjetas publicadas en esta etapa.',
+              }
+            : switch (language) {
+                AppLanguage.portuguese =>
+                  'Responda questões destes tópicos para ter o que revisar.',
+                AppLanguage.english =>
+                  'Answer questions on these topics to have something to review.',
+                AppLanguage.spanish =>
+                  'Responde preguntas de estos temas para tener qué repasar.',
+              };
+      case 'met':
+        return switch (language) {
+          AppLanguage.portuguese => 'Critério cumprido: pode concluir a etapa.',
+          AppLanguage.english => 'Requirement met: you can complete the step.',
+          AppLanguage.spanish =>
+            'Requisito cumplido: puedes completar la etapa.',
+        };
+      default:
+        return flash
+            ? switch (language) {
+                AppLanguage.portuguese =>
+                  'Estudados ${n('studied')} de ${n('required')} cartões · tópicos cobertos ${n('nodes_covered')} de ${n('nodes')}',
+                AppLanguage.english =>
+                  'Studied ${n('studied')} of ${n('required')} cards · topics covered ${n('nodes_covered')} of ${n('nodes')}',
+                AppLanguage.spanish =>
+                  'Estudiadas ${n('studied')} de ${n('required')} tarjetas · temas cubiertos ${n('nodes_covered')} de ${n('nodes')}',
+              }
+            : switch (language) {
+                AppLanguage.portuguese =>
+                  'Erros pendentes nestes tópicos: ${n('pending')}',
+                AppLanguage.english =>
+                  'Pending mistakes on these topics: ${n('pending')}',
+                AppLanguage.spanish =>
+                  'Errores pendientes en estos temas: ${n('pending')}',
+              };
+    }
+  }
+
+  String get stepCriteria => switch (language) {
+    AppLanguage.portuguese => 'Ainda não cumpriu o critério desta etapa.',
+    AppLanguage.english => 'The requirement of this step is not met yet.',
+    AppLanguage.spanish => 'Aún no cumples el requisito de esta etapa.',
+  };
+
   String get markStepDone => switch (language) {
     AppLanguage.portuguese => 'Marcar etapa como concluída',
     AppLanguage.english => 'Mark step as done',
@@ -372,6 +428,7 @@ class TrailsStrings {
     'practice_not_reached' => practiceMissing(
       (f.intField('required') ?? 0) - (f.intField('answered') ?? 0),
     ),
+    'study_step_criteria_not_met' => stepCriteria,
     'step_unavailable' ||
     'track_unavailable' ||
     'sheet_unavailable' => contentUnavailable,

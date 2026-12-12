@@ -16,6 +16,11 @@ class FlashcardStrings {
       _t('Cartões por sessão', 'Cards per session', 'Tarjetas por sesión');
   String get newPerDay =>
       _t('Novos por dia', 'New cards per day', 'Nuevas por día');
+  String get nothingNow => _t(
+    'Nada para estudar agora nesta etapa. Volte quando houver revisões.',
+    'Nothing to study right now in this step. Come back when reviews are due.',
+    'Nada que estudiar ahora en esta etapa. Vuelve cuando haya repasos.',
+  );
   String get save => _t('Salvar', 'Save', 'Guardar');
   String get hub => _t('Flashcards', 'Flashcards', 'Tarjetas');
   String get due =>

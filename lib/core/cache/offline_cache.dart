@@ -102,8 +102,9 @@ class OfflineCache {
   Future<void> clearProtectedContent({bool includeFlashcards = true}) async {
     final prefixes = [for (final p in _protectedPrefixes) publicKey(p)];
     for (final key in _prefs.getKeys().toList()) {
-      if ((includeFlashcards && key.startsWith(_userPrefix) &&
-            (key.endsWith('.fc.session') || key.contains('.fc.session.'))) ||
+      if ((includeFlashcards &&
+              key.startsWith(_userPrefix) &&
+              (key.endsWith('.fc.session') || key.contains('.fc.session.'))) ||
           prefixes.any(key.startsWith) ||
           prefixes.any((p) => key == '$_indexPrefix$p')) {
         await _prefs.remove(key);

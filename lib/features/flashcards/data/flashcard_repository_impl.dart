@@ -35,6 +35,17 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
   );
 
   @override
+  Future<Result<Map<String, dynamic>>> studyStepStatus(String stepId) =>
+      _call('get_study_step_status', {'p_step_id': stepId}, _map);
+
+  @override
+  Future<Result<String?>> nextStepNode(String stepId) => _call(
+    'next_flashcard_node',
+    {'p_step_id': stepId},
+    (raw) => _map(raw)['node_id'] as String?,
+  );
+
+  @override
   Future<Result<Map<String, dynamic>>> stats({String? category}) =>
       _call('get_flashcard_stats', {'p_category': category}, _map);
 

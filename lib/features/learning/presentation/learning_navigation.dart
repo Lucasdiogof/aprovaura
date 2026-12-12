@@ -6,7 +6,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
-import 'package:aura/features/flashcards/domain/flashcard_models.dart';
+import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
@@ -96,13 +96,17 @@ class LearningNavigation {
             } else if (step.nodeIds.isEmpty) {
               FlashcardNavigation.openHub(ctx);
             } else {
-              // shortcut: etapa com varios topicos abre so o primeiro; trocar por rodizio como a pratica se virar necessidade.
-              FlashcardNavigation.openSession(
+              FlashcardNavigation.openStepSession(
                 ctx,
-                FlashcardScope(nodeId: step.nodeIds.first),
+                step.id,
+                step.nodeIds,
                 title: step.title,
               );
             }
+          },
+          onStudyStatus: (step) async {
+            final r = await sl<FlashcardRepository>().studyStepStatus(step.id);
+            return r is Success<Map<String, dynamic>> ? r.data : null;
           },
         ),
       ),
