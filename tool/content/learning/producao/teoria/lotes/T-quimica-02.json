@@ -1,0 +1,360 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-quimica-02",
+ "frente": "teoria-quimica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0001",
+   "slug": "quimica-solucoes-solubilidade-e-concentracao",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Soluções: solubilidade, saturação e unidades de concentração",
+   "body_md": "## Ideia central\n\nUma **solução** é uma mistura **homogênea**: a olho nu e ao microscópio comum, apresenta uma só fase. O componente que dissolve, em geral presente em maior quantidade, é o **solvente**; o que é dissolvido é o **soluto**. A quantidade máxima de soluto que se dissolve em certa quantidade de solvente, a uma dada temperatura, é a **solubilidade**. Para comparar soluções e fazer cálculos, usam-se **unidades de concentração**, que relacionam a quantidade de soluto com a quantidade de solução ou de solvente.\n\n## Classificações\n\n| Critério | Tipos | Exemplos |\n|---|---|---|\n| Estado físico | Sólidas, líquidas, gasosas | Ligas metálicas (latão), água com sal, ar filtrado |\n| Natureza das partículas dispersas | Moleculares, iônicas | Açúcar em água (moléculas), sal em água (íons) |\n| Condução de eletricidade | Eletrolíticas (com íons livres), não eletrolíticas | $\\mathrm{NaCl}$ em água conduz; sacarose em água praticamente não |\n| Quantidade de soluto em relação à solubilidade | Insaturada, saturada, supersaturada | Ver abaixo |\n\n### Insaturada, saturada e supersaturada\n\n- **Insaturada**: contém menos soluto que o máximo possível; ainda dissolve mais.\n- **Saturada**: contém exatamente o máximo dissolvido naquela temperatura. Se houver excesso de soluto, ele fica como **corpo de fundo**, e a solução sobrenadante é saturada.\n- **Supersaturada**: contém mais soluto dissolvido do que a solubilidade permite. É **instável**: obtida, por exemplo, resfriando lentamente uma solução saturada quente sem agitação; uma perturbação ou um pequeno cristal provoca a cristalização do excesso.\n\n## Solubilidade\n\n### \"Semelhante dissolve semelhante\"\n\nSubstâncias polares e iônicas tendem a se dissolver em solventes polares (como a água); substâncias apolares tendem a se dissolver em solventes apolares (como a gasolina). É uma regra prática, com exceções: muitos compostos iônicos são pouco solúveis em água, como o carbonato de cálcio.\n\n### Efeito da temperatura\n\n| Tipo de soluto | Efeito do aumento da temperatura | Observação |\n|---|---|---|\n| Maioria dos sólidos em água | Solubilidade aumenta | Há exceções; o sulfato de cério(III) e alguns outros sais têm solubilidade que diminui |\n| Gases em líquidos | Solubilidade diminui | Água aquecida retém menos oxigênio dissolvido |\n\n### Efeito da pressão sobre gases\n\nA solubilidade de um gás em um líquido **aumenta com a pressão parcial** desse gás sobre o líquido (**lei de Henry**, válida para soluções diluídas e gases que não reagem fortemente com o solvente). Refrigerantes são engarrafados com $\\mathrm{CO_2}$ sob pressão; ao abrir a garrafa, a pressão cai e o gás escapa.\n\n### Curvas de solubilidade\n\nGráficos de solubilidade (por exemplo, em gramas de soluto por 100 g de água) em função da temperatura permitem:\n\n- identificar se uma solução é insaturada (ponto abaixo da curva), saturada (sobre a curva) ou supersaturada (acima, condição instável);\n- calcular quanto soluto cristaliza ao resfriar uma solução saturada.\n\n### Exemplo resolvido de curva\n\nUm sal tem solubilidade de 60 g por 100 g de água a 60 °C e de 30 g por 100 g de água a 20 °C. Uma solução saturada preparada com 200 g de água a 60 °C é resfriada a 20 °C. Quanto sal cristaliza?\n\n1. A 60 °C, em 200 g de água, dissolvem-se $2 \\times 60 = 120$ g.\n2. A 20 °C, em 200 g de água, permanecem dissolvidos $2 \\times 30 = 60$ g.\n3. Cristalizam $120 - 60 = 60$ g (supondo que a solução não fique supersaturada).\n\n## Unidades de concentração\n\n| Grandeza | Definição | Unidade usual |\n|---|---|---|\n| Concentração comum ($C$) | $C = \\dfrac{m_{\\text{soluto}}}{V_{\\text{solução}}}$ | g/L |\n| Concentração em quantidade de matéria (molaridade, $M$) | $M = \\dfrac{n_{\\text{soluto}}}{V_{\\text{solução}}}$ | mol/L |\n| Título em massa ($\\tau$) ou porcentagem em massa | $\\tau = \\dfrac{m_{\\text{soluto}}}{m_{\\text{solução}}}$ | adimensional ou % |\n| Porcentagem em volume | $\\dfrac{V_{\\text{soluto}}}{V_{\\text{solução}}} \\times 100\\%$ | % (v/v) |\n| Partes por milhão (ppm) | Partes de soluto por $10^{6}$ partes de solução (em massa, em geral) | ppm |\n| Densidade da solução ($d$) | $d = \\dfrac{m_{\\text{solução}}}{V_{\\text{solução}}}$ | g/mL ou g/L |\n\nRelações úteis:\n\n$$C = M \\cdot \\text{(massa molar)} \\qquad C = 1000 \\cdot d \\cdot \\tau$$\n\n(com $C$ em g/L e $d$ em g/mL).\n\nNão confunda **concentração** (propriedade da solução) com **densidade** (massa da solução por volume).\n\nEm soluções aquosas muito diluídas, 1 ppm equivale aproximadamente a 1 mg de soluto por litro de solução, porque 1 L dessa solução tem massa próxima de 1 kg.\n\n### Exemplos resolvidos\n\n**1. Concentração comum e molaridade.** Dissolvem-se 5,85 g de $\\mathrm{NaCl}$ (massa molar 58,5 g/mol) em água suficiente para 500 mL de solução.\n\n- $C = \\dfrac{5{,}85\\ \\text{g}}{0{,}500\\ \\text{L}} = 11{,}7$ g/L\n- $n = \\dfrac{5{,}85}{58{,}5} = 0{,}100$ mol, logo $M = \\dfrac{0{,}100}{0{,}500} = 0{,}200$ mol/L\n\n**2. Título e densidade.** Uma solução de ácido sulfúrico tem título 0,98 e densidade 1,84 g/mL. Sua concentração comum é $C = 1000 \\cdot 1{,}84 \\cdot 0{,}98 \\approx 1803$ g/L. Com massa molar de 98 g/mol, $M \\approx \\dfrac{1803}{98} \\approx 18{,}4$ mol/L.\n\n**3. ppm.** A água de um rio tem 0,004 mg de mercúrio por litro. Isso corresponde a cerca de 0,004 ppm, ou 4 ppb (partes por bilhão).\n\n## Aplicações práticas\n\n- Soro fisiológico (cloreto de sódio a 0,9% em massa por volume, isto é, 0,9 g por 100 mL).\n- Teor de álcool em bebidas e em produtos de limpeza, expresso em porcentagem em volume ou em massa (as duas formas dão números diferentes).\n- Padrões de potabilidade da água, expressos em mg/L.\n\n## Erros comuns\n\n- Usar o volume de **solvente** em vez do volume de **solução** no cálculo de $C$ e de $M$.\n- Confundir densidade com concentração.\n- Achar que agitar aumenta a solubilidade: agitar acelera a dissolução, mas não muda a quantidade máxima dissolvida.\n- Esquecer que a solubilidade de gases diminui com o aumento da temperatura.\n\n## Pontos importantes para provas\n\n- Interprete curvas de solubilidade e calcule massas cristalizadas.\n- Converta entre g/L, mol/L, título e densidade.\n- Diferencie solução saturada com corpo de fundo de solução supersaturada.\n- Relacione a solubilidade de gases à temperatura e à pressão.\n\n## Em resumo\n\n- Solução é uma mistura homogênea de soluto e solvente.\n- Solubilidade é a quantidade máxima de soluto dissolvido em dada temperatura.\n- Concentração comum (g/L) e molaridade (mol/L) usam o volume da solução.\n- $C = M \\cdot$ massa molar e $C = 1000\\,d\\,\\tau$.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 11.3: Solubility.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.3: Molarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.4: Other Units for Solution Concentrations.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-4-other-units-for-solution-concentrations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "f41ba2d7-4462-4a77-8362-272bb8313c47",
+   "topic_key": "quimica.solucoes.concentracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0002",
+   "slug": "quimica-solucoes-diluicao-e-mistura",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Soluções: diluição e mistura de soluções",
+   "body_md": "## Ideia central\n\n**Diluir** uma solução é acrescentar solvente: o volume aumenta, mas a **quantidade de soluto permanece a mesma**, e por isso a concentração diminui. **Misturar soluções** pode ter três resultados: se o soluto for o mesmo, as quantidades de soluto se somam; se forem solutos diferentes que não reagem, cada um apenas fica mais diluído; se os solutos **reagem**, é preciso usar a estequiometria da reação. Quase todos os cálculos desse tema usam uma aproximação: **os volumes são aditivos** (o volume final é a soma dos volumes misturados), o que é razoável para soluções aquosas diluídas, mas não é exato em todos os casos.\n\n## Diluição\n\nComo a quantidade de soluto se conserva:\n\n$$n_{\\text{inicial}} = n_{\\text{final}} \\quad\\Rightarrow\\quad M_{1}V_{1} = M_{2}V_{2}$$\n\nDa mesma forma, para concentração comum:\n\n$$C_{1}V_{1} = C_{2}V_{2}$$\n\nCondições: não há perda de soluto (por evaporação ou reação) e a concentração final se refere ao volume total de solução.\n\n### Exemplo 1\n\nQuantos mililitros de solução de $\\mathrm{HCl}$ 6,0 mol/L são necessários para preparar 500 mL de solução 0,30 mol/L?\n\n$$V_{1} = \\frac{M_{2}V_{2}}{M_{1}} = \\frac{0{,}30 \\times 500}{6{,}0} = 25\\ \\text{mL}$$\n\nTransfere-se 25 mL da solução concentrada e completa-se com água até 500 mL. Por segurança, em laboratório, **ácidos concentrados são adicionados lentamente à água**, e não o contrário, porque a dissolução libera muito calor.\n\n### Exemplo 2\n\nA 200 mL de solução de glicose 0,50 mol/L adicionam-se 300 mL de água. Considerando volumes aditivos, o volume final é 500 mL:\n\n$$M_{2} = \\frac{0{,}50 \\times 200}{500} = 0{,}20\\ \\text{mol/L}$$\n\n### Concentração por evaporação\n\nRetirar solvente (por evaporação) é o processo inverso: a quantidade de soluto não muda e a concentração aumenta. A mesma relação $M_{1}V_{1} = M_{2}V_{2}$ vale, desde que o soluto não seja volátil.\n\n## Mistura de soluções do mesmo soluto\n\nAs quantidades de soluto se somam:\n\n$$M_{f} = \\frac{M_{1}V_{1} + M_{2}V_{2}}{V_{1} + V_{2}}$$\n\n(com volumes aditivos). A concentração final fica **entre** as duas iniciais, mais próxima da solução de maior volume.\n\n### Exemplo 3\n\nMisturam-se 100 mL de $\\mathrm{NaCl}$ 0,20 mol/L com 300 mL de $\\mathrm{NaCl}$ 0,40 mol/L:\n\n$$M_{f} = \\frac{0{,}20 \\times 100 + 0{,}40 \\times 300}{400} = \\frac{20 + 120}{400} = 0{,}35\\ \\text{mol/L}$$\n\n## Mistura de solutos diferentes sem reação\n\nCada soluto apenas se dilui no volume total. Misturando 100 mL de $\\mathrm{NaCl}$ 0,20 mol/L com 100 mL de $\\mathrm{KCl}$ 0,40 mol/L:\n\n- $[\\mathrm{NaCl}] = \\dfrac{0{,}20 \\times 100}{200} = 0{,}10$ mol/L\n- $[\\mathrm{KCl}] = \\dfrac{0{,}40 \\times 100}{200} = 0{,}20$ mol/L\n- Como os dois sais fornecem $\\mathrm{Cl^-}$: $[\\mathrm{Cl^-}] = 0{,}10 + 0{,}20 = 0{,}30$ mol/L\n\n## Mistura com reação química\n\nQuando os solutos reagem, como um ácido e uma base, segue-se o roteiro:\n\n1. Escrever e balancear a equação.\n2. Calcular a quantidade de matéria de cada reagente ($n = M \\cdot V$).\n3. Identificar o **reagente limitante** e o excesso.\n4. Calcular as quantidades de produtos e do excesso.\n5. Dividir pelo volume total para obter as concentrações finais.\n\n### Exemplo 4\n\nMisturam-se 50 mL de $\\mathrm{HCl}$ 0,20 mol/L com 50 mL de $\\mathrm{NaOH}$ 0,10 mol/L.\n\n$$\\mathrm{HCl + NaOH \\rightarrow NaCl + H_2O}$$\n\n- $n(\\mathrm{HCl}) = 0{,}20 \\times 0{,}050 = 0{,}010$ mol\n- $n(\\mathrm{NaOH}) = 0{,}10 \\times 0{,}050 = 0{,}0050$ mol\n- Proporção 1 : 1; o $\\mathrm{NaOH}$ é o limitante. Sobram $0{,}0050$ mol de $\\mathrm{HCl}$ e formam-se $0{,}0050$ mol de $\\mathrm{NaCl}$.\n- Volume total (aditivo): 100 mL = 0,100 L.\n- $[\\mathrm{HCl}]_{\\text{excesso}} = 0{,}050$ mol/L e $[\\mathrm{NaCl}] = 0{,}050$ mol/L.\n\nA solução final é ácida. Como o $\\mathrm{HCl}$ é um ácido forte, considerado totalmente ionizado em solução diluída, $[\\mathrm{H^+}] \\approx 0{,}050$ mol/L.\n\n### Titulação\n\nA **titulação** usa essa lógica para determinar uma concentração desconhecida: adiciona-se uma solução de concentração conhecida até o **ponto de equivalência**, em que os reagentes reagiram na proporção estequiométrica. Para um ácido e uma base que reagem 1 : 1:\n\n$$M_{\\text{ácido}}V_{\\text{ácido}} = M_{\\text{base}}V_{\\text{base}}$$\n\nSe a proporção for outra (como $\\mathrm{H_2SO_4}$ com $\\mathrm{NaOH}$, 1 : 2), a relação precisa incluir os coeficientes.\n\n### Exemplo 5\n\nSão gastos 20,0 mL de $\\mathrm{NaOH}$ 0,100 mol/L para neutralizar 25,0 mL de uma solução de $\\mathrm{H_2SO_4}$.\n\n$$\\mathrm{H_2SO_4 + 2\\,NaOH \\rightarrow Na_2SO_4 + 2\\,H_2O}$$\n\n- $n(\\mathrm{NaOH}) = 0{,}100 \\times 0{,}0200 = 2{,}00 \\times 10^{-3}$ mol\n- $n(\\mathrm{H_2SO_4}) = \\tfrac{1}{2} \\times 2{,}00 \\times 10^{-3} = 1{,}00 \\times 10^{-3}$ mol\n- $M(\\mathrm{H_2SO_4}) = \\dfrac{1{,}00 \\times 10^{-3}}{0{,}0250} = 0{,}0400$ mol/L\n\n## A hipótese dos volumes aditivos\n\nAo misturar líquidos, o volume final nem sempre é a soma dos volumes. Exemplo conhecido: 50 mL de etanol com 50 mL de água resultam em menos de 100 mL de mistura, por causa das interações entre as moléculas. Para soluções aquosas **diluídas**, a diferença costuma ser pequena e a aproximação é aceitável. Quando o enunciado informa o volume final, use-o.\n\n## Erros comuns\n\n- Somar concentrações em vez de somar quantidades de soluto.\n- Esquecer de usar o volume **total** após a mistura.\n- Ignorar a estequiometria em misturas com reação.\n- Aplicar $M_{1}V_{1} = M_{2}V_{2}$ entre ácido e base de proporção diferente de 1 : 1.\n- Adicionar água a ácido concentrado (procedimento perigoso).\n\n## Pontos importantes para provas\n\n- Diluição: a quantidade de soluto se conserva.\n- Mistura do mesmo soluto: média ponderada pelos volumes.\n- Mistura com reação: limitante, excesso e volume total.\n- Titulação: ponto de equivalência e proporção estequiométrica.\n\n## Em resumo\n\n- Na diluição, $M_{1}V_{1} = M_{2}V_{2}$.\n- Na mistura do mesmo soluto, somam-se as quantidades de soluto.\n- Solutos diferentes sem reação apenas se diluem no volume total.\n- Com reação, usa-se a estequiometria e identifica-se o limitante.\n- Volumes aditivos são uma aproximação, válida em geral para soluções aquosas diluídas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.3: Molarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "f41ba2d7-4462-4a77-8362-272bb8313c47",
+   "topic_key": "quimica.solucoes.diluicao_mistura",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0003",
+   "slug": "quimica-fisico-quimica-gases-e-termoquimica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Físico-Química: estudo dos gases e termoquímica",
+   "body_md": "## Ideia central\n\nEsta parte da Físico-Química reúne dois temas que usam grandezas físicas para descrever a matéria. O **estudo dos gases** relaciona pressão, volume, temperatura e quantidade de matéria por meio do modelo do **gás ideal**. A **termoquímica** estuda o calor liberado ou absorvido nas transformações químicas, expresso pela **variação de entalpia** ($\\Delta H$). Os dois temas aparecem com frequência em cálculos de vestibulares e do ENEM, e ambos dependem de cuidado com unidades e condições.\n\n## Estudo dos gases\n\n### Variáveis de estado\n\n| Variável | Símbolo | Unidades comuns | Observação |\n|---|---|---|---|\n| Pressão | $P$ | atm, mmHg, Pa | 1 atm = 760 mmHg ≈ 101,3 kPa |\n| Volume | $V$ | L, mL, $\\mathrm{m^3}$ | |\n| Temperatura | $T$ | **K (kelvin)** | $T(\\mathrm{K}) = t(°\\mathrm{C}) + 273$ |\n| Quantidade de matéria | $n$ | mol | |\n\nNas leis dos gases, a temperatura deve estar **sempre em kelvin**.\n\n### Leis e transformações\n\n| Transformação | Variável constante | Relação |\n|---|---|---|\n| Isotérmica (Boyle) | $T$ | $P_{1}V_{1} = P_{2}V_{2}$ |\n| Isobárica (Charles e Gay-Lussac) | $P$ | $\\dfrac{V_{1}}{T_{1}} = \\dfrac{V_{2}}{T_{2}}$ |\n| Isocórica ou isovolumétrica | $V$ | $\\dfrac{P_{1}}{T_{1}} = \\dfrac{P_{2}}{T_{2}}$ |\n| Geral (quantidade constante) | $n$ | $\\dfrac{P_{1}V_{1}}{T_{1}} = \\dfrac{P_{2}V_{2}}{T_{2}}$ |\n\n### Equação de estado (Clapeyron)\n\n$$PV = nRT$$\n\ncom $R \\approx 0{,}082$ atm·L/(mol·K) ou $8{,}31$ J/(mol·K).\n\n**Condições de validade**: o modelo do gás ideal supõe partículas de volume desprezível e sem interações. Funciona bem em **pressões baixas** e **temperaturas altas**, longe da condensação. Gases reais se afastam do modelo em pressões altas e temperaturas baixas.\n\n### Hipótese de Avogadro e volume molar\n\nVolumes iguais de gases, nas mesmas condições de temperatura e pressão, contêm o mesmo número de partículas. A 0 °C e 1 atm, o volume ocupado por 1 mol de gás ideal é cerca de **22,4 L**. Atenção: as condições normais de temperatura e pressão (CNTP) usadas em provas brasileiras costumam ser 0 °C e 1 atm; a IUPAC adota atualmente 0 °C e 1 bar como padrão (volume molar de cerca de 22,7 L). Use o valor indicado no enunciado.\n\n### Misturas gasosas (Dalton)\n\nEm uma mistura de gases que não reagem, a pressão total é a soma das **pressões parciais**, e a pressão parcial de cada gás é proporcional à sua fração em quantidade de matéria:\n\n$$P_{A} = x_{A} \\cdot P_{\\text{total}}$$\n\n### Exemplos resolvidos\n\n**1. Transformação geral.** Um gás ocupa 10,0 L a 27 °C e 1,0 atm. Qual o volume a 127 °C e 2,0 atm?\n\n$$V_{2} = \\frac{P_{1}V_{1}T_{2}}{P_{2}T_{1}} = \\frac{1{,}0 \\times 10{,}0 \\times 400}{2{,}0 \\times 300} \\approx 6{,}67\\ \\text{L}$$\n\n**2. Clapeyron.** Quantos mols de gás há em um recipiente de 8,2 L a 27 °C e 3,0 atm?\n\n$$n = \\frac{PV}{RT} = \\frac{3{,}0 \\times 8{,}2}{0{,}082 \\times 300} = 1{,}0\\ \\text{mol}$$\n\n## Termoquímica\n\n### Entalpia e sinal de $\\Delta H$\n\nA **entalpia** ($H$) é uma grandeza associada à energia de um sistema a pressão constante. Mede-se a sua variação:\n\n$$\\Delta H = H_{\\text{produtos}} - H_{\\text{reagentes}}$$\n\n| Processo | Calor | Sinal de $\\Delta H$ | Exemplos |\n|---|---|---|---|\n| Exotérmico | Liberado para o ambiente | Negativo | Combustões, neutralização, condensação, solidificação |\n| Endotérmico | Absorvido do ambiente | Positivo | Fusão, vaporização, decomposição térmica do $\\mathrm{CaCO_3}$, fotossíntese |\n\n### Equação termoquímica\n\nIndica estados físicos, coeficientes e $\\Delta H$ para as quantidades escritas:\n\n$$\\mathrm{CH_4(g) + 2\\,O_2(g) \\rightarrow CO_2(g) + 2\\,H_2O(l)} \\qquad \\Delta H \\approx -890\\ \\text{kJ}$$\n\n- Multiplicando a equação por um fator, multiplica-se o $\\Delta H$ pelo mesmo fator.\n- Invertendo a equação, inverte-se o sinal de $\\Delta H$.\n- O estado físico importa: formar água líquida libera mais energia que formar vapor.\n\n### Entalpia de formação\n\n**Entalpia padrão de formação** ($\\Delta H_{f}^{\\circ}$) é o $\\Delta H$ da formação de 1 mol de substância a partir de seus elementos na forma mais estável, no estado padrão. Por convenção, substâncias simples na forma mais estável (como $\\mathrm{O_2(g)}$ e C grafita) têm $\\Delta H_{f}^{\\circ} = 0$.\n\n$$\\Delta H_{\\text{reação}} = \\sum \\Delta H_{f}^{\\circ}(\\text{produtos}) - \\sum \\Delta H_{f}^{\\circ}(\\text{reagentes})$$\n\n(cada termo multiplicado pelo coeficiente).\n\n### Lei de Hess\n\nO $\\Delta H$ de uma reação depende apenas dos estados inicial e final, não do caminho. Assim, é possível somar equações conhecidas para obter outra.\n\n### Energia de ligação\n\nRomper ligações **absorve** energia; formar ligações **libera** energia. De forma aproximada:\n\n$$\\Delta H \\approx \\sum E(\\text{ligações rompidas}) - \\sum E(\\text{ligações formadas})$$\n\nOs valores de energia de ligação são médios, por isso o resultado é uma estimativa.\n\n### Exemplos resolvidos\n\n**3. Proporção.** Se a combustão de 1 mol de metano (16 g) libera cerca de 890 kJ, a combustão de 4,0 g libera $\\dfrac{4{,}0}{16} \\times 890 \\approx 222{,}5$ kJ.\n\n**4. Hess.** Dados:\n\n- $\\mathrm{C(grafita) + O_2(g) \\rightarrow CO_2(g)}$, $\\Delta H_{1} = -394$ kJ\n- $\\mathrm{CO(g) + \\tfrac{1}{2}O_2(g) \\rightarrow CO_2(g)}$, $\\Delta H_{2} = -283$ kJ\n\nPara $\\mathrm{C(grafita) + \\tfrac{1}{2}O_2(g) \\rightarrow CO(g)}$: mantém-se a primeira e inverte-se a segunda.\n\n$$\\Delta H = -394 + 283 = -111\\ \\text{kJ}$$\n\n**5. Formação.** Com $\\Delta H_{f}^{\\circ}$: $\\mathrm{CO_2(g)} = -394$ kJ/mol, $\\mathrm{H_2O(l)} = -286$ kJ/mol, $\\mathrm{CH_4(g)} = -75$ kJ/mol:\n\n$$\\Delta H = [-394 + 2(-286)] - [-75 + 0] = -891\\ \\text{kJ}$$\n\nvalor coerente com a combustão do metano.\n\n## Erros comuns\n\n- Usar temperatura em °C nas leis dos gases.\n- Usar 22,4 L/mol fora de 0 °C e 1 atm.\n- Esquecer de multiplicar $\\Delta H_{f}^{\\circ}$ pelos coeficientes.\n- Inverter o sinal: exotérmica tem $\\Delta H$ negativo.\n- Achar que \"romper ligações libera energia\".\n\n## Pontos importantes para provas\n\n- Leis dos gases com conversão para kelvin.\n- Equação $PV = nRT$ e suas condições de validade.\n- Lei de Hess, entalpias de formação e de ligação.\n- Interpretação de gráficos de entalpia (reagentes acima dos produtos: exotérmica).\n\n## Em resumo\n\n- Gases ideais: $PV = nRT$, com $T$ em kelvin; bom modelo em baixa pressão e alta temperatura.\n- Exotérmico: $\\Delta H$ negativo; endotérmico: $\\Delta H$ positivo.\n- $\\Delta H$ pode ser calculado por Hess, por entalpias de formação ou, aproximadamente, por energias de ligação.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 9.2: Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 5.3: Enthalpy.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+   "topic_key": "quimica.fisico_quimica.gases_termoquimica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0004",
+   "slug": "quimica-fisico-quimica-cinetica-equilibrio-e-ph",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Físico-Química: cinética, equilíbrio químico e pH",
+   "body_md": "## Ideia central\n\nEsta parte da Físico-Química trata de **quão rápido** e **até onde** uma reação avança. A **cinética química** estuda a velocidade das reações e os fatores que a alteram. O **equilíbrio químico** descreve a situação em que as reações direta e inversa ocorrem com a mesma velocidade, e as concentrações deixam de variar. Um caso especial e muito cobrado é o **equilíbrio da água e o pH**, que mede a acidez de soluções aquosas.\n\n## Cinética química\n\n### Velocidade média\n\n$$v = \\frac{|\\Delta[\\text{substância}]|}{\\Delta t}$$\n\nPara uma reação $\\mathrm{a\\,A + b\\,B \\rightarrow c\\,C}$, as velocidades de consumo e de formação se relacionam pelos coeficientes: $\\dfrac{v_{A}}{a} = \\dfrac{v_{B}}{b} = \\dfrac{v_{C}}{c}$.\n\n### Teoria das colisões\n\nPara reagir, as partículas precisam **colidir** com **energia suficiente** (pelo menos a **energia de ativação**) e com **orientação adequada**. No ponto de maior energia do caminho forma-se o **complexo ativado**.\n\n### Fatores que alteram a velocidade\n\n| Fator | Efeito | Explicação |\n|---|---|---|\n| Temperatura | Aumentar a temperatura em geral acelera a reação | Mais partículas com energia acima da de ativação |\n| Concentração de reagentes | Em geral, maior concentração → maior velocidade | Mais colisões por unidade de tempo |\n| Superfície de contato (sólidos) | Maior superfície → maior velocidade | Mais partículas expostas |\n| Catalisador | Acelera a reação sem ser consumido | Oferece caminho com **menor energia de ativação** |\n| Pressão (gases) | Maior pressão → maior concentração → em geral, maior velocidade | |\n\nO catalisador **não altera** o $\\Delta H$ da reação nem a posição do equilíbrio; ele apenas faz o equilíbrio ser atingido mais depressa. Enzimas são catalisadores biológicos.\n\n### Lei de velocidade\n\nPara uma reação $\\mathrm{a\\,A + b\\,B \\rightarrow produtos}$:\n\n$$v = k\\,[\\mathrm{A}]^{x}\\,[\\mathrm{B}]^{y}$$\n\nOs expoentes $x$ e $y$ (ordens) são determinados **experimentalmente**. Eles só coincidem com os coeficientes da equação quando a reação ocorre em **uma única etapa** (reação elementar). Em reações com várias etapas, a etapa mais lenta determina a velocidade.\n\n### Exemplo 1\n\nPara $v = k[\\mathrm{A}]^{2}$, se $[\\mathrm{A}]$ dobrar, a velocidade fica multiplicada por $2^{2} = 4$.\n\n## Equilíbrio químico\n\n### Característica dinâmica\n\nEm um sistema fechado, à medida que reagentes formam produtos, os produtos também reagem no sentido inverso. Quando as velocidades se igualam, as concentrações ficam **constantes**, mas as reações **continuam ocorrendo** (equilíbrio dinâmico). Constantes não significa iguais.\n\n### Constante de equilíbrio\n\nPara $\\mathrm{a\\,A + b\\,B \\rightleftharpoons c\\,C + d\\,D}$:\n\n$$K_{c} = \\frac{[\\mathrm{C}]^{c}\\,[\\mathrm{D}]^{d}}{[\\mathrm{A}]^{a}\\,[\\mathrm{B}]^{b}}$$\n\n- Usam-se as concentrações **no equilíbrio**.\n- Sólidos e líquidos puros não entram na expressão.\n- $K_{c}$ depende **apenas da temperatura** (para uma dada reação escrita de certa forma).\n- $K_{c}$ grande: produtos favorecidos; $K_{c}$ pequeno: reagentes favorecidos.\n- Para gases, pode-se usar $K_{p}$, com pressões parciais.\n\n### Exemplo 2\n\nPara $\\mathrm{A + B \\rightleftharpoons 2\\,C}$, no equilíbrio, $[\\mathrm{A}] = 1{,}0$ mol/L, $[\\mathrm{B}] = 2{,}0$ mol/L e $[\\mathrm{C}] = 2{,}0$ mol/L:\n\n$$K_{c} = \\frac{(2{,}0)^{2}}{1{,}0 \\times 2{,}0} = 2{,}0$$\n\n### Princípio de Le Chatelier\n\nQuando um sistema em equilíbrio sofre uma perturbação, ele se desloca no sentido que tende a reduzir essa perturbação.\n\n| Perturbação | Deslocamento | $K$ muda? |\n|---|---|---|\n| Adicionar reagente | Para os produtos | Não |\n| Retirar produto | Para os produtos | Não |\n| Aumentar a pressão (reduzindo o volume), com gases | Para o lado com **menos mols de gás** | Não |\n| Aumentar a temperatura | No sentido **endotérmico** | Sim |\n| Diminuir a temperatura | No sentido **exotérmico** | Sim |\n| Adicionar catalisador | Não desloca | Não |\n\n### Exemplo 3\n\nNa síntese da amônia, $\\mathrm{N_2(g) + 3\\,H_2(g) \\rightleftharpoons 2\\,NH_3(g)}$, com $\\Delta H$ negativo: aumentar a pressão favorece a amônia (4 mols de gás → 2 mols); diminuir a temperatura também favorece a amônia, mas torna a reação mais lenta. Na indústria, usa-se uma temperatura intermediária, alta pressão e catalisador, um compromisso entre rendimento e velocidade.\n\n## Equilíbrio da água e pH\n\nA água sofre autoionização:\n\n$$\\mathrm{H_2O(l) \\rightleftharpoons H^+(aq) + OH^-(aq)} \\qquad K_{w} = [\\mathrm{H^+}][\\mathrm{OH^-}]$$\n\n(mais rigorosamente, o $\\mathrm{H^+}$ está associado à água como $\\mathrm{H_3O^+}$).\n\nDefinições:\n\n$$\\mathrm{pH} = -\\log[\\mathrm{H^+}] \\qquad \\mathrm{pOH} = -\\log[\\mathrm{OH^-}]$$\n\n### Condições das aproximações usuais\n\n- **A 25 °C**, $K_{w} = 1{,}0 \\times 10^{-14}$, logo $\\mathrm{pH} + \\mathrm{pOH} = 14$ e a água pura tem pH 7.\n- $K_{w}$ **varia com a temperatura**. Em temperaturas mais altas, $K_{w}$ é maior, e a água pura neutra tem pH **menor que 7** (por exemplo, cerca de 6,3 a 80 °C). Neutro significa $[\\mathrm{H^+}] = [\\mathrm{OH^-}]$, e não \"pH 7\" em qualquer temperatura.\n- As concentrações em mol/L substituem as atividades em soluções **diluídas**; em soluções concentradas, o cálculo simples perde precisão.\n- Para ácidos e bases **fortes** em solução diluída, considera-se ionização ou dissociação completa.\n- Para soluções extremamente diluídas (por exemplo, $10^{-8}$ mol/L de $\\mathrm{HCl}$), não se pode ignorar o $\\mathrm{H^+}$ da própria água: o pH não fica básico, fica ligeiramente abaixo de 7.\n\n### Exemplos resolvidos\n\n**4.** Solução de $\\mathrm{HCl}$ 0,010 mol/L a 25 °C: $[\\mathrm{H^+}] = 1{,}0 \\times 10^{-2}$, pH = 2.\n\n**5.** Solução de $\\mathrm{NaOH}$ 0,0010 mol/L a 25 °C: $[\\mathrm{OH^-}] = 10^{-3}$, pOH = 3, pH = 11.\n\n**6.** Diluir 10 vezes uma solução de ácido forte aumenta o pH em 1 unidade (de 2 para 3), enquanto a solução permanecer bem acima de $10^{-7}$ mol/L.\n\n### Ácidos fracos\n\nPara um ácido fraco $\\mathrm{HA \\rightleftharpoons H^+ + A^-}$, a **constante de acidez** é $K_{a} = \\dfrac{[\\mathrm{H^+}][\\mathrm{A^-}]}{[\\mathrm{HA}]}$. Quando a ionização é pequena, usa-se a aproximação\n\n$$[\\mathrm{H^+}] \\approx \\sqrt{K_{a} \\cdot M}$$\n\n**7.** Ácido acético 0,10 mol/L, $K_{a} \\approx 1{,}8 \\times 10^{-5}$: $[\\mathrm{H^+}] \\approx \\sqrt{1{,}8 \\times 10^{-6}} \\approx 1{,}3 \\times 10^{-3}$ mol/L, pH ≈ 2,9. Ionização de cerca de 1,3%, o que confirma que a aproximação é aceitável.\n\n**Grau de ionização** ($\\alpha$): fração das moléculas ionizadas. Para $\\alpha$ pequeno, $K_{a} \\approx \\alpha^{2} M$ (lei de diluição de Ostwald): diluir um ácido fraco **aumenta** seu grau de ionização.\n\n### Soluções-tampão e hidrólise (noções)\n\n- **Tampão**: mistura de ácido fraco e sua base conjugada (ou base fraca e seu ácido conjugado) que resiste a variações de pH. O sangue tem sistemas tampão, como o par ácido carbônico e bicarbonato.\n- **Hidrólise salina**: sais de ácido forte com base fraca (como $\\mathrm{NH_4Cl}$) dão soluções ácidas; de ácido fraco com base forte (como $\\mathrm{CH_3COONa}$), soluções básicas.\n\n## Erros comuns\n\n- Achar que no equilíbrio as concentrações são iguais ou que as reações param.\n- Dizer que o catalisador aumenta o rendimento no equilíbrio.\n- Incluir sólidos e líquidos puros na expressão de $K$.\n- Usar pH + pOH = 14 em qualquer temperatura.\n- Confundir ácido forte com ácido concentrado.\n\n## Pontos importantes para provas\n\n- Fatores que alteram a velocidade e o papel do catalisador.\n- Expressão de $K_{c}$ e efeito da temperatura sobre $K$.\n- Le Chatelier aplicado à síntese da amônia e a outros sistemas.\n- pH de ácidos e bases fortes e fracos, com as condições das aproximações.\n\n## Em resumo\n\n- Velocidade depende de temperatura, concentração, superfície e catalisador.\n- Equilíbrio é dinâmico; $K$ depende só da temperatura.\n- Le Chatelier prevê o deslocamento após perturbações.\n- pH = −log[H⁺]; a escala 0–14 com neutro em 7 vale a 25 °C para soluções diluídas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 12.2: Factors Affecting Reaction Rates.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 13.2: Equilibrium Constants.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 13.3: Shifting Equilibria: Le Châtelier's Principle.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.2: pH and pOH.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+   "topic_key": "quimica.fisico_quimica.cinetica_equilibrio_ph",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0005",
+   "slug": "quimica-inorganica-acidos-e-bases",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química inorgânica: ácidos e bases (definições, força e nomenclatura)",
+   "body_md": "## Ideia central\n\n**Ácidos** e **bases** são definidos por diferentes **modelos**, cada um útil em um contexto. No modelo de **Arrhenius**, ácidos liberam $\\mathrm{H^+}$ (como $\\mathrm{H_3O^+}$) e bases liberam $\\mathrm{OH^-}$ em água. No de **Brønsted-Lowry**, ácido é doador de próton e base é receptora de próton. No de **Lewis**, ácido recebe e base doa um par de elétrons. Um ponto essencial: **força** de um ácido (o quanto ele se ioniza) é diferente de **concentração** (quanto ácido há por volume).\n\n## Modelos de definição\n\n| Modelo | Ácido | Base | Alcance |\n|---|---|---|---|\n| Arrhenius | Em água, produz $\\mathrm{H^+}$ ($\\mathrm{H_3O^+}$) | Em água, produz $\\mathrm{OH^-}$ | Restrito a soluções aquosas |\n| Brønsted-Lowry | Doa próton ($\\mathrm{H^+}$) | Recebe próton | Inclui bases sem $\\mathrm{OH^-}$, como $\\mathrm{NH_3}$ |\n| Lewis | Recebe par de elétrons | Doa par de elétrons | O mais amplo; inclui reações sem transferência de próton |\n\n### Exemplos\n\n- Arrhenius: $\\mathrm{HCl(aq) \\rightarrow H^+(aq) + Cl^-(aq)}$; $\\mathrm{NaOH(s) \\rightarrow Na^+(aq) + OH^-(aq)}$.\n- Brønsted-Lowry: $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. A amônia recebe próton (base) e a água doa (ácido).\n- Lewis: $\\mathrm{BF_3 + NH_3 \\rightarrow F_3B{-}NH_3}$. O $\\mathrm{BF_3}$ recebe o par de elétrons do nitrogênio.\n\n### Pares conjugados\n\nNo modelo de Brønsted-Lowry, ao doar um próton, o ácido se torna sua **base conjugada**; ao receber, a base se torna seu **ácido conjugado**:\n\n$$\\mathrm{HCl + H_2O \\rightarrow Cl^- + H_3O^+}$$\n\nPares: $\\mathrm{HCl/Cl^-}$ e $\\mathrm{H_3O^+/H_2O}$. A água é **anfótera**: pode agir como ácido ou como base. Quanto mais forte o ácido, mais fraca sua base conjugada.\n\n## Classificação dos ácidos\n\n| Critério | Tipos | Exemplos |\n|---|---|---|\n| Presença de oxigênio | Hidrácidos (sem O) e oxiácidos (com O) | $\\mathrm{HCl}$, $\\mathrm{H_2S}$; $\\mathrm{H_2SO_4}$, $\\mathrm{HNO_3}$ |\n| Número de hidrogênios ionizáveis | Mono, di, tri... | $\\mathrm{HNO_3}$ (mono), $\\mathrm{H_2SO_4}$ (di), $\\mathrm{H_3PO_4}$ (tri) |\n| Força | Fortes, moderados, fracos | Fortes: $\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$, $\\mathrm{HNO_3}$, $\\mathrm{H_2SO_4}$ (1ª ionização); fracos: $\\mathrm{HF}$, $\\mathrm{H_2S}$, $\\mathrm{HCN}$, $\\mathrm{H_2CO_3}$ |\n\nAtenção ao **ácido fosforoso** ($\\mathrm{H_3PO_3}$): tem 3 hidrogênios, mas apenas 2 ionizáveis, porque um deles está ligado diretamente ao fósforo.\n\n### Regra prática para oxiácidos\n\nCalcula-se $x = $ (número de O) − (número de H ionizáveis): $x \\geq 2$ costuma indicar ácido forte; $x = 1$, moderado; $x = 0$, fraco. Por exemplo, $\\mathrm{H_2SO_4}$: $4 - 2 = 2$ (forte); $\\mathrm{H_3PO_4}$: $4 - 3 = 1$ (moderado); $\\mathrm{HClO}$: $1 - 1 = 0$ (fraco). É uma regra empírica, com exceções; o $\\mathrm{H_2CO_3}$, por exemplo, daria $x = 1$, mas é fraco.\n\n## Classificação das bases\n\n- **Fortes**: hidróxidos de metais alcalinos ($\\mathrm{NaOH}$, $\\mathrm{KOH}$) e de alguns alcalinoterrosos ($\\mathrm{Ca(OH)_2}$, $\\mathrm{Ba(OH)_2}$), que se dissociam completamente na parte que se dissolve.\n- **Fracas**: $\\mathrm{NH_3}$ (ou $\\mathrm{NH_4OH}$, na notação tradicional), hidróxidos de muitos metais de transição.\n- **Solubilidade**: hidróxidos alcalinos são solúveis; $\\mathrm{Mg(OH)_2}$ e $\\mathrm{Al(OH)_3}$ são pouco solúveis (usados em antiácidos).\n\nUma base pode ser forte e pouco solúvel: a pequena parte dissolvida se dissocia por completo.\n\n## Força × concentração\n\n| Situação | Força | Concentração | Consequência |\n|---|---|---|---|\n| $\\mathrm{HCl}$ 0,001 mol/L | Forte | Baixa | Ionização praticamente total, mas pouco $\\mathrm{H^+}$ (pH 3, a 25 °C) |\n| Ácido acético 1 mol/L | Fraco | Alta | Pequena fração ionizada (pH cerca de 2,4, a 25 °C) |\n\nPor isso, uma solução de ácido fraco concentrado pode ter pH **menor** que uma de ácido forte muito diluído. Força é propriedade da substância (medida por $K_{a}$ ou pelo grau de ionização); concentração é propriedade da solução.\n\n## Nomenclatura\n\n### Ácidos\n\n| Tipo | Regra | Exemplo |\n|---|---|---|\n| Hidrácido | Ácido + nome do elemento + **ídrico** | $\\mathrm{HCl}$: ácido clorídrico; $\\mathrm{H_2S}$: ácido sulfídrico |\n| Oxiácido, Nox maior | Ácido + elemento + **ico** | $\\mathrm{H_2SO_4}$: ácido sulfúrico; $\\mathrm{HNO_3}$: ácido nítrico |\n| Oxiácido, Nox menor | Ácido + elemento + **oso** | $\\mathrm{H_2SO_3}$: ácido sulfuroso; $\\mathrm{HNO_2}$: ácido nitroso |\n| Série do cloro | **hipo...oso**, **...oso**, **...ico**, **per...ico** | $\\mathrm{HClO}$, $\\mathrm{HClO_2}$, $\\mathrm{HClO_3}$, $\\mathrm{HClO_4}$ |\n\n### Bases\n\nHidróxido de + nome do cátion: $\\mathrm{NaOH}$, hidróxido de sódio; $\\mathrm{Fe(OH)_2}$, hidróxido de ferro(II); $\\mathrm{Fe(OH)_3}$, hidróxido de ferro(III).\n\n## Indicadores e escala de pH\n\nIndicadores ácido-base mudam de cor em faixas de pH: a **fenolftaleína** é incolor em meio ácido e neutro e rosa em meio básico (a partir de pH próximo de 8 a 10); o **tornassol** fica vermelho em meio ácido e azul em meio básico; o extrato de repolho roxo muda de cor ao longo de uma faixa ampla. A 25 °C, em soluções diluídas, pH abaixo de 7 é ácido, 7 é neutro e acima de 7 é básico (o cálculo de pH está detalhado em Físico-Química).\n\n## Aplicações práticas\n\n- $\\mathrm{H_2SO_4}$: o ácido mais produzido industrialmente; baterias de automóveis, fertilizantes.\n- $\\mathrm{HCl}$: presente no suco gástrico; limpeza de superfícies (ácido muriático).\n- $\\mathrm{NaOH}$: produção de sabão, desentupidores (muito corrosivo).\n- $\\mathrm{Mg(OH)_2}$ e $\\mathrm{Al(OH)_3}$: antiácidos.\n\n## Erros comuns\n\n- Confundir ácido forte com concentrado e fraco com diluído.\n- Achar que toda base precisa ter $\\mathrm{OH^-}$ na fórmula (a amônia é base de Brønsted-Lowry).\n- Contar todos os H como ionizáveis no $\\mathrm{H_3PO_3}$.\n- Tratar os três modelos como contraditórios: eles são complementares, com alcances diferentes.\n\n## Pontos importantes para provas\n\n- Identifique ácidos e bases segundo cada modelo e os pares conjugados.\n- Classifique ácidos por força, número de H ionizáveis e presença de oxigênio.\n- Diferencie força e concentração.\n- Dê nomes a ácidos e bases pelas regras de nomenclatura.\n\n## Em resumo\n\n- Arrhenius: $\\mathrm{H^+}$ e $\\mathrm{OH^-}$ em água; Brønsted-Lowry: doa ou recebe próton; Lewis: recebe ou doa par de elétrons.\n- Força mede a extensão da ionização; concentração mede a quantidade por volume.\n- Hidrácidos terminam em \"ídrico\"; oxiácidos, em \"ico\" ou \"oso\".\n- Indicadores mudam de cor conforme o pH.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.1: Brønsted-Lowry Acids and Bases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.3: Relative Strengths of Acids and Bases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.7: Chemical Nomenclature.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "047a3c19-6572-45e7-87fa-ba36b78190d0",
+   "topic_key": "quimica.inorganica.acidos_bases",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0006",
+   "slug": "quimica-inorganica-sais-oxidos-e-reacoes",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química inorgânica: sais, óxidos, reações e número de oxidação",
+   "body_md": "## Ideia central\n\nAlém dos ácidos e das bases, a química inorgânica classifica os compostos em **sais** e **óxidos**. Sais se formam, por exemplo, na **neutralização** entre ácidos e bases; óxidos são compostos binários do oxigênio com outro elemento. Essas substâncias participam de reações classificadas em **síntese**, **decomposição**, **simples troca** e **dupla troca**. Para entender muitas delas, especialmente as de oxirredução, usa-se o **número de oxidação** (Nox).\n\n## Sais\n\n### Neutralização\n\n$$\\mathrm{HCl + NaOH \\rightarrow NaCl + H_2O}$$\n\n$$\\mathrm{H_2SO_4 + 2\\,NaOH \\rightarrow Na_2SO_4 + 2\\,H_2O}$$\n\nNa neutralização total, todos os $\\mathrm{H^+}$ ionizáveis reagem com todos os $\\mathrm{OH^-}$. Na parcial, podem se formar **hidrogenossais** (como $\\mathrm{NaHCO_3}$) ou **hidroxissais**.\n\n### Nomenclatura\n\nNome do ânion + de + nome do cátion. O ânion recebe terminação conforme o ácido de origem:\n\n| Terminação do ácido | Terminação do ânion | Exemplo |\n|---|---|---|\n| ídrico | eto | $\\mathrm{HCl}$ → cloreto; $\\mathrm{NaCl}$: cloreto de sódio |\n| ico | ato | $\\mathrm{H_2SO_4}$ → sulfato; $\\mathrm{CaSO_4}$: sulfato de cálcio |\n| oso | ito | $\\mathrm{HNO_2}$ → nitrito; $\\mathrm{KNO_2}$: nitrito de potássio |\n\nOutros exemplos: $\\mathrm{CaCO_3}$, carbonato de cálcio (calcário, mármore); $\\mathrm{NaHCO_3}$, hidrogenocarbonato de sódio (bicarbonato de sódio); $\\mathrm{NaClO}$, hipoclorito de sódio (água sanitária).\n\n### Propriedades\n\n- Em geral, sólidos iônicos com altos pontos de fusão.\n- Conduzem eletricidade quando fundidos ou dissolvidos em água.\n- Solubilidade em água variável: sais de sódio, potássio, amônio e nitratos costumam ser solúveis; muitos carbonatos, fosfatos e sulfetos são pouco solúveis; o $\\mathrm{AgCl}$ é pouco solúvel. Essas tendências são regras práticas, com exceções.\n\n## Óxidos\n\n| Tipo | Comportamento | Exemplos |\n|---|---|---|\n| Ácidos (anidridos) | Em geral de ametais; com água formam ácidos e reagem com bases | $\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3}$; $\\mathrm{SO_3 + H_2O \\rightarrow H_2SO_4}$ |\n| Básicos | Em geral de metais alcalinos e alcalinoterrosos; com água formam bases e reagem com ácidos | $\\mathrm{CaO + H_2O \\rightarrow Ca(OH)_2}$ (cal virgem → cal hidratada) |\n| Anfóteros | Reagem com ácidos e com bases fortes | $\\mathrm{Al_2O_3}$, $\\mathrm{ZnO}$ |\n| Neutros | Não reagem com água, ácidos ou bases nas condições usuais | $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_2O}$ |\n| Peróxidos | Oxigênio com Nox −1 | $\\mathrm{H_2O_2}$, $\\mathrm{Na_2O_2}$ |\n\nÓxidos ácidos como $\\mathrm{SO_2}$, $\\mathrm{SO_3}$ e $\\mathrm{NO_2}$ estão ligados à chuva ácida; óxidos básicos como a cal virgem ($\\mathrm{CaO}$) são usados para corrigir a acidez de solos.\n\n## Número de oxidação (Nox)\n\nÉ a carga que um átomo teria se os elétrons das ligações fossem atribuídos ao átomo mais eletronegativo.\n\nRegras práticas:\n\n1. Substância simples: Nox = 0 ($\\mathrm{O_2}$, $\\mathrm{Fe}$).\n2. Íon monoatômico: Nox = carga ($\\mathrm{Na^+}$: +1; $\\mathrm{Cl^-}$: −1).\n3. Em compostos: metais alcalinos +1; alcalinoterrosos +2; hidrogênio geralmente +1 (−1 em hidretos metálicos, como $\\mathrm{NaH}$); oxigênio geralmente −2 (−1 em peróxidos; +2 no $\\mathrm{OF_2}$).\n4. A soma dos Nox é zero em compostos neutros e igual à carga em íons.\n\n### Exemplos\n\n- $\\mathrm{H_2SO_4}$: $2(+1) + x + 4(-2) = 0 \\Rightarrow x = +6$ para o enxofre.\n- $\\mathrm{Cr_2O_7^{2-}}$: $2x + 7(-2) = -2 \\Rightarrow x = +6$ para o cromo.\n- $\\mathrm{NH_4^+}$: $x + 4(+1) = +1 \\Rightarrow x = -3$ para o nitrogênio.\n\n## Reações inorgânicas\n\n| Tipo | Esquema | Exemplo |\n|---|---|---|\n| Síntese (adição) | $\\mathrm{A + B \\rightarrow AB}$ | $\\mathrm{2\\,H_2 + O_2 \\rightarrow 2\\,H_2O}$ |\n| Decomposição (análise) | $\\mathrm{AB \\rightarrow A + B}$ | $\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}$ (com aquecimento) |\n| Simples troca (deslocamento) | $\\mathrm{A + BC \\rightarrow AC + B}$ | $\\mathrm{Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu}$ |\n| Dupla troca | $\\mathrm{AB + CD \\rightarrow AD + CB}$ | $\\mathrm{AgNO_3 + NaCl \\rightarrow AgCl + NaNO_3}$ |\n\n### Quando ocorrem\n\n- **Simples troca**: o elemento isolado precisa ser **mais reativo** que o que será deslocado. Na fila de reatividade dos metais, o zinco é mais reativo que o cobre, por isso desloca o cobre da solução; o cobre não desloca o zinco. Metais mais reativos que o hidrogênio (como zinco e ferro) liberam $\\mathrm{H_2}$ ao reagir com ácidos diluídos; o cobre, nas mesmas condições, não libera.\n- **Dupla troca** em solução ocorre, em geral, quando há formação de **precipitado** (substância pouco solúvel), de **gás** ou de **substância pouco ionizada** (como a água).\n\n### Oxirredução\n\nReação em que há **transferência de elétrons**, com variação de Nox:\n\n$$\\mathrm{Zn(s) + Cu^{2+}(aq) \\rightarrow Zn^{2+}(aq) + Cu(s)}$$\n\n- Zinco: Nox de 0 para +2 → **perde elétrons** → sofre **oxidação** → é o **agente redutor**.\n- Cobre: Nox de +2 para 0 → **ganha elétrons** → sofre **redução** → o $\\mathrm{Cu^{2+}}$ é o **agente oxidante**.\n\nO número de elétrons perdidos é igual ao de elétrons ganhos, o que permite balancear equações de oxirredução. Esse tipo de reação é a base das **pilhas** e da **eletrólise**, temas da eletroquímica.\n\n## Erros comuns\n\n- Achar que todo sal é neutro: sais podem formar soluções ácidas ou básicas por hidrólise.\n- Confundir agente oxidante (que é reduzido) com espécie oxidada.\n- Esquecer a exceção do Nox do oxigênio nos peróxidos.\n- Prever simples troca sem verificar a reatividade.\n\n## Pontos importantes para provas\n\n- Nomenclatura de sais e de óxidos.\n- Classificação dos óxidos e relação com chuva ácida e correção de solos.\n- Cálculo de Nox e identificação de oxidação e redução.\n- Condições de ocorrência de simples e dupla troca.\n\n## Em resumo\n\n- Sais formam-se na neutralização; o ânion recebe as terminações eto, ato ou ito.\n- Óxidos podem ser ácidos, básicos, anfóteros, neutros ou peróxidos.\n- Reações inorgânicas: síntese, decomposição, simples troca e dupla troca.\n- Oxirredução envolve transferência de elétrons e variação de Nox.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 4.2: Classifying Chemical Reactions.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.7: Chemical Nomenclature.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "047a3c19-6572-45e7-87fa-ba36b78190d0",
+   "topic_key": "quimica.inorganica.sais_oxidos_reacoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
