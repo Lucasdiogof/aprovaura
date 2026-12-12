@@ -28,7 +28,7 @@ Logout/troca/perda de acesso limpa textos e estado da tela; fila permanece para 
 
 ## UI e integração
 
-Hub, sessão, histórico, listagem lazy por matéria e tópicos expansíveis, estatísticas, retomada, empty/loading/error, PT/EN/ES; componentes existentes e temas do app. Navegação independente via FlashcardNavigation.openHub, openSession, openHistory. Nenhum CTA inserido na Home, Catálogo, teoria, trilhas ou revisão de erros ainda. Integração após QA por disponibilidade real, scope exato, categoria; continuar estudando pode consumir resumeScope local. Não fazer consultas por cartão nem baixar deck na Home.
+Hub, sessão, histórico, listagem lazy por matéria e tópicos expansíveis, estatísticas, retomada, empty/loading/error, PT/EN/ES; componentes existentes e temas do app. Navegação independente via FlashcardNavigation.openHub, openSession, openHistory. (Superado pela atualização final abaixo.) Nenhum CTA inserido na Home, Catálogo, teoria, trilhas ou revisão de erros ainda. Integração após QA por disponibilidade real, scope exato, categoria; continuar estudando pode consumir resumeScope local. Não fazer consultas por cartão nem baixar deck na Home.
 
 Arquivos compartilhados alterados de forma pontual após conferir a frente de teoria: lib/core/cache/offline_cache.dart, lib/core/di/injection_container.dart, lib/features/auth/data/auth_repository_impl.dart. Reconciliar se outra sessão os alterar. A invalidação de versão das questões não apaga a sessão de flashcards. Não alterar migrations anteriores.
 
@@ -39,3 +39,7 @@ Escritos SQL SM-2, incremental/replay, RPCs/limites/grants/Premium/traduções/p
 ## Atualização 12/12/2026 — homologação técnica
 
 Base de infra integrada; analyze limpo; `flutter test` 1625 ok; SQL 27 grupos ok; benchmark com `overview` otimizado (500k: 2,8 s -> 0,38 s); multi-abas Web corrigido; testes offline ampliados; RPCs administrativas de revisão; preferências; etapas de trilha `flashcards`/`error_review`; entrada na Home. Migração única `20270112000300_flashcards_srs.sql` (rollback seguro). Detalhes e pendências em `FLASHCARDS_HOMOLOGACAO_LOCAL.md` seção 0. Não aplicado em produção.
+
+
+## Atualização final 12/12/2026 — etapa de homologação e integração
+Lock entre abas Web (Web Locks, 400/400 em Chrome real); critérios verificáveis para etapas `flashcards`/`error_review` (RPCs `get_study_step_status`, `next_flashcard_node`, `complete_study_step`, gatilho, sem XP/sequência); etapa multi-tópico sem baixar cartões; botão "Memorizar" na teoria por `get_flashcard_node_availability`; tela editorial no painel (`/partners/flashcard-review`, RPCs `admin_list_flashcard_reviews` com filtros/paginação e `admin_get_flashcard_history`); QA visual com repositórios falsos (achou e corrigiu `MaterialLocalizations` do pacote errado no histórico, que falharia em produção); sonda de durabilidade em emulador; desempenho em 500k (ver homologação). Sem migration em produção, merge, deploy nem Actions. O trecho "Nenhum CTA..." acima está superado.
