@@ -25,7 +25,9 @@ class Flashcard {
     translationRevision: json['translation_revision'] as int? ?? 0,
     requestedLocaleServed: json['requested_locale_served'] == true,
     schedule: FlashcardSchedule(
-      phase: FlashcardPhase.values.byName(json['state'] as String? ?? 'learning'),
+      phase: FlashcardPhase.values.byName(
+        json['state'] as String? ?? 'learning',
+      ),
       intervalDays: (json['interval_days'] as num).toInt(),
       easeHundredths: ((json['ease'] as num) * 100).round(),
       reps: (json['reps'] as num).toInt(),
@@ -41,17 +43,27 @@ class Flashcard {
   final int version, translationRevision;
 
   Map<String, dynamic> toJson() => {
-    'id': id, 'catalog_node_id': nodeId, 'subject': subject,
-    'front_md': front, 'back_md': back, 'hint_md': hint,
+    'id': id,
+    'catalog_node_id': nodeId,
+    'subject': subject,
+    'front_md': front,
+    'back_md': back,
+    'hint_md': hint,
     'requested_locale_served': requestedLocaleServed,
-    'version': version, 'translation_revision': translationRevision,
-    'state': schedule.phase.name, 'interval_days': schedule.intervalDays,
-    'ease': schedule.easeHundredths / 100, 'reps': schedule.reps,
-    'lapses': schedule.lapses, 'due_at': schedule.dueAt?.toIso8601String(),
+    'version': version,
+    'translation_revision': translationRevision,
+    'state': schedule.phase.name,
+    'interval_days': schedule.intervalDays,
+    'ease': schedule.easeHundredths / 100,
+    'reps': schedule.reps,
+    'lapses': schedule.lapses,
+    'due_at': schedule.dueAt?.toIso8601String(),
   };
 
   Map<String, dynamic> get identity => {
-    'id': id, 'version': version, 'translation_revision': translationRevision,
+    'id': id,
+    'version': version,
+    'translation_revision': translationRevision,
   };
   final FlashcardSchedule schedule;
   final bool requestedLocaleServed;
@@ -71,9 +83,29 @@ class FlashcardScope {
   final int limit, newLimit;
   final String mode;
 
-  Map<String, dynamic> toJson() => {'node': nodeId, 'subject': subject, 'category': category, 'limit': limit, 'new_limit': newLimit, 'mode':mode};
-  factory FlashcardScope.fromJson(Map<String, dynamic> j) => FlashcardScope(nodeId:j['node'] as String?,subject:j['subject'] as String?,category:j['category'] as String?,limit:j['limit'] as int,newLimit:j['new_limit'] as int,mode:j['mode'] as String? ?? 'mixed');
-  bool matches(FlashcardScope other) => nodeId==other.nodeId && subject==other.subject && category==other.category && limit==other.limit && newLimit==other.newLimit && mode==other.mode;
+  Map<String, dynamic> toJson() => {
+    'node': nodeId,
+    'subject': subject,
+    'category': category,
+    'limit': limit,
+    'new_limit': newLimit,
+    'mode': mode,
+  };
+  factory FlashcardScope.fromJson(Map<String, dynamic> j) => FlashcardScope(
+    nodeId: j['node'] as String?,
+    subject: j['subject'] as String?,
+    category: j['category'] as String?,
+    limit: j['limit'] as int,
+    newLimit: j['new_limit'] as int,
+    mode: j['mode'] as String? ?? 'mixed',
+  );
+  bool matches(FlashcardScope other) =>
+      nodeId == other.nodeId &&
+      subject == other.subject &&
+      category == other.category &&
+      limit == other.limit &&
+      newLimit == other.newLimit &&
+      mode == other.mode;
 }
 
 class FlashcardNodeOverview {
@@ -120,7 +152,15 @@ class FlashcardReviewEvent {
   final int contentVersion;
   final String? ownerId;
 
-  factory FlashcardReviewEvent.fromJson(Map<String,dynamic> j) => FlashcardReviewEvent(id:j['id'] as String,cardId:j['flashcard_id'] as String,grade:FlashcardGrade.values[(j['grade'] as int)-1],reviewedAt:DateTime.parse(j['reviewed_at'] as String).toUtc(),contentVersion:j['content_version'] as int,ownerId:j['owner_id'] as String?);
+  factory FlashcardReviewEvent.fromJson(Map<String, dynamic> j) =>
+      FlashcardReviewEvent(
+        id: j['id'] as String,
+        cardId: j['flashcard_id'] as String,
+        grade: FlashcardGrade.values[(j['grade'] as int) - 1],
+        reviewedAt: DateTime.parse(j['reviewed_at'] as String).toUtc(),
+        contentVersion: j['content_version'] as int,
+        ownerId: j['owner_id'] as String?,
+      );
 
   Map<String, dynamic> toJson() => {
     'id': id,
@@ -152,5 +192,6 @@ class FlashcardReviewReceipt {
   final Set<String> accepted, duplicates;
   final Map<String, String> rejected;
 
-  bool acknowledged(String id) => accepted.contains(id) || duplicates.contains(id);
+  bool acknowledged(String id) =>
+      accepted.contains(id) || duplicates.contains(id);
 }

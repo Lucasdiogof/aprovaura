@@ -17,116 +17,279 @@ class FlashcardHubPage extends StatelessWidget {
   const FlashcardHubPage({super.key});
   @override
   Widget build(BuildContext context) {
-    final lang=context.watch<LocaleCubit>().state;
-    final t=FlashcardStrings(lang);
-    final cubit=context.read<FlashcardHubCubit>();
-    return Scaffold(backgroundColor:context.colors.background,body:Column(children:[
-      ModernAppBar(title:t.hub,showBackButton:true),
-      Expanded(child:BlocBuilder<FlashcardHubCubit,FlashcardHubState>(builder:(context,s){
-        if(s.loading) return Center(child:Semantics(label:t.loading,child:const AppAuraLoader.medium()));
-        Future<void> open(FlashcardScope scope,{String? title}) async {
-          if(s.resumeScope!=null && !s.resumeScope!.matches(scope)) {
-            final confirm=await showDialog<bool>(context:context,builder:(ctx)=>AlertDialog(
-              title:Text(t.newSession),content:Text(t.replaceSession),actions:[
-                TextButton(onPressed:()=>Navigator.of(ctx).pop(false),child:Text(t.cancel)),
-                TextButton(onPressed:()=>Navigator.of(ctx).pop(true),child:Text(t.newSession)),
-              ]));
-            if(confirm!=true || !context.mounted) return;
-          }
-          await FlashcardNavigation.openSession(context,scope,title:title);
-          if(!cubit.isClosed) await cubit.load();
-        }
-        final groups=<String,List<FlashcardNodeOverview>>{};
-        for(final row in s.rows) {groups.putIfAbsent(row.subject,()=>[]).add(row);}
-        final stat=s.stats;
-        final colors=context.colors;
-        final header=<Widget>[
-          if(s.resumeScope!=null) ...[
-            AppButton(label:t.resume,onPressed:()=>open(s.resumeScope!)),
-            const SizedBox(height:16),
-          ],
-          if(s.failure!=null) ...[
-            Text(s.failure!.message,style:TextStyle(color:colors.textSecondary)),
-            Text(t.onlineRequired),
-            AppButton(label:t.retry,onPressed:cubit.load),
-            const SizedBox(height:16),
-          ],
-          if(s.pending>0 || s.rejections.isNotEmpty) _Panel(children:[
-            Text('${t.pendingSync}: ${s.pending}'),
-            if(s.pending>0) AppButton(label:t.sync,onPressed:cubit.load),
-            if(s.rejections.isNotEmpty) ...[
-              Text('${t.rejectedSync}: ${s.rejections.length}',style:TextStyle(color:colors.error,fontWeight:FontWeight.w600)),
-              Text(t.rejectedHelp),
-              for(final reason in _reasonCounts(s.rejections).entries)
-                Text('${t.reason(reason.key)}: ${reason.value}'),
-            ],
-          ]),
-          if(s.failure==null && s.rows.isEmpty) ...[
-            const SizedBox(height:24),
-            Text(t.noContent,textAlign:TextAlign.center),
-          ],
-          if(s.rows.isNotEmpty) ...[
-            _Panel(children:[
-              _Metric(label:t.due,value:s.due),
-              AppButton(label:t.startReview,onPressed:s.due==0?null:()=>open(FlashcardScope(category:cubit.category,mode:'due',newLimit:0))),
-              const SizedBox(height:12),
-              _Metric(label:t.newCards,value:s.newAvailable),
-              AppButton(label:t.startNew,onPressed:s.newAvailable==0?null:()=>open(FlashcardScope(category:cubit.category,mode:'new'))),
-            ]),
-            const SizedBox(height:20),
-          ],
-          if(stat.isNotEmpty) ...[
-            Text(t.performance,style:const TextStyle(fontSize:20,fontWeight:FontWeight.w700)),
-            const SizedBox(height:12),
-            _Panel(children:[
-              for(final entry in [(t.studied,'studied'),(t.learned,'learned'),(t.overdue,'overdue'),(t.today,'reviews_today')])
-                _Metric(label:entry.$1,value:(stat[entry.$2] as num?)?.toInt()??0),
-              Text(t.learnedExplanation,style:TextStyle(color:colors.textSecondary)),
-              const SizedBox(height:8),
-              for(final (i,g) in FlashcardGrade.values.indexed)
-                _Metric(label:t.grade(g),value:((stat['grades_today'] as Map?)?['${i+1}'] as num?)?.toInt()??0),
-              TextButton(onPressed:()=>FlashcardNavigation.openHistory(context),child:Text(t.history)),
-            ]),
-            const SizedBox(height:20),
-          ],
-          if(groups.isNotEmpty) Text(t.bySubject,style:const TextStyle(fontSize:20,fontWeight:FontWeight.w700)),
-        ];
-        final subjects=groups.entries.toList(growable:false);
-        return ListView.builder(padding:EdgeInsets.symmetric(horizontal:appHorizontalPadding(context),vertical:20),itemCount:header.length+subjects.length,itemBuilder:(context,index){
-          if(index<header.length)return header[index];
-          final group=subjects[index-header.length];
-          return Padding(padding:const EdgeInsets.only(top:12),child:
-            _Panel(children:[
-              Row(children:[
-                Icon(subjectFromKey(group.key).icon,color:colors.primary),
-                const SizedBox(width:12),
-                Expanded(child:Text(subjectFromKey(group.key).label(lang),style:const TextStyle(fontWeight:FontWeight.w700,fontSize:18))),
-              ]),
-              _Metric(label:t.studied,value:group.value.fold(0,(n,r)=>n+r.studied)),
-              _Metric(label:t.learned,value:group.value.fold(0,(n,r)=>n+r.learned)),
-              AppButton(label:t.title,onPressed:()=>open(FlashcardScope(subject:group.key,category:cubit.category),title:subjectFromKey(group.key).label(lang))),
-              const SizedBox(height:12),
-              ExpansionTile(title:Text(t.byTopic),children:[
-              for(final row in group.value)
-                ListTile(
-                  contentPadding:EdgeInsets.zero,
-                  title:Text(row.nodeTitle),
-                  subtitle:Text('${t.studied}: ${row.studied}/${row.total} · ${t.learned}: ${row.learned} · ${t.due}: ${row.due}'),
-                  trailing:const Icon(Icons.chevron_right),
-                  onTap:()=>open(FlashcardScope(nodeId:row.nodeId,subject:row.subject,category:cubit.category),title:row.nodeTitle),
-                ),
-              ]),
-            ]));
-        });
-      })),
-    ]));
+    final lang = context.watch<LocaleCubit>().state;
+    final t = FlashcardStrings(lang);
+    final cubit = context.read<FlashcardHubCubit>();
+    return Scaffold(
+      backgroundColor: context.colors.background,
+      body: Column(
+        children: [
+          ModernAppBar(title: t.hub, showBackButton: true),
+          Expanded(
+            child: BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
+              builder: (context, s) {
+                if (s.loading)
+                  return Center(
+                    child: Semantics(
+                      label: t.loading,
+                      child: const AppAuraLoader.medium(),
+                    ),
+                  );
+                Future<void> open(FlashcardScope scope, {String? title}) async {
+                  if (s.resumeScope != null && !s.resumeScope!.matches(scope)) {
+                    final confirm = await showDialog<bool>(
+                      context: context,
+                      builder: (ctx) => AlertDialog(
+                        title: Text(t.newSession),
+                        content: Text(t.replaceSession),
+                        actions: [
+                          TextButton(
+                            onPressed: () => Navigator.of(ctx).pop(false),
+                            child: Text(t.cancel),
+                          ),
+                          TextButton(
+                            onPressed: () => Navigator.of(ctx).pop(true),
+                            child: Text(t.newSession),
+                          ),
+                        ],
+                      ),
+                    );
+                    if (confirm != true || !context.mounted) return;
+                  }
+                  await FlashcardNavigation.openSession(
+                    context,
+                    scope,
+                    title: title,
+                  );
+                  if (!cubit.isClosed) await cubit.load();
+                }
+
+                final groups = <String, List<FlashcardNodeOverview>>{};
+                for (final row in s.rows) {
+                  groups.putIfAbsent(row.subject, () => []).add(row);
+                }
+                final stat = s.stats;
+                final colors = context.colors;
+                final header = <Widget>[
+                  if (s.resumeScope != null) ...[
+                    AppButton(
+                      label: t.resume,
+                      onPressed: () => open(s.resumeScope!),
+                    ),
+                    const SizedBox(height: 16),
+                  ],
+                  if (s.failure != null) ...[
+                    Text(
+                      s.failure!.message,
+                      style: TextStyle(color: colors.textSecondary),
+                    ),
+                    Text(t.onlineRequired),
+                    AppButton(label: t.retry, onPressed: cubit.load),
+                    const SizedBox(height: 16),
+                  ],
+                  if (s.pending > 0 || s.rejections.isNotEmpty)
+                    _Panel(
+                      children: [
+                        Text('${t.pendingSync}: ${s.pending}'),
+                        if (s.pending > 0)
+                          AppButton(label: t.sync, onPressed: cubit.load),
+                        if (s.rejections.isNotEmpty) ...[
+                          Text(
+                            '${t.rejectedSync}: ${s.rejections.length}',
+                            style: TextStyle(
+                              color: colors.error,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          Text(t.rejectedHelp),
+                          for (final reason in _reasonCounts(
+                            s.rejections,
+                          ).entries)
+                            Text('${t.reason(reason.key)}: ${reason.value}'),
+                        ],
+                      ],
+                    ),
+                  if (s.failure == null && s.rows.isEmpty) ...[
+                    const SizedBox(height: 24),
+                    Text(t.noContent, textAlign: TextAlign.center),
+                  ],
+                  if (s.rows.isNotEmpty) ...[
+                    _Panel(
+                      children: [
+                        _Metric(label: t.due, value: s.due),
+                        AppButton(
+                          label: t.startReview,
+                          onPressed: s.due == 0
+                              ? null
+                              : () => open(
+                                  FlashcardScope(
+                                    category: cubit.category,
+                                    mode: 'due',
+                                    newLimit: 0,
+                                  ),
+                                ),
+                        ),
+                        const SizedBox(height: 12),
+                        _Metric(label: t.newCards, value: s.newAvailable),
+                        AppButton(
+                          label: t.startNew,
+                          onPressed: s.newAvailable == 0
+                              ? null
+                              : () => open(
+                                  FlashcardScope(
+                                    category: cubit.category,
+                                    mode: 'new',
+                                  ),
+                                ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 20),
+                  ],
+                  if (stat.isNotEmpty) ...[
+                    Text(
+                      t.performance,
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    _Panel(
+                      children: [
+                        for (final entry in [
+                          (t.studied, 'studied'),
+                          (t.learned, 'learned'),
+                          (t.overdue, 'overdue'),
+                          (t.today, 'reviews_today'),
+                        ])
+                          _Metric(
+                            label: entry.$1,
+                            value: (stat[entry.$2] as num?)?.toInt() ?? 0,
+                          ),
+                        Text(
+                          t.learnedExplanation,
+                          style: TextStyle(color: colors.textSecondary),
+                        ),
+                        const SizedBox(height: 8),
+                        for (final (i, g) in FlashcardGrade.values.indexed)
+                          _Metric(
+                            label: t.grade(g),
+                            value:
+                                ((stat['grades_today'] as Map?)?['${i + 1}']
+                                        as num?)
+                                    ?.toInt() ??
+                                0,
+                          ),
+                        TextButton(
+                          onPressed: () =>
+                              FlashcardNavigation.openHistory(context),
+                          child: Text(t.history),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 20),
+                  ],
+                  if (groups.isNotEmpty)
+                    Text(
+                      t.bySubject,
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                ];
+                final subjects = groups.entries.toList(growable: false);
+                return ListView.builder(
+                  padding: EdgeInsets.symmetric(
+                    horizontal: appHorizontalPadding(context),
+                    vertical: 20,
+                  ),
+                  itemCount: header.length + subjects.length,
+                  itemBuilder: (context, index) {
+                    if (index < header.length) return header[index];
+                    final group = subjects[index - header.length];
+                    return Padding(
+                      padding: const EdgeInsets.only(top: 12),
+                      child: _Panel(
+                        children: [
+                          Row(
+                            children: [
+                              Icon(
+                                subjectFromKey(group.key).icon,
+                                color: colors.primary,
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Text(
+                                  subjectFromKey(group.key).label(lang),
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w700,
+                                    fontSize: 18,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                          _Metric(
+                            label: t.studied,
+                            value: group.value.fold(0, (n, r) => n + r.studied),
+                          ),
+                          _Metric(
+                            label: t.learned,
+                            value: group.value.fold(0, (n, r) => n + r.learned),
+                          ),
+                          AppButton(
+                            label: t.title,
+                            onPressed: () => open(
+                              FlashcardScope(
+                                subject: group.key,
+                                category: cubit.category,
+                              ),
+                              title: subjectFromKey(group.key).label(lang),
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                          ExpansionTile(
+                            title: Text(t.byTopic),
+                            children: [
+                              for (final row in group.value)
+                                ListTile(
+                                  contentPadding: EdgeInsets.zero,
+                                  title: Text(row.nodeTitle),
+                                  subtitle: Text(
+                                    '${t.studied}: ${row.studied}/${row.total} · ${t.learned}: ${row.learned} · ${t.due}: ${row.due}',
+                                  ),
+                                  trailing: const Icon(Icons.chevron_right),
+                                  onTap: () => open(
+                                    FlashcardScope(
+                                      nodeId: row.nodeId,
+                                      subject: row.subject,
+                                      category: cubit.category,
+                                    ),
+                                    title: row.nodeTitle,
+                                  ),
+                                ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    );
+                  },
+                );
+              },
+            ),
+          ),
+        ],
+      ),
+    );
   }
 
-  Map<String,int> _reasonCounts(Map<String,dynamic> rows) {
-    final result=<String,int>{};
-    for(final r in rows.values) {
-      final reason=(r as Map)['reason'] as String;
-      result[reason]=(result[reason]??0)+1;
+  Map<String, int> _reasonCounts(Map<String, dynamic> rows) {
+    final result = <String, int>{};
+    for (final r in rows.values) {
+      final reason = (r as Map)['reason'] as String;
+      result[reason] = (result[reason] ?? 0) + 1;
     }
     return result;
   }
@@ -136,19 +299,45 @@ class _Panel extends StatelessWidget {
   const _Panel({required this.children});
   final List<Widget> children;
   @override
-  Widget build(BuildContext context)=>Container(
-    padding:const EdgeInsets.all(16),
-    decoration:BoxDecoration(color:context.colors.surface,border:Border.all(color:context.colors.border),borderRadius:BorderRadius.circular(16)),
-    child:Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:children),
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.all(16),
+    decoration: BoxDecoration(
+      color: context.colors.surface,
+      border: Border.all(color: context.colors.border),
+      borderRadius: BorderRadius.circular(16),
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: children,
+    ),
   );
 }
+
 class _Metric extends StatelessWidget {
-  const _Metric({required this.label,required this.value});
-  final String label;final int value;
+  const _Metric({required this.label, required this.value});
+  final String label;
+  final int value;
   @override
-  Widget build(BuildContext context)=>Padding(padding:const EdgeInsets.symmetric(vertical:8),child:Row(children:[
-    Expanded(child:Text(label,style:TextStyle(color:context.colors.textSecondary))),
-    const SizedBox(width:12),
-    Text('$value',style:TextStyle(fontWeight:FontWeight.w700,fontSize:18,color:context.colors.textPrimary)),
-  ]));
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 8),
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(
+            label,
+            style: TextStyle(color: context.colors.textSecondary),
+          ),
+        ),
+        const SizedBox(width: 12),
+        Text(
+          '$value',
+          style: TextStyle(
+            fontWeight: FontWeight.w700,
+            fontSize: 18,
+            color: context.colors.textPrimary,
+          ),
+        ),
+      ],
+    ),
+  );
 }

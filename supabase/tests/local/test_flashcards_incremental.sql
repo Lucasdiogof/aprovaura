@@ -25,4 +25,5 @@ begin
  a:=app_private.flashcard_advance(u,c,array[e]); b:=app_private.flashcard_replay(u,c);
  assert a=b and (select suspended from user_flashcard_state where user_id=u and flashcard_id=c),'suspension must survive replay';
 end $$;
+do $$ begin raise notice 'ok - TESTES % PASSARAM', 'test_flashcards_incremental'; end $$;
 rollback;

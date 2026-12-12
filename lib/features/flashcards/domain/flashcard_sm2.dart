@@ -37,8 +37,12 @@ class FlashcardSm2 {
     var ease = previous.easeHundredths;
     var reps = previous.reps;
     var lapses = previous.lapses;
-    if (days < 0 || days > 36500 || ease < 130 || ease > 350 ||
-        reps < 0 || lapses < 0) {
+    if (days < 0 ||
+        days > 36500 ||
+        ease < 130 ||
+        ease > 350 ||
+        reps < 0 ||
+        lapses < 0) {
       throw ArgumentError('invalid_scheduler_input');
     }
     int seconds;
@@ -51,13 +55,13 @@ class FlashcardSm2 {
       reps = 0;
       ease = (ease - 20).clamp(130, 350).toInt();
       seconds = 60;
-    } else if (grade == FlashcardGrade.hard &&
-        phase != FlashcardPhase.review) {
+    } else if (grade == FlashcardGrade.hard && phase != FlashcardPhase.review) {
       ease = (ease - 15).clamp(130, 350).toInt();
       days = 0;
       seconds = 600;
     } else if (grade == FlashcardGrade.good &&
-        phase != FlashcardPhase.review && reps == 0) {
+        phase != FlashcardPhase.review &&
+        reps == 0) {
       reps = 1;
       days = 0;
       seconds = 600;
@@ -89,7 +93,9 @@ class FlashcardSm2 {
         if (baseDays >= 7) {
           baseDays = (baseDays * (100 + fuzz) + 50) ~/ 100;
         }
-        days = baseDays.clamp(days + 1 > 36500 ? 36500 : days + 1, 36500).toInt();
+        days = baseDays
+            .clamp(days + 1 > 36500 ? 36500 : days + 1, 36500)
+            .toInt();
       }
       seconds = days * 86400;
     }

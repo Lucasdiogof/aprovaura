@@ -71,53 +71,128 @@ Future<SupabaseClient> _client(int port) async {
   return c;
 }
 
-
-const row={'id':'FC-test','catalog_node_id':'fixture','subject':'fixture',
-  'front_md':'SYNTHETIC FRONT','back_md':'SYNTHETIC BACK','version':2,
-  'translation_revision':3,'requested_locale_served':true,
-  'interval_days':0,'ease':2.5,'reps':0,'lapses':0};
+const row = {
+  'id': 'FC-test',
+  'catalog_node_id': 'fixture',
+  'subject': 'fixture',
+  'front_md': 'SYNTHETIC FRONT',
+  'back_md': 'SYNTHETIC BACK',
+  'version': 2,
+  'translation_revision': 3,
+  'requested_locale_served': true,
+  'interval_days': 0,
+  'ease': 2.5,
+  'reps': 0,
+  'lapses': 0,
+};
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  HttpOverrides.global=null;
+  HttpOverrides.global = null;
   late _Server server;
   late FlashcardRepositoryImpl repo;
   late LocaleCubit locale;
   setUp(() async {
     SharedPreferences.setMockInitialValues({});
-    server=_Server();await server.start();
-    locale=LocaleCubit();await locale.setLanguage(AppLanguage.english);
-    repo=FlashcardRepositoryImpl(await _client(server.port),locale);
+    server = _Server();
+    await server.start();
+    locale = LocaleCubit();
+    await locale.setLanguage(AppLanguage.english);
+    repo = FlashcardRepositoryImpl(await _client(server.port), locale);
   });
-  tearDown(()async{await locale.close();await server.stop();});
-  test('session sends scope, mode and locale, maps version',()async{
-    server.body=[row];
-    final result=await repo.session(const FlashcardScope(nodeId:'fixture',category:'enem',limit:5,newLimit:20,mode:'new'));
-    expect((result as Success<List<Flashcard>>).data.single.translationRevision,3);
-    expect(server.last('get_flashcard_session'),{'p_node_id':'fixture','p_subject':null,'p_category':'enem','p_locale':'en','p_limit':5,'p_new_limit':20,'p_mode':'new'});
+  tearDown(() async {
+    await locale.close();
+    await server.stop();
   });
-  test('cached version or translation revision mismatch invalidates',()async{
-    server.body=[{'id':'FC-test','version':2,'translation_revision':4}];
-    expect((await repo.validateSession([Flashcard.fromJson(row)]) as Success<bool>).data,isFalse);
-    server.body=[{'id':'FC-test','version':2,'translation_revision':3}];
-    expect((await repo.validateSession([Flashcard.fromJson(row)]) as Success<bool>).data,isTrue);
+  test('session sends scope, mode and locale, maps version', () async {
+    server.body = [row];
+    final result = await repo.session(
+      const FlashcardScope(
+        nodeId: 'fixture',
+        category: 'enem',
+        limit: 5,
+        newLimit: 20,
+        mode: 'new',
+      ),
+    );
+    expect(
+      (result as Success<List<Flashcard>>).data.single.translationRevision,
+      3,
+    );
+    expect(server.last('get_flashcard_session'), {
+      'p_node_id': 'fixture',
+      'p_subject': null,
+      'p_category': 'enem',
+      'p_locale': 'en',
+      'p_limit': 5,
+      'p_new_limit': 20,
+      'p_mode': 'new',
+    });
   });
-  test('owner mismatch never submitted; receipt preserves UUIDs',()async{
-    FlashcardReviewEvent event(String owner)=>FlashcardReviewEvent(id:'evt',cardId:'FC-test',grade:FlashcardGrade.good,reviewedAt:DateTime.utc(2026,1,1),ownerId:owner,contentVersion:2);
-    expect(await repo.submit([event('other')]),isA<Error<FlashcardReviewReceipt>>());
-    expect(server.calls,isEmpty);
-    server.body={'accepted':[],'duplicates':['evt'],'rejected':[]};
-    final result=await repo.submit([event('u-1')]);
-    expect((result as Success<FlashcardReviewReceipt>).data.acknowledged('evt'),isTrue);
-    expect((server.last('submit_flashcard_reviews')['p_reviews'] as List).single['id'],'evt');
+  test('cached version or translation revision mismatch invalidates', () async {
+    server.body = [
+      {'id': 'FC-test', 'version': 2, 'translation_revision': 4},
+    ];
+    expect(
+      (await repo.validateSession([Flashcard.fromJson(row)]) as Success<bool>)
+          .data,
+      isFalse,
+    );
+    server.body = [
+      {'id': 'FC-test', 'version': 2, 'translation_revision': 3},
+    ];
+    expect(
+      (await repo.validateSession([Flashcard.fromJson(row)]) as Success<bool>)
+          .data,
+      isTrue,
+    );
   });
-  test('premium denied and history cursor mapped',()async{
-    server.status=402;server.body={'code':'PT402','message':'premium_required'};
-    final denied=await repo.session(const FlashcardScope());
-    expect((denied as Error<List<Flashcard>>).failure,isA<PremiumRequiredFailure>());
-    server.status=200;server.body=[];
-    final before=DateTime.utc(2026,1,1);
-    await repo.history(before:before,beforeId:'cursor',limit:50);
-    expect(server.last('get_flashcard_history'),{'p_before':before.toIso8601String(),'p_before_id':'cursor','p_limit':50});
+  test('owner mismatch never submitted; receipt preserves UUIDs', () async {
+    FlashcardReviewEvent event(String owner) => FlashcardReviewEvent(
+      id: 'evt',
+      cardId: 'FC-test',
+      grade: FlashcardGrade.good,
+      reviewedAt: DateTime.utc(2026, 1, 1),
+      ownerId: owner,
+      contentVersion: 2,
+    );
+    expect(
+      await repo.submit([event('other')]),
+      isA<Error<FlashcardReviewReceipt>>(),
+    );
+    expect(server.calls, isEmpty);
+    server.body = {
+      'accepted': <Object?>[],
+      'duplicates': ['evt'],
+      'rejected': <Object?>[],
+    };
+    final result = await repo.submit([event('u-1')]);
+    expect(
+      (result as Success<FlashcardReviewReceipt>).data.acknowledged('evt'),
+      isTrue,
+    );
+    expect(
+      (server.last('submit_flashcard_reviews')['p_reviews'] as List)
+          .single['id'],
+      'evt',
+    );
+  });
+  test('premium denied and history cursor mapped', () async {
+    server.status = 402;
+    server.body = {'code': 'PT402', 'message': 'premium_required'};
+    final denied = await repo.session(const FlashcardScope());
+    expect(
+      (denied as Error<List<Flashcard>>).failure,
+      isA<PremiumRequiredFailure>(),
+    );
+    server.status = 200;
+    server.body = [];
+    final before = DateTime.utc(2026, 1, 1);
+    await repo.history(before: before, beforeId: 'cursor', limit: 50);
+    expect(server.last('get_flashcard_history'), {
+      'p_before': before.toIso8601String(),
+      'p_before_id': 'cursor',
+      'p_limit': 50,
+    });
   });
 }

@@ -22,6 +22,7 @@ def main():
     previous=None
     with psycopg.connect(dsn) as db:
         assert db.execute("select count(*) from flashcards").fetchone()[0]==0
+        db.execute("grant usage on schema public to authenticated")  # o banco de teste recria public sem os grants do Supabase
         previous=db.execute("select enforcement_enabled from commercial_config").fetchone()[0]
         try:
             db.execute("update commercial_config set enforcement_enabled=false")

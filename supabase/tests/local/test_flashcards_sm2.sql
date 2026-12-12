@@ -21,4 +21,5 @@ begin
  assert not has_function_privilege('authenticated','public.content_upsert_flashcard(jsonb)','EXECUTE');
  assert has_function_privilege('service_role','public.content_upsert_flashcard(jsonb)','EXECUTE');
 end $$;
+do $$ begin raise notice 'ok - TESTES % PASSARAM', 'test_flashcards_sm2'; end $$;
 rollback;

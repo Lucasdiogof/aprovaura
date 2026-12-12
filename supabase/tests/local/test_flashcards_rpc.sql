@@ -144,4 +144,5 @@ begin
  exception when sqlstate 'PT402' then null; end;
 end $$;
 reset role;
+do $$ begin raise notice 'ok - TESTES % PASSARAM', 'test_flashcards_rpc'; end $$;
 rollback;

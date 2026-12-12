@@ -3,7 +3,8 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   final at = DateTime.utc(2026, 1, 1, 12);
-  FlashcardSchedule run(FlashcardGrade grade, [
+  FlashcardSchedule run(
+    FlashcardGrade grade, [
     FlashcardSchedule previous = const FlashcardSchedule(),
   ]) => FlashcardSm2.review(
     cardId: 'FC-teste-00000000-0001',
@@ -34,17 +35,25 @@ void main() {
     final easy = run(FlashcardGrade.easy);
     expect(easy.intervalDays, 4);
     expect(easy.easeHundredths, 265);
-    final lapse = run(FlashcardGrade.again, const FlashcardSchedule(
-      phase: FlashcardPhase.review, intervalDays: 6,
-      easeHundredths: 130, reps: 2, lapses: 3,
-    ));
+    final lapse = run(
+      FlashcardGrade.again,
+      const FlashcardSchedule(
+        phase: FlashcardPhase.review,
+        intervalDays: 6,
+        easeHundredths: 130,
+        reps: 2,
+        lapses: 3,
+      ),
+    );
     expect(lapse.phase, FlashcardPhase.relearning);
     expect(lapse.lapses, 4);
     expect(lapse.easeHundredths, 130);
   });
   test('fuzz deterministic and upper cap safe', () {
     const prior = FlashcardSchedule(
-      phase: FlashcardPhase.review, intervalDays: 36500, reps: 9,
+      phase: FlashcardPhase.review,
+      intervalDays: 36500,
+      reps: 9,
     );
     final a = run(FlashcardGrade.easy, prior);
     expect(a.intervalDays, 36500);
