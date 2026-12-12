@@ -665,6 +665,311 @@
    "review_state": "rascunho",
    "requires_human_review": true,
    "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0012",
+   "slug": "fisica-optica-geometrica-principios-reflexao-e-refracao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Óptica geométrica: princípios, reflexão e refração da luz",
+   "body_md": "## Ideia central\n\nA **óptica geométrica** descreve a luz por **raios**, linhas retas que indicam a direção de propagação. Com três princípios (propagação retilínea, independência e reversibilidade dos raios) e duas leis, a da **reflexão** e a da **refração**, explicam-se sombras, eclipses, espelhos, lentes, fibras ópticas e o arco-íris.\n\n## Explicação\n\n### Fontes, meios e raios\n\n- **Fontes primárias** emitem luz própria (Sol, lâmpada acesa, chama); **secundárias** apenas refletem a luz que recebem (Lua, paredes, pessoas).\n- **Meios transparentes** deixam a luz passar de forma regular (vidro liso, ar); **translúcidos** deixam passar de forma difusa (vidro fosco, papel vegetal); **opacos** não deixam passar.\n- Um conjunto de raios forma um **feixe**, que pode ser convergente, divergente ou paralelo (como os raios do Sol que chegam à Terra).\n\n### Os três princípios\n\n1. **Propagação retilínea**: em meio homogêneo e transparente, a luz anda em linha reta. Consequências: sombras com contornos nítidos, penumbras (quando a fonte é extensa), eclipses e a **câmara escura de orifício**, que forma imagem invertida com\n$$\\frac{i}{o} = \\frac{p'}{p}$$\n(tamanho da imagem sobre tamanho do objeto igual à profundidade da câmara sobre a distância do objeto).\n2. **Independência dos raios**: feixes que se cruzam não se perturbam e seguem seus caminhos.\n3. **Reversibilidade**: o caminho de ida pode ser percorrido na volta. Se você vê os olhos de alguém em um espelho, essa pessoa também vê os seus.\n\n### Cor dos corpos\n\nUm objeto opaco tem a cor da luz que **reflete**. Sob luz branca, uma camiseta vermelha reflete principalmente o vermelho e absorve o resto. Iluminada só por luz azul, ela parece **preta**, porque não há vermelho para refletir. Um corpo branco reflete todas as cores; um corpo negro absorve quase todas.\n\n### Reflexão\n\nLeis da reflexão:\n\n1. O raio incidente, a reta normal no ponto de incidência e o raio refletido estão no **mesmo plano**.\n2. O ângulo de reflexão é **igual** ao ângulo de incidência (medidos a partir da normal).\n\nSuperfícies polidas produzem **reflexão especular** (imagens nítidas); superfícies rugosas produzem **reflexão difusa**, que espalha a luz em todas as direções e é o que nos permite ver os objetos comuns.\n\n### Espelho plano\n\nA imagem de um objeto em um espelho plano é:\n\n- **virtual** (formada pelo prolongamento dos raios, atrás do espelho);\n- **direita** e do **mesmo tamanho** do objeto;\n- **simétrica**: a mesma distância do espelho que o objeto;\n- **enantiomorfa**: troca a esquerda com a direita (por isso \"AMBULÂNCIA\" aparece escrita ao contrário no capô).\n\nOutras propriedades cobradas:\n\n- Se o espelho se afasta $d$ do objeto, a imagem se afasta $2d$ do objeto.\n- Se o espelho gira um ângulo $\\alpha$, o raio refletido gira $2\\alpha$.\n- Dois espelhos planos formando um ângulo $\\alpha$ produzem $n = \\dfrac{360^\\circ}{\\alpha} - 1$ imagens (quando o resultado é inteiro).\n- Para uma pessoa se ver de corpo inteiro, o espelho precisa ter **metade da altura dela**, independentemente da distância.\n\n### Refração e índice de refração\n\nRefração é a passagem da luz de um meio para outro, com mudança de velocidade. O **índice de refração absoluto** compara a velocidade no meio com a velocidade no vácuo:\n\n$$n = \\frac{c}{v}$$\n\nEle é sempre maior ou igual a 1 (ar ≈ 1,00; água ≈ 1,33; vidro comum ≈ 1,5; diamante ≈ 2,4). A **lei de Snell-Descartes** relaciona os ângulos (medidos a partir da normal):\n\n$$n_{1} \\cdot \\sin\\theta_{1} = n_{2} \\cdot \\sin\\theta_{2}$$\n\n- Passando para um meio **mais refringente** (maior $n$), a luz fica mais lenta e se **aproxima** da normal.\n- Passando para um meio **menos refringente**, ela se **afasta** da normal.\n- Na incidência perpendicular, não há desvio, mas a velocidade muda.\n\n### Reflexão total\n\nQuando a luz vai de um meio **mais** refringente para um **menos** refringente, existe um ângulo de incidência a partir do qual não há mais raio refratado: toda a luz é refletida. Esse **ângulo limite** $L$ satisfaz\n\n$$\\sin L = \\frac{n_{menor}}{n_{maior}}$$\n\nÉ assim que as **fibras ópticas** guiam a luz por quilômetros, que o diamante lapidado brilha tanto e que surgem miragens em estradas quentes (aí o ar aquecido junto ao asfalto tem índice menor).\n\n### Dispersão e dioptro plano\n\nO índice de refração depende levemente da cor: o violeta desvia mais que o vermelho. Por isso um prisma separa a luz branca em cores, e gotas de chuva formam o **arco-íris**.\n\nOlhando de fora da água para um objeto submerso, ele parece **mais raso** do que está. Para observação quase perpendicular,\n\n$$\\frac{p'}{p} = \\frac{n_{observador}}{n_{objeto}}$$\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Câmara escura | $i/o = p'/p$ |\n| Índice de refração | $n = c/v$ (adimensional) |\n| Lei de Snell | $n_{1}\\sin\\theta_{1} = n_{2}\\sin\\theta_{2}$ |\n| Ângulo limite | $\\sin L = n_{menor}/n_{maior}$ |\n| Imagens entre dois espelhos | $n = 360^\\circ/\\alpha - 1$ |\n| Profundidade aparente | $p'/p = n_{obs}/n_{obj}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: câmara escura\n\nUma árvore de $2\\ \\mathrm{m}$ está a $10\\ \\mathrm{m}$ de uma câmara escura de $20\\ \\mathrm{cm}$ de profundidade.\n\n$$i = o \\cdot \\frac{p'}{p} = 2 \\cdot \\frac{0{,}2}{10} = 0{,}04\\ \\mathrm{m} = 4\\ \\mathrm{cm}$$\n\nA imagem é invertida.\n\n### Exemplo 2: altura pela sombra\n\nNo mesmo instante, um poste de $3\\ \\mathrm{m}$ projeta sombra de $2\\ \\mathrm{m}$ e um prédio projeta sombra de $30\\ \\mathrm{m}$. Os raios do Sol são paralelos, então os triângulos são semelhantes:\n\n$$\\frac{H}{30} = \\frac{3}{2} \\Rightarrow H = 45\\ \\mathrm{m}$$\n\n### Exemplo 3: refração do ar para a água\n\nUm raio incide a $30^\\circ$ da normal, do ar ($n = 1$) para a água ($n = 1{,}33$).\n\n1. $\\sin\\theta_{2} = \\dfrac{1 \\cdot \\sin 30^\\circ}{1{,}33} = \\dfrac{0{,}5}{1{,}33} \\approx 0{,}376$.\n2. $\\theta_{2} \\approx 22^\\circ$: o raio se aproximou da normal.\n3. Velocidade na água: $v = \\dfrac{3 \\times 10^{8}}{1{,}33} \\approx 2{,}26 \\times 10^{8}\\ \\mathrm{m/s}$.\n\n### Exemplo 4: ângulo limite\n\nDa água para o ar: $\\sin L = \\dfrac{1}{1{,}33} \\approx 0{,}752$, logo $L \\approx 48{,}8^\\circ$. Um mergulhador que olha para cima com ângulo maior que esse, em relação à vertical, vê a superfície funcionando como espelho.\n\n### Exemplo 5: dois espelhos\n\nDois espelhos planos formam $60^\\circ$: $n = \\dfrac{360}{60} - 1 = 5$ imagens.\n\n### Exemplo 6: piscina\n\nUma piscina de $2\\ \\mathrm{m}$ ($n_{água} = 4/3$), vista de cima, parece ter\n\n$$p' = 2 \\cdot \\frac{1}{4/3} = 1{,}5\\ \\mathrm{m}$$\n\n## Aplicações práticas\n\n- **Fibras ópticas** em internet de alta velocidade e em endoscopia médica.\n- **Periscópios** com espelhos planos ou prismas de reflexão total.\n- **Eclipses**: sombra e penumbra da Lua sobre a Terra (solar) ou da Terra sobre a Lua (lunar).\n- **Palavras invertidas** em ambulâncias e viaturas, para leitura correta pelo retrovisor.\n- **Arco-íris** e prismas como evidência de que a luz branca reúne várias cores.\n\n## Erros comuns\n\n- Medir ângulos a partir da superfície, e não da normal.\n- Achar que a imagem no espelho plano está \"na superfície do espelho\". Ela fica atrás, à mesma distância do objeto.\n- Dizer que a luz sempre se desvia ao mudar de meio; na incidência normal não há desvio.\n- Tentar aplicar reflexão total indo do meio menos refringente para o mais refringente.\n- Achar que um objeto \"tem cor própria\" independente da luz que o ilumina.\n\n## Pontos importantes para provas\n\n- Sombras, eclipses e câmara escura cobram semelhança de triângulos.\n- Questões sobre fibras ópticas e brilho do diamante cobram reflexão total e ângulo limite.\n- Cor de objetos sob luz colorida aparece em contextos de iluminação de palco e vitrines.\n- O espelho plano de corpo inteiro com metade da altura da pessoa é um resultado clássico.\n\n## Em resumo\n\n- Luz em meio homogêneo anda em linha reta; raios são independentes e reversíveis.\n- Reflexão: ângulo de reflexão igual ao de incidência; espelho plano dá imagem virtual, direita, igual e simétrica.\n- Índice $n = c/v$; Snell: $n_{1}\\sin\\theta_{1} = n_{2}\\sin\\theta_{2}$.\n- Meio mais refringente aproxima o raio da normal; reflexão total exige ir para o meio menos refringente com ângulo maior que $L$.\n- Dispersão separa as cores; objetos submersos parecem mais rasos.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.2: The Law of Reflection.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.3: The Law of Refraction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "86d67080-58c6-4e5c-b97e-f5237c2ab57e",
+   "topic_key": "fisica.optica.geometrica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0013",
+   "slug": "fisica-espelhos-esfericos-elementos-e-equacao-de-gauss",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Espelhos esféricos: elementos, referencial de Gauss e aumento linear",
+   "body_md": "## Ideia central\n\nUm **espelho esférico** é uma calota de esfera com uma das faces polida. Se a face refletora é a interna, o espelho é **côncavo**; se é a externa, **convexo**. Com um sistema de sinais adequado (o **referencial de Gauss**), uma única equação, $\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}$, e a fórmula do aumento resolvem praticamente todos os problemas de posição e tamanho de imagens.\n\n## Explicação\n\n### Elementos geométricos\n\n| Elemento | O que é |\n|---|---|\n| Centro de curvatura (C) | centro da esfera da qual a calota faz parte |\n| Raio de curvatura (R) | raio dessa esfera |\n| Vértice (V) | polo da calota, ponto central do espelho |\n| Eixo principal | reta que passa por C e V |\n| Foco principal (F) | ponto do eixo onde se cruzam (ou de onde parecem vir) os raios que chegam paralelos ao eixo |\n| Distância focal (f) | distância de F até V, igual a $R/2$ |\n\nO foco fica no **ponto médio** entre C e V. No côncavo, ele está na frente do espelho e é **real**; no convexo, atrás e é **virtual**.\n\n### Condições de nitidez de Gauss\n\nAs equações valem quando o espelho tem **pequena abertura** e os raios chegam **próximos e pouco inclinados** em relação ao eixo principal (raios paraxiais). Fora disso, os raios refletidos não convergem todos para o mesmo ponto e a imagem fica borrada (aberração esférica).\n\n### Referencial de Gauss: convenção de sinais\n\nAdote o vértice como origem e conte como positivas as distâncias **do lado em que a luz é refletida** (na frente do espelho):\n\n| Grandeza | Positiva | Negativa |\n|---|---|---|\n| $p$ (objeto) | objeto real, na frente do espelho (caso usual) | objeto virtual (raros em provas) |\n| $p'$ (imagem) | imagem **real**, na frente do espelho | imagem **virtual**, atrás do espelho |\n| $f$ | espelho **côncavo** | espelho **convexo** |\n| $o$, $i$ (alturas) | acima do eixo | abaixo do eixo |\n\n### Equações\n\n**Equação dos pontos conjugados** (de Gauss):\n\n$$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p'}$$\n\n**Aumento linear transversal**:\n\n$$A = \\frac{i}{o} = -\\frac{p'}{p}$$\n\nLeitura do aumento:\n\n- $A > 0$: imagem **direita** (e virtual, para objeto real).\n- $A < 0$: imagem **invertida** (e real, para objeto real).\n- $|A| > 1$: ampliada; $|A| < 1$: reduzida; $|A| = 1$: mesmo tamanho.\n\nCombinando as duas equações, obtém-se uma forma útil quando se conhecem $f$ e $p$:\n\n$$A = \\frac{f}{f - p}$$\n\nOutra forma prática, isolando a imagem: $p' = \\dfrac{p \\cdot f}{p - f}$.\n\n### Roteiro de resolução\n\n1. Identifique o tipo de espelho e escreva $f$ **com sinal** ($f = R/2$, negativo se convexo).\n2. Escreva $p$ (positivo para objeto real).\n3. Calcule $p'$ pela equação de Gauss.\n4. Interprete o sinal de $p'$: positivo é real (na frente), negativo é virtual (atrás).\n5. Calcule $A$ e, se pedido, a altura da imagem $i = A \\cdot o$.\n6. Confira com o caso esperado (por exemplo, convexo **sempre** dá $p' < 0$ e $0 < A < 1$ para objeto real).\n\n### Comparação rápida com o espelho plano\n\nO espelho plano pode ser visto como um espelho esférico de raio infinito: $1/f = 0$, o que leva a $p' = -p$ e $A = 1$. A equação de Gauss reproduz o resultado já conhecido.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Distância focal | $f = R/2$ |\n| Gauss | $1/f = 1/p + 1/p'$ |\n| Aumento | $A = i/o = -p'/p = f/(f-p)$ |\n| Posição da imagem | $p' = pf/(p - f)$ |\n\nUse todas as distâncias na **mesma unidade** (cm ou m); o aumento é adimensional.\n\n## Exemplo resolvido\n\n### Exemplo 1: espelho côncavo\n\nUm objeto de $4\\ \\mathrm{cm}$ está a $30\\ \\mathrm{cm}$ de um espelho côncavo de raio $40\\ \\mathrm{cm}$.\n\n1. $f = +20\\ \\mathrm{cm}$; $p = 30\\ \\mathrm{cm}$.\n2. $\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{30} = \\dfrac{3 - 2}{60} = \\dfrac{1}{60}$, logo $p' = +60\\ \\mathrm{cm}$: imagem **real**, a $60\\ \\mathrm{cm}$ na frente do espelho.\n3. $A = -\\dfrac{60}{30} = -2$: **invertida** e **duas vezes maior**.\n4. Altura da imagem: $i = -2 \\cdot 4 = -8\\ \\mathrm{cm}$ (o sinal indica que está abaixo do eixo).\n\n### Exemplo 2: espelho convexo\n\nUm objeto está a $15\\ \\mathrm{cm}$ de um espelho convexo de distância focal $15\\ \\mathrm{cm}$ (em módulo).\n\n1. $f = -15\\ \\mathrm{cm}$.\n2. $\\dfrac{1}{p'} = -\\dfrac{1}{15} - \\dfrac{1}{15} = -\\dfrac{2}{15}$, logo $p' = -7{,}5\\ \\mathrm{cm}$: imagem **virtual**, atrás do espelho.\n3. $A = -\\dfrac{-7{,}5}{15} = +0{,}5$: **direita** e com metade do tamanho.\n\n### Exemplo 3: descobrindo o espelho\n\nUm objeto a $12\\ \\mathrm{cm}$ de um espelho forma uma imagem **direita** e **três vezes maior**. Que espelho é esse?\n\n1. Direita e maior: $A = +3$.\n2. $p' = -A \\cdot p = -36\\ \\mathrm{cm}$ (virtual).\n3. $\\dfrac{1}{f} = \\dfrac{1}{12} + \\dfrac{1}{-36} = \\dfrac{3 - 1}{36} = \\dfrac{1}{18}$, logo $f = +18\\ \\mathrm{cm}$.\n4. Espelho **côncavo**, com $R = 36\\ \\mathrm{cm}$. (Um convexo jamais produziria imagem ampliada de objeto real.)\n\n### Exemplo 4: usando a forma direta do aumento\n\nCôncavo com $f = 10\\ \\mathrm{cm}$ e objeto a $25\\ \\mathrm{cm}$:\n\n$$A = \\frac{10}{10 - 25} = -\\frac{2}{3}$$\n\nImagem invertida, com dois terços do tamanho. Conferindo: $p' = \\dfrac{25 \\cdot 10}{15} \\approx 16{,}7\\ \\mathrm{cm}$ e $-p'/p = -2/3$.\n\n## Aplicações práticas\n\n- **Espelhos de maquiagem e de dentista** (côncavos, com o rosto ou o dente dentro da distância focal).\n- **Retrovisores externos e espelhos de segurança** (convexos, imagem menor e campo de visão maior).\n- **Faróis, lanternas e refletores** (côncavos, com a lâmpada no foco).\n- **Telescópios refletores** (espelho côncavo primário coleta a luz de astros distantes).\n- **Fornos e concentradores solares** (côncavos, concentrando a luz no foco).\n\n## Erros comuns\n\n- Usar $f$ positivo para espelho convexo.\n- Esquecer o sinal negativo na fórmula do aumento.\n- Interpretar $p'$ negativo como erro de conta. Ele só indica imagem virtual.\n- Usar $R$ no lugar de $f$ na equação de Gauss.\n- Misturar centímetros e metros na mesma equação.\n- Aplicar as equações a espelhos de grande abertura, em que a aproximação paraxial não vale.\n\n## Pontos importantes para provas\n\n- Imagem **real** é sempre **invertida**, e imagem **virtual** é sempre **direita** (para objeto real).\n- Se a questão diz que a imagem foi **projetada** em um anteparo, ela é real; então o espelho é côncavo e $p' > 0$.\n- Se a imagem é direita e maior, o espelho é côncavo e o objeto está entre F e V.\n- Se a imagem é direita e menor, o espelho é convexo.\n- A forma $A = f/(f - p)$ economiza tempo em testes.\n\n## Em resumo\n\n- Côncavo: face interna refletora, $f > 0$; convexo: face externa, $f < 0$.\n- $f = R/2$: o foco fica no meio entre C e V.\n- Gauss: $1/f = 1/p + 1/p'$; aumento $A = -p'/p$.\n- $p' > 0$ é imagem real (invertida); $p' < 0$ é imagem virtual (direita).\n- As equações valem para raios paraxiais e espelhos de pequena abertura.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "c14b193d-29a7-4918-8349-596384e4b6b7",
+   "topic_key": "fisica.optica.espelhos_esfericos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0014",
+   "slug": "fisica-espelho-concavo",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Espelho côncavo: comportamento, imagens e aplicações",
+   "body_md": "## Ideia central\n\nO **espelho côncavo** é **convergente**: raios que chegam paralelos ao eixo principal são refletidos e se encontram no foco, que fica na frente do espelho. Dependendo de onde o objeto está, ele forma imagens **reais e invertidas** (que podem ser projetadas) ou, se o objeto estiver muito perto, uma imagem **virtual, direita e ampliada**. Essa versatilidade explica seu uso em faróis, telescópios, fornos solares e espelhos de maquiagem.\n\n## Explicação\n\n### Por que ele é convergente\n\nA face refletora é a parte interna da calota. Cada raio paralelo ao eixo atinge a superfície em um ponto onde a normal passa pelo centro de curvatura C; refletindo com ângulo igual ao de incidência, ele é desviado em direção ao eixo e cruza o eixo no foco F, a uma distância $f = R/2$ do vértice. Pela reversibilidade, uma fonte colocada no foco produz um feixe refletido **paralelo**.\n\nNo referencial de Gauss, o côncavo tem $f > 0$.\n\n### O comportamento muda conforme a posição do objeto\n\nImagine um objeto que começa muito longe e se aproxima do espelho:\n\n| Posição do objeto | Imagem | Onde fica |\n|---|---|---|\n| No \"infinito\" (muito longe) | real, invertida, quase um ponto | no foco |\n| Além de C | real, invertida, **menor** | entre F e C |\n| Sobre C | real, invertida, **mesmo tamanho** | sobre C |\n| Entre C e F | real, invertida, **maior** | além de C |\n| Sobre F | **imprópria** (raios saem paralelos) | no infinito |\n| Entre F e V | **virtual, direita, maior** | atrás do espelho |\n\nDuas fronteiras organizam a tabela:\n\n- O **centro de curvatura** separa imagens reais menores (objeto além de C) de imagens reais maiores (objeto entre C e F).\n- O **foco** separa imagens reais (objeto além de F) de virtuais (objeto entre F e V).\n\nÀ medida que o objeto vai de muito longe até F, a imagem real \"foge\" do foco para o infinito e cresce sem parar. Assim que o objeto passa para dentro do foco, a imagem salta para trás do espelho, direita e ampliada; quanto mais perto do vértice, mais ela se aproxima do tamanho do objeto.\n\n### Imagem real: pode ser projetada\n\nComo os raios refletidos se cruzam de fato na frente do espelho, uma imagem real aparece nítida em uma folha de papel colocada no lugar certo. Uma imagem virtual não aparece em anteparo algum: só é vista olhando para o espelho.\n\n### Relações úteis\n\n$$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p'} \\qquad A = -\\frac{p'}{p} = \\frac{f}{f - p}$$\n\nCom objeto real ($p > 0$) em espelho côncavo:\n\n- $p > f$ dá $p' > 0$ e $A < 0$ (real e invertida);\n- $p < f$ dá $p' < 0$ e $A > 1$ (virtual, direita, ampliada).\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Distância focal | $f = R/2 > 0$ |\n| Gauss | $1/f = 1/p + 1/p'$ |\n| Aumento | $A = f/(f - p)$ |\n| Ampliação para ver detalhes de perto | exige $p < f$ |\n\nDistâncias em centímetros ou metros (sempre a mesma unidade); aumento sem unidade.\n\n## Exemplo resolvido\n\n### Exemplo 1: objeto além do centro de curvatura\n\nEspelho côncavo com $f = 10\\ \\mathrm{cm}$ ($R = 20\\ \\mathrm{cm}$) e objeto a $30\\ \\mathrm{cm}$.\n\n1. $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{30} = \\dfrac{2}{30}$, então $p' = 15\\ \\mathrm{cm}$.\n2. $A = -\\dfrac{15}{30} = -0{,}5$: real, invertida, metade do tamanho, entre F e C, como previsto pela tabela.\n\n### Exemplo 2: objeto sobre o centro de curvatura\n\nMesmo espelho, objeto a $20\\ \\mathrm{cm}$: $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{20} = \\dfrac{1}{20}$, logo $p' = 20\\ \\mathrm{cm}$ e $A = -1$. Imagem real, invertida e do mesmo tamanho, sobre o próprio C.\n\n### Exemplo 3: espelho de maquiagem\n\nUma pessoa coloca o rosto a $15\\ \\mathrm{cm}$ de um espelho côncavo de $f = 30\\ \\mathrm{cm}$.\n\n1. $\\dfrac{1}{p'} = \\dfrac{1}{30} - \\dfrac{1}{15} = -\\dfrac{1}{30}$, então $p' = -30\\ \\mathrm{cm}$ (virtual, atrás do espelho).\n2. $A = -\\dfrac{-30}{15} = +2$: direita e duas vezes maior.\n3. Se ela se afastar para além de $30\\ \\mathrm{cm}$, a imagem passa a ser invertida; por isso esses espelhos têm distância focal maior que a distância de uso.\n\n### Exemplo 4: projetando a imagem de uma vela\n\nQuer-se projetar numa parede a imagem de uma vela, ampliada 4 vezes, usando um espelho côncavo de $f = 20\\ \\mathrm{cm}$.\n\n1. Imagem projetada é real e invertida: $A = -4$, então $p' = 4p$.\n2. $\\dfrac{1}{20} = \\dfrac{1}{p} + \\dfrac{1}{4p} = \\dfrac{5}{4p}$, logo $p = 25\\ \\mathrm{cm}$.\n3. A parede deve ficar a $p' = 100\\ \\mathrm{cm}$ do espelho. A vela fica entre F e C, como esperado para imagem real ampliada.\n\n### Exemplo 5: farol de carro\n\nPara que o feixe saia paralelo e ilumine longe, a lâmpada é posicionada **no foco**. Se ela ficar um pouco além do foco, o feixe converge e depois se abre; se ficar entre o foco e o vértice, o feixe sai divergente (útil para luz baixa, que espalha mais perto do carro).\n\n## Aplicações práticas\n\n- **Faróis, lanternas e holofotes**: fonte no foco, feixe paralelo.\n- **Fornos e concentradores solares**: a luz do Sol, praticamente paralela, é concentrada no foco, onde se coloca a panela ou o tubo com fluido.\n- **Telescópios refletores**: o espelho primário côncavo forma uma imagem real de astros distantes, depois ampliada pela ocular.\n- **Espelhos de maquiagem, de barbear e de dentista**: objeto dentro da distância focal, imagem direita e ampliada.\n- **Antenas parabólicas**: o mesmo princípio de convergência, aplicado a ondas de rádio e micro-ondas.\n\n## Erros comuns\n\n- Achar que o côncavo sempre aumenta a imagem. Com o objeto além de C, ela é menor.\n- Achar que o côncavo sempre inverte a imagem. Com o objeto entre F e V, ela é direita.\n- Colocar a imagem real \"atrás\" do espelho: imagens reais ficam na frente.\n- Confundir o foco (onde convergem raios paralelos) com o centro de curvatura (onde objeto e imagem coincidem em tamanho).\n- Dizer que objeto no foco forma imagem no foco. Objeto no foco gera imagem no infinito.\n\n## Pontos importantes para provas\n\n- A sequência \"além de C, sobre C, entre C e F, sobre F, entre F e V\" é cobrada diretamente ou por meio de situações (projetor, espelho de maquiagem, forno solar).\n- O único caso de imagem virtual no côncavo é com o objeto entre o foco e o vértice.\n- Concentradores solares exploram a convergência no foco; uma questão pode pedir onde colocar o recipiente.\n- Para imagem real de mesmo tamanho, o objeto deve estar no centro de curvatura: $p = p' = R$.\n\n## Em resumo\n\n- Côncavo é convergente; $f = R/2 > 0$; foco real, na frente do espelho.\n- Objeto além de F: imagem real e invertida (menor, igual ou maior conforme a posição em relação a C).\n- Objeto em F: imagem imprópria; objeto entre F e V: virtual, direita, ampliada.\n- Fonte no foco produz feixe paralelo; luz paralela converge no foco.\n- Usos: faróis, telescópios, fornos solares, espelhos de aumento.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "3d47f86a-ebcd-4a53-8742-71245315dc79",
+   "topic_key": "fisica.optica.espelhos_esfericos.concavo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0015",
+   "slug": "fisica-espelho-convexo",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Espelho convexo: imagem virtual, campo visual e retrovisores",
+   "body_md": "## Ideia central\n\nO **espelho convexo** reflete pela face externa da calota e é **divergente**: raios que chegam paralelos ao eixo saem espalhados, como se viessem de um foco situado **atrás** do espelho. Para qualquer objeto real, a imagem é sempre **virtual, direita e menor**. Em troca da redução, o espelho mostra uma região muito mais ampla, por isso é usado em retrovisores, garagens e lojas.\n\n## Explicação\n\n### Foco virtual\n\nOs raios paralelos ao eixo refletem como se tivessem partido de um ponto F atrás do espelho, a meia distância entre o vértice e o centro de curvatura (que também fica atrás). Nenhum raio passa de fato por esse ponto: o foco é **virtual**. No referencial de Gauss,\n\n$$f = -\\frac{R}{2}$$\n\nem que $R$ é o raio da calota em módulo.\n\n### A imagem é sempre do mesmo tipo\n\nCom $p > 0$ e $f < 0$, a equação de Gauss dá\n\n$$\\frac{1}{p'} = \\frac{1}{f} - \\frac{1}{p} \\quad\\Rightarrow\\quad \\frac{1}{p'} < 0$$\n\nporque os dois termos da direita são negativos. Logo:\n\n- $p' < 0$ para qualquer posição: a imagem é **virtual**, atrás do espelho.\n- $|p'| < |f|$: a imagem fica sempre **entre o vértice e o foco**.\n- $A = \\dfrac{f}{f - p}$ fica entre 0 e 1: imagem **direita** e **menor**.\n\nQuando o objeto está colado ao espelho, a imagem tem quase o mesmo tamanho e fica quase no vértice. Quando o objeto se afasta muito, a imagem encolhe e se aproxima do foco virtual.\n\n### Campo visual ampliado\n\nComo a superfície é abaulada para fora, as normais se abrem em leque. Raios vindos de direções bem diferentes conseguem chegar ao olho do observador depois de refletidos. O resultado é um **campo visual maior** do que o de um espelho plano do mesmo tamanho, com as imagens reduzidas.\n\n### \"Os objetos estão mais próximos do que parecem\"\n\nA imagem de um carro em um retrovisor convexo é menor do que seria em um espelho plano. Nosso cérebro associa imagem pequena a objeto distante, então o motorista tende a **superestimar a distância** do outro veículo. Por isso, em muitos países, o retrovisor do lado do passageiro traz esse aviso impresso. A imagem, na verdade, está **mais perto** do espelho do que o objeto, mas é o tamanho reduzido que engana a percepção.\n\n### Comparação com o espelho plano e o côncavo\n\n| Espelho | Foco | Imagem de objeto real |\n|---|---|---|\n| Plano | não há (raio infinito) | virtual, direita, mesmo tamanho |\n| Convexo | virtual, $f < 0$ | sempre virtual, direita, menor |\n| Côncavo | real, $f > 0$ | depende da posição: real e invertida, ou virtual, direita e maior |\n\nUma forma rápida de reconhecer espelhos em questões: se a imagem de um objeto real é direita e menor, só pode ser convexo.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Distância focal | $f = -R/2$ |\n| Gauss | $1/f = 1/p + 1/p'$ |\n| Aumento | $A = -p'/p = f/(f - p)$, com $0 < A < 1$ |\n| Faixa da imagem | $0 < \\lvert p'\\rvert < \\lvert f\\rvert$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: retrovisor\n\nO retrovisor de um carro é convexo, com raio de curvatura de $2\\ \\mathrm{m}$. Um veículo está a $9\\ \\mathrm{m}$ do espelho.\n\n1. $f = -1\\ \\mathrm{m}$.\n2. $\\dfrac{1}{p'} = -1 - \\dfrac{1}{9} = -\\dfrac{10}{9}$, logo $p' = -0{,}9\\ \\mathrm{m}$: a imagem está $0{,}9\\ \\mathrm{m}$ atrás do espelho.\n3. $A = -\\dfrac{-0{,}9}{9} = 0{,}1$: a imagem tem um décimo do tamanho do veículo.\n\n### Exemplo 2: o veículo se aproxima\n\nO mesmo veículo chega a $1\\ \\mathrm{m}$ do espelho.\n\n$$A = \\frac{-1}{-1 - 1} = 0{,}5 \\qquad p' = -A \\cdot p = -0{,}5\\ \\mathrm{m}$$\n\nA imagem cresceu (de 0,1 para 0,5 do tamanho real) e se aproximou do vértice, mas continua virtual, direita e menor.\n\n### Exemplo 3: descobrindo o raio\n\nUm espelho de segurança forma, de uma pessoa a $4\\ \\mathrm{m}$, uma imagem direita com $1/5$ do tamanho dela.\n\n1. $A = 0{,}2$, então $p' = -0{,}2 \\cdot 4 = -0{,}8\\ \\mathrm{m}$.\n2. $\\dfrac{1}{f} = \\dfrac{1}{4} + \\dfrac{1}{-0{,}8} = 0{,}25 - 1{,}25 = -1$, logo $f = -1\\ \\mathrm{m}$.\n3. O espelho é convexo, com $R = 2\\ \\mathrm{m}$.\n\n### Exemplo 4: por que nunca passa do foco\n\nMesmo para um objeto muito distante ($p \\to \\infty$), $\\dfrac{1}{p'} \\to \\dfrac{1}{f}$, e a imagem fica praticamente **no foco virtual**. Por isso, no espelho do Exemplo 1, nenhuma imagem fica mais de $1\\ \\mathrm{m}$ atrás da superfície.\n\n## Aplicações práticas\n\n- **Retrovisores externos** de carros e motos: ampliam o campo de visão lateral e reduzem pontos cegos.\n- **Espelhos de segurança** em lojas, estacionamentos, elevadores e corredores.\n- **Espelhos em curvas fechadas** de estradas e saídas de garagem, para ver veículos que se aproximam.\n- **Superfícies espelhadas abauladas** (bolas de Natal, colheres pelo lado de trás, maçanetas cromadas) mostram imagens pequenas e direitas pelo mesmo motivo.\n\n## Erros comuns\n\n- Usar $f$ positivo e encontrar imagem real em espelho convexo.\n- Dizer que o convexo pode formar imagem invertida com objeto real.\n- Afirmar que a imagem no retrovisor está mais longe do que o objeto. Ela está mais perto do espelho; o que engana é o tamanho reduzido.\n- Achar que aproximar o objeto pode tornar a imagem maior que ele. O máximo é o aumento tender a 1 quando o objeto encosta no espelho.\n- Colocar o foco do convexo na frente do espelho.\n\n## Pontos importantes para provas\n\n- \"Imagem virtual, direita e menor\" é a assinatura do espelho convexo e da lente divergente.\n- Questões de trânsito exploram o campo visual amplo e a percepção distorcida de distância.\n- Nas contas, $p'$ e $f$ negativos são esperados; um resultado positivo indica erro de sinal.\n- A imagem sempre fica entre o vértice e o foco virtual.\n\n## Em resumo\n\n- Convexo: face externa refletora, divergente, $f = -R/2$.\n- Para objeto real, a imagem é sempre virtual, direita, menor e entre V e F.\n- Aumento entre 0 e 1; tende a 1 quando o objeto encosta no espelho.\n- Oferece campo visual maior que o espelho plano.\n- Usado em retrovisores e espelhos de segurança.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "9cd02d29-4fa4-4a9e-ac80-69ac42eb183a",
+   "topic_key": "fisica.optica.espelhos_esfericos.convexo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0016",
+   "slug": "fisica-espelhos-foco-e-centro-de-curvatura",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Foco e centro de curvatura dos espelhos esféricos",
+   "body_md": "## Ideia central\n\nEm um espelho esférico, o **centro de curvatura** C é o centro da esfera de onde a calota foi \"recortada\", e o **foco principal** F é o ponto onde raios paralelos ao eixo convergem (côncavo) ou de onde parecem divergir (convexo). Para raios próximos do eixo, o foco fica exatamente no **meio** entre C e o vértice: $f = R/2$. Esses dois pontos são as referências que organizam toda a formação de imagens.\n\n## Explicação\n\n### Centro de curvatura e reta normal\n\nEm qualquer ponto de uma superfície esférica, a reta que liga esse ponto ao centro C é **perpendicular** à superfície. Portanto, a normal usada na lei da reflexão sempre passa por C. Isso tem uma consequência imediata: um raio que chega à superfície **passando por C** (ou em direção a C, no convexo) incide ao longo da normal e volta sobre si mesmo.\n\n### Por que $f = R/2$\n\nConsidere um raio paralelo ao eixo, a uma altura pequena, que atinge o espelho côncavo no ponto P.\n\n1. A normal em P é a reta PC. Seja $\\alpha$ o ângulo de incidência entre o raio e a normal.\n2. Como o raio é paralelo ao eixo, o ângulo entre a normal PC e o eixo também vale $\\alpha$ (ângulos alternos internos).\n3. O raio refletido forma ângulo $\\alpha$ com a normal, do outro lado. Ele cruza o eixo em um ponto F.\n4. O triângulo PCF tem dois ângulos iguais a $\\alpha$ (em P e em C), logo é **isósceles**: $FC = FP$.\n5. Para raios próximos do eixo (ângulo pequeno), P fica praticamente sobre o vértice V, e $FP \\approx FV$. Assim, $FC \\approx FV$, ou seja, F está no ponto médio de CV:\n\n$$f = \\frac{R}{2}$$\n\nNo convexo, o mesmo raciocínio vale com os prolongamentos dos raios, e o foco fica atrás do espelho, também no meio entre V e C.\n\n### Foco real e foco virtual\n\n- **Côncavo**: os raios refletidos passam de fato por F. O foco é **real** e uma folha de papel colocada ali recebe um ponto brilhante (e pode até queimar com luz solar).\n- **Convexo**: os raios refletidos se afastam; só seus **prolongamentos** passam por F. O foco é **virtual**.\n\n### Aberração esférica e espelho parabólico\n\nO argumento acima depende de o ângulo ser pequeno. Raios que atingem a borda de uma calota grande cruzam o eixo um pouco **mais perto** do vértice do que os raios centrais. Em vez de um ponto, forma-se uma pequena mancha: é a **aberração esférica**. Duas soluções:\n\n- usar espelhos de **pequena abertura** (as condições de nitidez de Gauss);\n- usar um espelho **parabólico**, cuja forma faz **todos** os raios paralelos ao eixo convergirem exatamente para o foco. Faróis, antenas parabólicas e grandes telescópios usam esse formato.\n\n### Focos secundários e plano focal\n\nRaios paralelos entre si, mas **inclinados** em relação ao eixo principal, também convergem para um ponto, chamado **foco secundário**. Todos os focos secundários ficam em um plano perpendicular ao eixo que passa por F: o **plano focal**. É ali que um telescópio forma as imagens de estrelas diferentes, cada uma em um ponto do plano.\n\n### O que acontece em C e em F\n\n| Objeto colocado em | Resultado (côncavo) |\n|---|---|\n| Centro de curvatura C | imagem real, invertida, de mesmo tamanho, também em C |\n| Foco F | raios refletidos saem paralelos: imagem imprópria (no infinito) |\n| Muito longe (raios paralelos) | imagem pontual no foco |\n\nUsando a equação de Gauss com $p = R = 2f$: $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{2f} = \\dfrac{1}{2f}$, então $p' = 2f = R$. Com $p = f$: $\\dfrac{1}{p'} = 0$, imagem no infinito.\n\n### Medindo a distância focal na prática\n\nAponte um espelho côncavo para o Sol (ou para uma lâmpada muito distante) e mova um anteparo até a mancha luminosa ficar menor e mais nítida: a distância até o vértice é $f$. Outra forma é colocar um objeto iluminado e procurar a posição em que a imagem real fica do mesmo tamanho e no mesmo lugar do objeto: essa distância é $R = 2f$.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Foco e raio | $f = R/2$ (com sinal: negativo no convexo) |\n| Objeto em C | $p = p' = R$, $A = -1$ |\n| Objeto em F | $p' \\to \\infty$ |\n| Imagem do Sol no foco | diâmetro $\\approx f \\cdot \\theta$ ($\\theta$ em radianos) |\n\n## Exemplo resolvido\n\n### Exemplo 1: do raio ao foco\n\nUma calota esférica tem raio de $60\\ \\mathrm{cm}$.\n\n- Usada como côncavo: $f = +30\\ \\mathrm{cm}$, foco real a $30\\ \\mathrm{cm}$ na frente do vértice.\n- Usada como convexo: $f = -30\\ \\mathrm{cm}$, foco virtual a $30\\ \\mathrm{cm}$ atrás.\n\n### Exemplo 2: forno solar\n\nUm forno solar usa um espelho côncavo de raio $1{,}6\\ \\mathrm{m}$. Onde colocar a panela?\n\nOs raios do Sol chegam praticamente paralelos, então convergem para o foco: $f = \\dfrac{1{,}6}{2} = 0{,}8\\ \\mathrm{m}$ do vértice, sobre o eixo apontado para o Sol.\n\n### Exemplo 3: tamanho da imagem do Sol\n\nO Sol é visto da Terra sob um ângulo de cerca de $0{,}53^\\circ \\approx 9{,}3 \\times 10^{-3}\\ \\mathrm{rad}$. Em um espelho côncavo de $f = 50\\ \\mathrm{cm}$, a imagem do Sol no plano focal tem diâmetro\n\n$$d \\approx f \\cdot \\theta = 0{,}5 \\cdot 9{,}3 \\times 10^{-3} \\approx 4{,}7 \\times 10^{-3}\\ \\mathrm{m}$$\n\nou seja, cerca de $4{,}7\\ \\mathrm{mm}$. Toda a energia que chega ao espelho se concentra nessa pequena área, o que explica as altas temperaturas.\n\n### Exemplo 4: objeto no centro de curvatura\n\nUm objeto de $5\\ \\mathrm{cm}$ está a $40\\ \\mathrm{cm}$ de um espelho côncavo de $f = 20\\ \\mathrm{cm}$. Como $p = 2f = R$, a imagem está também a $40\\ \\mathrm{cm}$, invertida, com $5\\ \\mathrm{cm}$ de altura ($A = -1$).\n\n### Exemplo 5: medindo o raio em laboratório\n\nUm estudante observa que a imagem real de uma lâmpada fica do mesmo tamanho dela quando ambas estão a $36\\ \\mathrm{cm}$ do espelho. Então $R = 36\\ \\mathrm{cm}$ e $f = 18\\ \\mathrm{cm}$.\n\n## Aplicações práticas\n\n- **Concentradores solares** e fornos: o recipiente fica no foco.\n- **Faróis e lanternas**: a lâmpada fica no foco; formatos parabólicos eliminam a aberração.\n- **Antenas parabólicas**: o receptor fica no foco do refletor.\n- **Telescópios refletores**: as imagens de estrelas se formam no plano focal do espelho primário.\n\n## Erros comuns\n\n- Dizer que o foco fica no centro de curvatura ou que $f = R$.\n- Esquecer que $f = R/2$ é uma aproximação para raios próximos do eixo.\n- Achar que o foco do convexo é real porque \"tem um ponto marcado na figura\".\n- Pensar que um objeto em F forma imagem em F. Ele forma imagem no infinito.\n- Confundir o foco principal (raios paralelos ao eixo) com focos secundários (raios paralelos inclinados).\n\n## Pontos importantes para provas\n\n- O ponto C é onde objeto e imagem coincidem (no côncavo), com aumento $-1$.\n- Luz solar concentrada sempre \"vai para o foco\": questões de fornos solares e de risco de incêndio com espelhos e vidros curvos exploram isso.\n- Raio que passa por C volta sobre si mesmo porque incide ao longo da normal.\n- O espelho parabólico é a solução para a aberração esférica em grandes aberturas.\n\n## Em resumo\n\n- C é o centro da esfera; toda normal passa por C.\n- F fica no meio entre C e V: $f = R/2$ (paraxial).\n- Côncavo: foco real; convexo: foco virtual.\n- Grandes aberturas causam aberração esférica; espelhos parabólicos a eliminam.\n- Objeto em C gera imagem em C, invertida e igual; objeto em F gera imagem imprópria.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.2: The Law of Reflection.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "2e7f9326-dd6b-4cf9-820b-df10c38fef0c",
+   "topic_key": "fisica.optica.espelhos_esfericos.foco_centro",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0017",
+   "slug": "fisica-espelhos-raios-notaveis",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Raios notáveis dos espelhos esféricos e construção de imagens",
+   "body_md": "## Ideia central\n\nDe um ponto de um objeto saem infinitos raios de luz, mas para localizar a imagem bastam **dois** cujo caminho após a reflexão é conhecido de antemão. Esses são os **raios notáveis** dos espelhos esféricos. O ponto em que os raios refletidos se cruzam (imagem real) ou em que seus prolongamentos se cruzam (imagem virtual) é a imagem daquele ponto do objeto.\n\n## Explicação\n\n### Os quatro raios notáveis no espelho côncavo\n\n1. **Raio paralelo ao eixo principal** → reflete passando pelo **foco** F.\n2. **Raio que passa pelo foco** → reflete **paralelo** ao eixo principal (é o raio 1 percorrido ao contrário, pela reversibilidade).\n3. **Raio que passa pelo centro de curvatura** C → reflete **sobre si mesmo**, porque incide ao longo da normal.\n4. **Raio que incide no vértice** V → reflete **simetricamente** em relação ao eixo principal (o eixo é a normal no vértice).\n\n### Os mesmos raios no espelho convexo\n\nNo convexo, F e C ficam atrás do espelho, então as regras se escrevem com prolongamentos:\n\n1. **Raio paralelo ao eixo** → reflete de modo que seu **prolongamento** passa por F.\n2. **Raio dirigido ao foco** (que iria passar por F, atrás do espelho) → reflete **paralelo** ao eixo.\n3. **Raio dirigido ao centro** C → volta sobre si mesmo.\n4. **Raio no vértice** → reflete simetricamente em relação ao eixo.\n\n### Construção passo a passo\n\n1. Desenhe o eixo principal e marque V, F e C em escala (lembre que F está no meio de V e C).\n2. Desenhe o objeto como uma seta perpendicular ao eixo, com o pé sobre o eixo.\n3. Do **topo** da seta, trace dois raios notáveis quaisquer (os mais usados são o paralelo e o que passa por C ou por F).\n4. Trace os raios refletidos de acordo com as regras.\n5. Se os raios refletidos se cruzam na frente do espelho, ali está o topo da imagem **real**. Se eles se afastam, prolongue-os para trás com linhas tracejadas; o cruzamento dos prolongamentos é o topo da imagem **virtual**.\n6. Desenhe a imagem como uma seta do eixo até esse ponto: o pé da imagem fica sobre o eixo, porque o pé do objeto está sobre o eixo.\n\nUm terceiro raio serve de **conferência**: ele precisa passar pelo mesmo ponto.\n\n### Escolhendo os raios mais convenientes\n\n- Objeto entre F e V no côncavo: o raio \"pelo foco\" não pode sair do topo do objeto rumo ao espelho passando por F (F está atrás do objeto). Use o raio cujo **prolongamento** passa por F, ou prefira o paralelo e o que passa por C.\n- Objeto exatamente em F: o raio paralelo reflete por F e o raio por C volta sobre si; os refletidos saem paralelos entre si e nunca se cruzam, o que confirma a imagem imprópria.\n- No convexo, o par \"paralelo + dirigido ao centro\" costuma dar o desenho mais limpo.\n\n### Linhas cheias e tracejadas\n\nPor convenção, raios reais (que a luz percorre de fato) são desenhados com linha cheia e setas; prolongamentos (que a luz não percorre) com linha tracejada, sem setas. Imagens formadas por prolongamentos são virtuais.\n\n### O que a construção revela\n\nRepetindo o desenho para várias posições do objeto, aparecem os resultados que as equações confirmam:\n\n- no côncavo, objeto além de C gera imagem invertida e menor entre F e C;\n- objeto entre C e F gera imagem invertida e maior além de C;\n- objeto entre F e V gera imagem direita e maior atrás do espelho;\n- no convexo, qualquer posição gera imagem direita e menor entre V e F.\n\n## Fórmulas e unidades\n\nA construção gráfica dispensa contas, mas pode ser conferida pela equação de Gauss e pelo aumento:\n\n| Relação | Expressão |\n|---|---|\n| Gauss | $1/f = 1/p + 1/p'$ |\n| Aumento | $A = -p'/p$ |\n| Foco | $f = R/2$ |\n\nEm papel quadriculado, use uma escala (por exemplo, 1 quadrado = 5 cm) para que o desenho dê valores mensuráveis.\n\n## Exemplo resolvido\n\n### Exemplo 1: construção conferida por cálculo\n\nEspelho côncavo com $f = 2$ quadrados ($C$ a 4 quadrados de V). Objeto de 1 quadrado de altura a 6 quadrados do vértice.\n\n1. Raio paralelo: sai do topo do objeto, paralelo ao eixo, atinge o espelho e reflete passando por F.\n2. Raio por C: sai do topo, passa por C e volta sobre si.\n3. Os dois refletidos se cruzam abaixo do eixo, entre F e C, a cerca de 3 quadrados do vértice, com cerca de meio quadrado de altura.\n4. Conferindo: $\\dfrac{1}{p'} = \\dfrac{1}{2} - \\dfrac{1}{6} = \\dfrac{1}{3}$, então $p' = 3$ quadrados; $A = -\\dfrac{3}{6} = -0{,}5$. Imagem real, invertida, metade do tamanho.\n\n### Exemplo 2: imagem virtual no côncavo\n\nMesmo espelho ($f = 2$), objeto de 1 quadrado a 1 quadrado do vértice (entre F e V).\n\n1. Raio paralelo: reflete passando por F, agora se afastando do eixo do outro lado.\n2. Raio na reta que liga C ao topo do objeto: segue até o espelho ao longo da normal e volta sobre si.\n3. Os refletidos divergem. Prolongando-os para trás do espelho, eles se cruzam a 2 quadrados atrás de V, com 2 quadrados de altura, acima do eixo.\n4. Conferindo: $\\dfrac{1}{p'} = \\dfrac{1}{2} - 1 = -\\dfrac{1}{2}$, então $p' = -2$; $A = +2$. Imagem virtual, direita, dobrada.\n\n### Exemplo 3: espelho convexo\n\nConvexo com $|f| = 2$ quadrados, objeto de 2 quadrados de altura a 2 quadrados do vértice.\n\n1. Raio paralelo: reflete como se viesse de F (prolongamento tracejado passando por F, atrás do espelho).\n2. Raio dirigido a C: volta sobre si; seu prolongamento passa por C.\n3. Os prolongamentos se cruzam 1 quadrado atrás do espelho, a 1 quadrado de altura.\n4. Conferindo: $\\dfrac{1}{p'} = -\\dfrac{1}{2} - \\dfrac{1}{2} = -1$, $p' = -1$; $A = 0{,}5$.\n\n### Exemplo 4: identificando um desenho errado\n\nEm uma figura, um raio paralelo ao eixo atinge um espelho côncavo e é desenhado refletindo pelo centro de curvatura. Está **errado**: o raio paralelo reflete pelo **foco**. Quem passa por C é o raio que **já incide** passando por C, e ele volta sobre o mesmo caminho.\n\n## Aplicações práticas\n\n- Projetistas de faróis e refletores usam o traçado de raios para posicionar lâmpadas e calcular a abertura do feixe.\n- Softwares de simulação óptica fazem, em computador, a mesma construção com milhares de raios.\n- Em sala de aula, o traçado em papel quadriculado permite prever onde posicionar um anteparo para captar uma imagem real.\n\n## Erros comuns\n\n- Fazer o raio paralelo refletir pelo centro de curvatura.\n- Esquecer que no convexo as regras valem para os **prolongamentos**.\n- Usar apenas um raio e \"adivinhar\" a imagem.\n- Desenhar prolongamentos com setas, como se fossem luz real.\n- Colocar F e C em posições que não respeitam $f = R/2$, o que distorce todo o desenho.\n- Trocar o raio \"pelo foco\" pelo raio \"paralelo\" na reflexão.\n\n## Pontos importantes para provas\n\n- Questões costumam apresentar a figura e pedir qual raio está traçado corretamente.\n- O raio pelo vértice reflete simetricamente porque o eixo principal é a normal no vértice.\n- Pela reversibilidade, os raios 1 e 2 são o mesmo caminho em sentidos opostos.\n- Imagem formada por prolongamentos é virtual e não pode ser projetada.\n\n## Em resumo\n\n- Paralelo ao eixo reflete pelo foco; pelo foco reflete paralelo.\n- Pelo centro de curvatura volta sobre si; no vértice reflete simétrico ao eixo.\n- No convexo, as mesmas regras valem com prolongamentos atrás do espelho.\n- Dois raios bastam; o terceiro confere.\n- Cruzamento de raios reais é imagem real; cruzamento de prolongamentos é imagem virtual.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.2: The Law of Reflection.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "7d71354e-4686-4b6b-8825-be631b2ad042",
+   "topic_key": "fisica.optica.espelhos_esfericos.raios_notaveis",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF02-fisica-0018",
+   "slug": "fisica-espelhos-formacao-e-classificacao-de-imagens",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Formação e classificação de imagens em espelhos esféricos",
+   "body_md": "## Ideia central\n\nClassificar uma imagem é responder três perguntas: ela é **real ou virtual** (natureza), **direita ou invertida** (orientação) e **maior, menor ou igual** ao objeto (tamanho)? Em espelhos esféricos, as respostas dependem só do tipo de espelho e da posição do objeto em relação ao foco e ao centro de curvatura. Saber prever a classificação sem fazer contas é uma das habilidades mais cobradas em óptica.\n\n## Explicação\n\n### Natureza: real ou virtual\n\n- **Imagem real**: formada pelo cruzamento dos próprios raios refletidos. Fica na **frente** do espelho, pode ser **projetada** em um anteparo e, para objeto real, é sempre **invertida**.\n- **Imagem virtual**: formada pelo cruzamento dos **prolongamentos** dos raios refletidos. Fica **atrás** do espelho, não pode ser projetada e só é vista olhando para o espelho; para objeto real, é sempre **direita**.\n\nEssa ligação entre natureza e orientação vem do sinal do aumento $A = -p'/p$: com $p > 0$, $p' > 0$ obriga $A < 0$ e $p' < 0$ obriga $A > 0$.\n\n### Tabela completa (objeto real)\n\n| Espelho e posição do objeto | Natureza | Orientação | Tamanho | Posição da imagem |\n|---|---|---|---|---|\n| Côncavo, além de C | real | invertida | menor | entre F e C |\n| Côncavo, em C | real | invertida | igual | em C |\n| Côncavo, entre C e F | real | invertida | maior | além de C |\n| Côncavo, em F | imprópria | — | — | no infinito |\n| Côncavo, entre F e V | virtual | direita | maior | atrás do espelho |\n| Convexo, qualquer posição | virtual | direita | menor | entre V e F (atrás) |\n| Plano, qualquer posição | virtual | direita | igual | simétrica, atrás |\n\n### Como lembrar sem decorar\n\nPense no **objeto se aproximando** de um espelho côncavo a partir de muito longe:\n\n1. A imagem nasce pequenina no foco.\n2. Cresce e se afasta do espelho, até ficar igual ao objeto quando ambos estão em C.\n3. Continua crescendo e fugindo para longe enquanto o objeto vai de C até F.\n4. Com o objeto em F, a imagem \"foge para o infinito\".\n5. Passando para dentro do foco, a imagem reaparece atrás do espelho, direita e grande, e vai diminuindo até quase o tamanho do objeto quando ele encosta no espelho.\n\nObjeto e imagem real **se movem em sentidos opostos** ao longo do eixo: quando um se aproxima do espelho, o outro se afasta.\n\nNo **convexo**, a história é mais simples: a imagem é sempre pequena, direita e presa entre o vértice e o foco virtual.\n\n### Identificando o espelho pela imagem\n\n| Imagem observada (objeto real) | Espelho possível |\n|---|---|\n| Real (projetada) | só côncavo |\n| Virtual, direita e maior | só côncavo (objeto entre F e V) |\n| Virtual, direita e menor | só convexo |\n| Virtual, direita e igual | plano |\n| Invertida | só côncavo (e a imagem é real) |\n\n### Imagem de objetos extensos e o olho do observador\n\nCada ponto do objeto gera seu ponto-imagem; o conjunto forma a imagem completa. Para **ver** uma imagem real, o olho precisa estar além dela, recebendo os raios depois que eles se cruzam; por isso uma imagem real flutuando no ar só é vista de certas posições. Imagens virtuais são vistas por qualquer observador que receba os raios refletidos, olhando \"para dentro\" do espelho.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Leitura |\n|---|---|---|\n| Gauss | $1/f = 1/p + 1/p'$ | $p' > 0$ real; $p' < 0$ virtual |\n| Aumento | $A = -p'/p$ | $A < 0$ invertida; $A > 0$ direita |\n| Tamanho | $\\lvert A\\rvert$ | maior que 1 amplia; menor que 1 reduz |\n\n## Exemplo resolvido\n\n### Exemplo 1: classificar sem contas\n\nUm objeto está a $25\\ \\mathrm{cm}$ de um espelho côncavo de raio $30\\ \\mathrm{cm}$. Classifique a imagem.\n\n1. $f = 15\\ \\mathrm{cm}$ e $C$ a $30\\ \\mathrm{cm}$.\n2. O objeto, a $25\\ \\mathrm{cm}$, está **entre C e F**.\n3. Pela tabela: imagem real, invertida e maior, além de C.\n4. Conferindo: $\\dfrac{1}{p'} = \\dfrac{1}{15} - \\dfrac{1}{25} = \\dfrac{5 - 3}{75} = \\dfrac{2}{75}$, $p' = 37{,}5\\ \\mathrm{cm}$ (além de C, de fato); $A = -1{,}5$.\n\n### Exemplo 2: deslocando o objeto\n\nCom o mesmo espelho, o objeto é levado de $25\\ \\mathrm{cm}$ para $10\\ \\mathrm{cm}$.\n\n1. Agora está entre F e V.\n2. Imagem virtual, direita e maior: $\\dfrac{1}{p'} = \\dfrac{1}{15} - \\dfrac{1}{10} = -\\dfrac{1}{30}$, $p' = -30\\ \\mathrm{cm}$, $A = +3$.\n3. A imagem saiu da frente do espelho e passou para trás dele.\n\n### Exemplo 3: qual espelho?\n\nUma pessoa observa, em um espelho, sua própria imagem direita e com metade do tamanho. O espelho é convexo, porque só ele produz imagem direita e reduzida de objeto real.\n\n### Exemplo 4: imagem projetada no anteparo\n\nUma imagem nítida de uma lâmpada aparece em uma parede. Ela é real, portanto invertida, e o espelho é côncavo. Se a imagem é menor que a lâmpada, a lâmpada está além de C; se é maior, a lâmpada está entre C e F.\n\n### Exemplo 5: movimento relativo\n\nEm um côncavo de $f = 10\\ \\mathrm{cm}$, o objeto se aproxima de $40\\ \\mathrm{cm}$ para $20\\ \\mathrm{cm}$.\n\n- Em $40\\ \\mathrm{cm}$: $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{40} = \\dfrac{3}{40}$, $p' \\approx 13{,}3\\ \\mathrm{cm}$, $A \\approx -0{,}33$.\n- Em $20\\ \\mathrm{cm}$: $p' = 20\\ \\mathrm{cm}$, $A = -1$.\n\nO objeto se aproximou do espelho e a imagem se afastou dele e cresceu.\n\n## Aplicações práticas\n\n- **Escolha do espelho certo**: maquiagem pede imagem direita e ampliada (côncavo, objeto dentro do foco); retrovisor pede campo amplo (convexo); projeção pede imagem real (côncavo, objeto além de F).\n- **Ilusões de \"objeto flutuando\"** em feiras de ciências usam dois espelhos côncavos para formar uma imagem real acima do aparelho.\n- **Câmeras e telescópios** precisam de imagens reais para registrá-las em sensores ou filmes.\n\n## Erros comuns\n\n- Dizer que uma imagem virtual é \"imaginária\" ou \"não existe\". Ela é vista normalmente; só não pode ser projetada.\n- Associar imagem invertida a espelho convexo.\n- Esquecer o caso do objeto no foco (imagem imprópria).\n- Achar que imagem maior é sempre virtual. No côncavo, com o objeto entre C e F, ela é maior e real.\n- Inverter o sentido de movimento: objeto e imagem real andam em sentidos opostos.\n\n## Pontos importantes para provas\n\n- Real e invertida andam juntas; virtual e direita andam juntas (objeto real).\n- A posição do objeto em relação a F decide a natureza; em relação a C decide o tamanho das imagens reais.\n- Questões descritivas (\"imagem direita e reduzida\") pedem identificar o espelho.\n- O sinal de $p'$ e de $A$ resume toda a classificação.\n\n## Em resumo\n\n- Três critérios: natureza, orientação, tamanho.\n- Imagem real: na frente, invertida, projetável; virtual: atrás, direita, não projetável.\n- Côncavo: depende da posição (além de C, em C, entre C e F, em F, entre F e V).\n- Convexo: sempre virtual, direita e menor; plano: virtual, direita e igual.\n- Use os sinais de $p'$ e $A$ para confirmar.",
+   "locale": "pt-BR",
+   "categories": [],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 25.7: Image Formation by Mirrors.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "cff09107-8f47-44a2-a166-8ba7a3c3d6ca",
+   "topic_key": "fisica.optica.espelhos_esfericos.imagens",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
   }
  ]
 }
