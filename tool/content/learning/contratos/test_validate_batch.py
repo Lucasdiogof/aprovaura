@@ -142,7 +142,7 @@ class Adaptador(unittest.TestCase):
             self.assertEqual(sorted(tr["translations"]["en"]), ["description", "objectives", "steps", "title"])
             self.assertEqual(tr["steps"][0]["sheet_source_ids"], ["N7-matematica-0001"])
             fc = json.loads(s["flashcards_seed.json"])
-            self.assertIn("SEM DESTINO", fc["destino_banco"])
+            self.assertIn("apply_flashcards_to_db", fc["destino_banco"])
             self.assertEqual(len(fc["flashcards"]), 1)
             self.assertNotIn(b"produced_at", b"".join(s.values()))
         finally:
@@ -164,8 +164,8 @@ class Adaptador(unittest.TestCase):
             f = os.path.join(d, "lote.json")
             json.dump(src, open(f, "w", encoding="utf-8"), ensure_ascii=False)
             s = self.gera(f, os.path.join(d, "out"))
-            self.assertEqual(json.loads(s["tracks_seed.json"])["tracks"], [])
-            self.assertEqual(len(json.loads(s["tracks_extensao_sem_destino.json"])["tracks"]), 1)
+            self.assertEqual(len(json.loads(s["tracks_seed.json"])["tracks"]), 1)  # flashcards/error_review: o banco aceita (20270112000300)
+            self.assertEqual(json.loads(s["tracks_extensao_sem_destino.json"])["tracks"], [])
             self.assertEqual(len(json.loads(s["traducoes_fora_do_lote.json"])["traducoes"]), 2)
         finally:
             shutil.rmtree(d)

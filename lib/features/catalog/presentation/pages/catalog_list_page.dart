@@ -18,6 +18,7 @@ import 'package:aura/features/learning/domain/entities/learning_track.dart'
     show LearningAvailability;
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/presentation/cubit/learning_availability_cubit.dart';
+import 'package:aura/features/learning/presentation/learning_navigation.dart';
 import 'package:aura/features/learning/presentation/trails/pages/trails_pages.dart';
 import 'package:aura/features/learning/presentation/widgets/subject_sections.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
@@ -162,7 +163,10 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
                         _section != SubjectSection.questions
                   ? (_section == SubjectSection.theory
                         ? SubjectTheoryTab(subject: widget.subject.key)
-                        : TrailsTab(subject: widget.subject.key))
+                        : TrailsTab(
+                            subject: widget.subject.key,
+                            onOpenTrail: LearningNavigation.openTrail,
+                          ))
                   : BlocBuilder<CatalogCubit, CatalogState>(
                       builder: (context, state) => switch (state) {
                         CatalogLoading() => const Center(

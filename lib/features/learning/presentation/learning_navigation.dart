@@ -85,9 +85,9 @@ class LearningNavigation {
     );
   }
 
-  static void openTrail(BuildContext context, String slug) {
-    if (openPaywallIfBlocked(context)) return;
-    Navigator.of(context).push(
+  static Future<void> openTrail(BuildContext context, String slug) {
+    if (openPaywallIfBlocked(context)) return Future<void>.value();
+    return Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: RouteSettings(name: 'trail/$slug'),
         builder: (_) => TrailDetailPage(
@@ -128,7 +128,7 @@ class LearningNavigation {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: const RouteSettings(name: 'trails'),
-        builder: (_) => const TrailsListPage(),
+        builder: (_) => const TrailsListPage(onOpenTrail: openTrail),
       ),
     );
   }

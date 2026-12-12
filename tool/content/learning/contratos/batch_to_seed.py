@@ -8,7 +8,7 @@ Saidas em DIR (sempre as 6, mesmo vazias, para nao deixar sobra de execucao ante
   fichas_seed.json              lista no formato de out/theory_seed_recuperado.json, com translations {en,es:{title,body_md}} embutidas
                                 -> python apply_to_db.py --sheets DIR/fichas_seed.json --tracks DIR/tracks_seed.json   (dry-run por padrao)
   tracks_seed.json              {"tracks":[...]} no formato de trails/out/tracks_seed.json (traducoes de trilha e etapa embutidas)
-  tracks_extensao_sem_destino.json  trilhas com kind flashcards/error_review (since 1.1): o banco recusa; NAO importar
+  tracks_extensao_sem_destino.json  (legado, sempre vazio) trilhas flashcards/error_review agora vao em tracks_seed.json
   flashcards_seed.json          validado, marcado SEM DESTINO DE BANCO (nao existem tabelas de flashcards)
   traducoes_fora_do_lote.json   traducoes cuja fonte so existe no conteudo existente (importar com apply_to_db.py --translations)
   manifest.json                 contagens e sha256 das demais saidas
@@ -53,8 +53,7 @@ def converte(c):
             steps.append(d)
         t = {k: v for k, v in r.items() if k not in ("record_type", "reviewed_by_human", "steps")}
         t.update(steps=steps, translations={}, published=False)
-        usa_ext = any(s["kind"] in vb.KIND_1_1 for s in r["steps"])
-        (ext if usa_ext else tracks)[slug] = t
+        tracks[slug] = t  # flashcards/error_review: o banco os aceita desde 20270112000300 (kind check); ext fica vazio
     fl, fora = {}, []
     for fid, r in por["flashcard"].items():
         fl[fid] = {k: v for k, v in r.items() if k not in FLASH_DROP}
@@ -104,7 +103,7 @@ def main(argv=None):
         "tracks_seed.json": {"version": 1, "generated_for": "batch_to_seed " + ",".join(lotes), "tracks": [tracks[k] for k in sorted(tracks)]},
         "tracks_extensao_sem_destino.json": {"destino_banco": "SEM DESTINO: kind flashcards/error_review (contrato 1.1) e recusado pelo check atual de learning_track_steps.kind; nao importar",
                                              "tracks": [ext[k] for k in sorted(ext)]},
-        "flashcards_seed.json": {"destino_banco": "SEM DESTINO DE BANCO AINDA: as tabelas de flashcards nao existem; nao importar", "contract_version": "1.1.0",
+        "flashcards_seed.json": {"destino_banco": "importar com: python apply_flashcards_to_db.py <este arquivo> --batch-id ID [--apply --confirm-disposable]", "contract_version": "1.1.0",
                                  "flashcards": [fl[k] for k in sorted(fl)]},
         "traducoes_fora_do_lote.json": {"destino_banco": "importar com: python apply_to_db.py --translations <este arquivo> [--apply] (content_upsert_theory_translation; so fichas ja no banco)", "traducoes": fora},
     }

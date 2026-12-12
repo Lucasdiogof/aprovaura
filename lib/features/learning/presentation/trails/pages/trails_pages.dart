@@ -19,9 +19,13 @@ import 'package:aura/shared/widgets/modern_app_bar.dart';
 /// Lista de trilhas sem moldura: serve de aba "Trilhas" da matéria
 /// ([subject] preenchido) ou de corpo da tela geral.
 class TrailsTab extends StatelessWidget {
-  const TrailsTab({this.subject, super.key});
+  const TrailsTab({this.subject, this.onOpenTrail, super.key});
 
   final String? subject;
+
+  /// Abre o detalhe com as ações integradas (ficha, prática, cartões); sem isto
+  /// o detalhe abriria sem ações.
+  final OpenTrail? onOpenTrail;
 
   @override
   Widget build(BuildContext context) {
@@ -31,13 +35,15 @@ class TrailsTab extends StatelessWidget {
         subject: subject,
         monitor: sl<ConnectionMonitor>(),
       ),
-      child: const _TrailsTabBody(),
+      child: _TrailsTabBody(onOpenTrail: onOpenTrail),
     );
   }
 }
 
 class _TrailsTabBody extends StatelessWidget {
-  const _TrailsTabBody();
+  const _TrailsTabBody({this.onOpenTrail});
+
+  final OpenTrail? onOpenTrail;
 
   @override
   Widget build(BuildContext context) {
@@ -52,12 +58,13 @@ class _TrailsTabBody extends StatelessWidget {
         tracks: state is TrackListLoaded ? state.tracks : null,
         onRetry: cubit.load,
         onOpen: (t) async {
-          await Navigator.of(context).push<void>(
-            MaterialPageRoute(
-              settings: RouteSettings(name: 'trail/${t.slug}'),
-              builder: (_) => TrailDetailPage(slug: t.slug),
-            ),
-          );
+          await (onOpenTrail?.call(context, t.slug) ??
+              Navigator.of(context).push<void>(
+                MaterialPageRoute(
+                  settings: RouteSettings(name: 'trail/${t.slug}'),
+                  builder: (_) => TrailDetailPage(slug: t.slug),
+                ),
+              ));
           if (!cubit.isClosed) await cubit.refresh();
         },
       ),
@@ -67,7 +74,9 @@ class _TrailsTabBody extends StatelessWidget {
 
 /// Tela geral de trilhas (todas as matérias), aberta pela Home.
 class TrailsListPage extends StatelessWidget {
-  const TrailsListPage({super.key});
+  const TrailsListPage({this.onOpenTrail, super.key});
+
+  final OpenTrail? onOpenTrail;
 
   @override
   Widget build(BuildContext context) {
@@ -77,13 +86,14 @@ class TrailsListPage extends StatelessWidget {
       body: Column(
         children: [
           ModernAppBar(title: t.listTitle, showBackButton: true),
-          const Expanded(child: TrailsTab()),
+          Expanded(child: TrailsTab(onOpenTrail: onOpenTrail)),
         ],
       ),
     );
   }
 }
 
+typedef OpenTrail = Future<void> Function(BuildContext context, String slug);
 typedef OpenSheet = void Function(BuildContext context, String slug);
 typedef StudyStatus = Future<Map<String, dynamic>?> Function(TrackStep step);
 typedef OpenResource = void Function(BuildContext context, TrackStep step);
