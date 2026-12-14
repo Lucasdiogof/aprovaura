@@ -1,114 +1,260 @@
+import 'dart:math' as math;
+
+import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_session_cubit.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_finished_view.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_widgets.dart';
 import 'package:aura/features/learning/presentation/theory/widgets/theory_markdown.dart';
+import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Requires a route-scoped FlashcardSessionCubit and the existing LocaleCubit.
-/// Not linked into navigation until entitlement/offline integration is ready.
 class FlashcardSessionPage extends StatelessWidget {
-  const FlashcardSessionPage({super.key, this.topicTitle});
-  final String? topicTitle;
+  const FlashcardSessionPage({
+    super.key,
+    this.title,
+    this.subtitle,
+    this.topics = const {},
+  });
+
+  /// Matéria ou tópico escolhido; [subtitle] a matéria quando [title] é tópico.
+  final String? title, subtitle;
+
+  /// Título de cada tópico (por id), para identificar o do cartão atual.
+  final Map<String, String> topics;
 
   @override
   Widget build(BuildContext context) {
-    final t = FlashcardStrings(context.watch<LocaleCubit>().state);
+    final lang = context.watch<LocaleCubit>().state;
+    final t = FlashcardStrings(lang);
     final cubit = context.read<FlashcardSessionCubit>();
-    return Scaffold(
-      backgroundColor: context.colors.background,
-      body: Column(
-        children: [
-          ModernAppBar(
-            title: t.title,
-            subtitle: topicTitle,
-            showBackButton: true,
+    return BlocBuilder<FlashcardSessionCubit, FlashcardSessionState>(
+      builder: (context, state) {
+        final active = state is FlashcardSessionActive;
+        final reduce = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+        return PopScope(
+          canPop: !active,
+          onPopInvokedWithResult: (didPop, _) async {
+            if (didPop) return;
+            final leave = await showDialog<bool>(
+              context: context,
+              builder: (ctx) => AlertDialog(
+                title: Text(t.leaveTitle),
+                content: Text(t.leaveBody),
+                actions: [
+                  TextButton(
+                    onPressed: () => Navigator.of(ctx).pop(false),
+                    child: Text(t.keepGoing),
+                  ),
+                  TextButton(
+                    onPressed: () => Navigator.of(ctx).pop(true),
+                    child: Text(t.leave),
+                  ),
+                ],
+              ),
+            );
+            if (leave == true && context.mounted) Navigator.of(context).pop();
+          },
+          child: Scaffold(
+            backgroundColor: context.colors.background,
+            body: switch (state) {
+              FlashcardSessionActive() => SafeArea(
+                child: Column(
+                  children: [
+                    _Header(state: state, t: t, lang: lang, page: this),
+                    Expanded(
+                      child: AnimatedSwitcher(
+                        duration: reduce
+                            ? Duration.zero
+                            : const Duration(milliseconds: 260),
+                        transitionBuilder: (child, anim) => FadeTransition(
+                          opacity: anim,
+                          child: SlideTransition(
+                            position: Tween(
+                              begin: const Offset(0.06, 0),
+                              end: Offset.zero,
+                            ).animate(anim),
+                            child: child,
+                          ),
+                        ),
+                        child: _Deck(
+                          key: ValueKey(state.card.id),
+                          state: state,
+                          t: t,
+                          onReveal: cubit.reveal,
+                          onGrade: cubit.grade,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              _ => Column(
+                children: [
+                  ModernAppBar(
+                    title: t.title,
+                    subtitle: subtitle ?? title,
+                    showBackButton: true,
+                  ),
+                  Expanded(
+                    child: _Result(
+                      state: state,
+                      t: t,
+                      cubit: cubit,
+                      scopeTitle: title,
+                    ),
+                  ),
+                ],
+              ),
+            },
           ),
-          Expanded(
-            child: BlocBuilder<FlashcardSessionCubit, FlashcardSessionState>(
-              builder: (context, state) => switch (state) {
-                FlashcardSessionLoading() => Center(
-                  child: Semantics(
-                    label: t.loading,
-                    child: const AppAuraLoader.medium(),
+        );
+      },
+    );
+  }
+}
+
+class _Result extends StatelessWidget {
+  const _Result({
+    required this.state,
+    required this.t,
+    required this.cubit,
+    this.scopeTitle,
+  });
+  final String? scopeTitle;
+  final FlashcardSessionState state;
+  final FlashcardStrings t;
+  final FlashcardSessionCubit cubit;
+
+  @override
+  Widget build(BuildContext context) => switch (state) {
+    FlashcardSessionLoading() => Center(
+      child: Semantics(label: t.loading, child: const AppAuraLoader.medium()),
+    ),
+    FlashcardSessionError(:final failure, :final retryable) => FcMessage(
+      icon: Icons.cloud_off_rounded,
+      title: t.commErrorTitle,
+      body: failure.message,
+      action: retryable ? t.retry : t.close,
+      onAction: retryable ? cubit.load : () => Navigator.of(context).maybePop(),
+      secondary: retryable ? t.close : null,
+      onSecondary: () => Navigator.of(context).maybePop(),
+    ),
+    FlashcardSessionEmpty(:final reason, :final newAvailable) => FcMessage(
+      icon: switch (reason) {
+        FlashcardEmptyReason.dailyLimit => Icons.hourglass_bottom_rounded,
+        FlashcardEmptyReason.noCards => Icons.inbox_outlined,
+        _ => Icons.check_circle_outline_rounded,
+      },
+      title: t.emptyTitle(reason),
+      body: t.emptyBody(reason, fresh: newAvailable),
+      action: t.close,
+      onAction: () => Navigator.of(context).maybePop(),
+    ),
+    FlashcardSessionFinished() => FlashcardFinishedView(
+      state: state as FlashcardSessionFinished,
+      t: t,
+      scopeTitle: scopeTitle,
+      onContinue: cubit.load,
+      onBack: () => Navigator.of(context).maybePop(),
+    ),
+    FlashcardSessionActive() => const SizedBox.shrink(),
+  };
+}
+
+class _Header extends StatelessWidget {
+  const _Header({
+    required this.state,
+    required this.t,
+    required this.lang,
+    required this.page,
+  });
+  final FlashcardSessionActive state;
+  final FlashcardStrings t;
+  final AppLanguage lang;
+  final FlashcardSessionPage page;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    final card = state.card;
+    final subject = subjectFromKey(card.subject).label(lang);
+    final topic = page.topics[card.nodeId] ?? page.title;
+    return Padding(
+      padding: EdgeInsets.fromLTRB(
+        math.max(8, appHorizontalPadding(context) - 8),
+        4,
+        appHorizontalPadding(context),
+        8,
+      ),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              IconButton(
+                tooltip: t.close,
+                icon: const Icon(Icons.close_rounded),
+                onPressed: () => Navigator.of(context).maybePop(),
+              ),
+              Expanded(
+                child: Column(
+                  children: [
+                    Text(
+                      subject,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontWeight: FontWeight.w800,
+                        color: c.textPrimary,
+                      ),
+                    ),
+                    if (topic != null && topic != subject)
+                      Text(
+                        topic,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(fontSize: 13, color: c.textSecondary),
+                      ),
+                  ],
+                ),
+              ),
+              Semantics(
+                label: '${state.index + 1} / ${state.total}',
+                child: Text(
+                  '${state.index + 1}/${state.total}',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w800,
+                    color: c.textPrimary,
+                    fontFeatures: const [FontFeature.tabularFigures()],
                   ),
                 ),
-                FlashcardSessionError(:final failure, :final retryable) =>
-                  _Message(
-                    title: failure.message,
-                    action: retryable ? t.retry : t.close,
-                    onAction: retryable
-                        ? cubit.load
-                        : () => Navigator.of(context).maybePop(),
-                  ),
-                FlashcardSessionFinished(:final reviewed) => _Message(
-                  title: reviewed == 0 ? t.empty : t.done,
-                  body: reviewed == 0 ? null : t.count(reviewed),
-                  action: t.newSession,
-                  onAction: cubit.load,
-                ),
-                FlashcardSessionActive() => _Deck(
-                  key: ValueKey(state.card.id),
-                  state: state,
-                  t: t,
-                  onReveal: cubit.reveal,
-                  onGrade: cubit.grade,
-                ),
-              },
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Padding(
+            padding: const EdgeInsets.only(left: 8),
+            child: TweenAnimationBuilder<double>(
+              tween: Tween(end: state.index / state.total),
+              duration: const Duration(milliseconds: 300),
+              builder: (_, v, _) => FcProgressBar(v, height: 5),
             ),
           ),
         ],
       ),
     );
   }
-}
-
-class _Message extends StatelessWidget {
-  const _Message({
-    required this.title,
-    required this.action,
-    required this.onAction,
-    this.body,
-  });
-  final String title, action;
-  final String? body;
-  final VoidCallback onAction;
-
-  @override
-  Widget build(BuildContext context) => Center(
-    child: SingleChildScrollView(
-      padding: EdgeInsets.symmetric(
-        horizontal: appHorizontalPadding(context),
-        vertical: 24,
-      ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(
-            title,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.w700,
-              color: context.colors.textPrimary,
-            ),
-          ),
-          if (body != null) ...[
-            const SizedBox(height: 12),
-            Text(body!, textAlign: TextAlign.center),
-          ],
-          const SizedBox(height: 24),
-          AppButton(label: action, onPressed: onAction),
-        ],
-      ),
-    ),
-  );
 }
 
 class _Deck extends StatelessWidget {
@@ -129,132 +275,180 @@ class _Deck extends StatelessWidget {
     final colors = context.colors;
     final card = state.card;
     final now = DateTime.now().toUtc();
-    return SafeArea(
-      top: false,
-      child: SingleChildScrollView(
-        padding: EdgeInsets.symmetric(
-          horizontal: appHorizontalPadding(context),
-          vertical: 20,
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              '${state.index + 1} / ${state.total}',
-              textAlign: TextAlign.end,
-            ),
-            const SizedBox(height: 8),
-            LinearProgressIndicator(
-              value: state.index / state.total,
-              color: colors.primary,
-            ),
-            const SizedBox(height: 20),
-            Container(
-              padding: const EdgeInsets.all(24),
-              decoration: BoxDecoration(
-                color: colors.surface,
-                border: Border.all(color: colors.border),
-                borderRadius: BorderRadius.circular(20),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    t.front,
-                    style: TextStyle(
-                      color: colors.primary,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  // A pergunta é o foco: maior e sobre fundo suave; Markdown e
-                  // fórmulas escalam juntos e rolam com a página em fontes grandes.
-                  Container(
+    final pad = appHorizontalPadding(context);
+    return Column(
+      children: [
+        Expanded(
+          child: LayoutBuilder(
+            builder: (context, box) => SingleChildScrollView(
+              padding: EdgeInsets.symmetric(horizontal: pad, vertical: 8),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: box.maxHeight - 16),
+                child: Center(
+                  child: Container(
                     width: double.infinity,
-                    padding: const EdgeInsets.all(16),
+                    constraints: const BoxConstraints(minHeight: 340),
+                    padding: const EdgeInsets.all(24),
                     decoration: BoxDecoration(
-                      color: colors.primary.withValues(alpha: 0.08),
-                      borderRadius: BorderRadius.circular(14),
-                      border: Border(
-                        left: BorderSide(color: colors.primary, width: 4),
-                      ),
+                      color: colors.surface,
+                      border: Border.all(color: colors.border),
+                      borderRadius: BorderRadius.circular(24),
                     ),
-                    child: TheoryMarkdown(data: card.front, scale: 1.2),
-                  ),
-                  if (card.hint != null &&
-                      card.hint!.isNotEmpty &&
-                      !state.revealed) ...[
-                    const SizedBox(height: 16),
-                    Text(t.hint, style: TextStyle(color: colors.textSecondary)),
-                    TheoryMarkdown(data: card.hint!),
-                  ],
-                  if (state.revealed) ...[
-                    const SizedBox(height: 16),
-                    Divider(color: colors.border),
-                    const SizedBox(height: 12),
-                    Semantics(
-                      header: true,
-                      liveRegion: true,
-                      child: Text(
-                        t.back,
-                        style: TextStyle(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          state.revealed
+                              ? Icons.lightbulb_outline_rounded
+                              : Icons.psychology_outlined,
+                          size: 30,
                           color: colors.primary,
-                          fontWeight: FontWeight.w700,
                         ),
-                      ),
+                        const SizedBox(height: 10),
+                        Text(
+                          t.question.toUpperCase(),
+                          style: TextStyle(
+                            fontSize: 12,
+                            letterSpacing: 1,
+                            color: colors.textSecondary,
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                        DefaultTextStyle.merge(
+                          textAlign: TextAlign.center,
+                          child: TheoryMarkdown(data: card.front, scale: 1.2),
+                        ),
+                        if (card.hint != null &&
+                            card.hint!.isNotEmpty &&
+                            !state.revealed) ...[
+                          const SizedBox(height: 16),
+                          Text(
+                            t.hint,
+                            style: TextStyle(color: colors.textSecondary),
+                          ),
+                          TheoryMarkdown(data: card.hint!),
+                        ],
+                        AnimatedSize(
+                          duration: const Duration(milliseconds: 250),
+                          alignment: Alignment.topCenter,
+                          curve: Curves.easeOutCubic,
+                          child: AnimatedSwitcher(
+                            duration: const Duration(milliseconds: 250),
+                            child: !state.revealed
+                                ? const SizedBox(width: double.infinity)
+                                : Column(
+                                    key: const ValueKey('answer'),
+                                    children: [
+                                      const SizedBox(height: 20),
+                                      Divider(color: colors.border),
+                                      const SizedBox(height: 14),
+                                      Semantics(
+                                        header: true,
+                                        liveRegion: true,
+                                        child: Text(
+                                          t.answerLabel.toUpperCase(),
+                                          style: TextStyle(
+                                            fontSize: 12,
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.w700,
+                                            color: colors.primary,
+                                          ),
+                                        ),
+                                      ),
+                                      const SizedBox(height: 12),
+                                      DefaultTextStyle.merge(
+                                        textAlign: TextAlign.center,
+                                        child: TheoryMarkdown(data: card.back),
+                                      ),
+                                    ],
+                                  ),
+                          ),
+                        ),
+                      ],
                     ),
-                    const SizedBox(height: 12),
-                    TheoryMarkdown(data: card.back),
-                  ],
-                ],
+                  ),
+                ),
               ),
             ),
-            if (!card.requestedLocaleServed) ...[
-              const SizedBox(height: 8),
-              Text(t.fallback, style: TextStyle(color: colors.textSecondary)),
-            ],
-            const SizedBox(height: 20),
-            if (!state.revealed) ...[
-              AppButton(label: t.reveal, onPressed: onReveal),
-              if (state.failure != null)
+          ),
+        ),
+        if (!card.requestedLocaleServed)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(
+              t.fallback,
+              style: TextStyle(color: colors.textSecondary, fontSize: 13),
+            ),
+          ),
+        Padding(
+          padding: EdgeInsets.fromLTRB(pad, 12, pad, 12),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (!state.revealed) ...[
+                AppButton(label: t.reveal, onPressed: onReveal),
+                const SizedBox(height: 8),
                 Text(
-                  state.failure!.message,
-                  style: TextStyle(color: colors.error),
+                  t.tryRecall,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 13, color: colors.textSecondary),
                 ),
-            ] else ...[
-              Text(
-                t.rating,
-                style: TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color: colors.textPrimary,
+              ] else ...[
+                LayoutBuilder(
+                  builder: (context, box) {
+                    final tall =
+                        MediaQuery.textScalerOf(context).scale(10) > 13 ||
+                        box.maxWidth < 300;
+                    final w = tall ? box.maxWidth : (box.maxWidth - 8) / 2;
+                    return Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      children: [
+                        for (final g in FlashcardGrade.values)
+                          SizedBox(
+                            width: w,
+                            child: _GradeButton(
+                              grade: g,
+                              label: t.grade(g),
+                              interval: t.interval(
+                                FlashcardSm2.review(
+                                  cardId: card.id,
+                                  previous: card.schedule,
+                                  grade: g,
+                                  reviewedAt: now,
+                                ).dueAt!.difference(now),
+                              ),
+                              loading: state.saving && state.pendingGrade == g,
+                              onPressed:
+                                  state.saving ||
+                                      (state.pendingGrade != null &&
+                                          state.pendingGrade != g)
+                                  ? null
+                                  : () {
+                                      HapticFeedback.selectionClick();
+                                      onGrade(g);
+                                    },
+                            ),
+                          ),
+                      ],
+                    );
+                  },
                 ),
-              ),
-              const SizedBox(height: 12),
-              for (final g in FlashcardGrade.values)
+              ],
+              if (state.failure != null)
                 Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: _GradeButton(
-                    grade: g,
-                    label:
-                        '${t.grade(g)} · ${t.interval(FlashcardSm2.review(cardId: card.id, previous: card.schedule, grade: g, reviewedAt: now).dueAt!.difference(now))}',
-                    loading: state.saving && state.pendingGrade == g,
-                    onPressed:
-                        state.saving ||
-                            (state.pendingGrade != null &&
-                                state.pendingGrade != g)
-                        ? null
-                        : () => onGrade(g),
+                  padding: const EdgeInsets.only(top: 8),
+                  child: Text(
+                    state.failure!.message,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: colors.error),
                   ),
                 ),
-              if (state.failure != null)
-                Text(
-                  state.failure!.message,
-                  style: TextStyle(color: colors.error),
-                ),
             ],
-          ],
+          ),
         ),
-      ),
+      ],
     );
   }
 }
@@ -267,11 +461,12 @@ class _GradeButton extends StatelessWidget {
   const _GradeButton({
     required this.grade,
     required this.label,
+    required this.interval,
     required this.loading,
     required this.onPressed,
   });
   final FlashcardGrade grade;
-  final String label;
+  final String label, interval;
   final bool loading;
   final VoidCallback? onPressed;
 
@@ -291,39 +486,59 @@ class _GradeButton extends StatelessWidget {
     final disabled = onPressed == null && !loading;
     return Opacity(
       opacity: disabled ? 0.5 : 1,
-      child: Material(
-        color: accent.withValues(alpha: dark ? 0.18 : 0.10),
-        shape: RoundedRectangleBorder(
-          side: BorderSide(color: accent, width: 1.5),
-          borderRadius: BorderRadius.circular(14),
-        ),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(14),
-          onTap: loading ? null : onPressed,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 52),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-              child: Row(
-                children: [
-                  loading
-                      ? const SizedBox(
-                          width: 22,
-                          height: 22,
-                          child: AppAuraLoader.small(),
-                        )
-                      : Icon(icon, color: accent),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text(
-                      label,
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        color: colors.textPrimary,
+      child: Semantics(
+        button: true,
+        label: '$label, $interval',
+        child: Material(
+          color: accent.withValues(alpha: dark ? 0.18 : 0.10),
+          shape: RoundedRectangleBorder(
+            side: BorderSide(color: accent.withValues(alpha: 0.8), width: 1.2),
+            borderRadius: BorderRadius.circular(14),
+          ),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(14),
+            onTap: loading ? null : onPressed,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 56),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 8,
+                ),
+                child: Row(
+                  children: [
+                    loading
+                        ? const SizedBox(
+                            width: 22,
+                            height: 22,
+                            child: AppAuraLoader.small(),
+                          )
+                        : Icon(icon, color: accent, size: 22),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            label,
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              color: colors.textPrimary,
+                            ),
+                          ),
+                          Text(
+                            interval,
+                            style: TextStyle(
+                              fontSize: 12,
+                              color: colors.textSecondary,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),

@@ -1,5 +1,6 @@
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_session_cubit.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_session_page.dart';
 import 'package:aura/features/learning/presentation/theory/widgets/theory_markdown.dart';
@@ -71,7 +72,10 @@ void main() {
     whenListen(
       cubit,
       const Stream<FlashcardSessionState>.empty(),
-      initialState: const FlashcardSessionFinished(0),
+      initialState: const FlashcardSessionEmpty(
+        FlashcardEmptyReason.dailyLimit,
+        newAvailable: 5,
+      ),
     );
     await tester.pumpApp(
       BlocProvider<FlashcardSessionCubit>.value(
@@ -79,7 +83,7 @@ void main() {
         child: const FlashcardSessionPage(),
       ),
     );
-    expect(find.text('Nenhum cartão disponível agora.'), findsOneWidget);
+    expect(find.text('Meta diária de novos cartões atingida'), findsOneWidget);
     expect(find.byType(TheoryMarkdown), findsNothing);
   });
 }

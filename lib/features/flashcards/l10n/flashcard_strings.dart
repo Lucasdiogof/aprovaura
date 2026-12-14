@@ -1,5 +1,6 @@
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 
 class FlashcardStrings {
   const FlashcardStrings(this.language);
@@ -152,4 +153,246 @@ class FlashcardStrings {
   };
   String interval(Duration d) =>
       d.inDays >= 1 ? '${d.inDays} d' : '${d.inMinutes} min';
+
+  // ── Hub / navegação ────────────────────────────────────────────────────
+  String get whatToMemorize => _t(
+    'O que vamos memorizar?',
+    'What shall we memorize?',
+    '¿Qué vamos a memorizar?',
+  );
+  String get chooseContent => _t(
+    'Escolha o conteúdo que deseja estudar e aprenda no seu ritmo.',
+    'Pick what you want to study and learn at your own pace.',
+    'Elige el contenido que quieres estudiar y aprende a tu ritmo.',
+  );
+  String get myPerformance =>
+      _t('Meu desempenho', 'My progress', 'Mi desempeño');
+  String get trackEvolution => _t(
+    'Acompanhe sua evolução',
+    'Follow your evolution',
+    'Sigue tu evolución',
+  );
+  String categoryBlurb(String code) => switch (code) {
+    'enem' => _t(
+      'Prepare-se para o ENEM',
+      'Get ready for the ENEM',
+      'Prepárate para el ENEM',
+    ),
+    'vestibular' => _t(
+      'Estude para ingressar na universidade',
+      'Study to get into university',
+      'Estudia para ingresar a la universidad',
+    ),
+    _ => _t(
+      'Prepare-se para concursos públicos',
+      'Get ready for civil service exams',
+      'Prepárate para concursos públicos',
+    ),
+  };
+  String get subjectsHeading => _t('Matérias', 'Subjects', 'Materias');
+  String get searchSubject =>
+      _t('Buscar matéria', 'Search subject', 'Buscar materia');
+  String get noSubjectFound => _t(
+    'Nenhuma matéria encontrada.',
+    'No subjects found.',
+    'No se encontraron materias.',
+  );
+  String cardsAndStudied(int total, int studied) => _t(
+    '$total flashcards · $studied estudados',
+    '$total flashcards · $studied studied',
+    '$total tarjetas · $studied estudiadas',
+  );
+  String studiedOf(int studied, int total) => _t(
+    '$studied de $total estudados',
+    '$studied of $total studied',
+    '$studied de $total estudiadas',
+  );
+  String cardsStudiedOf(int studied, int total) => _t(
+    '$studied de $total cartões estudados',
+    '$studied of $total cards studied',
+    '$studied de $total tarjetas estudiadas',
+  );
+  String get letsMemorize =>
+      _t('Vamos memorizar?', "Let's memorize?", '¿Memorizamos?');
+  String get subjectBlurb => _t(
+    'Estude os principais conteúdos desta matéria.',
+    'Study the main contents of this subject.',
+    'Estudia los contenidos principales de esta materia.',
+  );
+  String get studySubject =>
+      _t('Estudar matéria', 'Study subject', 'Estudiar materia');
+  String get studyByTopic =>
+      _t('Estudar por tópico', 'Study by topic', 'Estudiar por tema');
+
+  // ── Preparação da sessão ───────────────────────────────────────────────
+  String get recommended =>
+      _t('Estudo recomendado', 'Recommended study', 'Estudio recomendado');
+  String recommendedDesc(int due, int fresh) => _t(
+    '$due revisões e $fresh novos',
+    '$due reviews and $fresh new',
+    '$due repasos y $fresh nuevas',
+  );
+  String get learnNew => _t(
+    'Aprender novos conteúdos',
+    'Learn new content',
+    'Aprender contenido nuevo',
+  );
+  String get reviewMode =>
+      _t('Revisar conteúdos', 'Review content', 'Repasar contenido');
+  String cardsReady(int n) => _t(
+    '$n cartões disponíveis',
+    '$n cards available',
+    '$n tarjetas disponibles',
+  );
+  String get quantity =>
+      _t('Quantidade de cartões', 'Number of cards', 'Cantidad de tarjetas');
+  String get start => _t('Começar', 'Start', 'Empezar');
+  String cardsN(int n) => _t('$n cartões', '$n cards', '$n tarjetas');
+  String get raiseLimit => _t(
+    'Liberar mais 10 novos hoje',
+    'Allow 10 more new cards today',
+    'Permitir 10 nuevas más hoy',
+  );
+
+  // ── Estados vazios e de erro ───────────────────────────────────────────
+  String emptyTitle(FlashcardEmptyReason r) => switch (r) {
+    FlashcardEmptyReason.noCards => _t(
+      'Ainda não há flashcards aqui',
+      'No flashcards here yet',
+      'Aún no hay tarjetas aquí',
+    ),
+    FlashcardEmptyReason.allNewStudied => _t(
+      'Tudo em dia por aqui',
+      'All caught up here',
+      'Todo al día por aquí',
+    ),
+    FlashcardEmptyReason.dailyLimit => _t(
+      'Meta diária de novos cartões atingida',
+      "Today's new-card limit reached",
+      'Límite diario de tarjetas nuevas alcanzado',
+    ),
+    FlashcardEmptyReason.noReviews => _t(
+      'Nenhuma revisão por agora',
+      'No reviews right now',
+      'Ningún repaso por ahora',
+    ),
+    FlashcardEmptyReason.unknown => _t(
+      'Nenhum cartão disponível agora',
+      'No cards available right now',
+      'No hay tarjetas disponibles ahora',
+    ),
+  };
+  String emptyBody(FlashcardEmptyReason r, {int fresh = 0}) => switch (r) {
+    FlashcardEmptyReason.noCards => _t(
+      'Este conteúdo ainda não tem flashcards publicados. Escolha outro tópico ou matéria.',
+      'This content has no published flashcards yet. Pick another topic or subject.',
+      'Este contenido aún no tiene tarjetas publicadas. Elige otro tema o materia.',
+    ),
+    FlashcardEmptyReason.allNewStudied => _t(
+      'Você já estudou todos os cartões novos e não há revisões vencidas. Elas aparecem aqui quando chegar a hora, no ritmo da repetição espaçada.',
+      'You have studied every new card and no reviews are due. They show up here when the time comes, following spaced repetition.',
+      'Ya estudiaste todas las tarjetas nuevas y no hay repasos vencidos. Aparecerán aquí cuando llegue el momento.',
+    ),
+    FlashcardEmptyReason.dailyLimit => _t(
+      'Você já estudou os novos cartões que definiu para hoje. Os outros $fresh cartões novos continuam esperando: voltam amanhã, ou libere mais hoje.',
+      'You already studied the new cards you set for today. The other $fresh new cards are waiting: they return tomorrow, or allow more today.',
+      'Ya estudiaste las tarjetas nuevas que definiste para hoy. Las otras $fresh nuevas siguen esperando: vuelven mañana, o permite más hoy.',
+    ),
+    FlashcardEmptyReason.noReviews => _t(
+      'Sua memória está em dia. Quando houver revisões, elas aparecem aqui.',
+      'Your memory is up to date. When reviews are due they will show up here.',
+      'Tu memoria está al día. Cuando haya repasos aparecerán aquí.',
+    ),
+    FlashcardEmptyReason.unknown => _t(
+      'Tente novamente em instantes.',
+      'Try again in a moment.',
+      'Inténtalo de nuevo en un momento.',
+    ),
+  };
+  String get commErrorTitle => _t(
+    'Não foi possível carregar',
+    "Couldn't load this",
+    'No se pudo cargar',
+  );
+  String get commErrorBody => _t(
+    'Verifique sua conexão e tente novamente. Seu progresso está salvo.',
+    'Check your connection and try again. Your progress is saved.',
+    'Revisa tu conexión e inténtalo de nuevo. Tu progreso está guardado.',
+  );
+  String get restrictedTitle => _t(
+    'Conteúdo indisponível no seu acesso',
+    'Content not available on your access',
+    'Contenido no disponible con tu acceso',
+  );
+  String get restrictedBody => _t(
+    'Os flashcards fazem parte de um plano com acesso ativo.',
+    'Flashcards are part of a plan with active access.',
+    'Las tarjetas forman parte de un plan con acceso activo.',
+  );
+  String get backToSubject =>
+      _t('Voltar para a matéria', 'Back to the subject', 'Volver a la materia');
+  String get nothingPublished => _t(
+    'Ainda não há flashcards publicados para você.',
+    'No flashcards are published for you yet.',
+    'Aún no hay tarjetas publicadas para ti.',
+  );
+
+  // ── Sessão ─────────────────────────────────────────────────────────────
+  String get question => _t('Pergunta', 'Question', 'Pregunta');
+  String get answerLabel => _t('Resposta', 'Answer', 'Respuesta');
+  String get tryRecall => _t(
+    'Tente lembrar da resposta antes de revelar.',
+    'Try to recall the answer before revealing it.',
+    'Intenta recordar la respuesta antes de mostrarla.',
+  );
+  String get leaveTitle =>
+      _t('Sair da sessão?', 'Leave the session?', '¿Salir de la sesión?');
+  String get leaveBody => _t(
+    'Seu progresso fica salvo e você pode continuar depois.',
+    'Your progress is saved and you can continue later.',
+    'Tu progreso queda guardado y puedes continuar después.',
+  );
+  String get leave => _t('Sair', 'Leave', 'Salir');
+  String get keepGoing => _t('Continuar', 'Keep going', 'Seguir');
+
+  // ── Conclusão ──────────────────────────────────────────────────────────
+  String get wellDone => _t('Muito bem!', 'Well done!', '¡Muy bien!');
+  String get wellDoneBody => _t(
+    'Mais um passo na sua preparação. Continue fortalecendo sua memória!',
+    'One more step in your preparation. Keep strengthening your memory!',
+    '¡Un paso más en tu preparación. Sigue fortaleciendo tu memoria!',
+  );
+  String get cardsStudiedLabel =>
+      _t('Cartões estudados', 'Cards studied', 'Tarjetas estudiadas');
+  String get newLabel => _t('Novos', 'New', 'Nuevas');
+  String get reviewedLabel => _t('Revisados', 'Reviewed', 'Repasadas');
+  String get learnedNow =>
+      _t('Aprendidos agora', 'Learned now', 'Aprendidas ahora');
+  String get howYouDid => _t('Como você se saiu', 'How you did', 'Cómo te fue');
+  String get timeLabel => _t('Tempo', 'Time', 'Tiempo');
+  String get continueStudying =>
+      _t('Continuar estudando', 'Keep studying', 'Seguir estudiando');
+  String duration(Duration d) {
+    final m = d.inMinutes, s = d.inSeconds % 60;
+    return m == 0 ? '${s}s' : '$m min ${s.toString().padLeft(2, '0')}s';
+  }
+
+  // ── Desempenho ─────────────────────────────────────────────────────────
+  String get progressBySubject => _t(
+    'Progresso por matéria',
+    'Progress by subject',
+    'Progreso por materia',
+  );
+  String get reviewsDone =>
+      _t('Revisões feitas', 'Reviews done', 'Repasos hechos');
+  String get ratingsToday =>
+      _t('Avaliações de hoje', "Today's ratings", 'Valoraciones de hoy');
+  String get last7Days => _t('Últimos 7 dias', 'Last 7 days', 'Últimos 7 días');
+  String get pendingHeading => _t('Para revisar', 'To review', 'Para repasar');
+  String get overviewHeading => _t('Visão geral', 'Overview', 'Resumen');
+  String get nothingYet => _t(
+    'Estude alguns cartões para ver seu desempenho aqui.',
+    'Study a few cards to see your progress here.',
+    'Estudia algunas tarjetas para ver tu desempeño aquí.',
+  );
 }

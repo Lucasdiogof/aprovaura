@@ -9,6 +9,7 @@ import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_session_cubit.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
@@ -122,11 +123,64 @@ void main() {
     },
   );
 
-  test('empty server deck yields completed empty state', () async {
+  FlashcardNodeOverview row({int total = 5, int fresh = 5, int due = 0}) =>
+      FlashcardNodeOverview(
+        subject: 'test',
+        nodeId: 'node',
+        nodeTitle: 'Controle e desempenho',
+        studied: total - fresh,
+        total: total,
+        due: due,
+        newAvailable: fresh,
+        learned: 0,
+      );
+
+  // Regressão do tópico "0/5": o overview conta 5 novos, mas a cota diária de
+  // novos (já consumida por outra matéria) faz o servidor devolver 0 cartões.
+  test(
+    'empty deck with new cards left is explained as the daily limit',
+    () async {
+      deck = [];
+      when(
+        () => repo.overview(category: 'enem'),
+      ).thenAnswer((_) async => Success([row()]));
+      final cubit = FlashcardSessionCubit(runtime, scope);
+      await cubit.load();
+      final s = cubit.state as FlashcardSessionEmpty;
+      expect(s.reason, FlashcardEmptyReason.dailyLimit);
+      expect(s.newAvailable, 5);
+      await cubit.close();
+    },
+  );
+
+  test('empty deck with every card studied is not a daily limit', () async {
     deck = [];
+    when(
+      () => repo.overview(category: 'enem'),
+    ).thenAnswer((_) async => Success([row(fresh: 0)]));
     final cubit = FlashcardSessionCubit(runtime, scope);
     await cubit.load();
-    expect((cubit.state as FlashcardSessionFinished).reviewed, 0);
+    expect(
+      (cubit.state as FlashcardSessionEmpty).reason,
+      FlashcardEmptyReason.allNewStudied,
+    );
+    await cubit.close();
+  });
+
+  test('finished session reports only what was done in it', () async {
+    final cubit = FlashcardSessionCubit(runtime, scope);
+    await cubit.load();
+    await cubit.reveal();
+    await cubit.grade(FlashcardGrade.easy);
+    await cubit.reveal();
+    await cubit.grade(FlashcardGrade.again);
+    final s = (cubit.state as FlashcardSessionFinished).summary;
+    expect(s.studied, 2);
+    expect(s.newCards, 2);
+    expect(s.reviewed, 0);
+    expect(s.learned, 1);
+    expect(s.grades[FlashcardGrade.easy], 1);
+    expect(s.grades[FlashcardGrade.again], 1);
     await cubit.close();
   });
 

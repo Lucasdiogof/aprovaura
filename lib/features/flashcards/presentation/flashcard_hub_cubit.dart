@@ -5,14 +5,15 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class FlashcardHubState {
   const FlashcardHubState({
     this.loading = false,
-    this.rows = const [],
-    this.stats = const {},
+    this.byCategory = const {},
     this.resumeScope,
     this.prefs = const FlashcardPrefs(),
     this.pending = 0,
@@ -20,19 +21,36 @@ class FlashcardHubState {
     this.failure,
   });
   final bool loading;
-  final List<FlashcardNodeOverview> rows;
-  final Map<String, dynamic> stats;
+
+  /// Overview por categoria do Praticar. O progresso é por cartão, então a
+  /// mesma matéria em duas categorias nunca duplica estudo.
+  final Map<ContentCategory, List<FlashcardNodeOverview>> byCategory;
   final FlashcardScope? resumeScope;
   final FlashcardPrefs prefs;
   final int pending;
   final Map<String, dynamic> rejections;
   final Failure? failure;
-  int get due => rows.fold(0, (sum, r) => sum + r.due);
-  int get newAvailable => rows.fold(0, (sum, r) => sum + r.newAvailable);
+  Iterable<FlashcardNodeOverview> get rows =>
+      byCategory.values.expand((r) => r);
+
+  List<FlashcardNodeOverview> rowsOf(ContentCategory c) =>
+      byCategory[c] ?? const [];
+
+  /// Só categorias com cartões disponíveis, na ordem do Praticar.
+  List<ContentCategory> get categories => [
+    for (final c in ContentCategory.values)
+      if (rowsOf(c).any((r) => r.total > 0)) c,
+  ];
+
+  List<FlashcardSubjectSummary> subjectsOf(ContentCategory c) =>
+      FlashcardSubjectSummary.group(rowsOf(c));
+
+  String? topicTitle(String nodeId) =>
+      rows.where((r) => r.nodeId == nodeId).firstOrNull?.nodeTitle;
 }
 
 class FlashcardHubCubit extends Cubit<FlashcardHubState> {
-  FlashcardHubCubit(this.runtime, {this.category})
+  FlashcardHubCubit(this.runtime)
     : _owner = runtime.repository.userId,
       super(const FlashcardHubState(loading: true)) {
     _accounts = runtime.repository.accountChanges.listen((id) {
@@ -48,7 +66,6 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
     runtime.monitor.addListener(_onConnection);
   }
   final FlashcardRuntime runtime;
-  final String? category;
   final String? _owner;
   bool _revoked = false;
   bool _loading = false;
@@ -88,8 +105,7 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
     final s = state;
     emit(
       FlashcardHubState(
-        rows: s.rows,
-        stats: s.stats,
+        byCategory: s.byCategory,
         resumeScope: s.resumeScope,
         prefs: value,
         pending: s.pending,
@@ -99,7 +115,9 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
     );
   }
 
-  Future<void> load() async {
+  /// [silent] atualiza os números sem trocar a tela por um carregamento (volta
+  /// de uma sessão).
+  Future<void> load({bool silent = false}) async {
     if (!_current || _loading) return;
     _loading = true;
     final generation = ++_generation;
@@ -108,7 +126,9 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
         _current &&
         generation == _generation &&
         locale == runtime.repository.locale;
-    emit(const FlashcardHubState(loading: true));
+    if (!silent || state.byCategory.isEmpty) {
+      emit(const FlashcardHubState(loading: true));
+    }
     try {
       if (!await runtime.authorize(
         _owner!,
@@ -137,24 +157,29 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
         );
         return;
       }
-      final overview = await runtime.repository.overview(category: category);
-      final stats = await runtime.repository.stats(category: category);
+      final results = await Future.wait([
+        for (final c in ContentCategory.values)
+          runtime.repository.overview(category: c.dbValue),
+      ]);
       if (!valid() || !runtime.allowed(_owner)) return;
+      Failure? failure;
+      final byCategory = <ContentCategory, List<FlashcardNodeOverview>>{};
+      for (final (i, r) in results.indexed) {
+        switch (r) {
+          case Success<List<FlashcardNodeOverview>>(:final data):
+            byCategory[ContentCategory.values[i]] = data;
+          case Error<List<FlashcardNodeOverview>>(failure: final f):
+            failure ??= f;
+        }
+      }
       emit(
         FlashcardHubState(
-          rows: overview is Success<List<FlashcardNodeOverview>>
-              ? overview.data
-              : const [],
-          stats: stats is Success<Map<String, dynamic>> ? stats.data : const {},
+          byCategory: byCategory,
           resumeScope: saved?.scope,
           prefs: prefs,
           pending: pending,
           rejections: rejected,
-          failure: overview is Error<List<FlashcardNodeOverview>>
-              ? overview.failure
-              : stats is Error<Map<String, dynamic>>
-              ? stats.failure
-              : null,
+          failure: failure,
         ),
       );
     } catch (_) {
@@ -163,6 +188,39 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
       _loading = false;
       if (_current && locale != runtime.repository.locale) unawaited(load());
     }
+  }
+
+  /// O que o servidor entregaria agora no escopo (revisões vencidas e novos
+  /// dentro da cota diária), para o usuário nunca escolher mais do que existe.
+  Future<Result<FlashcardAvailability>> availability(
+    FlashcardScope scope,
+  ) async {
+    FlashcardScope probe(String mode) => FlashcardScope(
+      nodeId: scope.nodeId,
+      subject: scope.subject,
+      category: scope.category,
+      limit: 100,
+      newLimit: state.prefs.newLimit,
+      mode: mode,
+    );
+    final due = await runtime.repository.session(probe('due'));
+    final fresh = await runtime.repository.session(probe('new'));
+    if (due is Error<List<Flashcard>>) return Error(due.failure);
+    if (fresh is Error<List<Flashcard>>) return Error(fresh.failure);
+    return Success(
+      FlashcardAvailability.of(
+        {
+          for (final r
+              in ContentCategory.fromDb(scope.category) == null
+                  ? state.rows
+                  : state.rowsOf(ContentCategory.fromDb(scope.category)!))
+            r.nodeId: r,
+        }.values,
+        scope,
+        dueNow: (due as Success<List<Flashcard>>).data.length,
+        newNow: (fresh as Success<List<Flashcard>>).data.length,
+      ),
+    );
   }
 
   @override

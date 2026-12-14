@@ -8,6 +8,7 @@ import 'package:aura/features/flashcards/data/flashcard_offline_store.dart';
 import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
+import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 sealed class FlashcardSessionState {
@@ -25,8 +26,18 @@ class FlashcardSessionError extends FlashcardSessionState {
 }
 
 class FlashcardSessionFinished extends FlashcardSessionState {
-  const FlashcardSessionFinished(this.reviewed);
-  final int reviewed;
+  const FlashcardSessionFinished(this.summary, {this.canContinue});
+  final FlashcardSessionSummary summary;
+
+  /// Nulo enquanto o servidor ainda é consultado; só `true` mostra a ação.
+  final bool? canContinue;
+}
+
+/// O servidor não entregou cartões: [reason] explica por quê.
+class FlashcardSessionEmpty extends FlashcardSessionState {
+  const FlashcardSessionEmpty(this.reason, {this.newAvailable = 0});
+  final FlashcardEmptyReason reason;
+  final int newAvailable;
 }
 
 class FlashcardSessionActive extends FlashcardSessionState {
@@ -84,6 +95,9 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
   bool _invalidated = false;
   bool _checking = false;
   bool _refreshPending = false;
+  final _clockWatch = Stopwatch();
+  Duration _active = Duration.zero;
+  int _timed = 0;
 
   bool get _same =>
       !isClosed &&
@@ -183,9 +197,14 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
             return;
           }
           if (data.isEmpty) {
-            emit(const FlashcardSessionFinished(0));
+            emit(await _diagnose());
             return;
           }
+          _active = Duration.zero;
+          _timed = 0;
+          _clockWatch
+            ..stop()
+            ..reset();
           final next = FlashcardSavedSession(
             id: _eventId(),
             locale: _locale,
@@ -224,10 +243,18 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     if (s == null) return;
     if (s.index >= s.cards.length) {
       _session = null;
+      _clockWatch.stop();
       unawaited(_store!.complete(s).catchError((Object _) {}));
-      emit(FlashcardSessionFinished(s.index));
+      final summary = FlashcardSessionSummary.from(
+        s.cards,
+        s.ratings,
+        duration: _timed == s.ratings.length && _timed > 0 ? _active : null,
+      );
+      emit(FlashcardSessionFinished(summary));
+      unawaited(_probeContinue(summary));
       return;
     }
+    if (!_clockWatch.isRunning && !s.revealed) _clockWatch.start();
     emit(
       FlashcardSessionActive(
         card: s.cards[s.index],
@@ -238,6 +265,44 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
         failure: failure,
       ),
     );
+  }
+
+  /// Por que não veio nenhum cartão. A contagem do overview ignora a cota
+  /// diária de novos; a seleção do servidor não.
+  Future<FlashcardSessionEmpty> _diagnose() async {
+    try {
+      final r = await runtime.repository.overview(category: scope.category);
+      if (r is Success<List<FlashcardNodeOverview>>) {
+        final a = FlashcardAvailability.of(r.data, scope, dueNow: 0, newNow: 0);
+        final reason = scope.mode == 'due' && a.total > 0
+            ? FlashcardEmptyReason.noReviews
+            : a.reason;
+        return FlashcardSessionEmpty(reason, newAvailable: a.newAvailable);
+      }
+    } catch (_) {}
+    return const FlashcardSessionEmpty(FlashcardEmptyReason.unknown);
+  }
+
+  /// "Continuar estudando" só aparece se o mesmo escopo ainda tem cartões.
+  Future<void> _probeContinue(FlashcardSessionSummary summary) async {
+    var can = false;
+    try {
+      await runtime.sync();
+      final r = await runtime.repository.session(
+        FlashcardScope(
+          nodeId: scope.nodeId,
+          subject: scope.subject,
+          category: scope.category,
+          limit: 1,
+          newLimit: scope.newLimit,
+          mode: scope.mode,
+        ),
+      );
+      can = r is Success<List<Flashcard>> && r.data.isNotEmpty;
+    } catch (_) {}
+    if (!isClosed && state is FlashcardSessionFinished) {
+      emit(FlashcardSessionFinished(summary, canContinue: can));
+    }
   }
 
   Future<void> reveal() async {
@@ -287,6 +352,15 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
       );
       await store.record(s, event, allowed: () => _allowed);
       if (!_allowed) return;
+      if (_clockWatch.isRunning) {
+        _active += Duration(
+          milliseconds: _clockWatch.elapsedMilliseconds.clamp(0, 180000),
+        );
+        _timed++;
+      }
+      _clockWatch
+        ..stop()
+        ..reset();
       _uncertain = null;
       _session = s.cursor(s.index + 1, false, rating: event);
       _show();

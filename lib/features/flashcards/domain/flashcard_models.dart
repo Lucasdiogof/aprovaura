@@ -72,20 +72,36 @@ class Flashcard {
 /// Student-tunable study sizes, kept on the device per account. Defaults match
 /// the server's (20 per session, 10 new per day); the server still caps them.
 class FlashcardPrefs {
-  const FlashcardPrefs({this.limit = 20, this.newLimit = 10});
+  const FlashcardPrefs({
+    this.limit = 20,
+    this.newLimit = 10,
+    this.mode = 'mixed',
+  });
   final int limit, newLimit;
+
+  /// Último modo escolhido na preparação da sessão (`mixed` = recomendado).
+  final String mode;
   static const limitRange = (min: 5, max: 100);
   static const newRange = (min: 0, max: 50);
-  FlashcardPrefs copyWith({int? limit, int? newLimit}) => FlashcardPrefs(
-    limit: (limit ?? this.limit).clamp(limitRange.min, limitRange.max),
-    newLimit: (newLimit ?? this.newLimit).clamp(newRange.min, newRange.max),
-  );
-  Map<String, dynamic> toJson() => {'limit': limit, 'new_limit': newLimit};
-  factory FlashcardPrefs.fromJson(Map<String, dynamic> j) =>
-      const FlashcardPrefs().copyWith(
-        limit: j['limit'] as int?,
-        newLimit: j['new_limit'] as int?,
+  FlashcardPrefs copyWith({int? limit, int? newLimit, String? mode}) =>
+      FlashcardPrefs(
+        limit: (limit ?? this.limit).clamp(limitRange.min, limitRange.max),
+        newLimit: (newLimit ?? this.newLimit).clamp(newRange.min, newRange.max),
+        mode: mode ?? this.mode,
       );
+  Map<String, dynamic> toJson() => {
+    'limit': limit,
+    'new_limit': newLimit,
+    'mode': mode,
+  };
+  factory FlashcardPrefs.fromJson(Map<String, dynamic> j) {
+    final mode = j['mode'];
+    return const FlashcardPrefs().copyWith(
+      limit: j['limit'] as int?,
+      newLimit: j['new_limit'] as int?,
+      mode: mode == 'new' || mode == 'due' ? mode as String : 'mixed',
+    );
+  }
 }
 
 class FlashcardScope {
