@@ -1,0 +1,1153 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-matematica_financeira-01",
+ "frente": "teoria-matematica_financeira-estatistica-raciocinio_logico",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0001",
+   "slug": "matematica-financeira-porcentagem-e-variacao",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Porcentagem e variação em operações financeiras: fatores, variações acumuladas e pontos percentuais",
+   "body_md": "## Ideia central\n\nEm matemática financeira, porcentagem é a linguagem de preços, tarifas, reajustes, margens e taxas. A ferramenta mais segura é o **fator multiplicativo**: um aumento de $p\\%$ multiplica o valor por $1 + \\frac{p}{100}$, e uma redução de $p\\%$ multiplica por $1 - \\frac{p}{100}$. Variações sucessivas se **multiplicam**, não se somam. Também é essencial separar **variação percentual** (relativa) de **pontos percentuais** (diferença absoluta entre duas taxas).\n\n## Explicação\n\n### Valor inicial, valor final e variação\n\nSe um valor passa de $V_{0}$ para $V_{1}$, a **variação absoluta** é $V_{1} - V_{0}$ (em reais, por exemplo) e a **variação percentual** é\n\n$$\\Delta\\% = \\frac{V_{1} - V_{0}}{V_{0}} \\times 100\\%$$\n\nA base é sempre o valor **de partida**. Por isso a mesma diferença de 10 reais representa variações percentuais diferentes conforme o ponto de partida.\n\n### Fator multiplicativo\n\nEscrever cada variação como fator transforma problemas de reajuste em multiplicações:\n\n| Situação | Fator |\n|---|---|\n| Aumento de 8% | 1,08 |\n| Desconto de 15% | 0,85 |\n| Aumento de 0,5% | 1,005 |\n| Redução de 0,2% | 0,998 |\n\nPara descobrir o valor antes de uma variação, **divide-se** pelo fator: se o preço após aumento de 8% é $V_{1}$, o preço anterior é $\\frac{V_{1}}{1{,}08}$.\n\n### Variações sucessivas e taxa acumulada\n\nSe ocorrem variações com fatores $f_{1}, f_{2}, \\ldots, f_{n}$, o fator acumulado é o produto $f_{1} \\cdot f_{2} \\cdots f_{n}$, e a variação acumulada é esse produto menos 1. É assim que se acumulam índices mensais de preços, reajustes de tarifas e rendimentos de vários meses. Somar as taxas é apenas uma aproximação, aceitável só quando as taxas são pequenas e poucas.\n\nConsequência importante: um aumento de $p\\%$ seguido de uma redução de $p\\%$ **não** devolve o valor original. Para desfazer uma queda de 20%, por exemplo, é preciso um aumento de 25%, porque $0{,}8 \\times 1{,}25 = 1$.\n\n### Porcentagem e pontos percentuais\n\nQuando a grandeza já é uma taxa (juros, inflação, inadimplência, desemprego), há duas formas de comparar:\n\n- **Pontos percentuais (p.p.)**: diferença simples entre as taxas.\n- **Variação percentual da taxa**: diferença dividida pela taxa inicial.\n\nUma taxa que vai de 10,50% para 11,25% subiu 0,75 p.p., mas variou cerca de 7,14% em termos relativos. As duas afirmações são verdadeiras e dizem coisas diferentes; um texto que troca uma pela outra induz o leitor ao erro.\n\n### Margem sobre o custo e margem sobre o preço de venda\n\nNo comércio, \"lucro de 25%\" é ambíguo. **Sobre o custo** (marcação ou *markup*), o preço é custo $\\times 1{,}25$. **Sobre o preço de venda**, o lucro representa 25% do preço final, e então o preço é $\\frac{\\text{custo}}{0{,}75}$. Um produto com custo de 80 reais vendido por 100 reais tem lucro de 25% sobre o custo, mas de 20% sobre o preço de venda.\n\n### Variação nominal e variação real\n\nUma variação **nominal** compara valores em reais correntes. Uma variação **real** desconta a variação de preços no período:\n\n$$1 + r = \\frac{1 + i_{\\text{nominal}}}{1 + i_{\\text{inflação}}}$$\n\nA subtração simples das taxas é só uma aproximação. Esse cálculo aparece em reajustes salariais, correção de contratos e comparação de rendimentos.\n\n## Fórmulas e condições\n\n| Objetivo | Fórmula |\n|---|---|\n| Variação percentual | $\\frac{V_{1} - V_{0}}{V_{0}}$ |\n| Valor após variação de taxa $i$ | $V_{1} = V_{0}(1 + i)$, com $i$ negativo para redução |\n| Valor anterior | $V_{0} = \\frac{V_{1}}{1 + i}$ |\n| Variações sucessivas | $F = (1 + i_{1})(1 + i_{2})\\cdots(1 + i_{n})$ |\n| Variação real | $r = \\frac{1 + i}{1 + \\pi} - 1$ |\n\n**Condições**: as taxas precisam estar na forma decimal (8% vira 0,08). A base de cada variação é o valor imediatamente anterior a ela. Em diferenças entre taxas, deixe explícito se o resultado está em pontos percentuais ou em porcentagem.\n\n## Exemplo resolvido\n\n### Exemplo 1: reajuste de tarifa\n\nUma tarifa de 4,50 reais é reajustada em 8%. Nova tarifa: $4{,}50 \\times 1{,}08 = 4{,}86$ reais.\n\n### Exemplo 2: índice acumulado em três meses\n\nUm índice de preços variou 0,5%, 0,8% e $-0{,}2\\%$ em três meses seguidos. Fator acumulado:\n\n$$1{,}005 \\times 1{,}008 \\times 0{,}998 \\approx 1{,}011014$$\n\nVariação acumulada: cerca de 1,10%. A soma simples ($0{,}5 + 0{,}8 - 0{,}2 = 1{,}1$) dá um valor próximo aqui porque as taxas são pequenas, mas o procedimento correto é o produto.\n\n### Exemplo 3: pontos percentuais\n\nUma taxa de juros anual passou de 10,50% para 11,25%. Variação: $11{,}25 - 10{,}50 = 0{,}75$ p.p. Variação relativa: $\\frac{0{,}75}{10{,}50} \\approx 0{,}0714$, ou seja, cerca de 7,14%.\n\n### Exemplo 4: descontos encadeados\n\nUma loja dá 30% de desconto e, no caixa, mais 10% sobre o preço já reduzido. Fator: $0{,}70 \\times 0{,}90 = 0{,}63$. O desconto total é de 37%, e não de 40%.\n\n### Exemplo 5: margem\n\nCusto de 80 reais e preço de venda de 100 reais. Lucro de 20 reais: $\\frac{20}{80} = 25\\%$ sobre o custo e $\\frac{20}{100} = 20\\%$ sobre o preço.\n\n### Exemplo 6: reajuste abaixo da inflação\n\nUm salário teve reajuste de 6% num ano em que os preços subiram 9%. Variação real:\n\n$$\\frac{1{,}06}{1{,}09} - 1 \\approx -0{,}0275$$\n\nO poder de compra caiu cerca de 2,75% (a subtração simples sugeriria 3%).\n\n## Aplicações práticas\n\n- Reajustes de aluguel, mensalidades e tarifas por índices acumulados.\n- Comparação de promoções com descontos encadeados.\n- Formação de preço com margem sobre custo ou sobre venda.\n- Leitura de notícias sobre juros e inflação, em que a confusão entre p.p. e porcentagem é frequente.\n\n## Erros comuns\n\n- Somar taxas sucessivas em vez de multiplicar fatores.\n- Calcular o valor anterior subtraindo a porcentagem do valor final.\n- Achar que aumento e redução de mesma porcentagem se anulam.\n- Chamar de \"aumento de 0,75%\" uma alta de 0,75 p.p. numa taxa.\n- Confundir margem sobre o custo com margem sobre o preço de venda.\n- Subtrair a inflação do reajuste e apresentar o resultado como exato.\n\n## Pontos importantes para provas\n\n- Identifique a **base** de cada porcentagem antes de calcular.\n- Em sequências de variações, escreva os fatores e multiplique.\n- Se o enunciado pede \"a porcentagem de aumento necessária para voltar ao valor inicial\", divida 1 pelo fator e subtraia 1.\n- Quando o enunciado fala de taxas, verifique se pede a diferença em pontos percentuais ou a variação relativa.\n\n## Em resumo\n\nPorcentagem é razão com denominador 100, e o fator multiplicativo é a forma mais segura de trabalhar com ela. Variações sucessivas se multiplicam; a base de cada variação é o valor anterior; pontos percentuais medem diferença entre taxas, enquanto a variação percentual mede a mudança relativa. Em operações financeiras, deixe sempre claro sobre qual valor a porcentagem incide.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 6.1: Understanding Percent.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 6.2: Discounts, Markups, and Sales Tax.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Caderno de Educação Financeira: Gestão de Finanças Pessoais (Conteúdo Básico)",
+     "citation": "Capítulo 3, Uso do Crédito e Administração das Dívidas (seção 3.3, Atenção aos juros; seção 3.4, Uso do crédito).",
+     "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos titulo, sumario e secoes 3.3 e 3.4 (juros simples e compostos, credito, CET, compra a vista x financiada); afirmacoes especificas da ficha nao conferidas linha a linha"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "61b9825a-c81c-099b-0b3f-6bd56d0785c5",
+   "topic_key": "matematica_financeira.porcentagem_variacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0002",
+   "slug": "matematica-financeira-juros-simples",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Juros simples: capital, taxa, prazo e montante",
+   "body_md": "## Ideia central\n\nNo regime de **juros simples**, os juros de cada período são calculados sempre sobre o **capital inicial**. Por isso crescem em linha reta com o tempo: $J = C \\cdot i \\cdot n$. O montante é o capital mais os juros, $M = C(1 + i\\,n)$. A condição indispensável é que a taxa $i$ e o prazo $n$ estejam na **mesma unidade de tempo**.\n\n## Explicação\n\n### Os elementos de uma operação\n\n- **Capital** ($C$): valor aplicado ou emprestado no início, também chamado de valor presente ou principal.\n- **Taxa de juros** ($i$): remuneração por período, expressa como fração do capital (2% ao mês vira 0,02).\n- **Prazo** ($n$): número de períodos, na mesma unidade da taxa.\n- **Juros** ($J$): remuneração total em reais.\n- **Montante** ($M$): capital mais juros, valor devido ou resgatado no fim.\n\n### Por que o crescimento é linear\n\nEm cada período os juros valem $C \\cdot i$, sempre o mesmo valor, porque a base não muda. Depois de $n$ períodos, $J = C\\,i\\,n$. O gráfico do montante em função do tempo é uma reta de inclinação $C\\,i$, que parte de $C$. Os montantes ao fim de cada período formam uma progressão aritmética de razão $C\\,i$.\n\n### Taxas proporcionais\n\nNo regime simples, taxas de períodos diferentes são equivalentes quando são **proporcionais** aos prazos: 2% ao mês corresponde a 24% ao ano, e 18% ao ano corresponde a 1,5% ao mês. Essa proporcionalidade vale **apenas** em juros simples; em juros compostos, a conversão é feita por potência.\n\n### Prazos em dias: juro comercial e juro exato\n\nQuando o prazo está em dias e a taxa é anual, há duas convenções tradicionais:\n\n- **Juro comercial**: ano de 360 dias (e mês de 30 dias).\n- **Juro exato**: ano civil de 365 dias (366 em ano bissexto).\n\nA convenção aplicável é a do contrato ou a indicada no enunciado. Sem essa indicação, muitas questões usam o ano comercial.\n\n### Onde os juros simples aparecem\n\nOperações reais de crédito costumam usar juros compostos. O regime simples aparece em prazos curtos, em cálculos proporcionais de encargos por atraso quando o contrato assim prevê, em algumas convenções de mercado e, sobretudo, como modelo didático para entender a relação entre capital, taxa e tempo. Operações reais podem incluir tarifas, tributos e seguros, que não fazem parte da fórmula $J = C\\,i\\,n$.\n\n### Simples comparado com composto\n\nPara o mesmo capital e a mesma taxa:\n\n- se $n = 1$, os dois regimes dão o mesmo montante;\n- se $n > 1$, o regime composto rende mais;\n- se $0 < n < 1$ (fração do período), o regime simples rende mais.\n\n## Fórmulas e condições\n\n$$J = C \\cdot i \\cdot n \\qquad M = C + J = C(1 + i\\,n)$$\n\n$$C = \\frac{M}{1 + i\\,n} \\qquad i = \\frac{J}{C\\,n} \\qquad n = \\frac{J}{C\\,i}$$\n\n**Condições**: taxa em forma decimal; taxa e prazo na mesma unidade; juros calculados sempre sobre o capital inicial; sem pagamentos intermediários que alterem o saldo.\n\n## Exemplo resolvido\n\n### Exemplo 1: montante de um empréstimo\n\nEmpréstimo de 3 600 reais a 2,5% ao mês por 4 meses, juros simples:\n\n$$J = 3600 \\cdot 0{,}025 \\cdot 4 = 360 \\text{ reais} \\qquad M = 3960 \\text{ reais}$$\n\n### Exemplo 2: prazo em dias\n\nMesmo capital a 18% ao ano por 45 dias.\n\n- Juro comercial: $3600 \\cdot 0{,}18 \\cdot \\frac{45}{360} = 81{,}00$ reais.\n- Juro exato: $3600 \\cdot 0{,}18 \\cdot \\frac{45}{365} \\approx 79{,}89$ reais.\n\nA diferença vem só da convenção sobre o número de dias do ano.\n\n### Exemplo 3: descobrindo a taxa\n\nUma aplicação de 5 000 reais resultou em 5 600 reais após 8 meses, em juros simples. Juros de 600 reais:\n\n$$i = \\frac{600}{5000 \\cdot 8} = 0{,}015$$\n\nTaxa de 1,5% ao mês, proporcional a 18% ao ano.\n\n### Exemplo 4: descobrindo o prazo\n\nEm quanto tempo um capital rende juros iguais a 50% de seu valor, a 2% ao mês? Como $J = 0{,}5\\,C$:\n\n$$0{,}5\\,C = C \\cdot 0{,}02 \\cdot n \\Rightarrow n = 25 \\text{ meses}$$\n\n### Exemplo 5: fração de período\n\nCapital de 1 000 reais a 10% ao ano por meio ano. Simples: juros de 50 reais. Composto: $1000(1{,}1^{0{,}5} - 1) \\approx 48{,}81$ reais. Para prazo menor que um período, o regime simples gera mais juros.\n\n### Exemplo 6: encargos por atraso\n\nUm contrato fictício prevê, para atraso, multa de 2% sobre o valor e juros de 1% ao mês calculados proporcionalmente aos dias (mês de 30 dias). Uma conta de 250 reais paga com 12 dias de atraso:\n\n- multa: $250 \\cdot 0{,}02 = 5{,}00$ reais;\n- juros: $250 \\cdot 0{,}01 \\cdot \\frac{12}{30} = 1{,}00$ real;\n- total: 256,00 reais.\n\nAs regras de multa e de juros de mora dependem do contrato e da legislação aplicável; o exemplo serve só para mostrar o cálculo proporcional.\n\n## Aplicações práticas\n\n- Cálculo de encargos proporcionais por atraso, quando previstos dessa forma.\n- Estimativas rápidas de rendimentos e custos em prazos curtos.\n- Base para descontos simples e para entender o regime composto por comparação.\n\n## Erros comuns\n\n- Usar taxa mensal com prazo em anos (ou em dias) sem converter.\n- Converter taxas em juros compostos por proporção, como se fossem simples.\n- Calcular juros sobre o montante do período anterior, o que já é regime composto.\n- Confundir juros (o acréscimo) com montante (o total).\n- Ignorar a convenção de 360 ou 365 dias quando o enunciado a indica.\n\n## Pontos importantes para provas\n\n- Antes de aplicar a fórmula, iguale as unidades de taxa e prazo.\n- O montante em juros simples é função afim do tempo; o gráfico é uma reta.\n- Questões de \"em quanto tempo o capital dobra\" usam $i\\,n = 1$ no regime simples.\n- Se o enunciado não disser o regime, procure pistas: \"juros sobre o capital inicial\" indica simples.\n\n## Em resumo\n\nJuros simples incidem sempre sobre o capital inicial, de modo que $J = C\\,i\\,n$ e $M = C(1 + i\\,n)$. Taxas de períodos diferentes são proporcionais nesse regime. O cuidado principal é a compatibilidade entre a unidade da taxa e a do prazo, inclusive na escolha entre ano comercial e ano civil.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 6.3: Simple Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Caderno de Educação Financeira: Gestão de Finanças Pessoais (Conteúdo Básico)",
+     "citation": "Capítulo 3, Uso do Crédito e Administração das Dívidas (seção 3.3, Atenção aos juros; seção 3.4, Uso do crédito).",
+     "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos titulo, sumario e secoes 3.3 e 3.4 (juros simples e compostos, credito, CET, compra a vista x financiada); afirmacoes especificas da ficha nao conferidas linha a linha"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "6d9cf758-23ac-3173-5e31-1576554553bd",
+   "topic_key": "matematica_financeira.juros_simples",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0003",
+   "slug": "matematica-financeira-descontos-simples-e-compostos",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Descontos simples e compostos: comercial e racional, valor nominal e valor atual",
+   "body_md": "## Ideia central\n\n**Desconto** é o abatimento obtido quando um título com vencimento futuro é pago ou negociado antes do vencimento. O **valor nominal** ($N$) é o valor de face, devido no vencimento; o **valor atual** ($A$) é o valor na data da antecipação; o desconto é $D = N - A$. Há duas lógicas: o **desconto racional** (ou \"por dentro\") calcula juros sobre o valor atual, e o **desconto comercial** (ou \"por fora\", também chamado bancário) calcula o abatimento sobre o valor nominal. Cada uma existe no regime simples e no composto.\n\n## Explicação\n\n### A linha do tempo\n\nImagine um título de valor $N$ que vence daqui a $n$ períodos. Antecipar o recebimento significa trazer esse valor para hoje. O valor atual é menor que o nominal, e a diferença é o desconto. A taxa usada nessa operação chama-se **taxa de desconto** e precisa estar na mesma unidade de tempo do prazo de antecipação.\n\n### Desconto racional simples (por dentro)\n\nO valor atual é o capital que, aplicado a juros simples pela taxa $i$ durante $n$ períodos, gera o valor nominal:\n\n$$N = A(1 + i\\,n) \\Rightarrow A = \\frac{N}{1 + i\\,n} \\qquad D_{r} = A\\,i\\,n = \\frac{N\\,i\\,n}{1 + i\\,n}$$\n\nÉ o desconto \"justo\" do ponto de vista dos juros simples: a taxa incide sobre o valor que de fato é entregue hoje.\n\n### Desconto comercial simples (por fora)\n\nO abatimento é calculado sobre o valor nominal:\n\n$$D_{c} = N\\,d\\,n \\qquad A = N(1 - d\\,n)$$\n\nComo a base ($N$) é maior que o valor atual, o desconto comercial é **maior** que o racional para a mesma taxa e o mesmo prazo. A relação entre eles é\n\n$$D_{c} = D_{r}(1 + i\\,n) \\quad \\text{(com } d = i\\text{)}$$\n\nO modelo só faz sentido se $d\\,n$ for menor que 1; caso contrário, o valor atual seria nulo ou negativo.\n\n### Taxa efetiva do desconto comercial\n\nQuem recebe $A$ hoje e paga $N$ no vencimento está, na prática, pagando juros sobre $A$. A taxa efetiva dessa operação é maior que a taxa de desconto anunciada. No regime simples, por período:\n\n$$i_{\\text{ef}} = \\frac{d}{1 - d\\,n}$$\n\n### Descontos compostos\n\n- **Racional composto**: $A = \\frac{N}{(1 + i)^{n}}$. É exatamente o cálculo de valor presente em juros compostos, a base de toda a análise de fluxos de caixa.\n- **Comercial composto**: $A = N(1 - d)^{n}$. É menos frequente e aparece principalmente em questões de prova.\n\n### Modelo e prática\n\nEm operações reais de antecipação de recebíveis, podem incidir tarifas e tributos, e o custo efetivo para quem antecipa fica acima da taxa de desconto. As fórmulas acima descrevem o núcleo matemático da operação, sem esses custos adicionais.\n\n## Fórmulas e condições\n\n| Modalidade | Valor atual | Desconto |\n|---|---|---|\n| Racional simples | $A = \\frac{N}{1 + i\\,n}$ | $D = N - A$ |\n| Comercial simples | $A = N(1 - d\\,n)$ | $D = N\\,d\\,n$ |\n| Racional composto | $A = \\frac{N}{(1 + i)^{n}}$ | $D = N - A$ |\n| Comercial composto | $A = N(1 - d)^{n}$ | $D = N - A$ |\n\n**Condições**: taxa e prazo na mesma unidade; no comercial simples, $d\\,n$ menor que 1; identificar no enunciado se o desconto é \"por dentro\" (racional) ou \"por fora\" (comercial).\n\n## Exemplo resolvido\n\n### Exemplo 1: comercial e racional simples\n\nUm título de 10 000 reais é antecipado 3 meses antes do vencimento, à taxa de 2% ao mês.\n\n- Comercial: $D_{c} = 10000 \\cdot 0{,}02 \\cdot 3 = 600$ reais; $A = 9400$ reais.\n- Racional: $A = \\frac{10000}{1{,}06} \\approx 9433{,}96$ reais; $D_{r} \\approx 566{,}04$ reais.\n\nConferência da relação: $566{,}04 \\times 1{,}06 \\approx 600{,}00$.\n\n### Exemplo 2: taxa efetiva do desconto comercial\n\nNo exemplo anterior, quem antecipou recebeu 9 400 reais e \"devolve\" 10 000 reais em 3 meses. Em juros simples:\n\n$$i_{\\text{ef}} = \\frac{0{,}02}{1 - 0{,}06} \\approx 0{,}02128$$\n\nCerca de 2,13% ao mês. Se a mesma operação for vista em juros compostos, $\\left(\\frac{10000}{9400}\\right)^{1/3} - 1 \\approx 2{,}08\\%$ ao mês. Em ambos os casos, acima dos 2% anunciados.\n\n### Exemplo 3: descontos compostos\n\nMesmo título, mesmo prazo, taxa de 2% ao mês, regime composto:\n\n- Racional: $A = \\frac{10000}{1{,}02^{3}} \\approx 9423{,}22$ reais.\n- Comercial: $A = 10000 \\cdot 0{,}98^{3} \\approx 9411{,}92$ reais.\n\n### Exemplo 4: encontrando o valor nominal\n\nUma empresa precisa receber 4 750 reais hoje, antecipando um título 5 meses antes do vencimento, com desconto comercial simples a 1% ao mês. Como $A = N(1 - 0{,}05)$:\n\n$$N = \\frac{4750}{0{,}95} = 5000 \\text{ reais}$$\n\n## Aplicações práticas\n\n- Antecipação de duplicatas, boletos e outros recebíveis.\n- Abatimento por pagamento antecipado de uma dívida.\n- Cálculo de valor presente de um valor futuro, base de séries de pagamentos e de VPL.\n\n## Erros comuns\n\n- Usar a fórmula do desconto comercial quando o enunciado pede desconto racional, ou o contrário.\n- Esquecer que, para a mesma taxa, o desconto comercial é maior que o racional.\n- Tomar a taxa de desconto comercial como se fosse a taxa efetiva da operação.\n- Misturar prazo em dias com taxa mensal.\n- Aplicar o comercial simples com $d\\,n$ maior ou igual a 1.\n\n## Pontos importantes para provas\n\n- \"Por dentro\" significa racional; \"por fora\", \"comercial\" ou \"bancário\" significam comercial.\n- Desconto racional composto é o mesmo cálculo que valor presente em juros compostos.\n- A relação $D_{c} = D_{r}(1 + i\\,n)$ resolve rapidamente questões que dão um desconto e pedem o outro.\n- Questões de taxa efetiva pedem que a operação seja vista como empréstimo de $A$ que vira $N$.\n\n## Em resumo\n\nDesconto é a diferença entre o valor nominal de um título e seu valor atual na data da antecipação. No racional, a taxa incide sobre o valor atual; no comercial, sobre o valor nominal, o que gera abatimento maior e taxa efetiva acima da anunciada. No regime composto, o desconto racional coincide com o cálculo de valor presente.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "OpenStax — Principles of Finance, livro aberto",
+     "citation": "Seção 7.2: Time Value of Money (TVM) Basics.",
+     "url": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "2c4beb05-4ddf-012c-6483-1db148857738",
+   "topic_key": "matematica_financeira.descontos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0004",
+   "slug": "matematica-financeira-series-de-pagamentos",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Séries de pagamentos: rendas postecipadas, antecipadas e diferidas",
+   "body_md": "## Ideia central\n\nUma **série de pagamentos** (também chamada de renda, anuidade ou série uniforme) é uma sequência de valores iguais, pagos ou recebidos em intervalos iguais, sob uma taxa de juros compostos constante. O problema típico é **transportar** todos esses valores para uma mesma data: para o início (valor presente) ou para o fim (valor futuro). A diferença decisiva entre os tipos de série está **na data do primeiro pagamento**.\n\n## Explicação\n\n### Classificação pela data dos pagamentos\n\nConsidere $n$ pagamentos iguais a $P$, um por período, e uma taxa $i$ por período.\n\n- **Postecipada** (ou vencida): o primeiro pagamento ocorre **um período depois** da data zero. É o caso de \"10 parcelas sem entrada\".\n- **Antecipada**: o primeiro pagamento ocorre **na data zero**. É o caso de \"1 + 9 parcelas\", com entrada igual às demais.\n- **Diferida** (com carência): o primeiro pagamento ocorre depois de alguns períodos sem pagamento.\n\nDesenhar a linha do tempo antes de usar qualquer fórmula evita a maior parte dos erros.\n\n### Valor presente de uma série postecipada\n\nCada parcela é descontada separadamente: $\\frac{P}{(1 + i)} + \\frac{P}{(1 + i)^{2}} + \\cdots + \\frac{P}{(1 + i)^{n}}$. Como essa soma é uma progressão geométrica, ela tem forma fechada:\n\n$$VP = P \\cdot \\frac{1 - (1 + i)^{-n}}{i}$$\n\nO fator $a_{n,i} = \\frac{1 - (1 + i)^{-n}}{i}$ é chamado **fator de valor presente** da série. Para achar a parcela a partir do valor financiado: $P = \\frac{VP}{a_{n,i}}$.\n\n### Série antecipada\n\nCada pagamento acontece um período antes do que na postecipada, então cada termo vale $(1 + i)$ vezes mais em valor presente:\n\n$$VP_{\\text{ant}} = P \\cdot (1 + i) \\cdot a_{n,i} = P\\,(1 + a_{n-1,i})$$\n\nA segunda forma lê-se assim: uma parcela paga hoje, mais uma série postecipada de $n - 1$ parcelas.\n\n### Série diferida\n\nSe há $k$ períodos de carência e o primeiro pagamento ocorre em $k + 1$, calcula-se o valor da série postecipada na data $k$ e depois desconta-se esse valor por $k$ períodos:\n\n$$VP = P \\cdot a_{n,i} \\cdot (1 + i)^{-k}$$\n\n### Valor futuro (acumulação)\n\nPara depósitos iguais ao fim de cada período, o montante na data do último depósito é\n\n$$VF = P \\cdot \\frac{(1 + i)^{n} - 1}{i}$$\n\nSe os depósitos são feitos no início de cada período, multiplica-se por $(1 + i)$.\n\n### Taxa implícita\n\nQuando se conhecem o valor à vista, a parcela e o número de parcelas, a taxa é a solução de $VP = P \\cdot a_{n,i}$. Essa equação não tem solução algébrica simples para $n$ maior que 2 ou 3; resolve-se por tentativa, tabela financeira, calculadora financeira ou planilha. É exatamente o cálculo que mostra quanto custa uma compra parcelada \"sem juros\" quando há desconto à vista.\n\n### Arredondamento\n\nEm reais, a parcela é arredondada para centavos. A soma das parcelas arredondadas pode diferir em alguns centavos do valor calculado com a parcela exata. Nas contas intermediárias, mantenha mais casas decimais e arredonde apenas o resultado final.\n\n### Modelo e operações reais\n\nAs fórmulas supõem taxa constante e parcelas iguais. Financiamentos reais podem incluir tarifas, tributos e seguros, e o custo total fica acima da taxa de juros. Simuladores públicos, como a Calculadora do Cidadão do Banco Central, servem de referência, e seus resultados podem diferir do contrato.\n\n## Fórmulas e condições\n\n| Série | Valor presente | Valor futuro (na data do último pagamento) |\n|---|---|---|\n| Postecipada | $P \\cdot \\frac{1 - (1 + i)^{-n}}{i}$ | $P \\cdot \\frac{(1 + i)^{n} - 1}{i}$ |\n| Antecipada | $P(1 + i) \\cdot \\frac{1 - (1 + i)^{-n}}{i}$ | $P(1 + i) \\cdot \\frac{(1 + i)^{n} - 1}{i}$ (um período após o último) |\n| Diferida ($k$ de carência) | $P \\cdot \\frac{1 - (1 + i)^{-n}}{i} \\cdot (1 + i)^{-k}$ | igual à postecipada, a partir de $k$ |\n\n**Condições**: juros compostos; parcelas iguais; períodos iguais; taxa constante na mesma unidade dos períodos; $i$ diferente de zero (se $i = 0$, o valor presente é simplesmente $n \\cdot P$).\n\n## Exemplo resolvido\n\n### Exemplo 1: parcela sem entrada\n\nUm produto custa 2 000 reais à vista e pode ser financiado em 10 parcelas mensais iguais, sem entrada, a 2% ao mês. Com $a_{10;\\,2\\%} \\approx 8{,}98259$:\n\n$$P = \\frac{2000}{8{,}98259} \\approx 222{,}65 \\text{ reais}$$\n\nTotal pago: $10 \\times 222{,}65 = 2226{,}50$ reais; juros de 226,50 reais.\n\n### Exemplo 2: com entrada (1 + 9)\n\nMesmo produto e mesma taxa, mas a primeira parcela é paga no ato:\n\n$$P = \\frac{2000}{1{,}02 \\cdot 8{,}98259} \\approx 218{,}29 \\text{ reais}$$\n\nA parcela é menor porque cada pagamento acontece um mês antes.\n\n### Exemplo 3: acumulação\n\nDepósitos de 300 reais ao fim de cada mês, durante 24 meses, a 0,6% ao mês:\n\n$$VF = 300 \\cdot \\frac{1{,}006^{24} - 1}{0{,}006} \\approx 7719{,}36 \\text{ reais}$$\n\nForam depositados 7 200 reais; a diferença de cerca de 519,36 reais corresponde aos juros acumulados.\n\n### Exemplo 4: carência\n\nTrês parcelas mensais de 400 reais, a primeira no fim do 4º mês, taxa de 1,5% ao mês. Valor na data 3 de uma postecipada de 3 parcelas, descontado 3 meses:\n\n$$VP = 400 \\cdot a_{3;\\,1{,}5\\%} \\cdot 1{,}015^{-3} \\approx 1113{,}99 \\text{ reais}$$\n\nDescontar cada parcela separadamente (meses 4, 5 e 6) dá o mesmo resultado.\n\n### Exemplo 5: taxa implícita de um parcelamento\n\nUm produto custa 1 200 reais à vista ou 4 parcelas de 330 reais sem entrada. A taxa mensal $i$ satisfaz $330 \\cdot a_{4,i} = 1200$. Resolvendo numericamente, $i \\approx 3{,}92\\%$ ao mês. O parcelamento anunciado como \"4 vezes\" embute juros em relação ao preço à vista.\n\n## Aplicações práticas\n\n- Cálculo de parcelas de crediário e financiamentos de prestação fixa.\n- Comparação entre pagamento à vista e parcelado.\n- Planejamento de acumulação com depósitos regulares.\n- Base dos sistemas de amortização e da análise de fluxos de caixa.\n\n## Erros comuns\n\n- Tratar \"1 + 9\" como série postecipada de 10 parcelas.\n- Esquecer de descontar a carência numa série diferida.\n- Usar taxa anual com parcelas mensais sem converter por juros compostos.\n- Dividir o valor à vista pelo número de parcelas e somar juros simples, misturando regimes.\n- Arredondar fatores intermediários para duas casas e acumular erro.\n\n## Pontos importantes para provas\n\n- Comece pela linha do tempo e marque a data do primeiro pagamento.\n- O fator $a_{n,i}$ costuma vir em tabela no enunciado; identifique se é de série postecipada.\n- Série antecipada = série postecipada multiplicada por $(1 + i)$.\n- Para comparar propostas, leve todos os valores para a mesma data.\n\n## Em resumo\n\nSéries de pagamentos são somas de valores iguais transportados no tempo por juros compostos. A fórmula do valor presente postecipado é a base; a antecipada multiplica por $(1 + i)$ e a diferida desconta os períodos de carência. A data do primeiro pagamento, a unidade da taxa e o critério de arredondamento são os pontos que mais decidem o resultado.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance, livro aberto",
+     "citation": "Seção 8.2: Annuities.",
+     "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Escola Nacional de Administração Pública (Enap) — Matemática Financeira, Módulo 2: Fluxo de Caixa e Valor Presente (2015)",
+     "citation": "Seções 2.2 (diagrama de fluxo de caixa) e 2.4 a 2.7 (valor presente de séries, anuidades adiantadas e diferidas, perpetuidades).",
+     "url": "https://repositorio.enap.gov.br/bitstream/1/3015/1/M%c3%b3dulo%202%20-%20Fluxo%20de%20Caixa%20e%20Valor%20Presente.pdf",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto; conferidos instituicao, ano e titulos das secoes citadas"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Calculadora do Cidadão (página de serviço no gov.br)",
+     "citation": "Serviço 'Calculadora do Cidadão': aplicação com depósitos regulares, financiamento com prestações fixas, valor futuro e correção de valores.",
+     "url": "https://www.gov.br/pt-br/servicos/obter-auxilio-para-executar-calculos-financeiros",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos as funcoes da calculadora e o aviso de que os resultados sao referencia e nao incluem seguros, tributos e tarifas operacionais"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "4aaba1a5-a81f-ca11-86dd-ad78bfed5496",
+   "topic_key": "matematica_financeira.series_pagamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0005",
+   "slug": "matematica-financeira-sistemas-de-amortizacao-sac-e-price",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Sistemas de amortização: SAC e Price",
+   "body_md": "## Ideia central\n\nUm **sistema de amortização** define como um empréstimo é devolvido ao longo do tempo. Em cada período, a prestação se divide em duas partes: **juros**, calculados sobre o **saldo devedor** do período anterior, e **amortização**, a parte que efetivamente reduz a dívida. No **SAC** (Sistema de Amortização Constante), a amortização é fixa e a prestação diminui. No **sistema Price** (sistema francês), a prestação é fixa, os juros diminuem e a amortização cresce.\n\n## Explicação\n\n### A regra comum aos dois sistemas\n\nCom saldo devedor inicial $SD_{0}$ (o valor financiado), taxa $i$ por período e $n$ prestações postecipadas, em cada período $k$:\n\n$$J_{k} = i \\cdot SD_{k-1} \\qquad P_{k} = A_{k} + J_{k} \\qquad SD_{k} = SD_{k-1} - A_{k}$$\n\nOs juros dependem do saldo que ainda resta; por isso, quanto mais rápido o saldo cai, menos juros se pagam. A soma das amortizações sempre é igual ao valor financiado, e o saldo termina em zero.\n\n### SAC: amortização constante\n\nA amortização é a dívida dividida igualmente pelo número de prestações:\n\n$$A = \\frac{SD_{0}}{n}$$\n\nO saldo cai sempre o mesmo valor, os juros caem $A \\cdot i$ a cada período, e a prestação $P_{k} = A + J_{k}$ **diminui** em progressão aritmética de razão $-A\\,i$. A primeira prestação é a maior.\n\n### Price: prestação constante\n\nA prestação é a de uma série uniforme postecipada:\n\n$$P = SD_{0} \\cdot \\frac{i}{1 - (1 + i)^{-n}}$$\n\nComo os juros incidem sobre um saldo que diminui, eles **decrescem**; como a prestação é fixa, a amortização $A_{k} = P - J_{k}$ **cresce**. Pode-se mostrar que as amortizações formam uma progressão geométrica de razão $1 + i$:\n\n$$A_{k} = A_{1}(1 + i)^{k-1}, \\quad A_{1} = P - i\\,SD_{0}$$\n\n### Comparação nas mesmas condições\n\nPara o mesmo valor, taxa e prazo (com $i$ positivo):\n\n- a primeira prestação do SAC é maior que a do Price;\n- a última prestação do SAC é menor que a do Price;\n- o SAC amortiza mais no início, então o saldo devedor cai mais rápido e o **total de juros é menor** no SAC.\n\nPagar menos juros no total não torna o SAC automaticamente \"melhor\": a escolha depende do fluxo de caixa de quem paga, e prestações iniciais maiores podem não caber no orçamento.\n\n### As hipóteses do modelo\n\nAs conclusões acima valem sob as hipóteses do modelo: taxa fixa, prestações postecipadas, nenhuma atualização monetária do saldo e nenhum outro custo. Em contratos reais, podem existir seguros, tarifas, tributos e, em alguns casos, atualização do saldo por um índice; nesses casos, a prestação do SAC pode não cair a cada mês e a do Price pode não ser constante. O cálculo didático é a base para entender esses contratos, não a reprodução exata deles.\n\n### Arredondamento\n\nValores em reais são arredondados para centavos em cada linha da tabela. Por isso, a última prestação pode precisar de um pequeno ajuste para zerar o saldo. Uma convenção comum é calcular os juros de cada linha já arredondados e, na última linha, pagar exatamente o saldo restante mais os juros.\n\n## Fórmulas e condições\n\n| Item | SAC | Price |\n|---|---|---|\n| Amortização | $A = \\frac{SD_{0}}{n}$ (constante) | $A_{k} = P - J_{k}$ (crescente) |\n| Juros | $J_{k} = i\\,SD_{k-1}$ (decrescentes) | $J_{k} = i\\,SD_{k-1}$ (decrescentes) |\n| Prestação | $P_{k} = A + J_{k}$ (decrescente) | $P = SD_{0} \\frac{i}{1 - (1 + i)^{-n}}$ (constante) |\n| Saldo após $k$ | $SD_{0}\\left(1 - \\frac{k}{n}\\right)$ | valor presente das $n - k$ prestações restantes |\n\n**Condições**: juros compostos, taxa constante, prestações postecipadas, sem carência, sem atualização monetária e sem custos adicionais.\n\n## Exemplo resolvido\n\nFinanciamento de 12 000 reais em 6 prestações mensais, a 1% ao mês, com arredondamento para centavos em cada linha.\n\n### Exemplo 1: tabela SAC\n\nAmortização: $\\frac{12000}{6} = 2000$ reais.\n\n| $k$ | Prestação | Juros | Amortização | Saldo |\n|---|---|---|---|---|\n| 0 | | | | 12 000,00 |\n| 1 | 2 120,00 | 120,00 | 2 000,00 | 10 000,00 |\n| 2 | 2 100,00 | 100,00 | 2 000,00 | 8 000,00 |\n| 3 | 2 080,00 | 80,00 | 2 000,00 | 6 000,00 |\n| 4 | 2 060,00 | 60,00 | 2 000,00 | 4 000,00 |\n| 5 | 2 040,00 | 40,00 | 2 000,00 | 2 000,00 |\n| 6 | 2 020,00 | 20,00 | 2 000,00 | 0,00 |\n\nTotal de juros: 420,00 reais. As prestações caem 20 reais por mês, que é $2000 \\times 0{,}01$.\n\n### Exemplo 2: tabela Price\n\nPrestação: $P = 12000 \\cdot \\frac{0{,}01}{1 - 1{,}01^{-6}} \\approx 2070{,}58$ reais.\n\n| $k$ | Prestação | Juros | Amortização | Saldo |\n|---|---|---|---|---|\n| 0 | | | | 12 000,00 |\n| 1 | 2 070,58 | 120,00 | 1 950,58 | 10 049,42 |\n| 2 | 2 070,58 | 100,49 | 1 970,09 | 8 079,33 |\n| 3 | 2 070,58 | 80,79 | 1 989,79 | 6 089,54 |\n| 4 | 2 070,58 | 60,90 | 2 009,68 | 4 079,86 |\n| 5 | 2 070,58 | 40,80 | 2 029,78 | 2 050,08 |\n| 6 | 2 070,58 | 20,50 | 2 050,08 | 0,00 |\n\nTotal de juros: $6 \\times 2070{,}58 - 12000 = 423{,}48$ reais. Neste caso, a última prestação calculada pela regra do ajuste coincidiu com as demais; em outros financiamentos, ela pode diferir em alguns centavos.\n\n### Exemplo 3: conferência da amortização no Price\n\nCom a prestação exata, $A_{1} = 2070{,}5804 - 120 \\approx 1950{,}58$ e $A_{6} = A_{1} \\cdot 1{,}01^{5} \\approx 2050{,}08$, o mesmo valor da tabela.\n\n### Exemplo 4: saldo devedor no meio do prazo\n\nSaldo após a 3ª prestação:\n\n- SAC: $12000 \\left(1 - \\frac{3}{6}\\right) = 6000$ reais.\n- Price: valor presente das 3 prestações restantes, $2070{,}58 \\cdot a_{3;\\,1\\%} \\approx 6089{,}54$ reais.\n\nO saldo do Price é maior porque, até ali, amortizou-se menos.\n\n## Aplicações práticas\n\n- Leitura de tabelas de financiamento imobiliário e de veículos.\n- Cálculo de saldo devedor para quitação antecipada.\n- Comparação entre propostas com o mesmo valor e prazo, mas sistemas diferentes.\n\n## Erros comuns\n\n- Calcular os juros sobre o valor financiado original em todas as linhas.\n- Dizer que no Price \"os juros são constantes\": constante é a prestação.\n- Dizer que no SAC \"a prestação é constante\": constante é a amortização.\n- Concluir que o SAC é sempre a melhor escolha só porque o total de juros é menor.\n- Aplicar as conclusões do modelo a contratos com atualização monetária sem considerar o índice.\n\n## Pontos importantes para provas\n\n- Monte a primeira linha da tabela: juros sobre o saldo, amortização, novo saldo. Muitas questões só pedem isso.\n- No SAC, a prestação $k$ é $A + i \\cdot SD_{0}\\left(1 - \\frac{k-1}{n}\\right)$.\n- No Price, o saldo após $k$ prestações é o valor presente das prestações que faltam.\n- Atenção à expressão \"Tabela Price\": é o sistema francês com prestações constantes, normalmente com taxa mensal.\n\n## Em resumo\n\nNos dois sistemas, os juros de cada período incidem sobre o saldo devedor anterior, e a amortização é o que reduz a dívida. O SAC fixa a amortização, o que torna a prestação decrescente e o total de juros menor. O Price fixa a prestação, o que torna os juros decrescentes e a amortização crescente. Essas propriedades valem nas hipóteses do modelo; contratos reais podem incluir outros custos e atualizações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance, livro aberto",
+     "citation": "Seção 8.3: Loan Amortization.",
+     "url": "https://openstax.org/books/principles-finance/pages/8-3-loan-amortization",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 6.8: The Basics of Loans.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-8-the-basics-of-loans",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "Vasconcellos, C. F. Matemática Financeira. Cadernos do IME, Série Matemática, v. 22, UERJ, 2010",
+     "citation": "Aulas 3 (juros simples), 4 (descontos simples), 5.9 (descontos compostos), 7 (séries uniformes) e 8 (sistemas de amortização SAC e Price).",
+     "url": "https://www.e-publicacoes.uerj.br/cadmat/article/download/11854/9287/40647",
+     "type": "artigo",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pdf aberto (primeiros 100 mil caracteres); conferidos autor, periodico e titulos das aulas citadas; o texto da secao da Tabela Price nao estava no trecho lido"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    },
+    {
+     "source": "Banco Central do Brasil — Calculadora do Cidadão (página de serviço no gov.br)",
+     "citation": "Serviço 'Calculadora do Cidadão': aplicação com depósitos regulares, financiamento com prestações fixas, valor futuro e correção de valores.",
+     "url": "https://www.gov.br/pt-br/servicos/obter-auxilio-para-executar-calculos-financeiros",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos as funcoes da calculadora e o aviso de que os resultados sao referencia e nao incluem seguros, tributos e tarifas operacionais"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "52d630d0-805e-cd3b-614e-9c7d78ed84d9",
+   "topic_key": "matematica_financeira.sistemas_amortizacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-matematica_financeira-0006",
+   "slug": "matematica-financeira-vpl-e-tir",
+   "subject": "matematica_financeira",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Valor presente líquido (VPL) e taxa interna de retorno (TIR)",
+   "body_md": "## Ideia central\n\nO **valor presente líquido** (VPL) soma todos os fluxos de caixa de um projeto ou operação depois de trazê-los para a data zero, descontados por uma **taxa mínima de atratividade** (o custo de oportunidade do capital). Se o VPL é positivo, o projeto gera valor acima dessa taxa. A **taxa interna de retorno** (TIR) é a taxa que torna o VPL igual a zero. As duas medidas são úteis, mas a TIR tem limitações sérias e não deve ser usada sozinha como critério universal.\n\n## Explicação\n\n### Fluxo de caixa\n\nUm fluxo de caixa é a lista de entradas (positivas) e saídas (negativas) em cada data: $CF_{0}, CF_{1}, \\ldots, CF_{n}$. Num projeto típico, $CF_{0}$ é o investimento inicial (negativo) e os demais são retornos. O diagrama de fluxo de caixa, com setas para cima e para baixo numa linha do tempo, ajuda a organizar o problema.\n\n### Valor presente líquido\n\nCom taxa de desconto $k$ por período:\n\n$$VPL(k) = \\sum_{t=0}^{n} \\frac{CF_{t}}{(1 + k)^{t}}$$\n\nInterpretação, dadas as hipóteses do modelo:\n\n- $VPL$ positivo: o projeto remunera o capital acima de $k$;\n- $VPL$ igual a zero: remunera exatamente $k$;\n- $VPL$ negativo: remunera abaixo de $k$.\n\nO VPL é expresso **em reais da data zero**, o que permite somar e comparar projetos.\n\n### Taxa interna de retorno\n\nA TIR é a taxa $r$ que satisfaz $VPL(r) = 0$. Num fluxo **convencional** (uma única troca de sinal, como \"investe hoje, recebe depois\"), o VPL diminui à medida que a taxa aumenta e existe uma única TIR. Nesse caso, aceitar o projeto quando a TIR supera $k$ equivale a aceitar quando o VPL em $k$ é positivo.\n\nPara mais de dois períodos, a TIR normalmente não tem fórmula fechada; calcula-se por tentativa, por interpolação, com calculadora financeira ou com planilha.\n\n### Limitações da TIR\n\n- **Fluxos não convencionais**: quando há mais de uma troca de sinal (por exemplo, um custo grande no fim do projeto), a equação $VPL(r) = 0$ pode ter **mais de uma raiz** ou **nenhuma raiz real**. Nesses casos, \"a TIR\" pode não existir ou não ser única, e o critério perde sentido.\n- **Projetos mutuamente exclusivos**: quando só um projeto pode ser escolhido, o de maior TIR nem sempre é o de maior VPL, especialmente se os investimentos têm escalas ou prazos diferentes.\n- **Hipótese de reinvestimento**: interpretações usuais da TIR supõem, implicitamente, que os fluxos intermediários sejam reinvestidos à própria TIR, o que pode não ser realista.\n\nPor isso, a análise costuma combinar o VPL (critério principal em muitos textos de finanças) com outras medidas, além de considerações de risco e de restrições do negócio.\n\n### O perfil do VPL\n\nO gráfico de $VPL(k)$ em função de $k$ mostra tudo de uma vez: onde corta o eixo horizontal (as TIRs), em que faixa de taxas o projeto é viável e onde dois projetos se cruzam. A taxa em que os VPLs de dois projetos se igualam é chamada de **interseção de Fisher**.\n\n### Modelo e realidade\n\nO cálculo depende de estimativas de fluxos futuros e da escolha da taxa de desconto, ambas incertas. Tributos, inflação e risco precisam ser tratados de forma coerente (fluxos nominais com taxa nominal, ou reais com taxa real). Os exemplos a seguir são didáticos e não constituem recomendação de investimento.\n\n## Fórmulas e condições\n\n$$VPL(k) = CF_{0} + \\frac{CF_{1}}{1 + k} + \\cdots + \\frac{CF_{n}}{(1 + k)^{n}} \\qquad VPL(TIR) = 0$$\n\n**Condições**: fluxos em datas igualmente espaçadas e taxa na mesma unidade dos períodos; taxa de desconto que reflita o custo de oportunidade e o risco; fluxos e taxa na mesma base (nominal ou real). A equivalência entre os critérios de TIR e de VPL vale para projetos independentes com fluxo convencional.\n\n## Exemplo resolvido\n\n### Exemplo 1: VPL depende da taxa\n\nProjeto: investimento de 10 000 reais hoje e retornos de 4 000 reais ao fim de cada um dos próximos 3 anos.\n\n- Com $k = 8\\%$ ao ano: $VPL = -10000 + 4000 \\cdot a_{3;\\,8\\%} \\approx -10000 + 4000 \\cdot 2{,}57710 \\approx 308{,}39$ reais. Viável.\n- Com $k = 10\\%$ ao ano: $VPL \\approx -52{,}59$ reais. Inviável.\n\nA TIR, obtida numericamente, é de cerca de 9,70% ao ano: o projeto só é viável se a taxa mínima for inferior a esse valor.\n\n### Exemplo 2: duas TIRs\n\nFluxo: $-100$ hoje, $+230$ em 1 ano, $-132$ em 2 anos. Com $x = 1 + r$, a condição $VPL = 0$ dá $-100x^{2} + 230x - 132 = 0$, cujas raízes são $x = 1{,}10$ e $x = 1{,}20$. Há duas TIRs: 10% e 20% ao ano. O VPL é positivo apenas entre elas (por exemplo, cerca de 0,19 a 15%) e negativo fora desse intervalo. Dizer \"a TIR do projeto é 10%\" não descreve o fluxo.\n\n### Exemplo 3: nenhuma TIR real\n\nFluxo: $+100$ hoje, $-300$ em 1 ano, $+250$ em 2 anos. Com $y = \\frac{1}{1 + r}$, $VPL = 250y^{2} - 300y + 100$, cujo discriminante é negativo. O VPL é positivo para qualquer taxa e não existe TIR real.\n\n### Exemplo 4: projetos mutuamente exclusivos\n\nTaxa mínima de 10% ao ano, prazo de 1 ano:\n\n| Projeto | Fluxos | TIR | VPL a 10% |\n|---|---|---|---|\n| A | $-1000$; $+1500$ | 50% | 363,64 |\n| B | $-5000$; $+6500$ | 30% | 909,09 |\n\nA tem maior TIR, mas B tem maior VPL. Os VPLs se igualam a 25% ao ano (a interseção de Fisher); abaixo dessa taxa, B gera mais valor. Se só um puder ser escolhido e a taxa mínima for 10%, o critério do VPL indica B.\n\n## Aplicações práticas\n\n- Avaliação de investimentos em equipamentos, expansão ou projetos públicos.\n- Comparação de alternativas de financiamento por seus fluxos.\n- Quando todos os custos de um financiamento entram no fluxo, a taxa que zera o seu valor presente expressa o custo efetivo da operação para quem toma o crédito.\n\n## Erros comuns\n\n- Usar taxa anual com fluxos mensais sem conversão.\n- Esquecer o fluxo da data zero ou descontá-lo.\n- Escolher entre projetos mutuamente exclusivos apenas pela maior TIR.\n- Tratar a TIR de um fluxo com várias trocas de sinal como se fosse única.\n- Misturar fluxos nominais com taxa real, ou o contrário.\n\n## Pontos importantes para provas\n\n- VPL positivo à taxa mínima significa retorno acima dela; VPL nulo significa retorno igual.\n- Num fluxo convencional, se a TIR é maior que a taxa mínima, o VPL é positivo.\n- Para testar se uma taxa é a TIR, substitua-a no VPL e verifique se o resultado é zero.\n- Questões de múltipla escolha costumam cobrar as limitações da TIR: múltiplas raízes, escala e reinvestimento.\n\n## Em resumo\n\nO VPL leva todos os fluxos para a data zero com a taxa mínima de atratividade e mede, em reais, o valor criado. A TIR é a taxa que zera o VPL; é intuitiva, mas pode não existir, pode não ser única e pode ordenar mal projetos excludentes. Por isso, a decisão não deve se basear apenas na TIR.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Principles of Finance, livro aberto",
+     "citation": "Seção 16.2: Net Present Value (NPV) Method.",
+     "url": "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Principles of Finance, livro aberto",
+     "citation": "Seção 16.3: Internal Rate of Return (IRR) Method.",
+     "url": "https://openstax.org/books/principles-finance/pages/16-3-internal-rate-of-return-irr-method",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferido tambem o subtitulo sobre ausencia de solucao matematica unica (multiplas TIR com fluxos negativos em mais de um periodo)"
+     }
+    },
+    {
+     "source": "Comissão de Valores Mobiliários (CVM) — Calculadora do Investidor (página de serviço no gov.br)",
+     "citation": "Serviço 'Instalar Calculadora do Investidor - CVM': funções financeiras, desconto racional composto, TIR e VPL de fluxos não homogêneos, financiamentos Price e SAC.",
+     "url": "https://www.gov.br/pt-br/servicos/instalar-calculadora-do-investidor-cvm",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferida a lista de funcoes da calculadora (desconto racional composto, TIR, VPL, tabelas Price e SAC)"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+   "topic_key": "matematica_financeira.vpl_tir",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0007",
+   "slug": "estatistica-leitura-de-tabelas-e-graficos",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Leitura de tabelas e gráficos: variáveis, frequências e tipos de gráfico",
+   "body_md": "## Ideia central\n\nLer uma tabela ou um gráfico é responder a três perguntas: **o que foi medido** (a variável e sua unidade), **em quem ou em quê** (a população ou o grupo e o período) e **como os valores estão resumidos** (contagens, porcentagens, médias, taxas). Antes de qualquer conta, identifique título, fonte, eixos, unidades e legenda. A escolha do tipo de gráfico depende do tipo de variável.\n\n## Explicação\n\n### Tipos de variável\n\n- **Qualitativa** (categórica): os valores são categorias. Pode ser **nominal** (meio de transporte, tipo sanguíneo) ou **ordinal**, quando há ordem natural (escolaridade, nível de satisfação).\n- **Quantitativa**: os valores são números com significado de medida. Pode ser **discreta** (número de filhos, de acessos) ou **contínua** (altura, tempo, renda).\n\nO tipo de variável determina quais resumos e quais gráficos fazem sentido: não existe \"média\" de meio de transporte, mas existe proporção de quem usa ônibus.\n\n### Tabela de frequências\n\nPara $n$ observações:\n\n- **Frequência absoluta** ($f_{i}$): quantas vezes a categoria ou a classe aparece.\n- **Frequência relativa** ($fr_{i} = \\frac{f_{i}}{n}$): a fração do total, muitas vezes em porcentagem. A soma das frequências relativas é 1 (ou 100%), salvo arredondamentos.\n- **Frequência acumulada**: soma das frequências até aquela linha. Só faz sentido quando as categorias têm ordem (ordinais ou classes numéricas).\n\nCom variáveis contínuas, os dados são agrupados em **classes** (intervalos). É preciso saber a convenção dos limites: em \"de 2 a 4 horas\", o valor 4 pertence a essa classe ou à seguinte? A tabela deve informar.\n\n### Tabelas de dupla entrada\n\nCruzam duas variáveis. Uma mesma contagem pode ser expressa em três porcentagens diferentes: em relação ao **total geral**, ao **total da linha** ou ao **total da coluna**. Muitas questões dependem de perceber qual delas foi pedida.\n\n### Elementos de um gráfico\n\nUm gráfico bem construído traz título, nomes e unidades dos eixos, legenda (quando há mais de uma série) e **fonte** dos dados. Sem esses elementos, a leitura fica incompleta ou ambígua.\n\n### Tipos de gráfico e quando usar\n\n| Gráfico | Uso típico |\n|---|---|\n| Colunas ou barras | Comparar contagens ou valores entre categorias |\n| Setores (pizza) | Mostrar como um todo se divide em partes, em uma única variável |\n| Linhas | Mostrar a evolução de uma variável no tempo |\n| Histograma | Mostrar a distribuição de uma variável quantitativa agrupada em classes |\n| Dispersão | Mostrar a relação entre duas variáveis quantitativas |\n\nNo **gráfico de setores**, o ângulo de cada setor é proporcional à frequência relativa: $\\text{ângulo} = fr_{i} \\times 360^{\\circ}$. Ele só funciona quando as partes somam o todo e as categorias não se sobrepõem.\n\nNo **histograma**, as barras ficam encostadas porque as classes são intervalos contíguos de uma variável numérica. Se as classes têm a mesma largura, a altura pode ser a frequência; se as larguras diferem, a **área** de cada barra é que deve ser proporcional à frequência.\n\n### Roteiro de leitura\n\n1. Leia o título e a fonte: de onde vêm os dados e a que período se referem?\n2. Identifique a variável de cada eixo e as unidades (reais, mil pessoas, %, por 100 mil habitantes).\n3. Verifique se os números são contagens, porcentagens ou taxas.\n4. Só então faça comparações e contas.\n\n## Fórmulas e condições\n\n$$fr_{i} = \\frac{f_{i}}{n} \\qquad \\sum f_{i} = n \\qquad \\sum fr_{i} = 1 \\qquad \\text{ângulo do setor} = fr_{i} \\cdot 360^{\\circ}$$\n\n**Condições**: frequência acumulada exige ordem entre as classes; gráfico de setores exige categorias mutuamente exclusivas que formem um todo; histograma exige variável quantitativa agrupada em classes contíguas.\n\n## Exemplo resolvido\n\n### Exemplo 1: frequências e setores\n\nUma pesquisa fictícia com 40 estudantes perguntou o principal meio de transporte até a escola:\n\n| Meio | $f_{i}$ | $fr_{i}$ | Ângulo |\n|---|---|---|---|\n| Ônibus | 14 | 35% | 126° |\n| A pé | 10 | 25% | 90° |\n| Carro | 8 | 20% | 72° |\n| Bicicleta | 6 | 15% | 54° |\n| Outros | 2 | 5% | 18° |\n| Total | 40 | 100% | 360° |\n\nA variável é qualitativa nominal; não há frequência acumulada com significado.\n\n### Exemplo 2: classes e frequência acumulada\n\nTempo semanal de estudo (em horas) dos mesmos 40 estudantes, em classes que incluem o limite inferior e excluem o superior:\n\n| Classe (h) | $f_{i}$ | $fr_{i}$ | $F_{\\text{acum}}$ | $fr_{\\text{acum}}$ |\n|---|---|---|---|---|\n| 0 a 2 | 5 | 12,5% | 5 | 12,5% |\n| 2 a 4 | 12 | 30% | 17 | 42,5% |\n| 4 a 6 | 15 | 37,5% | 32 | 80% |\n| 6 a 8 | 6 | 15% | 38 | 95% |\n| 8 a 10 | 2 | 5% | 40 | 100% |\n\nQuantos estudam menos de 6 horas? A frequência acumulada responde: 32 estudantes, 80%. Quantos estudam pelo menos 6 horas? $40 - 32 = 8$, ou 20%.\n\n### Exemplo 3: porcentagem de qual total?\n\nNuma escola fictícia, 200 estudantes responderam se praticam esporte:\n\n| Turno | Sim | Não | Total |\n|---|---|---|---|\n| Manhã | 48 | 72 | 120 |\n| Noite | 54 | 26 | 80 |\n| Total | 102 | 98 | 200 |\n\n- Entre os do turno da noite, praticam esporte $\\frac{54}{80} = 67{,}5\\%$.\n- Entre os que praticam esporte, são da noite $\\frac{54}{102} \\approx 52{,}9\\%$.\n- Do total da escola, são da noite e praticam esporte $\\frac{54}{200} = 27\\%$.\n\nTrês porcentagens diferentes para o mesmo número 54. A pergunta define o denominador.\n\n## Aplicações práticas\n\n- Interpretação de pesquisas, censos e boletins de órgãos oficiais.\n- Leitura de gráficos em notícias e relatórios de empresas.\n- Questões do ENEM e de concursos que trazem dados em tabelas e gráficos.\n\n## Erros comuns\n\n- Calcular porcentagem com o denominador errado numa tabela de dupla entrada.\n- Acumular frequências de uma variável nominal.\n- Usar gráfico de setores para categorias que se sobrepõem (respostas múltiplas).\n- Ler o histograma como se fosse gráfico de colunas de categorias independentes.\n- Ignorar a unidade do eixo (mil pessoas, milhões de reais, %).\n\n## Pontos importantes para provas\n\n- Antes de calcular, localize no enunciado a palavra que define o grupo de referência: \"entre os\", \"do total\", \"dos que\".\n- Perguntas com \"no máximo\", \"menos de\" e \"pelo menos\" costumam ser resolvidas com a frequência acumulada.\n- Some as frequências relativas para verificar se a tabela está completa.\n- Em gráficos de setores, 1% corresponde a 3,6°.\n\n## Em resumo\n\nLer dados é identificar a variável, o grupo, a unidade e a forma de resumo. Frequência absoluta conta, relativa divide pelo total e acumulada soma em ordem. Cada tipo de gráfico serve a um tipo de pergunta: barras comparam categorias, setores mostram partes de um todo, linhas mostram evolução e histogramas mostram distribuições.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 1.3: Frequency, Frequency Tables, and Levels of Measurement.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IBGE Educa — Principais tipos de gráficos para a educação básica",
+     "citation": "Recurso para professores: gráficos de colunas, barras, setores e linhas; elementos de um gráfico (título, eixos, legenda e fonte).",
+     "url": "https://educa.ibge.gov.br/professores/educa-recursos/20773-tipos-de-graficos-no-ensino.html",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos tipos de grafico, uso recomendado de cada um e elementos obrigatorios (titulo, eixos, legenda, fonte)"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 8.2: Visualizing Data.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-2-visualizing-data",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "0f469455-7265-bbf3-f732-efada4b3bc27",
+   "topic_key": "estatistica.graficos_tabelas.leitura",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0008",
+   "slug": "estatistica-graficos-escalas-taxas-e-distorcoes",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gráficos e tabelas: escalas, eixos, taxas e gráficos enganosos",
+   "body_md": "## Ideia central\n\nUm gráfico pode estar com todos os números certos e, ainda assim, levar a uma conclusão errada. As distorções mais comuns vêm de **escalas** (eixo que não começa no zero, escalas diferentes em gráficos lado a lado), de **figuras** cujo tamanho não é proporcional ao valor e de **comparações sem a base adequada** (totais absolutos onde seriam necessárias taxas). A leitura crítica pergunta: a imagem mostra a diferença na proporção certa e a comparação é justa?\n\n## Explicação\n\n### Eixo vertical truncado\n\nEm gráficos de **colunas e barras**, o comprimento da barra representa o valor. Se o eixo começa, por exemplo, em 48 em vez de 0, as barras passam a representar apenas o excesso sobre 48, e diferenças pequenas parecem enormes. Em **gráficos de linhas**, começar o eixo acima de zero é aceitável e até necessário para ver variações, desde que a escala esteja clara; o que distorce é esconder essa escolha ou comparar gráficos com escalas diferentes.\n\n### Escala e proporção visual\n\n- **Figuras e pictogramas**: se um valor dobra e o desenho dobra em largura **e** em altura, a área quadruplica, e o leitor percebe um aumento muito maior que o real.\n- **Gráficos em três dimensões**: a perspectiva faz partes próximas parecerem maiores e dificulta comparar setores e barras.\n- **Intervalos irregulares no eixo do tempo**: se os anos marcados não estão igualmente espaçados, a inclinação da linha engana.\n- **Dois eixos verticais**: quando duas séries com escalas diferentes dividem o mesmo gráfico, o cruzamento das linhas não tem significado próprio; ele depende das escalas escolhidas.\n\n### Totais, proporções e taxas\n\nComparar totais absolutos entre grupos de tamanhos diferentes costuma enganar. Uma cidade grande quase sempre terá mais casos, mais acidentes e mais matrículas que uma pequena. Para comparar, usam-se **taxas**: casos por 100 mil habitantes, acidentes por milhão de quilômetros rodados, gasto por pessoa. A pergunta certa é \"qual o denominador apropriado?\".\n\n### Nível e variação\n\nNum gráfico de linhas, uma curva **subindo mais devagar** ainda está subindo. Quando o gráfico mostra a **taxa de variação** (por exemplo, inflação mensal), uma queda da linha significa que os preços sobem mais devagar, não que caíram. Confundir o gráfico do nível com o gráfico da variação é erro frequente.\n\n### Agregação e o paradoxo de Simpson\n\nUma comparação feita no total pode se inverter quando os dados são separados em grupos. Isso acontece quando os grupos têm composições diferentes e a variável de agrupamento influencia o resultado. É o **paradoxo de Simpson**: cada subgrupo aponta numa direção e o total aponta na outra.\n\n### Pontos percentuais em gráficos\n\nQuando o eixo já está em porcentagem (taxa de desemprego, por exemplo), uma diferença entre dois pontos do gráfico é medida em **pontos percentuais**. Uma variação relativa da taxa deve ser anunciada como tal.\n\n## Fórmulas e condições\n\n$$\\text{taxa por } 100\\,000 = \\frac{\\text{casos}}{\\text{população}} \\times 100\\,000 \\qquad \\text{razão de áreas} = (\\text{razão linear})^{2}$$\n\n**Condições**: compare grupos usando a mesma base (mesma unidade, mesmo período, mesma população de referência); em barras, o eixo deve partir do zero; em gráficos lado a lado, as escalas devem ser iguais ou estar explicitamente indicadas.\n\n## Exemplo resolvido\n\n### Exemplo 1: eixo truncado\n\nDois produtos têm índices de satisfação 50 e 52. Num gráfico de colunas com eixo começando em 48, as colunas medem 2 e 4 unidades, e a segunda parece o dobro da primeira. A diferença real é $\\frac{52 - 50}{50} = 4\\%$.\n\n### Exemplo 2: total ou taxa?\n\nCidade A: 120 casos de uma doença, população de 400 mil. Cidade B: 90 casos, população de 150 mil.\n\n$$\\text{A: } \\frac{120}{400\\,000} \\times 100\\,000 = 30 \\qquad \\text{B: } \\frac{90}{150\\,000} \\times 100\\,000 = 60$$\n\nA tem mais casos, mas B tem o dobro da taxa por 100 mil habitantes.\n\n### Exemplo 3: pictograma\n\nPara representar que uma produção dobrou, desenha-se uma caixa com o dobro da largura e o dobro da altura da original. A área fica $2^{2} = 4$ vezes maior. Se o desenho for de um objeto em perspectiva, o volume sugerido é $2^{3} = 8$ vezes maior. A representação correta multiplica só uma dimensão, ou repete o ícone duas vezes.\n\n### Exemplo 4: paradoxo de Simpson\n\nDados fictícios de recuperação de pacientes em dois hospitais:\n\n| Hospital | Casos leves | Casos graves | Total |\n|---|---|---|---|\n| A | 190 de 200 (95%) | 30 de 100 (30%) | 220 de 300 (73,3%) |\n| B | 288 de 300 (96%) | 105 de 300 (35%) | 393 de 600 (65,5%) |\n\nB tem taxa maior **nos dois grupos**, mas menor no total. A razão é a composição: metade dos pacientes de B são graves, contra um terço em A. Comparar só o total levaria à conclusão oposta à dos dados separados.\n\n### Exemplo 5: nível ou variação\n\nUm gráfico mostra a inflação mensal caindo de 0,8% para 0,3% em três meses. Os preços **continuaram subindo** nesse período, porém a um ritmo menor.\n\n## Aplicações práticas\n\n- Avaliação crítica de gráficos em reportagens, propagandas e relatórios.\n- Comparação de indicadores entre cidades, escolas ou empresas de tamanhos diferentes.\n- Questões que pedem para identificar a conclusão \"que pode ser tirada\" de um gráfico.\n\n## Erros comuns\n\n- Comparar alturas de barras sem verificar onde começa o eixo.\n- Tomar a área de uma figura como medida do valor quando o valor está numa só dimensão.\n- Comparar totais entre populações de tamanhos diferentes.\n- Ler uma queda na taxa de variação como queda do nível.\n- Tirar conclusões do total sem verificar se os subgrupos contam outra história.\n\n## Pontos importantes para provas\n\n- Antes de comparar, cheque o eixo, a unidade e o denominador.\n- Se a questão pergunta qual grupo \"tem mais\", verifique se ela quer o total ou a taxa.\n- Em afirmações sobre gráficos de variação percentual, distinga \"cresceu menos\" de \"diminuiu\".\n- Desconfie de conclusões causais tiradas apenas de um gráfico.\n\n## Em resumo\n\nA leitura crítica de gráficos verifica se a imagem respeita a proporção entre os valores e se a comparação usa a base correta. Eixos truncados em barras, figuras escaladas em duas dimensões, totais no lugar de taxas e dados agregados que escondem subgrupos são as fontes mais frequentes de conclusões enganosas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 8.2: Visualizing Data.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-2-visualizing-data",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 2.2: Histograms, Frequency Polygons, and Time Series Graphs.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IBGE Educa — Principais tipos de gráficos para a educação básica",
+     "citation": "Recurso para professores: gráficos de colunas, barras, setores e linhas; elementos de um gráfico (título, eixos, legenda e fonte).",
+     "url": "https://educa.ibge.gov.br/professores/educa-recursos/20773-tipos-de-graficos-no-ensino.html",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos tipos de grafico, uso recomendado de cada um e elementos obrigatorios (titulo, eixos, legenda, fonte)"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "0f469455-7265-bbf3-f732-efada4b3bc27",
+   "topic_key": "estatistica.graficos_tabelas.interpretacao_critica",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0009",
+   "slug": "estatistica-probabilidade-basica",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Probabilidade básica: espaço amostral, regras operatórias e independência",
+   "body_md": "## Ideia central\n\nProbabilidade mede, numa escala de 0 a 1, quão possível é um evento num experimento cujo resultado não se sabe de antemão. Os ingredientes são o **espaço amostral** (todos os resultados possíveis), os **eventos** (subconjuntos dele) e as **regras operatórias**: complemento, união e interseção. Dois conceitos que parecem parecidos e não são: eventos **mutuamente exclusivos** (não podem ocorrer juntos) e eventos **independentes** (a ocorrência de um não altera a probabilidade do outro).\n\n## Explicação\n\n### Experimento, espaço amostral e evento\n\nUm **experimento aleatório** pode ser repetido em condições semelhantes, e seu resultado varia. O **espaço amostral** $\\Omega$ reúne todos os resultados possíveis. Um **evento** é qualquer subconjunto de $\\Omega$: \"sair número par no dado\" é o evento $\\{2, 4, 6\\}$.\n\n### Probabilidade clássica (equiprobabilidade)\n\nSe os resultados de $\\Omega$ são finitos e **igualmente prováveis**:\n\n$$P(A) = \\frac{\\text{número de resultados favoráveis a } A}{\\text{número de resultados possíveis}}$$\n\nA condição de equiprobabilidade é essencial. A soma de dois dados vai de 2 a 12, mas esses 11 valores **não** são igualmente prováveis; o espaço equiprovável é o dos 36 pares ordenados.\n\n### Interpretação frequentista\n\nQuando não há simetria, a probabilidade pode ser estimada pela **frequência relativa** em muitas repetições. Com o aumento do número de repetições, a frequência relativa tende a se estabilizar em torno da probabilidade (lei dos grandes números). Isso **não** quer dizer que resultados passados \"compensem\" os futuros: depois de cinco caras seguidas numa moeda honesta, a probabilidade de cara no lançamento seguinte continua 1/2.\n\n### Propriedades básicas\n\n- $0 \\le P(A) \\le 1$; $P(\\Omega) = 1$; $P(\\varnothing) = 0$.\n- **Complemento**: $P(\\bar{A}) = 1 - P(A)$. É o caminho mais curto para problemas com \"pelo menos um\".\n- **União**: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. A interseção é subtraída porque foi contada duas vezes.\n\n### Mutuamente exclusivos\n\n$A$ e $B$ são **mutuamente exclusivos** (disjuntos) se $A \\cap B = \\varnothing$. Então $P(A \\cup B) = P(A) + P(B)$.\n\n### Independentes\n\n$A$ e $B$ são **independentes** se\n\n$$P(A \\cap B) = P(A) \\cdot P(B)$$\n\nIntuitivamente, saber que $A$ ocorreu não muda a probabilidade de $B$. Isso costuma valer para repetições de um experimento com reposição ou para mecanismos fisicamente separados, mas deve ser justificado ou verificado, não presumido.\n\n### Por que exclusivos não são independentes\n\nSe $A$ e $B$ têm probabilidade positiva e são mutuamente exclusivos, saber que $A$ ocorreu garante que $B$ **não** ocorreu. Então eles são fortemente **dependentes**: $P(A \\cap B) = 0$, mas $P(A) \\cdot P(B)$ é positivo. As duas propriedades só valem ao mesmo tempo se um dos eventos tiver probabilidade zero.\n\n### Probabilidade condicional (noção)\n\n$P(B \\mid A)$ é a probabilidade de $B$ sabendo que $A$ ocorreu: $P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}$, com $P(A)$ positivo. Independência equivale a $P(B \\mid A) = P(B)$. O aprofundamento, com o teorema de Bayes, é tema próprio.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| Resultados equiprováveis | $P(A) = \\frac{n(A)}{n(\\Omega)}$ |\n| Complemento | $P(\\bar{A}) = 1 - P(A)$ |\n| União geral | $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ |\n| Exclusivos | $P(A \\cup B) = P(A) + P(B)$ |\n| Independentes | $P(A \\cap B) = P(A)\\,P(B)$ |\n\n**Condições**: a fórmula clássica exige resultados igualmente prováveis; a regra do produto simples exige independência; a regra da soma simples exige exclusão mútua.\n\n## Exemplo resolvido\n\n### Exemplo 1: soma dos dados\n\nDois dados honestos são lançados. Dos 36 pares ordenados, 6 têm soma 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Logo $P(\\text{soma } 7) = \\frac{6}{36} = \\frac{1}{6}$.\n\n### Exemplo 2: pelo menos um seis\n\nNos mesmos dois dados, nenhum seis ocorre em $5 \\times 5 = 25$ pares. Pelo complemento:\n\n$$P(\\text{pelo menos um } 6) = 1 - \\frac{25}{36} = \\frac{11}{36}$$\n\n### Exemplo 3: independentes e não exclusivos\n\n$A$: \"primeiro dado par\"; $B$: \"segundo dado par\". $P(A) = P(B) = \\frac{1}{2}$ e $P(A \\cap B) = \\frac{9}{36} = \\frac{1}{4} = P(A)\\,P(B)$. São independentes, e não são exclusivos, porque podem ocorrer juntos.\n\n### Exemplo 4: tabela e união\n\nNum grupo fictício de 200 pessoas, 120 bebem café, 70 bebem chá e 40 bebem os dois. Sorteando uma pessoa:\n\n$$P(\\text{café ou chá}) = \\frac{120 + 70 - 40}{200} = \\frac{150}{200} = 0{,}75$$\n\nA probabilidade de não beber nenhum dos dois é $1 - 0{,}75 = 0{,}25$.\n\n### Exemplo 5: componentes em série e em paralelo\n\nUm sistema tem dois componentes que funcionam de forma independente, com probabilidades de funcionar 0,90 e 0,95.\n\n- Em **série** (o sistema funciona só se os dois funcionam): $0{,}90 \\times 0{,}95 = 0{,}855$.\n- Em **paralelo** (basta um funcionar): $1 - 0{,}10 \\times 0{,}05 = 0{,}995$.\n\nSe os componentes não fossem independentes (por exemplo, uma mesma falha de energia derrubando os dois), essas contas não valeriam.\n\n## Aplicações práticas\n\n- Avaliação de riscos e de confiabilidade de sistemas.\n- Interpretação de chances em jogos, sorteios e pesquisas.\n- Base para distribuições de probabilidade e para inferência estatística.\n\n## Erros comuns\n\n- Aplicar a fórmula clássica a resultados que não são igualmente prováveis.\n- Somar probabilidades de eventos que não são exclusivos sem subtrair a interseção.\n- Multiplicar probabilidades de eventos sem verificar a independência.\n- Achar que eventos exclusivos são independentes.\n- Acreditar que resultados passados de um processo independente alteram os próximos.\n\n## Pontos importantes para provas\n\n- \"Pelo menos um\" quase sempre se resolve pelo complemento.\n- \"E\" com independência vira produto; \"ou\" vira soma menos interseção.\n- Ao listar o espaço amostral, use pares ordenados quando os objetos forem distinguíveis.\n- Se a questão diz \"sabendo que\", trata-se de probabilidade condicional.\n\n## Em resumo\n\nProbabilidade organiza a incerteza a partir do espaço amostral e de poucas regras: complemento, união e, para eventos independentes, produto. Exclusão mútua e independência são conceitos distintos: eventos exclusivos com probabilidade positiva são sempre dependentes. Cada fórmula vale sob uma condição, e verificar essa condição é parte da resolução.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 3.1: Terminology.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 3.2: Independent and Mutually Exclusive Events.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "d41ce747-3446-d674-9dbf-f0a7cf2f58de",
+   "topic_key": "estatistica.probabilidade_basica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0010",
+   "slug": "estatistica-distribuicao-binomial-e-normal",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "avancado",
+   "title": "Distribuições binomial e normal: hipóteses, cálculo e padronização",
+   "body_md": "## Ideia central\n\nA **distribuição binomial** conta o número de sucessos em $n$ tentativas independentes, cada uma com a mesma probabilidade de sucesso $p$. A **distribuição normal** é um modelo contínuo, em forma de sino, descrito pela média $\\mu$ e pelo desvio padrão $\\sigma$. A primeira é discreta e exata sob hipóteses bem definidas; a segunda é um modelo que se ajusta bem a muitas variáveis, mas **não** a todas. A padronização $z = \\frac{x - \\mu}{\\sigma}$ permite usar uma única tabela para qualquer normal.\n\n## Explicação\n\n### Hipóteses da binomial\n\nUma variável $X$ tem distribuição binomial com parâmetros $n$ e $p$ quando:\n\n1. há um número **fixo** $n$ de tentativas;\n2. cada tentativa tem **dois resultados** possíveis, chamados sucesso e fracasso;\n3. as tentativas são **independentes**;\n4. a probabilidade de sucesso $p$ é a **mesma** em todas as tentativas.\n\nSe alguma hipótese falha, o modelo binomial deixa de ser exato. Um caso clássico é sortear **sem reposição** de um grupo pequeno: a probabilidade muda a cada retirada, e o modelo adequado é outro (hipergeométrico). Quando a população é muito maior que a amostra, a binomial costuma ser uma boa aproximação.\n\n### Fórmula e parâmetros\n\n$$P(X = k) = \\binom{n}{k} p^{k} (1 - p)^{n - k}, \\quad k = 0, 1, \\ldots, n$$\n\nO coeficiente $\\binom{n}{k}$ conta em quantas posições os $k$ sucessos podem aparecer; o produto das potências é a probabilidade de cada uma dessas sequências. Média e variância:\n\n$$E(X) = np \\qquad \\operatorname{Var}(X) = np(1 - p)$$\n\n### A distribuição normal\n\nUma variável normal tem densidade simétrica em torno de $\\mu$, com pontos de inflexão em $\\mu \\pm \\sigma$. Probabilidades correspondem a **áreas** sob a curva; a probabilidade de um valor exato é zero. A regra empírica resume a forma:\n\n- cerca de 68% dos valores entre $\\mu - \\sigma$ e $\\mu + \\sigma$;\n- cerca de 95% entre $\\mu - 2\\sigma$ e $\\mu + 2\\sigma$;\n- cerca de 99,7% entre $\\mu - 3\\sigma$ e $\\mu + 3\\sigma$.\n\n### Padronização\n\nO **escore** $z = \\frac{x - \\mu}{\\sigma}$ diz quantos desvios padrão $x$ está acima (positivo) ou abaixo (negativo) da média. A variável $Z$ assim obtida tem média 0 e desvio padrão 1, e suas probabilidades acumuladas $\\Phi(z) = P(Z \\le z)$ estão tabeladas. Pela simetria, $\\Phi(-z) = 1 - \\Phi(z)$.\n\n### Nem tudo é normal\n\nMuitas variáveis reais são **assimétricas** (renda, tempo de espera, valor de sinistros), têm caudas mais pesadas ou são limitadas (não podem ser negativas). Usar a normal nesses casos pode subestimar valores extremos. Antes de usar o modelo, vale olhar um histograma dos dados ou verificar se o enunciado afirma a normalidade.\n\n### Aproximação da binomial pela normal\n\nCom $n$ grande e $p$ não muito próximo de 0 ou de 1, a binomial se aproxima de uma normal com $\\mu = np$ e $\\sigma = \\sqrt{np(1 - p)}$. Um critério prático comum é exigir $np$ e $n(1 - p)$ suficientemente grandes (os livros usam limites como 5 ou 10). Como a binomial é discreta, a **correção de continuidade** (somar ou subtrair 0,5) melhora a aproximação.\n\n## Fórmulas e condições\n\n| Modelo | Probabilidade | Média | Desvio padrão |\n|---|---|---|---|\n| Binomial | $\\binom{n}{k}p^{k}(1-p)^{n-k}$ | $np$ | $\\sqrt{np(1-p)}$ |\n| Normal | área sob a curva; $z = \\frac{x - \\mu}{\\sigma}$ | $\\mu$ | $\\sigma$ |\n\n**Condições**: binomial exige $n$ fixo, dois resultados, independência e $p$ constante; normal exige que o modelo seja adequado aos dados, o que deve ser justificado.\n\n## Exemplo resolvido\n\n### Exemplo 1: chute numa prova\n\nUma prova tem 10 questões de 4 alternativas, e um candidato chuta todas ao acaso. $X \\sim \\text{Bin}(10;\\,0{,}25)$:\n\n$$P(X = 3) = \\binom{10}{3} 0{,}25^{3}\\,0{,}75^{7} \\approx 0{,}2503$$\n\n$$P(X \\ge 1) = 1 - 0{,}75^{10} \\approx 0{,}9437$$\n\nMédia: $10 \\times 0{,}25 = 2{,}5$ acertos; desvio padrão $\\sqrt{10 \\cdot 0{,}25 \\cdot 0{,}75} \\approx 1{,}37$. A probabilidade de acertar 6 ou mais só no chute é de cerca de 0,0197.\n\n### Exemplo 2: normal e regra empírica\n\nAlturas de um grupo seguem aproximadamente uma normal com $\\mu = 170$ cm e $\\sigma = 8$ cm.\n\n- $P(X > 186)$: $z = \\frac{186 - 170}{8} = 2$; $P(Z > 2) \\approx 0{,}0228$ (a regra empírica dá cerca de 2,5%).\n- $P(162 \\le X \\le 178)$: $z$ entre $-1$ e $1$; probabilidade de cerca de 0,6827.\n- $P(X \\le 158)$: $z = -1{,}5$; $\\Phi(-1{,}5) \\approx 0{,}0668$.\n\n### Exemplo 3: percentil\n\nQual altura separa os 10% mais altos? Procura-se $z$ com $\\Phi(z) = 0{,}90$, que é $z \\approx 1{,}2816$. Então $x = 170 + 1{,}2816 \\times 8 \\approx 180{,}3$ cm.\n\n### Exemplo 4: aproximação normal\n\nUma moeda honesta é lançada 100 vezes. Qual a probabilidade de 60 caras ou mais? Exata (binomial): cerca de 0,0284. Pela normal com $\\mu = 50$ e $\\sigma = 5$:\n\n- com correção de continuidade, $P\\left(Z \\ge \\frac{59{,}5 - 50}{5}\\right) = P(Z \\ge 1{,}9) \\approx 0{,}0287$;\n- sem correção, $P(Z \\ge 2) \\approx 0{,}0228$.\n\nA correção aproxima bem o valor exato.\n\n## Aplicações práticas\n\n- Controle de qualidade: número de peças defeituosas numa amostra.\n- Avaliação de desempenho ao acaso em testes de múltipla escolha.\n- Medidas físicas e erros de medição que se aproximam da normal.\n- Base para intervalos de confiança e testes de hipóteses.\n\n## Erros comuns\n\n- Usar a binomial em sorteios sem reposição de grupos pequenos.\n- Esquecer o coeficiente $\\binom{n}{k}$ e calcular só $p^{k}(1-p)^{n-k}$.\n- Tratar qualquer variável como normal sem justificativa.\n- Errar o sinal de $z$ ou o lado da tabela (área à esquerda versus à direita).\n- Calcular a probabilidade de um valor exato numa distribuição contínua como se fosse positiva.\n\n## Pontos importantes para provas\n\n- Antes de aplicar a binomial, confira as quatro hipóteses no enunciado.\n- \"Pelo menos um sucesso\": $1 - (1 - p)^{n}$.\n- Desenhe a curva normal e sombreie a área pedida antes de consultar a tabela.\n- Memorize a regra 68-95-99,7 para estimativas rápidas.\n\n## Em resumo\n\nA binomial modela contagens de sucessos em tentativas independentes com probabilidade constante; tem média $np$ e variância $np(1-p)$. A normal é um modelo contínuo simétrico, usado com a padronização $z$ e a tabela de $\\Phi$. Ambas dependem de hipóteses, e a normal, em particular, não descreve toda variável real.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 4.3: Binomial Distribution.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferidas tambem as caracteristicas do experimento binomial listadas na pagina"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 6.1: The Standard Normal Distribution.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-1-the-standard-normal-distribution",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferidos tambem escore z e regra empirica 68-95-99,7"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 6.2: Using the Normal Distribution.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-2-using-the-normal-distribution",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "d69dcc22-e9ec-2d48-e0b5-e18fe0504084",
+   "topic_key": "estatistica.distribuicoes.binomial_normal",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0011",
+   "slug": "estatistica-amostragem-e-inferencia",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Amostragem e inferência: métodos de amostragem, viés e intervalos de confiança",
+   "body_md": "## Ideia central\n\nRaramente se observa uma população inteira. Estuda-se uma **amostra** e, a partir dela, faz-se **inferência** sobre a população. Isso só funciona bem se a amostra for obtida por um método que evite **viés** e se a incerteza da estimativa for quantificada. O **intervalo de confiança** expressa essa incerteza; sua interpretação correta se refere ao **método** de construção, e não à probabilidade de um intervalo específico conter o parâmetro.\n\n## Explicação\n\n### População, amostra, parâmetro e estatística\n\n- **População**: conjunto de todos os elementos de interesse.\n- **Amostra**: parte da população efetivamente observada.\n- **Parâmetro**: característica numérica da população (média $\\mu$, proporção $p$). É fixo, porém em geral desconhecido.\n- **Estatística**: valor calculado na amostra (média amostral $\\bar{x}$, proporção amostral $\\hat{p}$). Varia de uma amostra para outra.\n\n### Métodos de amostragem\n\n| Método | Como funciona |\n|---|---|\n| Aleatória simples | Todo subconjunto de tamanho $n$ tem a mesma chance de ser escolhido |\n| Sistemática | Escolhe-se um início aleatório e depois um elemento a cada $k$ de uma lista |\n| Estratificada | Divide-se a população em grupos homogêneos (estratos) e sorteia-se dentro de cada um |\n| Por conglomerados | Sorteiam-se grupos inteiros (bairros, escolas) e observam-se todos ou parte de seus elementos |\n| Por conveniência | Usam-se os elementos mais fáceis de alcançar; não é probabilística |\n\nA estratificação melhora a precisão quando os estratos diferem entre si; os conglomerados reduzem custo, geralmente com alguma perda de precisão.\n\n### Erro amostral e viés\n\n- **Erro amostral**: diferença natural entre a estatística e o parâmetro, causada pelo acaso de quem entrou na amostra. Diminui com amostras maiores e pode ser quantificado.\n- **Viés**: erro **sistemático**, que empurra os resultados sempre na mesma direção. Exemplos: amostras por conveniência, autosseleção (enquetes em que só responde quem quer), não resposta concentrada em certos grupos, perguntas que induzem a resposta. Aumentar o tamanho de uma amostra enviesada **não** corrige o viés.\n\n### Distribuição amostral e erro padrão\n\nSe fosse possível repetir a amostragem muitas vezes, as médias amostrais formariam uma distribuição centrada em $\\mu$, com desvio padrão $\\frac{\\sigma}{\\sqrt{n}}$, chamado **erro padrão**. Para $n$ grande, essa distribuição se aproxima de uma normal mesmo que a população não seja normal (teorema central do limite), desde que a população não seja extremamente assimétrica ou tenha caudas muito pesadas.\n\n### Intervalo de confiança\n\nCom $\\sigma$ conhecido e as condições acima, um intervalo de confiança de 95% para $\\mu$ é\n\n$$\\bar{x} \\pm 1{,}96 \\cdot \\frac{\\sigma}{\\sqrt{n}}$$\n\nPara uma proporção, com $n$ grande:\n\n$$\\hat{p} \\pm 1{,}96 \\sqrt{\\frac{\\hat{p}(1 - \\hat{p})}{n}}$$\n\nA parcela somada e subtraída é a **margem de erro**. Quando $\\sigma$ é desconhecido e estimado pelo desvio padrão amostral, usa-se a distribuição $t$ de Student no lugar de $z$, o que alarga o intervalo em amostras pequenas.\n\n### Como interpretar\n\nO parâmetro é fixo; o que varia é o intervalo, que depende da amostra. \"Confiança de 95%\" significa que o **procedimento**, aplicado a muitas amostras, produz intervalos que contêm o parâmetro em cerca de 95% das vezes. Depois que um intervalo foi calculado, ele contém ou não contém o parâmetro; a frase \"há 95% de probabilidade de $\\mu$ estar entre 50,04 e 53,96\" não é a interpretação frequentista correta.\n\nA margem de erro cobre apenas o erro amostral; ela **não** cobre vieses de seleção, de resposta ou de medição.\n\n### Tamanho da amostra\n\nComo a margem de erro é proporcional a $\\frac{1}{\\sqrt{n}}$, para reduzir a margem pela metade é preciso **quadruplicar** a amostra. Para a média, $n = \\left(\\frac{z\\,\\sigma}{E}\\right)^{2}$.\n\n## Fórmulas e condições\n\n| Objetivo | Fórmula |\n|---|---|\n| Erro padrão da média | $\\frac{\\sigma}{\\sqrt{n}}$ |\n| IC para $\\mu$ ($\\sigma$ conhecido) | $\\bar{x} \\pm z \\frac{\\sigma}{\\sqrt{n}}$ |\n| IC para $p$ | $\\hat{p} \\pm z \\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}$ |\n| Tamanho para margem $E$ | $n = \\left(\\frac{z\\,\\sigma}{E}\\right)^{2}$ |\n\nValores usuais de $z$: 1,645 (90%), 1,96 (95%), 2,576 (99%).\n\n**Condições**: amostra aleatória; observações independentes; população normal ou $n$ suficientemente grande; para proporções, número de sucessos e de fracassos na amostra não muito pequeno.\n\n## Exemplo resolvido\n\n### Exemplo 1: intervalo para a média\n\nUma amostra aleatória de $n = 100$ medidas tem $\\bar{x} = 52$; o desvio padrão populacional é conhecido, $\\sigma = 10$. Erro padrão: $\\frac{10}{10} = 1$. Intervalo de 95%:\n\n$$52 \\pm 1{,}96 \\Rightarrow [50{,}04;\\ 53{,}96]$$\n\n### Exemplo 2: pesquisa de opinião\n\nNuma amostra aleatória de 1 000 pessoas, 42% aprovam uma proposta. Margem de erro com 95% de confiança:\n\n$$1{,}96 \\sqrt{\\frac{0{,}42 \\cdot 0{,}58}{1000}} \\approx 0{,}031$$\n\nCerca de 3,1 pontos percentuais; intervalo aproximado de 38,9% a 45,1%.\n\n### Exemplo 3: tamanho da amostra\n\nQuantas observações são necessárias para estimar uma média com margem de 1 unidade, 95% de confiança e $\\sigma = 10$?\n\n$$n = \\left(\\frac{1{,}96 \\times 10}{1}\\right)^{2} \\approx 384{,}2 \\Rightarrow n = 385$$\n\nArredonda-se **para cima**, para garantir a margem desejada.\n\n### Exemplo 4: amostra grande e enviesada\n\nUma enquete on-line recebe 50 mil respostas voluntárias sobre um serviço. Apesar do tamanho, respondem principalmente as pessoas mais interessadas ou insatisfeitas, e a amostra não representa os usuários em geral. Nenhuma fórmula de margem de erro corrige esse viés de autosseleção.\n\n## Aplicações práticas\n\n- Pesquisas eleitorais e de opinião, que divulgam margem de erro e nível de confiança.\n- Controle de qualidade por amostragem em linhas de produção.\n- Pesquisas domiciliares de órgãos oficiais de estatística.\n\n## Erros comuns\n\n- Achar que amostra grande dispensa aleatoriedade.\n- Confundir parâmetro (fixo) com estatística (variável).\n- Interpretar 95% como a probabilidade de um intervalo já calculado conter o parâmetro.\n- Achar que a margem de erro cobre todo tipo de erro.\n- Arredondar para baixo o tamanho de amostra calculado.\n\n## Pontos importantes para provas\n\n- Identifique o método de amostragem pela descrição: sorteio geral, por grupos, por estratos, a cada $k$.\n- Margem de erro em pesquisas de proporção é dada em pontos percentuais.\n- Dobrar a amostra não reduz a margem pela metade; é preciso quadruplicar.\n- Aumentar o nível de confiança, mantendo $n$, aumenta a margem.\n\n## Em resumo\n\nInferência estatística parte de uma amostra para dizer algo sobre a população. A qualidade depende do método de amostragem, que deve evitar viés, e a incerteza é medida pelo erro padrão e expressa em intervalos de confiança. A confiança se refere ao procedimento repetido, e a margem de erro não protege contra vieses.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 1.2: Data, Sampling, and Variation in Data and Sampling.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 8.1: A Single Population Mean using the Normal Distribution.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferido tambem que a pagina interpreta o nivel de confianca pela proporcao de intervalos, em amostras repetidas, que contem o parametro"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "6a437235-3be0-2280-4dee-fccb3746bb05",
+   "topic_key": "estatistica.amostragem_inferencia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0012",
+   "slug": "estatistica-correlacao",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Correlação: diagrama de dispersão, coeficiente de Pearson e causalidade",
+   "body_md": "## Ideia central\n\n**Correlação** descreve se duas variáveis quantitativas variam juntas e com que intensidade. O ponto de partida é o **diagrama de dispersão**; o resumo numérico mais usado é o **coeficiente de correlação linear de Pearson**, $r$, que vai de $-1$ a $1$ e mede apenas a força de uma relação **linear**. Correlação, por si só, **não** prova que uma variável cause a outra.\n\n## Explicação\n\n### Diagrama de dispersão\n\nCada observação vira um ponto $(x, y)$. Ao olhar a nuvem de pontos, observe:\n\n- **direção**: positiva (os dois crescem juntos), negativa (um cresce enquanto o outro diminui) ou nenhuma;\n- **forma**: linear, curva, em grupos separados;\n- **intensidade**: quão próximos os pontos estão de uma linha;\n- **valores atípicos**: pontos muito afastados do padrão.\n\nO gráfico deve vir antes do número: dois conjuntos de dados muito diferentes podem ter o mesmo $r$.\n\n### Coeficiente de Pearson\n\n$$r = \\frac{\\sum (x_{i} - \\bar{x})(y_{i} - \\bar{y})}{\\sqrt{\\sum (x_{i} - \\bar{x})^{2} \\cdot \\sum (y_{i} - \\bar{y})^{2}}}$$\n\nO numerador soma produtos de desvios: pontos acima da média nas duas variáveis, ou abaixo nas duas, contribuem positivamente; pontos com desvios de sinais opostos contribuem negativamente.\n\n### Propriedades\n\n- $-1 \\le r \\le 1$. Os extremos ocorrem só quando todos os pontos estão exatamente sobre uma reta.\n- O sinal indica a direção; o valor absoluto indica a intensidade **linear**.\n- $r$ não tem unidade e não muda se as variáveis forem trocadas de lugar.\n- $r$ não muda com transformações lineares de escala positivas (converter centímetros em metros, ou graus Celsius em Fahrenheit).\n- $r$ próximo de zero significa ausência de relação **linear**, não ausência de relação: uma relação em forma de parábola pode ter $r = 0$.\n- $r$ é sensível a **valores atípicos**: um único ponto pode criar ou destruir uma correlação aparente.\n\nClassificações verbais (\"fraca\", \"moderada\", \"forte\") variam entre autores e áreas; o que importa é interpretar o valor junto com o gráfico e o contexto.\n\n### Correlação não é causalidade\n\nUma correlação pode surgir por vários motivos:\n\n- **causa direta**: $x$ influencia $y$;\n- **causalidade reversa**: $y$ influencia $x$;\n- **variável de confusão**: uma terceira variável influencia as duas;\n- **coincidência**: séries que crescem no mesmo período por razões diferentes, ou acaso em amostras pequenas.\n\nPara sustentar uma relação de causa, são necessários desenhos de estudo adequados (experimentos controlados, por exemplo) e conhecimento do mecanismo, não apenas um $r$ alto.\n\n### Significância (noção)\n\nEm amostras pequenas, valores altos de $r$ podem surgir por acaso. Existem testes estatísticos que verificam se a correlação observada é compatível com correlação nula na população; eles dependem do tamanho da amostra e de hipóteses sobre os dados.\n\n## Fórmulas e condições\n\n$$r = \\frac{S_{xy}}{\\sqrt{S_{xx}\\,S_{yy}}}, \\quad S_{xy} = \\sum (x_{i} - \\bar{x})(y_{i} - \\bar{y}), \\quad S_{xx} = \\sum (x_{i} - \\bar{x})^{2}, \\quad S_{yy} = \\sum (y_{i} - \\bar{y})^{2}$$\n\n**Condições**: variáveis quantitativas medidas nas mesmas unidades de observação; $r$ só resume adequadamente relações aproximadamente lineares; examinar o gráfico e os valores atípicos antes de interpretar.\n\n## Exemplo resolvido\n\n### Exemplo 1: calculando $r$\n\nHoras de estudo semanais ($x$) e nota num simulado ($y$) de cinco estudantes fictícios:\n\n| $x$ | $y$ | $x - \\bar{x}$ | $y - \\bar{y}$ | Produto |\n|---|---|---|---|---|\n| 1 | 52 | $-2$ | $-8$ | 16 |\n| 2 | 55 | $-1$ | $-5$ | 5 |\n| 3 | 61 | 0 | 1 | 0 |\n| 4 | 64 | 1 | 4 | 4 |\n| 5 | 68 | 2 | 8 | 16 |\n\nMédias: $\\bar{x} = 3$ e $\\bar{y} = 60$. Somas: $S_{xy} = 41$, $S_{xx} = 10$, $S_{yy} = 170$.\n\n$$r = \\frac{41}{\\sqrt{10 \\times 170}} \\approx 0{,}994$$\n\nCorrelação positiva e muito próxima de 1 nesses dados. Com apenas cinco estudantes, isso descreve a amostra; não autoriza dizer que cada hora a mais \"causa\" um aumento fixo da nota.\n\n### Exemplo 2: relação forte com $r = 0$\n\nPontos $(-2, 4)$, $(-1, 1)$, $(0, 0)$, $(1, 1)$, $(2, 4)$, que seguem exatamente $y = x^{2}$. O cálculo dá $r = 0$: há relação perfeita, mas ela não é linear.\n\n### Exemplo 3: efeito de um ponto atípico\n\nAcrescentando ao Exemplo 1 um sexto estudante com 6 horas e nota 30, $r$ passa de cerca de 0,994 para cerca de $-0{,}27$. Um único ponto inverteu o sinal. Antes de calcular, é preciso investigar se o ponto é erro de registro, caso especial ou dado legítimo.\n\n### Exemplo 4: variável de confusão\n\nEm dados fictícios de uma cidade litorânea, as vendas mensais de sorvete e o número de atendimentos de salva-vidas têm correlação positiva alta. Nenhuma das duas causa a outra: ambas aumentam nos meses quentes, quando mais pessoas vão à praia. A temperatura é a variável de confusão.\n\n## Aplicações práticas\n\n- Exploração inicial de relações em pesquisas sociais, econômicas e de saúde.\n- Leitura crítica de notícias que anunciam que \"X está associado a Y\".\n- Etapa anterior à construção de modelos de regressão.\n\n## Erros comuns\n\n- Concluir causalidade a partir de correlação.\n- Interpretar $r = 0$ como ausência de qualquer relação.\n- Calcular $r$ sem olhar o diagrama de dispersão.\n- Ignorar o efeito de um ou dois pontos atípicos.\n- Comparar valores de $r$ entre estudos de amostras muito pequenas como se fossem precisos.\n\n## Pontos importantes para provas\n\n- O sinal de $r$ indica a direção; o módulo, a intensidade linear.\n- $r$ não muda com mudança de unidade (transformação linear positiva) nem com a troca de $x$ por $y$.\n- Afirmações do tipo \"a correlação prova que\" quase sempre são falsas nas alternativas.\n- Gráficos de dispersão com padrão curvo indicam que $r$ não resume bem a relação.\n\n## Em resumo\n\nCorrelação descreve a associação entre duas variáveis quantitativas. O coeficiente de Pearson mede a intensidade da relação linear, é sensível a valores atípicos e não detecta relações curvas. Associação não é causa: causalidade reversa, variáveis de confusão e coincidências explicam muitas correlações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.2: Scatter Plots.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-2-scatter-plots",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.3: The Regression Equation.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.6: Outliers.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-6-outliers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "867ec02f-03d8-7e1d-c218-1a9a4f99ee31",
+   "topic_key": "estatistica.correlacao_regressao.correlacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-estatistica-0013",
+   "slug": "estatistica-regressao-linear-simples",
+   "subject": "estatistica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Regressão linear simples: reta de mínimos quadrados, resíduos, R² e extrapolação",
+   "body_md": "## Ideia central\n\nA **regressão linear simples** ajusta aos dados uma reta $\\hat{y} = a + b\\,x$ que serve para descrever como a variável resposta $y$ muda, em média, quando a variável explicativa $x$ muda. A reta de **mínimos quadrados** é a que torna mínima a soma dos quadrados dos **resíduos** (diferenças entre o valor observado e o previsto). O **coeficiente de determinação** $R^{2}$ diz que fração da variação de $y$ a reta explica. Previsões fora da faixa observada de $x$ (**extrapolação**) são arriscadas.\n\n## Explicação\n\n### A reta de mínimos quadrados\n\nCom $n$ pares $(x_{i}, y_{i})$, os coeficientes são\n\n$$b = \\frac{\\sum (x_{i} - \\bar{x})(y_{i} - \\bar{y})}{\\sum (x_{i} - \\bar{x})^{2}} = r \\cdot \\frac{s_{y}}{s_{x}} \\qquad a = \\bar{y} - b\\,\\bar{x}$$\n\nConsequências diretas: a reta sempre passa pelo ponto $(\\bar{x}, \\bar{y})$, e a soma dos resíduos é zero.\n\n### Interpretação dos coeficientes\n\n- **Inclinação** $b$: variação **média** prevista em $y$ quando $x$ aumenta uma unidade, na unidade de $y$ por unidade de $x$.\n- **Intercepto** $a$: valor previsto de $y$ quando $x = 0$. Só tem interpretação prática se $x = 0$ fizer sentido e estiver próximo dos dados observados; muitas vezes é apenas um parâmetro de ajuste.\n\n### Resíduos\n\nO resíduo de cada ponto é $e_{i} = y_{i} - \\hat{y}_{i}$. Um **gráfico de resíduos** contra $x$ deve parecer uma nuvem sem padrão. Padrões em curva indicam que a relação não é linear; resíduos que se abrem em leque indicam variação desigual; um resíduo muito grande aponta um possível valor atípico.\n\n### Coeficiente de determinação\n\n$$R^{2} = 1 - \\frac{\\sum e_{i}^{2}}{\\sum (y_{i} - \\bar{y})^{2}}$$\n\nNa regressão linear simples, $R^{2} = r^{2}$. Um $R^{2}$ de 0,80 significa que 80% da variação de $y$ em torno da média é explicada pela relação linear com $x$ **nesses dados**. $R^{2}$ alto não garante que o modelo seja adequado (o gráfico de resíduos pode mostrar curvatura), nem que $x$ cause $y$.\n\n### Interpolação e extrapolação\n\nPrever $y$ para um $x$ **dentro** da faixa observada é interpolação. Prever **fora** dela é extrapolação: nada garante que a relação linear continue valendo longe dos dados. A extrapolação pode produzir valores absurdos (negativos, impossíveis) ou simplesmente errados.\n\n### Valores atípicos e pontos influentes\n\nUm ponto com $x$ muito afastado dos demais pode \"puxar\" a reta e mudar bastante a inclinação; é um **ponto influente**. Um ponto com resíduo grande é um **valor atípico** em $y$. Em ambos os casos, investigue a origem antes de decidir: pode ser erro de medida, um caso de outra natureza ou um dado legítimo que revela limites do modelo.\n\n### Regressão de $y$ em $x$ não é a inversa\n\nA reta que prevê $y$ a partir de $x$ não é, em geral, a mesma reta usada para prever $x$ a partir de $y$. Só coincidem se $|r| = 1$.\n\n### Limites do modelo linear\n\nO modelo supõe relação aproximadamente linear, observações independentes e variação dos resíduos semelhante ao longo de $x$. Para inferência (intervalos e testes sobre a inclinação), costuma-se supor também resíduos aproximadamente normais. Quando essas hipóteses falham, transformações das variáveis ou outros modelos podem ser necessários.\n\n## Fórmulas e condições\n\n| Item | Fórmula |\n|---|---|\n| Inclinação | $b = \\frac{S_{xy}}{S_{xx}} = r \\frac{s_{y}}{s_{x}}$ |\n| Intercepto | $a = \\bar{y} - b\\,\\bar{x}$ |\n| Previsão | $\\hat{y} = a + b\\,x$ |\n| Resíduo | $e_{i} = y_{i} - \\hat{y}_{i}$ |\n| Determinação | $R^{2} = r^{2}$ (regressão simples) |\n\n**Condições**: relação aproximadamente linear; previsões preferencialmente dentro da faixa observada de $x$; verificação dos resíduos e de pontos influentes.\n\n## Exemplo resolvido\n\nDados fictícios de cinco apartamentos de um mesmo bairro: área $x$ (m²) e aluguel mensal $y$ (reais).\n\n| $x$ | 40 | 50 | 60 | 70 | 80 |\n|---|---|---|---|---|---|\n| $y$ | 1 200 | 1 350 | 1 600 | 1 700 | 1 900 |\n\n### Exemplo 1: ajustando a reta\n\n$\\bar{x} = 60$ e $\\bar{y} = 1550$. $S_{xy} = 17\\,500$ e $S_{xx} = 1\\,000$.\n\n$$b = \\frac{17\\,500}{1\\,000} = 17{,}5 \\qquad a = 1550 - 17{,}5 \\times 60 = 500$$\n\n$$\\hat{y} = 500 + 17{,}5\\,x$$\n\nInterpretação: nesses dados, cada metro quadrado a mais está associado, em média, a 17,50 reais a mais de aluguel. O intercepto 500 (aluguel de um apartamento de 0 m²) não tem significado prático.\n\n### Exemplo 2: resíduos e $R^{2}$\n\nPrevisões: 1 200; 1 375; 1 550; 1 725; 1 900. Resíduos: 0; $-25$; 50; $-25$; 0 (soma zero). Com $S_{yy} = 310\\,000$ e soma dos quadrados dos resíduos igual a 3 750:\n\n$$R^{2} = 1 - \\frac{3\\,750}{310\\,000} \\approx 0{,}988$$\n\nCerca de 98,8% da variação dos aluguéis na amostra é explicada pela área. O coeficiente de correlação é $r = \\sqrt{0{,}988} \\approx 0{,}994$, positivo porque $b$ é positivo.\n\n### Exemplo 3: interpolação e extrapolação\n\n- Para 65 m², dentro da faixa: $\\hat{y} = 500 + 17{,}5 \\times 65 = 1637{,}50$ reais. Previsão razoável.\n- Para 200 m²: $\\hat{y} = 4000$ reais. Isso é extrapolação: nenhum apartamento observado tinha mais de 80 m², e imóveis muito maiores podem seguir outra lógica de preço. O número não deve ser tratado como previsão confiável.\n\n### Exemplo 4: ponto influente\n\nSe a amostra recebesse um sexto imóvel com 150 m² e aluguel de 2 000 reais, a nova reta seria aproximadamente $\\hat{y} = 1129 + 6{,}61\\,x$, e $r$ cairia para cerca de 0,84. Um só ponto, distante dos demais em $x$, mudou a inclinação de 17,5 para cerca de 6,6.\n\n## Aplicações práticas\n\n- Estimativas de custo, demanda ou consumo a partir de uma variável explicativa.\n- Avaliação de tendências em dados observados, com cuidado na projeção para fora do período.\n- Base para modelos com várias variáveis explicativas.\n\n## Erros comuns\n\n- Interpretar a inclinação como efeito causal garantido.\n- Dar significado prático ao intercepto quando $x = 0$ está longe dos dados.\n- Extrapolar a reta muito além da faixa observada.\n- Considerar o modelo adequado só porque $R^{2}$ é alto, sem olhar os resíduos.\n- Usar a reta de $y$ em $x$ para prever $x$ a partir de $y$.\n\n## Pontos importantes para provas\n\n- A reta passa por $(\\bar{x}, \\bar{y})$: use isso para achar $a$ quando $b$ for dado.\n- O sinal de $b$ é o mesmo de $r$.\n- $R^{2}$ é o quadrado de $r$ na regressão simples e é expresso como porcentagem da variação explicada.\n- Alternativas que preveem valores fora da faixa dos dados com certeza costumam estar erradas.\n\n## Em resumo\n\nA regressão linear simples ajusta a reta que minimiza a soma dos quadrados dos resíduos. A inclinação mede a variação média de $y$ por unidade de $x$; $R^{2}$ mede a fração da variação explicada. Resíduos, pontos influentes e o risco da extrapolação mostram os limites do modelo, e associação estatística não equivale a causa.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.3: The Regression Equation.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.5: Prediction.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte; conferida tambem a definicao de extrapolacao na nota da pagina"
+     }
+    },
+    {
+     "source": "OpenStax — Introductory Statistics 2e, livro aberto",
+     "citation": "Seção 12.6: Outliers.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-6-outliers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "867ec02f-03d8-7e1d-c218-1a9a4f99ee31",
+   "topic_key": "estatistica.correlacao_regressao.regressao",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0014",
+   "slug": "raciocinio-logico-negacao-de-proposicoes-e-quantificadores",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Negação de proposições compostas e de quantificadores",
+   "body_md": "## Ideia central\n\nNegar uma proposição é construir outra que seja **verdadeira exatamente quando a original é falsa**, e falsa quando a original é verdadeira. Para proposições compostas, a negação segue regras fixas: as **leis de De Morgan** trocam \"e\" por \"ou\" e negam as partes; a negação de \"se $p$, então $q$\" é \"$p$ e não $q$\". Para quantificadores, \"todo\" vira \"algum... não\" e \"nenhum\" vira \"algum\". Negar não é dizer o contrário em sentido coloquial, e não é formar a recíproca nem a contrapositiva.\n\n## Explicação\n\n### Negação, contrário e contraditório\n\nA negação lógica é o **contraditório**: das duas, sempre exatamente uma é verdadeira. O **contrário** (ou antônimo) é outra coisa. A negação de \"o resultado foi positivo\" é \"o resultado não foi positivo\", que inclui o caso \"foi nulo\". Afirmar \"o resultado foi negativo\" é dizer o contrário, e as duas frases podem ser falsas ao mesmo tempo. O mesmo vale para comparações: a negação de \"$x$ é maior que 5\" é \"$x$ é menor ou igual a 5\".\n\n### Negações de proposições compostas\n\n| Proposição | Negação |\n|---|---|\n| $p \\wedge q$ ($p$ e $q$) | $\\neg p \\vee \\neg q$ (não $p$ ou não $q$) |\n| $p \\vee q$ ($p$ ou $q$) | $\\neg p \\wedge \\neg q$ (não $p$ e não $q$) |\n| $p \\to q$ (se $p$, então $q$) | $p \\wedge \\neg q$ ($p$ e não $q$) |\n| $p \\leftrightarrow q$ ($p$ se e somente se $q$) | $(p \\wedge \\neg q) \\vee (q \\wedge \\neg p)$, ou seja, \"ou $p$ ou $q$\" (exclusivo) |\n| ou $p$ ou $q$ (exclusivo) | $p \\leftrightarrow q$ |\n| $\\neg p$ | $p$ (dupla negação) |\n\nAs duas primeiras linhas são as **leis de De Morgan**. A terceira decorre de que uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Por isso a negação de uma condicional **não é outra condicional**.\n\n### Negação versus recíproca, inversa e contrapositiva\n\nDada $p \\to q$:\n\n| Forma | Estrutura | Relação com $p \\to q$ |\n|---|---|---|\n| Contrapositiva | $\\neg q \\to \\neg p$ | **Equivalente** |\n| Recíproca | $q \\to p$ | Não equivalente |\n| Inversa | $\\neg p \\to \\neg q$ | Não equivalente (equivale à recíproca) |\n| Negação | $p \\wedge \\neg q$ | Tem sempre o valor oposto |\n\nUma alternativa que apresenta a recíproca ou a contrapositiva como \"negação\" está errada.\n\n### Quantificadores\n\nO **quantificador universal** (\"todo\", \"qualquer\", \"para todo\") afirma algo sobre todos os elementos; o **existencial** (\"algum\", \"existe\", \"pelo menos um\") afirma sobre pelo menos um.\n\n| Proposição | Negação |\n|---|---|\n| Todo A é B | Algum A não é B (existe A que não é B) |\n| Nenhum A é B | Algum A é B |\n| Algum A é B | Nenhum A é B |\n| Algum A não é B | Todo A é B |\n\nEm símbolos: $\\neg(\\forall x\\, P(x)) \\equiv \\exists x\\, \\neg P(x)$ e $\\neg(\\exists x\\, P(x)) \\equiv \\forall x\\, \\neg P(x)$. Para negar \"todo\", basta **um** contraexemplo; por isso \"nenhum A é B\" **não** é a negação de \"todo A é B\".\n\n### Quantificador com condicional\n\n\"Todo cliente que paga em dia recebe desconto\" tem a estrutura \"para todo $x$, se $x$ paga em dia, então $x$ recebe desconto\". A negação troca o quantificador e nega a condicional: \"existe um cliente que paga em dia **e** não recebe desconto\".\n\n### Quantificadores encadeados\n\nQuando há mais de um quantificador, cada um é trocado e a negação passa para dentro, mantendo a ordem: $\\neg(\\forall x\\, \\exists y\\, P(x, y)) \\equiv \\exists x\\, \\forall y\\, \\neg P(x, y)$.\n\n## Fórmulas e condições\n\n$$\\neg(p \\wedge q) \\equiv \\neg p \\vee \\neg q \\qquad \\neg(p \\vee q) \\equiv \\neg p \\wedge \\neg q \\qquad \\neg(p \\to q) \\equiv p \\wedge \\neg q$$\n\n$$\\neg(\\forall x\\, P(x)) \\equiv \\exists x\\, \\neg P(x) \\qquad \\neg(\\exists x\\, P(x)) \\equiv \\forall x\\, \\neg P(x)$$\n\n**Condições**: antes de negar, identifique o conectivo principal (o que \"governa\" a frase inteira) e os quantificadores; negue de fora para dentro.\n\n## Exemplo resolvido\n\n### Exemplo 1: conjunção\n\n\"Pedro é engenheiro e Marta é advogada.\" Negação: \"Pedro não é engenheiro **ou** Marta não é advogada\". Basta uma das partes falhar para a conjunção ser falsa.\n\n### Exemplo 2: disjunção\n\n\"O relatório foi entregue ou a reunião foi adiada.\" Negação: \"O relatório não foi entregue **e** a reunião não foi adiada\".\n\n### Exemplo 3: condicional e suas parentes\n\n\"Se o sistema cai, o suporte é acionado.\"\n\n- Negação: \"O sistema cai e o suporte não é acionado\".\n- Contrapositiva (equivalente): \"Se o suporte não é acionado, o sistema não cai\".\n- Recíproca (não equivalente): \"Se o suporte é acionado, o sistema cai\".\n\n### Exemplo 4: bicondicional\n\n\"Viajo se e somente se recebo o bônus.\" Negação: \"Viajo e não recebo o bônus, ou recebo o bônus e não viajo\", o mesmo que \"ou viajo, ou recebo o bônus\" (exatamente uma das duas).\n\n### Exemplo 5: quantificadores\n\n- \"Todo servidor do setor tem acesso ao sistema.\" Negação: \"Algum servidor do setor não tem acesso ao sistema\".\n- \"Nenhum processo foi arquivado.\" Negação: \"Algum processo foi arquivado\".\n- \"Algum candidato faltou.\" Negação: \"Nenhum candidato faltou\".\n\n### Exemplo 6: composição com condicional e conjunção\n\nNegar \"Se chover, o jogo será adiado, e o ingresso será devolvido\". O conectivo principal é o \"e\": $(p \\to q) \\wedge r$. Pela lei de De Morgan, a negação é $\\neg(p \\to q) \\vee \\neg r$, ou seja: \"Chove e o jogo não é adiado, ou o ingresso não é devolvido\". As equivalências foram conferidas por tabela-verdade.\n\n## Aplicações práticas\n\n- Questões de concursos que pedem a negação ou a equivalência de frases do cotidiano administrativo.\n- Leitura precisa de normas e contratos, em que \"todo\", \"nenhum\" e \"se... então\" mudam o sentido.\n- Construção de contraexemplos para refutar afirmações gerais.\n\n## Erros comuns\n\n- Negar \"todo A é B\" como \"nenhum A é B\".\n- Negar uma condicional com outra condicional.\n- Confundir negação com o antônimo (\"aprovado\" e \"reprovado\" podem não esgotar os casos).\n- Esquecer de trocar o conectivo nas leis de De Morgan.\n- Negar uma parte da frase sem identificar o conectivo principal.\n\n## Pontos importantes para provas\n\n- Negação de condicional: mantenha o antecedente, use \"e\", negue o consequente.\n- Equivalência de condicional: contrapositiva ($\\neg q \\to \\neg p$) ou disjunção ($\\neg p \\vee q$).\n- Para quantificadores: \"todo\" e \"algum... não\" se negam mutuamente; \"nenhum\" e \"algum\" também.\n- Em frases longas, marque o conectivo principal antes de começar.\n\n## Em resumo\n\nA negação inverte o valor lógico. Conjunções viram disjunções das negações e vice-versa; a condicional se nega com \"$p$ e não $q$\"; a bicondicional se nega com o \"ou exclusivo\". Quantificadores se trocam: \"todo\" por \"algum... não\" e \"nenhum\" por \"algum\". Recíproca, inversa e contrapositiva não são negações.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 2.6: De Morgan’s Laws.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-6-de-morgans-laws",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e65fe5f8-0c60-78a1-304c-a29c85b0a3e4",
+   "topic_key": "raciocinio_logico.negacao_quantificadores",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0015",
+   "slug": "raciocinio-logico-diagramas-logicos-e-conjuntos",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Diagramas lógicos: proposições categóricas, silogismos e contagem com conjuntos",
+   "body_md": "## Ideia central\n\n**Diagramas lógicos** (de Venn ou de Euler) transformam frases com \"todo\", \"nenhum\" e \"algum\" em relações entre conjuntos, o que permite testar se uma conclusão é **necessariamente** verdadeira, **possivelmente** verdadeira ou **necessariamente** falsa. A mesma ferramenta, com números nas regiões, resolve problemas de contagem com dois ou três grupos pelo **princípio da inclusão-exclusão**. A estratégia central é procurar um diagrama que satisfaça as premissas e contrarie a conclusão.\n\n## Explicação\n\n### As quatro proposições categóricas\n\n| Frase | Relação entre conjuntos | Diagrama |\n|---|---|---|\n| Todo A é B | $A \\subset B$ | A inteiramente dentro de B |\n| Nenhum A é B | $A \\cap B = \\varnothing$ | A e B separados |\n| Algum A é B | $A \\cap B \\neq \\varnothing$ | região comum com pelo menos um elemento |\n| Algum A não é B | $A - B \\neq \\varnothing$ | parte de A fora de B |\n\n\"Algum\" significa \"pelo menos um\", e não exclui a possibilidade de todos. \"Algum A é B\" é compatível com \"todo A é B\". Em questões de concursos, costuma-se supor que os conjuntos mencionados não são vazios; quando o enunciado não diz isso, vale tomar cuidado com conclusões que dependem da existência de elementos.\n\n### Testando uma conclusão\n\n1. Represente as premissas da forma **menos restritiva** possível: só marque como certo o que as premissas obrigam.\n2. Verifique se existe algum desenho compatível com as premissas em que a conclusão falhe.\n3. Se existe, a conclusão **não decorre** das premissas (o argumento é inválido), ainda que possa ser verdadeira em alguns casos.\n4. Se todo desenho possível satisfaz a conclusão, ela é **necessária**.\n\n### Silogismos clássicos\n\n- \"Todo A é B\" e \"Nenhum B é C\" garantem \"Nenhum A é C\".\n- \"Algum A é B\" e \"Todo B é C\" garantem \"Algum A é C\".\n- \"Todo A é B\" e \"Algum B é C\" **não** garantem \"Algum A é C\": a parte de B que encontra C pode estar fora de A.\n\n### Contagem com diagramas\n\nQuando o diagrama recebe números, as regiões devem ser preenchidas **de dentro para fora**: primeiro a interseção de todos os conjuntos, depois as interseções de dois, por fim as partes exclusivas. Para três conjuntos:\n\n$$n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C)$$\n\nExpressões frequentes e o que significam:\n\n- \"apenas A\" ou \"somente A\": só a região de A fora de B e de C;\n- \"exatamente dois\": soma das três regiões que pertencem a dois conjuntos e não ao terceiro;\n- \"pelo menos um\": a união;\n- \"nenhum\": total pesquisado menos a união.\n\n### Conferência de consistência\n\nToda região deve ter contagem maior ou igual a zero, e a soma de todas as regiões, mais os que estão fora, deve dar o total. Um valor negativo indica dados inconsistentes ou erro de interpretação.\n\n## Fórmulas e condições\n\n$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$\n\n$$n(\\text{somente } A) = n(A) - n(A \\cap B) - n(A \\cap C) + n(A \\cap B \\cap C)$$\n\n**Condições**: identificar se a pergunta é lógica (o que é necessário ou possível) ou de contagem (quantos); em contagem, preencher do centro para fora e conferir se nenhuma região fica negativa.\n\n## Exemplo resolvido\n\n### Exemplo 1: conclusão que não decorre\n\nPremissas: \"Todo médico é estudioso\" e \"Algum estudioso é atleta\". Conclusão proposta: \"Algum médico é atleta\".\n\nDesenhe \"médicos\" dentro de \"estudiosos\". A parte de \"estudiosos\" que encontra \"atletas\" pode ficar fora do círculo dos médicos. Nesse desenho, as premissas valem e nenhum médico é atleta. A conclusão **não decorre**: pode ser verdadeira, mas não é garantida. (A busca por força bruta em conjuntos pequenos confirma: há uma configuração com médicos {1, 2}, estudiosos {0, 1, 2} e atletas {0}.)\n\n### Exemplo 2: conclusão necessária\n\nPremissas: \"Todo auditor é contador\" e \"Nenhum contador é estagiário\". Como os auditores estão dentro dos contadores e os contadores estão separados dos estagiários, **nenhum auditor é estagiário**. Não há desenho que respeite as premissas e contrarie essa conclusão.\n\n### Exemplo 3: o que se pode afirmar\n\nPremissa única: \"Algum servidor é professor\". Pode-se afirmar que \"algum professor é servidor\" (a interseção é a mesma). **Não** se pode afirmar que \"algum servidor não é professor\": todos os servidores poderiam ser professores.\n\n### Exemplo 4: três conjuntos\n\nNuma pesquisa fictícia com 100 pessoas sobre três serviços de assinatura: 45 assinam A, 38 assinam B, 30 assinam C; 15 assinam A e B, 12 assinam A e C, 10 assinam B e C; 5 assinam os três.\n\nPreenchendo do centro para fora:\n\n- os três: 5;\n- só A e B: $15 - 5 = 10$; só A e C: $12 - 5 = 7$; só B e C: $10 - 5 = 5$;\n- só A: $45 - 10 - 7 - 5 = 23$; só B: $38 - 10 - 5 - 5 = 18$; só C: $30 - 7 - 5 - 5 = 13$.\n\nUnião: $23 + 18 + 13 + 10 + 7 + 5 + 5 = 81$, o mesmo resultado da fórmula de inclusão-exclusão. Não assinam nenhum: $100 - 81 = 19$. Assinam exatamente um: $23 + 18 + 13 = 54$. Assinam exatamente dois: $10 + 7 + 5 = 22$.\n\n## Aplicações práticas\n\n- Questões de argumentação em concursos (\"conclui-se corretamente que...\").\n- Análise de pesquisas com respostas múltiplas.\n- Organização de critérios de elegibilidade com várias condições simultâneas.\n\n## Erros comuns\n\n- Ler \"algum A é B\" como \"algum A não é B\".\n- Desenhar as premissas de forma mais restritiva do que elas exigem e, com isso, \"provar\" conclusões que não decorrem.\n- Começar a preencher o diagrama de três conjuntos pelas regiões exclusivas.\n- Esquecer de subtrair a interseção tripla ao calcular \"somente dois\".\n- Confundir \"pelo menos um\" com \"exatamente um\".\n\n## Pontos importantes para provas\n\n- Para mostrar que uma conclusão não é necessária, basta um diagrama compatível com as premissas em que ela falha.\n- \"Nenhum A é B\" é simétrico: equivale a \"nenhum B é A\". \"Todo A é B\" não é simétrico.\n- Em contagem, comece sempre pela interseção de todos os conjuntos.\n- Some todas as regiões no fim para verificar o total.\n\n## Em resumo\n\nDiagramas lógicos traduzem proposições categóricas em relações entre conjuntos e permitem decidir se uma conclusão é necessária, possível ou impossível. Para contagem, a inclusão-exclusão e o preenchimento do centro para fora organizam os dados e revelam inconsistências.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 1.3: Understanding Venn Diagrams.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-3-understanding-venn-diagrams",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 1.5: Set Operations with Three Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-5-set-operations-with-three-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "be1a1344-631d-b6cd-7843-da02320ab1d1",
+   "topic_key": "raciocinio_logico.diagramas_conjuntos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0016",
+   "slug": "raciocinio-logico-sequencias-e-padroes",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sequências e padrões: estratégias para descobrir a regra",
+   "body_md": "## Ideia central\n\nEm questões de sequências, o objetivo é descobrir uma **regra** que gere os termos dados e aplicá-la para obter o termo pedido. Um ponto lógico fundamental: **uma lista finita de termos nunca determina uma única regra**. Infinitas regras produzem os mesmos primeiros termos. A resolução, portanto, busca a regra **mais simples e coerente com o enunciado e com as alternativas**, testando hipóteses de forma organizada: diferenças, razões, posições alternadas, recorrências e ciclos.\n\n## Explicação\n\n### Por que a resposta depende do contexto\n\nOs termos 1, 2, 4 podem continuar com 8 (cada termo é o dobro do anterior) ou com 7 (as diferenças são 1, 2, 3). As duas regras são legítimas. Por isso, numa prova, o enunciado, a quantidade de termos fornecidos e as alternativas são parte da informação: se só uma das alternativas é coerente com uma regra simples, essa é a resposta esperada. Fora desse contexto, afirmar que existe \"o\" próximo termo é um erro lógico.\n\n### Roteiro de investigação\n\n1. **Diferenças** entre termos consecutivos. Diferença constante indica progressão aritmética. Se as diferenças formam uma PA, calcule as **segundas diferenças**; se elas são constantes, o termo geral é um polinômio de grau 2 na posição.\n2. **Razões** entre termos consecutivos. Razão constante indica progressão geométrica. Razões que crescem de forma regular (×2, ×3, ×4) também aparecem.\n3. **Posições alternadas**: a sequência pode intercalar duas ou mais sequências (termos de posição ímpar e de posição par).\n4. **Recorrência**: cada termo depende de termos anteriores, como na soma dos dois anteriores.\n5. **Ciclos**: padrões que se repetem com período fixo; o termo de posição $n$ depende do **resto** de $n$ pelo período.\n6. **Termo geral pela posição**: relações como $n^{2}$, $2^{n}$, $n(n+1)$ ou combinações delas.\n\n### Ciclos e restos\n\nSe um padrão se repete a cada $k$ termos, o termo de posição $n$ é igual ao termo de posição $r$, em que $r$ é o resto da divisão de $n$ por $k$ (com a convenção de que resto zero corresponde à posição $k$). Essa ideia resolve problemas de dias da semana, de figuras que se repetem e de algarismos finais de potências.\n\n### Sequências de letras\n\nLetras são convertidas na **posição no alfabeto**. Pelo Acordo Ortográfico de 1990, o alfabeto da língua portuguesa passou a ter 26 letras, incluindo K, W e Y. Algumas questões ainda usam o alfabeto de 23 letras; quando a resposta depende disso, o enunciado deveria indicar qual considerar, e vale verificar as duas hipóteses contra as alternativas.\n\n### Sequências figurais\n\nQuando cada figura é formada por palitos, quadrados ou pontos, conte os elementos das primeiras figuras, monte a sequência numérica e procure a regra. Em geral, cada nova figura acrescenta uma quantidade fixa (PA) ou uma quantidade que cresce de forma regular.\n\n### Diferença em relação às progressões\n\nProgressões aritméticas e geométricas são casos particulares, com fórmulas próprias para o termo geral e para a soma. Em raciocínio lógico, a tarefa principal é **identificar** o padrão, que muitas vezes não é uma progressão simples.\n\n## Fórmulas e condições\n\n| Padrão | Sinal | Termo geral típico |\n|---|---|---|\n| PA | diferença constante $r$ | $a_{n} = a_{1} + (n - 1)r$ |\n| PG | razão constante $q$ | $a_{n} = a_{1} q^{n-1}$ |\n| Segundas diferenças constantes | diferenças em PA | $a_{n} = \\alpha n^{2} + \\beta n + \\gamma$ |\n| Ciclo de período $k$ | repetição | $a_{n} = a_{r}$, $r$ resto de $n$ por $k$ |\n\n**Condições**: confirme a regra com **todos** os termos dados, não só com os primeiros; quando mais de uma regra for coerente, use o enunciado e as alternativas para decidir e registre a hipótese adotada.\n\n## Exemplo resolvido\n\n### Exemplo 1: segundas diferenças\n\nSequência: 3, 5, 9, 15, 23, ?\n\nDiferenças: 2, 4, 6, 8. Segundas diferenças constantes (2). Próxima diferença: 10. Próximo termo: $23 + 10 = 33$. O termo geral $a_{n} = n^{2} - n + 3$ reproduz todos os termos dados e dá $a_{6} = 33$.\n\n### Exemplo 2: duas sequências intercaladas\n\nSequência: 2, 10, 4, 20, 6, 30, ?\n\nPosições ímpares: 2, 4, 6 (somam 2). Posições pares: 10, 20, 30 (somam 10). O 7º termo está numa posição ímpar: 8.\n\n### Exemplo 3: razões variáveis\n\nSequência: 3, 6, 18, 72, ?\n\nRazões: ×2, ×3, ×4. Próxima: ×5, logo $72 \\times 5 = 360$.\n\n### Exemplo 4: recorrência\n\nSequência: 1, 3, 4, 7, 11, 18, ?\n\nA partir do terceiro, cada termo é a soma dos dois anteriores. Próximo: $11 + 18 = 29$.\n\n### Exemplo 5: ciclo\n\nAs letras A, B, C, D, E se repetem nessa ordem: A, B, C, D, E, A, B, ... Qual é a letra da posição 2026? O resto de 2026 por 5 é 1, então a letra é a da posição 1: A.\n\nDa mesma forma, se hoje é sábado, daqui a 100 dias será: resto de 100 por 7 é 2; dois dias depois de sábado, **segunda-feira**.\n\n### Exemplo 6: letras\n\nSequência: A, C, F, J, O, ?\n\nPosições no alfabeto de 26 letras: 1, 3, 6, 10, 15 (diferenças 2, 3, 4, 5). Próxima posição: 21, letra U. Com o alfabeto de 23 letras (sem K, W e Y), a letra O ocupa a posição 14, e a sequência dada já não seguiria o mesmo padrão; por isso é importante saber qual alfabeto o enunciado considera.\n\n### Exemplo 7: figuras de palitos\n\nUma fileira de $n$ quadrados lado a lado, feita de palitos, usa 4, 7, 10, ... palitos para $n = 1, 2, 3$. Cada quadrado novo acrescenta 3 palitos: $a_{n} = 3n + 1$. Para 10 quadrados: 31 palitos.\n\n### Exemplo 8: a mesma lista, duas regras\n\nPara 1, 2, 4, ?, a regra \"dobro do anterior\" dá 8 e a regra \"diferenças 1, 2, 3\" dá 7. Se as alternativas incluem 7 e 8, a questão está mal formulada, a menos que o enunciado dê mais termos ou indique a regra.\n\n## Aplicações práticas\n\n- Questões de raciocínio sequencial em concursos.\n- Problemas de periodicidade: calendários, escalas de plantão, rodízios.\n- Contagem de elementos em padrões geométricos.\n\n## Erros comuns\n\n- Testar a regra só nos dois primeiros termos.\n- Ignorar a possibilidade de sequências intercaladas.\n- Errar o resto em problemas de ciclo (em especial quando o resto é zero).\n- Presumir o alfabeto de 23 ou de 26 letras sem verificar.\n- Afirmar que uma lista finita determina uma única regra.\n\n## Pontos importantes para provas\n\n- Comece pelas diferenças; depois razões; depois posições alternadas.\n- Em ciclos, divida a posição pelo período e use o resto.\n- Confira a regra encontrada contra todos os termos e contra as alternativas.\n- Quando houver figuras, transforme-as em números antes de buscar o padrão.\n\n## Em resumo\n\nResolver sequências é formular e testar hipóteses de regra: diferenças, razões, intercalação, recorrência e ciclos. Como uma lista finita admite várias regras, a resposta depende das condições do enunciado e das alternativas, e toda regra escolhida deve ser verificada contra todos os termos dados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 3.10: Arithmetic Sequences.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-10-arithmetic-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 3.11: Geometric Sequences.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/3-11-geometric-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "5c090c64-a0cd-c11f-30d2-1d919bb2664d",
+   "topic_key": "raciocinio_logico.sequencias_padroes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0017",
+   "slug": "raciocinio-logico-combinatoria-e-probabilidade",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória e probabilidade em problemas de raciocínio lógico",
+   "body_md": "## Ideia central\n\nEm raciocínio lógico, análise combinatória e probabilidade aparecem juntas porque muitas probabilidades são calculadas como **casos favoráveis sobre casos possíveis**, e os dois números vêm de contagens. O desafio quase nunca está na fórmula, e sim na **modelagem**: decidir se a ordem importa, se há repetição, quais restrições existem e se é mais fácil contar o que se quer ou o que **não** se quer. Esta abordagem propõe um roteiro de decisão para transformar o enunciado em contagem.\n\n## Explicação\n\n### Roteiro de modelagem\n\n1. **O que está sendo formado?** Uma fila, uma senha, um grupo, uma distribuição?\n2. **A ordem importa?** Trocar dois elementos de lugar gera um resultado diferente? Se sim, pense em princípio multiplicativo, arranjos ou permutações; se não, em combinações.\n3. **Há repetição?** Um mesmo elemento pode aparecer mais de uma vez?\n4. **Há restrições?** Posições proibidas, elementos que devem ficar juntos ou separados, quantidades mínimas.\n5. **Contar direto ou pelo complemento?** Expressões como \"pelo menos um\" ou \"não juntos\" costumam ser mais simples pelo complemento.\n\n### Ferramentas e quando usar\n\n| Situação | Ferramenta | Contagem |\n|---|---|---|\n| Etapas sucessivas e independentes | princípio multiplicativo | produto das possibilidades |\n| Casos que não se sobrepõem | princípio aditivo | soma dos casos |\n| Ordenar $n$ elementos distintos | permutação | $n!$ |\n| Escolher $p$ de $n$, ordem importa | arranjo | $\\frac{n!}{(n-p)!}$ |\n| Escolher $p$ de $n$, ordem não importa | combinação | $\\binom{n}{p} = \\frac{n!}{p!\\,(n-p)!}$ |\n| Distribuir $k$ objetos **idênticos** em $m$ caixas | combinação com repetição | $\\binom{k + m - 1}{m - 1}$ |\n\n### Restrições primeiro\n\nQuando há posições restritas, comece por elas. Numa senha cujo primeiro dígito não pode ser zero, decida o primeiro dígito antes dos outros. Elementos que devem ficar **juntos** podem ser tratados como um bloco único, multiplicando depois pelas ordenações internas do bloco.\n\n### Probabilidade por contagem\n\nSe todos os resultados são igualmente prováveis:\n\n$$P = \\frac{\\text{número de casos favoráveis}}{\\text{número de casos possíveis}}$$\n\nO ponto crítico é **contar favoráveis e possíveis com o mesmo critério**: se o total foi contado sem ordem (combinações), os favoráveis também devem ser contados sem ordem. Alternativamente, em sorteios sucessivos **sem reposição**, pode-se multiplicar probabilidades passo a passo, ajustando o total a cada retirada.\n\n### Sem reposição versus com reposição\n\nSem reposição, cada retirada altera as quantidades restantes, e as retiradas não são independentes. Com reposição, as condições se repetem e as probabilidades se multiplicam diretamente.\n\n## Fórmulas e condições\n\n$$A_{n,p} = \\frac{n!}{(n-p)!} \\qquad C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!\\,(n-p)!} \\qquad P = \\frac{\\text{favoráveis}}{\\text{possíveis}}$$\n\n**Condições**: elementos distintos nas fórmulas de arranjo e combinação simples; resultados equiprováveis na probabilidade clássica; mesmo critério de contagem (com ou sem ordem) no numerador e no denominador.\n\n## Exemplo resolvido\n\n### Exemplo 1: restrição na primeira posição\n\nQuantas senhas de 4 algarismos **distintos** existem com o primeiro algarismo diferente de zero? Primeira posição: 9 opções (1 a 9). Segunda: 9 (inclui o zero, exclui o já usado). Terceira: 8. Quarta: 7.\n\n$$9 \\times 9 \\times 8 \\times 7 = 4536$$\n\n### Exemplo 2: \"pelo menos um\" pelo complemento\n\nDe 6 homens e 4 mulheres, formam-se comissões de 3 pessoas. Quantas têm pelo menos uma mulher?\n\n$$\\binom{10}{3} - \\binom{6}{3} = 120 - 20 = 100$$\n\nSorteando uma comissão ao acaso, a probabilidade de ter pelo menos uma mulher é $\\frac{100}{120} = \\frac{5}{6}$.\n\n### Exemplo 3: ordem importa ou não?\n\nEntre 8 candidatos, escolher presidente e vice: $A_{8,2} = 8 \\times 7 = 56$ (os cargos são diferentes). Escolher 2 representantes com a mesma função: $\\binom{8}{2} = 28$ (trocar a ordem não muda o grupo).\n\n### Exemplo 4: separados\n\nDe quantas formas 5 pessoas podem formar uma fila de modo que Ana e Beto **não** fiquem lado a lado? Total: $5! = 120$. Juntos (bloco Ana-Beto, 2 ordens internas): $2 \\times 4! = 48$. Separados: $120 - 48 = 72$.\n\n### Exemplo 5: probabilidade sem reposição\n\nNuma caixa há 8 lâmpadas, 3 delas defeituosas. Retiram-se 2 ao acaso, sem reposição.\n\n- Ambas boas: $\\frac{\\binom{5}{2}}{\\binom{8}{2}} = \\frac{10}{28} = \\frac{5}{14}$.\n- Exatamente uma defeituosa: $\\frac{3 \\times 5}{28} = \\frac{15}{28}$.\n\nPasso a passo, a primeira boa e a segunda boa: $\\frac{5}{8} \\times \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$, o mesmo resultado.\n\n### Exemplo 6: objetos idênticos em caixas\n\nDe quantas formas 7 bolas idênticas podem ser distribuídas em 3 caixas distintas, podendo haver caixas vazias? Cada distribuição corresponde a uma fila de 7 bolas e 2 divisórias:\n\n$$\\binom{9}{2} = 36$$\n\nSe cada caixa precisa ter pelo menos uma bola, coloca-se uma bola em cada caixa e distribuem-se as 4 restantes: $\\binom{6}{2} = 15$.\n\n## Aplicações práticas\n\n- Cálculo de possibilidades de senhas, placas e códigos.\n- Formação de equipes e comissões com regras de composição.\n- Probabilidades em sorteios, inspeções por amostragem e jogos.\n\n## Erros comuns\n\n- Usar combinação quando os papéis são diferentes (ordem importa).\n- Contar o total sem ordem e os favoráveis com ordem.\n- Somar quando deveria multiplicar (etapas sucessivas) ou multiplicar quando deveria somar (casos alternativos).\n- Esquecer as ordenações internas de um bloco de elementos juntos.\n- Tratar retiradas sem reposição como independentes.\n\n## Pontos importantes para provas\n\n- Pergunte sempre: \"se eu trocar dois elementos de lugar, o resultado muda?\".\n- \"Pelo menos um\" e \"não juntos\": pense no complemento.\n- Resolva primeiro as posições com restrição.\n- Confira o resultado com um caso pequeno contado à mão quando houver dúvida.\n\n## Em resumo\n\nCombinatória e probabilidade em raciocínio lógico exigem modelar antes de calcular: identificar se a ordem importa, se há repetição e quais restrições existem, e decidir entre contagem direta e complemento. A probabilidade clássica divide casos favoráveis por possíveis, sempre com o mesmo critério de contagem nos dois.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 7.1: The Multiplication Rule for Counting.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 7.3: Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 7.6: Probability with Permutations and Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-6-probability-with-permutations-and-combinations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "f6e60f70-2847-b001-093c-8eeef114fb73",
+   "topic_key": "raciocinio_logico.combinatoria_probabilidade",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TMF01-raciocinio_logico-0018",
+   "slug": "raciocinio-logico-verdade-mentira-e-associacao",
+   "subject": "raciocinio_logico",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Problemas de verdade e mentira e de associação: métodos sistemáticos",
+   "body_md": "## Ideia central\n\nProblemas de **verdade e mentira** e de **associação** pedem dedução a partir de restrições. Nos de verdade e mentira, algumas pessoas dizem sempre a verdade, outras sempre mentem, ou se sabe quantas afirmações são verdadeiras; o método é **supor** um cenário, deduzir as consequências e **descartar** os que geram contradição. Nos de associação, cada elemento de um grupo corresponde a exatamente um de outro; o método é organizar as informações numa **tabela** e eliminar possibilidades. Nos dois casos, a resolução só termina quando se verifica que a solução encontrada satisfaz todas as condições e, se a questão pressupõe resposta única, que **não há outra**.\n\n## Explicação\n\n### Verdade e mentira: tipos de enunciado\n\n- **Tipos fixos**: cada pessoa é sempre verdadeira ou sempre mentirosa. Uma afirmação de um verdadeiro é verdadeira; de um mentiroso, é falsa.\n- **Contagem de verdades**: o enunciado informa quantas afirmações são verdadeiras (\"apenas um diz a verdade\", \"exatamente um mente\").\n- **Afirmações sobre outras afirmações**: \"X está mentindo\" é verdadeira exatamente quando a afirmação de X é falsa.\n\n### Método das hipóteses\n\n1. Liste as afirmações e traduza cada uma em condição lógica.\n2. Escolha uma variável que gere poucos casos (por exemplo, quem é o culpado, ou se a primeira pessoa diz a verdade).\n3. Para cada caso, calcule o valor lógico de todas as afirmações.\n4. Mantenha só os casos compatíveis com as regras do enunciado (tipos fixos ou contagem de verdades).\n5. Verifique se sobrou exatamente um caso.\n\nUma ajuda útil: afirmações **contraditórias** entre si (uma é a negação da outra) têm sempre exatamente uma verdadeira. Se o enunciado diz que só uma pessoa fala a verdade e duas afirmações são contraditórias, a verdadeira está entre essas duas, e todas as demais são falsas.\n\n### Associação: a tabela de dupla entrada\n\nQuando há três categorias (por exemplo, pessoas, cargos e cidades), monte uma tabela que cruze cada par de categorias. Marque \"não\" em cada combinação excluída por uma pista e \"sim\" quando só sobrar uma possibilidade numa linha ou coluna. Cada \"sim\" elimina as demais opções da mesma linha e da mesma coluna.\n\n### Pistas indiretas\n\nAlgumas pistas não citam pessoas, e sim características: \"o técnico mora em Belém\". Elas ligam duas categorias e precisam ser propagadas: se alguém não mora em Belém, não é o técnico.\n\n### Unicidade\n\nAo final, há três situações possíveis:\n\n- **uma única solução**: o problema está bem formulado;\n- **nenhuma solução**: as pistas são contraditórias ou houve erro de leitura;\n- **várias soluções**: faltam pistas. A questão só pode perguntar o que é comum a todas as soluções.\n\nTestar todos os casos (ou deduzir de forma completa) é a única forma de garantir unicidade.\n\n## Fórmulas e condições\n\nUma afirmação \"se $p$, então $q$\" feita por um mentiroso é falsa, o que exige $p$ verdadeira e $q$ falsa. \"X mente\" equivale a negar a afirmação de X. Para $n$ pessoas com tipos fixos, há $2^{n}$ cenários; para associar $n$ pessoas a $n$ cargos e $n$ cidades, há $(n!)^{2}$ combinações.\n\n**Condições**: interpretar cada afirmação com precisão; usar todas as pistas; verificar a solução final contra todas as condições e checar se ela é única.\n\n## Exemplo resolvido\n\n### Exemplo 1: verdadeiros e mentirosos\n\nAna, Bia e Caio são, cada um, sempre verdadeiro ou sempre mentiroso. Ana diz: \"Bia mente\". Bia diz: \"Caio mente\". Caio diz: \"Ana e Bia mentem\".\n\nSuponha que Ana diga a verdade. Então Bia mente, logo é falso que \"Caio mente\": Caio diz a verdade. Mas Caio afirma que Ana mente, o que contradiz a hipótese. Descartado.\n\nEntão Ana mente. Logo Bia diz a verdade, e Caio mente. Conferência: Caio diz \"Ana e Bia mentem\", o que é falso, porque Bia diz a verdade; coerente com Caio mentir. Solução única: **Ana e Caio mentem; Bia diz a verdade**. A verificação dos 8 cenários possíveis confirma que não há outra.\n\n### Exemplo 2: o vaso quebrado\n\nUm vaso foi quebrado por exatamente uma de quatro pessoas. Ana: \"Foi o Bruno\". Bruno: \"Foi a Dani\". Carla: \"Não fui eu\". Dani: \"O Bruno está mentindo\".\n\nBruno e Dani fazem afirmações contraditórias: exatamente uma delas é verdadeira.\n\n- Se o enunciado diz que **apenas uma pessoa fala a verdade**, ela é Bruno ou Dani; então Ana e Carla mentem. Carla mentir significa que **foi a Carla**. Conferência: com Carla culpada, só a afirmação de Dani é verdadeira.\n- Se o enunciado diz que **apenas uma pessoa mente**, a mentirosa é Bruno ou Dani; então Ana e Carla dizem a verdade, e **foi o Bruno**. Conferência: Bruno mente, e as outras três afirmações são verdadeiras.\n\nAs mesmas falas levam a culpados diferentes conforme a condição. Testando os quatro culpados possíveis em cada caso, cada condição tem solução única.\n\n### Exemplo 3: associação\n\nRita, Saulo e Tânia têm cargos diferentes (analista, técnico, auditor) e moram em cidades diferentes (Goiânia, Recife, Belém). Pistas:\n\n1. Rita não é auditora e não mora em Recife.\n2. O técnico mora em Belém.\n3. Saulo não é técnico.\n4. Tânia não mora em Goiânia.\n5. O analista não mora em Recife.\n\nCom essas cinco pistas, a análise completa mostra **duas** soluções possíveis. Uma sexta pista resolve: \"Saulo não mora em Goiânia\".\n\n- Rita não mora em Recife, Saulo não mora em Goiânia e Tânia não mora em Goiânia; então Rita mora em Goiânia.\n- Pela pista 5, quem mora em Recife não é analista; pela pista 2, também não é técnico (o técnico mora em Belém). Então quem mora em Recife é o auditor.\n- Restam Saulo e Tânia para Recife e Belém. Saulo não é técnico, então não mora em Belém: Saulo mora em Recife e é auditor; Tânia mora em Belém e é técnica.\n- Rita é analista, em Goiânia. A pista 1 se confirma.\n\nSolução única: Rita, analista, Goiânia; Saulo, auditor, Recife; Tânia, técnica, Belém.\n\n## Aplicações práticas\n\n- Questões de lógica de argumentação em concursos.\n- Organização de informações em investigações, escalas e alocação de tarefas.\n- Treino de dedução sistemática e verificação de hipóteses.\n\n## Erros comuns\n\n- Parar no primeiro cenário que parece funcionar, sem testar os outros.\n- Esquecer que um mentiroso que diz \"X e Y\" pode ter apenas uma das partes falsa.\n- Ignorar pistas indiretas que ligam duas características.\n- Concluir algo que vale em uma solução quando o problema admite mais de uma.\n- Não conferir a solução final contra todas as pistas.\n\n## Pontos importantes para provas\n\n- Procure primeiro pares de afirmações contraditórias.\n- Em \"apenas um diz a verdade\", teste quem pode ser o único verdadeiro; em \"apenas um mente\", teste quem pode ser o único mentiroso.\n- Na associação, preencha a tabela a cada pista e propague os \"sim\".\n- Antes de marcar a alternativa, confira a solução com todas as condições.\n\n## Em resumo\n\nProblemas de verdade e mentira se resolvem com hipóteses, dedução e descarte de contradições; os de associação, com tabelas e eliminação. Em ambos, a resposta só está garantida depois de verificar que satisfaz todas as condições e que é a única nas condições propostas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 2.3: Constructing Truth Tables.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics, livro aberto",
+     "citation": "Seção 2.7: Logical Arguments.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "852531d2-c0e4-a592-df24-62cf59274069",
+   "topic_key": "raciocinio_logico.verdade_mentira_associacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
