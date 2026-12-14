@@ -1,0 +1,1355 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-matematica-02",
+ "frente": "teoria-matematica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0001",
+   "slug": "matematica-equacoes-irracionais",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equações irracionais: condições de existência e raízes estranhas",
+   "body_md": "## Ideia central\n\nUma **equação irracional** tem a incógnita dentro de um radical, como $\\sqrt{x + 7} = x + 1$. O caminho usual é isolar o radical e elevar os dois lados à potência do índice. Esse passo, porém, **não é reversível**: pode criar soluções que não satisfazem a equação original, as chamadas **raízes estranhas**. Por isso, toda solução encontrada precisa ser **verificada** na equação inicial ou filtrada pelas condições de existência.\n\n## Explicação\n\n### Condições de existência\n\nNos números reais:\n\n- Radical de **índice par** ($\\sqrt{\\ }$, $\\sqrt[4]{\\ }$...) só existe para radicando **maior ou igual a zero**, e seu valor é sempre **maior ou igual a zero**: $\\sqrt{a} \\geq 0$.\n- Radical de **índice ímpar** existe para qualquer radicando real e pode ser negativo: $\\sqrt[3]{-8} = -2$.\n\nAssim, em $\\sqrt{A} = B$ com índice par, uma solução precisa cumprir **duas** condições: $A \\geq 0$ e $B \\geq 0$.\n\n### Por que aparecem raízes estranhas\n\nElevar ao quadrado transforma $\\sqrt{A} = B$ em $A = B^{2}$. Mas a equação $A = B^{2}$ também é satisfeita quando $\\sqrt{A} = -B$. Ou seja, o quadrado \"junta\" duas equações diferentes, e as soluções da equação errada entram no resultado. Em linguagem lógica: $\\sqrt{A} = B$ implica $A = B^{2}$, mas a recíproca só vale se $B \\geq 0$.\n\nCom índice ímpar, elevar ao cubo **não** cria raízes estranhas, porque $u \\mapsto u^{3}$ é injetora nos reais.\n\n### Roteiro\n\n1. Escreva as condições de existência (radicandos de índice par $\\geq 0$).\n2. Isole um radical num dos lados.\n3. Eleve os dois lados à potência do índice.\n4. Se ainda houver radical, isole-o e repita.\n5. Resolva a equação resultante (geralmente de 1º ou 2º grau).\n6. **Verifique** cada candidato na equação **original** (ou confira as condições $A \\geq 0$ e $B \\geq 0$). Descarte os que falharem.\n\n### Mudança de variável\n\nEquações como $x - 5\\sqrt{x} + 6 = 0$ ficam mais simples com $t = \\sqrt{x}$ (logo $t \\geq 0$ e $x = t^{2}$): $t^{2} - 5t + 6 = 0$. Lembre-se de descartar valores negativos de $t$ e de voltar para $x$.\n\n## Fórmulas e condições\n\n| Situação | Condição |\n|---|---|\n| $\\sqrt{A}$ (índice par) | existe se $A \\geq 0$; vale $\\sqrt{A} \\geq 0$ |\n| $\\sqrt{A} = B$ | equivale a $A = B^{2}$ **com** $B \\geq 0$ |\n| $\\sqrt[3]{A} = B$ | equivale a $A = B^{3}$ (sem restrição extra) |\n| $\\sqrt{x^{2}}$ | é $\\lvert x\\rvert$, e não $x$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: uma raiz estranha\n\nResolva $\\sqrt{x + 7} = x + 1$.\n\n1. Condições: $x + 7 \\geq 0$ e $x + 1 \\geq 0$, ou seja, $x \\geq -1$.\n2. Elevando ao quadrado: $x + 7 = x^{2} + 2x + 1$, logo $x^{2} + x - 6 = 0$.\n3. Raízes: $x = 2$ ou $x = -3$.\n4. $x = -3$ viola $x \\geq -1$ (de fato, $\\sqrt{4} = 2 \\neq -2$): é estranha.\n5. $x = 2$: $\\sqrt{9} = 3 = 2 + 1$. Conjunto solução: $S = \\{2\\}$.\n\n### Exemplo 2: dois radicais\n\nResolva $\\sqrt{x + 5} - \\sqrt{x} = 1$.\n\n1. Condição: $x \\geq 0$.\n2. Isole: $\\sqrt{x + 5} = 1 + \\sqrt{x}$ (o lado direito já é positivo).\n3. Quadrado: $x + 5 = 1 + 2\\sqrt{x} + x$, logo $\\sqrt{x} = 2$.\n4. Novo quadrado: $x = 4$. Verificação: $\\sqrt{9} - \\sqrt{4} = 1$. $S = \\{4\\}$.\n\n### Exemplo 3: mudança de variável\n\nResolva $x - 5\\sqrt{x} + 6 = 0$.\n\n1. Com $t = \\sqrt{x} \\geq 0$: $t^{2} - 5t + 6 = 0$, então $t = 2$ ou $t = 3$.\n2. Ambos são não negativos: $x = 4$ ou $x = 9$.\n3. Verificação: $4 - 10 + 6 = 0$ e $9 - 15 + 6 = 0$. $S = \\{4, 9\\}$.\n\n### Exemplo 4: índice ímpar\n\nResolva $\\sqrt[3]{2x - 1} = -3$. Elevando ao cubo: $2x - 1 = -27$, logo $x = -13$. Não há restrição de sinal, e a verificação confirma: $\\sqrt[3]{-27} = -3$.\n\n### Exemplo 5: sem solução\n\n$\\sqrt{x - 2} = -1$ não tem solução real, porque uma raiz quadrada nunca é negativa. Elevando ao quadrado sem pensar, obteríamos $x = 3$, uma raiz estranha ($\\sqrt{1} = 1$).\n\n## Aplicações práticas\n\n- Fórmulas físicas com raízes, como $v = \\sqrt{2gh}$, levam a equações irracionais quando se quer achar a altura ou a gravidade.\n- Distâncias calculadas pelo teorema de Pitágoras produzem equações com raízes quadradas.\n\n## Erros comuns\n\n- Não verificar as soluções e aceitar raízes estranhas.\n- Elevar ao quadrado sem isolar o radical, o que gera um termo misto difícil: $(\\sqrt{a} + b)^{2} = a + 2b\\sqrt{a} + b^{2}$, e não $a + b^{2}$.\n- Escrever $\\sqrt{x^{2}} = x$ para $x$ negativo.\n- Na mudança de variável, aceitar $t$ negativo para $t = \\sqrt{x}$.\n\n## Pontos importantes para provas\n\n- Testar as alternativas na equação original costuma ser o caminho mais rápido em testes.\n- A condição $B \\geq 0$ em $\\sqrt{A} = B$ elimina raízes estranhas sem precisar substituir.\n- Raiz de índice par nunca é negativa; equação igualando-a a negativo não tem solução real.\n\n## Em resumo\n\n- Condições de existência primeiro: radicando de índice par $\\geq 0$.\n- Isole o radical e eleve à potência do índice.\n- Elevar ao quadrado pode criar raízes estranhas; elevar ao cubo, não.\n- Verifique sempre na equação original.\n- Mudança de variável $t = \\sqrt{x}$ exige $t \\geq 0$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.6: Other Types of Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-6-other-types-of-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.3: Radicals and Rational Exponents.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-3-radicals-and-rational-exponents",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "35d26944-58a3-43d6-868c-c04705be6487",
+   "topic_key": "matematica.algebra.equacoes.irracionais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0002",
+   "slug": "matematica-equacoes-exponenciais",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Equações exponenciais: mesma base, mudança de variável e logaritmos",
+   "body_md": "## Ideia central\n\nNuma **equação exponencial**, a incógnita está no expoente, como $2^{x} = 32$. A estratégia principal é escrever os dois lados como **potências de mesma base** e igualar os expoentes. Isso funciona porque, para base positiva e diferente de 1, a função $a^{x}$ é **injetora**: expoentes diferentes dão resultados diferentes. Quando não for possível igualar as bases, usam-se logaritmos.\n\n## Explicação\n\n### A base e a propriedade fundamental\n\nEm equações exponenciais com expoente real, trabalha-se com base $a > 0$ e $a \\neq 1$. Nessas condições:\n\n$$a^{m} = a^{n} \\iff m = n$$\n\nPor que excluir os outros casos?\n\n- $a = 1$: $1^{m} = 1^{n}$ para quaisquer $m, n$, e a igualdade dos expoentes não segue.\n- $a \\leq 0$: potências com expoente real não estão definidas em geral (por exemplo, $(-2)^{1/2}$ não é real).\n\nOutra consequência importante: $a^{x} > 0$ para todo $x$ real. Logo, equações como $3^{x} = -9$ ou $2^{x} = 0$ **não têm solução real**.\n\n### Propriedades usadas\n\n$$a^{m} \\cdot a^{n} = a^{m+n} \\qquad \\frac{a^{m}}{a^{n}} = a^{m-n} \\qquad (a^{m})^{n} = a^{mn}$$\n\n$$a^{-n} = \\frac{1}{a^{n}} \\qquad a^{m/n} = \\sqrt[n]{a^{m}} \\qquad a^{0} = 1$$\n\n### Tipos de equação\n\n1. **Redutível à mesma base**: fatore as bases em primos ($8 = 2^{3}$, $\\frac{1}{9} = 3^{-2}$, $\\sqrt{5} = 5^{1/2}$) e iguale os expoentes.\n2. **Com mudança de variável**: quando aparecem $a^{2x}$ e $a^{x}$, use $y = a^{x}$ (com $y > 0$) e resolva uma equação do 2º grau.\n3. **Bases que não se igualam**: $2^{x} = 5$ tem solução $x = \\log_{2} 5$; com calculadora, $x = \\dfrac{\\log 5}{\\log 2} \\approx 2{,}32$.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| $a^{m} = a^{n}$, com $a > 0$, $a \\neq 1$ | $m = n$ |\n| $a^{x} = b$, com $b > 0$ | $x = \\log_{a} b$ |\n| $a^{x} = b$, com $b \\leq 0$ | sem solução real |\n| Mudança de variável | $y = a^{x}$ exige $y > 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: mesma base\n\nResolva $8^{x} = 32$.\n\n1. $8 = 2^{3}$ e $32 = 2^{5}$: $2^{3x} = 2^{5}$.\n2. $3x = 5$, logo $x = \\dfrac{5}{3}$.\n\n### Exemplo 2: frações e raízes\n\nResolva $\\left(\\dfrac{1}{9}\\right)^{x} = 3\\sqrt{3}$.\n\n1. Lado esquerdo: $(3^{-2})^{x} = 3^{-2x}$.\n2. Lado direito: $3 \\cdot 3^{1/2} = 3^{3/2}$.\n3. $-2x = \\dfrac{3}{2}$, logo $x = -\\dfrac{3}{4}$.\n\n### Exemplo 3: produto de potências\n\nResolva $2^{x+1} + 2^{x} = 48$.\n\n1. $2^{x+1} = 2 \\cdot 2^{x}$; então $3 \\cdot 2^{x} = 48$ e $2^{x} = 16$.\n2. $x = 4$.\n\n### Exemplo 4: mudança de variável\n\nResolva $4^{x} - 6 \\cdot 2^{x} + 8 = 0$.\n\n1. $4^{x} = (2^{x})^{2}$. Com $y = 2^{x} > 0$: $y^{2} - 6y + 8 = 0$.\n2. $y = 2$ ou $y = 4$, ambos positivos.\n3. $2^{x} = 2 \\Rightarrow x = 1$; $2^{x} = 4 \\Rightarrow x = 2$. $S = \\{1, 2\\}$.\n\n### Exemplo 5: raiz de $y$ descartada\n\nResolva $9^{x} - 2 \\cdot 3^{x} - 3 = 0$. Com $y = 3^{x}$: $y^{2} - 2y - 3 = 0$, então $y = 3$ ou $y = -1$. Como $y > 0$, só vale $y = 3$, e $x = 1$.\n\n### Exemplo 6: crescimento\n\nUma cultura de bactérias dobra a cada hora e começa com 500 bactérias. Em quanto tempo chega a 16 000?\n\n1. $500 \\cdot 2^{t} = 16\\,000$, logo $2^{t} = 32 = 2^{5}$.\n2. $t = 5$ horas.\n\n## Aplicações práticas\n\n- Crescimento populacional, juros compostos e decaimento radioativo levam a equações do tipo $C \\cdot a^{t} = D$.\n- Meia-vida: $N = N_{0}\\left(\\frac{1}{2}\\right)^{t/T}$ permite achar o tempo quando a razão $N/N_{0}$ é uma potência de 2.\n\n## Erros comuns\n\n- Igualar expoentes de bases diferentes ($2^{x} = 3^{2} \\Rightarrow x = 2$, errado).\n- Escrever $2^{x} + 2^{x} = 2^{2x}$; o correto é $2 \\cdot 2^{x} = 2^{x+1}$.\n- Aceitar $a^{x} = -1$ como se tivesse solução.\n- Esquecer o sinal negativo ao trocar $\\frac{1}{3}$ por $3^{-1}$.\n- Usar base 1 ou negativa como se valesse a regra de igualar expoentes.\n\n## Pontos importantes para provas\n\n- Decompor em fatores primos é o primeiro passo em quase todos os itens.\n- Quando aparecem $a^{2x}$ e $a^{x}$, pense em mudança de variável e descarte $y \\leq 0$.\n- Situações de crescimento e decaimento (bactérias, juros, meia-vida) são contextos frequentes.\n\n## Em resumo\n\n- Base $a > 0$, $a \\neq 1$: $a^{m} = a^{n}$ equivale a $m = n$.\n- $a^{x}$ é sempre positivo.\n- Reduza à mesma base; se não der, use logaritmos.\n- Mudança de variável $y = a^{x}$ exige $y > 0$.\n- Verifique o resultado na equação original.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 6.6: Exponential and Logarithmic Equations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.2: Exponents and Scientific Notation.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "4cf8f783-8ebd-426e-859b-6c5692e4e9ce",
+   "topic_key": "matematica.algebra.equacoes.exponenciais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0003",
+   "slug": "matematica-sistemas-de-equacoes-lineares",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sistemas de equações: substituição, adição, escalonamento e classificação",
+   "body_md": "## Ideia central\n\nUm **sistema de equações** reúne duas ou mais equações que devem ser satisfeitas **ao mesmo tempo**. Resolver o sistema é encontrar os valores das incógnitas que tornam todas as equações verdadeiras. Para sistemas lineares 2×2, os métodos da **substituição** e da **adição** resolvem quase tudo; geometricamente, a solução é o ponto de encontro de duas retas, o que explica por que um sistema pode ter **uma**, **nenhuma** ou **infinitas** soluções.\n\n## Explicação\n\n### Método da substituição\n\n1. Isole uma incógnita numa das equações.\n2. Substitua a expressão na outra equação.\n3. Resolva a equação de uma incógnita e volte para achar a outra.\n\nÉ o melhor método quando uma incógnita já aparece com coeficiente 1.\n\n### Método da adição (eliminação)\n\n1. Multiplique as equações por números convenientes para que uma incógnita tenha coeficientes opostos.\n2. Some as equações: essa incógnita desaparece.\n3. Resolva e substitua.\n\nMultiplicar uma equação inteira por um número **diferente de zero** não muda o conjunto solução; por isso o método é seguro.\n\n### Interpretação geométrica e classificação\n\nCada equação $ax + by = c$ (com $a$ e $b$ não ambos nulos) representa uma reta no plano.\n\n| Retas | Soluções | Classificação |\n|---|---|---|\n| Concorrentes | uma única | possível e determinado (SPD) |\n| Paralelas distintas | nenhuma | impossível (SI) |\n| Coincidentes | infinitas | possível e indeterminado (SPI) |\n\nPara o sistema $a_{1}x + b_{1}y = c_{1}$ e $a_{2}x + b_{2}y = c_{2}$:\n\n- SPD se $a_{1}b_{2} - a_{2}b_{1} \\neq 0$;\n- se $a_{1}b_{2} - a_{2}b_{1} = 0$, as retas têm a mesma inclinação: é SPI se as equações forem proporcionais (inclusive o termo independente) e SI caso contrário.\n\nNa eliminação, isso aparece assim: chegar a $0 = 0$ indica SPI; chegar a $0 = k$ com $k \\neq 0$ indica SI.\n\n### Sistemas 3×3\n\nCom três incógnitas, usa-se o **escalonamento**: elimina-se uma incógnita de duas equações, chegando a um sistema 2×2, e depois volta-se substituindo. A classificação (SPD, SPI, SI) continua valendo. A regra de Cramer, com determinantes, é outra opção para sistemas com determinante não nulo.\n\n### Sistemas não lineares\n\nQuando uma equação é de grau maior (por exemplo, $x \\cdot y = 12$ junto com $x + y = 7$), a substituição leva a uma equação do 2º grau e pode haver mais de uma solução. Verifique todas no sistema original.\n\n## Fórmulas e condições\n\n| Situação | Critério |\n|---|---|\n| Solução única (2×2) | $a_{1}b_{2} - a_{2}b_{1} \\neq 0$ |\n| Eliminação dá $0 = 0$ | infinitas soluções |\n| Eliminação dá $0 = k \\neq 0$ | sem solução |\n| Soma $S$ e produto $P$ de dois números | são raízes de $t^{2} - St + P = 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: dois métodos\n\nResolva $x + y = 10$ e $2x - y = 5$.\n\n- **Adição**: somando, $3x = 15$, logo $x = 5$ e $y = 5$.\n- **Substituição**: $y = 10 - x$; então $2x - (10 - x) = 5$, $3x = 15$, $x = 5$, $y = 5$.\n\n### Exemplo 2: problema de ingressos\n\nUm teatro vendeu 300 ingressos, inteiras a 40 reais e meias a 20 reais, arrecadando 9 000 reais. Quantas meias foram vendidas?\n\n1. $i + m = 300$ e $40i + 20m = 9000$.\n2. Dividindo a segunda por 20: $2i + m = 450$.\n3. Subtraindo a primeira: $i = 150$, logo $m = 150$.\n\n### Exemplo 3: classificação\n\nO sistema $2x + 4y = 6$ e $x + 2y = 5$ tem coeficientes proporcionais ($2 \\cdot 2 - 1 \\cdot 4 = 0$), mas $6$ não é o dobro de $5$. Multiplicando a segunda por 2 e subtraindo: $0 = -4$. Sistema impossível: retas paralelas.\n\n### Exemplo 4: escalonamento 3×3\n\nResolva $x + y + z = 6$, $x - y + z = 2$ e $2x + y - z = 1$.\n\n1. Primeira menos segunda: $2y = 4$, logo $y = 2$.\n2. Com $y = 2$: $x + z = 4$ e $2x - z = -1$.\n3. Somando: $3x = 3$, $x = 1$, e $z = 3$. Solução: $(1, 2, 3)$.\n\n### Exemplo 5: soma e produto\n\nDois números têm soma 7 e produto 12. Eles são raízes de $t^{2} - 7t + 12 = 0$: 3 e 4.\n\n## Aplicações práticas\n\n- Misturas, preços, idades e lucro de vendas são modelados com sistemas.\n- Ponto de equilíbrio entre custo e receita (onde as retas se cruzam).\n- Redes elétricas, balanceamento de reações químicas e planilhas usam sistemas maiores.\n\n## Erros comuns\n\n- Multiplicar só um lado da equação no método da adição.\n- Esquecer de calcular a segunda incógnita.\n- Interpretar $0 = 0$ como \"não tem solução\".\n- Não verificar soluções de sistemas não lineares.\n- Montar o sistema com unidades misturadas (reais e centavos, horas e minutos).\n\n## Pontos importantes para provas\n\n- O ENEM cobra montagem do sistema a partir de um texto; atenção à tradução.\n- Classificação por proporcionalidade dos coeficientes é cobrada em vestibulares e concursos.\n- Conferir a resposta substituindo nas duas equações evita erros de sinal.\n\n## Em resumo\n\n- Sistema: todas as equações verdadeiras ao mesmo tempo.\n- Substituição e adição são os métodos básicos; escalonamento para 3×3.\n- Geometricamente: retas concorrentes (SPD), paralelas (SI) ou coincidentes (SPI).\n- $0 = 0$ indica infinitas soluções; $0 = k \\neq 0$, nenhuma.\n- Sistemas não lineares podem ter várias soluções: verifique todas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.1: Systems of Linear Equations: Two Variables.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.6: Solving Systems with Gaussian Elimination.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "d8d2ce85-4316-4b16-ae86-12483e8ba748",
+   "topic_key": "matematica.algebra.sistemas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0004",
+   "slug": "matematica-inequacoes-e-estudo-do-sinal",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Inequações do 1º e do 2º grau, produto e quociente",
+   "body_md": "## Ideia central\n\n**Inequações** comparam expressões com $<$, $>$, $\\leq$ ou $\\geq$, e suas soluções costumam ser **intervalos**, não números isolados. As regras se parecem com as das equações, com uma diferença decisiva: ao **multiplicar ou dividir por um número negativo, o sentido da desigualdade se inverte**. Em inequações de grau maior, produtos e quocientes, o método seguro é o **estudo do sinal**.\n\n## Explicação\n\n### Operações permitidas\n\nPara números reais $a$, $b$ e $c$:\n\n- Somar ou subtrair o mesmo número dos dois lados **mantém** o sentido.\n- Multiplicar ou dividir por $c > 0$ **mantém** o sentido.\n- Multiplicar ou dividir por $c < 0$ **inverte** o sentido: $-2x < 6 \\Rightarrow x > -3$.\n- **Não** se pode multiplicar por uma expressão de sinal desconhecido (como $x$ ou $x - 1$) sem separar casos.\n\n### Inequação do 1º grau\n\nIsole a incógnita como numa equação, invertendo o sinal se dividir por negativo. Represente a resposta como intervalo: $x \\geq 2$ é $[2, +\\infty)$.\n\n### Inequação do 2º grau\n\nPara $ax^{2} + bx + c > 0$ (ou $<$, $\\geq$, $\\leq$), com $a \\neq 0$:\n\n1. Ache as raízes de $ax^{2} + bx + c = 0$.\n2. Esboce a parábola: concavidade para cima se $a > 0$, para baixo se $a < 0$.\n3. Leia os intervalos em que a expressão tem o sinal pedido.\n\nCom $a > 0$ e duas raízes reais $x_{1} < x_{2}$: a expressão é **negativa entre as raízes** e **positiva fora delas**. Se não houver raízes reais ($\\Delta < 0$), a expressão tem sempre o sinal de $a$.\n\n### Inequações produto e quociente\n\nPara $\\dfrac{(x - 1)}{(x + 2)} \\geq 0$:\n\n1. Ache os zeros de cada fator: numerador zera em $x = 1$; denominador em $x = -2$.\n2. Monte o **quadro de sinais**, estudando cada fator em cada intervalo.\n3. Multiplique os sinais.\n4. **Exclua** os valores que anulam o denominador, mesmo que a desigualdade seja $\\geq$ ou $\\leq$.\n\nNão \"passe multiplicando\" o denominador: seu sinal muda conforme $x$.\n\n### Inequações simultâneas\n\nExpressões como $-1 < 2x + 3 \\leq 7$ significam duas condições ao mesmo tempo. Resolva cada parte (ou as três \"fatias\" juntas, aplicando a mesma operação aos três membros) e tome a **interseção**.\n\n## Fórmulas e condições\n\n| Situação | Regra |\n|---|---|\n| Multiplicar/dividir por negativo | inverte o sentido |\n| $ax^{2} + bx + c$ com $a > 0$, raízes $x_{1} < x_{2}$ | negativo em $(x_{1}, x_{2})$, positivo fora |\n| $\\Delta < 0$ | sinal constante, igual ao de $a$ |\n| Quociente | denominador nunca pode ser zero |\n\n## Exemplo resolvido\n\n### Exemplo 1: 1º grau com inversão\n\n$3 - 2x \\geq 9 \\Rightarrow -2x \\geq 6 \\Rightarrow x \\leq -3$. Solução: $(-\\infty, -3]$.\n\n### Exemplo 2: 2º grau\n\nResolva $x^{2} - 5x + 6 < 0$.\n\n1. Raízes: 2 e 3. Como $a = 1 > 0$, a expressão é negativa entre as raízes.\n2. Solução: $2 < x < 3$, ou $(2, 3)$.\n\n### Exemplo 3: concavidade para baixo\n\nResolva $-x^{2} + 4 \\geq 0$. Equivale a $x^{2} \\leq 4$, ou $-2 \\leq x \\leq 2$. Atenção: $x^{2} \\leq 4$ **não** é $x \\leq 2$; é $\\lvert x\\rvert \\leq 2$.\n\n### Exemplo 4: quociente\n\nResolva $\\dfrac{x - 1}{x + 2} \\geq 0$.\n\n| Intervalo | $x - 1$ | $x + 2$ | Quociente |\n|---|---|---|---|\n| $x < -2$ | − | − | + |\n| $-2 < x < 1$ | − | + | − |\n| $x > 1$ | + | + | + |\n\nIncluindo $x = 1$ (quociente zero) e excluindo $x = -2$: $S = (-\\infty, -2) \\cup [1, +\\infty)$.\n\n### Exemplo 5: o erro de multiplicar pelo denominador\n\nResolva $\\dfrac{1}{x} < 2$. Multiplicar por $x$ daria $1 < 2x$, ou $x > \\frac{1}{2}$, que **perde** todos os $x$ negativos (que também satisfazem a inequação). O correto: $\\dfrac{1}{x} - 2 < 0 \\Rightarrow \\dfrac{1 - 2x}{x} < 0$. Pelo quadro de sinais: $x < 0$ ou $x > \\frac{1}{2}$.\n\n### Exemplo 6: aplicação\n\nUm plano de celular custa 40 reais fixos mais 0,50 real por minuto, e outro custa 0,90 real por minuto. A partir de quantos minutos o primeiro é mais barato? $40 + 0{,}5m < 0{,}9m \\Rightarrow 40 < 0{,}4m \\Rightarrow m > 100$. A partir de 101 minutos (se a cobrança for por minuto inteiro).\n\n## Aplicações práticas\n\n- Comparação de planos, tarifas e orçamentos.\n- Restrições de produção e de custo em problemas de otimização.\n- Domínio de funções com raízes e frações.\n\n## Erros comuns\n\n- Não inverter o sentido ao dividir por negativo.\n- Multiplicar pelo denominador sem saber seu sinal.\n- Incluir no conjunto solução valores que zeram o denominador.\n- Resolver $x^{2} > 9$ como $x > 3$, esquecendo $x < -3$.\n- Confundir intervalo aberto e fechado.\n\n## Pontos importantes para provas\n\n- Quadros de sinais resolvem produtos e quocientes de forma organizada.\n- A parábola resolve qualquer inequação do 2º grau.\n- Questões de \"a partir de quanto\" exigem atenção ao arredondamento (número inteiro de unidades).\n\n## Em resumo\n\n- Multiplicar ou dividir por negativo inverte a desigualdade.\n- 2º grau: raízes + concavidade.\n- Produto e quociente: quadro de sinais; denominador nunca zero.\n- Inequações simultâneas: interseção das soluções.\n- Resposta em intervalos, com atenção a extremos abertos e fechados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.7: Linear Inequalities and Absolute Value Inequalities.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "ad24dbee-1914-4cf1-962a-f6358926b8b8",
+   "topic_key": "matematica.algebra.inequacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0005",
+   "slug": "matematica-polinomios-operacoes-e-divisao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Polinômios: grau, operações, divisão, teorema do resto e Briot-Ruffini",
+   "body_md": "## Ideia central\n\nUm **polinômio** é uma soma de termos da forma $a x^{k}$, com $k$ natural. Os polinômios se somam, se multiplicam e se dividem como números inteiros, com quociente e resto. O **teorema do resto** diz que o resto da divisão de $P(x)$ por $x - a$ é simplesmente $P(a)$, e o **dispositivo de Briot-Ruffini** faz essa divisão em poucos passos.\n\n## Explicação\n\n### Definições\n\n$$P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \\dots + a_{1}x + a_{0}$$\n\n- $a_{n}, \\dots, a_{0}$ são os **coeficientes**; $a_{0}$ é o **termo independente**.\n- Se $a_{n} \\neq 0$, o **grau** do polinômio é $n$. O polinômio nulo (todos os coeficientes zero) não tem grau definido.\n- Os expoentes precisam ser **naturais**: $x^{-1}$ e $\\sqrt{x}$ não formam polinômios.\n- **Valor numérico**: $P(a)$ é o número obtido trocando $x$ por $a$. Em particular, $P(0) = a_{0}$ e $P(1)$ é a **soma dos coeficientes**.\n- **Raiz** de $P$ é um número $a$ com $P(a) = 0$.\n\n### Igualdade de polinômios\n\nDois polinômios são **idênticos** (iguais para todo $x$) quando têm os **mesmos coeficientes** em cada grau. Esse princípio permite achar coeficientes desconhecidos comparando termo a termo.\n\n### Operações e grau\n\n- Soma: o grau é no máximo o maior dos graus (pode diminuir se os termos de maior grau se cancelarem).\n- Produto de polinômios não nulos: os graus se **somam**.\n\n### Divisão\n\nDividir $P(x)$ por $D(x)$, com $D$ não nulo, é encontrar $Q(x)$ e $R(x)$ tais que\n\n$$P(x) = D(x) \\cdot Q(x) + R(x)$$\n\ncom $R$ nulo ou de grau **menor** que o de $D$. O grau do quociente é $\\text{gr}(P) - \\text{gr}(D)$ (quando $\\text{gr}(P) \\geq \\text{gr}(D)$). A divisão pode ser feita pelo **método da chave**, análogo à divisão de inteiros.\n\n### Teorema do resto\n\nO resto da divisão de $P(x)$ por $x - a$ é $P(a)$.\n\n**Demonstração**: pela divisão, $P(x) = (x - a)Q(x) + R$, e $R$ é constante (grau menor que 1). Fazendo $x = a$: $P(a) = 0 \\cdot Q(a) + R = R$.\n\nPara divisor $bx - c$ (com $b \\neq 0$), o resto é $P\\!\\left(\\frac{c}{b}\\right)$.\n\n**Teorema de D'Alembert**: $P(x)$ é divisível por $x - a$ se, e somente se, $P(a) = 0$.\n\n### Briot-Ruffini\n\nPara dividir por $x - a$:\n\n1. Escreva os coeficientes de $P$ em ordem decrescente de grau, **incluindo zeros** dos graus que faltam.\n2. Baixe o primeiro coeficiente.\n3. Multiplique por $a$, some ao próximo coeficiente e repita.\n4. O último número é o resto; os anteriores são os coeficientes do quociente (de grau uma unidade menor).\n\nO dispositivo funciona para divisores **do tipo $x - a$**. Para $2x - 4$, divida por $x - 2$ e depois ajuste: o resto é o mesmo, e o quociente fica dividido por 2.\n\n## Fórmulas e condições\n\n| Resultado | Enunciado |\n|---|---|\n| Algoritmo da divisão | $P = DQ + R$, com $R = 0$ ou $\\text{gr}(R) < \\text{gr}(D)$ |\n| Grau do produto | $\\text{gr}(PQ) = \\text{gr}(P) + \\text{gr}(Q)$, se não nulos |\n| Teorema do resto | resto de $P \\div (x - a)$ é $P(a)$ |\n| D'Alembert | $x - a$ divide $P$ $\\iff$ $P(a) = 0$ |\n| Soma dos coeficientes | $P(1)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: valor numérico e soma dos coeficientes\n\nPara $P(x) = 2x^{3} - 3x^{2} + x - 5$: $P(2) = 16 - 12 + 2 - 5 = 1$; soma dos coeficientes: $P(1) = 2 - 3 + 1 - 5 = -5$.\n\n### Exemplo 2: identidade\n\nDetermine $a$, $b$ e $c$ para que $(a - 1)x^{2} + (b + 2)x + c = 3x^{2} - x + 4$ para todo $x$. Igualando coeficientes: $a = 4$, $b = -3$, $c = 4$.\n\n### Exemplo 3: teorema do resto\n\nQual o resto de $P(x) = x^{4} - 3x^{3} + 2x - 7$ por $x + 1$? Como $x + 1 = x - (-1)$, o resto é $P(-1) = 1 + 3 - 2 - 7 = -5$.\n\n### Exemplo 4: Briot-Ruffini\n\nDivida $P(x) = 2x^{3} - 5x^{2} + 4$ por $x - 2$ (atenção ao coeficiente zero do termo em $x$).\n\n| | 2 | −5 | 0 | 4 |\n|---|---|---|---|---|\n| $a = 2$ | 2 | −1 | −2 | **0** |\n\nQuociente $Q(x) = 2x^{2} - x - 2$ e resto 0: $x = 2$ é raiz. Conferindo: $P(2) = 16 - 20 + 4 = 0$.\n\n### Exemplo 5: parâmetro por D'Alembert\n\nPara que valor de $k$ o polinômio $x^{3} + kx^{2} - 4x + 8$ é divisível por $x - 2$? $P(2) = 8 + 4k - 8 + 8 = 4k + 8 = 0$, logo $k = -2$.\n\n### Exemplo 6: divisor de grau 2\n\nNa divisão de $P(x)$ por $(x - 1)(x - 3)$, o resto tem grau no máximo 1: $R(x) = mx + n$. Se $P(1) = 4$ e $P(3) = 10$, então $m + n = 4$ e $3m + n = 10$, logo $m = 3$, $n = 1$ e $R(x) = 3x + 1$.\n\n## Aplicações práticas\n\n- Funções de custo, receita e lucro costumam ser polinomiais.\n- Volumes de caixas com dimensões variáveis levam a polinômios de grau 3.\n- Fatorar polinômios a partir de uma raiz conhecida simplifica a resolução de equações de grau alto.\n\n## Erros comuns\n\n- Esquecer de completar com zero os graus ausentes no Briot-Ruffini.\n- Usar $a$ com o sinal errado: dividir por $x + 3$ usa $a = -3$.\n- Afirmar que o grau da soma é sempre o maior grau (pode haver cancelamento).\n- Chamar de polinômio uma expressão com $x$ no denominador ou expoente negativo.\n- Aplicar Briot-Ruffini diretamente a divisor $2x - 4$ sem ajustar o quociente.\n\n## Pontos importantes para provas\n\n- \"É divisível por $x - a$\" significa $P(a) = 0$.\n- Resto da divisão por $x - a$: calcule $P(a)$, sem dividir.\n- Resto da divisão por polinômio de grau 2 tem a forma $mx + n$.\n- Igualdade de polinômios: compare coeficiente a coeficiente.\n\n## Em resumo\n\n- Polinômio: expoentes naturais; grau dado pelo maior expoente com coeficiente não nulo.\n- $P = DQ + R$, com grau do resto menor que o do divisor.\n- Resto por $x - a$ é $P(a)$; divisível se $P(a) = 0$.\n- Briot-Ruffini divide por $x - a$ rapidamente.\n- $P(1)$ é a soma dos coeficientes; $P(0)$ é o termo independente.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 1.4: Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/1-4-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.4: Dividing Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c4dc4513-74fe-418c-8f0a-aa8910676246",
+   "topic_key": "matematica.algebra.polinomios.operacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0006",
+   "slug": "matematica-equacoes-polinomiais-e-girard",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Equações polinomiais: raízes, multiplicidade e relações de Girard",
+   "body_md": "## Ideia central\n\nUma **equação polinomial** é $P(x) = 0$, com $P$ polinômio de grau $n \\geq 1$. O **teorema fundamental da álgebra** garante que ela tem exatamente $n$ raízes **complexas**, contando multiplicidades. As **relações de Girard** ligam essas raízes aos coeficientes, e o **teste de raízes racionais** ajuda a encontrar uma primeira raiz, a partir da qual o grau pode ser rebaixado.\n\n## Explicação\n\n### Teorema fundamental e forma fatorada\n\nTodo polinômio de grau $n \\geq 1$, com coeficientes complexos, pode ser escrito como\n\n$$P(x) = a_{n}(x - r_{1})(x - r_{2}) \\cdots (x - r_{n})$$\n\nem que $r_{1}, \\dots, r_{n}$ são as raízes, **complexas** em geral, podendo haver repetidas. Uma raiz que aparece $m$ vezes tem **multiplicidade** $m$.\n\nAtenção: o teorema garante $n$ raízes **complexas**, não $n$ raízes **reais**. A equação $x^{2} + 1 = 0$ tem grau 2 e nenhuma raiz real (as raízes são $i$ e $-i$).\n\n### Raízes complexas conjugadas\n\nSe os coeficientes de $P$ são **reais** e $a + bi$ (com $b \\neq 0$) é raiz, então $a - bi$ também é raiz. Consequência: um polinômio de grau **ímpar** com coeficientes reais tem **pelo menos uma raiz real**. Essa propriedade **não vale** se algum coeficiente não for real.\n\n### Relações de Girard\n\nPara o 2º grau $ax^{2} + bx + c = 0$ (com $a \\neq 0$), de raízes $r_{1}$ e $r_{2}$:\n\n$$r_{1} + r_{2} = -\\frac{b}{a} \\qquad r_{1} r_{2} = \\frac{c}{a}$$\n\nPara o 3º grau $ax^{3} + bx^{2} + cx + d = 0$, de raízes $r_{1}, r_{2}, r_{3}$:\n\n$$r_{1} + r_{2} + r_{3} = -\\frac{b}{a}$$\n\n$$r_{1}r_{2} + r_{1}r_{3} + r_{2}r_{3} = \\frac{c}{a} \\qquad r_{1}r_{2}r_{3} = -\\frac{d}{a}$$\n\nOs sinais alternam: $-$, $+$, $-$, $+$... As relações valem contando as raízes **com multiplicidade** e incluindo as complexas.\n\n### Pesquisa de raízes racionais\n\nSe $P$ tem **coeficientes inteiros** e $\\frac{p}{q}$ (fração irredutível) é raiz, então $p$ divide o termo independente $a_{0}$ e $q$ divide o coeficiente dominante $a_{n}$. Isso fornece uma lista **finita de candidatos**; é preciso testá-los. O teorema não garante que exista raiz racional.\n\n### Rebaixamento de grau\n\nConhecida uma raiz $r$, divide-se $P$ por $x - r$ (Briot-Ruffini) e obtém-se um polinômio de grau $n - 1$ com as raízes restantes.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $n$ raízes complexas com multiplicidade | grau $n \\geq 1$ |\n| Conjugadas aos pares | coeficientes reais |\n| Girard | qualquer grau, com $a_{n} \\neq 0$ |\n| Candidatas racionais $p/q$ | coeficientes inteiros; $p \\mid a_{0}$, $q \\mid a_{n}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: soma e produto sem resolver\n\nEm $2x^{2} - 7x + 3 = 0$: soma $= \\frac{7}{2}$ e produto $= \\frac{3}{2}$. Conferindo com as raízes $3$ e $\\frac{1}{2}$: $3 + \\frac{1}{2} = \\frac{7}{2}$ e $3 \\cdot \\frac{1}{2} = \\frac{3}{2}$.\n\n### Exemplo 2: achar uma raiz e rebaixar\n\nResolva $x^{3} - 6x^{2} + 11x - 6 = 0$.\n\n1. Candidatas inteiras: divisores de 6 ($\\pm 1, \\pm 2, \\pm 3, \\pm 6$).\n2. $P(1) = 1 - 6 + 11 - 6 = 0$: $x = 1$ é raiz.\n3. Briot-Ruffini por $x - 1$: quociente $x^{2} - 5x + 6$.\n4. Raízes do quociente: 2 e 3. $S = \\{1, 2, 3\\}$.\n5. Conferência com Girard: soma $6 = -(-6)/1$ e produto $6 = -(-6)/1$.\n\n### Exemplo 3: raiz múltipla\n\n$P(x) = (x - 2)^{2}(x + 1)$ tem grau 3: a raiz 2 tem multiplicidade 2 e $-1$ tem multiplicidade 1. Soma das raízes (com multiplicidade): $2 + 2 - 1 = 3$.\n\n### Exemplo 4: raízes complexas\n\nUm polinômio de coeficientes reais e grau 3 tem raízes $1 + 2i$ e $4$. A terceira é obrigatoriamente $1 - 2i$. Com coeficiente dominante 1:\n\n$$P(x) = (x - 4)\\left[(x - 1)^{2} + 4\\right] = (x - 4)(x^{2} - 2x + 5)$$\n\n### Exemplo 5: Girard com dado extra\n\nAs raízes de $x^{3} - 9x^{2} + 23x - 15 = 0$ estão em progressão aritmética. Sejam $r - d$, $r$ e $r + d$. Pela soma, $3r = 9$, então $r = 3$ é raiz. Rebaixando: $x^{2} - 6x + 5$, raízes 1 e 5. $S = \\{1, 3, 5\\}$.\n\n### Exemplo 6: candidata fracionária\n\nEm $2x^{3} - 3x^{2} - 3x + 2 = 0$, as candidatas racionais são $\\pm 1, \\pm 2, \\pm \\frac{1}{2}$. Testando: $P(2) = 16 - 12 - 6 + 2 = 0$. Rebaixando: $2x^{2} + x - 1 = 0$, raízes $\\frac{1}{2}$ e $-1$. $S = \\{-1, \\frac{1}{2}, 2\\}$.\n\n## Aplicações práticas\n\n- Dimensionamento de caixas e reservatórios com volume fixo leva a equações cúbicas.\n- Engenharia e física usam raízes de polinômios para estudar estabilidade de sistemas.\n- Calculadoras e softwares encontram raízes numericamente quando não há fórmula simples.\n\n## Erros comuns\n\n- Concluir que toda equação de grau $n$ tem $n$ raízes reais.\n- Esquecer o sinal alternado nas relações de Girard.\n- Aplicar a regra das conjugadas a polinômios com coeficientes não reais.\n- Usar o teste de raízes racionais com coeficientes não inteiros, ou achar que ele garante a existência de raiz racional.\n- Contar raiz dupla uma só vez na soma de Girard.\n\n## Pontos importantes para provas\n\n- Soma e produto das raízes sem resolver a equação: Girard.\n- Teste rápido: $P(1) = 0$ se a soma dos coeficientes é zero; $P(-1) = 0$ se as somas alternadas se anulam.\n- Raízes em progressão: use a soma de Girard para achar o termo do meio.\n\n## Em resumo\n\n- Grau $n$: exatamente $n$ raízes complexas, com multiplicidade.\n- Coeficientes reais: raízes complexas não reais vêm em pares conjugados.\n- Girard relaciona soma e produtos das raízes aos coeficientes.\n- Coeficientes inteiros: raízes racionais são do tipo $p/q$ com $p \\mid a_{0}$ e $q \\mid a_{n}$.\n- Com uma raiz conhecida, rebaixe o grau por divisão.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.5: Zeros of Polynomial Functions.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.4: Dividing Polynomials.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/5-4-dividing-polynomials",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "c4dc4513-74fe-418c-8f0a-aa8910676246",
+   "topic_key": "matematica.algebra.polinomios.equacoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0007",
+   "slug": "matematica-matrizes-operacoes-e-inversa",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Matrizes: tipos, operações, produto e matriz inversa",
+   "body_md": "## Ideia central\n\nUma **matriz** é uma tabela retangular de números organizada em linhas e colunas. Matrizes servem para guardar dados (notas, vendas, distâncias) e para operar com eles de forma compacta. Somar matrizes é somar posição a posição; **multiplicar** é combinar linhas da primeira com colunas da segunda, o que só é possível quando os tamanhos são compatíveis e, em geral, **não é comutativo**.\n\n## Explicação\n\n### Notação\n\nUma matriz $A$ de ordem $m \\times n$ tem $m$ linhas e $n$ colunas. O elemento da linha $i$ e coluna $j$ é $a_{ij}$. Uma matriz pode ser dada por uma **lei de formação**, como $a_{ij} = 2i - j$.\n\nExemplo de matriz $2 \\times 3$:\n\n$$A = \\begin{pmatrix} 1 & 0 & 4 \\\\ -2 & 3 & 5 \\end{pmatrix}$$\n\nAqui $a_{13} = 4$ e $a_{21} = -2$.\n\n### Tipos importantes\n\n- **Quadrada**: $m = n$. Tem **diagonal principal** ($a_{11}, a_{22}, \\dots$).\n- **Identidade** $I_{n}$: quadrada, com 1 na diagonal principal e 0 fora dela.\n- **Nula**: todos os elementos iguais a zero.\n- **Transposta** $A^{t}$: troca linhas por colunas, $(A^{t})_{ij} = a_{ji}$.\n- **Simétrica**: $A^{t} = A$.\n\n### Adição e multiplicação por número\n\nSó se somam matrizes de **mesma ordem**, elemento a elemento. Multiplicar por um número $k$ multiplica todos os elementos por $k$.\n\n### Multiplicação de matrizes\n\nO produto $AB$ existe quando o **número de colunas de $A$ é igual ao número de linhas de $B$**:\n\n$$A_{m \\times n} \\cdot B_{n \\times p} = C_{m \\times p}$$\n\nCada elemento $c_{ij}$ é obtido multiplicando a linha $i$ de $A$ pela coluna $j$ de $B$, termo a termo, e somando:\n\n$$c_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\dots + a_{in}b_{nj}$$\n\nPropriedades e cuidados:\n\n- Em geral, $AB \\neq BA$ (às vezes um dos produtos nem existe).\n- $AI = IA = A$, quando as ordens permitem.\n- $AB = 0$ **não** implica $A = 0$ ou $B = 0$.\n- $(AB)^{t} = B^{t}A^{t}$ (a ordem se inverte).\n\n### Matriz inversa\n\nUma matriz quadrada $A$ é **inversível** se existe $A^{-1}$ com $AA^{-1} = A^{-1}A = I$. Nem toda matriz quadrada tem inversa: $A$ é inversível se, e somente se, seu **determinante é diferente de zero**. Para matrizes $2 \\times 2$:\n\n$$A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\Rightarrow A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$$\n\nválida somente se $ad - bc \\neq 0$.\n\n### Sistemas na forma matricial\n\nO sistema $2x + y = 5$, $x - y = 1$ pode ser escrito como $AX = B$, com $A$ a matriz dos coeficientes, $X$ a coluna das incógnitas e $B$ a coluna dos termos independentes. Se $A$ for inversível, $X = A^{-1}B$.\n\n## Fórmulas e condições\n\n| Operação | Condição |\n|---|---|\n| $A + B$ | mesma ordem |\n| $A_{m \\times n} B_{n \\times p}$ | colunas de $A$ = linhas de $B$; resultado $m \\times p$ |\n| $AB = BA$ | não vale em geral |\n| $A^{-1}$ | só se $A$ é quadrada e $\\det A \\neq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: lei de formação\n\nConstrua $A = (a_{ij})_{2 \\times 3}$ com $a_{ij} = 2i - j$.\n\n$$A = \\begin{pmatrix} 1 & 0 & -1 \\\\ 3 & 2 & 1 \\end{pmatrix}$$\n\n### Exemplo 2: produto e não comutatividade\n\nSejam $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$ e $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 2 \\end{pmatrix}$.\n\n$$AB = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix} \\qquad BA = \\begin{pmatrix} 3 & 6 \\\\ 1 & 4 \\end{pmatrix}$$\n\nPrimeiro elemento de $AB$: $1 \\cdot 3 + 2 \\cdot 1 = 5$. Como $AB \\neq BA$, a ordem importa.\n\n### Exemplo 3: existência do produto\n\nSe $A$ é $2 \\times 3$ e $B$ é $3 \\times 4$, então $AB$ existe e é $2 \\times 4$; $BA$ não existe (4 colunas em $B$, 2 linhas em $A$).\n\n### Exemplo 4: inversa\n\nPara $A = \\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$: $ad - bc = 6 - 5 = 1$, logo\n\n$$A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$$\n\nConferindo, $AA^{-1} = I$.\n\n### Exemplo 5: aplicação com tabela\n\nUma loja vende camisetas a 30 reais e bonés a 20 reais. Nas semanas 1 e 2 vendeu, respectivamente, 10 camisetas e 5 bonés, e 8 camisetas e 12 bonés. O faturamento de cada semana é o produto:\n\n$$\\begin{pmatrix} 10 & 5 \\\\ 8 & 12 \\end{pmatrix}\\begin{pmatrix} 30 \\\\ 20 \\end{pmatrix} = \\begin{pmatrix} 400 \\\\ 480 \\end{pmatrix}$$\n\n### Exemplo 6: produto nulo sem fatores nulos\n\n$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}\\begin{pmatrix} 1 & -1 \\\\ -1 & 1 \\end{pmatrix} = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$, embora nenhuma das duas seja nula.\n\n## Aplicações práticas\n\n- Planilhas e tabelas de dados são matrizes.\n- Computação gráfica usa produtos de matrizes para girar, ampliar e mover imagens.\n- Criptografia simples (como a cifra de Hill) codifica mensagens multiplicando por uma matriz inversível.\n\n## Erros comuns\n\n- Multiplicar matrizes elemento a elemento.\n- Supor $AB = BA$.\n- Tentar multiplicar matrizes de ordens incompatíveis.\n- Confundir $a_{ij}$ (linha $i$, coluna $j$) com $a_{ji}$.\n- Calcular a inversa de matriz com determinante zero.\n\n## Pontos importantes para provas\n\n- Confira a compatibilidade de ordens antes de multiplicar.\n- Questões contextualizadas multiplicam tabela de quantidades por tabela de preços.\n- Leis de formação $a_{ij}$ e transposta aparecem em itens de concurso.\n- Inversa $2 \\times 2$: troque a diagonal principal, troque o sinal da secundária e divida pelo determinante.\n\n## Em resumo\n\n- Matriz $m \\times n$: $m$ linhas e $n$ colunas; elemento $a_{ij}$.\n- Soma: mesma ordem, posição a posição.\n- Produto: linha por coluna; exige colunas de $A$ = linhas de $B$; não comutativo.\n- Identidade é o elemento neutro do produto.\n- Inversa existe só para matriz quadrada com determinante não nulo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.5: Matrices and Matrix Operations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "19f2971b-4602-48d5-81d3-85f7f898d65b",
+   "topic_key": "matematica.avancados.matrizes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0008",
+   "slug": "matematica-determinantes-e-regra-de-cramer",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Determinantes: cálculo, propriedades, Cramer e área de triângulo",
+   "body_md": "## Ideia central\n\nO **determinante** é um número associado a cada matriz **quadrada**. Ele indica se a matriz tem inversa (determinante diferente de zero), se um sistema linear tem solução única e mede áreas e volumes. Para ordens 2 e 3 há regras práticas de cálculo; para ordens maiores, usam-se propriedades e o desenvolvimento de Laplace.\n\n## Explicação\n\n### Ordem 2\n\n$$\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc$$\n\n(produto da diagonal principal menos produto da diagonal secundária).\n\n### Ordem 3: regra de Sarrus\n\nPara $A = \\begin{pmatrix} a & b & c \\\\ d & e & f \\\\ g & h & i \\end{pmatrix}$:\n\n$$\\det A = aei + bfg + cdh - ceg - afh - bdi$$\n\nNa prática, repetem-se as duas primeiras colunas à direita, somam-se os produtos das três diagonais \"descendo\" e subtraem-se os das três \"subindo\". A regra de Sarrus vale **somente para ordem 3**.\n\n### Desenvolvimento de Laplace\n\nO **cofator** de $a_{ij}$ é $A_{ij} = (-1)^{i+j}D_{ij}$, em que $D_{ij}$ é o determinante da matriz sem a linha $i$ e a coluna $j$. Escolhendo uma fila (linha ou coluna):\n\n$$\\det A = \\sum_{j} a_{ij}A_{ij}$$\n\nEscolha a fila com mais zeros para economizar contas. Funciona para qualquer ordem.\n\n### Propriedades\n\nPara matrizes quadradas de ordem $n$:\n\n- Fila (linha ou coluna) toda nula: $\\det = 0$.\n- Duas filas paralelas iguais ou proporcionais: $\\det = 0$.\n- Trocar duas filas paralelas de lugar **troca o sinal**.\n- Multiplicar **uma** fila por $k$ multiplica o determinante por $k$; por isso $\\det(kA) = k^{n}\\det A$.\n- $\\det(A^{t}) = \\det A$.\n- $\\det(AB) = \\det A \\cdot \\det B$ (teorema de Binet).\n- Se $A$ é inversível, $\\det(A^{-1}) = \\dfrac{1}{\\det A}$.\n- Somar a uma fila um múltiplo de outra paralela **não altera** o determinante (base do escalonamento).\n- Matriz triangular: o determinante é o produto da diagonal principal.\n\nAtenção: em geral, $\\det(A + B) \\neq \\det A + \\det B$.\n\n### Determinante e sistemas: regra de Cramer\n\nNum sistema linear de $n$ equações e $n$ incógnitas com matriz dos coeficientes $A$:\n\n- Se $D = \\det A \\neq 0$, o sistema é **possível e determinado**, e cada incógnita é $x_{k} = D_{k}/D$, em que $D_{k}$ é o determinante obtido trocando a coluna $k$ pela coluna dos termos independentes.\n- Se $D = 0$, a regra de Cramer **não se aplica**: o sistema pode ser impossível ou indeterminado, e é preciso escalonar para decidir.\n\n### Determinante e área\n\nA área do triângulo de vértices $(x_{1}, y_{1})$, $(x_{2}, y_{2})$ e $(x_{3}, y_{3})$ é\n\n$$\\text{Área} = \\frac{\\lvert D\\rvert}{2}, \\qquad D = \\det\\begin{pmatrix} x_{1} & y_{1} & 1 \\\\ x_{2} & y_{2} & 1 \\\\ x_{3} & y_{3} & 1 \\end{pmatrix}$$\n\nSe $D = 0$, os três pontos estão **alinhados**.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $ad - bc$ | ordem 2 |\n| Sarrus | só ordem 3 |\n| $\\det(kA) = k^{n}\\det A$ | ordem $n$ |\n| $\\det(AB) = \\det A \\det B$ | ambas quadradas de mesma ordem |\n| Cramer | $\\det A \\neq 0$ |\n| $A$ inversível | $\\det A \\neq 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: ordem 2\n\n$\\det\\begin{pmatrix} 3 & -2 \\\\ 4 & 5 \\end{pmatrix} = 15 - (-8) = 23$.\n\n### Exemplo 2: Sarrus\n\n$$\\det\\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & -1 & 4 \\\\ 2 & 1 & 1 \\end{pmatrix}$$\n\nDiagonais descendentes: $1 \\cdot (-1) \\cdot 1 + 2 \\cdot 4 \\cdot 2 + 0 \\cdot 3 \\cdot 1 = -1 + 16 + 0 = 15$. Ascendentes: $0 \\cdot (-1) \\cdot 2 + 1 \\cdot 4 \\cdot 1 + 2 \\cdot 3 \\cdot 1 = 0 + 4 + 6 = 10$. $\\det = 15 - 10 = 5$.\n\n### Exemplo 3: propriedades\n\nSe $A$ é $3 \\times 3$ e $\\det A = 4$: $\\det(2A) = 2^{3} \\cdot 4 = 32$; $\\det(A^{t}) = 4$; $\\det(A^{-1}) = \\frac{1}{4}$; $\\det(A^{2}) = 16$.\n\n### Exemplo 4: Cramer\n\nResolva $2x + 3y = 8$ e $x - y = -1$.\n\n1. $D = 2 \\cdot (-1) - 3 \\cdot 1 = -5$.\n2. $D_{x} = 8 \\cdot (-1) - 3 \\cdot (-1) = -5$; $D_{y} = 2 \\cdot (-1) - 8 \\cdot 1 = -10$.\n3. $x = 1$ e $y = 2$.\n\n### Exemplo 5: parâmetro\n\nPara que $k$ o sistema $kx + 2y = 1$, $2x + ky = 3$ tem solução única? $D = k^{2} - 4 \\neq 0$, ou seja, $k \\neq 2$ e $k \\neq -2$. Para $k = \\pm 2$ é preciso escalonar: com $k = 2$, as equações $2x + 2y = 1$ e $2x + 2y = 3$ são incompatíveis (impossível).\n\n### Exemplo 6: alinhamento e área\n\nOs pontos $(1, 1)$, $(4, 2)$ e $(2, 5)$:\n\n$$D = 1(2 - 5) - 1(4 - 2) + 1(20 - 4) = -3 - 2 + 16 = 11$$\n\nÁrea $= \\frac{11}{2} = 5{,}5$. Como $D \\neq 0$, não estão alinhados.\n\n## Aplicações práticas\n\n- Verificar se um sistema de equações de um problema tem solução única.\n- Cálculo de áreas de terrenos a partir das coordenadas dos vértices.\n- Em computação gráfica, o sinal do determinante indica se uma transformação inverte a orientação de uma figura.\n\n## Erros comuns\n\n- Aplicar Sarrus a matrizes $4 \\times 4$.\n- Calcular $\\det(2A)$ como $2\\det A$.\n- Usar Cramer com $D = 0$ e concluir algo sobre o sistema.\n- Esquecer o fator $(-1)^{i+j}$ nos cofatores.\n- Achar que o determinante de uma soma é a soma dos determinantes.\n\n## Pontos importantes para provas\n\n- Fila nula, filas iguais ou proporcionais: determinante zero, sem contas.\n- $\\det(kA) = k^{n}\\det A$ é pegadinha clássica.\n- Determinante zero: matriz sem inversa e sistema sem solução única.\n- Área de triângulo por coordenadas: metade do módulo do determinante.\n\n## Em resumo\n\n- Determinante: número associado a matriz quadrada.\n- Ordem 2: $ad - bc$; ordem 3: Sarrus; qualquer ordem: Laplace.\n- Propriedades evitam contas: filas nulas, iguais, proporcionais, trocas e múltiplos.\n- $\\det A \\neq 0$: inversa existe e o sistema $AX = B$ tem solução única (Cramer).\n- Área de triângulo $= \\lvert D\\rvert/2$; $D = 0$ indica pontos alinhados.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.8: Solving Systems with Cramer's Rule.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.5: Matrices and Matrix Operations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "19f2971b-4602-48d5-81d3-85f7f898d65b",
+   "topic_key": "matematica.avancados.determinantes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0009",
+   "slug": "matematica-geometria-angulos-paralelas-e-poligonos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria: ângulos, retas paralelas e polígonos",
+   "body_md": "## Ideia central\n\nA geometria plana se apoia em poucas relações entre **ângulos**: ângulos opostos pelo vértice são iguais, retas paralelas cortadas por uma transversal formam pares de ângulos iguais ou suplementares, e a soma dos ângulos internos de um triângulo é $180^\\circ$. A partir daí obtêm-se as somas de ângulos de qualquer **polígono** convexo e o número de diagonais.\n\n## Explicação\n\n### Ângulos e suas relações\n\n- **Complementares**: somam $90^\\circ$. **Suplementares**: somam $180^\\circ$.\n- **Opostos pelo vértice** (formados por duas retas que se cruzam): são **iguais**.\n- **Adjacentes** que formam uma reta: somam $180^\\circ$.\n\n### Paralelas cortadas por uma transversal\n\nQuando duas retas **paralelas** são cortadas por uma transversal:\n\n| Par de ângulos | Relação |\n|---|---|\n| Correspondentes | iguais |\n| Alternos internos | iguais |\n| Alternos externos | iguais |\n| Colaterais internos (ou externos) | suplementares |\n\nAs recíprocas também valem: se os alternos internos são iguais, as retas são paralelas. Essas relações **dependem do paralelismo**; com retas não paralelas, não valem.\n\n### Soma dos ângulos internos de um triângulo\n\n**Demonstração**: pelo vértice A de um triângulo ABC, trace a reta paralela a BC. Os dois ângulos que ela forma com os lados AB e AC são alternos internos aos ângulos B e C, logo iguais a eles. Junto com o ângulo A, os três formam um ângulo raso:\n\n$$\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$$\n\nConsequência: o **ângulo externo** de um triângulo é igual à soma dos dois internos não adjacentes a ele.\n\nEsse resultado vale na geometria euclidiana (plana). Em superfícies curvas, como a esfera, a soma é diferente.\n\n### Classificação de triângulos\n\n- Pelos lados: **equilátero** (três iguais), **isósceles** (pelo menos dois iguais; ângulos da base iguais), **escaleno** (todos diferentes).\n- Pelos ângulos: **acutângulo**, **retângulo** (um ângulo de $90^\\circ$), **obtusângulo**.\n- **Desigualdade triangular**: cada lado é menor que a soma dos outros dois (e maior que a diferença). Sem isso, o triângulo não existe.\n\n### Polígonos convexos\n\nPara um polígono convexo de $n$ lados ($n \\geq 3$):\n\n$$S_{i} = (n - 2) \\cdot 180^\\circ \\qquad S_{e} = 360^\\circ \\qquad d = \\frac{n(n - 3)}{2}$$\n\n- $S_{i}$ vem de dividir o polígono em $n - 2$ triângulos a partir de um vértice.\n- A soma dos ângulos **externos** (um em cada vértice) é sempre $360^\\circ$.\n- $d$ é o número de diagonais: cada vértice se liga a $n - 3$ outros por diagonais, e cada diagonal é contada duas vezes.\n\nNum polígono **regular** (lados e ângulos iguais), cada ângulo interno mede $\\dfrac{(n - 2) \\cdot 180^\\circ}{n}$ e cada externo, $\\dfrac{360^\\circ}{n}$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Ângulos iguais/suplementares na transversal | retas paralelas |\n| $\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$ | geometria plana |\n| $S_{i} = (n-2)180^\\circ$, $d = n(n-3)/2$ | polígono convexo, $n \\geq 3$ |\n| Ângulo interno $= (n-2)180^\\circ/n$ | polígono regular |\n| Existência do triângulo | $\\lvert b - c\\rvert < a < b + c$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: paralelas\n\nDuas paralelas são cortadas por uma transversal, formando colaterais internos de medidas $3x + 10^\\circ$ e $2x + 20^\\circ$. Como somam $180^\\circ$: $5x + 30^\\circ = 180^\\circ$, logo $x = 30^\\circ$; os ângulos medem $100^\\circ$ e $80^\\circ$.\n\n### Exemplo 2: ângulo externo\n\nNum triângulo, dois ângulos internos medem $50^\\circ$ e $65^\\circ$. O ângulo externo junto ao terceiro vértice mede $50^\\circ + 65^\\circ = 115^\\circ$, e o terceiro ângulo interno, $65^\\circ$.\n\n### Exemplo 3: polígono\n\nQuanto mede cada ângulo interno de um hexágono regular? $S_{i} = 4 \\cdot 180^\\circ = 720^\\circ$; cada ângulo: $120^\\circ$. Diagonais: $\\dfrac{6 \\cdot 3}{2} = 9$.\n\n### Exemplo 4: descobrindo $n$\n\nUm polígono regular tem ângulo externo de $24^\\circ$. Então $n = \\dfrac{360}{24} = 15$ lados, e cada interno mede $156^\\circ$.\n\n### Exemplo 5: existência\n\nExiste triângulo de lados 3, 4 e 8? Não, porque $8 > 3 + 4$. E de lados 5, 7 e 10? Sim: $10 < 12$, $7 < 15$ e $5 < 17$.\n\n## Aplicações práticas\n\n- Ladrilhamentos: só triângulos, quadrados e hexágonos regulares cobrem o plano sozinhos, porque seus ângulos internos dividem $360^\\circ$.\n- Engenharia e marcenaria usam paralelismo e ângulos de corte.\n- Treliças triangulares dão rigidez a estruturas.\n\n## Erros comuns\n\n- Aplicar relações de ângulos alternos a retas não paralelas.\n- Usar $S_{i} = (n - 2) \\cdot 180^\\circ$ para achar um ângulo de polígono **não** regular, dividindo por $n$.\n- Esquecer a desigualdade triangular.\n- Contar diagonais como $n(n - 3)$, sem dividir por 2.\n\n## Pontos importantes para provas\n\n- Monte equações com as relações de ângulos (opostos, suplementares, alternos).\n- Soma dos externos é sempre $360^\\circ$, o que resolve rápido problemas de polígonos regulares.\n- Triângulo isósceles: ângulos da base iguais.\n\n## Em resumo\n\n- Opostos pelo vértice são iguais; paralelas geram ângulos iguais ou suplementares.\n- Triângulo: soma $180^\\circ$; externo = soma dos internos não adjacentes.\n- Polígono convexo: $S_{i} = (n-2)180^\\circ$, externos somam $360^\\circ$, $d = n(n-3)/2$.\n- Desigualdade triangular garante a existência do triângulo.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 10.3: Triangles.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 10.4: Polygons, Perimeter, and Circumference.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1ddc8f51-6638-4415-8bca-f39c11f95524",
+   "topic_key": "matematica.geometria.fundamentos",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0010",
+   "slug": "matematica-geometria-semelhanca-tales-e-relacoes-metricas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria: semelhança, teorema de Tales e relações métricas no triângulo retângulo",
+   "body_md": "## Ideia central\n\nDuas figuras são **semelhantes** quando uma é uma ampliação ou redução da outra: mesmos ângulos e lados proporcionais. Em triângulos, a semelhança é reconhecida por critérios simples e leva ao **teorema de Tales** e às **relações métricas no triângulo retângulo**, entre elas o teorema de Pitágoras. Com elas se medem alturas inacessíveis, distâncias e escalas.\n\n## Explicação\n\n### Semelhança de triângulos\n\nDois triângulos são semelhantes quando têm ângulos correspondentes iguais e lados correspondentes proporcionais. A razão entre lados correspondentes é a **razão de semelhança** $k$. Critérios suficientes:\n\n- **AA**: dois ângulos iguais (o terceiro também será).\n- **LAL**: dois lados proporcionais e o ângulo entre eles igual.\n- **LLL**: três lados proporcionais.\n\nSe a razão de semelhança é $k$:\n\n- perímetros, alturas e quaisquer comprimentos correspondentes ficam na razão $k$;\n- **áreas** ficam na razão $k^{2}$;\n- **volumes** de sólidos semelhantes ficam na razão $k^{3}$.\n\n### Teorema de Tales\n\nUm feixe de retas **paralelas** cortado por duas transversais determina segmentos proporcionais:\n\n$$\\frac{AB}{BC} = \\frac{A'B'}{B'C'}$$\n\nConsequência num triângulo: uma reta paralela a um lado divide os outros dois lados na mesma proporção e forma um triângulo menor semelhante ao original. A hipótese de paralelismo é essencial.\n\n### Relações métricas no triângulo retângulo\n\nNum triângulo retângulo de catetos $b$ e $c$, hipotenusa $a$ e altura $h$ relativa à hipotenusa, que a divide nas projeções $m$ (de $b$) e $n$ (de $c$):\n\n$$a^{2} = b^{2} + c^{2} \\quad \\text{(Pitágoras)}$$\n\n$$b^{2} = a\\,m \\qquad c^{2} = a\\,n \\qquad h^{2} = m\\,n \\qquad b\\,c = a\\,h$$\n\nTodas vêm da semelhança entre o triângulo inteiro e os dois triângulos menores formados pela altura.\n\n**Demonstração de Pitágoras pelas relações**: somando $b^{2} = am$ e $c^{2} = an$, obtém-se $b^{2} + c^{2} = a(m + n) = a \\cdot a = a^{2}$.\n\nA recíproca também vale: se $a^{2} = b^{2} + c^{2}$, o triângulo é retângulo (ângulo reto oposto a $a$). Se $a^{2} > b^{2} + c^{2}$, com $a$ o maior lado, o triângulo é obtusângulo; se $a^{2} < b^{2} + c^{2}$, acutângulo.\n\n### Ternas pitagóricas\n\nTernas inteiras como (3, 4, 5), (5, 12, 13), (8, 15, 17) e seus múltiplos (6, 8, 10) aparecem muito em provas.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Comprimentos na razão $k$, áreas $k^{2}$, volumes $k^{3}$ | figuras semelhantes |\n| Tales | retas paralelas cortadas por transversais |\n| $a^{2} = b^{2} + c^{2}$ | triângulo retângulo, $a$ hipotenusa |\n| $h^{2} = mn$, $bc = ah$ | altura relativa à hipotenusa |\n\n## Exemplo resolvido\n\n### Exemplo 1: altura pela sombra\n\nUma pessoa de $1{,}80\\ \\mathrm{m}$ projeta sombra de $1{,}20\\ \\mathrm{m}$ no mesmo instante em que uma árvore projeta sombra de $8\\ \\mathrm{m}$. Os raios do Sol são paralelos, e os triângulos são semelhantes (AA):\n\n$$\\frac{H}{8} = \\frac{1{,}80}{1{,}20} \\Rightarrow H = 12\\ \\mathrm{m}$$\n\n### Exemplo 2: Tales\n\nTrês paralelas cortam uma transversal em segmentos de 4 cm e 6 cm. Na outra transversal, o primeiro segmento mede 6 cm. O segundo mede $x$: $\\dfrac{4}{6} = \\dfrac{6}{x}$, logo $x = 9$ cm.\n\n### Exemplo 3: relações métricas\n\nUm triângulo retângulo tem catetos 6 e 8.\n\n1. Hipotenusa: $a = \\sqrt{36 + 64} = 10$.\n2. Altura relativa à hipotenusa: $h = \\dfrac{bc}{a} = \\dfrac{48}{10} = 4{,}8$.\n3. Projeções: $m = \\dfrac{36}{10} = 3{,}6$ e $n = \\dfrac{64}{10} = 6{,}4$; conferindo, $mn = 23{,}04 = 4{,}8^{2}$.\n\n### Exemplo 4: áreas de figuras semelhantes\n\nUma planta de casa está na escala 1:50. Um cômodo que ocupa $48\\ \\mathrm{cm^{2}}$ na planta tem área real $48 \\cdot 50^{2} = 120\\,000\\ \\mathrm{cm^{2}} = 12\\ \\mathrm{m^{2}}$.\n\n### Exemplo 5: classificando pelo maior lado\n\nLados 7, 8 e 12: $12^{2} = 144 > 7^{2} + 8^{2} = 113$, logo o triângulo é obtusângulo.\n\n## Aplicações práticas\n\n- Medir alturas de prédios e árvores pela sombra; tamanho de imagens em câmeras escuras.\n- Mapas, plantas e maquetes (escalas).\n- Rampas, escadas e telhados (Pitágoras).\n\n## Erros comuns\n\n- Aplicar a razão $k$ às áreas, em vez de $k^{2}$.\n- Usar Tales sem retas paralelas.\n- Montar a proporção com lados que não se correspondem.\n- Aplicar Pitágoras a triângulos que não são retângulos.\n\n## Pontos importantes para provas\n\n- Identifique os ângulos iguais para garantir a semelhança antes de montar a proporção.\n- Escalas: comprimento por $k$, área por $k^{2}$, volume por $k^{3}$.\n- Ternas pitagóricas economizam tempo.\n\n## Em resumo\n\n- Semelhança: ângulos iguais e lados proporcionais; critérios AA, LAL, LLL.\n- Tales: paralelas determinam segmentos proporcionais.\n- Triângulo retângulo: $a^{2} = b^{2} + c^{2}$, $b^{2} = am$, $c^{2} = an$, $h^{2} = mn$, $bc = ah$.\n- Razão $k$: comprimentos $k$, áreas $k^{2}$, volumes $k^{3}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 10.3: Triangles.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1ddc8f51-6638-4415-8bca-f39c11f95524",
+   "topic_key": "matematica.geometria.semelhanca",
+   "order_index": 1,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0011",
+   "slug": "matematica-geometria-plana-areas-e-perimetros",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria plana: perímetros e áreas de polígonos e do círculo",
+   "body_md": "## Ideia central\n\n**Perímetro** é o comprimento do contorno de uma figura; **área** é a medida da região que ela ocupa, em unidades quadradas. As áreas de quase todas as figuras planas derivam da área do retângulo: o paralelogramo é um retângulo \"inclinado\", o triângulo é metade de um paralelogramo, o trapézio é a soma de dois triângulos. O círculo tem fórmulas próprias, com o número $\\pi$.\n\n## Explicação\n\n### Fórmulas principais\n\n| Figura | Área |\n|---|---|\n| Retângulo de lados $b$ e $h$ | $b \\cdot h$ |\n| Quadrado de lado $\\ell$ | $\\ell^{2}$ |\n| Paralelogramo (base $b$, altura $h$) | $b \\cdot h$ |\n| Triângulo (base $b$, altura $h$) | $\\dfrac{b \\cdot h}{2}$ |\n| Trapézio (bases $B$ e $b$, altura $h$) | $\\dfrac{(B + b)h}{2}$ |\n| Losango (diagonais $D$ e $d$) | $\\dfrac{D \\cdot d}{2}$ |\n| Círculo de raio $r$ | $\\pi r^{2}$ |\n\nA **altura** é sempre **perpendicular** à base escolhida, não o lado inclinado.\n\n### Outras fórmulas para o triângulo\n\n- **Equilátero** de lado $\\ell$: altura $\\dfrac{\\ell\\sqrt{3}}{2}$ e área $\\dfrac{\\ell^{2}\\sqrt{3}}{4}$.\n- **Dois lados e o ângulo entre eles**: $A = \\dfrac{1}{2}ab\\sin\\theta$.\n- **Fórmula de Heron** (três lados $a$, $b$, $c$ e semiperímetro $p = \\frac{a+b+c}{2}$): $A = \\sqrt{p(p-a)(p-b)(p-c)}$.\n\n### Círculo e suas partes\n\n- Comprimento da circunferência: $C = 2\\pi r$.\n- Área do círculo: $A = \\pi r^{2}$.\n- **Setor circular** de ângulo central $\\alpha$ (em graus): área $\\dfrac{\\alpha}{360^\\circ}\\pi r^{2}$ e arco $\\dfrac{\\alpha}{360^\\circ}2\\pi r$.\n- **Coroa circular** (entre raios $R$ e $r$): $\\pi(R^{2} - r^{2})$.\n\n$\\pi$ é irracional; $3{,}14$ ou $3$ são **aproximações** que o enunciado precisa indicar.\n\n### Polígono regular\n\nÁrea $= \\dfrac{\\text{perímetro} \\cdot \\text{apótema}}{2}$, em que o apótema é a distância do centro ao meio de um lado. O hexágono regular de lado $\\ell$ é formado por 6 triângulos equiláteros: área $6 \\cdot \\dfrac{\\ell^{2}\\sqrt{3}}{4}$.\n\n### Unidades\n\nÁreas usam unidades ao quadrado: $1\\ \\mathrm{m^{2}} = 10\\,000\\ \\mathrm{cm^{2}}$, $1\\ \\mathrm{km^{2}} = 10^{6}\\ \\mathrm{m^{2}}$ e $1\\ \\mathrm{ha} = 10\\,000\\ \\mathrm{m^{2}}$ (hectare). Converta todos os comprimentos para a mesma unidade antes de multiplicar.\n\n### Figuras compostas\n\nDivida em figuras conhecidas e **some** áreas, ou calcule uma figura maior e **subtraia** as partes vazadas.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Área $= bh$ ou $bh/2$ | $h$ perpendicular à base |\n| Heron | três lados que formam um triângulo |\n| Setor $\\frac{\\alpha}{360}\\pi r^{2}$ | $\\alpha$ em graus |\n| Valor de $\\pi$ | usar a aproximação indicada no enunciado |\n\n## Exemplo resolvido\n\n### Exemplo 1: trapézio\n\nUm terreno em forma de trapézio tem bases de 20 m e 12 m e altura de 10 m. Área: $\\dfrac{(20 + 12) \\cdot 10}{2} = 160\\ \\mathrm{m^{2}}$.\n\n### Exemplo 2: Heron\n\nTriângulo de lados 13, 14 e 15: $p = 21$, e $A = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = \\sqrt{7056} = 84$.\n\n### Exemplo 3: dois lados e o ângulo\n\nLados 6 e 10 com ângulo de $30^\\circ$ entre eles: $A = \\frac{1}{2} \\cdot 6 \\cdot 10 \\cdot \\frac{1}{2} = 15$.\n\n### Exemplo 4: figura composta\n\nUma praça retangular de $30\\ \\mathrm{m} \\times 20\\ \\mathrm{m}$ tem no centro um canteiro circular de raio 5 m. Área pavimentada (use $\\pi \\approx 3{,}14$): $600 - 3{,}14 \\cdot 25 = 600 - 78{,}5 = 521{,}5\\ \\mathrm{m^{2}}$.\n\n### Exemplo 5: setor\n\nUma pizza de 40 cm de diâmetro é cortada em 8 fatias iguais. Cada fatia é um setor de $45^\\circ$: área $\\frac{1}{8}\\pi \\cdot 20^{2} = 50\\pi \\approx 157\\ \\mathrm{cm^{2}}$.\n\n### Exemplo 6: o que acontece ao dobrar\n\nDobrando o raio de um círculo, o comprimento dobra e a área quadruplica. Por isso uma pizza de 40 cm de diâmetro tem quatro vezes a área de uma de 20 cm.\n\n## Aplicações práticas\n\n- Cálculo de pisos, tintas, terrenos (em hectares) e telhados.\n- Comparação de preço por área (pizzas, chapas, tecidos).\n- Projetos de jardins e praças com figuras compostas.\n\n## Erros comuns\n\n- Usar o lado inclinado como altura.\n- Esquecer de dividir por 2 no triângulo e no trapézio.\n- Misturar cm e m antes de multiplicar.\n- Confundir comprimento da circunferência ($2\\pi r$) com área ($\\pi r^{2}$).\n- Usar diâmetro no lugar do raio.\n\n## Pontos importantes para provas\n\n- ENEM traz problemas de pisos, terrenos e embalagens; atenção às unidades e às aproximações de $\\pi$.\n- Área depende do quadrado das dimensões lineares.\n- Figuras compostas: some ou subtraia áreas conhecidas.\n\n## Em resumo\n\n- Perímetro: contorno; área: região, em unidades quadradas.\n- Retângulo $bh$, triângulo $bh/2$, trapézio $(B+b)h/2$, losango $Dd/2$, círculo $\\pi r^{2}$.\n- Altura perpendicular à base.\n- Heron e $\\frac{1}{2}ab\\sin\\theta$ para triângulos sem altura conhecida.\n- Converta unidades antes de calcular.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 10.4: Polygons, Perimeter, and Circumference.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "799c0dbd-3ee8-449b-a2e9-cc6b9ffe673c",
+   "topic_key": "matematica.geometria.plana",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0012",
+   "slug": "matematica-geometria-espacial-volumes-e-areas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria espacial: prismas, cilindros, pirâmides, cones e esfera",
+   "body_md": "## Ideia central\n\nA **geometria espacial** mede sólidos: **área total** (quanto material cobre a superfície) e **volume** (quanto espaço ocupam). Prismas e cilindros têm volume igual a **área da base vezes altura**; pirâmides e cones têm **um terço** disso; a esfera tem fórmula própria. As conversões entre $\\mathrm{m^{3}}$, $\\mathrm{dm^{3}}$ e litros são indispensáveis.\n\n## Explicação\n\n### Prismas e cilindros\n\nSólidos com duas bases iguais e paralelas:\n\n$$V = A_{base} \\cdot h$$\n\n- Paralelepípedo retângulo de dimensões $a$, $b$, $c$: $V = abc$; diagonal $\\sqrt{a^{2} + b^{2} + c^{2}}$.\n- Cubo de aresta $a$: $V = a^{3}$; área total $6a^{2}$; diagonal $a\\sqrt{3}$.\n- Cilindro de raio $r$ e altura $h$: $V = \\pi r^{2}h$; área lateral $2\\pi rh$; área total $2\\pi rh + 2\\pi r^{2}$.\n\n### Pirâmides e cones\n\nSólidos com uma base e um vértice:\n\n$$V = \\frac{1}{3}A_{base} \\cdot h$$\n\n- Cone de raio $r$, altura $h$ e geratriz $g$: $g^{2} = r^{2} + h^{2}$ (cone reto); $V = \\frac{1}{3}\\pi r^{2}h$; área lateral $\\pi r g$.\n- Pirâmide regular: área lateral é a soma das áreas dos triângulos das faces, com o **apótema da pirâmide** como altura de cada face.\n\nO fator $\\frac{1}{3}$ vale para qualquer pirâmide ou cone com a altura medida **perpendicularmente** à base.\n\n### Esfera\n\n$$V = \\frac{4}{3}\\pi r^{3} \\qquad A = 4\\pi r^{2}$$\n\n### Poliedros e relação de Euler\n\nPara poliedros **convexos**, vértices ($V$), arestas ($A$) e faces ($F$) satisfazem\n\n$$V - A + F = 2$$\n\nA relação vale para todo poliedro convexo, mas não para qualquer poliedro (alguns não convexos, como os que têm \"furos\", a violam). Útil para contar arestas: se cada face tem um número conhecido de lados, $2A$ é a soma dos lados de todas as faces.\n\n### Unidades de volume e capacidade\n\n$$1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L} \\qquad 1\\ \\mathrm{m^{3}} = 1000\\ \\mathrm{L} \\qquad 1\\ \\mathrm{cm^{3}} = 1\\ \\mathrm{mL}$$\n\nCada unidade de comprimento multiplicada por 10 multiplica o volume por 1000.\n\n### Semelhança de sólidos\n\nSólidos semelhantes com razão linear $k$ têm áreas na razão $k^{2}$ e volumes na razão $k^{3}$. Um cone cortado por um plano paralelo à base gera um cone menor semelhante e um **tronco**.\n\n## Fórmulas e condições\n\n| Sólido | Volume |\n|---|---|\n| Prisma, cilindro | $A_{base}\\,h$ |\n| Pirâmide, cone | $\\frac{1}{3}A_{base}\\,h$ |\n| Esfera | $\\frac{4}{3}\\pi r^{3}$ |\n| Euler | $V - A + F = 2$ (poliedro convexo) |\n\n## Exemplo resolvido\n\n### Exemplo 1: caixa-d'água\n\nUma caixa cúbica com aresta interna de 1,2 m comporta $1{,}2^{3} = 1{,}728\\ \\mathrm{m^{3}} = 1728\\ \\mathrm{L}$.\n\n### Exemplo 2: lata cilíndrica\n\nRaio 3 cm, altura 12 cm ($\\pi \\approx 3{,}14$): $V = 3{,}14 \\cdot 9 \\cdot 12 \\approx 339\\ \\mathrm{cm^{3}} \\approx 339\\ \\mathrm{mL}$. Material da lata (área total): $2\\pi rh + 2\\pi r^{2} = 72\\pi + 18\\pi = 90\\pi \\approx 283\\ \\mathrm{cm^{2}}$.\n\n### Exemplo 3: casquinha de sorvete\n\nCone com raio 3 cm e altura 4 cm: geratriz $g = 5$ cm; volume $\\frac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi \\approx 37{,}7\\ \\mathrm{cm^{3}}$; área lateral $\\pi \\cdot 3 \\cdot 5 = 15\\pi$.\n\n### Exemplo 4: esfera e cilindro\n\nUma bola de raio 6 cm cabe exatamente num cilindro de raio 6 cm e altura 12 cm. Volume da bola: $288\\pi$; do cilindro: $432\\pi$. A razão é $\\frac{2}{3}$, resultado conhecido desde Arquimedes.\n\n### Exemplo 5: Euler\n\nUm poliedro convexo tem 12 faces pentagonais. Arestas: $\\dfrac{12 \\cdot 5}{2} = 30$. Vértices: $V = 2 + 30 - 12 = 20$ (é o dodecaedro).\n\n### Exemplo 6: maquete\n\nUma maquete na escala 1:100 de um reservatório tem volume de $2\\ \\mathrm{L}$. O real tem $2 \\cdot 100^{3} = 2\\,000\\,000\\ \\mathrm{L} = 2000\\ \\mathrm{m^{3}}$.\n\n## Aplicações práticas\n\n- Embalagens, latas, caixas-d'água e piscinas.\n- Cálculo de concreto, terra e areia em obras.\n- Comparar embalagens pelo volume por preço.\n\n## Erros comuns\n\n- Esquecer o $\\frac{1}{3}$ em pirâmides e cones.\n- Usar a geratriz como altura do cone.\n- Converter $\\mathrm{m^{3}}$ para litros multiplicando por 100.\n- Confundir área lateral com área total.\n- Aplicar a escala linear diretamente ao volume.\n\n## Pontos importantes para provas\n\n- ENEM explora capacidades em litros e comparação de embalagens.\n- Volume com razão de semelhança $k^{3}$.\n- Euler ajuda a contar vértices ou arestas.\n\n## Em resumo\n\n- Prisma e cilindro: $V = A_{base}h$; pirâmide e cone: um terço disso.\n- Esfera: $V = \\frac{4}{3}\\pi r^{3}$ e $A = 4\\pi r^{2}$.\n- $1\\ \\mathrm{dm^{3}} = 1\\ \\mathrm{L}$; $1\\ \\mathrm{m^{3}} = 1000\\ \\mathrm{L}$.\n- Euler: $V - A + F = 2$ para poliedros convexos.\n- Sólidos semelhantes: áreas por $k^{2}$, volumes por $k^{3}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 10.7: Volume and Surface Area.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "b219eae9-446c-4831-aae9-357f67cb8a75",
+   "topic_key": "matematica.geometria.espacial",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0013",
+   "slug": "matematica-geometria-analitica-ponto-e-reta",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria analítica: ponto, distância e equações da reta",
+   "body_md": "## Ideia central\n\nA **geometria analítica** descreve figuras com coordenadas e equações. Pontos viram pares $(x, y)$; distâncias saem do teorema de Pitágoras; e cada reta não vertical tem uma **inclinação** (coeficiente angular) que decide se ela é paralela ou perpendicular a outra. Problemas geométricos passam a ser resolvidos com álgebra.\n\n## Explicação\n\n### Distância e ponto médio\n\nPara $A(x_{1}, y_{1})$ e $B(x_{2}, y_{2})$:\n\n$$d_{AB} = \\sqrt{(x_{2} - x_{1})^{2} + (y_{2} - y_{1})^{2}}$$\n\n$$M = \\left(\\frac{x_{1} + x_{2}}{2}, \\frac{y_{1} + y_{2}}{2}\\right)$$\n\nO **baricentro** de um triângulo é a média das coordenadas dos três vértices.\n\n### Coeficiente angular\n\nA reta que passa por $A$ e $B$, com $x_{1} \\neq x_{2}$, tem coeficiente angular\n\n$$m = \\frac{y_{2} - y_{1}}{x_{2} - x_{1}} = \\tan\\alpha$$\n\nem que $\\alpha$ é o ângulo da reta com o eixo $x$. Retas **verticais** ($x_{1} = x_{2}$) **não têm** coeficiente angular: a equação delas é $x = k$.\n\n### Equações da reta\n\n- **Reduzida**: $y = mx + n$ ($n$ é onde a reta corta o eixo $y$). Não existe para retas verticais.\n- **Ponto e inclinação**: $y - y_{0} = m(x - x_{0})$.\n- **Geral**: $ax + by + c = 0$, com $a$ e $b$ não ambos nulos. Vale para **todas** as retas, inclusive verticais. Se $b \\neq 0$, $m = -\\frac{a}{b}$.\n\n### Posições relativas\n\nPara retas não verticais de inclinações $m_{1}$ e $m_{2}$:\n\n| Situação | Condição |\n|---|---|\n| Paralelas distintas | $m_{1} = m_{2}$ e coeficientes lineares diferentes |\n| Coincidentes | mesma equação |\n| Concorrentes | $m_{1} \\neq m_{2}$ |\n| Perpendiculares | $m_{1} \\cdot m_{2} = -1$ |\n\nA condição $m_{1}m_{2} = -1$ não se aplica quando uma das retas é vertical: uma reta vertical é perpendicular a qualquer reta horizontal ($m = 0$).\n\nO **ponto de interseção** de duas retas concorrentes é a solução do sistema formado pelas duas equações.\n\n### Distância de ponto a reta\n\nPara $P(x_{0}, y_{0})$ e a reta $ax + by + c = 0$:\n\n$$d = \\frac{\\lvert ax_{0} + by_{0} + c\\rvert}{\\sqrt{a^{2} + b^{2}}}$$\n\n### Alinhamento de três pontos\n\nTrês pontos estão alinhados se as inclinações entre pares coincidem (ou se o determinante formado pelas coordenadas e uma coluna de 1 é zero).\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $m = \\Delta y/\\Delta x$ | $\\Delta x \\neq 0$ (reta não vertical) |\n| $y = mx + n$ | reta não vertical |\n| Perpendiculares: $m_{1}m_{2} = -1$ | nenhuma das duas vertical |\n| Distância ponto-reta | reta na forma geral |\n\n## Exemplo resolvido\n\n### Exemplo 1: distância e ponto médio\n\n$A(1, 2)$ e $B(7, 10)$: $d = \\sqrt{36 + 64} = 10$; $M = (4, 6)$.\n\n### Exemplo 2: equação da reta por dois pontos\n\nPor $A(1, 2)$ e $B(3, 8)$: $m = \\dfrac{6}{2} = 3$; $y - 2 = 3(x - 1)$, ou $y = 3x - 1$. Forma geral: $3x - y - 1 = 0$.\n\n### Exemplo 3: perpendicular por um ponto\n\nReta perpendicular a $y = 2x + 1$ passando por $P(4, 3)$: $m = -\\frac{1}{2}$; $y - 3 = -\\frac{1}{2}(x - 4)$, ou $y = -\\frac{1}{2}x + 5$.\n\n### Exemplo 4: interseção\n\n$y = 2x + 1$ e $y = -x + 7$: $2x + 1 = -x + 7$, $x = 2$, $y = 5$. Ponto $(2, 5)$.\n\n### Exemplo 5: distância de ponto a reta\n\nDe $P(2, 3)$ à reta $3x + 4y - 8 = 0$: $d = \\dfrac{\\lvert 6 + 12 - 8\\rvert}{5} = 2$.\n\n### Exemplo 6: custo como reta\n\nUma corrida de aplicativo custa 5 reais fixos mais 2 reais por km. O custo é $C = 2k + 5$: coeficiente angular 2 (reais por km) e coeficiente linear 5 (tarifa fixa).\n\n## Aplicações práticas\n\n- Mapas, GPS e plantas usam coordenadas.\n- Modelos lineares de custo, tarifa e consumo.\n- Computação gráfica desenha retas e calcula distâncias na tela.\n\n## Erros comuns\n\n- Inverter a ordem na fórmula do coeficiente angular (subtrair $y$ numa ordem e $x$ na outra).\n- Atribuir coeficiente angular a reta vertical.\n- Usar $m_{1} = -m_{2}$ como condição de perpendicularidade (o correto é o inverso com sinal trocado).\n- Esquecer o módulo na distância ponto-reta.\n\n## Pontos importantes para provas\n\n- O ENEM interpreta coeficiente angular como taxa de variação (preço por km, consumo por hora).\n- Paralelas: mesma inclinação; perpendiculares: produto $-1$.\n- Interseção = sistema de equações.\n\n## Em resumo\n\n- $d = \\sqrt{\\Delta x^{2} + \\Delta y^{2}}$; ponto médio = média das coordenadas.\n- $m = \\Delta y/\\Delta x$, inexistente para retas verticais.\n- Reduzida $y = mx + n$; geral $ax + by + c = 0$ vale sempre.\n- Paralelas $m_{1} = m_{2}$; perpendiculares $m_{1}m_{2} = -1$.\n- Distância ponto-reta: $\\lvert ax_{0} + by_{0} + c\\rvert/\\sqrt{a^{2} + b^{2}}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.1: The Rectangular Coordinate Systems and Graphs.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 4.1: Linear Functions.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "834539eb-c22c-4c35-acff-24cbf082d4e2",
+   "topic_key": "matematica.geometria.analitica.reta",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0014",
+   "slug": "matematica-geometria-analitica-circunferencia-e-conicas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria analítica: circunferência e noções de cônicas",
+   "body_md": "## Ideia central\n\nA **circunferência** é o conjunto dos pontos do plano que estão a uma distância fixa (o raio) de um ponto fixo (o centro). Pela fórmula da distância, isso vira a equação $(x - a)^{2} + (y - b)^{2} = r^{2}$. Comparando distâncias ao centro com o raio, decide-se se um ponto ou uma reta está dentro, sobre ou fora. **Elipse**, **hipérbole** e **parábola** completam a família das cônicas.\n\n## Explicação\n\n### Equação reduzida\n\nCentro $C(a, b)$ e raio $r > 0$:\n\n$$(x - a)^{2} + (y - b)^{2} = r^{2}$$\n\n### Equação geral e como reconhecê-la\n\nDesenvolvendo, obtém-se $x^{2} + y^{2} + Dx + Ey + F = 0$. Para achar centro e raio, **complete quadrados**. A equação só representa uma circunferência se:\n\n- os coeficientes de $x^{2}$ e $y^{2}$ forem **iguais** (e não nulos);\n- **não** houver termo em $xy$;\n- o valor de $r^{2}$ obtido for **positivo**.\n\nSe der $r^{2} = 0$, a equação representa um único ponto; se $r^{2} < 0$, nenhum ponto real.\n\n### Posição de um ponto\n\nSeja $d$ a distância do ponto $P$ ao centro: $d < r$ (interior), $d = r$ (sobre), $d > r$ (exterior).\n\n### Posição de uma reta\n\nSeja $d$ a distância do centro à reta:\n\n| Situação | Condição |\n|---|---|\n| Secante (corta em 2 pontos) | $d < r$ |\n| Tangente (1 ponto) | $d = r$ |\n| Externa (nenhum ponto) | $d > r$ |\n\nA reta tangente é **perpendicular ao raio** no ponto de tangência.\n\n### Noções de cônicas\n\n- **Elipse**: soma das distâncias a dois focos é constante ($2a$). Centro na origem e eixo maior horizontal: $\\dfrac{x^{2}}{a^{2}} + \\dfrac{y^{2}}{b^{2}} = 1$, com $a > b > 0$ e $a^{2} = b^{2} + c^{2}$ ($c$ é a distância do centro a cada foco). Órbitas planetárias são elipses.\n- **Hipérbole**: diferença (em módulo) das distâncias aos focos é constante. Forma $\\dfrac{x^{2}}{a^{2}} - \\dfrac{y^{2}}{b^{2}} = 1$, com $c^{2} = a^{2} + b^{2}$.\n- **Parábola**: pontos equidistantes de um foco e de uma reta (diretriz). Exemplo: $y = \\dfrac{x^{2}}{4p}$, com foco a $p$ unidades do vértice. Antenas parabólicas e faróis aproveitam a propriedade de reflexão no foco.\n\nAtenção à diferença entre as relações de $a$, $b$, $c$ na elipse ($a^{2} = b^{2} + c^{2}$) e na hipérbole ($c^{2} = a^{2} + b^{2}$).\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $(x-a)^{2} + (y-b)^{2} = r^{2}$ | $r > 0$ |\n| Equação geral é circunferência | coeficientes de $x^{2}$ e $y^{2}$ iguais, sem $xy$, $r^{2} > 0$ |\n| Reta tangente | distância centro-reta igual a $r$ |\n| Elipse $a^{2} = b^{2} + c^{2}$ | $a$ semieixo maior |\n\n## Exemplo resolvido\n\n### Exemplo 1: equação a partir do centro e raio\n\nCentro $(2, -3)$ e raio 4: $(x - 2)^{2} + (y + 3)^{2} = 16$.\n\n### Exemplo 2: completando quadrados\n\n$x^{2} + y^{2} - 6x + 4y - 12 = 0$:\n\n1. $(x^{2} - 6x + 9) + (y^{2} + 4y + 4) = 12 + 9 + 4$.\n2. $(x - 3)^{2} + (y + 2)^{2} = 25$: centro $(3, -2)$, raio 5.\n\n### Exemplo 3: não é circunferência\n\n$x^{2} + y^{2} + 2x + 4y + 10 = 0$ dá $(x + 1)^{2} + (y + 2)^{2} = -5$: nenhum ponto real satisfaz.\n\n### Exemplo 4: posição de uma reta\n\nCircunferência $x^{2} + y^{2} = 25$ e reta $3x + 4y - 25 = 0$: distância do centro $(0, 0)$ à reta $= \\dfrac{25}{5} = 5 = r$. A reta é tangente (no ponto $(3, 4)$).\n\n### Exemplo 5: elipse\n\n$\\dfrac{x^{2}}{25} + \\dfrac{y^{2}}{9} = 1$: $a = 5$, $b = 3$, $c = \\sqrt{25 - 9} = 4$. Focos em $(\\pm 4, 0)$; eixo maior mede 10.\n\n## Aplicações práticas\n\n- Raio de alcance de antenas e sinais: pontos dentro de uma circunferência.\n- Engrenagens, rodas e rotatórias.\n- Cônicas em órbitas, faróis, antenas e arcos de pontes.\n\n## Erros comuns\n\n- Trocar o sinal das coordenadas do centro: $(x + 3)^{2}$ indica $a = -3$.\n- Esquecer que o lado direito é $r^{2}$, não $r$.\n- Aceitar como circunferência uma equação com $r^{2} \\leq 0$.\n- Confundir as relações entre $a$, $b$ e $c$ na elipse e na hipérbole.\n\n## Pontos importantes para provas\n\n- Completar quadrados é o passo central para identificar centro e raio.\n- Tangência: distância do centro à reta igual ao raio.\n- Questões de alcance (antena, sirene, raio de entrega) usam posição de ponto.\n\n## Em resumo\n\n- Circunferência: $(x - a)^{2} + (y - b)^{2} = r^{2}$.\n- Equação geral: complete quadrados; só é circunferência se $r^{2} > 0$.\n- Posições de pontos e retas: compare distância ao centro com $r$.\n- Tangente é perpendicular ao raio no ponto de contato.\n- Elipse, hipérbole e parábola são as demais cônicas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 2.1: The Rectangular Coordinate Systems and Graphs.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 8.1: The Ellipse.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/8-1-the-ellipse",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "834539eb-c22c-4c35-acff-24cbf082d4e2",
+   "topic_key": "matematica.geometria.analitica.circunferencia",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0015",
+   "slug": "matematica-trigonometria-no-triangulo",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Trigonometria no triângulo: razões, ângulos notáveis, leis dos senos e dos cossenos",
+   "body_md": "## Ideia central\n\nNum triângulo retângulo, **seno**, **cosseno** e **tangente** de um ângulo agudo são razões entre lados que dependem só do ângulo. Elas permitem calcular distâncias e alturas inacessíveis. Para triângulos **quaisquer**, a **lei dos senos** e a **lei dos cossenos** fazem o mesmo papel.\n\n## Explicação\n\n### Razões trigonométricas\n\nPara um ângulo agudo $\\theta$ num triângulo retângulo:\n\n$$\\sin\\theta = \\frac{\\text{cateto oposto}}{\\text{hipotenusa}} \\qquad \\cos\\theta = \\frac{\\text{cateto adjacente}}{\\text{hipotenusa}} \\qquad \\tan\\theta = \\frac{\\text{oposto}}{\\text{adjacente}}$$\n\nConsequências:\n\n- $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$ e $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$.\n- Se $\\alpha + \\beta = 90^\\circ$ (ângulos complementares), $\\sin\\alpha = \\cos\\beta$.\n- Para ângulos agudos, seno e cosseno ficam entre 0 e 1; a tangente pode ser qualquer valor positivo.\n\n### Ângulos notáveis\n\n| Ângulo | seno | cosseno | tangente |\n|---|---|---|---|\n| $30^\\circ$ | $\\frac{1}{2}$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{\\sqrt{3}}{3}$ |\n| $45^\\circ$ | $\\frac{\\sqrt{2}}{2}$ | $\\frac{\\sqrt{2}}{2}$ | $1$ |\n| $60^\\circ$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{1}{2}$ | $\\sqrt{3}$ |\n\nEles vêm do triângulo equilátero cortado ao meio ($30^\\circ$ e $60^\\circ$) e do quadrado cortado pela diagonal ($45^\\circ$).\n\n### Lei dos senos\n\nEm qualquer triângulo, com lados $a$, $b$, $c$ opostos aos ângulos $A$, $B$, $C$ e $R$ o raio da circunferência circunscrita:\n\n$$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$$\n\nUse quando conhecer **dois ângulos e um lado**, ou **dois lados e o ângulo oposto a um deles**. No segundo caso pode haver duas soluções, uma ou nenhuma (caso ambíguo), porque $\\sin\\theta = \\sin(180^\\circ - \\theta)$.\n\n### Lei dos cossenos\n\n$$a^{2} = b^{2} + c^{2} - 2bc\\cos A$$\n\nUse quando conhecer **dois lados e o ângulo entre eles**, ou **os três lados**. Com $A = 90^\\circ$, $\\cos A = 0$ e a fórmula vira o teorema de Pitágoras. Se $A$ é obtuso, $\\cos A < 0$ e o termo $-2bc\\cos A$ fica positivo.\n\n## Fórmulas e condições\n\n| Resultado | Quando usar |\n|---|---|\n| $\\sin$, $\\cos$, $\\tan$ como razões | triângulo retângulo, ângulo agudo |\n| Lei dos senos | dois ângulos e um lado; dois lados e ângulo oposto (atenção à ambiguidade) |\n| Lei dos cossenos | dois lados e ângulo entre eles; três lados |\n| Área $\\frac{1}{2}bc\\sin A$ | dois lados e o ângulo entre eles |\n\n## Exemplo resolvido\n\n### Exemplo 1: altura inacessível\n\nDe um ponto a 30 m da base de um prédio, vê-se o topo sob ângulo de $60^\\circ$ (desconsidere a altura do observador). Altura: $h = 30\\tan 60^\\circ = 30\\sqrt{3} \\approx 52\\ \\mathrm{m}$.\n\n### Exemplo 2: rampa\n\nUma rampa de 5 m de comprimento forma $30^\\circ$ com o chão. Altura alcançada: $5\\sin 30^\\circ = 2{,}5$ m; avanço horizontal: $5\\cos 30^\\circ \\approx 4{,}33$ m.\n\n### Exemplo 3: lei dos senos\n\nNum triângulo, $A = 45^\\circ$, $B = 60^\\circ$ e $a = 10$. Então\n\n$$b = \\frac{10 \\sin 60^\\circ}{\\sin 45^\\circ} = \\frac{10 \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}} = 5\\sqrt{6} \\approx 12{,}2$$\n\n### Exemplo 4: lei dos cossenos\n\nDois lados medem 7 e 8 e formam $60^\\circ$. Terceiro lado: $a^{2} = 49 + 64 - 2 \\cdot 7 \\cdot 8 \\cdot \\frac{1}{2} = 57$, logo $a = \\sqrt{57} \\approx 7{,}55$.\n\n### Exemplo 5: ângulo a partir dos lados\n\nTriângulo de lados 3, 5 e 7. Ângulo oposto ao lado 7: $49 = 9 + 25 - 30\\cos C$, então $\\cos C = -\\frac{1}{2}$ e $C = 120^\\circ$.\n\n## Aplicações práticas\n\n- Topografia, navegação e engenharia: distâncias e alturas inacessíveis.\n- Inclinação de rampas de acessibilidade e telhados.\n- Triangulação em GPS e em localização de sinais.\n\n## Erros comuns\n\n- Usar as razões do triângulo retângulo em triângulo qualquer.\n- Confundir cateto oposto e adjacente em relação ao ângulo escolhido.\n- Calculadora em radianos quando o ângulo está em graus.\n- Ignorar o caso ambíguo da lei dos senos.\n- Esquecer o sinal negativo de $\\cos$ para ângulos obtusos.\n\n## Pontos importantes para provas\n\n- Tabela de ângulos notáveis é cobrada diretamente.\n- Escolha a lei pelo tipo de dado: lado-ângulo-lado ou três lados pedem cossenos.\n- Contextos de rampas, escadas, prédios, rios e navegação.\n\n## Em resumo\n\n- No triângulo retângulo: $\\sin = \\text{op}/\\text{hip}$, $\\cos = \\text{adj}/\\text{hip}$, $\\tan = \\text{op}/\\text{adj}$.\n- $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$; complementares trocam seno e cosseno.\n- Ângulos de $30^\\circ$, $45^\\circ$ e $60^\\circ$ têm valores exatos.\n- Lei dos senos: $a/\\sin A = 2R$; lei dos cossenos: $a^{2} = b^{2} + c^{2} - 2bc\\cos A$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Algebra and Trigonometry 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 10.1: Non-right Triangles: Law of Sines.",
+     "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-1-non-right-triangles-law-of-sines",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Algebra and Trigonometry 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 10.2: Non-right Triangles: Law of Cosines.",
+     "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-2-non-right-triangles-law-of-cosines",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1d9499bd-c3f9-4228-9deb-81951feb605c",
+   "topic_key": "matematica.geometria.trigonometria.triangulo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0016",
+   "slug": "matematica-trigonometria-ciclo-e-funcoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Trigonometria no ciclo: radianos, funções seno, cosseno e tangente, identidades",
+   "body_md": "## Ideia central\n\nNo **ciclo trigonométrico** (circunferência de raio 1 centrada na origem), cada ângulo corresponde a um ponto $(\\cos\\theta, \\sin\\theta)$. Isso estende seno e cosseno para **qualquer ângulo**, inclusive obtusos, negativos e maiores que uma volta. Medindo ângulos em **radianos**, seno e cosseno viram funções periódicas que modelam fenômenos que se repetem: marés, ondas, estações e corrente alternada.\n\n## Explicação\n\n### Radianos\n\nUm radiano é o ângulo central que corresponde a um arco de comprimento igual ao raio. Uma volta completa tem $2\\pi$ radianos:\n\n$$180^\\circ = \\pi\\ \\mathrm{rad}$$\n\nPara converter, use regra de três: $60^\\circ = \\frac{\\pi}{3}$, $90^\\circ = \\frac{\\pi}{2}$, $270^\\circ = \\frac{3\\pi}{2}$. Num círculo de raio $r$, o comprimento de um arco de $\\theta$ radianos é $r\\theta$.\n\n### Seno, cosseno e tangente no ciclo\n\nO ponto do ciclo associado ao ângulo $\\theta$ tem abscissa $\\cos\\theta$ e ordenada $\\sin\\theta$. Assim:\n\n- $-1 \\leq \\sin\\theta \\leq 1$ e $-1 \\leq \\cos\\theta \\leq 1$.\n- $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ para todo $\\theta$.\n- $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, definida **só quando** $\\cos\\theta \\neq 0$, ou seja, $\\theta \\neq \\frac{\\pi}{2} + k\\pi$.\n\n### Sinais por quadrante\n\n| Quadrante | seno | cosseno | tangente |\n|---|---|---|---|\n| 1º ($0$ a $\\frac{\\pi}{2}$) | + | + | + |\n| 2º | + | − | − |\n| 3º | − | − | + |\n| 4º | − | + | − |\n\n### Redução ao 1º quadrante\n\nÂngulos simétricos têm valores iguais em módulo:\n\n- $\\sin(\\pi - \\theta) = \\sin\\theta$ e $\\cos(\\pi - \\theta) = -\\cos\\theta$;\n- $\\sin(\\pi + \\theta) = -\\sin\\theta$ e $\\cos(\\pi + \\theta) = -\\cos\\theta$;\n- $\\sin(-\\theta) = -\\sin\\theta$ e $\\cos(-\\theta) = \\cos\\theta$.\n\n### Funções trigonométricas\n\n- $f(x) = \\sin x$ e $g(x) = \\cos x$: domínio $\\mathbb{R}$, imagem $[-1, 1]$, período $2\\pi$.\n- $h(x) = \\tan x$: domínio $x \\neq \\frac{\\pi}{2} + k\\pi$, imagem $\\mathbb{R}$, período $\\pi$.\n- Para $f(x) = a + b\\sin(cx + d)$, com $b \\neq 0$ e $c \\neq 0$: imagem $[a - \\lvert b\\rvert, a + \\lvert b\\rvert]$ e período $\\dfrac{2\\pi}{\\lvert c\\rvert}$.\n\n### Equações trigonométricas\n\nComo as funções são periódicas, equações costumam ter **infinitas soluções**. Exemplo: $\\sin x = \\frac{1}{2}$ tem soluções $x = \\frac{\\pi}{6} + 2k\\pi$ ou $x = \\frac{5\\pi}{6} + 2k\\pi$, com $k$ inteiro. Se o enunciado restringe o intervalo (por exemplo, $[0, 2\\pi)$), listam-se só as que estão nele. Lembre-se de que $\\sin x = 2$ não tem solução real.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ | qualquer $\\theta$ |\n| $\\tan\\theta = \\sin\\theta/\\cos\\theta$ | $\\cos\\theta \\neq 0$ |\n| Período de $a + b\\sin(cx + d)$ | $2\\pi/\\lvert c\\rvert$, $c \\neq 0$ |\n| $\\sin x = k$ tem solução | só se $-1 \\leq k \\leq 1$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversão\n\n$150^\\circ = 150 \\cdot \\frac{\\pi}{180} = \\frac{5\\pi}{6}$ rad; $\\frac{7\\pi}{4}$ rad $= 315^\\circ$.\n\n### Exemplo 2: valores fora do 1º quadrante\n\n$\\sin 150^\\circ = \\sin 30^\\circ = \\frac{1}{2}$; $\\cos 150^\\circ = -\\cos 30^\\circ = -\\frac{\\sqrt{3}}{2}$; $\\cos 240^\\circ = -\\cos 60^\\circ = -\\frac{1}{2}$.\n\n### Exemplo 3: identidade\n\nSe $\\sin\\theta = \\frac{3}{5}$ e $\\theta$ está no 2º quadrante, então $\\cos^{2}\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$, e como o cosseno é negativo no 2º quadrante, $\\cos\\theta = -\\frac{4}{5}$; $\\tan\\theta = -\\frac{3}{4}$.\n\n### Exemplo 4: maré\n\nA altura da maré num porto é $h(t) = 2 + 1{,}5\\cos\\left(\\frac{\\pi}{6}t\\right)$ metros, com $t$ em horas.\n\n1. Período: $\\dfrac{2\\pi}{\\pi/6} = 12$ horas.\n2. Altura máxima: $3{,}5$ m; mínima: $0{,}5$ m.\n3. Em $t = 6$: $\\cos\\pi = -1$, maré baixa de $0{,}5$ m.\n\n### Exemplo 5: equação num intervalo\n\nResolva $2\\cos x - 1 = 0$ em $[0, 2\\pi)$: $\\cos x = \\frac{1}{2}$, logo $x = \\frac{\\pi}{3}$ ou $x = \\frac{5\\pi}{3}$.\n\n## Aplicações práticas\n\n- Marés, temperatura média ao longo do ano e horas de luz solar seguem padrões senoidais.\n- Corrente alternada, som e ondas eletromagnéticas.\n- Rodas-gigantes e engrenagens: altura de um ponto em rotação.\n\n## Erros comuns\n\n- Calculadora em graus quando o problema está em radianos (ou o contrário).\n- Esquecer os sinais dos quadrantes.\n- Escrever $\\tan\\frac{\\pi}{2}$ como se existisse.\n- Dar uma única solução para uma equação trigonométrica sem intervalo restrito.\n- Período de $\\sin(cx)$ igual a $2\\pi c$ (o correto é $2\\pi/\\lvert c\\rvert$).\n\n## Pontos importantes para provas\n\n- O ENEM modela fenômenos periódicos com $a + b\\cos(cx)$: leia máximo, mínimo e período.\n- Redução ao 1º quadrante resolve a maioria dos cálculos de valores.\n- Use $\\sin^{2} + \\cos^{2} = 1$ junto com o sinal do quadrante.\n\n## Em resumo\n\n- $\\pi$ rad $= 180^\\circ$; arco $= r\\theta$.\n- No ciclo: $(\\cos\\theta, \\sin\\theta)$; valores entre $-1$ e $1$.\n- Sinais por quadrante e redução ao 1º quadrante.\n- $\\sin$ e $\\cos$ têm período $2\\pi$; $\\tan$, período $\\pi$ e não existe em $\\frac{\\pi}{2} + k\\pi$.\n- $a + b\\sin(cx + d)$: imagem $[a - \\lvert b\\rvert, a + \\lvert b\\rvert]$, período $2\\pi/\\lvert c\\rvert$.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Precalculus 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 5.2: Unit Circle: Sine and Cosine Functions.",
+     "url": "https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Precalculus 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 7.1: Simplifying and Verifying Trigonometric Identities.",
+     "url": "https://openstax.org/books/precalculus-2e/pages/7-1-solving-trigonometric-equations-with-identities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "1d9499bd-c3f9-4228-9deb-81951feb605c",
+   "topic_key": "matematica.geometria.trigonometria.ciclo",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0017",
+   "slug": "matematica-progressoes-aritmetica-e-geometrica",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sequências: progressão aritmética e progressão geométrica",
+   "body_md": "## Ideia central\n\nUma **progressão aritmética (PA)** cresce ou decresce somando sempre a mesma **razão**; uma **progressão geométrica (PG)** multiplica sempre pela mesma razão. A PA modela crescimentos lineares (economia fixa por mês, fileiras de cadeiras); a PG modela crescimentos exponenciais (juros compostos, populações, depreciação). Cada uma tem fórmulas para o termo geral e para a soma dos termos.\n\n## Explicação\n\n### Progressão aritmética\n\nSequência em que $a_{n+1} - a_{n} = r$ (constante).\n\n$$a_{n} = a_{1} + (n - 1)r \\qquad S_{n} = \\frac{(a_{1} + a_{n})\\,n}{2}$$\n\n- $r > 0$: crescente; $r < 0$: decrescente; $r = 0$: constante.\n- Cada termo (exceto os extremos) é a **média aritmética** dos vizinhos.\n- Três termos em PA podem ser escritos como $x - r$, $x$, $x + r$, o que simplifica problemas.\n\n**Demonstração da soma**: escrevendo $S_{n}$ na ordem normal e na ordem inversa e somando termo a termo, cada par dá $a_{1} + a_{n}$; há $n$ pares, logo $2S_{n} = n(a_{1} + a_{n})$.\n\n### Progressão geométrica\n\nSequência em que $\\dfrac{a_{n+1}}{a_{n}} = q$ (constante), com termos não nulos.\n\n$$a_{n} = a_{1}\\,q^{n-1} \\qquad S_{n} = \\frac{a_{1}(q^{n} - 1)}{q - 1} \\quad (q \\neq 1)$$\n\n- Se $q = 1$, todos os termos são iguais e $S_{n} = n\\,a_{1}$; a fórmula acima não se aplica (divisão por zero).\n- Cada termo (exceto os extremos) tem módulo igual à **média geométrica** dos vizinhos: $a_{n}^{2} = a_{n-1}a_{n+1}$.\n- $q > 1$ com $a_{1} > 0$: crescente; $0 < q < 1$ com $a_{1} > 0$: decrescente; $q < 0$: os sinais alternam (oscilante).\n\n### Soma infinita de uma PG\n\nSe $\\lvert q\\rvert < 1$, os termos tendem a zero e a soma de infinitos termos converge:\n\n$$S_{\\infty} = \\frac{a_{1}}{1 - q}$$\n\nSe $\\lvert q\\rvert \\geq 1$ (e $a_{1} \\neq 0$), a soma infinita **não existe** como número. É um erro clássico aplicar a fórmula com $q = 2$.\n\n### Ligação com outras áreas\n\n- Juros simples geram montantes em PA; juros compostos, em PG.\n- Dízimas periódicas podem ser vistas como somas infinitas de PG: $0{,}333\\dots = \\frac{3}{10} + \\frac{3}{100} + \\dots = \\frac{3/10}{1 - 1/10} = \\frac{1}{3}$.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $a_{n} = a_{1} + (n-1)r$ | PA |\n| $S_{n} = (a_{1} + a_{n})n/2$ | PA |\n| $a_{n} = a_{1}q^{n-1}$ | PG |\n| $S_{n} = a_{1}(q^{n} - 1)/(q - 1)$ | PG com $q \\neq 1$ |\n| $S_{\\infty} = a_{1}/(1 - q)$ | PG com $\\lvert q\\rvert < 1$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: termo geral da PA\n\nNa PA $(5, 9, 13, \\dots)$: $r = 4$ e $a_{20} = 5 + 19 \\cdot 4 = 81$.\n\n### Exemplo 2: soma de Gauss\n\nSoma dos inteiros de 1 a 100: $\\dfrac{(1 + 100) \\cdot 100}{2} = 5050$.\n\n### Exemplo 3: economia mensal\n\nUma pessoa guarda 50 reais no 1º mês e aumenta 10 reais a cada mês. Em 12 meses: $a_{12} = 50 + 11 \\cdot 10 = 160$; total $\\dfrac{(50 + 160) \\cdot 12}{2} = 1260$ reais.\n\n### Exemplo 4: PG\n\nNa PG $(3, 6, 12, \\dots)$: $a_{8} = 3 \\cdot 2^{7} = 384$; $S_{8} = \\dfrac{3(2^{8} - 1)}{2 - 1} = 765$.\n\n### Exemplo 5: soma infinita\n\n$1 + \\frac{1}{2} + \\frac{1}{4} + \\dots$ tem $a_{1} = 1$ e $q = \\frac{1}{2}$: $S_{\\infty} = \\dfrac{1}{1 - 1/2} = 2$.\n\n### Exemplo 6: três termos em PA\n\nTrês números em PA somam 15 e têm produto 80. Com $x - r$, $x$, $x + r$: $3x = 15$, então $x = 5$; $(5 - r) \\cdot 5 \\cdot (5 + r) = 80$, ou $25 - r^{2} = 16$, logo $r = \\pm 3$. Os números são 2, 5 e 8 (em uma ordem ou na outra).\n\n## Aplicações práticas\n\n- Planejamento de economias com aumento fixo (PA) e juros compostos (PG).\n- Disposição de assentos em teatros e estádios (PA).\n- Crescimento de bactérias, depreciação de bens e meia-vida (PG).\n\n## Erros comuns\n\n- Usar $a_{1} + nr$ em vez de $a_{1} + (n - 1)r$.\n- Aplicar a soma infinita com $\\lvert q\\rvert \\geq 1$.\n- Usar a fórmula da soma da PG com $q = 1$.\n- Confundir PA com PG ao ler \"aumenta 10%\" (isso é multiplicar por 1,1: PG).\n\n## Pontos importantes para provas\n\n- \"Aumenta x unidades\" indica PA; \"aumenta x%\" indica PG.\n- Termos simétricos facilitam problemas de três ou cinco termos.\n- A soma infinita aparece em problemas de figuras que se repetem (quadrados dentro de quadrados) e de dízimas.\n\n## Em resumo\n\n- PA: soma a razão; $a_{n} = a_{1} + (n-1)r$; $S_{n} = (a_{1} + a_{n})n/2$.\n- PG: multiplica a razão; $a_{n} = a_{1}q^{n-1}$; $S_{n} = a_{1}(q^{n} - 1)/(q - 1)$, se $q \\neq 1$.\n- Soma infinita da PG só existe se $\\lvert q\\rvert < 1$: $a_{1}/(1 - q)$.\n- Termos do meio: média aritmética (PA) ou geométrica (PG).",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.2: Arithmetic Sequences.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.3: Geometric Sequences.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-3-geometric-sequences",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.4: Series and Their Notations.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-4-series-and-their-notations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "eaf55158-60df-41a1-a5e4-06a810df3d53",
+   "topic_key": "matematica.sequencias.progressoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0018",
+   "slug": "matematica-contagem-principio-fundamental-e-permutacoes",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória: princípio fundamental da contagem, fatorial e permutações",
+   "body_md": "## Ideia central\n\nA **análise combinatória** conta possibilidades sem listar uma a uma. A ferramenta básica é o **princípio fundamental da contagem**: se uma escolha é feita em etapas independentes, o total é o **produto** das opções de cada etapa. Quando se trata de **ordenar** todos os elementos de um grupo, o produto vira um **fatorial**: são as **permutações**.\n\n## Explicação\n\n### Princípio multiplicativo\n\nSe uma tarefa tem uma etapa com $m$ opções e, para cada uma, outra etapa com $n$ opções, o total é $m \\cdot n$. Vale para qualquer número de etapas.\n\n### Princípio aditivo\n\nSe as possibilidades se dividem em casos **que não se sobrepõem**, o total é a **soma** dos casos. Exemplo: ir de ônibus (3 linhas) **ou** de metrô (2 linhas) dá $3 + 2 = 5$ maneiras.\n\nRegra prática: \"e\" (etapas sucessivas) multiplica; \"ou\" (casos separados) soma.\n\n### Fatorial\n\n$$n! = n \\cdot (n - 1) \\cdot (n - 2) \\cdots 2 \\cdot 1 \\qquad 0! = 1$$\n\nA convenção $0! = 1$ mantém as fórmulas coerentes (existe exatamente uma maneira de ordenar zero objetos). Simplifique antes de multiplicar: $\\dfrac{10!}{8!} = 10 \\cdot 9 = 90$.\n\n### Permutação simples\n\nNúmero de maneiras de ordenar $n$ elementos **distintos**:\n\n$$P_{n} = n!$$\n\n### Permutação com repetição\n\nSe há $n$ elementos com um tipo repetido $a$ vezes, outro $b$ vezes etc.:\n\n$$P_{n}^{a, b, \\dots} = \\frac{n!}{a!\\,b!\\cdots}$$\n\nDivide-se porque trocar entre si elementos iguais não gera arranjo novo. É a fórmula para **anagramas** de palavras com letras repetidas.\n\n### Permutação circular\n\nPara dispor $n$ pessoas **ao redor de uma mesa redonda**, quando só importa a posição relativa:\n\n$$PC_{n} = (n - 1)!$$\n\nFixa-se uma pessoa e permutam-se as demais, porque girar todos juntos não cria disposição nova.\n\n### Restrições\n\n- **Elementos juntos**: trate o bloco como um único elemento e depois permute dentro do bloco.\n- **Elementos separados**: total menos os casos em que estão juntos (contagem pelo complementar).\n- **Posições fixas**: preencha primeiro as posições restritas.\n\n## Fórmulas e condições\n\n| Situação | Fórmula |\n|---|---|\n| Etapas sucessivas | produto das opções |\n| Casos disjuntos | soma dos casos |\n| Ordenar $n$ distintos | $n!$ |\n| Com repetições | $n!/(a!\\,b!\\cdots)$ |\n| Em círculo (só posição relativa) | $(n-1)!$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: senhas\n\nUma senha tem 2 letras (26 opções cada) seguidas de 3 algarismos (10 opções cada), com repetição permitida: $26^{2} \\cdot 10^{3} = 676\\,000$ senhas. Sem repetir letras nem algarismos: $26 \\cdot 25 \\cdot 10 \\cdot 9 \\cdot 8 = 468\\,000$.\n\n### Exemplo 2: números com restrição\n\nQuantos números de 3 algarismos distintos podem ser formados com 1, 2, 3, 4 e 5? $5 \\cdot 4 \\cdot 3 = 60$. Quantos são pares? O último algarismo é 2 ou 4 (2 opções); depois, $4 \\cdot 3$ para os outros: $2 \\cdot 4 \\cdot 3 = 24$.\n\n### Exemplo 3: anagramas\n\nA palavra AMOR tem $4! = 24$ anagramas. ARARA (A três vezes, R duas): $\\dfrac{5!}{3!\\,2!} = 10$.\n\n### Exemplo 4: juntos e separados\n\nCinco pessoas numa fila, com Ana e Bia **juntas**: bloco (Ana-Bia) mais 3 pessoas são 4 elementos: $4! \\cdot 2! = 48$. Com Ana e Bia **separadas**: $5! - 48 = 72$.\n\n### Exemplo 5: mesa redonda\n\nSeis amigos numa mesa redonda: $(6 - 1)! = 120$ disposições.\n\n### Exemplo 6: \"ou\"\n\nUm restaurante oferece 3 entradas e 4 pratos principais, ou um menu executivo com 5 combinações prontas. Total de refeições: $3 \\cdot 4 + 5 = 17$.\n\n## Aplicações práticas\n\n- Placas de veículos, senhas e códigos de segurança.\n- Organização de filas, escalas e tabelas de jogos.\n- Base para calcular probabilidades em casos equiprováveis.\n\n## Erros comuns\n\n- Somar quando deveria multiplicar (e vice-versa).\n- Esquecer de dividir pelos fatoriais das repetições.\n- Tratar disposição em círculo como fila.\n- Ignorar a restrição de \"algarismos distintos\" ou do primeiro algarismo não poder ser zero.\n- Contar duas vezes casos que se sobrepõem no princípio aditivo.\n\n## Pontos importantes para provas\n\n- Comece pelas posições com restrição.\n- \"Pelo menos um\" ou \"separados\" costumam ser mais fáceis pelo complementar.\n- Placas e senhas: atenção à repetição permitida ou não.\n\n## Em resumo\n\n- Etapas: multiplique; casos disjuntos: some.\n- $n!$ ordena $n$ objetos distintos; $0! = 1$.\n- Repetições: divida por $a!\\,b!\\cdots$.\n- Círculo: $(n-1)!$.\n- Juntos: bloco; separados: total menos juntos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.5: Counting Principles.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 7.2: Permutations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "17a0936f-4a79-47a2-9d8d-7b40c17c46bb",
+   "topic_key": "matematica.combinatoria.contagem_permutacoes",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0019",
+   "slug": "matematica-arranjos-combinacoes-e-binomio",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise combinatória: arranjos, combinações e binômio de Newton",
+   "body_md": "## Ideia central\n\nAo escolher $p$ elementos de um grupo de $n$, a pergunta decisiva é: **a ordem importa?** Se importa (pódio, cargos diferentes, senhas), contam-se **arranjos**; se não importa (comissões, grupos, apostas), contam-se **combinações**. As combinações também aparecem como coeficientes no **binômio de Newton** e no **triângulo de Pascal**.\n\n## Explicação\n\n### Arranjos simples\n\nEscolher e ordenar $p$ elementos distintos entre $n$ (com $0 \\leq p \\leq n$):\n\n$$A_{n,p} = \\frac{n!}{(n - p)!} = n(n - 1)\\cdots(n - p + 1)$$\n\nÉ o princípio multiplicativo com $p$ etapas e opções diminuindo.\n\n### Combinações simples\n\nEscolher $p$ elementos entre $n$, **sem** importar a ordem:\n\n$$C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!\\,(n - p)!}$$\n\nRelação com arranjos: cada grupo de $p$ elementos pode ser ordenado de $p!$ maneiras, então $C_{n,p} = \\dfrac{A_{n,p}}{p!}$.\n\n**Teste prático**: troque a ordem de dois elementos escolhidos. Se o resultado muda (presidente e vice trocados), é arranjo; se não muda (a mesma comissão), é combinação.\n\n### Propriedades das combinações\n\n- $\\binom{n}{0} = \\binom{n}{n} = 1$ e $\\binom{n}{1} = n$.\n- **Complementares**: $\\binom{n}{p} = \\binom{n}{n - p}$ (escolher quem entra equivale a escolher quem fica de fora).\n- **Relação de Stifel**: $\\binom{n}{p} + \\binom{n}{p+1} = \\binom{n+1}{p+1}$, base do triângulo de Pascal.\n- Soma de uma linha: $\\binom{n}{0} + \\binom{n}{1} + \\dots + \\binom{n}{n} = 2^{n}$ (número de subconjuntos de um conjunto com $n$ elementos).\n\n### Binômio de Newton\n\n$$(a + b)^{n} = \\sum_{k=0}^{n}\\binom{n}{k}a^{n-k}b^{k}$$\n\nO **termo geral** é $T_{k+1} = \\binom{n}{k}a^{n-k}b^{k}$. A expansão tem $n + 1$ termos. Para $(a - b)^{n}$, os sinais alternam.\n\n### Triângulo de Pascal\n\nLinhas $n = 0, 1, 2, \\dots$ com os valores $\\binom{n}{p}$; cada número é a soma dos dois acima dele (Stifel):\n\n| $n$ | coeficientes |\n|---|---|\n| 0 | 1 |\n| 1 | 1 1 |\n| 2 | 1 2 1 |\n| 3 | 1 3 3 1 |\n| 4 | 1 4 6 4 1 |\n\n### Combinações com restrições\n\n- \"Pelo menos um\" de certo tipo: total menos os casos com nenhum.\n- Grupos com composição definida (2 homens e 3 mulheres): multiplique as combinações de cada parte.\n\n## Fórmulas e condições\n\n| Situação | Fórmula |\n|---|---|\n| Ordem importa | $A_{n,p} = n!/(n-p)!$ |\n| Ordem não importa | $C_{n,p} = n!/(p!(n-p)!)$ |\n| Complementares | $\\binom{n}{p} = \\binom{n}{n-p}$ |\n| Termo geral do binômio | $\\binom{n}{k}a^{n-k}b^{k}$ |\n\nTodas para $0 \\leq p \\leq n$ inteiros, com elementos distintos e sem repetição.\n\n## Exemplo resolvido\n\n### Exemplo 1: pódio e comissão\n\nEntre 10 atletas:\n\n- pódio (ouro, prata, bronze): $A_{10,3} = 10 \\cdot 9 \\cdot 8 = 720$;\n- comissão de 3 representantes iguais: $C_{10,3} = \\dfrac{720}{3!} = 120$.\n\n### Exemplo 2: composição definida\n\nUma comissão de 4 pessoas deve ter 2 professores (entre 5) e 2 alunos (entre 8): $\\binom{5}{2}\\binom{8}{2} = 10 \\cdot 28 = 280$.\n\n### Exemplo 3: pelo menos um\n\nDe 6 homens e 4 mulheres, quantas comissões de 3 têm pelo menos uma mulher? Total: $\\binom{10}{3} = 120$. Sem mulheres: $\\binom{6}{3} = 20$. Resposta: $100$.\n\n### Exemplo 4: aposta\n\nNuma loteria em que se escolhem 6 números entre 60, o número de apostas simples possíveis é $\\binom{60}{6} = 50\\,063\\,860$.\n\n### Exemplo 5: binômio\n\nCoeficiente de $x^{3}$ em $(x + 2)^{5}$: termo com $a = x$, $b = 2$ e $n - k = 3$, logo $k = 2$: $\\binom{5}{2} \\cdot 2^{2} = 10 \\cdot 4 = 40$.\n\n### Exemplo 6: apertos de mão\n\nNuma reunião com 12 pessoas, cada par se cumprimenta uma vez: $\\binom{12}{2} = 66$ apertos de mão.\n\n## Aplicações práticas\n\n- Loterias, formação de equipes e escolha de cardápios.\n- Probabilidade em casos equiprováveis: número de casos favoráveis sobre total.\n- Genética e química (combinações de alelos e de átomos).\n\n## Erros comuns\n\n- Usar arranjo quando a ordem não importa (resultado $p!$ vezes maior).\n- Somar combinações de partes que deveriam ser multiplicadas.\n- Esquecer que \"pelo menos\" é mais fácil pelo complementar.\n- No binômio, contar o termo de posição $k + 1$ como $k$.\n\n## Pontos importantes para provas\n\n- Pergunta-chave: trocar a ordem muda o resultado?\n- $\\binom{n}{2} = \\frac{n(n-1)}{2}$ aparece em apertos de mão, jogos entre times e segmentos entre pontos.\n- Loterias são contexto frequente para combinações e probabilidade.\n\n## Em resumo\n\n- Ordem importa: arranjo $n!/(n-p)!$.\n- Ordem não importa: combinação $n!/(p!(n-p)!)$.\n- $\\binom{n}{p} = \\binom{n}{n-p}$; soma da linha $n$ é $2^{n}$.\n- Binômio: termo geral $\\binom{n}{k}a^{n-k}b^{k}$; coeficientes no triângulo de Pascal.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.5: Counting Principles.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 7.3: Combinations.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — College Algebra 2e (Abramson et al.), livro aberto",
+     "citation": "Seção 9.6: Binomial Theorem.",
+     "url": "https://openstax.org/books/college-algebra-2e/pages/9-6-binomial-theorem",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "17a0936f-4a79-47a2-9d8d-7b40c17c46bb",
+   "topic_key": "matematica.combinatoria.arranjos_combinacoes",
+   "order_index": 1,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0020",
+   "slug": "matematica-estatistica-medidas-de-tendencia-e-dispersao",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Estatística: média, mediana, moda e medidas de dispersão",
+   "body_md": "## Ideia central\n\nA **estatística descritiva** resume conjuntos de dados com poucos números. As **medidas de tendência central** (média, mediana, moda) dizem em torno de que valor os dados se concentram; as **medidas de dispersão** (amplitude, variância, desvio padrão) dizem o quanto eles se espalham. Escolher a medida certa depende do tipo de dado e da presença de valores extremos.\n\n## Explicação\n\n### Tipos de variável\n\n- **Qualitativas**: categorias (cor preferida, cidade). Faz sentido falar em moda, mas não em média.\n- **Quantitativas**: números (altura, idade, nota). Admitem média, mediana e dispersão.\n\n### Medidas de tendência central\n\n- **Média aritmética**: soma dos valores dividida pela quantidade, $\\bar{x} = \\dfrac{x_{1} + \\dots + x_{n}}{n}$.\n- **Média ponderada**: $\\bar{x} = \\dfrac{\\sum p_{i}x_{i}}{\\sum p_{i}}$, quando os valores têm pesos (ou frequências) diferentes.\n- **Mediana**: valor central dos dados **ordenados**. Com $n$ ímpar, é o termo de posição $\\frac{n+1}{2}$; com $n$ par, é a média dos dois termos centrais.\n- **Moda**: valor mais frequente. Pode não existir (todos com a mesma frequência) ou haver mais de uma.\n\nA média é **sensível a valores extremos**; a mediana, não. Em salários e preços de imóveis, em que há poucos valores muito altos, a mediana costuma representar melhor o \"típico\".\n\n### Medidas de dispersão\n\n- **Amplitude**: maior valor menos o menor.\n- **Variância** (populacional): média dos quadrados dos desvios em relação à média,\n\n$$\\sigma^{2} = \\frac{\\sum (x_{i} - \\bar{x})^{2}}{n}$$\n\n- **Desvio padrão**: $\\sigma = \\sqrt{\\sigma^{2}}$, na mesma unidade dos dados.\n\nQuando os dados são uma **amostra** usada para estimar uma população, divide-se por $n - 1$ em vez de $n$ (variância amostral). O enunciado deve indicar qual usar; no ensino médio e no ENEM, a forma com $n$ é a mais comum.\n\nDesvio padrão pequeno indica dados homogêneos, próximos da média. O **coeficiente de variação** $\\frac{\\sigma}{\\bar{x}}$ compara a dispersão de conjuntos com médias diferentes.\n\n### Efeito de transformações\n\nSe todos os valores forem somados de uma constante $c$, a média aumenta $c$ e o desvio padrão **não muda**. Se todos forem multiplicados por $k$, a média fica multiplicada por $k$ e o desvio padrão por $\\lvert k\\rvert$.\n\n### Gráficos e tabelas\n\nTabelas de frequência, gráficos de barras, de setores (pizza), histogramas e gráficos de linha. No gráfico de setores, cada fatia corresponde a $\\frac{\\text{frequência}}{\\text{total}} \\cdot 360^\\circ$.\n\n## Fórmulas e condições\n\n| Medida | Expressão ou regra |\n|---|---|\n| Média | $\\sum x_{i}/n$ |\n| Ponderada | $\\sum p_{i}x_{i}/\\sum p_{i}$ |\n| Mediana | termo central com dados ordenados |\n| Variância populacional | $\\sum (x_{i} - \\bar{x})^{2}/n$ |\n| Desvio padrão | raiz da variância |\n\n## Exemplo resolvido\n\n### Exemplo 1: média, mediana e moda\n\nNotas: 4, 7, 7, 8, 9.\n\n1. Média: $\\frac{35}{5} = 7$.\n2. Mediana: 7 (terceiro termo).\n3. Moda: 7.\n\n### Exemplo 2: efeito de um valor extremo\n\nSalários (mil reais) de 6 funcionários: 2, 2, 3, 3, 4, 22.\n\n1. Média: $\\frac{36}{6} = 6$.\n2. Mediana: $\\frac{3 + 3}{2} = 3$.\n3. A média é puxada pelo salário de 22; a mediana descreve melhor o salário típico.\n\n### Exemplo 3: média ponderada\n\nUma prova tem peso 2, um trabalho peso 1 e um seminário peso 3. Notas 6, 9 e 8: $\\bar{x} = \\dfrac{12 + 9 + 24}{6} = 7{,}5$.\n\n### Exemplo 4: desvio padrão\n\nDados: 2, 4, 4, 4, 5, 5, 7, 9 (população).\n\n1. Média: $\\frac{40}{8} = 5$.\n2. Desvios ao quadrado: 9, 1, 1, 1, 0, 0, 4, 16; soma 32.\n3. Variância: $\\frac{32}{8} = 4$; desvio padrão: 2.\n\n### Exemplo 5: qual turma é mais regular?\n\nTurma A: média 7, desvio padrão 0,5. Turma B: média 7, desvio padrão 2. Mesma média, mas A é mais homogênea.\n\n### Exemplo 6: nota necessária\n\nUm aluno tem notas 6, 7 e 8 e quer média 7,5 em quatro provas. Precisa de $4 \\cdot 7{,}5 - 21 = 9$ na quarta prova.\n\n## Aplicações práticas\n\n- Indicadores sociais (renda mediana, IDH), pesquisas eleitorais e de opinião.\n- Controle de qualidade (variação de peso de produtos).\n- Notas, médias escolares e critérios de aprovação.\n\n## Erros comuns\n\n- Calcular a mediana sem ordenar os dados.\n- Usar média para variáveis qualitativas.\n- Esquecer os pesos na média ponderada.\n- Confundir desvio padrão com variância (unidades diferentes).\n- Achar que somar uma constante altera o desvio padrão.\n\n## Pontos importantes para provas\n\n- ENEM: leitura de tabelas e gráficos, mediana com número par de dados e comparação de regularidade por desvio padrão.\n- Média \"necessária\" em provas: total desejado menos o que já se tem.\n- Valores extremos afetam a média, não a mediana.\n\n## Em resumo\n\n- Média, mediana e moda descrevem o centro; mediana resiste a extremos.\n- Variância e desvio padrão medem o espalhamento; população usa $n$, amostra usa $n - 1$.\n- Somar constante muda a média, não o desvio; multiplicar muda os dois.\n- Escolha a medida conforme o tipo de dado e a presença de valores extremos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 8.3: Mean, Median and Mode.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-3-mean-median-and-mode",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 8.4: Range and Standard Deviation.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/8-4-range-and-standard-deviation",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "847f1a39-37fd-46ae-9005-51f6fd129221",
+   "topic_key": "matematica.estatistica.medidas",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0021",
+   "slug": "matematica-financeira-juros-simples-e-compostos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Matemática financeira: juros simples, juros compostos e taxas equivalentes",
+   "body_md": "## Ideia central\n\n**Juros** são a remuneração pelo uso do dinheiro ao longo do tempo. No regime **simples**, os juros de cada período são calculados sobre o capital inicial e o montante cresce em progressão aritmética. No regime **composto**, os juros de cada período entram no saldo e passam a render juros (\"juros sobre juros\"), e o montante cresce em progressão geométrica. Quase todas as operações financeiras reais usam juros compostos.\n\n## Explicação\n\n### Termos básicos\n\n- **Capital** ($C$): valor aplicado ou emprestado no início.\n- **Taxa** ($i$): percentual por período, usado na forma decimal ($5\\% = 0{,}05$).\n- **Tempo** ($t$ ou $n$): número de períodos, **na mesma unidade da taxa**.\n- **Juros** ($J$) e **montante** ($M = C + J$).\n\n### Juros simples\n\n$$J = C \\cdot i \\cdot t \\qquad M = C(1 + i\\,t)$$\n\nO montante cresce linearmente com o tempo (gráfico em reta). Taxas **proporcionais** são equivalentes em juros simples: 2% ao mês correspondem a 24% ao ano.\n\n### Juros compostos\n\n$$M = C(1 + i)^{n} \\qquad J = M - C$$\n\nO montante cresce exponencialmente. O fator $(1 + i)$ é o **fator de correção** de cada período.\n\n### Taxas equivalentes (compostos)\n\nEm juros compostos, taxas **não** se convertem dividindo ou multiplicando. Duas taxas são equivalentes quando produzem o mesmo montante no mesmo prazo:\n\n$$1 + i_{a} = (1 + i_{m})^{12}$$\n\nPor exemplo, 1% ao mês equivale a cerca de 12,68% ao ano, e não a 12%.\n\n### Comparação\n\n| Prazo | Simples × compostos (mesma taxa) |\n|---|---|\n| Menos de 1 período | simples rende mais |\n| Exatamente 1 período | iguais |\n| Mais de 1 período | compostos rendem mais |\n\n### Descontos e parcelamentos (noções)\n\n- **Valor presente**: quanto vale hoje uma quantia futura: $C = \\dfrac{M}{(1 + i)^{n}}$.\n- Comparar \"à vista com desconto\" e \"parcelado\" exige trazer as parcelas ao mesmo instante (valor presente) com a taxa de juros que se poderia obter.\n\n### Inflação e juros reais\n\nSe uma aplicação rende taxa nominal $i$ e a inflação no período é $\\pi$, o ganho real $r$ satisfaz\n\n$$1 + r = \\frac{1 + i}{1 + \\pi}$$\n\nA subtração $i - \\pi$ é só uma aproximação, razoável para taxas pequenas.\n\n### Condições e convenções\n\n- Taxa e tempo na mesma unidade (mês com mês, ano com ano).\n- As fórmulas supõem taxa constante e nenhum depósito ou retirada no meio do prazo.\n- Tributos e tarifas, quando existem, reduzem o rendimento líquido e não estão nas fórmulas.\n- Arredonde valores em reais só no final, com duas casas.\n\n## Fórmulas e condições\n\n| Resultado | Fórmula |\n|---|---|\n| Juros simples | $M = C(1 + it)$ |\n| Juros compostos | $M = C(1 + i)^{n}$ |\n| Equivalência mensal-anual | $1 + i_{a} = (1 + i_{m})^{12}$ |\n| Valor presente | $C = M/(1 + i)^{n}$ |\n| Taxa real | $1 + r = (1 + i)/(1 + \\pi)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: juros simples\n\nCapital de 2 000 reais a 3% ao mês por 5 meses: $J = 2000 \\cdot 0{,}03 \\cdot 5 = 300$ reais; $M = 2300$ reais.\n\n### Exemplo 2: juros compostos\n\nMesmo capital, taxa e prazo em juros compostos:\n\n$$M = 2000 \\cdot 1{,}03^{5} \\approx 2000 \\cdot 1{,}159274 \\approx 2318{,}55\\ \\text{reais}$$\n\nJuros de cerca de 318,55 reais, mais que no regime simples.\n\n### Exemplo 3: taxa equivalente\n\n$1{,}01^{12} \\approx 1{,}126825$: 1% ao mês equivale a cerca de 12,68% ao ano.\n\n### Exemplo 4: à vista ou a prazo?\n\nUma loja oferece um produto por 1 000 reais à vista ou em duas parcelas de 520 reais (uma no ato e outra em 1 mês). Quem tem o dinheiro aplicado a 2% ao mês: valor presente da opção a prazo $= 520 + \\dfrac{520}{1{,}02} \\approx 520 + 509{,}80 = 1029{,}80$. Como é maior que 1 000, a compra à vista é mais vantajosa.\n\n### Exemplo 5: ganho real\n\nUma aplicação rendeu 10% num ano com inflação de 4%. Ganho real: $\\dfrac{1{,}10}{1{,}04} - 1 \\approx 5{,}77\\%$ (a subtração simples daria 6%).\n\n### Exemplo 6: dobrar o capital\n\nEm quantos meses um capital dobra a 2% ao mês (compostos)? $1{,}02^{n} = 2$, logo $n = \\dfrac{\\log 2}{\\log 1{,}02} \\approx 35$ meses.\n\n## Aplicações práticas\n\n- Poupança, CDB, financiamentos, cartão de crédito e cheque especial (juros compostos).\n- Comparar ofertas de parcelamento.\n- Entender o efeito da inflação sobre o poder de compra.\n\n## Erros comuns\n\n- Usar taxa anual com tempo em meses.\n- Converter taxas compostas dividindo por 12.\n- Usar a taxa em porcentagem (3) em vez de decimal (0,03).\n- Achar que juros compostos rendem sempre mais, mesmo em prazo menor que um período.\n- Calcular ganho real subtraindo taxas sem saber que é uma aproximação.\n\n## Pontos importantes para provas\n\n- ENEM traz decisões de compra, financiamento e comparação de investimentos.\n- Muitas questões fornecem potências prontas, como $1{,}02^{12} \\approx 1{,}27$.\n- Juros simples: reta; compostos: curva exponencial.\n\n## Em resumo\n\n- Simples: $M = C(1 + it)$; compostos: $M = C(1 + i)^{n}$.\n- Taxa e tempo na mesma unidade.\n- Taxas compostas equivalentes: $(1 + i_{m})^{12} = 1 + i_{a}$.\n- Valor presente compara pagamentos em datas diferentes.\n- Juros reais descontam a inflação por divisão de fatores.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 6.3: Simple Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 6.4: Compound Interest.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "pagina localizada por busca, com titulo e trecho no resultado; nao aberta diretamente"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "47f9a514-4c99-4d8b-acb4-f9a8f8740916",
+   "topic_key": "matematica.financeira.juros",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0022",
+   "slug": "matematica-conjuntos-operacoes-e-diagramas",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Conjuntos: notação, subconjuntos, operações e diagramas de Venn",
+   "body_md": "## Ideia central\n\nUm **conjunto** é uma coleção bem definida de elementos. A linguagem dos conjuntos (pertinência, inclusão, união, interseção, diferença e complementar) organiza raciocínios de classificação e contagem. Com **diagramas de Venn** e a fórmula da união, resolvem-se problemas de pesquisa do tipo \"quantos gostam de A, de B, de ambos ou de nenhum\".\n\n## Explicação\n\n### Notação\n\n- **Pertinência** (entre elemento e conjunto): $2 \\in \\{1, 2, 3\\}$ e $5 \\notin \\{1, 2, 3\\}$.\n- **Inclusão** (entre conjuntos): $A \\subset B$ quando todo elemento de $A$ está em $B$.\n- **Conjunto vazio** $\\varnothing$: não tem elementos e está contido em qualquer conjunto.\n- Dois conjuntos são **iguais** quando têm os mesmos elementos; ordem e repetição não importam: $\\{1, 2, 2\\} = \\{2, 1\\}$.\n\nAtenção à diferença entre $\\in$ e $\\subset$: $\\{1\\} \\subset \\{1, 2\\}$, mas $\\{1\\} \\notin \\{1, 2\\}$ (a menos que o conjunto $\\{1\\}$ seja ele mesmo um elemento).\n\n### Subconjuntos e conjunto das partes\n\nUm conjunto com $n$ elementos tem $2^{n}$ subconjuntos (cada elemento entra ou não), incluindo $\\varnothing$ e o próprio conjunto. O conjunto de todos eles é o **conjunto das partes**, $\\mathcal{P}(A)$.\n\n### Operações\n\n| Operação | Símbolo | Elementos |\n|---|---|---|\n| União | $A \\cup B$ | que estão em $A$ **ou** em $B$ (ou em ambos) |\n| Interseção | $A \\cap B$ | que estão em $A$ **e** em $B$ |\n| Diferença | $A - B$ | que estão em $A$ e **não** em $B$ |\n| Complementar | $A^{c}$ ou $\\overline{A}$ | do universo $U$ que não estão em $A$ |\n\nConjuntos com $A \\cap B = \\varnothing$ são **disjuntos**. Em geral, $A - B \\neq B - A$.\n\n**Leis de De Morgan**: $(A \\cup B)^{c} = A^{c} \\cap B^{c}$ e $(A \\cap B)^{c} = A^{c} \\cup B^{c}$.\n\n### Número de elementos da união\n\n$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$\n\nSubtrai-se a interseção porque ela foi contada duas vezes. Só se pode somar diretamente quando os conjuntos são disjuntos.\n\n### Estratégia com diagramas\n\nPreencha o diagrama de Venn **de dentro para fora**: primeiro a interseção, depois \"só A\" e \"só B\", por fim quem está fora de todos. \"Gosta de A\" inclui quem gosta de A e de B; \"gosta só de A\" não.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ | conjuntos finitos |\n| Número de subconjuntos $2^{n}$ | conjunto com $n$ elementos |\n| De Morgan | complementos em relação ao mesmo universo |\n\n## Exemplo resolvido\n\n### Exemplo 1: operações\n\n$A = \\{1, 2, 3, 4\\}$ e $B = \\{3, 4, 5\\}$: $A \\cup B = \\{1, 2, 3, 4, 5\\}$; $A \\cap B = \\{3, 4\\}$; $A - B = \\{1, 2\\}$; $B - A = \\{5\\}$.\n\n### Exemplo 2: pesquisa\n\nNuma turma de 40 alunos, 25 gostam de futebol, 18 de vôlei e 8 de ambos.\n\n1. Pelo menos um: $25 + 18 - 8 = 35$.\n2. Nenhum: $40 - 35 = 5$.\n3. Só futebol: $25 - 8 = 17$; só vôlei: $18 - 8 = 10$.\n\n### Exemplo 3: subconjuntos\n\n$A = \\{a, b, c\\}$ tem $2^{3} = 8$ subconjuntos: $\\varnothing$, $\\{a\\}$, $\\{b\\}$, $\\{c\\}$, $\\{a, b\\}$, $\\{a, c\\}$, $\\{b, c\\}$ e $\\{a, b, c\\}$.\n\n### Exemplo 4: descobrindo a interseção\n\nNuma pesquisa com 200 pessoas, 120 leem jornal, 90 leem revista e 30 não leem nenhum. Leitores de pelo menos um: $170$. Então $120 + 90 - x = 170$, e $x = 40$ leem os dois.\n\n### Exemplo 5: De Morgan em palavras\n\n\"Não é verdade que o aluno estuda Física ou Química\" equivale a \"o aluno não estuda Física **e** não estuda Química\": o complementar da união é a interseção dos complementares.\n\n## Aplicações práticas\n\n- Pesquisas de mercado e de opinião.\n- Filtros de busca e bancos de dados (consultas com \"e\", \"ou\" e \"não\").\n- Classificação de dados em categorias que se sobrepõem.\n\n## Erros comuns\n\n- Somar $n(A) + n(B)$ sem descontar a interseção.\n- Confundir \"gosta de A\" com \"gosta só de A\".\n- Usar $\\in$ entre conjuntos e $\\subset$ entre elemento e conjunto.\n- Esquecer as pessoas fora de todos os conjuntos.\n- Esquecer o vazio e o próprio conjunto ao contar subconjuntos.\n\n## Pontos importantes para provas\n\n- Diagramas preenchidos do centro para fora resolvem quase todas as questões.\n- A fórmula da união também serve para descobrir a interseção.\n- Concursos cobram notação ($\\in$, $\\subset$, complementar) e De Morgan.\n\n## Em resumo\n\n- Pertinência ($\\in$) liga elemento a conjunto; inclusão ($\\subset$), conjunto a conjunto.\n- União: \"ou\"; interseção: \"e\"; diferença: \"está em A e não em B\".\n- $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.\n- $n$ elementos geram $2^{n}$ subconjuntos.\n- De Morgan transforma complementar de união em interseção de complementares.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 1.4: Set Operations with Two Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e60b341c-e9bd-4e61-8d78-7710a0b79d34",
+   "topic_key": "matematica.conjuntos.operacoes",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0023",
+   "slug": "matematica-conjuntos-tres-conjuntos-e-intervalos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Conjuntos: problemas com três conjuntos e intervalos reais",
+   "body_md": "## Ideia central\n\nCom **três conjuntos**, o diagrama de Venn tem oito regiões, e a contagem exige o **princípio da inclusão-exclusão**: somam-se os conjuntos, subtraem-se as interseções duas a duas e soma-se de volta a interseção tripla. Os **intervalos reais** são conjuntos infinitos de números descritos por seus extremos; operar com eles (união, interseção, diferença) é a linguagem usada em domínios de funções e soluções de inequações.\n\n## Explicação\n\n### Inclusão-exclusão para três conjuntos\n\n$$n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C)$$\n\nPor que somar a tripla de volta? Um elemento que está nos três é contado 3 vezes nas somas simples e descontado 3 vezes nas interseções duplas; sem a última parcela, ele não seria contado.\n\n### Preenchendo o diagrama de três conjuntos\n\n1. Comece pela interseção tripla.\n2. Para cada interseção dupla, desconte a tripla: \"só A e B\" $= n(A \\cap B) - n(A \\cap B \\cap C)$.\n3. Para cada conjunto, desconte as partes já preenchidas: \"só A\" $= n(A) -$ (só A e B) $-$ (só A e C) $-$ (os três).\n4. Fora de todos: total menos a soma das sete regiões.\n\nSe algum valor calculado for **negativo**, os dados são inconsistentes.\n\n### Intervalos reais\n\nPara números reais $a < b$:\n\n| Notação | Significado |\n|---|---|\n| $[a, b]$ | $a \\leq x \\leq b$ (fechado) |\n| $(a, b)$ ou $]a, b[$ | $a < x < b$ (aberto) |\n| $[a, b)$ | $a \\leq x < b$ |\n| $(a, +\\infty)$ | $x > a$ |\n| $(-\\infty, b]$ | $x \\leq b$ |\n\nO infinito nunca é incluído: o colchete junto a $\\pm\\infty$ é sempre aberto. Um intervalo com $a < b$ tem **infinitos** elementos, mesmo sendo \"curto\".\n\n### Operações com intervalos\n\nRepresente os intervalos na reta real, um embaixo do outro:\n\n- **Interseção**: a parte comum a todos.\n- **União**: tudo o que está em pelo menos um (pode resultar em dois pedaços).\n- **Diferença** $A - B$: o que está em $A$ e não em $B$; extremos de $B$ que eram fechados passam a abertos em $A - B$ e vice-versa.\n\n## Fórmulas e condições\n\n| Resultado | Condição |\n|---|---|\n| Inclusão-exclusão (3 conjuntos) | conjuntos finitos |\n| Regiões não negativas | dados consistentes |\n| Extremo infinito sempre aberto | intervalos ilimitados |\n\n## Exemplo resolvido\n\n### Exemplo 1: três idiomas\n\nNum grupo de 100 pessoas: 50 falam inglês (I), 40 espanhol (E), 30 francês (F); 15 falam I e E, 10 falam I e F, 8 falam E e F; 4 falam os três.\n\n1. $n(I \\cup E \\cup F) = 50 + 40 + 30 - 15 - 10 - 8 + 4 = 91$.\n2. Nenhum dos três: $100 - 91 = 9$.\n3. Só inglês: $50 - (15 - 4) - (10 - 4) - 4 = 50 - 11 - 6 - 4 = 29$.\n\n### Exemplo 2: exatamente dois\n\nNo mesmo grupo, falam exatamente dois idiomas: $(15 - 4) + (10 - 4) + (8 - 4) = 11 + 6 + 4 = 21$.\n\n### Exemplo 3: interseção e união de intervalos\n\n$A = [-2, 5)$ e $B = (1, 7]$: $A \\cap B = (1, 5)$; $A \\cup B = [-2, 7]$.\n\n### Exemplo 4: diferença\n\n$A = [0, 10]$ e $B = (3, 6]$: $A - B = [0, 3] \\cup (6, 10]$. O 3 entra (não pertence a $B$); o 6 sai (pertence a $B$).\n\n### Exemplo 5: dados inconsistentes\n\nUma pesquisa diz que 20 pessoas gostam de A, 15 de B, e 25 de ambos. Impossível: a interseção não pode ser maior que cada conjunto.\n\n## Aplicações práticas\n\n- Pesquisas com várias opções de resposta simultâneas.\n- Domínios de funções e soluções de inequações escritos como intervalos.\n- Faixas de tolerância em medidas (por exemplo, $[9{,}8; 10{,}2]$ cm).\n\n## Erros comuns\n\n- Esquecer de somar a interseção tripla.\n- Usar os valores das interseções duplas como se fossem \"só A e B\".\n- Fechar o colchete em $+\\infty$.\n- Errar a troca de aberto e fechado nos extremos de uma diferença.\n\n## Pontos importantes para provas\n\n- Monte o diagrama do centro para fora.\n- \"Exatamente dois\" e \"só um\" exigem descontar a interseção tripla.\n- Na reta real, desenhe cada intervalo antes de operar.\n\n## Em resumo\n\n- Três conjuntos: some os simples, subtraia as duplas, some a tripla.\n- Preencha o diagrama a partir da interseção tripla; regiões negativas indicam erro nos dados.\n- Intervalos: colchete fechado inclui o extremo; infinito sempre aberto.\n- Operações com intervalos são feitas na reta real.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 1.5: Set Operations with Three Sets.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/1-5-set-operations-with-three-sets",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e60b341c-e9bd-4e61-8d78-7710a0b79d34",
+   "topic_key": "matematica.conjuntos.problemas_intervalos",
+   "order_index": 1,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TM02-matematica-0024",
+   "slug": "matematica-raciocinio-logico-proposicoes-e-conectivos",
+   "subject": "matematica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Raciocínio lógico: proposições, conectivos, tabelas-verdade e negações",
+   "body_md": "## Ideia central\n\nO **raciocínio lógico** formal trabalha com **proposições**: frases declarativas que são verdadeiras ou falsas, nunca as duas coisas. Ligando proposições com **conectivos** (não, e, ou, se...então, se e somente se), formam-se proposições compostas cujo valor depende só dos valores das partes, o que se organiza numa **tabela-verdade**. As **negações** e as **equivalências** são o que mais aparece em provas de concursos.\n\n## Explicação\n\n### Proposições\n\n- \"Brasília é a capital do Brasil\" é proposição (verdadeira).\n- \"$2 + 2 = 5$\" é proposição (falsa).\n- Perguntas, ordens, exclamações e sentenças abertas como \"$x > 3$\" (sem valor definido para $x$) **não** são proposições.\n\n### Conectivos\n\n| Conectivo | Símbolo | É falsa quando |\n|---|---|---|\n| Negação \"não $p$\" | $\\neg p$ | $p$ é verdadeira |\n| Conjunção \"$p$ e $q$\" | $p \\wedge q$ | pelo menos uma é falsa |\n| Disjunção \"$p$ ou $q$\" | $p \\vee q$ | as duas são falsas |\n| Condicional \"se $p$, então $q$\" | $p \\to q$ | $p$ verdadeira e $q$ falsa |\n| Bicondicional \"$p$ se e somente se $q$\" | $p \\leftrightarrow q$ | $p$ e $q$ têm valores diferentes |\n\nObservações:\n\n- O \"ou\" lógico é **inclusivo**: \"$p \\vee q$\" é verdadeira também quando ambas são verdadeiras. O \"ou exclusivo\" (\"ou... ou...\", só uma) é outro conectivo.\n- A condicional com antecedente falso é **verdadeira**: \"se chover, levo guarda-chuva\" não é desmentida num dia sem chuva.\n\n### Tabela-verdade\n\nCom $n$ proposições simples, a tabela tem $2^{n}$ linhas. Para $p \\to q$:\n\n| $p$ | $q$ | $p \\to q$ |\n|---|---|---|\n| V | V | V |\n| V | F | F |\n| F | V | V |\n| F | F | V |\n\nUma proposição sempre verdadeira é **tautologia**; sempre falsa, **contradição**.\n\n### Negações importantes\n\n| Proposição | Negação |\n|---|---|\n| $p \\wedge q$ | $\\neg p \\vee \\neg q$ |\n| $p \\vee q$ | $\\neg p \\wedge \\neg q$ |\n| $p \\to q$ | $p \\wedge \\neg q$ |\n| \"Todo A é B\" | \"Algum A não é B\" |\n| \"Algum A é B\" | \"Nenhum A é B\" |\n\nAs duas primeiras são as **leis de De Morgan**. A negação de uma condicional **não** é outra condicional.\n\n### Equivalências da condicional\n\n$$p \\to q \\ \\equiv\\ \\neg q \\to \\neg p \\ \\equiv\\ \\neg p \\vee q$$\n\nA **contrapositiva** ($\\neg q \\to \\neg p$) é equivalente. Já a **recíproca** ($q \\to p$) e a **inversa** ($\\neg p \\to \\neg q$) **não** são equivalentes à original.\n\n### Quantificadores\n\n\"Todo\", \"algum\", \"nenhum\" quantificam elementos de um conjunto. Para negar \"todo\", basta um contraexemplo (\"algum não\"); para negar \"algum\", é preciso que nenhum satisfaça.\n\n## Fórmulas e condições\n\n| Resultado | Observação |\n|---|---|\n| $2^{n}$ linhas na tabela | $n$ proposições simples |\n| $\\neg(p \\to q) \\equiv p \\wedge \\neg q$ | não é condicional |\n| $p \\to q \\equiv \\neg q \\to \\neg p$ | contrapositiva |\n| $q \\to p$ | não equivale a $p \\to q$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: valor de uma composta\n\nSendo $p$ verdadeira e $q$ falsa: $p \\wedge q$ é F; $p \\vee q$ é V; $p \\to q$ é F; $q \\to p$ é V; $p \\leftrightarrow q$ é F.\n\n### Exemplo 2: negar uma condicional\n\nNegação de \"Se estudo, então passo\": \"Estudo **e** não passo\".\n\n### Exemplo 3: De Morgan\n\nNegação de \"Ana fala inglês e espanhol\": \"Ana não fala inglês **ou** não fala espanhol\".\n\n### Exemplo 4: contrapositiva\n\n\"Se é carioca, então é brasileiro\" equivale a \"Se não é brasileiro, então não é carioca\". A recíproca, \"Se é brasileiro, então é carioca\", é falsa.\n\n### Exemplo 5: quantificador\n\nNegação de \"Todos os alunos foram aprovados\": \"Pelo menos um aluno não foi aprovado\" (e não \"Nenhum aluno foi aprovado\").\n\n### Exemplo 6: tautologia\n\n$p \\vee \\neg p$ é sempre verdadeira, qualquer que seja $p$: é uma tautologia. $p \\wedge \\neg p$ é sempre falsa: contradição.\n\n## Aplicações práticas\n\n- Interpretação de regras, contratos e editais (\"se... então\", \"e\", \"ou\").\n- Programação: condições em \"if\", operadores lógicos e filtros.\n- Argumentação: identificar conclusões que não decorrem das premissas.\n\n## Erros comuns\n\n- Negar \"$p \\to q$\" como \"$\\neg p \\to \\neg q$\".\n- Achar que a recíproca de uma condicional verdadeira é verdadeira.\n- Negar \"todo\" com \"nenhum\".\n- Tratar o \"ou\" como exclusivo.\n- Considerar sentenças abertas como proposições.\n\n## Pontos importantes para provas\n\n- Concursos cobram muito negação da condicional, De Morgan e quantificadores.\n- Contrapositiva é a equivalência mais pedida.\n- Condicional só é falsa em \"V então F\".\n\n## Em resumo\n\n- Proposição: frase declarativa com valor V ou F.\n- Conectivos: não, e, ou (inclusivo), se...então, se e somente se.\n- $p \\to q$ só é falsa quando $p$ é V e $q$ é F.\n- Negações: De Morgan; $\\neg(p \\to q) \\equiv p \\wedge \\neg q$; \"todo\" vira \"algum não\".\n- $p \\to q$ equivale à contrapositiva, não à recíproca.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 2.1: Statements and Quantifiers.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 2.2: Compound Statements.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-2-compound-statements",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    },
+    {
+     "source": "OpenStax — Contemporary Mathematics (Donna Kirk), livro aberto",
+     "citation": "Seção 2.3: Constructing Truth Tables.",
+     "url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta e titulo da secao conferido"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "0b735557-66a3-42f2-baa2-69fb5e66e7e6",
+   "topic_key": "matematica.logica.proposicional",
+   "order_index": 0,
+   "version": 2,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
