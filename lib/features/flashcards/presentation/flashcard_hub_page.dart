@@ -29,16 +29,16 @@ class FlashcardHubPage extends StatelessWidget {
         children: [
           ModernAppBar(title: t.hub, showBackButton: true),
           BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
-            builder: (context, s) => Align(
-              alignment: Alignment.centerRight,
-              child: IconButton(
-                tooltip: t.settings,
-                icon: const Icon(Icons.tune),
-                onPressed: s.loading
-                    ? null
-                    : () => _editPrefs(context, cubit, t, s.prefs),
-              ),
-            ),
+            builder: (context, s) => s.loading
+                ? const SizedBox.shrink()
+                : Align(
+                    alignment: Alignment.centerRight,
+                    child: IconButton(
+                      tooltip: t.settings,
+                      icon: const Icon(Icons.tune),
+                      onPressed: () => _editPrefs(context, cubit, t, s.prefs),
+                    ),
+                  ),
           ),
           Expanded(
             child: BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
@@ -133,12 +133,16 @@ class FlashcardHubPage extends StatelessWidget {
                               ),
                           ],
                         ),
-                        TextButton(
-                          onPressed: () =>
-                              FlashcardNavigation.openHistory(context),
-                          child: Text(t.history),
-                        ),
                       ],
+                    ),
+                    const SizedBox(height: 12),
+                    OutlinedButton.icon(
+                      onPressed: () => FlashcardNavigation.openHistory(context),
+                      icon: const Icon(Icons.history),
+                      label: Text(t.history),
+                      style: OutlinedButton.styleFrom(
+                        minimumSize: const Size.fromHeight(48),
+                      ),
                     ),
                     const SizedBox(height: 20),
                   ],

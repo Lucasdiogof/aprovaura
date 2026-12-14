@@ -179,6 +179,12 @@ class MapQuizStrings {
     AppLanguage.spanish => 'Alejar',
   };
 
+  String get exitButton => switch (language) {
+    AppLanguage.portuguese => 'Sair',
+    AppLanguage.english => 'Exit',
+    AppLanguage.spanish => 'Salir',
+  };
+
   String get backButton => switch (language) {
     AppLanguage.portuguese => 'Voltar',
     AppLanguage.english => 'Back',

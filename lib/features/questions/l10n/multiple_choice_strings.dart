@@ -274,6 +274,18 @@ class MultipleChoiceStrings {
     AppLanguage.spanish => 'Intentar de nuevo',
   };
 
+  String get exitButton => switch (language) {
+    AppLanguage.portuguese => 'Sair',
+    AppLanguage.english => 'Exit',
+    AppLanguage.spanish => 'Salir',
+  };
+
+  String get reviewMistakesButton => switch (language) {
+    AppLanguage.portuguese => 'Revisar erros',
+    AppLanguage.english => 'Review mistakes',
+    AppLanguage.spanish => 'Revisar errores',
+  };
+
   String get backButton => switch (language) {
     AppLanguage.portuguese => 'Voltar',
     AppLanguage.english => 'Back',

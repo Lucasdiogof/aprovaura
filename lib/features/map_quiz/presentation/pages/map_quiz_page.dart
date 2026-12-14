@@ -415,7 +415,7 @@ class _FinishedViewState extends State<_FinishedView> {
               const SizedBox(height: 12),
               TextButton(
                 onPressed: () => Navigator.of(context).maybePop(),
-                child: Text(strings.backButton),
+                child: Text(strings.exitButton),
               ),
             ],
           ),

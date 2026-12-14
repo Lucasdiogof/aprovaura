@@ -11,6 +11,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction.dart';
+import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_secondary_achievement.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_sequence.dart';
@@ -477,6 +478,7 @@ class _FinishedViewState extends State<_FinishedView> {
               strings: strings,
               tier: tier,
               isCorrectionMode: widget.isCorrectionMode,
+              hasMistakes: widget.correctCount < widget.totalCount,
             ),
           ),
         ),
@@ -702,11 +704,13 @@ class _FinishedCtas extends StatelessWidget {
     required this.strings,
     required this.tier,
     required this.isCorrectionMode,
+    required this.hasMistakes,
   });
 
   final MultipleChoiceStrings strings;
   final QuizResultTier tier;
   final bool isCorrectionMode;
+  final bool hasMistakes;
 
   @override
   Widget build(BuildContext context) {
@@ -744,10 +748,19 @@ class _FinishedCtas extends StatelessWidget {
                   onPressed: () => context.read<MultipleChoiceCubit>().load(),
                 ),
                 const SizedBox(height: 12),
+                if (hasMistakes)
+                  TextButton(
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const ErrorReviewListPage(),
+                      ),
+                    ),
+                    child: Text(strings.reviewMistakesButton),
+                  ),
                 TextButton(
                   onPressed: () => Navigator.of(context).maybePop(),
                   child: Text(
-                    strings.backButton,
+                    strings.exitButton,
                     style: TextStyle(color: context.colors.textSecondary),
                   ),
                 ),
