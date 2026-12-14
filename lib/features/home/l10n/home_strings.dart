@@ -41,9 +41,9 @@ class HomeStrings {
   /// mistakes, favorites, mock exam) -- deliberately a different question
   /// from [homeSubtitle] so the two don't read as the same line twice.
   String get homeActionsHeading => switch (language) {
-    AppLanguage.portuguese => 'Como você quer praticar?',
-    AppLanguage.english => 'How do you want to practice?',
-    AppLanguage.spanish => '¿Cómo quieres practicar?',
+    AppLanguage.portuguese => 'Como você quer estudar?',
+    AppLanguage.english => 'How do you want to study?',
+    AppLanguage.spanish => '¿Cómo quieres estudiar?',
   };
 
   String streakDaysCount(int days) => switch (language) {
