@@ -34,6 +34,17 @@ void main() {
     expect(t, isNot(contains('imagem')));
   });
 
+  test('depois de responder lê gabarito e explicação', () {
+    final t = composeQuestionSpeech(
+      prompt: 'x',
+      options: ['a', 'b'],
+      language: AppLanguage.portuguese,
+      correctIndex: 1,
+      explanation: 'Porque **sim**.',
+    );
+    expect(t, endsWith('Resposta correta: alternativa B.\nPorque sim.'));
+  });
+
   test('etiqueta de idioma', () {
     expect(speechLanguageTag(AppLanguage.spanish), 'es-ES');
   });

@@ -16,6 +16,8 @@ class SpeakQuestionButton extends StatefulWidget {
     required this.language,
     super.key,
     this.answered = false,
+    this.correctIndex,
+    this.explanation,
     this.controller,
   });
 
@@ -26,6 +28,11 @@ class SpeakQuestionButton extends StatefulWidget {
 
   /// Ao virar true, a leitura para (o gabarito aparece).
   final bool answered;
+
+  /// Gabarito e explicação: só passe depois de o aluno responder; passam a
+  /// ser lidos ao final.
+  final int? correctIndex;
+  final String? explanation;
   final SpeechController? controller;
 
   @override
@@ -87,6 +94,8 @@ class _SpeakQuestionButtonState extends State<SpeakQuestionButton>
         prompt: widget.prompt,
         options: widget.options,
         language: widget.language,
+        correctIndex: widget.answered ? widget.correctIndex : null,
+        explanation: widget.answered ? widget.explanation : null,
       ),
       languageTag: speechLanguageTag(widget.language),
     );

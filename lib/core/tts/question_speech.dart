@@ -7,6 +7,8 @@ String composeQuestionSpeech({
   required String prompt,
   required List<String> options,
   required AppLanguage language,
+  int? correctIndex,
+  String? explanation,
 }) {
   final n = SpeechTextNormalizer(language);
   final word = switch (language) {
@@ -17,6 +19,19 @@ String composeQuestionSpeech({
     n.normalize(prompt),
     for (var i = 0; i < options.length; i++)
       '$word ${String.fromCharCode(65 + i)}. ${n.normalize(options[i])}',
+    // Só depois de responder: quem chama passa o gabarito e a explicação.
+    if (correctIndex != null &&
+        correctIndex >= 0 &&
+        correctIndex < options.length)
+      switch (language) {
+        AppLanguage.portuguese =>
+          'Resposta correta: alternativa ${String.fromCharCode(65 + correctIndex)}.',
+        AppLanguage.english =>
+          'Correct answer: option ${String.fromCharCode(65 + correctIndex)}.',
+        AppLanguage.spanish =>
+          'Respuesta correcta: alternativa ${String.fromCharCode(65 + correctIndex)}.',
+      },
+    if (correctIndex != null && explanation != null) n.normalize(explanation),
   ];
   return parts.where((p) => p.isNotEmpty).join('\n');
 }

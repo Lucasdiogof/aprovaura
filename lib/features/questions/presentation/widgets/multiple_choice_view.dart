@@ -268,6 +268,8 @@ class _QuestionView extends StatelessWidget {
                     options: question.options,
                     language: strings.language,
                     answered: state.hasAnswered,
+                    correctIndex: question.correctIndex,
+                    explanation: question.explanation,
                   ),
                   IconButton(
                     onPressed: () => _confirmReport(context),
