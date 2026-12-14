@@ -77,7 +77,7 @@ const _palette = [_violet, _cyan, _white];
 // Estrelas soltas pela tela inteira, posições fixas (semente) para não mudar a cada abertura.
 final _stars = () {
   final r = math.Random(7);
-  return [
+  final all = [
     for (var i = 0; i < 16; i++)
       _Star(
         r.nextDouble(),
@@ -87,10 +87,12 @@ final _stars = () {
         _palette[r.nextInt(3)],
       ),
   ];
+  // Tira a estrela parada colada no anel, embaixo à esquerda do símbolo.
+  return all..removeAt(6);
 }();
 
-const _orbitCount = 10;
-const _orbitRadius = 84.0;
+const _orbitCount = 7;
+const _orbitRadius = 90.0;
 
 class _StarsPainter extends CustomPainter {
   _StarsPainter(this.t, this.still) : super(repaint: t);
@@ -116,7 +118,7 @@ class _StarsPainter extends CustomPainter {
     final spin = still ? 0.0 : t.value * 2 * math.pi * 2; // 2 voltas por ciclo
     for (var i = 0; i < _orbitCount; i++) {
       final tail = (i + 1) / _orbitCount; // 0.1 (cauda) .. 1 (cabeça)
-      final ang = spin - i * (2 * math.pi / _orbitCount) * 0.55;
+      final ang = spin - i * (2 * math.pi / _orbitCount) * 0.8;
       _star(
         canvas,
         centre + Offset(math.cos(ang), math.sin(ang)) * _orbitRadius,

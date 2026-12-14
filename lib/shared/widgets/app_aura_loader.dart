@@ -179,23 +179,23 @@ class _SparklesPainter extends CustomPainter {
     final t = progress.value;
     final wave = math.cos(2 * math.pi * t);
     final center = size.center(Offset.zero);
-    final orbit = size.shortestSide * 0.28;
+    final orbit = size.shortestSide * 0.33;
     final lap = 2 * math.pi * t;
 
     // Same orbit, different phase, size and breathing for each: depth
     // without anything flashing.
     final sparkles = [
       // Main: breathes 0.80 -> 1.0 -> 0.80.
-      (angle: lap, radius: 0.24, scale: 0.9 + 0.1 * wave, opacity: 1.0),
+      (angle: lap, radius: 0.17, scale: 0.9 + 0.1 * wave, opacity: 1.0),
       // Secondary: 1.0 -> 0.75 -> 1.0, out of step with the main one.
       (
         angle: lap + 2.3,
-        radius: 0.18,
+        radius: 0.13,
         scale: 0.875 - 0.125 * wave,
         opacity: 0.95,
       ),
       // Small: only its strength changes, gently.
-      (angle: lap + 4.3, radius: 0.12, scale: 1.0, opacity: 0.7 + 0.25 * wave),
+      (angle: lap + 4.3, radius: 0.09, scale: 1.0, opacity: 0.7 + 0.25 * wave),
     ];
 
     for (var i = 0; i < sparkles.length; i++) {

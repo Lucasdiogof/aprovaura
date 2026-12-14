@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/core/theme/app_colors.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
@@ -142,6 +143,11 @@ class _Body extends StatelessWidget {
         : const FlashcardHomeUnknown();
     final pending = loaded?.pendingErrorsCount;
     final focus = list._focus(pending, cards);
+    // Enquanto os números reais não chegam, nada de herói provisório: um
+    // esqueleto do mesmo tamanho evita o "pisca" de um card para outro.
+    final waiting =
+        summaryState is HomeSummaryLoading ||
+        (hasCards && cards is FlashcardHomeLoading);
 
     VoidCallback go(PracticeOption o) =>
         () => list._open(context, o, activeMockExam);
@@ -212,26 +218,40 @@ class _Body extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        AnimatedSize(
-          duration: const Duration(milliseconds: 220),
-          alignment: Alignment.topCenter,
-          child: AnimatedSwitcher(
+        if (waiting)
+          const _Shimmer(
+            child: Column(
+              children: [
+                _Skeleton(height: 168, radius: 20),
+                SizedBox(height: 12),
+                Row(
+                  children: [
+                    Expanded(child: _Skeleton(height: 150, radius: 20)),
+                    SizedBox(width: 12),
+                    Expanded(child: _Skeleton(height: 150, radius: 20)),
+                  ],
+                ),
+              ],
+            ),
+          )
+        else ...[
+          AnimatedSwitcher(
             duration: const Duration(milliseconds: 220),
             child: KeyedSubtree(key: ValueKey(focus), child: hero),
           ),
-        ),
-        const SizedBox(height: 12),
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              for (var i = 0; i < secondary.length; i++) ...[
-                if (i > 0) const SizedBox(width: 12),
-                Expanded(child: secondary[i]),
+          const SizedBox(height: 12),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (var i = 0; i < secondary.length; i++) ...[
+                  if (i > 0) const SizedBox(width: 12),
+                  Expanded(child: secondary[i]),
+                ],
               ],
-            ],
+            ),
           ),
-        ),
+        ],
         const SizedBox(height: 12),
         PracticeRow(
           icon: Icons.fact_check_outlined,
@@ -268,4 +288,81 @@ class _Body extends StatelessWidget {
       ],
     );
   }
+}
+
+class _Skeleton extends StatelessWidget {
+  const _Skeleton({required this.height, required this.radius});
+  final double height;
+  final double radius;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    return Container(
+      height: height,
+      decoration: BoxDecoration(
+        color: c.surface,
+        borderRadius: BorderRadius.circular(radius),
+        border: Border.all(color: c.border),
+      ),
+    );
+  }
+}
+
+/// Brilho que corre sobre os esqueletos, um só para o bloco inteiro.
+/// Parado com "reduzir movimento".
+class _Shimmer extends StatefulWidget {
+  const _Shimmer({required this.child});
+  final Widget child;
+
+  @override
+  State<_Shimmer> createState() => _ShimmerState();
+}
+
+class _ShimmerState extends State<_Shimmer>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1400),
+  )..repeat();
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (MediaQuery.disableAnimationsOf(context)) return widget.child;
+    final base = context.colors.textPrimary;
+    return AnimatedBuilder(
+      animation: _c,
+      child: widget.child,
+      builder: (context, child) => ShaderMask(
+        blendMode: BlendMode.srcATop,
+        shaderCallback: (rect) => LinearGradient(
+          begin: Alignment.centerLeft,
+          end: Alignment.centerRight,
+          colors: [
+            base.withValues(alpha: 0),
+            base.withValues(alpha: .10),
+            base.withValues(alpha: 0),
+          ],
+          stops: const [0.35, 0.5, 0.65],
+          transform: _Slide(_c.value),
+        ).createShader(rect),
+        child: child,
+      ),
+    );
+  }
+}
+
+class _Slide extends GradientTransform {
+  const _Slide(this.t);
+  final double t;
+
+  @override
+  Matrix4? transform(Rect bounds, {TextDirection? textDirection}) =>
+      Matrix4.translationValues(bounds.width * (t * 2 - 1), 0, 0);
 }
