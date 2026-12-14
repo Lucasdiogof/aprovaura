@@ -89,12 +89,12 @@ class ModernAppBar extends StatelessWidget {
     if (!showBackButton || subtitle == null) {
       return text;
     }
-    // Linha do título = size * 1.1; a seta ocupa 32: centraliza a linha na seta.
+    // Linha do título = size * 1.1; a seta ocupa 30: centraliza a linha na seta.
     return Padding(
       padding: EdgeInsets.only(top: (_backSize - size * 1.1) / 2),
       child: text,
     );
   }
 
-  static const _backSize = 32.0;
+  static const _backSize = 30.0; // = AppBackButton.size padrão
 }
