@@ -1,0 +1,516 @@
+{
+  "batch_id": "chatgpt-work-L021_pedagogia-01",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual complete EN and ES translations. L021 Portuguese snapshot matched current servable question content and answer index exactly. Weighted average and distractors checked. Independent linguistic review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "questions": [
+    {
+      "question_id": "087b083c-458a-1994-d9b2-c937e089504b",
+      "source_hash": "351083b9e829d1ce5e0955cea636df3d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma professora aplica pequenas atividades ao longo do bimestre para identificar dificuldades dos alunos e ajustar suas estratégias de ensino antes de qualquer nota final. Essa prática caracteriza a avaliação:",
+        "options": [
+          "Somativa, voltada à atribuição de nota final para fins de aprovação ao término do período.",
+          "Diagnóstica inicial, aplicada somente antes do começo do período letivo para mapear conhecimentos prévios.",
+          "Formativa, voltada ao acompanhamento e à regulação do processo de ensino e aprendizagem.",
+          "Classificatória, voltada à ordenação dos alunos em ranking de desempenho."
+        ],
+        "explanation": "A avaliação formativa ocorre durante o processo e fornece informações para ajustar o ensino e apoiar o aluno, como na descrição. A somativa tem função de balanço ao final de um período. A diagnóstica inicial mapeia conhecimentos prévios antes do início do trabalho. A classificatória ordena estudantes por desempenho e não tem a finalidade de ajustar a prática pedagógica."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher uses short activities throughout a two-month term to identify students' difficulties and adjust her teaching strategies before assigning any final grade. This practice is an example of which type of assessment?",
+          "options": [
+            "Summative, aimed at assigning a final grade at the end of the term to decide who passes.",
+            "Initial diagnostic, administered only before the start of the term to identify prior knowledge.",
+            "Formative, aimed at monitoring and guiding the teaching and learning process.",
+            "Rank-based, aimed at placing students in order of performance."
+          ],
+          "explanation": "Formative assessment takes place during the process and provides information that helps adjust teaching and support students, as in this example. Summative assessment takes stock at the end of a term. Initial diagnostic assessment identifies prior knowledge before instruction begins. Rank-based assessment orders students by performance and does not aim to adjust teaching practice."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una profesora aplica actividades breves durante el bimestre para identificar las dificultades de sus estudiantes y ajustar sus estrategias de enseñanza antes de asignar una calificación final. ¿Qué tipo de evaluación caracteriza esta práctica?",
+          "options": [
+            "Sumativa, orientada a asignar una calificación final al término del período para decidir la aprobación.",
+            "Diagnóstica inicial, aplicada solo antes de comenzar el período lectivo para identificar los conocimientos previos.",
+            "Formativa, orientada al seguimiento y la regulación del proceso de enseñanza y aprendizaje.",
+            "Clasificatoria, orientada a ordenar a los estudiantes según su desempeño."
+          ],
+          "explanation": "La evaluación formativa se realiza durante el proceso y brinda información para ajustar la enseñanza y apoyar al estudiante, como en la descripción. La sumativa hace un balance al final de un período. La diagnóstica inicial identifica conocimientos previos antes de iniciar el trabajo. La clasificatoria ordena a los estudiantes según su desempeño y no tiene por finalidad ajustar la práctica pedagógica."
+        }
+      ]
+    },
+    {
+      "question_id": "1a52aaa4-f3d2-f20c-c0ab-c5ab5d84f9a6",
+      "source_hash": "51c60c7f07fe1a8074da046e7d4fa81b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma escola adota recuperação de estudos paralela ao período letivo para alunos com baixo rendimento, e não somente ao fim do ano. Essa prática se apoia no princípio, previsto na LDB, de que a recuperação deve ocorrer",
+        "options": [
+          "de preferência em paralelo ao período letivo, nos casos de baixo rendimento",
+          "para alunos já reprovados, sem acompanhamento durante o ano letivo",
+          "por decisão da família, sem necessidade de previsão no regimento escolar",
+          "ao final do ano letivo, em período de férias, para todos os alunos"
+        ],
+        "explanation": "A LDB prevê estudos de recuperação obrigatórios, de preferência paralelos ao período letivo, para os casos de baixo rendimento, disciplinados nos regimentos das instituições. Restringi-los ao fim do ano, aos reprovados ou condicioná-los à decisão da família contraria a ideia de acompanhamento contínuo e de previsão regimental da recuperação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school provides remedial instruction to students with low achievement during the school term, rather than only at the end of the year. This is based on the principle in the LDB (Lei de Diretrizes e Bases da Educação Nacional) that remedial instruction should take place",
+          "options": [
+            "preferably alongside regular instruction during the school term for students with low achievement",
+            "for students who have already failed, with no follow-up during the school year",
+            "at the family's discretion, with no requirement that school regulations provide for it",
+            "at the end of the school year, during vacation, for all students"
+          ],
+          "explanation": "The LDB requires remedial instruction for students with low achievement, preferably alongside regular instruction during the school term and as governed by each institution's rules. Restricting it to the end of the year or to students who have already failed, or making it depend on a family decision, conflicts with ongoing support and the requirement that school rules provide for it."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela ofrece actividades de recuperación a estudiantes de bajo rendimiento durante el período lectivo, en lugar de hacerlo solo al final del año. Esta práctica se apoya en el principio de la LDB (Lei de Diretrizes e Bases da Educação Nacional) según el cual la recuperación debe realizarse",
+          "options": [
+            "preferiblemente en paralelo al período lectivo, en los casos de bajo rendimiento",
+            "para estudiantes que ya reprobaron, sin seguimiento durante el año lectivo",
+            "por decisión de la familia, sin necesidad de que se contemple en el reglamento escolar",
+            "al final del año lectivo, durante las vacaciones, para todos los estudiantes"
+          ],
+          "explanation": "La LDB prevé actividades de recuperación obligatorias para los casos de bajo rendimiento, preferiblemente en paralelo al período lectivo y reguladas en los reglamentos de las instituciones. Limitarlas al fin del año o a los estudiantes que reprobaron, o condicionarlas a la decisión de la familia, contradice el seguimiento continuo y la exigencia de prever la recuperación en el reglamento."
+        }
+      ]
+    },
+    {
+      "question_id": "254cf3a3-7853-be52-130b-96ab38abd06d",
+      "source_hash": "58dc262b1b59d052de55c6a928678ec6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma professora atribui as notas 5,0 (peso 2), 8,0 (peso 3) e 9,0 (peso 5) a três atividades de um aluno. A média ponderada final do aluno é",
+        "options": [
+          "6,7",
+          "7,9",
+          "8,5",
+          "7,3"
+        ],
+        "explanation": "Na média ponderada multiplica-se cada nota pelo peso e divide-se pela soma dos pesos: (5×2 + 8×3 + 9×5)/10 = 79/10 = 7,9. A média 7,3 é a aritmética simples, que ignora os pesos. O valor 6,7 resulta de inverter os pesos entre as notas, e 8,5 seria a média só das duas maiores notas, desconsiderando a nota mais baixa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher assigns grades of 5.0 (weight 2), 8.0 (weight 3), and 9.0 (weight 5) to a student's three assignments. The student's final weighted average is",
+          "options": [
+            "6.7",
+            "7.9",
+            "8.5",
+            "7.3"
+          ],
+          "explanation": "To find the weighted average, multiply each grade by its weight and divide by the sum of the weights: (5×2 + 8×3 + 9×5)/10 = 79/10 = 7.9. An average of 7.3 is the simple arithmetic mean, which ignores the weights. The value 6.7 comes from reversing the weights assigned to the grades, while 8.5 would be the average of only the two highest grades, leaving out the lowest one."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una profesora asigna las calificaciones 5,0 (peso 2), 8,0 (peso 3) y 9,0 (peso 5) a tres actividades de un estudiante. El promedio ponderado final del estudiante es",
+          "options": [
+            "6,7",
+            "7,9",
+            "8,5",
+            "7,3"
+          ],
+          "explanation": "Para obtener el promedio ponderado, se multiplica cada calificación por su peso y se divide entre la suma de los pesos: (5×2 + 8×3 + 9×5)/10 = 79/10 = 7,9. El promedio de 7,3 es la media aritmética simple, que pasa por alto los pesos. El valor 6,7 resulta de invertir los pesos entre las calificaciones, y 8,5 sería el promedio de las dos calificaciones más altas sin tomar en cuenta la más baja."
+        }
+      ]
+    },
+    {
+      "question_id": "26355d6e-8152-0f29-0d4f-75ae447e0ba9",
+      "source_hash": "8ecb6b3d3d875626d495ba301903ead1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um professor define níveis de domínio de cada habilidade e julga cada aluno em relação a eles, independentemente do desempenho da turma. Que tipo de referência de avaliação ele adota?",
+        "options": [
+          "Referência ao próprio aluno, pois só se considera a evolução individual, sem padrão de domínio estabelecido.",
+          "Referência ao currículo oculto, pois são avaliados valores e comportamentos não declarados formalmente.",
+          "Referência a critério, pois o desempenho é comparado a padrões previamente definidos, e não ao grupo.",
+          "Referência à norma, pois o desempenho de cada aluno é situado em relação ao desempenho dos colegas da turma."
+        ],
+        "explanation": "Avaliar contra níveis de domínio previamente definidos, sem depender da turma, é referência a critério. Referência à norma situaria o aluno em relação aos colegas. Referência ao próprio aluno compara com o seu desempenho anterior, não com padrões definidos. O currículo oculto trata do que se aprende implicitamente e não é um tipo de referência avaliativa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher defines levels of mastery for each skill and evaluates each student against those levels, independently of the class's performance. What kind of assessment reference does the teacher use?",
+          "options": [
+            "Self-referenced, because only individual progress is considered, with no established mastery standard.",
+            "Hidden-curriculum-referenced, because it assesses values and behaviors that are not formally stated.",
+            "Criterion-referenced, because performance is compared with predefined standards rather than with the group.",
+            "Norm-referenced, because each student's performance is placed in relation to that of their classmates."
+          ],
+          "explanation": "Assessing students against predefined mastery levels without relying on class performance is criterion-referenced assessment. Norm-referenced assessment would compare students with their classmates. Self-referenced assessment compares performance with the student's own previous performance rather than with defined standards. The hidden curriculum is what students learn implicitly and is not a type of assessment reference."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor define niveles de dominio para cada habilidad y evalúa a cada estudiante según esos niveles, independientemente del desempeño de la clase. ¿Qué tipo de referencia utiliza en la evaluación?",
+          "options": [
+            "Referencia al propio estudiante, pues solo se considera la evolución individual, sin un estándar de dominio establecido.",
+            "Referencia al currículo oculto, pues se evalúan valores y conductas que no se declaran formalmente.",
+            "Referencia a criterios, pues el desempeño se compara con estándares previamente definidos y no con el grupo.",
+            "Referencia a normas, pues el desempeño de cada estudiante se sitúa en relación con el de sus compañeros de clase."
+          ],
+          "explanation": "Evaluar según niveles de dominio previamente definidos, sin depender del desempeño de la clase, es evaluar con referencia a criterios. La referencia a normas situaría al estudiante en relación con sus compañeros. La referencia al propio estudiante compara el resultado con su desempeño anterior, no con estándares establecidos. El currículo oculto se refiere a lo que se aprende implícitamente y no constituye un tipo de referencia de evaluación."
+        }
+      ]
+    },
+    {
+      "question_id": "33d3d27e-8fde-7d0d-b346-729c84fdaa1b",
+      "source_hash": "1ee9daefa79c9f63a74b3b05add9c04c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma turma, o professor classifica os alunos em ordem decrescente de nota e considera aprovados apenas os 10 primeiros, independentemente de terem ou não atingido o que se esperava ao final da unidade. Esse procedimento corresponde a uma avaliação",
+        "options": [
+          "referenciada a norma, pois compara os alunos entre si",
+          "referenciada a critério, pois compara cada aluno ao padrão esperado",
+          "diagnóstica, pois identifica conhecimentos iniciais",
+          "formativa, pois regula o ensino durante o processo"
+        ],
+        "explanation": "Na avaliação referenciada a norma, o desempenho de cada aluno é situado em relação ao grupo, como na classificação por posição. Na referenciada a critério, a comparação é com um padrão definido de aprendizagem, o que não ocorre aqui. Também não se trata de diagnóstico inicial nem de regulação formativa, pois o foco é ordenar e selecionar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher ranks students by grade from highest to lowest and passes only the top 10, whether or not they met the expectations for the end of the unit. This procedure is an example of assessment that is",
+          "options": [
+            "norm-referenced, because it compares students with one another",
+            "criterion-referenced, because it compares each student against the expected standard",
+            "diagnostic, because it identifies what students know at the outset",
+            "formative, because it guides teaching throughout the process"
+          ],
+          "explanation": "In norm-referenced assessment, each student's performance is judged relative to the group, as in a ranking. In criterion-referenced assessment, performance is compared with a defined learning standard, which does not happen here. The purpose is to rank and select students, rather than diagnose prior knowledge or guide teaching formatively."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase, el profesor clasifica a los estudiantes de mayor a menor calificación y considera aprobados solo a los 10 primeros, hayan alcanzado o no lo que se esperaba al final de la unidad. Este procedimiento corresponde a una evaluación",
+          "options": [
+            "referida a normas, pues compara a los estudiantes entre sí",
+            "referida a criterios, pues compara a cada estudiante con el estándar esperado",
+            "diagnóstica, pues identifica los conocimientos iniciales",
+            "formativa, pues regula la enseñanza durante el proceso"
+          ],
+          "explanation": "En la evaluación referida a normas, el desempeño de cada estudiante se sitúa en relación con el grupo, como ocurre en una clasificación por puestos. En la evaluación referida a criterios, la comparación se hace con un estándar de aprendizaje definido, lo que no ocurre aquí. Tampoco es un diagnóstico inicial ni una regulación formativa, pues el objetivo es ordenar y seleccionar."
+        }
+      ]
+    },
+    {
+      "question_id": "39e3c8df-04dc-33ae-390d-ab90a2e414df",
+      "source_hash": "cdd8643d1eef29b54191be72c8431cea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Ao longo do semestre, os alunos reúnem em uma pasta suas produções de escrita, com rascunhos e versões finais, e a professora e eles comentam a evolução do trabalho. Esse instrumento, que permite acompanhar o progresso de cada aluno, é o",
+        "options": [
+          "conselho de classe, que decide a promoção ao fim do período",
+          "portfólio, que documenta o percurso de aprendizagem do aluno",
+          "exame final, que encerra o período letivo com uma nota",
+          "teste objetivo, que mede conteúdos pontuais em um único momento"
+        ],
+        "explanation": "O portfólio reúne produções ao longo do tempo e favorece a avaliação formativa, pois mostra a evolução do aluno e orienta a intervenção. O teste objetivo verifica conteúdos pontuais, o exame final fecha o período e o conselho de classe é uma instância de decisão coletiva, nenhum deles acompanhando o percurso por meio de produções sucessivas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Throughout the semester, students collect their writing in a folder, including drafts and final versions, and they and the teacher discuss how the work has developed. This tool for tracking each student's progress is a",
+          "options": [
+            "class council, which decides who advances at the end of the term",
+            "portfolio, which documents the student's learning over time",
+            "final exam, which closes the school term with a grade",
+            "fixed-answer test, which assesses specific content at a single point in time"
+          ],
+          "explanation": "A portfolio collects work over time and supports formative assessment by showing student progress and guiding intervention. A fixed-answer test checks specific content. A final exam closes the term. A class council makes collective decisions. None of these three alternatives tracks learning through successive pieces of work."
+        },
+        {
+          "locale": "es",
+          "prompt": "A lo largo del semestre, los estudiantes reúnen en una carpeta sus producciones escritas, con borradores y versiones finales. Ellos y la profesora comentan cómo ha evolucionado el trabajo. Este instrumento, que permite seguir el progreso de cada estudiante, es el",
+          "options": [
+            "consejo de clase, que decide la promoción al final del período",
+            "portafolio, que documenta la trayectoria de aprendizaje del estudiante",
+            "examen final, que cierra el período lectivo con una calificación",
+            "examen de respuestas cerradas, que mide contenidos puntuales en un solo momento"
+          ],
+          "explanation": "El portafolio reúne producciones a lo largo del tiempo y favorece la evaluación formativa porque muestra la evolución del estudiante y orienta la intervención. El examen de respuestas cerradas verifica contenidos puntuales. El examen final cierra el período y el consejo de clase es una instancia de decisión colectiva. Ninguno de estos tres instrumentos sigue la trayectoria mediante producciones sucesivas."
+        }
+      ]
+    },
+    {
+      "question_id": "45a3ee0b-3183-3760-caab-0d2318988313",
+      "source_hash": "af1e19840dd610bf86c2f05a8b79d0b5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Quando o aluno revisa a própria produção a partir de critérios previamente combinados e reflete sobre o que aprendeu e o que ainda precisa melhorar, a prática avaliativa utilizada é a",
+        "options": [
+          "avaliação por ranqueamento, que ordena a turma por desempenho",
+          "avaliação por exame final, que verifica o resultado ao encerrar o período",
+          "autoavaliação, que desenvolve a metacognição e a autonomia do aluno",
+          "avaliação externa, aplicada por órgãos de fora da escola ao final do ano"
+        ],
+        "explanation": "A autoavaliação com critérios claros leva o aluno a refletir sobre o próprio processo, o que fortalece a metacognição e a autonomia. A avaliação externa é conduzida por agentes de fora da escola, o ranqueamento ordena a turma e o exame final fecha o período, nenhum deles envolvendo a reflexão do aluno sobre sua produção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When students review their own work using agreed criteria and reflect on what they have learned and what they still need to improve, the assessment practice is",
+          "options": [
+            "ranking, which orders the class by performance",
+            "final examination, which measures outcomes at the end of the term",
+            "self-assessment, which develops students' metacognition and independence",
+            "external assessment, administered by agencies outside the school at the end of the year"
+          ],
+          "explanation": "Self-assessment with clear criteria prompts students to reflect on their own learning process, strengthening metacognition and independence. External assessment is conducted by people outside the school, rankings order the class, and final exams close the term. None of these involves students reflecting on their own work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuando un estudiante revisa su propia producción según criterios previamente acordados y reflexiona sobre lo que aprendió y lo que todavía debe mejorar, la práctica de evaluación es",
+          "options": [
+            "la evaluación por clasificación, que ordena al grupo según su desempeño",
+            "la evaluación mediante examen final, que verifica el resultado al cerrar el período",
+            "la autoevaluación, que desarrolla la metacognición y la autonomía del estudiante",
+            "la evaluación externa, que aplican organismos ajenos a la escuela al final del año"
+          ],
+          "explanation": "La autoevaluación con criterios claros lleva al estudiante a reflexionar sobre su propio proceso, lo que fortalece la metacognición y la autonomía. La evaluación externa está a cargo de agentes ajenos a la escuela, la clasificación ordena al grupo y el examen final cierra el período. Ninguno de ellos implica que el estudiante reflexione sobre su propia producción."
+        }
+      ]
+    },
+    {
+      "question_id": "4e93273f-4316-5116-17c0-0d71aebcc166",
+      "source_hash": "56182085c21b27daa8c268d38d7305b5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O Sistema de Avaliação da Educação Básica (Saeb) é uma avaliação em larga escala aplicada em todo o país. Quanto ao uso de seus resultados, é correto afirmar que ele serve principalmente para",
+        "options": [
+          "atribuir nota a cada aluno para aprovação ou reprovação na série",
+          "substituir as avaliações de sala conduzidas pelos professores",
+          "classificar individualmente os professores pelo desempenho dos alunos",
+          "monitorar a qualidade das redes e orientar políticas educacionais"
+        ],
+        "explanation": "O Saeb produz indicadores sobre redes e escolas, o que orienta políticas educacionais, sem resultado individual de aprovação do aluno. Não substitui as avaliações realizadas em sala, que têm função pedagógica própria, e não se destina a classificar professores. Usá-lo para decidir aprovação individual desconhece sua natureza de avaliação de sistema."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Sistema de Avaliação da Educação Básica (Saeb, Brazil's Basic Education Assessment System) is a large-scale assessment administered nationwide. Its results are used mainly to",
+          "options": [
+            "assign each student a grade for advancing to the next grade level or repeating the current one",
+            "replace the classroom assessments administered by teachers",
+            "rank individual teachers based on student performance",
+            "monitor the quality of school systems and guide education policy"
+          ],
+          "explanation": "Saeb produces indicators for school systems and schools that inform education policies and do not determine whether an individual student passes. It does not replace classroom assessments, which have their own educational function, and its purpose is not to rank teachers. Using it to decide whether individual students pass ignores its role as a system-level assessment."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Sistema de Avaliação da Educação Básica (Saeb, Sistema de Evaluación de la Educación Básica de Brasil) es una evaluación a gran escala que se aplica en todo el país. Sus resultados sirven principalmente para",
+          "options": [
+            "asignar una calificación a cada estudiante para decidir si aprueba o reprueba el grado",
+            "sustituir las evaluaciones de aula realizadas por los profesores",
+            "clasificar individualmente a los profesores según el desempeño de los estudiantes",
+            "vigilar la calidad de las redes escolares y orientar las políticas educativas"
+          ],
+          "explanation": "El Saeb genera indicadores sobre redes escolares y escuelas que orientan las políticas educativas sin determinar la aprobación de cada estudiante. No sustituye las evaluaciones de aula, que tienen su propia función pedagógica, ni está destinado a clasificar a los docentes. Usarlo para decidir promociones individuales desconoce su carácter de evaluación del sistema."
+        }
+      ]
+    },
+    {
+      "question_id": "50ced0d3-3351-ab4d-1018-bf916bbe8ec7",
+      "source_hash": "e5aa1d498b1d8a308083287fd3772348",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um aluno tem dificuldade na escrita, mas explica oralmente muito bem os conceitos. Qual decisão é mais coerente com uma avaliação formativa e inclusiva?",
+        "options": [
+          "Aplicar a mesma prova escrita a todos, para garantir igualdade de tratamento e comparabilidade das notas entre alunos",
+          "Substituir toda a avaliação por autoavaliação do aluno, sem critérios definidos pelo professor",
+          "Atribuir nota máxima ao aluno para evitar constrangimento, sem verificar o domínio dos conceitos",
+          "Diversificar os instrumentos, registrar evidências durante o processo e usar os resultados para replanejar o apoio"
+        ],
+        "explanation": "Avaliação formativa e inclusiva usa instrumentos variados, como oralidade, portfólio e observação, para captar o que o aluno sabe, e usa os dados para ajustar o ensino. A prova única iguala o formato, mas mascara o aprendizado do aluno. Autoavaliação sem critérios do professor e nota máxima sem verificar o domínio abandonam a função de avaliar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student struggles with writing but explains the concepts very well orally. Which decision is most consistent with formative and inclusive assessment?",
+          "options": [
+            "Give everyone the same written test to guarantee equal treatment and comparable grades.",
+            "Replace the entire assessment with student self-assessment, without criteria specified by the teacher.",
+            "Give the student the highest grade to avoid embarrassment, without checking mastery of the concepts.",
+            "Use a range of assessment tools, record evidence during the process, and use the results to revise the support plan."
+          ],
+          "explanation": "Formative and inclusive assessment uses a variety of tools, such as oral responses, portfolios, and observation, to capture what a student knows, then uses that information to adjust teaching. A single test gives everyone the same format but masks what the student has learned. Self-assessment without teacher-defined criteria and a top grade without verifying mastery both abandon the purpose of assessment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante tiene dificultades con la escritura, pero explica oralmente los conceptos muy bien. ¿Qué decisión es más coherente con una evaluación formativa e inclusiva?",
+          "options": [
+            "Aplicar la misma prueba escrita a todos para garantizar igualdad de trato y calificaciones comparables.",
+            "Sustituir toda la evaluación por la autoevaluación del estudiante, sin criterios definidos por el profesor.",
+            "Asignar al estudiante la calificación máxima para evitar que pase vergüenza, sin verificar el dominio de los conceptos.",
+            "Diversificar los instrumentos, registrar evidencias durante el proceso y usar los resultados para replantear el apoyo."
+          ],
+          "explanation": "La evaluación formativa e inclusiva usa instrumentos variados, como la expresión oral, el portafolio y la observación, para recoger lo que el estudiante sabe. Usa luego esos datos para ajustar la enseñanza. Una sola prueba unifica el formato, pero enmascara lo que el estudiante ha aprendido. La autoevaluación sin criterios del profesor y la calificación máxima sin verificar el dominio abandonan la función de evaluar."
+        }
+      ]
+    },
+    {
+      "question_id": "66635f00-3840-9755-1d53-89ff85e683aa",
+      "source_hash": "fd3ff561305f833b422f1460eec0b780",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é a finalidade principal da avaliação diagnóstica?",
+        "options": [
+          "Verificar se a escola cumpriu a carga horária mínima prevista no calendário letivo aprovado para o ano",
+          "Atribuir a nota final do período letivo, com o objetivo de decidir a aprovação ou a reprovação dos alunos na etapa",
+          "Comparar os alunos entre si, ao término do bimestre, a fim de classificá-los em ordem de desempenho escolar",
+          "Identificar conhecimentos prévios e dificuldades dos alunos, em geral no início do processo, para planejar o ensino"
+        ],
+        "explanation": "A avaliação diagnóstica levanta o que o aluno já sabe e onde tem lacunas, orientando o planejamento antes ou no início de uma sequência de ensino. Atribuir nota final para promoção é função somativa; ordenar alunos é lógica classificatória; verificar cumprimento da carga horária é controle administrativo, não avaliação da aprendizagem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the main purpose of diagnostic assessment?",
+          "options": [
+            "Verify that the school met the minimum number of instructional hours in the approved school calendar for the year.",
+            "Assign the final grade for the term to decide whether students pass or fail at that stage.",
+            "Compare students with one another at the end of the two-month term to rank them by academic performance.",
+            "Identify students' prior knowledge and difficulties, usually at the start of the process, to plan instruction."
+          ],
+          "explanation": "Diagnostic assessment identifies what the student already knows and where gaps remain, helping the teacher plan before or at the beginning of a teaching sequence. Assigning final grades for advancement is a summative function. Ranking students follows a classificatory approach. Checking whether instructional hours were met is administrative oversight rather than assessment of learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la finalidad principal de la evaluación diagnóstica?",
+          "options": [
+            "Verificar que la escuela cumplió la carga horaria mínima prevista en el calendario lectivo aprobado para el año.",
+            "Asignar la calificación final del período lectivo para decidir si los estudiantes aprueban o reprueban la etapa.",
+            "Comparar a los estudiantes entre sí al término del bimestre, para clasificarlos según su desempeño escolar.",
+            "Identificar los conocimientos previos y las dificultades de los estudiantes, por lo general al inicio del proceso, para planificar la enseñanza."
+          ],
+          "explanation": "La evaluación diagnóstica identifica lo que el estudiante ya sabe y qué lagunas tiene, para orientar la planificación antes de una secuencia didáctica o al iniciarla. Asignar la calificación final para decidir la promoción es una función sumativa. Ordenar a los estudiantes responde a una lógica clasificatoria. Verificar el cumplimiento de la carga horaria es control administrativo y no una evaluación del aprendizaje."
+        }
+      ]
+    },
+    {
+      "question_id": "6de87ec3-1e20-cb2a-54f7-0a341ee2abad",
+      "source_hash": "7eb2f8b673d6ee34a9a5256ba1a3d8f5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No início do ano letivo, uma professora aplica atividades variadas para identificar o que os estudantes já sabem sobre frações, a fim de planejar suas aulas. Essa prática corresponde à avaliação:",
+        "options": [
+          "somativa, que verifica o resultado ao final de um período para atribuir nota e decidir sobre a progressão do aluno.",
+          "formativa, que acompanha o processo ao longo das aulas para regular o ensino e a aprendizagem enquanto ocorrem.",
+          "diagnóstica, que levanta conhecimentos prévios e dificuldades para orientar o planejamento do ensino.",
+          "de larga escala, que mede o desempenho de redes inteiras em testes padronizados para comparar sistemas de ensino."
+        ],
+        "explanation": "A avaliação diagnóstica ocorre antes ou no início do processo e busca conhecimentos prévios e lacunas para orientar o planejamento, exatamente o caso da professora que investiga o que a turma sabe sobre frações. A somativa faz balanço final, geralmente com nota e decisão de progressão. A formativa acompanha o percurso e regula o ensino durante as aulas. A avaliação de larga escala é externa, aplicada a redes ou sistemas, e não serve para ajustar o planejamento de uma turma específica no início do ano."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "At the start of the school year, a teacher uses a range of activities to find out what students already know about fractions so that she can plan her lessons. This practice is an example of assessment that is",
+          "options": [
+            "summative, checking outcomes at the end of a period to assign a grade and decide whether the student advances.",
+            "formative, monitoring the process throughout lessons to guide teaching and learning as they occur.",
+            "diagnostic, identifying prior knowledge and difficulties to guide lesson planning.",
+            "large-scale, measuring the performance of entire school systems with standardized tests so they can be compared."
+          ],
+          "explanation": "Diagnostic assessment takes place before or at the beginning of the process and identifies prior knowledge and gaps to guide planning. That is what the teacher does by investigating what the class knows about fractions. Summative assessment takes stock at the end, usually with a grade and a decision about advancement. Formative assessment monitors progress and guides instruction during lessons. Large-scale assessment is external and applies to school networks or systems. It is not used to adjust lesson planning for a specific class at the beginning of the year."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al inicio del año lectivo, una profesora aplica actividades variadas para identificar lo que los estudiantes ya saben sobre fracciones y planificar sus clases. Esta práctica corresponde a una evaluación",
+          "options": [
+            "sumativa, que verifica el resultado al final de un período para asignar una calificación y decidir si el estudiante avanza.",
+            "formativa, que acompaña el proceso a lo largo de las clases para regular la enseñanza y el aprendizaje mientras ocurren.",
+            "diagnóstica, que identifica conocimientos previos y dificultades para orientar la planificación de la enseñanza.",
+            "a gran escala, que mide el desempeño de redes enteras mediante pruebas estandarizadas para comparar sistemas educativos."
+          ],
+          "explanation": "La evaluación diagnóstica se realiza antes del proceso o al inicio y busca identificar los conocimientos previos y las lagunas para orientar la planificación. Es lo que hace la profesora al investigar lo que la clase sabe sobre fracciones. La sumativa hace un balance final, normalmente con una calificación y una decisión sobre el avance. La formativa sigue el recorrido y regula la enseñanza durante las clases. La evaluación a gran escala es externa, se aplica a redes o sistemas y no sirve para ajustar la planificación de un grupo específico al comienzo del año."
+        }
+      ]
+    },
+    {
+      "question_id": "6df1f7f7-8063-be37-2753-f25cb284f3a6",
+      "source_hash": "a2224b703e6dbe8e311d79a56bfff8e1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No início do ano, uma professora aplica uma atividade para identificar o que os alunos já sabem sobre frações, a fim de planejar suas aulas. Essa avaliação tem função",
+        "options": [
+          "classificatória, pois ordena os alunos do melhor para o pior desempenho",
+          "certificadora, pois autoriza a promoção para a série seguinte",
+          "diagnóstica, pois levanta conhecimentos prévios para planejar as aulas",
+          "somativa, pois atribui uma nota final ao desempenho no bimestre"
+        ],
+        "explanation": "Aplicar um instrumento no início para conhecer o ponto de partida dos alunos e ajustar o planejamento é avaliação diagnóstica. A somativa fecha um período e atribui nota, a classificatória ordena os estudantes e a certificadora decide sobre promoção. Nenhuma dessas funções é a do levantamento inicial de conhecimentos prévios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "At the start of the year, a teacher uses an activity to identify what students already know about fractions so that she can plan her lessons. This assessment has a function that is",
+          "options": [
+            "classificatory, because it ranks students from highest to lowest performance",
+            "certifying, because it authorizes students to advance to the next grade level",
+            "diagnostic, because it identifies prior knowledge to inform lesson planning",
+            "summative, because it gives a final grade for performance over the two-month term"
+          ],
+          "explanation": "Using an assessment tool at the start to establish the students' starting point and adjust plans is diagnostic assessment. Summative assessment ends a period and assigns a grade. Rank-based assessment orders students, while certifying assessment decides who advances. None of these functions involves identifying prior knowledge at the outset."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al inicio del año, una profesora aplica una actividad para identificar lo que los estudiantes ya saben sobre fracciones y planificar sus clases. Esta evaluación tiene una función",
+          "options": [
+            "clasificatoria, pues ordena a los estudiantes de mejor a peor desempeño",
+            "certificadora, pues autoriza la promoción al grado siguiente",
+            "diagnóstica, pues identifica conocimientos previos para planificar las clases",
+            "sumativa, pues asigna una calificación final al desempeño durante el bimestre"
+          ],
+          "explanation": "Aplicar un instrumento al inicio para conocer el punto de partida de los estudiantes y ajustar la planificación es evaluación diagnóstica. La sumativa cierra un período y asigna una calificación. La clasificatoria ordena a los estudiantes y la certificadora decide sobre la promoción. Ninguna de estas funciones es la identificación inicial de conocimientos previos."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

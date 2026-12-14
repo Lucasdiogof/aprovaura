@@ -1,0 +1,35 @@
+{
+  "batch_id": "work-legal-dir_ambiental-manual-01",
+  "approved": 10,
+  "checked": 10,
+  "source_file": "work-legal-dir_ambiental-manual-01.json",
+  "source_file_sha256": "93fc38c18b681314abe396accaa0b3f5fd81b4a4cf088235b6857c1cc2a6fdde",
+  "review": "Revisão independente por agente de STEM. Fidelidade de enunciados, distratores e explicações, gabaritos e referências preservados; datas e contas foram recalculadas nos itens aplicáveis.",
+  "reviewed_at": "2026-12-02T12:06:30.717974+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "184d6292-b703-1059-b6f1-35af89898c08",
+      "locale": "en",
+      "field": "explanation",
+      "before": "which the law does not allow",
+      "after": "which the law does not provide for"
+    },
+    {
+      "question_id": "0938534c-79b7-af55-94ec-f1156b4583a5",
+      "locale": "en",
+      "field": "option:3",
+      "before": "which is chiefly responsible for protecting the environment",
+      "after": "which holds centralized authority for environmental protection"
+    },
+    {
+      "question_id": "0a0d4207-d32f-2163-bc6b-7f39914ac988",
+      "locale": "en",
+      "field": "option:2",
+      "before": "of hazardous substances",
+      "after": "of substances that pose a risk"
+    }
+  ],
+  "held": [],
+  "source_skips": []
+}

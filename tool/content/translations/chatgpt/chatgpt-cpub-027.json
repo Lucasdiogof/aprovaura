@@ -1,0 +1,747 @@
+{
+  "batch_id": "chatgpt-cpub-027",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exact template matching; each answer and distractor checked independently. No production changes. Legal currency and linguistic review pending.",
+  "count": 15,
+  "translations_count": 30,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "09ff985b-20dc-7244-a42b-c1da2e98c673",
+      "source_hash": "3751f9257cda92e65247534680e156d7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, uma autarquia municipal apresenta (em R$ mil): ativo financeiro 1.000, ativo permanente 800, passivo financeiro 400 e passivo permanente 200. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 1.200 mil",
+          "R$ 600 mil",
+          "R$ 800 mil",
+          "R$ 1.800 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.000 − 400 = 600, ou seja, R$ 600 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 1.800 mil resulta de somar o ativo permanente ao financeiro ou tomar todo o ativo sem deduzir passivos; R$ 800 mil resulta de somar o passivo permanente ao superávit; R$ 1.200 mil resulta de calcular o saldo patrimonial (todo o ativo menos todo o passivo), que é outro conceito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, a municipal autonomous public agency reports (in BRL thousand): financial assets 1,000, permanent assets 800, financial liabilities 400 and permanent liabilities 200. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 1,200 thousand",
+            "R$ 600 thousand",
+            "R$ 800 thousand",
+            "R$ 1,800 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,000 − 400 = 600, that is, R$ 600 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 1,800 thousand results from adding permanent assets to financial assets or taking all assets without deducting liabilities; R$ 800 thousand results from adding permanent liabilities to the surplus; R$ 1,200 thousand results from calculating net assets (all assets minus all liabilities), which is a different concept."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, una entidad autónoma municipal presenta (en R$ mil): activo financiero 1.000, activo permanente 800, pasivo financiero 400 y pasivo permanente 200. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 1.200 mil",
+            "R$ 600 mil",
+            "R$ 800 mil",
+            "R$ 1.800 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.000 − 400 = 600, es decir, R$ 600 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 1.800 mil resulta de sumar el activo permanente al financiero o tomar todo el activo sin deducir pasivos; R$ 800 mil resulta de sumar el pasivo permanente al superávit; R$ 1.200 mil resulta de calcular el saldo patrimonial (todo el activo menos todo el pasivo), que es otro concepto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "15897364-2dd9-25dc-5c1e-1b92a4a06bcb",
+      "source_hash": "e78a8a198d275b0a87301387e229831a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Município apresenta (em R$ mil): ativo financeiro 1.050, ativo permanente 1.800, passivo financeiro 500 e passivo permanente 150. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 300 mil",
+          "R$ 2.850 mil",
+          "R$ 550 mil",
+          "R$ 2.350 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.050 − 500 = 550, ou seja, R$ 550 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 2.850 mil resulta de somar o ativo permanente ao financeiro ou tomar todo o ativo sem deduzir passivos; R$ 2.350 mil resulta de somar o ativo permanente ao superávit financeiro; R$ 300 mil resulta de deduzir uma vez e meia o passivo financeiro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the municipality reports (in BRL thousand): financial assets 1,050, permanent assets 1,800, financial liabilities 500 and permanent liabilities 150. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 300 thousand",
+            "R$ 2,850 thousand",
+            "R$ 550 thousand",
+            "R$ 2,350 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,050 − 500 = 550, that is, R$ 550 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 2,850 thousand results from adding permanent assets to financial assets or taking all assets without deducting liabilities; R$ 2,350 thousand results from adding permanent assets to the financial surplus; R$ 300 thousand results from deducting one and a half times the financial liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el municipio presenta (en R$ mil): activo financiero 1.050, activo permanente 1.800, pasivo financiero 500 y pasivo permanente 150. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 300 mil",
+            "R$ 2.850 mil",
+            "R$ 550 mil",
+            "R$ 2.350 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.050 − 500 = 550, es decir, R$ 550 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 2.850 mil resulta de sumar el activo permanente al financiero o tomar todo el activo sin deducir pasivos; R$ 2.350 mil resulta de sumar el activo permanente al superávit financiero; R$ 300 mil resulta de deducir una vez y media el pasivo financiero."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "1e10bb29-8d51-c74e-cadd-1735d102562b",
+      "source_hash": "a18bd229aee2a8a18af515db670375ab",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Estado apresenta (em R$ milhões): ativo financeiro 1.400, ativo permanente 1.100, passivo financeiro 600 e passivo permanente 250. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 1.150 milhões",
+          "R$ 800 milhões",
+          "R$ 550 milhões",
+          "R$ 200 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.400 − 600 = 800, ou seja, R$ 800 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 550 milhões resulta de deduzir também o passivo permanente, que não integra o cálculo; R$ 200 milhões resulta de deduzir o passivo financeiro em duplicidade; R$ 1.150 milhões resulta de confundir o passivo financeiro com o permanente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the state reports (in BRL million): financial assets 1,400, permanent assets 1,100, financial liabilities 600 and permanent liabilities 250. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 1,150 million",
+            "R$ 800 million",
+            "R$ 550 million",
+            "R$ 200 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,400 − 600 = 800, that is, R$ 800 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 550 million results from also deducting permanent liabilities, which are not part of the calculation; R$ 200 million results from deducting financial liabilities twice; R$ 1,150 million results from confusing financial liabilities with permanent liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el estado presenta (en R$ millones): activo financiero 1.400, activo permanente 1.100, pasivo financiero 600 y pasivo permanente 250. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 1.150 millones",
+            "R$ 800 millones",
+            "R$ 550 millones",
+            "R$ 200 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.400 − 600 = 800, es decir, R$ 800 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 550 millones resulta de deducir también el pasivo permanente, que no forma parte del cálculo; R$ 200 millones resulta de deducir dos veces el pasivo financiero; R$ 1.150 millones resulta de confundir el pasivo financiero con el permanente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2b55ae6f-c69d-221b-63ac-ce8fc2a2fb18",
+      "source_hash": "2ab43b84ca4524596451c03ad20744dd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, uma autarquia municipal apresenta (em R$ mil): ativo financeiro 550, ativo permanente 1.300, passivo financeiro 300 e passivo permanente 100. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 200 mil",
+          "R$ 250 mil",
+          "R$ 100 mil",
+          "R$ 150 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 550 − 300 = 250, ou seja, R$ 250 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 200 mil resulta de deduzir metade do passivo permanente; R$ 150 mil resulta de deduzir também o passivo permanente, que não integra o cálculo; R$ 100 mil resulta de deduzir uma vez e meia o passivo financeiro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, a municipal autonomous public agency reports (in BRL thousand): financial assets 550, permanent assets 1,300, financial liabilities 300 and permanent liabilities 100. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 200 thousand",
+            "R$ 250 thousand",
+            "R$ 100 thousand",
+            "R$ 150 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 550 − 300 = 250, that is, R$ 250 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 200 thousand results from deducting half the permanent liabilities; R$ 150 thousand results from also deducting permanent liabilities, which are not part of the calculation; R$ 100 thousand results from deducting one and a half times the financial liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, una entidad autónoma municipal presenta (en R$ mil): activo financiero 550, activo permanente 1.300, pasivo financiero 300 y pasivo permanente 100. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 200 mil",
+            "R$ 250 mil",
+            "R$ 100 mil",
+            "R$ 150 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 550 − 300 = 250, es decir, R$ 250 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 200 mil resulta de deducir la mitad del pasivo permanente; R$ 150 mil resulta de deducir también el pasivo permanente, que no forma parte del cálculo; R$ 100 mil resulta de deducir una vez y media el pasivo financiero."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2c33f042-5b6c-39cc-501a-9f89b77194bc",
+      "source_hash": "05d71d639f94515719d3d839b7f7bc16",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Município apresenta (em R$ mil): ativo financeiro 850, ativo permanente 1.400, passivo financeiro 550 e passivo permanente 200. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 200 mil",
+          "R$ 100 mil",
+          "R$ 1.500 mil",
+          "R$ 300 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 850 − 550 = 300, ou seja, R$ 300 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 200 mil resulta de deduzir metade do passivo permanente; R$ 100 mil resulta de deduzir também o passivo permanente, que não integra o cálculo; R$ 1.500 mil resulta de calcular o saldo patrimonial (todo o ativo menos todo o passivo), que é outro conceito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the municipality reports (in BRL thousand): financial assets 850, permanent assets 1,400, financial liabilities 550 and permanent liabilities 200. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 200 thousand",
+            "R$ 100 thousand",
+            "R$ 1,500 thousand",
+            "R$ 300 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 850 − 550 = 300, that is, R$ 300 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 200 thousand results from deducting half the permanent liabilities; R$ 100 thousand results from also deducting permanent liabilities, which are not part of the calculation; R$ 1,500 thousand results from calculating net assets (all assets minus all liabilities), which is a different concept."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el municipio presenta (en R$ mil): activo financiero 850, activo permanente 1.400, pasivo financiero 550 y pasivo permanente 200. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 200 mil",
+            "R$ 100 mil",
+            "R$ 1.500 mil",
+            "R$ 300 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 850 − 550 = 300, es decir, R$ 300 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 200 mil resulta de deducir la mitad del pasivo permanente; R$ 100 mil resulta de deducir también el pasivo permanente, que no forma parte del cálculo; R$ 1.500 mil resulta de calcular el saldo patrimonial (todo el activo menos todo el pasivo), que es otro concepto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "53cf2dbe-ba86-ebbd-1bbd-3fce016970fc",
+      "source_hash": "28bb2023bd83e921c5fd2fac1ebff766",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, uma autarquia municipal apresenta (em R$ mil): ativo financeiro 600, ativo permanente 500, passivo financeiro 150 e passivo permanente 50. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 450 mil",
+          "R$ 500 mil",
+          "R$ 325 mil",
+          "R$ 400 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 600 − 150 = 450, ou seja, R$ 450 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 325 mil resulta de deduzir, além dos passivos, mais metade do passivo financeiro; R$ 400 mil resulta de deduzir também o passivo permanente, que não integra o cálculo; R$ 500 mil resulta de somar o passivo permanente ao superávit."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, a municipal autonomous public agency reports (in BRL thousand): financial assets 600, permanent assets 500, financial liabilities 150 and permanent liabilities 50. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 450 thousand",
+            "R$ 500 thousand",
+            "R$ 325 thousand",
+            "R$ 400 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 600 − 150 = 450, that is, R$ 450 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 325 thousand results from deducting, in addition to liabilities, another half of the financial liabilities; R$ 400 thousand results from also deducting permanent liabilities, which are not part of the calculation; R$ 500 thousand results from adding permanent liabilities to the surplus."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, una entidad autónoma municipal presenta (en R$ mil): activo financiero 600, activo permanente 500, pasivo financiero 150 y pasivo permanente 50. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 450 mil",
+            "R$ 500 mil",
+            "R$ 325 mil",
+            "R$ 400 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 600 − 150 = 450, es decir, R$ 450 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 325 mil resulta de deducir, además de los pasivos, otra mitad del pasivo financiero; R$ 400 mil resulta de deducir también el pasivo permanente, que no forma parte del cálculo; R$ 500 mil resulta de sumar el pasivo permanente al superávit."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5dc85b4b-4103-f532-81a4-1d131720d1a2",
+      "source_hash": "1c49b8f9099c0aa96de6d8be4589797f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Distrito Federal apresenta (em R$ milhões): ativo financeiro 1.000, ativo permanente 1.700, passivo financeiro 600 e passivo permanente 50. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 100 milhões",
+          "R$ 400 milhões",
+          "R$ 375 milhões",
+          "R$ 50 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.000 − 600 = 400, ou seja, R$ 400 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 100 milhões resulta de deduzir uma vez e meia o passivo financeiro; R$ 50 milhões resulta de deduzir, além dos passivos, mais metade do passivo financeiro; R$ 375 milhões resulta de deduzir metade do passivo permanente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the Federal District reports (in BRL million): financial assets 1,000, permanent assets 1,700, financial liabilities 600 and permanent liabilities 50. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 100 million",
+            "R$ 400 million",
+            "R$ 375 million",
+            "R$ 50 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,000 − 600 = 400, that is, R$ 400 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 100 million results from deducting one and a half times the financial liabilities; R$ 50 million results from deducting, in addition to liabilities, another half of the financial liabilities; R$ 375 million results from deducting half the permanent liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el Distrito Federal presenta (en R$ millones): activo financiero 1.000, activo permanente 1.700, pasivo financiero 600 y pasivo permanente 50. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 100 millones",
+            "R$ 400 millones",
+            "R$ 375 millones",
+            "R$ 50 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.000 − 600 = 400, es decir, R$ 400 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 100 millones resulta de deducir una vez y media el pasivo financiero; R$ 50 millones resulta de deducir, además de los pasivos, otra mitad del pasivo financiero; R$ 375 millones resulta de deducir la mitad del pasivo permanente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "817ebaf5-50af-aa6b-f8a2-1fec23945eb8",
+      "source_hash": "b4720a04b980040609ff99ddfbf63717",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Estado apresenta (em R$ milhões): ativo financeiro 1.000, ativo permanente 500, passivo financeiro 700 e passivo permanente 150. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 150 milhões",
+          "R$ 800 milhões",
+          "R$ 225 milhões",
+          "R$ 300 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.000 − 700 = 300, ou seja, R$ 300 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 800 milhões resulta de somar o ativo permanente ao superávit financeiro; R$ 225 milhões resulta de deduzir metade do passivo permanente; R$ 150 milhões resulta de deduzir também o passivo permanente, que não integra o cálculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the state reports (in BRL million): financial assets 1,000, permanent assets 500, financial liabilities 700 and permanent liabilities 150. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 150 million",
+            "R$ 800 million",
+            "R$ 225 million",
+            "R$ 300 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,000 − 700 = 300, that is, R$ 300 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 800 million results from adding permanent assets to the financial surplus; R$ 225 million results from deducting half the permanent liabilities; R$ 150 million results from also deducting permanent liabilities, which are not part of the calculation."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el estado presenta (en R$ millones): activo financiero 1.000, activo permanente 500, pasivo financiero 700 y pasivo permanente 150. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 150 millones",
+            "R$ 800 millones",
+            "R$ 225 millones",
+            "R$ 300 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.000 − 700 = 300, es decir, R$ 300 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 800 millones resulta de sumar el activo permanente al superávit financiero; R$ 225 millones resulta de deducir la mitad del pasivo permanente; R$ 150 millones resulta de deducir también el pasivo permanente, que no forma parte del cálculo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8c8dfe15-1665-b76d-37b0-0fafb3a72a31",
+      "source_hash": "8feb385b21433f34d39181fe36182753",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Estado apresenta (em R$ milhões): ativo financeiro 600, ativo permanente 1.800, passivo financeiro 200 e passivo permanente 50. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 350 milhões",
+          "R$ 2.150 milhões",
+          "R$ 2.200 milhões",
+          "R$ 400 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 600 − 200 = 400, ou seja, R$ 400 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 2.150 milhões resulta de calcular o saldo patrimonial (todo o ativo menos todo o passivo), que é outro conceito; R$ 2.200 milhões resulta de somar o ativo permanente ao superávit financeiro; R$ 350 milhões resulta de deduzir também o passivo permanente, que não integra o cálculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the state reports (in BRL million): financial assets 600, permanent assets 1,800, financial liabilities 200 and permanent liabilities 50. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 350 million",
+            "R$ 2,150 million",
+            "R$ 2,200 million",
+            "R$ 400 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 600 − 200 = 400, that is, R$ 400 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 2,150 million results from calculating net assets (all assets minus all liabilities), which is a different concept; R$ 2,200 million results from adding permanent assets to the financial surplus; R$ 350 million results from also deducting permanent liabilities, which are not part of the calculation."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el estado presenta (en R$ millones): activo financiero 600, activo permanente 1.800, pasivo financiero 200 y pasivo permanente 50. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 350 millones",
+            "R$ 2.150 millones",
+            "R$ 2.200 millones",
+            "R$ 400 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 600 − 200 = 400, es decir, R$ 400 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 2.150 millones resulta de calcular el saldo patrimonial (todo el activo menos todo el pasivo), que es otro concepto; R$ 2.200 millones resulta de sumar el activo permanente al superávit financiero; R$ 350 millones resulta de deducir también el pasivo permanente, que no forma parte del cálculo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c881ecf4-1bea-5c90-ad6d-63897bf54c51",
+      "source_hash": "48bd314cf13ce5ad8f307698bc7c4184",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Distrito Federal apresenta (em R$ milhões): ativo financeiro 1.100, ativo permanente 700, passivo financeiro 400 e passivo permanente 250. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 300 milhões",
+          "R$ 500 milhões",
+          "R$ 250 milhões",
+          "R$ 700 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.100 − 400 = 700, ou seja, R$ 700 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 500 milhões resulta de deduzir uma vez e meia o passivo financeiro; R$ 250 milhões resulta de deduzir, além dos passivos, mais metade do passivo financeiro; R$ 300 milhões resulta de deduzir o passivo financeiro em duplicidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the Federal District reports (in BRL million): financial assets 1,100, permanent assets 700, financial liabilities 400 and permanent liabilities 250. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 300 million",
+            "R$ 500 million",
+            "R$ 250 million",
+            "R$ 700 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,100 − 400 = 700, that is, R$ 700 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 500 million results from deducting one and a half times the financial liabilities; R$ 250 million results from deducting, in addition to liabilities, another half of the financial liabilities; R$ 300 million results from deducting financial liabilities twice."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el Distrito Federal presenta (en R$ millones): activo financiero 1.100, activo permanente 700, pasivo financiero 400 y pasivo permanente 250. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 300 millones",
+            "R$ 500 millones",
+            "R$ 250 millones",
+            "R$ 700 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.100 − 400 = 700, es decir, R$ 700 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 500 millones resulta de deducir una vez y media el pasivo financiero; R$ 250 millones resulta de deducir, además de los pasivos, otra mitad del pasivo financiero; R$ 300 millones resulta de deducir dos veces el pasivo financiero."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "cdca05f5-903d-cd06-ca3f-14756e3d3759",
+      "source_hash": "632621304a2f4110571824b75cede906",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Distrito Federal apresenta (em R$ milhões): ativo financeiro 1.200, ativo permanente 1.500, passivo financeiro 700 e passivo permanente 100. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 300 milhões",
+          "R$ 150 milhões",
+          "R$ 1.100 milhões",
+          "R$ 500 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.200 − 700 = 500, ou seja, R$ 500 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 1.100 milhões resulta de confundir o passivo financeiro com o permanente; R$ 150 milhões resulta de deduzir uma vez e meia o passivo financeiro; R$ 300 milhões resulta de deduzir o passivo permanente em dobro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the Federal District reports (in BRL million): financial assets 1,200, permanent assets 1,500, financial liabilities 700 and permanent liabilities 100. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 300 million",
+            "R$ 150 million",
+            "R$ 1,100 million",
+            "R$ 500 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,200 − 700 = 500, that is, R$ 500 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 1,100 million results from confusing financial liabilities with permanent liabilities; R$ 150 million results from deducting one and a half times the financial liabilities; R$ 300 million results from deducting permanent liabilities twice."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el Distrito Federal presenta (en R$ millones): activo financiero 1.200, activo permanente 1.500, pasivo financiero 700 y pasivo permanente 100. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 300 millones",
+            "R$ 150 millones",
+            "R$ 1.100 millones",
+            "R$ 500 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.200 − 700 = 500, es decir, R$ 500 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 1.100 millones resulta de confundir el pasivo financiero con el permanente; R$ 150 millones resulta de deducir una vez y media el pasivo financiero; R$ 300 millones resulta de deducir dos veces el pasivo permanente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d79d90f7-2465-02ec-0707-4851a5f90977",
+      "source_hash": "7274f768e7ca93a5eab51e8e0a583d8b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Estado apresenta (em R$ milhões): ativo financeiro 1.100, ativo permanente 1.500, passivo financeiro 250 e passivo permanente 200. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ milhões?",
+        "options": [
+          "R$ 2.600 milhões",
+          "R$ 900 milhões",
+          "R$ 750 milhões",
+          "R$ 850 milhões"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.100 − 250 = 850, ou seja, R$ 850 milhões. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 2.600 milhões resulta de somar o ativo permanente ao financeiro ou tomar todo o ativo sem deduzir passivos; R$ 750 milhões resulta de deduzir metade do passivo permanente; R$ 900 milhões resulta de confundir o passivo financeiro com o permanente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the state reports (in BRL million): financial assets 1,100, permanent assets 1,500, financial liabilities 250 and permanent liabilities 200. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL million?",
+          "options": [
+            "R$ 2,600 million",
+            "R$ 900 million",
+            "R$ 750 million",
+            "R$ 850 million"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,100 − 250 = 850, that is, R$ 850 million. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 2,600 million results from adding permanent assets to financial assets or taking all assets without deducting liabilities; R$ 750 million results from deducting half the permanent liabilities; R$ 900 million results from confusing financial liabilities with permanent liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el estado presenta (en R$ millones): activo financiero 1.100, activo permanente 1.500, pasivo financiero 250 y pasivo permanente 200. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ millones?",
+          "options": [
+            "R$ 2.600 millones",
+            "R$ 900 millones",
+            "R$ 750 millones",
+            "R$ 850 millones"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.100 − 250 = 850, es decir, R$ 850 millones. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 2.600 millones resulta de sumar el activo permanente al financiero o tomar todo el activo sin deducir pasivos; R$ 750 millones resulta de deducir la mitad del pasivo permanente; R$ 900 millones resulta de confundir el pasivo financiero con el permanente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e23942a6-6cab-b696-0e0b-f0c655fc82a4",
+      "source_hash": "2a43c58a6e00985889ce511966f94291",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, uma autarquia municipal apresenta (em R$ mil): ativo financeiro 900, ativo permanente 900, passivo financeiro 450 e passivo permanente 150. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 450 mil",
+          "R$ 150 mil",
+          "R$ 375 mil",
+          "R$ 1.200 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 900 − 450 = 450, ou seja, R$ 450 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 1.200 mil resulta de calcular o saldo patrimonial (todo o ativo menos todo o passivo), que é outro conceito; R$ 375 mil resulta de deduzir metade do passivo permanente; R$ 150 mil resulta de deduzir o passivo permanente em dobro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, a municipal autonomous public agency reports (in BRL thousand): financial assets 900, permanent assets 900, financial liabilities 450 and permanent liabilities 150. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 450 thousand",
+            "R$ 150 thousand",
+            "R$ 375 thousand",
+            "R$ 1,200 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 900 − 450 = 450, that is, R$ 450 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 1,200 thousand results from calculating net assets (all assets minus all liabilities), which is a different concept; R$ 375 thousand results from deducting half the permanent liabilities; R$ 150 thousand results from deducting permanent liabilities twice."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, una entidad autónoma municipal presenta (en R$ mil): activo financiero 900, activo permanente 900, pasivo financiero 450 y pasivo permanente 150. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 450 mil",
+            "R$ 150 mil",
+            "R$ 375 mil",
+            "R$ 1.200 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 900 − 450 = 450, es decir, R$ 450 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 1.200 mil resulta de calcular el saldo patrimonial (todo el activo menos todo el pasivo), que es otro concepto; R$ 375 mil resulta de deducir la mitad del pasivo permanente; R$ 150 mil resulta de deducir dos veces el pasivo permanente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e532c302-a17b-4819-9287-fd5312301022",
+      "source_hash": "11affd67b07a56679d88c151dc5e02b5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, o Município apresenta (em R$ mil): ativo financeiro 800, ativo permanente 700, passivo financeiro 400 e passivo permanente 50. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 300 mil",
+          "R$ 400 mil",
+          "R$ 350 mil",
+          "R$ 150 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 800 − 400 = 400, ou seja, R$ 400 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 350 mil resulta de deduzir também o passivo permanente, que não integra o cálculo; R$ 300 mil resulta de deduzir o passivo permanente em dobro; R$ 150 mil resulta de deduzir, além dos passivos, mais metade do passivo financeiro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, the municipality reports (in BRL thousand): financial assets 800, permanent assets 700, financial liabilities 400 and permanent liabilities 50. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 300 thousand",
+            "R$ 400 thousand",
+            "R$ 350 thousand",
+            "R$ 150 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 800 − 400 = 400, that is, R$ 400 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 350 thousand results from also deducting permanent liabilities, which are not part of the calculation; R$ 300 thousand results from deducting permanent liabilities twice; R$ 150 thousand results from deducting, in addition to liabilities, another half of the financial liabilities."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, el municipio presenta (en R$ mil): activo financiero 800, activo permanente 700, pasivo financiero 400 y pasivo permanente 50. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 300 mil",
+            "R$ 400 mil",
+            "R$ 350 mil",
+            "R$ 150 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 800 − 400 = 400, es decir, R$ 400 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 350 mil resulta de deducir también el pasivo permanente, que no forma parte del cálculo; R$ 300 mil resulta de deducir dos veces el pasivo permanente; R$ 150 mil resulta de deducir, además de los pasivos, otra mitad del pasivo financiero."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "eb73e411-bd01-69b2-c2a6-34a693665e50",
+      "source_hash": "639c6eb6ed37c24859e4e59e7076e190",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "superavit_financeiro",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No balanço patrimonial do exercício anterior, uma autarquia municipal apresenta (em R$ mil): ativo financeiro 1.050, ativo permanente 400, passivo financeiro 650 e passivo permanente 250. Desconsiderando os saldos de créditos adicionais transferidos e as operações de crédito vinculadas, qual é o superávit financeiro, nos termos do art. 43, § 2º, da Lei 4.320/1964, disponível como fonte para abertura de crédito adicional, em R$ mil?",
+        "options": [
+          "R$ 550 mil",
+          "R$ 275 mil",
+          "R$ 400 mil",
+          "R$ 1.050 mil"
+        ],
+        "explanation": "Pelo art. 43, § 2º, da Lei 4.320/1964, superávit financeiro é a diferença positiva entre o ativo financeiro e o passivo financeiro; o enunciado manda desconsiderar os créditos adicionais transferidos e as operações de crédito vinculadas. Cálculo: 1.050 − 650 = 400, ou seja, R$ 400 mil. Ativo e passivo permanentes não entram na conta, pois só os itens financeiros medem recursos realizáveis independentemente de autorização orçamentária. As demais alternativas vêm de erros comuns: R$ 275 mil resulta de deduzir metade do passivo permanente; R$ 1.050 mil resulta de ignorar o passivo financeiro; R$ 550 mil resulta de calcular o saldo patrimonial (todo o ativo menos todo o passivo), que é outro conceito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the previous fiscal year's balance sheet, a municipal autonomous public agency reports (in BRL thousand): financial assets 1,050, permanent assets 400, financial liabilities 650 and permanent liabilities 250. Disregarding transferred additional appropriation balances and linked credit operations, what financial surplus, under Article 43, paragraph 2, of Law 4,320/1964, is available as a funding source for opening additional appropriations, in BRL thousand?",
+          "options": [
+            "R$ 550 thousand",
+            "R$ 275 thousand",
+            "R$ 400 thousand",
+            "R$ 1,050 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 2, of Law 4,320/1964, the financial surplus is the positive difference between financial assets and financial liabilities; the question instructs us to disregard transferred additional appropriations and linked credit operations. Calculation: 1,050 − 650 = 400, that is, R$ 400 thousand. Permanent assets and liabilities are excluded because only financial items measure resources realizable independently of budget authorization. The other options arise from common errors: R$ 275 thousand results from deducting half the permanent liabilities; R$ 1,050 thousand results from ignoring financial liabilities; R$ 550 thousand results from calculating net assets (all assets minus all liabilities), which is a different concept."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el balance patrimonial del ejercicio anterior, una entidad autónoma municipal presenta (en R$ mil): activo financiero 1.050, activo permanente 400, pasivo financiero 650 y pasivo permanente 250. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero, según el art. 43, § 2.º, de la Ley 4.320/1964, disponible como fuente para la apertura de créditos adicionales, en R$ mil?",
+          "options": [
+            "R$ 550 mil",
+            "R$ 275 mil",
+            "R$ 400 mil",
+            "R$ 1.050 mil"
+          ],
+          "explanation": "Según el art. 43, § 2.º, de la Ley 4.320/1964, el superávit financiero es la diferencia positiva entre el activo financiero y el pasivo financiero; el enunciado indica que no se consideren los créditos adicionales transferidos ni las operaciones de crédito vinculadas. Cálculo: 1.050 − 650 = 400, es decir, R$ 400 mil. El activo y el pasivo permanentes no intervienen en el cálculo, pues solo las partidas financieras miden los recursos realizables independientemente de la autorización presupuestaria. Las demás alternativas proceden de errores comunes: R$ 275 mil resulta de deducir la mitad del pasivo permanente; R$ 1.050 mil resulta de ignorar el pasivo financiero; R$ 550 mil resulta de calcular el saldo patrimonial (todo el activo menos todo el pasivo), que es otro concepto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

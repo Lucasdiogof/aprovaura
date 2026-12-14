@@ -1,0 +1,40 @@
+{
+  "batch_id": "chatgpt-work-marketing-001",
+  "approved": 9,
+  "checked": 10,
+  "source_file": "chatgpt-work-marketing-001.json",
+  "source_file_sha256": "ab82d96f70234f80cc620d992c0179b76d4f62e085bffd9ca85d1924c4499076",
+  "review": "Revisão independente por agente de Direito; ajuste de completude do inglês aplicado e verificado pelo coordenador.",
+  "reviewed_at": "2026-12-02T12:02:57.435156+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "7e21ca8b-e012-f079-4143-50b578f19ac0",
+      "locale": "en",
+      "field": "prompt",
+      "before": "laundry detergent",
+      "after": "powdered laundry detergent"
+    },
+    {
+      "question_id": "7e21ca8b-e012-f079-4143-50b578f19ac0",
+      "locale": "en",
+      "field": "explanation",
+      "before": "laundry detergent",
+      "after": "powdered laundry detergent"
+    },
+    {
+      "question_id": "be8b6354-de9d-0316-dbed-18e88cc35c1e",
+      "locale": "en",
+      "field": "option:1",
+      "before": "800 thousands of impressions",
+      "after": "800 groups of one thousand impressions"
+    }
+  ],
+  "held": [
+    {
+      "question_id": "04cf06c2-7356-6169-fa39-6cf19bbbbbbf",
+      "reason": "O original descreve dupla negação, mas apresenta uma única negação."
+    }
+  ],
+  "source_skips": []
+}

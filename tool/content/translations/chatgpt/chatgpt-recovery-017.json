@@ -1,0 +1,1062 @@
+{
+  "batch_id": "chatgpt-recovery-017",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Faithful translations even when source has incorrect distractor explanation; source-issue records blocked from import until corrected and reviewed. No changes to production.",
+  "count": 16,
+  "translations_count": 32,
+  "source_issues": [
+    {
+      "question_id": "3fb5f8bc-69af-f1f1-d496-ab0ea84dc93b",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "22",
+      "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 21.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "b04fb915-62e3-415d-5c41-7750aa768a4b",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "18",
+      "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "363c2c3b-fa1b-1ad0-92ae-049810c9453b",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "26",
+      "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "1a1cc624-0f19-96ba-60d7-8e3730e4f344",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "21",
+      "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 12.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "2e9616bd-84aa-b968-3505-3915e2a7a40f",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "20",
+      "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "f7a1e65b-209c-99cd-f394-e18f7bda43c2",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "31",
+      "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "1a0c1724-05aa-2f47-8740-d8913266759f",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "16",
+      "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "149dc9bc-9eaa-87af-c6e4-f5829ecace36",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "26",
+      "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "2951c534-e120-3e43-1323-538cffb003cb",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "21",
+      "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "970e86bb-776b-f2ef-db07-24a9724bd0b6",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "24",
+      "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 21.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "b86591bd-e111-d720-300e-3272eeec3fb8",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "24",
+      "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 26.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "663db2cd-f58f-8504-2c3e-5560571c5603",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "21",
+      "observed": "The distractor equals the sum of v[2] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[2] = 12.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "e7e6e5b9-2ddf-4b97-974e-ffe5df162795",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "33",
+      "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    },
+    {
+      "question_id": "c8fda502-ed94-44d3-a24a-3d45022ac08b",
+      "kind": "source_distractor_explanation",
+      "source_reason": "contou os índices a partir de 1 em vez de 0",
+      "distractor": "27",
+      "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+      "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+      "import_blocked": true
+    }
+  ],
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "3fb5f8bc-69af-f1f1-d496-ab0ea84dc93b",
+      "source_hash": "3aad17e63d2e51233c4e3cb6ea182821",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [9, 4, 2, 6, 9, 5] // índices começam em 0\nsoma = 0\npara i de 1 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "21",
+          "22",
+          "12",
+          "35"
+        ],
+        "explanation": "Resolução: Soma de v[1] até v[4] = 4 + 2 + 6 + 9 = 21. O valor correto é 21. Os demais valores vêm de erros comuns de raciocínio: 12 resulta de quem excluiu o último índice do laço; 22 resulta de quem contou os índices a partir de 1 em vez de 0; 35 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [9, 4, 2, 6, 9, 5] // indices start at 0\nsum = 0\nfor i from 1 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "21",
+            "22",
+            "12",
+            "35"
+          ],
+          "explanation": "Solution: Sum of v[1] through v[4] = 4 + 2 + 6 + 9 = 21. The correct value is 21. The other values result from common reasoning errors: 12 comes from someone who excluded the last index of the loop; 22 comes from someone who counted the indices starting at 1 instead of 0; 35 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [9, 4, 2, 6, 9, 5] // los índices empiezan en 0\nsuma = 0\npara i de 1 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "21",
+            "22",
+            "12",
+            "35"
+          ],
+          "explanation": "Resolución: Suma de v[1] a v[4] = 4 + 2 + 6 + 9 = 21. El valor correcto es 21. Los demás valores provienen de errores comunes de razonamiento: 12 resulta de quien excluyó el último índice del bucle; 22 resulta de quien contó los índices a partir de 1 en lugar de 0; 35 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "3fb5f8bc-69af-f1f1-d496-ab0ea84dc93b",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "22",
+        "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 21.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "b04fb915-62e3-415d-5c41-7750aa768a4b",
+      "source_hash": "3e5bc485e1b3feb8d1f23d6598ca97e6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [4, 4, 9, 2, 3, 7] // índices começam em 0\nsoma = 0\npara i de 0 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "29",
+          "19",
+          "18",
+          "17"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[3] = 4 + 4 + 9 + 2 = 19. O valor correto é 19. Os demais valores vêm de erros comuns de raciocínio: 17 resulta de quem excluiu o último índice do laço; 18 resulta de quem contou os índices a partir de 1 em vez de 0; 29 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [4, 4, 9, 2, 3, 7] // indices start at 0\nsum = 0\nfor i from 0 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "29",
+            "19",
+            "18",
+            "17"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[3] = 4 + 4 + 9 + 2 = 19. The correct value is 19. The other values result from common reasoning errors: 17 comes from someone who excluded the last index of the loop; 18 comes from someone who counted the indices starting at 1 instead of 0; 29 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [4, 4, 9, 2, 3, 7] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "29",
+            "19",
+            "18",
+            "17"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[3] = 4 + 4 + 9 + 2 = 19. El valor correcto es 19. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien excluyó el último índice del bucle; 18 resulta de quien contó los índices a partir de 1 en lugar de 0; 29 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "b04fb915-62e3-415d-5c41-7750aa768a4b",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "18",
+        "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "363c2c3b-fa1b-1ad0-92ae-049810c9453b",
+      "source_hash": "4b4f9defb0f0c30fb32d83eaf1a9be6e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [5, 5, 4, 8, 9, 2] // índices começam em 0\nsoma = 0\npara i de 0 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "14",
+          "26",
+          "22",
+          "33"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[3] = 5 + 5 + 4 + 8 = 22. O valor correto é 22. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem excluiu o último índice do laço; 26 resulta de quem contou os índices a partir de 1 em vez de 0; 33 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [5, 5, 4, 8, 9, 2] // indices start at 0\nsum = 0\nfor i from 0 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "14",
+            "26",
+            "22",
+            "33"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[3] = 5 + 5 + 4 + 8 = 22. The correct value is 22. The other values result from common reasoning errors: 14 comes from someone who excluded the last index of the loop; 26 comes from someone who counted the indices starting at 1 instead of 0; 33 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [5, 5, 4, 8, 9, 2] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "14",
+            "26",
+            "22",
+            "33"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[3] = 5 + 5 + 4 + 8 = 22. El valor correcto es 22. Los demás valores provienen de errores comunes de razonamiento: 14 resulta de quien excluyó el último índice del bucle; 26 resulta de quien contó los índices a partir de 1 en lugar de 0; 33 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "363c2c3b-fa1b-1ad0-92ae-049810c9453b",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "26",
+        "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "1a1cc624-0f19-96ba-60d7-8e3730e4f344",
+      "source_hash": "6c5ad0c00be7ee9384e93fe2e20fa354",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [3, 4, 3, 2, 9, 7] // índices começam em 0\nsoma = 0\npara i de 1 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "21",
+          "9",
+          "28",
+          "18"
+        ],
+        "explanation": "Resolução: Soma de v[1] até v[4] = 4 + 3 + 2 + 9 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 9 resulta de quem excluiu o último índice do laço; 21 resulta de quem contou os índices a partir de 1 em vez de 0; 28 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [3, 4, 3, 2, 9, 7] // indices start at 0\nsum = 0\nfor i from 1 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "21",
+            "9",
+            "28",
+            "18"
+          ],
+          "explanation": "Solution: Sum of v[1] through v[4] = 4 + 3 + 2 + 9 = 18. The correct value is 18. The other values result from common reasoning errors: 9 comes from someone who excluded the last index of the loop; 21 comes from someone who counted the indices starting at 1 instead of 0; 28 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [3, 4, 3, 2, 9, 7] // los índices empiezan en 0\nsuma = 0\npara i de 1 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "21",
+            "9",
+            "28",
+            "18"
+          ],
+          "explanation": "Resolución: Suma de v[1] a v[4] = 4 + 3 + 2 + 9 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 9 resulta de quien excluyó el último índice del bucle; 21 resulta de quien contó los índices a partir de 1 en lugar de 0; 28 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "1a1cc624-0f19-96ba-60d7-8e3730e4f344",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "21",
+        "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 12.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "2e9616bd-84aa-b968-3505-3915e2a7a40f",
+      "source_hash": "7a5b8099cfc555b436654fc74450c38e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [2, 6, 3, 2, 4, 5] // índices começam em 0\nsoma = 0\npara i de 0 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "13",
+          "17",
+          "22",
+          "20"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[4] = 2 + 6 + 3 + 2 + 4 = 17. O valor correto é 17. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem excluiu o último índice do laço; 20 resulta de quem contou os índices a partir de 1 em vez de 0; 22 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [2, 6, 3, 2, 4, 5] // indices start at 0\nsum = 0\nfor i from 0 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "13",
+            "17",
+            "22",
+            "20"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[4] = 2 + 6 + 3 + 2 + 4 = 17. The correct value is 17. The other values result from common reasoning errors: 13 comes from someone who excluded the last index of the loop; 20 comes from someone who counted the indices starting at 1 instead of 0; 22 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [2, 6, 3, 2, 4, 5] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "13",
+            "17",
+            "22",
+            "20"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[4] = 2 + 6 + 3 + 2 + 4 = 17. El valor correcto es 17. Los demás valores provienen de errores comunes de razonamiento: 13 resulta de quien excluyó el último índice del bucle; 20 resulta de quien contó los índices a partir de 1 en lugar de 0; 22 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "2e9616bd-84aa-b968-3505-3915e2a7a40f",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "20",
+        "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "f7a1e65b-209c-99cd-f394-e18f7bda43c2",
+      "source_hash": "0824f3d108267c76cbeab5cb509cae2a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [7, 8, 6, 9, 8, 3] // índices começam em 0\nsoma = 0\npara i de 0 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "21",
+          "30",
+          "41",
+          "31"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[3] = 7 + 8 + 6 + 9 = 30. O valor correto é 30. Os demais valores vêm de erros comuns de raciocínio: 21 resulta de quem excluiu o último índice do laço; 31 resulta de quem contou os índices a partir de 1 em vez de 0; 41 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [7, 8, 6, 9, 8, 3] // indices start at 0\nsum = 0\nfor i from 0 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "21",
+            "30",
+            "41",
+            "31"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[3] = 7 + 8 + 6 + 9 = 30. The correct value is 30. The other values result from common reasoning errors: 21 comes from someone who excluded the last index of the loop; 31 comes from someone who counted the indices starting at 1 instead of 0; 41 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [7, 8, 6, 9, 8, 3] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "21",
+            "30",
+            "41",
+            "31"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[3] = 7 + 8 + 6 + 9 = 30. El valor correcto es 30. Los demás valores provienen de errores comunes de razonamiento: 21 resulta de quien excluyó el último índice del bucle; 31 resulta de quien contó los índices a partir de 1 en lugar de 0; 41 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "f7a1e65b-209c-99cd-f394-e18f7bda43c2",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "31",
+        "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "1a0c1724-05aa-2f47-8740-d8913266759f",
+      "source_hash": "f68244f72216bec14cc0c8f0d4eb9d3d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [2, 3, 4, 2, 7, 6] // índices começam em 0\nsoma = 0\npara i de 0 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "24",
+          "11",
+          "16",
+          "9"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[3] = 2 + 3 + 4 + 2 = 11. O valor correto é 11. Os demais valores vêm de erros comuns de raciocínio: 9 resulta de quem excluiu o último índice do laço; 16 resulta de quem contou os índices a partir de 1 em vez de 0; 24 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [2, 3, 4, 2, 7, 6] // indices start at 0\nsum = 0\nfor i from 0 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "24",
+            "11",
+            "16",
+            "9"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[3] = 2 + 3 + 4 + 2 = 11. The correct value is 11. The other values result from common reasoning errors: 9 comes from someone who excluded the last index of the loop; 16 comes from someone who counted the indices starting at 1 instead of 0; 24 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [2, 3, 4, 2, 7, 6] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "24",
+            "11",
+            "16",
+            "9"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[3] = 2 + 3 + 4 + 2 = 11. El valor correcto es 11. Los demás valores provienen de errores comunes de razonamiento: 9 resulta de quien excluyó el último índice del bucle; 16 resulta de quien contó los índices a partir de 1 en lugar de 0; 24 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "1a0c1724-05aa-2f47-8740-d8913266759f",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "16",
+        "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "149dc9bc-9eaa-87af-c6e4-f5829ecace36",
+      "source_hash": "5078ae4a94781e1ca2884a48be2981c1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [6, 3, 7, 8, 4, 4] // índices começam em 0\nsoma = 0\npara i de 0 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "28",
+          "32",
+          "26",
+          "24"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[4] = 6 + 3 + 7 + 8 + 4 = 28. O valor correto é 28. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem excluiu o último índice do laço; 26 resulta de quem contou os índices a partir de 1 em vez de 0; 32 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [6, 3, 7, 8, 4, 4] // indices start at 0\nsum = 0\nfor i from 0 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "28",
+            "32",
+            "26",
+            "24"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[4] = 6 + 3 + 7 + 8 + 4 = 28. The correct value is 28. The other values result from common reasoning errors: 24 comes from someone who excluded the last index of the loop; 26 comes from someone who counted the indices starting at 1 instead of 0; 32 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [6, 3, 7, 8, 4, 4] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "28",
+            "32",
+            "26",
+            "24"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[4] = 6 + 3 + 7 + 8 + 4 = 28. El valor correcto es 28. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien excluyó el último índice del bucle; 26 resulta de quien contó los índices a partir de 1 en lugar de 0; 32 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "149dc9bc-9eaa-87af-c6e4-f5829ecace36",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "26",
+        "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "2951c534-e120-3e43-1323-538cffb003cb",
+      "source_hash": "3948d3991ac02b0a8ace6925d76e227c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [3, 7, 4, 4, 6, 8] // índices começam em 0\nsoma = 0\npara i de 0 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "14",
+          "21",
+          "18",
+          "32"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[3] = 3 + 7 + 4 + 4 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem excluiu o último índice do laço; 21 resulta de quem contou os índices a partir de 1 em vez de 0; 32 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [3, 7, 4, 4, 6, 8] // indices start at 0\nsum = 0\nfor i from 0 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "14",
+            "21",
+            "18",
+            "32"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[3] = 3 + 7 + 4 + 4 = 18. The correct value is 18. The other values result from common reasoning errors: 14 comes from someone who excluded the last index of the loop; 21 comes from someone who counted the indices starting at 1 instead of 0; 32 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [3, 7, 4, 4, 6, 8] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "14",
+            "21",
+            "18",
+            "32"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[3] = 3 + 7 + 4 + 4 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 14 resulta de quien excluyó el último índice del bucle; 21 resulta de quien contó los índices a partir de 1 en lugar de 0; 32 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "2951c534-e120-3e43-1323-538cffb003cb",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "21",
+        "observed": "The distractor equals the sum of v[1] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "970e86bb-776b-f2ef-db07-24a9724bd0b6",
+      "source_hash": "b386a9fb785d1afe2ec3b2f1cfc1fef1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [3, 3, 9, 6, 5, 4] // índices começam em 0\nsoma = 0\npara i de 1 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "23",
+          "18",
+          "30",
+          "24"
+        ],
+        "explanation": "Resolução: Soma de v[1] até v[4] = 3 + 9 + 6 + 5 = 23. O valor correto é 23. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem excluiu o último índice do laço; 24 resulta de quem contou os índices a partir de 1 em vez de 0; 30 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [3, 3, 9, 6, 5, 4] // indices start at 0\nsum = 0\nfor i from 1 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "23",
+            "18",
+            "30",
+            "24"
+          ],
+          "explanation": "Solution: Sum of v[1] through v[4] = 3 + 9 + 6 + 5 = 23. The correct value is 23. The other values result from common reasoning errors: 18 comes from someone who excluded the last index of the loop; 24 comes from someone who counted the indices starting at 1 instead of 0; 30 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [3, 3, 9, 6, 5, 4] // los índices empiezan en 0\nsuma = 0\npara i de 1 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "23",
+            "18",
+            "30",
+            "24"
+          ],
+          "explanation": "Resolución: Suma de v[1] a v[4] = 3 + 9 + 6 + 5 = 23. El valor correcto es 23. Los demás valores provienen de errores comunes de razonamiento: 18 resulta de quien excluyó el último índice del bucle; 24 resulta de quien contó los índices a partir de 1 en lugar de 0; 30 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "970e86bb-776b-f2ef-db07-24a9724bd0b6",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "24",
+        "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 21.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "b86591bd-e111-d720-300e-3272eeec3fb8",
+      "source_hash": "ea0da021998c9e40a65ebce17b882737",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [7, 9, 3, 7, 6, 8] // índices começam em 0\nsoma = 0\npara i de 1 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "24",
+          "19",
+          "25",
+          "40"
+        ],
+        "explanation": "Resolução: Soma de v[1] até v[4] = 9 + 3 + 7 + 6 = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 19 resulta de quem excluiu o último índice do laço; 24 resulta de quem contou os índices a partir de 1 em vez de 0; 40 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [7, 9, 3, 7, 6, 8] // indices start at 0\nsum = 0\nfor i from 1 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "24",
+            "19",
+            "25",
+            "40"
+          ],
+          "explanation": "Solution: Sum of v[1] through v[4] = 9 + 3 + 7 + 6 = 25. The correct value is 25. The other values result from common reasoning errors: 19 comes from someone who excluded the last index of the loop; 24 comes from someone who counted the indices starting at 1 instead of 0; 40 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [7, 9, 3, 7, 6, 8] // los índices empiezan en 0\nsuma = 0\npara i de 1 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "24",
+            "19",
+            "25",
+            "40"
+          ],
+          "explanation": "Resolución: Suma de v[1] a v[4] = 9 + 3 + 7 + 6 = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 19 resulta de quien excluyó el último índice del bucle; 24 resulta de quien contó los índices a partir de 1 en lugar de 0; 40 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "b86591bd-e111-d720-300e-3272eeec3fb8",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "24",
+        "observed": "The distractor equals the sum of v[2] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[3] = 26.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "663db2cd-f58f-8504-2c3e-5560571c5603",
+      "source_hash": "b049e26e88937a5d58916590fc5bba71",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [2, 6, 4, 8, 9, 7] // índices começam em 0\nsoma = 0\npara i de 1 até 3:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "36",
+          "21",
+          "10",
+          "18"
+        ],
+        "explanation": "Resolução: Soma de v[1] até v[3] = 6 + 4 + 8 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem excluiu o último índice do laço; 21 resulta de quem contou os índices a partir de 1 em vez de 0; 36 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [2, 6, 4, 8, 9, 7] // indices start at 0\nsum = 0\nfor i from 1 to 3:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "36",
+            "21",
+            "10",
+            "18"
+          ],
+          "explanation": "Solution: Sum of v[1] through v[3] = 6 + 4 + 8 = 18. The correct value is 18. The other values result from common reasoning errors: 10 comes from someone who excluded the last index of the loop; 21 comes from someone who counted the indices starting at 1 instead of 0; 36 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [2, 6, 4, 8, 9, 7] // los índices empiezan en 0\nsuma = 0\npara i de 1 hasta 3:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "36",
+            "21",
+            "10",
+            "18"
+          ],
+          "explanation": "Resolución: Suma de v[1] a v[3] = 6 + 4 + 8 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 10 resulta de quien excluyó el último índice del bucle; 21 resulta de quien contó los índices a partir de 1 en lugar de 0; 36 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "663db2cd-f58f-8504-2c3e-5560571c5603",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "21",
+        "observed": "The distractor equals the sum of v[2] through v[4], i.e. shifting both bounds forward by one. Literal one-based indexing would sum v[0] through v[2] = 12.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "e7e6e5b9-2ddf-4b97-974e-ffe5df162795",
+      "source_hash": "4bc9e1899e332930bda22d35395317d4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [7, 8, 3, 9, 5, 8] // índices começam em 0\nsoma = 0\npara i de 0 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "33",
+          "27",
+          "32",
+          "40"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[4] = 7 + 8 + 3 + 9 + 5 = 32. O valor correto é 32. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem excluiu o último índice do laço; 33 resulta de quem contou os índices a partir de 1 em vez de 0; 40 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [7, 8, 3, 9, 5, 8] // indices start at 0\nsum = 0\nfor i from 0 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "33",
+            "27",
+            "32",
+            "40"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[4] = 7 + 8 + 3 + 9 + 5 = 32. The correct value is 32. The other values result from common reasoning errors: 27 comes from someone who excluded the last index of the loop; 33 comes from someone who counted the indices starting at 1 instead of 0; 40 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [7, 8, 3, 9, 5, 8] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "33",
+            "27",
+            "32",
+            "40"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[4] = 7 + 8 + 3 + 9 + 5 = 32. El valor correcto es 32. Los demás valores provienen de errores comunes de razonamiento: 27 resulta de quien excluyó el último índice del bucle; 33 resulta de quien contó los índices a partir de 1 en lugar de 0; 40 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "e7e6e5b9-2ddf-4b97-974e-ffe5df162795",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "33",
+        "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "c8fda502-ed94-44d3-a24a-3d45022ac08b",
+      "source_hash": "f09b6a5ee242678fc20cde48f7d7cc32",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "soma_vetor_intervalo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o pseudocódigo abaixo (o laço inclui os dois extremos).\n\nv = [7, 7, 9, 6, 2, 3] // índices começam em 0\nsoma = 0\npara i de 0 até 4:\n soma = soma + v[i]\nescreva(soma)\n\nQual valor é escrito?",
+        "options": [
+          "31",
+          "34",
+          "27",
+          "29"
+        ],
+        "explanation": "Resolução: Soma de v[0] até v[4] = 7 + 7 + 9 + 6 + 2 = 31. O valor correto é 31. Os demais valores vêm de erros comuns de raciocínio: 29 resulta de quem excluiu o último índice do laço; 27 resulta de quem contou os índices a partir de 1 em vez de 0; 34 resulta de quem somou todos os elementos do vetor. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the pseudocode below (the loop includes both endpoints).\n\nv = [7, 7, 9, 6, 2, 3] // indices start at 0\nsum = 0\nfor i from 0 to 4:\n sum = sum + v[i]\nprint(sum)\n\nWhat value is printed?",
+          "options": [
+            "31",
+            "34",
+            "27",
+            "29"
+          ],
+          "explanation": "Solution: Sum of v[0] through v[4] = 7 + 7 + 9 + 6 + 2 = 31. The correct value is 31. The other values result from common reasoning errors: 29 comes from someone who excluded the last index of the loop; 27 comes from someone who counted the indices starting at 1 instead of 0; 34 comes from someone who summed all the elements of the array. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el pseudocódigo siguiente (el bucle incluye ambos extremos).\n\nv = [7, 7, 9, 6, 2, 3] // los índices empiezan en 0\nsuma = 0\npara i de 0 hasta 4:\n suma = suma + v[i]\nescribir(suma)\n\n¿Qué valor se imprime?",
+          "options": [
+            "31",
+            "34",
+            "27",
+            "29"
+          ],
+          "explanation": "Resolución: Suma de v[0] a v[4] = 7 + 7 + 9 + 6 + 2 = 31. El valor correcto es 31. Los demás valores provienen de errores comunes de razonamiento: 29 resulta de quien excluyó el último índice del bucle; 27 resulta de quien contó los índices a partir de 1 en lugar de 0; 34 resulta de quien sumó todos los elementos del vector. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_correction",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractor_values_recalculated": true,
+        "distractor_explanations_verified": false,
+        "option_order_preserved": true,
+        "source_issue_detected": true
+      },
+      "source_issue": {
+        "question_id": "c8fda502-ed94-44d3-a24a-3d45022ac08b",
+        "kind": "source_distractor_explanation",
+        "source_reason": "contou os índices a partir de 1 em vez de 0",
+        "distractor": "27",
+        "observed": "The distractor equals the sum of v[1] through v[5], i.e. shifting both bounds forward by one. Literal one-based indexing would make index 0 invalid.",
+        "suggested_pt_reason": "deslocou o intervalo do laço uma posição para a frente",
+        "import_blocked": true
+      }
+    },
+    {
+      "question_id": "08c2e33c-7178-82cc-2ad3-c5d944f72e30",
+      "source_hash": "e43e1c9cca169fea94c53d12f774b908",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 34 vagas, foram apurados 1.309.500 votos válidos e 104.760 votos nulos. Um partido obteve 500.694 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "16",
+          "11",
+          "13",
+          "12"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 1.309.500/34 = 38.514,7059 → 38.515 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 500.694/38.515 = 12,99997 (13 × 38.515 = 500.695, acima dos 500.694 votos do partido), desprezada a fração = 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 11 resulta de quem deixou uma vaga reservada às sobras antes de aplicar o quociente partidário; 13 resulta de quem arredondou o quociente partidário sempre para cima; 16 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 34 seats, 1,309,500 valid votes and 104,760 invalid votes were counted. One party received 500,694 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "16",
+            "11",
+            "13",
+            "12"
+          ],
+          "explanation": "Solution: Article 106: EQ = 1,309,500/34 = 38,514.7059 → 38,515 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 500,694/38,515 = 12.99997 (13 × 38,515 = 500,695, exceeding the party's 500,694 votes), discarding the fraction = 12. The correct value is 12. The other values result from common reasoning errors: 11 comes from someone who reserved one seat for remaining-seat allocation before applying the party quotient; 13 comes from someone who always rounded the party quotient up; 16 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 34 escaños, se contabilizaron 1.309.500 votos válidos y 104.760 votos nulos. Un partido obtuvo 500.694 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "16",
+            "11",
+            "13",
+            "12"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 1.309.500/34 = 38.514,7059 → 38.515 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 500.694/38.515 = 12,99997 (13 × 38.515 = 500.695, por encima de los 500.694 votos del partido), descartada la fracción = 12. El valor correcto es 12. Los demás valores provienen de errores comunes de razonamiento: 11 resulta de quien reservó un escaño para la distribución de sobrantes antes de aplicar el cociente partidario; 13 resulta de quien redondeó siempre hacia arriba el cociente partidario; 16 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "2e89c6e0-21b1-203f-5bb8-3543649dadf9",
+      "source_hash": "8d0f0ab79a3bed7cb3b4a3812cc74d9d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 28 vagas, foram apurados 639.379 votos válidos e 63.938 votos nulos. Um partido obteve 159.844 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 639.379/28 = 22.834,9643 → 22.835 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 159.844/22.835 = 6,99996 (7 × 22.835 = 159.845, acima dos 159.844 votos do partido), desprezada a fração = 6. O valor correto é 6. Os demais valores vêm de erros comuns de raciocínio: 5 resulta de quem deixou uma vaga reservada às sobras antes de aplicar o quociente partidário; 8 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras); 7 resulta de quem arredondou o quociente partidário sempre para cima. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 28 seats, 639,379 valid votes and 63,938 invalid votes were counted. One party received 159,844 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "7",
+            "6",
+            "8",
+            "5"
+          ],
+          "explanation": "Solution: Article 106: EQ = 639,379/28 = 22,834.9643 → 22,835 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 159,844/22,835 = 6.99996 (7 × 22,835 = 159,845, exceeding the party's 159,844 votes), discarding the fraction = 6. The correct value is 6. The other values result from common reasoning errors: 5 comes from someone who reserved one seat for remaining-seat allocation before applying the party quotient; 8 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation); 7 comes from someone who always rounded the party quotient up. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 28 escaños, se contabilizaron 639.379 votos válidos y 63.938 votos nulos. Un partido obtuvo 159.844 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "7",
+            "6",
+            "8",
+            "5"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 639.379/28 = 22.834,9643 → 22.835 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 159.844/22.835 = 6,99996 (7 × 22.835 = 159.845, por encima de los 159.844 votos del partido), descartada la fracción = 6. El valor correcto es 6. Los demás valores provienen de errores comunes de razonamiento: 5 resulta de quien reservó un escaño para la distribución de sobrantes antes de aplicar el cociente partidario; 8 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes); 7 resulta de quien redondeó siempre hacia arriba el cociente partidario. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}

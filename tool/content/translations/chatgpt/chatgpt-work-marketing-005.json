@@ -1,0 +1,422 @@
+{
+  "batch_id": "chatgpt-work-marketing-005",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "6ba57caa-d5ba-19b4-9f33-8957a143133a",
+      "source_hash": "b3e29c52913c9d8a125496a9a7d62170",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma loja virtual de calçados analisa a jornada de um visitante. Ele viu o anúncio e prestou atenção na marca, leu as especificações da página do produto e sentiu vontade de ter o modelo. O visitante ainda não clicou em comprar. Pelo modelo AIDA, o próximo estágio a ser provocado pela comunicação é",
+        "options": [
+          "a atenção, com mensagens mais chamativas que despertem o primeiro contato do visitante com a marca",
+          "a ação, com chamadas claras para finalizar a compra, como botão de fechar pedido",
+          "o desejo, com argumentos emocionais para que o visitante passe a querer o produto anunciado",
+          "o interesse, com mais detalhes técnicos para que o visitante passe a prestar atenção ao produto"
+        ],
+        "explanation": "AIDA descreve atenção, interesse, desejo e ação. O visitante já passou pelos três primeiros: viu e prestou atenção, leu detalhes (interesse) e sentiu vontade (desejo). Falta a ação, que se estimula com chamada clara e condições simples para finalizar a compra. Reforçar atenção, interesse ou desejo, a essa altura, repetiria etapas já cumpridas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An online shoe store analyzes a visitor's journey. The visitor saw the ad and noticed the brand, read the specifications on the product page, and wanted the shoes. The visitor has yet to click the purchase button. In the AIDA model, what stage should the communication prompt next?",
+          "options": [
+            "attention, through more eye-catching messages that encourage the visitor's first encounter with the brand",
+            "action, through clear calls to complete the purchase, such as a checkout button",
+            "desire, through emotional appeals that make the visitor want the advertised product",
+            "interest, through more technical details that get the visitor to pay attention to the product"
+          ],
+          "explanation": "AIDA stands for attention, interest, desire, and action. The visitor has already passed through the first three stages: noticing the brand, reading details (interest), and wanting the product (desire). The next stage is action, which a clear call and straightforward checkout conditions can encourage. Reinforcing attention, interest, or desire at this point would repeat stages the visitor has already completed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tienda de calzado en línea analiza el recorrido de un visitante. Vio el anuncio y prestó atención a la marca, leyó las especificaciones de la página del producto y sintió deseos de tener el modelo. Aún no ha hecho clic en comprar. Según AIDA, ¿qué etapa debe provocar ahora la comunicación?",
+          "options": [
+            "la atención, mediante mensajes más llamativos que propicien el primer contacto del visitante con la marca",
+            "la acción, mediante llamadas claras a finalizar la compra, como un botón para completar el pedido",
+            "el deseo, mediante argumentos emocionales que hagan que el visitante quiera el producto anunciado",
+            "el interés, mediante más detalles técnicos que hagan que el visitante preste atención al producto"
+          ],
+          "explanation": "AIDA describe la atención, el interés, el deseo y la acción. El visitante ya pasó por las tres primeras etapas: vio la marca y prestó atención, leyó los detalles (interés) y quiso el producto (deseo). Falta la acción, que se estimula con una llamada clara y condiciones simples para finalizar la compra. Reforzar la atención, el interés o el deseo en este momento repetiría etapas ya cumplidas."
+        }
+      ]
+    },
+    {
+      "question_id": "471c0063-01f4-c1c4-0717-ce86412660a8",
+      "source_hash": "35392d88d49af730f3a6625f47173da5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um hotel oferece cama limpa, banheiro funcional e silêncio à noite, itens que qualquer hóspede espera encontrar. Para se diferenciar, acrescenta Wi-Fi gratuito de alta velocidade, saída tardia sem custo e um café da manhã com produtos locais. Nos níveis do produto, esses três acréscimos compõem o produto",
+        "options": [
+          "ampliado, que supera as expectativas básicas e diferencia a oferta dos concorrentes",
+          "básico, que traduz o benefício central em características como cama, banheiro e quarto",
+          "potencial, que abrange transformações futuras que a oferta poderá incorporar com o tempo",
+          "esperado, que reúne atributos mínimos que o consumidor presume encontrar em qualquer oferta"
+        ],
+        "explanation": "O produto ampliado inclui benefícios e serviços além do esperado, e é neles que as empresas costumam competir. Cama limpa e silêncio são o produto esperado. Cama e banheiro compõem o produto básico, a forma física que entrega o benefício central de descanso. O potencial trata de evoluções futuras possíveis, não do que já é oferecido hoje."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A hotel offers a clean bed, a working bathroom, and quiet at night, features any guest expects. To stand out, it adds free high-speed Wi-Fi, free late checkout, and a breakfast made with local products. In the product levels model, what level do these three extras make up?",
+          "options": [
+            "augmented product, which exceeds basic expectations and distinguishes the offering from competitors",
+            "basic product, which translates the core benefit into features such as a bed, a bathroom, and a room",
+            "potential product, which encompasses future changes that the offering could incorporate over time",
+            "expected product, which comprises the minimum attributes consumers expect to find in any offering"
+          ],
+          "explanation": "The augmented product adds benefits and services beyond expectations, and companies often compete on those extras. A clean bed and quiet are part of the expected product. A bed and bathroom are part of the basic product, the physical form that delivers the core benefit of rest. The potential product concerns possible future developments, rather than features already offered."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hotel ofrece una cama limpia, un baño funcional y silencio por la noche, elementos que espera encontrar cualquier huésped. Para diferenciarse, añade Wi-Fi gratuito de alta velocidad, salida tardía sin costo y desayuno con productos locales. Según los niveles de producto, ¿qué producto integran estos tres extras?",
+          "options": [
+            "producto aumentado, que supera las expectativas básicas y diferencia la oferta de la competencia",
+            "producto básico, que traduce el beneficio central en características como la cama, el baño y la habitación",
+            "producto potencial, que abarca las transformaciones futuras que la oferta puede incorporar con el tiempo",
+            "producto esperado, que reúne los atributos mínimos que el consumidor supone que encontrará en cualquier oferta"
+          ],
+          "explanation": "El producto aumentado incluye beneficios y servicios que superan lo esperado, y las empresas suelen competir en esos aspectos. La cama limpia y el silencio son parte del producto esperado. La cama y el baño integran el producto básico, la forma física que brinda el beneficio central del descanso. El producto potencial se refiere a posibles evoluciones futuras, no a lo que ya se ofrece."
+        }
+      ]
+    },
+    {
+      "question_id": "914f6cc5-cc26-3bdb-9399-5f59caf37185",
+      "source_hash": "6fcb3ab74c00ee1727daab4a04e69a91",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Após comprar um carro de alto valor, o consumidor passa semanas lendo avaliações positivas do modelo e evita matérias que apontam defeitos. Segundo a teoria do comportamento pós-compra, essa conduta revela",
+        "options": [
+          "lealdade à marca, e a empresa dispensa qualquer ação pós-venda com esse cliente",
+          "compra por impulso, e a empresa deve reduzir o intervalo entre propaganda e compra",
+          "dissonância cognitiva, e a empresa pode reforçar a decisão com garantia e comunicação",
+          "busca de variedade, e a empresa deve lançar novidades para manter o interesse dele"
+        ],
+        "explanation": "Após compras caras, de alto envolvimento e com alternativas atraentes, é comum o desconforto de ter escolhido errado, a dissonância cognitiva; o consumidor busca informações que confirmem a escolha. A empresa ajuda com garantias, suporte e comunicação que reforcem a decisão. Busca de variedade envolve trocar de marca por tédio. Lealdade não explica o esforço de se tranquilizar, e compra por impulso não envolve semanas de pesquisa posterior."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After buying an expensive car, the consumer spends weeks reading positive reviews of the model and avoids articles pointing out defects. According to the theory of postpurchase behavior, what does this behavior reveal?",
+          "options": [
+            "brand loyalty, meaning the company does not need to follow up with this customer after the sale",
+            "impulse buying, meaning the company should shorten the interval between advertising and purchase",
+            "cognitive dissonance, meaning the company can reinforce the decision through warranty coverage and communication",
+            "variety-seeking, meaning the company should launch new offerings to maintain the customer's interest"
+          ],
+          "explanation": "After an expensive, high-involvement purchase with attractive alternatives, buyers often worry they may have chosen incorrectly. This is cognitive dissonance, and they seek information that confirms the choice. The company can help with warranties, support, and communication that reinforce the decision. Variety-seeking involves switching brands out of boredom. Loyalty fails to explain this effort to reassure oneself, and impulse buying does not involve weeks of later research."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tras comprar un automóvil de precio elevado, el consumidor pasa semanas leyendo reseñas positivas del modelo y evita los artículos que señalan defectos. Según la teoría del comportamiento posterior a la compra, ¿qué revela esta conducta?",
+          "options": [
+            "lealtad a la marca, por lo que la empresa puede prescindir de acciones de posventa con este cliente",
+            "compra impulsiva, por lo que la empresa debe reducir el intervalo entre la publicidad y la compra",
+            "disonancia cognitiva, por lo que la empresa puede reforzar la decisión con una garantía y comunicación",
+            "búsqueda de variedad, por lo que la empresa debe lanzar novedades para conservar su interés"
+          ],
+          "explanation": "Después de una compra costosa, de alta implicación y con alternativas atractivas, es común sentir la incomodidad de haber podido elegir mal. Es la disonancia cognitiva, y el consumidor busca información que confirme su elección. La empresa puede ayudar mediante garantías, asistencia y comunicación que refuercen la decisión. Buscar variedad supone cambiar de marca por aburrimiento. La lealtad no explica el esfuerzo por tranquilizarse, y la compra impulsiva no implica semanas de investigación posterior."
+        }
+      ]
+    },
+    {
+      "question_id": "43dc6ffa-a445-f493-64fe-dda65cebfa31",
+      "source_hash": "46679ec004bdd4fe4db0eb608582a109",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma rede de barbearias percebe que a qualidade do corte varia muito entre os profissionais. Implanta manual de procedimentos, treinamento obrigatório e avaliação periódica por clientes-secretos. A característica dos serviços que a empresa tenta controlar e a estratégia empregada são",
+        "options": [
+          "a variabilidade, por meio da padronização e do treinamento do pessoal de contato",
+          "a perecibilidade, por meio de reservas antecipadas que reduzam a ociosidade",
+          "a intangibilidade, por meio de evidências físicas que tornem o resultado visível",
+          "a inseparabilidade, por meio da criação de canais que dispensem a presença do cliente"
+        ],
+        "explanation": "Serviços dependem de quem os presta e de quando e onde são prestados, o que gera variabilidade. Padronização, treinamento e monitoramento são as formas de controlá-la. Evidências físicas combatem a intangibilidade, as reservas atuam na perecibilidade, e canais sem presença do cliente tentam reduzir a inseparabilidade. Nenhuma dessas é o foco do manual e das avaliações."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A barbershop chain notices that haircut quality varies greatly among barbers. It introduces a procedure manual, mandatory training, and periodic mystery shopper reviews. Which service characteristic is it trying to control and what strategy is it using?",
+          "options": [
+            "variability, by standardizing procedures and training customer-facing staff",
+            "perishability, by taking advance reservations to reduce idle capacity",
+            "intangibility, by providing physical evidence that makes the outcome visible",
+            "inseparability, by creating channels that do not require the customer to be present"
+          ],
+          "explanation": "Services depend on who provides them and when and where they are provided, creating variability. Standardization, training, and monitoring are ways to control it. Physical evidence addresses intangibility, bookings address perishability, and channels that do not require the customer's presence aim to reduce inseparability. None of those is the focus of the manual and reviews."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de barberías advierte que la calidad del corte varía mucho según el profesional. Implementa un manual de procedimientos, capacitación obligatoria y evaluaciones periódicas mediante clientes incógnitos. ¿Qué característica de los servicios intenta controlar y con qué estrategia?",
+          "options": [
+            "la variabilidad, mediante la estandarización y la capacitación del personal que atiende al cliente",
+            "la perecibilidad, mediante reservas anticipadas para reducir la capacidad ociosa",
+            "la intangibilidad, mediante evidencia física que haga visible el resultado",
+            "la inseparabilidad, mediante canales que no requieren la presencia del cliente"
+          ],
+          "explanation": "Los servicios dependen de quién los presta y de cuándo y dónde se prestan, lo que genera variabilidad. La estandarización, la capacitación y el seguimiento permiten controlarla. La evidencia física aborda la intangibilidad, las reservas actúan sobre la perecibilidad y los canales sin presencia del cliente buscan reducir la inseparabilidad. Ninguna de estas tres características es el foco del manual ni de las evaluaciones."
+        }
+      ]
+    },
+    {
+      "question_id": "7355818c-9b18-617d-1a66-8e071c171ac1",
+      "source_hash": "a4d5af8fd401d27d1cb1e13b55324881",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um produto é vendido a R$ 100,00 com custo variável de R$ 60,00 por unidade. A empresa avalia dar 10% de desconto, mantendo o lucro total inalterado e os custos fixos constantes. Para isso, o volume de vendas precisaria aumentar em aproximadamente",
+        "options": [
+          "33,3%, porque a margem de contribuição cai de R$ 40 para R$ 30 por unidade",
+          "11,1%, porque a queda do preço de 100 para 90 exige reposição proporcional",
+          "10%, porque o desconto de 10% seria compensado por um aumento igual no volume",
+          "25%, porque o desconto de R$ 10 equivale a um quarto da margem de contribuição"
+        ],
+        "explanation": "Com o desconto, o preço cai para 90 e a margem de contribuição unitária passa de 40 para 30. Para manter o lucro total, é preciso vender 40 ÷ 30 = 1,333 vez o volume original: alta de 33,3%. Supor que 10% de desconto exigem 10% de volume ignora que o desconto sai integralmente da margem. Os valores 25% e 11,1% resultam de proporções sobre quantidades erradas (desconto sobre a margem ou sobre o novo preço)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A product sells for R$ 100.00 and has a variable cost of R$ 60.00 per unit. The company considers offering a 10% discount while keeping total profit unchanged and fixed costs constant. By approximately how much would sales volume have to increase?",
+          "options": [
+            "33.3%, because the contribution margin falls from R$ 40 to R$ 30 per unit",
+            "11.1%, because lowering the price from 100 to 90 requires a proportional increase",
+            "10%, because a 10% discount would be offset by an equal increase in volume",
+            "25%, because the R$ 10 discount equals one quarter of the contribution margin"
+          ],
+          "explanation": "The discount lowers the price to 90 and drops the unit contribution margin from 40 to 30. Keeping total profit unchanged requires sales of 40 ÷ 30 = 1.333 times the original volume, an increase of 33.3%. Assuming a 10% discount requires 10% more volume ignores that the entire discount comes out of the margin. The figures 25% and 11.1% use the wrong bases for comparison, dividing the discount by the margin or by the new price."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un producto se vende a R$ 100,00 y tiene un costo variable de R$ 60,00 por unidad. La empresa evalúa ofrecer un descuento del 10%, manteniendo sin cambios la ganancia total y los costos fijos. ¿Aproximadamente cuánto tendría que aumentar el volumen de ventas?",
+          "options": [
+            "33,3%, porque el margen de contribución baja de R$ 40 a R$ 30 por unidad",
+            "11,1%, porque la caída del precio de 100 a 90 exige un aumento proporcional",
+            "10%, porque el descuento del 10% se compensaría con un aumento igual del volumen",
+            "25%, porque el descuento de R$ 10 equivale a una cuarta parte del margen de contribución"
+          ],
+          "explanation": "El descuento baja el precio a 90 y reduce el margen de contribución unitario de 40 a 30. Para mantener la ganancia total, hay que vender 40 ÷ 30 = 1,333 veces el volumen original: un aumento del 33,3%. Suponer que un descuento del 10% exige un 10% más de volumen ignora que el descuento se resta por completo del margen. Los valores 25% y 11,1% se obtienen al emplear bases equivocadas: dividir el descuento por el margen o por el nuevo precio."
+        }
+      ]
+    },
+    {
+      "question_id": "7723a8f1-2382-69fc-c26e-0ed7ef891627",
+      "source_hash": "b25faac737c9680ded76211ccdd5fcac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma marca de roupas veicula na televisão o slogan 'Moda para todos os bolsos' e, no mesmo mês, publica no Instagram peças de luxo com a frase 'Exclusiva para poucos'. Na loja, os vendedores tratam clientes sem seguir nenhum roteiro. A principal falha de comunicação de marketing é a",
+        "options": [
+          "falta de segmentação, pois a empresa deveria atender um único público-alvo",
+          "escolha de mídia, pois a televisão não deve ser usada para divulgar marcas de moda",
+          "falta de integração, já que os canais passam mensagens inconsistentes sobre a marca",
+          "ausência de promoção de vendas, pois nenhuma ação oferece desconto ao cliente da loja"
+        ],
+        "explanation": "A comunicação integrada exige que propaganda, redes sociais e atendimento transmitam a mesma mensagem e imagem. O contraste entre popular e exclusivo, mais a falta de padrão nas lojas, confunde o público. Televisão pode divulgar moda, descontos não são condição de integração, e atender vários públicos é possível, desde que as mensagens sejam coerentes com o posicionamento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A fashion brand runs the TV slogan “Moda para todos os bolsos” (“Fashion for every budget”). In the same month, it posts luxury items on Instagram with the line “Exclusiva para poucos” (“Exclusive to a select few”). In stores, salespeople serve customers without any shared script. What is the main marketing communications failure?",
+          "options": [
+            "lack of segmentation, because the company should serve only one target audience",
+            "media choice, because television should not be used to advertise fashion brands",
+            "lack of integration, because the channels convey inconsistent messages about the brand",
+            "absence of sales promotion, because none of the activities offers store customers a discount"
+          ],
+          "explanation": "Integrated marketing communications requires advertising, social media, and customer service to convey a consistent message and image. The contrast between affordability and exclusivity, along with inconsistent in-store service, confuses the audience. Television can promote fashion, discounts are unnecessary for integration, and it is possible to serve different audiences if the messages are consistent with the positioning."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca de ropa difunde en televisión el eslogan «Moda para todos os bolsos» («Moda para todos los presupuestos»). Ese mismo mes publica prendas de lujo en Instagram con la frase «Exclusiva para poucos» («Exclusiva para unos pocos»). En la tienda, los vendedores atienden a los clientes sin seguir ningún guion. ¿Cuál es la principal falla de comunicación de marketing?",
+          "options": [
+            "falta de segmentación, porque la empresa debería atender a un solo público objetivo",
+            "elección de medios, porque la televisión no debe utilizarse para promocionar marcas de moda",
+            "falta de integración, porque los canales transmiten mensajes incoherentes sobre la marca",
+            "ausencia de promoción de ventas, porque ninguna acción ofrece un descuento al cliente de la tienda"
+          ],
+          "explanation": "La comunicación integrada exige que la publicidad, las redes sociales y el servicio al cliente transmitan un mensaje y una imagen coherentes. El contraste entre lo asequible y lo exclusivo, junto con la falta de criterios comunes en tienda, confunde al público. La televisión puede promocionar moda, los descuentos no son una condición para la integración y se puede atender a varios públicos siempre que los mensajes sean coherentes con el posicionamiento."
+        }
+      ]
+    },
+    {
+      "question_id": "7f8ba9fe-919e-8e09-63aa-13ff613b1085",
+      "source_hash": "95bf360e1676707fbbe270c2ebe7cf8b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma rede de varejo permite que o cliente veja o estoque de cada loja no aplicativo, compre pelo site e retire na loja mais próxima, devolva na loja um item comprado on-line e receba o mesmo preço e a mesma promoção em todos os canais, com estoque e cadastro integrados. Essa é uma estratégia",
+        "options": [
+          "de venda direta, que elimina o varejo físico e vende apenas por meio do site da empresa",
+          "de canal único, que concentra as vendas em uma só plataforma para simplificar a gestão",
+          "multicanal, que opera vários canais de forma independente, com estoques e preços separados",
+          "omnichannel, que integra canais físicos e digitais em uma experiência contínua para o cliente"
+        ],
+        "explanation": "Omnichannel integra os canais de modo que o cliente transite entre eles sem perda de continuidade: estoque, preço e cadastro unificados, retirada e devolução em qualquer ponto. No multicanal, os canais coexistem, mas funcionam isolados, com estoques e preços próprios. Canal único e venda direta não envolvem integração entre lojas e site, e a rede mantém lojas físicas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A retail chain lets customers check each store's inventory in the app, buy on the website and pick up at the closest store, return online purchases to a store, and find the same prices and promotions in all channels. Inventory and customer records are integrated. What strategy is this?",
+          "options": [
+            "a direct sales strategy, which eliminates physical retail and sells only on the company's website",
+            "a single-channel strategy, which puts all sales on one platform to simplify management",
+            "a multichannel strategy, which operates multiple channels independently, with separate inventories and prices",
+            "an omnichannel strategy, which integrates physical and digital channels into one continuous customer experience"
+          ],
+          "explanation": "Omnichannel integrates channels so customers can switch without disrupting their experience: inventory, pricing, and records are unified, and customers can pick up and return orders at any location. With multichannel, the channels coexist but operate independently, with their own inventory and prices. Single-channel and direct sales do not involve integration between stores and website, and the chain keeps its physical stores."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena minorista permite al cliente consultar en la aplicación el inventario de cada tienda, comprar por el sitio web y retirar el pedido en la tienda más cercana, devolver en tienda una compra en línea y acceder al mismo precio y las mismas promociones en todos los canales. El inventario y los registros de clientes están integrados. ¿Qué estrategia es?",
+          "options": [
+            "venta directa, que elimina el comercio físico y vende únicamente por el sitio web de la empresa",
+            "canal único, que concentra las ventas en una sola plataforma para simplificar la gestión",
+            "multicanal, que opera varios canales de manera independiente, con inventarios y precios separados",
+            "omnicanal, que integra los canales físicos y digitales en una experiencia continua para el cliente"
+          ],
+          "explanation": "La estrategia omnicanal integra los canales para que el cliente pueda pasar de uno a otro sin perder continuidad: se unifican el inventario, los precios y los registros, y se puede retirar o devolver en cualquier punto. En la multicanal, los canales coexisten, pero funcionan por separado con inventarios y precios propios. El canal único y la venta directa no integran las tiendas con el sitio web, y la cadena mantiene las tiendas físicas."
+        }
+      ]
+    },
+    {
+      "question_id": "cd9aa50f-4335-b560-fe34-7fef92cbf961",
+      "source_hash": "13a8922cb16e76df2938f20fe5fb265e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma fabricante de calçados tem uma proposta de tênis com solado reciclado. Antes de construir qualquer protótipo, calcula a projeção de vendas, o investimento necessário e a margem esperada, concluindo que o projeto é rentável. Considerando as etapas do desenvolvimento de novos produtos, a empresa executou a",
+        "options": [
+          "teste de mercado, que coloca o produto à venda em escala limitada para medir a reação do público",
+          "triagem de ideias, que descarta as que não combinam com os objetivos da empresa",
+          "geração de ideias, que busca fontes para obter propostas de produtos",
+          "análise comercial, que avalia vendas, custos e lucros projetados do conceito"
+        ],
+        "explanation": "A análise comercial revisa projeções de vendas, custos e lucro para decidir se o conceito vale seguir; em geral vem antes do desenvolvimento do protótipo. A geração de ideias é a fonte inicial, e a triagem filtra propostas incompatíveis, ambas anteriores ao cálculo. O teste de mercado ocorre depois do protótipo, com o produto já pronto, o que não é o caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A shoe manufacturer has an idea for sneakers with recycled soles. Before making a prototype, it projects sales and calculates the required investment and expected margin. It concludes that the project is profitable. Which stage of new product development has it completed?",
+          "options": [
+            "market testing, which sells the product on a limited scale to gauge audience response",
+            "idea screening, which eliminates ideas that do not fit the company's goals",
+            "idea generation, which looks for sources of product proposals",
+            "business analysis, which evaluates the concept's projected sales, costs, and profits"
+          ],
+          "explanation": "Business analysis reviews sales, cost, and profit projections to decide whether the concept is worth pursuing. It generally comes before prototype development. Idea generation provides the initial proposals and screening filters out incompatible proposals, both before these calculations. Market testing takes place after the prototype, when the product is ready, which is not the case here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de calzado tiene una propuesta de zapatillas con suela reciclada. Antes de construir un prototipo, calcula las ventas previstas, la inversión necesaria y el margen esperado. Concluye que el proyecto es rentable. ¿Qué etapa del desarrollo de nuevos productos ha realizado?",
+          "options": [
+            "prueba de mercado, que pone el producto a la venta a escala limitada para medir la reacción del público",
+            "selección de ideas, que descarta las que no concuerdan con los objetivos de la empresa",
+            "generación de ideas, que busca fuentes para obtener propuestas de productos",
+            "análisis comercial, que evalúa las proyecciones de ventas, costos y ganancias del concepto"
+          ],
+          "explanation": "El análisis comercial revisa las proyecciones de ventas, costos y ganancias para decidir si conviene seguir adelante con el concepto. En general precede al desarrollo del prototipo. La generación de ideas aporta las propuestas iniciales y la selección filtra las incompatibles, ambas antes de los cálculos. La prueba de mercado se realiza después del prototipo, cuando el producto ya está listo, lo que no sucede aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "5fd27c30-5d15-c1af-04fd-d6ea423e2201",
+      "source_hash": "7c05ed4432efe29376c480c759d2019d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma associação de moradores organiza protestos e campanhas contra uma rede de fast food que usa embalagens não recicláveis, exigindo mudanças. Esse movimento organizado de cidadãos para proteger direitos e interesses dos consumidores e do meio ambiente é conhecido como",
+        "options": [
+          "marketing de guerrilha, que usa ações criativas e de baixo custo para ganhar visibilidade",
+          "endomarketing, que cuida da comunicação e do engajamento dos próprios funcionários da empresa",
+          "consumerismo e ambientalismo, que pressionam as empresas por práticas mais responsáveis",
+          "marketing de relacionamento, que constrói vínculos duradouros e rentáveis com seus clientes"
+        ],
+        "explanation": "O consumerismo e o ambientalismo são movimentos de cidadãos e organizações que defendem direitos de consumidores e do ambiente, pressionando por mudanças nas práticas das empresas. Endomarketing é voltado ao público interno, marketing de relacionamento é iniciativa da empresa para reter clientes, e o de guerrilha é tática de comunicação da própria empresa; nenhum descreve a mobilização de moradores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A neighborhood association organizes protests and campaigns demanding that a fast-food chain stop using nonrecyclable packaging. What is this organized citizen movement to protect the rights and interests of consumers and the environment called?",
+          "options": [
+            "guerrilla marketing, which uses creative, inexpensive activities to gain visibility",
+            "internal marketing, which focuses on communication with and engagement of the company's staff",
+            "consumer advocacy and environmentalism, which pressure companies to adopt more responsible practices",
+            "relationship marketing, which builds lasting, profitable ties with customers"
+          ],
+          "explanation": "Consumer advocacy and environmentalism are movements of citizens and organizations that defend consumer and environmental rights and press businesses to change their practices. Internal marketing targets employees. Relationship marketing is a company initiative to retain customers, and guerrilla marketing is a communications tactic used by the company itself. None of these three describes residents' mobilization."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una asociación vecinal organiza protestas y campañas para exigir que una cadena de comida rápida cambie sus envases no reciclables. ¿Cómo se denomina este movimiento ciudadano organizado para proteger los derechos e intereses de los consumidores y del medio ambiente?",
+          "options": [
+            "marketing de guerrilla, que utiliza acciones creativas y de bajo costo para ganar visibilidad",
+            "endomarketing, que se ocupa de la comunicación y el compromiso del personal de la propia empresa",
+            "defensa del consumidor y ambientalismo, que presionan a las empresas para adoptar prácticas más responsables",
+            "marketing relacional, que construye vínculos duraderos y rentables con los clientes"
+          ],
+          "explanation": "La defensa del consumidor y el ambientalismo son movimientos de ciudadanos y organizaciones que protegen los derechos de los consumidores y el medio ambiente y presionan para cambiar las prácticas empresariales. El endomarketing se dirige al público interno. El marketing relacional es una iniciativa de la empresa para retener clientes y el de guerrilla es una táctica de comunicación de la propia empresa. Ninguno de los tres describe la movilización vecinal."
+        }
+      ]
+    },
+    {
+      "question_id": "b87fb6ac-c6b8-7555-0794-2da2beebfdcd",
+      "source_hash": "61760258edddea4b8333920c4cfd3243",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa de software de gestão para transportadoras mostra, em estudos de caso, que seu sistema reduz em média R$ 15.000 por mês os custos de combustível dos clientes. Define o preço mensal em R$ 4.000, bem acima do custo de desenvolvimento e do praticado por concorrentes simples, sustentando-se no ganho entregue. O método de precificação é",
+        "options": [
+          "de penetração, que adota preço baixo no início para conquistar rapidamente participação",
+          "baseado no valor percebido pelo cliente, que parte do benefício e não do custo",
+          "baseado na concorrência, que acompanha os preços praticados pelas empresas do setor",
+          "baseado no custo, que soma uma margem sobre os gastos de produção e desenvolvimento"
+        ],
+        "explanation": "Fixar o preço em função da economia ou do ganho percebido pelo cliente é precificação por valor. A baseada em custo parte de custos mais margem, o que não ocorre, já que o preço fica muito acima deles. A baseada na concorrência acompanha o mercado, e a empresa ficou acima dele. A penetração usaria preço baixo, o contrário do que foi feito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In case studies, a company that makes management software for carriers shows that its system cuts customers' fuel costs by an average of R$ 15,000 a month. It sets the monthly price at R$ 4,000, well above the development cost and what competitors with basic offerings charge. The price reflects the savings the software delivers. What pricing method is this?",
+          "options": [
+            "penetration pricing, which sets a low initial price to gain market share quickly",
+            "customer value-based pricing, which starts from the benefit rather than the cost",
+            "competition-based pricing, which follows prices charged by other businesses in the industry",
+            "cost-based pricing, which adds a margin to production and development expenses"
+          ],
+          "explanation": "Setting the price based on customer-perceived savings or gains is value-based pricing. Cost-based pricing starts from costs plus a margin, which is not what happened here since the price is well above costs. Competition-based pricing follows the market, while this company priced above it. Penetration pricing would use a low price, the opposite of the approach taken."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa de software de gestión para transportistas muestra en estudios de caso que su sistema reduce en un promedio de R$ 15.000 mensuales los costos de combustible de sus clientes. Fija el precio mensual en R$ 4.000, muy por encima del costo de desarrollo y de lo que cobran los competidores con ofertas básicas. El precio se apoya en el ahorro que proporciona el sistema. ¿Qué método de fijación de precios utiliza?",
+          "options": [
+            "de penetración, que adopta un precio bajo al inicio para ganar rápidamente cuota de mercado",
+            "basado en el valor percibido por el cliente, que parte del beneficio y no del costo",
+            "basado en la competencia, que sigue los precios que cobran las empresas del sector",
+            "basado en el costo, que suma un margen a los gastos de producción y desarrollo"
+          ],
+          "explanation": "Fijar el precio en función del ahorro o la ganancia que percibe el cliente es un método basado en el valor. La fijación basada en el costo parte de los costos más un margen. No es lo que sucede aquí, ya que el precio los supera ampliamente. La basada en la competencia sigue al mercado, mientras que la empresa fijó un precio superior. La penetración utilizaría un precio bajo, lo contrario de lo que se hizo."
+        }
+      ]
+    }
+  ]
+}

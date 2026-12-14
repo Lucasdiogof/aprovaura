@@ -1,0 +1,958 @@
+{
+  "batch_id": "work-espanhol-02",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Enunciado e alternativas preservados exatamente, explicações traduzidas para EN/ES. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada. Independent comparison of both localizations with source, including answer and distractor meanings. Prompts and alternatives verified byte-for-byte. Four wording edits across three IDs.",
+  "count": 22,
+  "translations_count": 44,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "822f70bd-fe7a-661b-a3eb-363f449a72de",
+      "source_hash": "a571ab2381d760ef6d37cae2672cb597",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Identificando a ideia central",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Aunque el teletrabajo permite ahorrar tiempo de transporte, muchos empleados dicen sentirse solos. Por eso, algunas empresas combinan días en casa con días en la oficina.' ¿Cuál es la idea central?",
+        "options": [
+          "Las empresas deberían limitar el teletrabajo.",
+          "Un modelo mixto equilibra ventajas y desventajas.",
+          "Ir a la oficina permite ahorrar más tiempo.",
+          "El teletrabajo hace que se sientan acompañados."
+        ],
+        "explanation": "O texto apresenta uma vantagem (tempo de transporte) e uma desvantagem (solidão) do teletrabalho e a solução mista adotada por empresas, o que resume a ideia do modelo misto. «Las empresas deberían limitar el teletrabajo» está errada: o texto não defende limitar o teletrabalho, e sim combiná-lo com dias de escritório. «Ir a la oficina permite ahorrar más tiempo» está errada: o texto diz o contrário, que o teletrabalho poupa tempo de deslocamento. «El teletrabajo hace que se sientan acompañados» está errada: os empregados dizem sentir-se sozinhos, não acompanhados."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Aunque el teletrabajo permite ahorrar tiempo de transporte, muchos empleados dicen sentirse solos. Por eso, algunas empresas combinan días en casa con días en la oficina.' ¿Cuál es la idea central?",
+          "options": [
+            "Las empresas deberían limitar el teletrabajo.",
+            "Un modelo mixto equilibra ventajas y desventajas.",
+            "Ir a la oficina permite ahorrar más tiempo.",
+            "El teletrabajo hace que se sientan acompañados."
+          ],
+          "explanation": "The text presents an advantage of remote work (less commuting time), a disadvantage (loneliness), and the hybrid arrangement adopted by companies. Together, these summarize the idea of the hybrid model. “Las empresas deberían limitar el teletrabajo” is incorrect because the text describes some companies combining remote work with days at the office. “Ir a la oficina permite ahorrar más tiempo” reverses the point: the text says remote work saves commuting time. “El teletrabajo hace que se sientan acompañados” is incorrect because the employees say they feel lonely."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Aunque el teletrabajo permite ahorrar tiempo de transporte, muchos empleados dicen sentirse solos. Por eso, algunas empresas combinan días en casa con días en la oficina.' ¿Cuál es la idea central?",
+          "options": [
+            "Las empresas deberían limitar el teletrabajo.",
+            "Un modelo mixto equilibra ventajas y desventajas.",
+            "Ir a la oficina permite ahorrar más tiempo.",
+            "El teletrabajo hace que se sientan acompañados."
+          ],
+          "explanation": "El texto presenta una ventaja del teletrabajo (el ahorro de tiempo de traslado), una desventaja (la soledad) y la solución híbrida que adoptan las empresas. En conjunto, estos elementos resumen la idea del modelo mixto. “Las empresas deberían limitar el teletrabajo” es incorrecta porque el texto describe cómo algunas empresas lo combinan con días de trabajo en la oficina. “Ir a la oficina permite ahorrar más tiempo” invierte la idea: el texto dice que el teletrabajo ahorra tiempo de traslado. “El teletrabajo hace que se sientan acompañados” es incorrecta porque los empleados dicen sentirse solos."
+        }
+      ]
+    },
+    {
+      "question_id": "8f07bf3b-7e4d-27c1-7073-d8e46b3dc431",
+      "source_hash": "491a244aa7266b7eeb2cf47adc37681e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Identificando a ideia central",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'Caminar treinta minutos al día mejora la salud del corazón, reduce el estrés y ayuda a dormir mejor. Por eso, los médicos recomiendan hacerlo todos los días.' ¿Cuál es la idea central del texto?",
+        "options": [
+          "El estrés solo aparece en personas mayores.",
+          "Los médicos prefieren los deportes de equipo.",
+          "Caminar a diario trae beneficios para la salud.",
+          "Dormir mejor evita problemas del corazón."
+        ],
+        "explanation": "O texto enumera benefícios de caminhar diariamente (coração, estresse, sono) e recomenda a prática; a ideia central é a de que caminhar diariamente traz benefícios para a saúde. «Los médicos prefieren los deportes de equipo» está errada: esportes de equipe não são citados. «Dormir mejor evita problemas del corazón» está errada: inverte e distorce a relação entre sono e coração. «El estrés solo aparece en personas mayores» está errada: o texto não restringe o estresse aos idosos."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Caminar treinta minutos al día mejora la salud del corazón, reduce el estrés y ayuda a dormir mejor. Por eso, los médicos recomiendan hacerlo todos los días.' ¿Cuál es la idea central del texto?",
+          "options": [
+            "El estrés solo aparece en personas mayores.",
+            "Los médicos prefieren los deportes de equipo.",
+            "Caminar a diario trae beneficios para la salud.",
+            "Dormir mejor evita problemas del corazón."
+          ],
+          "explanation": "The text lists the benefits of walking every day for heart health, stress and sleep, and recommends the practice. Its main idea is that daily walking has health benefits. “Los médicos prefieren los deportes de equipo” is incorrect because team sports are not mentioned. “Dormir mejor evita problemas del corazón” reverses and distorts the relationship between sleep and the heart. “El estrés solo aparece en personas mayores” is incorrect because the text does not suggest that stress affects only older people."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Caminar treinta minutos al día mejora la salud del corazón, reduce el estrés y ayuda a dormir mejor. Por eso, los médicos recomiendan hacerlo todos los días.' ¿Cuál es la idea central del texto?",
+          "options": [
+            "El estrés solo aparece en personas mayores.",
+            "Los médicos prefieren los deportes de equipo.",
+            "Caminar a diario trae beneficios para la salud.",
+            "Dormir mejor evita problemas del corazón."
+          ],
+          "explanation": "El texto enumera los beneficios de caminar a diario para el corazón, el estrés y el sueño, y recomienda esta práctica. Su idea central es que caminar todos los días beneficia la salud. “Los médicos prefieren los deportes de equipo” es incorrecta porque no se mencionan los deportes de equipo. “Dormir mejor evita problemas del corazón” invierte y distorsiona la relación entre el sueño y el corazón. “El estrés solo aparece en personas mayores” es incorrecta porque el texto no limita el estrés a las personas mayores."
+        }
+      ]
+    },
+    {
+      "question_id": "a672c61c-48b3-f8d1-57dd-a5a4910e1b50",
+      "source_hash": "1e5576f9fc4a5c8004e82b756ac90d0a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Identificando a ideia central",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'En muchas ciudades, los huertos urbanos están creciendo. Los vecinos cultivan verduras en terrazas y terrenos vacíos, comparten la cosecha y conocen mejor a sus vecinos.' ¿Qué idea resume mejor el texto?",
+        "options": [
+          "Los huertos urbanos son ilegales en las ciudades.",
+          "Los terrenos vacíos deben usarse solo para construir.",
+          "Cultivar en la ciudad mejora la comida y la convivencia.",
+          "Las verduras de la ciudad son más caras que las del campo."
+        ],
+        "explanation": "O texto fala das hortas urbanas, que fornecem verduras e aproximam os vizinhos: melhoram a alimentação e a convivência. «Los huertos urbanos son ilegales en las ciudades» está errada: a legalidade não é mencionada. «Las verduras de la ciudad son más caras que las del campo» está errada: não há comparação de preços. «Los terrenos vacíos deben usarse solo para construir» está errada: o texto mostra um uso positivo dos terrenos vazios, sem defender construção."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'En muchas ciudades, los huertos urbanos están creciendo. Los vecinos cultivan verduras en terrazas y terrenos vacíos, comparten la cosecha y conocen mejor a sus vecinos.' ¿Qué idea resume mejor el texto?",
+          "options": [
+            "Los huertos urbanos son ilegales en las ciudades.",
+            "Los terrenos vacíos deben usarse solo para construir.",
+            "Cultivar en la ciudad mejora la comida y la convivencia.",
+            "Las verduras de la ciudad son más caras que las del campo."
+          ],
+          "explanation": "The text describes urban gardens that provide vegetables and bring neighbors together, improving both their diet and their social ties. “Los huertos urbanos son ilegales en las ciudades” is incorrect because legality is not mentioned. “Las verduras de la ciudad son más caras que las del campo” is incorrect because there is no price comparison. “Los terrenos vacíos deben usarse solo para construir” is incorrect because the text illustrates a beneficial use of vacant lots and does not advocate construction."
+        },
+        {
+          "locale": "es",
+          "prompt": "'En muchas ciudades, los huertos urbanos están creciendo. Los vecinos cultivan verduras en terrazas y terrenos vacíos, comparten la cosecha y conocen mejor a sus vecinos.' ¿Qué idea resume mejor el texto?",
+          "options": [
+            "Los huertos urbanos son ilegales en las ciudades.",
+            "Los terrenos vacíos deben usarse solo para construir.",
+            "Cultivar en la ciudad mejora la comida y la convivencia.",
+            "Las verduras de la ciudad son más caras que las del campo."
+          ],
+          "explanation": "El texto describe huertos urbanos que aportan verduras y acercan a los vecinos, con lo que mejoran la alimentación y la convivencia. “Los huertos urbanos son ilegales en las ciudades” es incorrecta porque no se menciona la legalidad. “Las verduras de la ciudad son más caras que las del campo” es incorrecta porque no hay una comparación de precios. “Los terrenos vacíos deben usarse solo para construir” es incorrecta porque el texto muestra un uso positivo de los terrenos vacíos sin defender que se construya en ellos."
+        }
+      ]
+    },
+    {
+      "question_id": "a6fc3cf8-7c06-0cb9-b9a1-00054725b828",
+      "source_hash": "d22628599e3fd880ca302f46bba42aeb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Identificando a ideia central",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Muchos jóvenes pasan horas en las redes sociales sin darse cuenta. Poner límites de tiempo y apagar las notificaciones puede ayudarles a recuperar la concentración y a disfrutar más de otras actividades.' La idea central del texto es que",
+        "options": [
+          "las redes sociales deben desaparecer por completo",
+          "las notificaciones sirven para estudiar mejor",
+          "los jóvenes no pueden concentrarse en la escuela",
+          "controlar el uso de las redes mejora la atención"
+        ],
+        "explanation": "O texto propõe limitar o tempo e desligar notificações para recuperar o foco, que é a ideia central. «las redes sociales deben desaparecer por completo» está errada: não se defende o fim das redes, só o uso controlado. «los jóvenes no pueden concentrarse en la escuela» está errada: generaliza demais, o texto não diz que não conseguem se concentrar. «las notificaciones sirven para estudiar mejor» está errada: as notificações são tratadas como distração."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Muchos jóvenes pasan horas en las redes sociales sin darse cuenta. Poner límites de tiempo y apagar las notificaciones puede ayudarles a recuperar la concentración y a disfrutar más de otras actividades.' La idea central del texto es que",
+          "options": [
+            "las redes sociales deben desaparecer por completo",
+            "las notificaciones sirven para estudiar mejor",
+            "los jóvenes no pueden concentrarse en la escuela",
+            "controlar el uso de las redes mejora la atención"
+          ],
+          "explanation": "The text's central idea is to set time limits and turn off notifications to regain focus. “Las redes sociales deben desaparecer por completo” is incorrect because the text proposes controlling social media use and does not call for eliminating it. “Los jóvenes no pueden concentrarse en la escuela” overgeneralizes because the text does not say they are unable to focus. “Las notificaciones sirven para estudiar mejor” is incorrect because notifications are presented as a distraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Muchos jóvenes pasan horas en las redes sociales sin darse cuenta. Poner límites de tiempo y apagar las notificaciones puede ayudarles a recuperar la concentración y a disfrutar más de otras actividades.' La idea central del texto es que",
+          "options": [
+            "las redes sociales deben desaparecer por completo",
+            "las notificaciones sirven para estudiar mejor",
+            "los jóvenes no pueden concentrarse en la escuela",
+            "controlar el uso de las redes mejora la atención"
+          ],
+          "explanation": "La idea central del texto es limitar el tiempo y desactivar las notificaciones para recuperar la concentración. “Las redes sociales deben desaparecer por completo” es incorrecta porque se propone controlar su uso, sin pedir que se eliminen. “Los jóvenes no pueden concentrarse en la escuela” generaliza demasiado. El texto no dice que sean incapaces de concentrarse. “Las notificaciones sirven para estudiar mejor” es incorrecta porque las notificaciones se presentan como una distracción."
+        }
+      ]
+    },
+    {
+      "question_id": "f80ec1ab-9f1a-14fe-46ff-a79dafb6f3a9",
+      "source_hash": "65b3f0feecbe45bb6b0370f3290bc8a0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Identificando a ideia central",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Leer en voz alta a los niños, aunque todavía no sepan leer, amplía su vocabulario y despierta el gusto por los libros. Además, crea un momento de unión entre padres e hijos.' ¿Cuál es la idea principal?",
+        "options": [
+          "Los niños deben aprender a leer antes de escuchar cuentos.",
+          "Los padres leen mejor que los profesores en la escuela.",
+          "Los libros infantiles son mejores que los videojuegos.",
+          "Leer a los niños favorece su lenguaje y su vínculo familiar."
+        ],
+        "explanation": "O texto sustenta que ler em voz alta amplia o vocabulário, desperta o gosto pelos livros e une pais e filhos. «Los niños deben aprender a leer antes de escuchar cuentos» está errada: o texto diz o contrário, que isso vale 'aunque todavía no sepan leer'. «Los libros infantiles son mejores que los videojuegos» está errada: não há comparação com videogames. «Los padres leen mejor que los profesores en la escuela» está errada: professores não são mencionados."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Leer en voz alta a los niños, aunque todavía no sepan leer, amplía su vocabulario y despierta el gusto por los libros. Además, crea un momento de unión entre padres e hijos.' ¿Cuál es la idea principal?",
+          "options": [
+            "Los niños deben aprender a leer antes de escuchar cuentos.",
+            "Los padres leen mejor que los profesores en la escuela.",
+            "Los libros infantiles son mejores que los videojuegos.",
+            "Leer a los niños favorece su lenguaje y su vínculo familiar."
+          ],
+          "explanation": "The text argues that reading aloud expands vocabulary, fosters a love of books and brings parents and children closer. “Los niños deben aprender a leer antes de escuchar cuentos” is incorrect because the text says this is true “aunque todavía no sepan leer.” “Los libros infantiles son mejores que los videojuegos” is incorrect because the text makes no comparison with video games. “Los padres leen mejor que los profesores en la escuela” is incorrect because teachers are not mentioned."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Leer en voz alta a los niños, aunque todavía no sepan leer, amplía su vocabulario y despierta el gusto por los libros. Además, crea un momento de unión entre padres e hijos.' ¿Cuál es la idea principal?",
+          "options": [
+            "Los niños deben aprender a leer antes de escuchar cuentos.",
+            "Los padres leen mejor que los profesores en la escuela.",
+            "Los libros infantiles son mejores que los videojuegos.",
+            "Leer a los niños favorece su lenguaje y su vínculo familiar."
+          ],
+          "explanation": "El texto sostiene que leer en voz alta amplía el vocabulario, despierta el gusto por los libros y une a padres e hijos. “Los niños deben aprender a leer antes de escuchar cuentos” es incorrecta porque el texto dice que esto vale “aunque todavía no sepan leer”. “Los libros infantiles son mejores que los videojuegos” es incorrecta porque no hay una comparación con los videojuegos. “Los padres leen mejor que los profesores en la escuela” es incorrecta porque no se menciona a los docentes."
+        }
+      ]
+    },
+    {
+      "question_id": "0038a962-9b16-80ad-23b4-9ad728a8a20c",
+      "source_hash": "55ddd3577fd33fec8a55c4a977e06adb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "— ¿Y si vamos al cine esta noche? — ¡Buena idea! ¿A qué hora quedamos? La primera frase tiene la función de",
+        "options": [
+          "expresar una queja",
+          "dar una orden",
+          "hacer una sugerencia",
+          "pedir una disculpa"
+        ],
+        "explanation": "'¿Y si vamos...?' é fórmula comum para sugerir um programa, e a resposta '¡Buena idea!' confirma a aceitação. «dar una orden» está errada: não é ordem, é proposta aberta. «pedir una disculpa» está errada: ninguém pede desculpas. «expresar una queja» está errada: o tom é positivo, sem reclamação."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "— ¿Y si vamos al cine esta noche? — ¡Buena idea! ¿A qué hora quedamos? La primera frase tiene la función de",
+          "options": [
+            "expresar una queja",
+            "dar una orden",
+            "hacer una sugerencia",
+            "pedir una disculpa"
+          ],
+          "explanation": "“¿Y si vamos...?” is a common way to suggest an activity, and “¡Buena idea!” confirms that the other speaker accepts. “Dar una orden” is incorrect because the speaker makes an open suggestion and gives no order. “Pedir una disculpa” is incorrect because neither speaker apologizes. “Expresar una queja” is incorrect because the tone is positive and there is no complaint."
+        },
+        {
+          "locale": "es",
+          "prompt": "— ¿Y si vamos al cine esta noche? — ¡Buena idea! ¿A qué hora quedamos? La primera frase tiene la función de",
+          "options": [
+            "expresar una queja",
+            "dar una orden",
+            "hacer una sugerencia",
+            "pedir una disculpa"
+          ],
+          "explanation": "“¿Y si vamos...?” es una fórmula habitual para sugerir una actividad, y “¡Buena idea!” confirma que la otra persona acepta. “Dar una orden” es incorrecta porque se trata de una propuesta abierta y no de una orden. “Pedir una disculpa” es incorrecta porque nadie se disculpa. “Expresar una queja” es incorrecta porque el tono es positivo y no hay ninguna queja."
+        }
+      ]
+    },
+    {
+      "question_id": "121e725c-57ec-9962-5b14-6dc7551925f2",
+      "source_hash": "d2522f861a770a650596a461318f5155",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "— ¿Le importaría abrir la ventana? — En absoluto, ahora mismo la abro. ¿Qué significa 'en absoluto' en esta respuesta?",
+        "options": [
+          "De ninguna manera lo haré",
+          "No me importa; con gusto",
+          "Eso depende del clima",
+          "Sí me importa mucho"
+        ],
+        "explanation": "A pergunta '¿Le importaría...?' equivale a 'você se importaria?'. Na resposta, 'en absoluto' é uma negação enfática do verbo 'importar': 'de modo algum me importo', ou seja, aceita o pedido, o que 'ahora mismo la abro' confirma. «De ninguna manera lo haré» está errada: seria recusa, mas ele diz que vai abrir. «Sí me importa mucho» está errada: contradiz a continuação da resposta. «Eso depende del clima» está errada: o clima não é mencionado. Cuidado: 'en absoluto' nega o verbo da pergunta, não a ação de abrir."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "— ¿Le importaría abrir la ventana? — En absoluto, ahora mismo la abro. ¿Qué significa 'en absoluto' en esta respuesta?",
+          "options": [
+            "De ninguna manera lo haré",
+            "No me importa; con gusto",
+            "Eso depende del clima",
+            "Sí me importa mucho"
+          ],
+          "explanation": "“¿Le importaría...?” is equivalent to “Would you mind?” In the reply, “en absoluto” emphatically negates “importar,” meaning “I don't mind at all.” It accepts the request, as “ahora mismo la abro” confirms. “De ninguna manera lo haré” would be a refusal, but the speaker says they will open it. “Sí me importa mucho” contradicts the rest of the reply. “Eso depende del clima” is incorrect because the weather is not mentioned. Remember that “en absoluto” negates the verb in the question rather than the action of opening the window."
+        },
+        {
+          "locale": "es",
+          "prompt": "— ¿Le importaría abrir la ventana? — En absoluto, ahora mismo la abro. ¿Qué significa 'en absoluto' en esta respuesta?",
+          "options": [
+            "De ninguna manera lo haré",
+            "No me importa; con gusto",
+            "Eso depende del clima",
+            "Sí me importa mucho"
+          ],
+          "explanation": "“¿Le importaría...?” pregunta si la acción le causaría alguna molestia. En la respuesta, “en absoluto” es una negación enfática del verbo “importar”. Equivale a “no me importa en absoluto”, de modo que acepta el pedido, como confirma “ahora mismo la abro”. “De ninguna manera lo haré” sería una negativa, pero la persona dice que va a abrir la ventana. “Sí me importa mucho” contradice el resto de la respuesta. “Eso depende del clima” es incorrecta porque no se menciona el clima. Recuerda que “en absoluto” niega el verbo de la pregunta y no la acción de abrir."
+        }
+      ]
+    },
+    {
+      "question_id": "405deb97-03da-23ae-21cd-2a8b6f2f54f6",
+      "source_hash": "232c301271b3272f620accd48b6b96a5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "— Perdone, ¿podría decirme dónde está la farmacia? — Claro, siga recto y gire a la derecha en el semáforo. ¿Qué hace la primera persona en este diálogo?",
+        "options": [
+          "Pide una indicación de lugar",
+          "Ofrece ayuda a un turista",
+          "Se queja de un servicio",
+          "Invita a su amigo a un café"
+        ],
+        "explanation": "'Perdone, ¿podría decirme dónde está...?' é a fórmula educada para pedir uma direção. «Ofrece ayuda a un turista» está errada: quem orienta é a segunda pessoa, não a primeira. «Se queja de un servicio» está errada: não há reclamação. «Invita a su amigo a un café» está errada: não existe convite nem café no diálogo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "— Perdone, ¿podría decirme dónde está la farmacia? — Claro, siga recto y gire a la derecha en el semáforo. ¿Qué hace la primera persona en este diálogo?",
+          "options": [
+            "Pide una indicación de lugar",
+            "Ofrece ayuda a un turista",
+            "Se queja de un servicio",
+            "Invita a su amigo a un café"
+          ],
+          "explanation": "“Perdone, ¿podría decirme dónde está...?” is a polite way to ask for directions. “Ofrece ayuda a un turista” is incorrect because the second speaker gives the directions. “Se queja de un servicio” is incorrect because there is no complaint. “Invita a su amigo a un café” is incorrect because the dialogue mentions neither an invitation nor coffee."
+        },
+        {
+          "locale": "es",
+          "prompt": "— Perdone, ¿podría decirme dónde está la farmacia? — Claro, siga recto y gire a la derecha en el semáforo. ¿Qué hace la primera persona en este diálogo?",
+          "options": [
+            "Pide una indicación de lugar",
+            "Ofrece ayuda a un turista",
+            "Se queja de un servicio",
+            "Invita a su amigo a un café"
+          ],
+          "explanation": "“Perdone, ¿podría decirme dónde está...?” es una fórmula cortés para pedir indicaciones. “Ofrece ayuda a un turista” es incorrecta porque quien da las indicaciones es la segunda persona. “Se queja de un servicio” es incorrecta porque no hay ninguna queja. “Invita a su amigo a un café” es incorrecta porque en el diálogo no hay una invitación ni se menciona un café."
+        }
+      ]
+    },
+    {
+      "question_id": "6abe25aa-5d13-9dd9-9ff2-0804b90f986e",
+      "source_hash": "208185046b81528304aa63759986ad7c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "— Lo siento mucho, no puedo ir a tu fiesta mañana. — No pasa nada, otro día será. En este diálogo, la expresión 'no pasa nada' sirve para",
+        "options": [
+          "avisar de un accidente grave",
+          "pedir permiso para salir",
+          "quitar importancia a una disculpa",
+          "rechazar una invitación con enojo"
+        ],
+        "explanation": "'No pasa nada' é usada para dizer 'não tem problema', aceitando a desculpa e minimizando o ocorrido. «rechazar una invitación con enojo» está errada: não há raiva, a resposta é amável ('otro día será'). «pedir permiso para salir» está errada: ninguém pede permissão. «avisar de un accidente grave» está errada: a expressão não anuncia acidente, apenas tranquiliza."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "— Lo siento mucho, no puedo ir a tu fiesta mañana. — No pasa nada, otro día será. En este diálogo, la expresión 'no pasa nada' sirve para",
+          "options": [
+            "avisar de un accidente grave",
+            "pedir permiso para salir",
+            "quitar importancia a una disculpa",
+            "rechazar una invitación con enojo"
+          ],
+          "explanation": "“No pasa nada” means “no problem.” It accepts the apology and downplays what happened. “Rechazar una invitación con enojo” is incorrect because the reply is kind (“otro día será”) and shows no anger. “Pedir permiso para salir” is incorrect because no one asks for permission. “Avisar de un accidente grave” is incorrect because the speaker simply reassures the other person, without announcing an accident."
+        },
+        {
+          "locale": "es",
+          "prompt": "— Lo siento mucho, no puedo ir a tu fiesta mañana. — No pasa nada, otro día será. En este diálogo, la expresión 'no pasa nada' sirve para",
+          "options": [
+            "avisar de un accidente grave",
+            "pedir permiso para salir",
+            "quitar importancia a una disculpa",
+            "rechazar una invitación con enojo"
+          ],
+          "explanation": "“No pasa nada” equivale a “no hay problema”. Sirve para aceptar la disculpa y restarle importancia a lo ocurrido. “Rechazar una invitación con enojo” es incorrecta porque la respuesta es amable (“otro día será”) y no expresa enojo. “Pedir permiso para salir” es incorrecta porque nadie pide permiso. “Avisar de un accidente grave” es incorrecta porque la expresión solo tranquiliza a la otra persona y no anuncia ningún accidente."
+        }
+      ]
+    },
+    {
+      "question_id": "a121aa57-af24-3b0a-9f36-5a3b505ba4b8",
+      "source_hash": "19bcd377bd834ce67d74d8b29b8bf577",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "— Deberías llevar paraguas, está nublado. — Gracias, pero ya lo metí en la mochila. ¿Cuál es la descripción correcta del intercambio?",
+        "options": [
+          "Uno da una orden y el otro la ignora.",
+          "Uno da un consejo y el otro lo rechaza con enojo.",
+          "Uno pide un favor y el otro ofrece su paraguas.",
+          "Uno da un consejo y el otro ya estaba preparado."
+        ],
+        "explanation": "'Deberías + infinitivo' é conselho, e a resposta mostra que o outro já tinha guardado o guarda-chuva, agradecendo. «Uno da una orden y el otro la ignora» está errada: não é ordem e não é ignorada. «Uno pide un favor y el otro ofrece su paraguas» está errada: ninguém pede favor nem oferece o guarda-chuva a outrem. «Uno da un consejo y el otro lo rechaza con enojo» está errada: a recusa é só porque já está preparado, e o tom é de agradecimento, não de raiva."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "— Deberías llevar paraguas, está nublado. — Gracias, pero ya lo metí en la mochila. ¿Cuál es la descripción correcta del intercambio?",
+          "options": [
+            "Uno da una orden y el otro la ignora.",
+            "Uno da un consejo y el otro lo rechaza con enojo.",
+            "Uno pide un favor y el otro ofrece su paraguas.",
+            "Uno da un consejo y el otro ya estaba preparado."
+          ],
+          "explanation": "“Deberías + infinitivo” expresses advice. The other person says thanks and explains that they already packed an umbrella. “Uno da una orden y el otro la ignora” is incorrect because the advice is not an order and the listener does not ignore it. “Uno pide un favor y el otro ofrece su paraguas” is incorrect because no one asks a favor or offers anyone an umbrella. “Uno da un consejo y el otro lo rechaza con enojo” is incorrect because the listener declines only because they are already prepared, and their tone is grateful rather than angry."
+        },
+        {
+          "locale": "es",
+          "prompt": "— Deberías llevar paraguas, está nublado. — Gracias, pero ya lo metí en la mochila. ¿Cuál es la descripción correcta del intercambio?",
+          "options": [
+            "Uno da una orden y el otro la ignora.",
+            "Uno da un consejo y el otro lo rechaza con enojo.",
+            "Uno pide un favor y el otro ofrece su paraguas.",
+            "Uno da un consejo y el otro ya estaba preparado."
+          ],
+          "explanation": "“Deberías + infinitivo” expresa un consejo. La otra persona da las gracias y dice que ya guardó el paraguas. “Uno da una orden y el otro la ignora” es incorrecta porque no se da una orden y el oyente no ignora el consejo. “Uno pide un favor y el otro ofrece su paraguas” es incorrecta porque nadie pide un favor ni le ofrece su paraguas a otra persona. “Uno da un consejo y el otro lo rechaza con enojo” es incorrecta porque el oyente solo lo rechaza porque ya está preparado, y su tono es de agradecimiento, no de enojo."
+        }
+      ]
+    },
+    {
+      "question_id": "e218224d-baae-e901-e077-cd0defebfb4e",
+      "source_hash": "a8f0f2949c3c5de4ea25a7b7112e87d8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Modismos comuns",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Cuando decimos que alguien \"está en Babia\", queremos decir que",
+        "options": [
+          "está enfermo y necesita descansar varios días en su casa",
+          "tiene mucha prisa por llegar a un lugar a la hora prevista",
+          "está distraído y no presta atención a lo que pasa a su alrededor",
+          "viaja con frecuencia a otros países por motivos de trabajo"
+        ],
+        "explanation": "\"Estar en Babia\" es una expresión coloquial que significa estar distraído, ausente, sin enterarse de lo que pasa. Por que as demais estão erradas: \"viaja con frecuencia a otros países por motivos de trabajo\": Los viajes no tienen relación con el modismo, que es figurado. \"tiene mucha prisa por llegar a un lugar a la hora prevista\": La prisa se expresa con otras fórmulas; aquí se habla de distracción. \"está enfermo y necesita descansar varios días en su casa\": La enfermedad no forma parte del sentido del modismo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Cuando decimos que alguien \"está en Babia\", queremos decir que",
+          "options": [
+            "está enfermo y necesita descansar varios días en su casa",
+            "tiene mucha prisa por llegar a un lugar a la hora prevista",
+            "está distraído y no presta atención a lo que pasa a su alrededor",
+            "viaja con frecuencia a otros países por motivos de trabajo"
+          ],
+          "explanation": "“Estar en Babia” is a colloquial expression that means being distracted, mentally absent or unaware of what is going on. “Viaja con frecuencia a otros países por motivos de trabajo” is incorrect because travel has nothing to do with this figurative idiom. “Tiene mucha prisa por llegar a un lugar a la hora prevista” is incorrect because haste is expressed in other ways and the idiom describes distraction. “Está enfermo y necesita descansar varios días en su casa” is incorrect because illness is not part of the idiom's meaning."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuando decimos que alguien \"está en Babia\", queremos decir que",
+          "options": [
+            "está enfermo y necesita descansar varios días en su casa",
+            "tiene mucha prisa por llegar a un lugar a la hora prevista",
+            "está distraído y no presta atención a lo que pasa a su alrededor",
+            "viaja con frecuencia a otros países por motivos de trabajo"
+          ],
+          "explanation": "“Estar en Babia” es una expresión coloquial que significa estar distraído, ausente o sin enterarse de lo que pasa. “Viaja con frecuencia a otros países por motivos de trabajo” es incorrecta porque los viajes no guardan relación con el modismo, que es figurado. “Tiene mucha prisa por llegar a un lugar a la hora prevista” es incorrecta porque la prisa se expresa con otras fórmulas y aquí se habla de distracción. “Está enfermo y necesita descansar varios días en su casa” es incorrecta porque la enfermedad no forma parte del significado del modismo."
+        }
+      ]
+    },
+    {
+      "question_id": "505cad1f-9951-27bd-26f0-bd079d429f94",
+      "source_hash": "7dc9e95bac161f2e7ae413185c0defab",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Un fuerte temporal dejó sin luz a unas 3.000 familias en la costa. Las autoridades informaron de que la electricidad volverá a funcionar en 24 horas.' Según la noticia, ¿qué esperan las autoridades?",
+        "options": [
+          "Que la luz vuelva en un día",
+          "Que las familias dejen la costa",
+          "Que 24 familias recuperen la luz",
+          "Que el temporal dure tres días"
+        ],
+        "explanation": "A notícia diz que a eletricidade 'volverá a funcionar en 24 horas', ou seja, em um dia. «Que el temporal dure tres días» está errada: o número 3.000 se refere às famílias, não a dias. «Que las familias dejen la costa» está errada: não se fala em evacuação. «Que 24 familias recuperen la luz» está errada: confunde 24 horas com 24 famílias; são cerca de 3.000 famílias afetadas."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Un fuerte temporal dejó sin luz a unas 3.000 familias en la costa. Las autoridades informaron de que la electricidad volverá a funcionar en 24 horas.' Según la noticia, ¿qué esperan las autoridades?",
+          "options": [
+            "Que la luz vuelva en un día",
+            "Que las familias dejen la costa",
+            "Que 24 familias recuperen la luz",
+            "Que el temporal dure tres días"
+          ],
+          "explanation": "The report says the power “volverá a funcionar en 24 horas,” meaning in one day. “Que el temporal dure tres días” is incorrect because 3,000 refers to families, rather than to a number of days. “Que las familias dejen la costa” is incorrect because the report does not mention an evacuation. “Que 24 familias recuperen la luz” confuses 24 hours with 24 families. About 3,000 families were affected."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Un fuerte temporal dejó sin luz a unas 3.000 familias en la costa. Las autoridades informaron de que la electricidad volverá a funcionar en 24 horas.' Según la noticia, ¿qué esperan las autoridades?",
+          "options": [
+            "Que la luz vuelva en un día",
+            "Que las familias dejen la costa",
+            "Que 24 familias recuperen la luz",
+            "Que el temporal dure tres días"
+          ],
+          "explanation": "La noticia dice que la electricidad “volverá a funcionar en 24 horas”, es decir, en un día. “Que el temporal dure tres días” es incorrecta porque 3.000 se refiere a las familias y no a una cantidad de días. “Que las familias dejen la costa” es incorrecta porque no se menciona una evacuación. “Que 24 familias recuperen la luz” confunde 24 horas con 24 familias. Las familias afectadas son unas 3.000."
+        }
+      ]
+    },
+    {
+      "question_id": "65f83373-b96e-3aee-42f2-187cc216e8de",
+      "source_hash": "9c39a325cae4ece0a82c11c58e079495",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'El Ayuntamiento anunció que ampliará el servicio de bicicletas públicas con 500 unidades más. Según el concejal, la medida busca reducir el tráfico en el centro.' ¿Cuál es el propósito de la medida, según el texto?",
+        "options": [
+          "Vender bicicletas a los turistas",
+          "Disminuir la circulación de vehículos en el centro",
+          "Cerrar las calles del centro a los peatones",
+          "Aumentar el precio del transporte público"
+        ],
+        "explanation": "O concejal afirma que a medida 'busca reducir el tráfico en el centro', ou seja, diminuir a circulação de veículos. «Aumentar el precio del transporte público» está errada: não se fala de tarifas. «Cerrar las calles del centro a los peatones» está errada: não há fechamento de ruas. «Vender bicicletas a los turistas» está errada: as bicicletas são de serviço público, não são vendidas."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'El Ayuntamiento anunció que ampliará el servicio de bicicletas públicas con 500 unidades más. Según el concejal, la medida busca reducir el tráfico en el centro.' ¿Cuál es el propósito de la medida, según el texto?",
+          "options": [
+            "Vender bicicletas a los turistas",
+            "Disminuir la circulación de vehículos en el centro",
+            "Cerrar las calles del centro a los peatones",
+            "Aumentar el precio del transporte público"
+          ],
+          "explanation": "The council member says the measure “busca reducir el tráfico en el centro,” meaning that it aims to reduce vehicle traffic. “Aumentar el precio del transporte público” is incorrect because fares are not mentioned. “Cerrar las calles del centro a los peatones” is incorrect because no street closures are mentioned. “Vender bicicletas a los turistas” is incorrect because the bicycles are part of a public service and are not for sale."
+        },
+        {
+          "locale": "es",
+          "prompt": "'El Ayuntamiento anunció que ampliará el servicio de bicicletas públicas con 500 unidades más. Según el concejal, la medida busca reducir el tráfico en el centro.' ¿Cuál es el propósito de la medida, según el texto?",
+          "options": [
+            "Vender bicicletas a los turistas",
+            "Disminuir la circulación de vehículos en el centro",
+            "Cerrar las calles del centro a los peatones",
+            "Aumentar el precio del transporte público"
+          ],
+          "explanation": "El concejal afirma que la medida “busca reducir el tráfico en el centro”, es decir, disminuir la circulación de vehículos. “Aumentar el precio del transporte público” es incorrecta porque no se habla de tarifas. “Cerrar las calles del centro a los peatones” es incorrecta porque no hay un cierre de calles. “Vender bicicletas a los turistas” es incorrecta porque las bicicletas son de un servicio público y no se venden."
+        }
+      ]
+    },
+    {
+      "question_id": "c5e9d6c0-e155-8499-44c9-e1ff3e760da7",
+      "source_hash": "6a015d9ac81f7e827d92948320762d80",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Los vecinos denuncian que la fábrica vierte residuos al río, pero la empresa asegura que cumple las normas. El caso será revisado por una comisión independiente la próxima semana.' ¿Qué postura adopta el texto?",
+        "options": [
+          "Ignora a los vecinos y solo cita a la empresa.",
+          "Condena a la fábrica y pide su cierre inmediato.",
+          "Defiende a la empresa y acusa a los vecinos.",
+          "Presenta ambas versiones y anuncia una revisión externa."
+        ],
+        "explanation": "O texto expõe a denúncia dos moradores, a defesa da empresa e a revisão por comissão independente, mostrando as duas versões. «Defiende a la empresa y acusa a los vecinos» está errada: não há defesa nem acusação do jornal. «Condena a la fábrica y pide su cierre inmediato» está errada: não pede fechamento. «Ignora a los vecinos y solo cita a la empresa» está errada: os moradores são citados no início do texto."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Los vecinos denuncian que la fábrica vierte residuos al río, pero la empresa asegura que cumple las normas. El caso será revisado por una comisión independiente la próxima semana.' ¿Qué postura adopta el texto?",
+          "options": [
+            "Ignora a los vecinos y solo cita a la empresa.",
+            "Condena a la fábrica y pide su cierre inmediato.",
+            "Defiende a la empresa y acusa a los vecinos.",
+            "Presenta ambas versiones y anuncia una revisión externa."
+          ],
+          "explanation": "The text presents the residents' complaint, the company's defense and the review by an independent committee, showing both sides. “Defiende a la empresa y acusa a los vecinos” is incorrect because the newspaper neither defends the company nor accuses the residents. “Condena a la fábrica y pide su cierre inmediato” is incorrect because it does not call for a shutdown. “Ignora a los vecinos y solo cita a la empresa” is incorrect because the residents’ complaint is reported at the beginning."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Los vecinos denuncian que la fábrica vierte residuos al río, pero la empresa asegura que cumple las normas. El caso será revisado por una comisión independiente la próxima semana.' ¿Qué postura adopta el texto?",
+          "options": [
+            "Ignora a los vecinos y solo cita a la empresa.",
+            "Condena a la fábrica y pide su cierre inmediato.",
+            "Defiende a la empresa y acusa a los vecinos.",
+            "Presenta ambas versiones y anuncia una revisión externa."
+          ],
+          "explanation": "El texto presenta la denuncia de los vecinos, la defensa de la empresa y la revisión por una comisión independiente, mostrando las dos versiones. “Defiende a la empresa y acusa a los vecinos” es incorrecta porque el periódico no defiende a la empresa ni acusa a los vecinos. “Condena a la fábrica y pide su cierre inmediato” es incorrecta porque el texto no pide el cierre. “Ignora a los vecinos y solo cita a la empresa” es incorrecta porque se cita a los vecinos al principio."
+        }
+      ]
+    },
+    {
+      "question_id": "dbec223a-fa4f-00cf-928b-28cfc09fe4ff",
+      "source_hash": "032acb5973623658cb1a520d6681adbb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Titular: 'Inauguran una biblioteca gratuita en el barrio de San Pedro'. Cuerpo: 'Más de doscientos vecinos asistieron ayer a la apertura. La biblioteca tendrá 5.000 libros y abrirá de martes a sábado.' ¿Qué informa principalmente la noticia?",
+        "options": [
+          "La apertura de una biblioteca en el barrio",
+          "La donación de cinco mil libros por los vecinos",
+          "El cambio de horario de la biblioteca local",
+          "La ampliación de una biblioteca del barrio"
+        ],
+        "explanation": "'Inauguran' e 'apertura' mostram que a notícia informa a abertura de uma biblioteca nova no bairro. «La ampliación de una biblioteca del barrio» está errada: o texto fala de inauguração, não de ampliação de uma biblioteca já existente. «El cambio de horario de la biblioteca local» está errada: o horário (terça a sábado) é só detalhe. «La donación de cinco mil libros por los vecinos» está errada: os 5.000 livros são o acervo da biblioteca, não uma doação dos vizinhos, que apenas assistiram à abertura."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Titular: 'Inauguran una biblioteca gratuita en el barrio de San Pedro'. Cuerpo: 'Más de doscientos vecinos asistieron ayer a la apertura. La biblioteca tendrá 5.000 libros y abrirá de martes a sábado.' ¿Qué informa principalmente la noticia?",
+          "options": [
+            "La apertura de una biblioteca en el barrio",
+            "La donación de cinco mil libros por los vecinos",
+            "El cambio de horario de la biblioteca local",
+            "La ampliación de una biblioteca del barrio"
+          ],
+          "explanation": "“Inauguran” and “apertura” show that the news report announces the opening of a new library in the neighborhood. “La ampliación de una biblioteca del barrio” is incorrect because the text describes an opening rather than the expansion of an existing library. “El cambio de horario de la biblioteca local” is incorrect because the schedule, Tuesday through Saturday, is just a detail. “La donación de cinco mil libros por los vecinos” is incorrect because the 5,000 books are the library's collection and were not donated by the residents, who simply attended the opening."
+        },
+        {
+          "locale": "es",
+          "prompt": "Titular: 'Inauguran una biblioteca gratuita en el barrio de San Pedro'. Cuerpo: 'Más de doscientos vecinos asistieron ayer a la apertura. La biblioteca tendrá 5.000 libros y abrirá de martes a sábado.' ¿Qué informa principalmente la noticia?",
+          "options": [
+            "La apertura de una biblioteca en el barrio",
+            "La donación de cinco mil libros por los vecinos",
+            "El cambio de horario de la biblioteca local",
+            "La ampliación de una biblioteca del barrio"
+          ],
+          "explanation": "“Inauguran” y “apertura” muestran que la noticia anuncia la apertura de una nueva biblioteca en el barrio. “La ampliación de una biblioteca del barrio” es incorrecta porque el texto habla de una inauguración y no de ampliar una biblioteca ya existente. “El cambio de horario de la biblioteca local” es incorrecta porque el horario, de martes a sábado, es solo un detalle. “La donación de cinco mil libros por los vecinos” es incorrecta porque los 5.000 libros forman la colección de la biblioteca y no fueron donados por los vecinos, quienes solo asistieron a la apertura."
+        }
+      ]
+    },
+    {
+      "question_id": "fb939607-7c5b-539a-8e35-a2dae6add0da",
+      "source_hash": "07bb8bbb57d69dc91728e8173a87859c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Titular: 'Récord de visitantes en el museo de ciencias'. Texto: 'El museo recibió 120.000 personas en 2024, un 15 % más que el año anterior. Los talleres para niños fueron la actividad más popular.' ¿Qué dato aparece en el texto?",
+        "options": [
+          "El museo recibió 150.000 personas durante 2024.",
+          "Los talleres para adultos fueron los más populares.",
+          "El número de visitantes subió un 15 % en 2024.",
+          "Los visitantes bajaron un 15 % respecto a 2023."
+        ],
+        "explanation": "O texto informa que o museu recebeu 120.000 pessoas em 2024, 15 % mais que no ano anterior; logo, os visitantes aumentaram 15 %. «El museo recibió 150.000 personas durante 2024» está errada: troca o número de visitantes (120.000). «Los talleres para adultos fueron los más populares» está errada: a atividade mais popular foi a oficina para crianças, não para adultos. «Los visitantes bajaron un 15 % respecto a 2023» está errada: inverte o sentido da variação, pois houve aumento e não queda."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Titular: 'Récord de visitantes en el museo de ciencias'. Texto: 'El museo recibió 120.000 personas en 2024, un 15 % más que el año anterior. Los talleres para niños fueron la actividad más popular.' ¿Qué dato aparece en el texto?",
+          "options": [
+            "El museo recibió 150.000 personas durante 2024.",
+            "Los talleres para adultos fueron los más populares.",
+            "El número de visitantes subió un 15 % en 2024.",
+            "Los visitantes bajaron un 15 % respecto a 2023."
+          ],
+          "explanation": "The text says the museum welcomed 120,000 people in 2024, 15% more than in the previous year. Visitor numbers therefore rose by 15%. “El museo recibió 150.000 personas durante 2024” uses the wrong visitor count, which was 120,000. “Los talleres para adultos fueron los más populares” is incorrect because a workshop for children was the most popular activity. “Los visitantes bajaron un 15 % respecto a 2023” reverses the direction of the change because the number increased."
+        },
+        {
+          "locale": "es",
+          "prompt": "Titular: 'Récord de visitantes en el museo de ciencias'. Texto: 'El museo recibió 120.000 personas en 2024, un 15 % más que el año anterior. Los talleres para niños fueron la actividad más popular.' ¿Qué dato aparece en el texto?",
+          "options": [
+            "El museo recibió 150.000 personas durante 2024.",
+            "Los talleres para adultos fueron los más populares.",
+            "El número de visitantes subió un 15 % en 2024.",
+            "Los visitantes bajaron un 15 % respecto a 2023."
+          ],
+          "explanation": "El texto informa que el museo recibió a 120.000 personas en 2024, un 15 % más que el año anterior. Por lo tanto, el número de visitantes aumentó un 15 %. “El museo recibió 150.000 personas durante 2024” indica una cifra incorrecta, pues fueron 120.000 visitantes. “Los talleres para adultos fueron los más populares” es incorrecta porque la actividad más popular fue el taller para niños. “Los visitantes bajaron un 15 % respecto a 2023” invierte el sentido de la variación, pues el número aumentó."
+        }
+      ]
+    },
+    {
+      "question_id": "4540e014-3bab-a770-6b5c-ed72faa44520",
+      "source_hash": "6e8ac5a4ef65489933e5ede2f0ee6d12",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Países de língua espanhola",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Entre los Estados miembros de la ONU, ¿cuál es el único país de África donde el español es lengua oficial?",
+        "options": [
+          "Guinea Ecuatorial",
+          "Guinea-Bisáu",
+          "Marruecos",
+          "Camerún"
+        ],
+        "explanation": "Guinea Ecuatorial es el único Estado miembro de la ONU en África con el español como lengua oficial, consecuencia de su pasado colonial español. Por qué las demás son incorrectas: \"Marruecos\": tuvo presencia española, pero su lengua oficial no es el español. \"Guinea-Bisáu\": tiene el portugués como lengua oficial, por su historia colonial portuguesa. \"Camerún\": usa el francés y el inglés como lenguas oficiales."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Entre los Estados miembros de la ONU, ¿cuál es el único país de África donde el español es lengua oficial?",
+          "options": [
+            "Guinea Ecuatorial",
+            "Guinea-Bisáu",
+            "Marruecos",
+            "Camerún"
+          ],
+          "explanation": "Equatorial Guinea is the only UN member state in Africa with Spanish as an official language, a consequence of its history as a Spanish colony. “Marruecos” is incorrect because, although Morocco had a Spanish presence, Spanish is not one of its official languages. “Guinea-Bisáu” is incorrect because its official language is Portuguese, reflecting its history as a Portuguese colony. “Camerún” is incorrect because Cameroon uses French and English as official languages."
+        },
+        {
+          "locale": "es",
+          "prompt": "Entre los Estados miembros de la ONU, ¿cuál es el único país de África donde el español es lengua oficial?",
+          "options": [
+            "Guinea Ecuatorial",
+            "Guinea-Bisáu",
+            "Marruecos",
+            "Camerún"
+          ],
+          "explanation": "Guinea Ecuatorial es el único Estado miembro de la ONU en África que tiene el español como lengua oficial, como consecuencia de su pasado colonial español. “Marruecos” es incorrecta porque, aunque hubo presencia española, el español no es lengua oficial en ese país. “Guinea-Bisáu” es incorrecta porque su lengua oficial es el portugués, por su pasado colonial portugués. “Camerún” es incorrecta porque usa el francés y el inglés como lenguas oficiales."
+        }
+      ]
+    },
+    {
+      "question_id": "4e155d37-b0a8-a55e-09fe-7e17c3eec205",
+      "source_hash": "1a3069a2c8daedeb989ff5547bf3ee54",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Perífrases verbais",
+      "correct_index": 0,
+      "source": {
+        "prompt": "En la frase \"Acabo de llegar a casa\", la perífrasis \"acabar de + infinitivo\" expresa",
+        "options": [
+          "una acción que terminó hace muy poco tiempo",
+          "una obligación que se debe cumplir en el futuro",
+          "una acción que se repite con frecuencia",
+          "una intención de realizar la acción más adelante"
+        ],
+        "explanation": "Resposta correta («una acción que terminó hace muy poco tiempo»): \"acabar de + infinitivo\" indica acción recién terminada. Por que as demais estão erradas: «una obligación que se debe cumplir en el futuro»: la obligación se expresa con \"tener que\" o \"deber\". «una intención de realizar la acción más adelante»: la intención se expresa con \"ir a + infinitivo\". «una acción que se repite con frecuencia»: la repetición se expresa con \"soler\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "En la frase \"Acabo de llegar a casa\", la perífrasis \"acabar de + infinitivo\" expresa",
+          "options": [
+            "una acción que terminó hace muy poco tiempo",
+            "una obligación que se debe cumplir en el futuro",
+            "una acción que se repite con frecuencia",
+            "una intención de realizar la acción más adelante"
+          ],
+          "explanation": "The correct answer is “una acción que terminó hace muy poco tiempo.” “Acabar de + infinitivo” describes an action that has just finished. “Una obligación que se debe cumplir en el futuro” is incorrect because obligation is expressed with “tener que” or “deber.” “Una intención de realizar la acción más adelante” is incorrect because intention is expressed with “ir a + infinitivo.” “Una acción que se repite con frecuencia” is incorrect because repetition is expressed with “soler.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "En la frase \"Acabo de llegar a casa\", la perífrasis \"acabar de + infinitivo\" expresa",
+          "options": [
+            "una acción que terminó hace muy poco tiempo",
+            "una obligación que se debe cumplir en el futuro",
+            "una acción que se repite con frecuencia",
+            "una intención de realizar la acción más adelante"
+          ],
+          "explanation": "La respuesta correcta es “una acción que terminó hace muy poco tiempo”. “Acabar de + infinitivo” indica una acción recién terminada. “Una obligación que se debe cumplir en el futuro” es incorrecta porque la obligación se expresa con “tener que” o “deber”. “Una intención de realizar la acción más adelante” es incorrecta porque la intención se expresa con “ir a + infinitivo”. “Una acción que se repite con frecuencia” es incorrecta porque la repetición se expresa con “soler”."
+        }
+      ]
+    },
+    {
+      "question_id": "b27cb27d-f33d-d0da-3b68-4317d1a09de9",
+      "source_hash": "91d8105e5bd4523805ea7d6eb99271c4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Perífrases verbais",
+      "correct_index": 0,
+      "source": {
+        "prompt": "En \"Suelo levantarme temprano los fines de semana\", la perífrasis \"soler + infinitivo\" expresa",
+        "options": [
+          "una acción habitual que se repite con frecuencia",
+          "una acción que acaba de terminar en este momento",
+          "una acción que ocurrirá en un futuro inmediato",
+          "una obligación impuesta por una norma externa"
+        ],
+        "explanation": "\"Soler + infinitivo\" expresa hábito: significa costumar. Por eso los fines de semana aparecen como momentos recurrentes. Por que as demais estão erradas: \"una acción que ocurrirá en un futuro inmediato\": El futuro inmediato se expresa con \"ir a + infinitivo\", no con \"soler\". \"una obligación impuesta por una norma externa\": La obligación se expresa con \"tener que\" o \"deber\", y no con \"soler\". \"una acción que acaba de terminar en este momento\": La acción recién terminada se expresa con \"acabar de + infinitivo\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "En \"Suelo levantarme temprano los fines de semana\", la perífrasis \"soler + infinitivo\" expresa",
+          "options": [
+            "una acción habitual que se repite con frecuencia",
+            "una acción que acaba de terminar en este momento",
+            "una acción que ocurrirá en un futuro inmediato",
+            "una obligación impuesta por una norma externa"
+          ],
+          "explanation": "“Soler + infinitivo” expresses a habit, like Portuguese “costumar.” This is why weekends are mentioned as recurring times. “Una acción que ocurrirá en un futuro inmediato” is incorrect because the immediate future is expressed with “ir a + infinitivo.” “Una obligación impuesta por una norma externa” is incorrect because obligation is expressed with “tener que” or “deber.” “Una acción que acaba de terminar en este momento” is incorrect because an action that just ended is expressed with “acabar de + infinitivo.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "En \"Suelo levantarme temprano los fines de semana\", la perífrasis \"soler + infinitivo\" expresa",
+          "options": [
+            "una acción habitual que se repite con frecuencia",
+            "una acción que acaba de terminar en este momento",
+            "una acción que ocurrirá en un futuro inmediato",
+            "una obligación impuesta por una norma externa"
+          ],
+          "explanation": "“Soler + infinitivo” expresa un hábito y equivale a “costumar” en portugués. Por eso los fines de semana aparecen como momentos recurrentes. “Una acción que ocurrirá en un futuro inmediato” es incorrecta porque el futuro inmediato se expresa con “ir a + infinitivo”. “Una obligación impuesta por una norma externa” es incorrecta porque la obligación se expresa con “tener que” o “deber”. “Una acción que acaba de terminar en este momento” es incorrecta porque la acción recién terminada se expresa con “acabar de + infinitivo”."
+        }
+      ]
+    },
+    {
+      "question_id": "a870f402-5f06-f505-5e3d-424d8e989e06",
+      "source_hash": "5d9c958e0bb1b3e8d6bd630429b740b8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Pretérito perfeito simples e composto",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Complete: \"Ayer ____ al cine con mis primos.\"",
+        "options": [
+          "iré",
+          "vaya",
+          "he ido",
+          "fui"
+        ],
+        "explanation": "\"Ayer\" marca un tiempo terminado, que se expresa con el pretérito indefinido: \"fui\". Por que as demais estão erradas: \"he ido\": \"He ido\" es perfecto compuesto, que se usa con marcadores como \"hoy\" o \"esta semana\", y no con \"ayer\". \"iré\": \"Iré\" es futuro y contradice \"ayer\". \"vaya\": \"Vaya\" es subjuntivo presente, y la frase no pide subjuntivo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete: \"Ayer ____ al cine con mis primos.\"",
+          "options": [
+            "iré",
+            "vaya",
+            "he ido",
+            "fui"
+          ],
+          "explanation": "“Ayer” marks a completed time period, which takes the simple preterite “fui.” “He ido” is the present perfect, used with time expressions such as “hoy” or “esta semana,” rather than “ayer.” “Iré” is in the future tense, so it contradicts “ayer.” “Vaya” is in the present subjunctive, which the sentence does not call for."
+        },
+        {
+          "locale": "es",
+          "prompt": "Complete: \"Ayer ____ al cine con mis primos.\"",
+          "options": [
+            "iré",
+            "vaya",
+            "he ido",
+            "fui"
+          ],
+          "explanation": "“Ayer” marca un período ya concluido, que se expresa con el pretérito indefinido “fui”. “He ido” es el pretérito perfecto compuesto, que se usa con marcadores como “hoy” o “esta semana”, pero no con “ayer”. “Iré” está en futuro y contradice “ayer”. “Vaya” está en presente de subjuntivo, un modo que la frase no requiere."
+        }
+      ]
+    },
+    {
+      "question_id": "ae7e30c8-bb58-8cf2-4282-db7493aff751",
+      "source_hash": "fabe079d1da3ab8d3a0fa52527c326b7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Pretérito perfeito simples e composto",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Elige la opción correcta: \"Ayer ______ al mercado y compré frutas frescas.\"",
+        "options": [
+          "fui",
+          "iré",
+          "he ido",
+          "voy"
+        ],
+        "explanation": "Resposta correta («fui»): \"ayer\" indica tiempo concluido y se usa el pretérito indefinido: \"fui\". Por que as demais estão erradas: «he ido»: el pretérito perfecto compuesto no se combina con \"ayer\". «voy»: el presente no concuerda con \"compré\". «iré»: el futuro contradice \"compré\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Elige la opción correcta: \"Ayer ______ al mercado y compré frutas frescas.\"",
+          "options": [
+            "fui",
+            "iré",
+            "he ido",
+            "voy"
+          ],
+          "explanation": "The correct answer is “fui.” “Ayer” signals a completed period, so the simple preterite “fui” is used. “He ido” is incorrect because the present perfect does not go with “ayer.” “Voy” is incorrect because the present tense does not fit with “compré.” “Iré” is incorrect because the future tense contradicts “compré.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Elige la opción correcta: \"Ayer ______ al mercado y compré frutas frescas.\"",
+          "options": [
+            "fui",
+            "iré",
+            "he ido",
+            "voy"
+          ],
+          "explanation": "La respuesta correcta es “fui”. “Ayer” indica un período concluido y se usa el pretérito indefinido “fui”. “He ido” es incorrecta porque el pretérito perfecto compuesto no se combina con “ayer”. “Voy” es incorrecta porque el presente no concuerda con “compré”. “Iré” es incorrecta porque el futuro contradice “compré”."
+        }
+      ]
+    },
+    {
+      "question_id": "3cfac4e9-e26d-ff72-fbfd-e09c2bf79cf5",
+      "source_hash": "b92e4950334a55d1cc5443e23a7821e7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Tira. Viñeta 1, niño: '¡Terminé la tarea!' Viñeta 2, madre: '¡Muy bien! ¿Dónde está?' Viñeta 3, niño: 'Mi perro se la comió.' Viñeta 4, madre: 'Eso mismo dijiste la semana pasada.' ¿Dónde está la gracia de la tira?",
+        "options": [
+          "El perro se come la tarea todas las semanas.",
+          "La madre olvida lo que dijo su hijo.",
+          "El niño gana un premio por la tarea.",
+          "El niño usa de nuevo una excusa repetida."
+        ],
+        "explanation": "A graça está na desculpa repetida: a mãe lembra que o filho já usou a mesma explicação. «La madre olvida lo que dijo su hijo» está errada: ela se lembra perfeitamente. «El perro se come la tarea todas las semanas» está errada: o texto não confirma que o cão come a tarefa, é apenas desculpa. «El niño gana un premio por la tarea» está errada: não há prêmio, só cobrança."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tira. Viñeta 1, niño: '¡Terminé la tarea!' Viñeta 2, madre: '¡Muy bien! ¿Dónde está?' Viñeta 3, niño: 'Mi perro se la comió.' Viñeta 4, madre: 'Eso mismo dijiste la semana pasada.' ¿Dónde está la gracia de la tira?",
+          "options": [
+            "El perro se come la tarea todas las semanas.",
+            "La madre olvida lo que dijo su hijo.",
+            "El niño gana un premio por la tarea.",
+            "El niño usa de nuevo una excusa repetida."
+          ],
+          "explanation": "The humor comes from a repeated excuse. The mother remembers that her son has used the same explanation before. “La madre olvida lo que dijo su hijo” is incorrect because she remembers it perfectly. “El perro se come la tarea todas las semanas” is incorrect because the text does not confirm that the dog eats the homework. That is only an excuse. “El niño gana un premio por la tarea” is incorrect because there is no prize, only a request to see the homework."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tira. Viñeta 1, niño: '¡Terminé la tarea!' Viñeta 2, madre: '¡Muy bien! ¿Dónde está?' Viñeta 3, niño: 'Mi perro se la comió.' Viñeta 4, madre: 'Eso mismo dijiste la semana pasada.' ¿Dónde está la gracia de la tira?",
+          "options": [
+            "El perro se come la tarea todas las semanas.",
+            "La madre olvida lo que dijo su hijo.",
+            "El niño gana un premio por la tarea.",
+            "El niño usa de nuevo una excusa repetida."
+          ],
+          "explanation": "La gracia está en la excusa repetida. La madre recuerda que su hijo ya usó la misma explicación. “La madre olvida lo que dijo su hijo” es incorrecta porque lo recuerda perfectamente. “El perro se come la tarea todas las semanas” es incorrecta porque el texto no confirma que el perro se coma la tarea. Es solo una excusa. “El niño gana un premio por la tarea” es incorrecta porque no hay premio, solo se le pide que muestre la tarea."
+        }
+      ]
+    }
+  ]
+}

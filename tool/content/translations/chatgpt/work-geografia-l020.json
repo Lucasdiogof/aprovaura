@@ -1,0 +1,672 @@
+{
+  "batch_id": "work-geografia-l020",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "recovered_from": "main:docs/content/i18n_lotes/L020",
+  "count": 16,
+  "translations_count": 32,
+  "questions": [
+    {
+      "question_id": "08aebf9e-7afb-279e-e2bd-68346b193193",
+      "source_hash": "cb52a44e5ba0fff106cd1c20e4a5d02c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Que forma de relevo predomina na porção central da América do Norte?",
+        "options": [
+          "Uma ampla depressão desértica, de clima árido, com dunas e poucos rios permanentes",
+          "Cadeias montanhosas dobradas, de formação recente, que ocupam todo o interior do continente",
+          "Extensas planícies, como as Grandes Planícies e a bacia do Mississippi, entre as Rochosas e os Apalaches",
+          "Extensos planaltos elevados, de formação vulcânica recente, semelhantes aos da cordilheira andina"
+        ],
+        "explanation": "A porção central da América do Norte é ocupada por extensas planícies, como as Grandes Planícies e a bacia do Mississippi, entre as Rochosas, a oeste, e os Apalaches, a leste. Não há planaltos vulcânicos elevados no centro: as áreas altas formam as cadeias das bordas. O interior não é uma depressão desértica de dunas, pois é cortado por grandes rios como o Mississippi e o Missouri. Cadeias dobradas recentes existem a oeste, nas Rochosas, e não ocupam o interior do continente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which landform predominates in the central portion of North America?",
+          "options": [
+            "A broad desert depression, with an arid climate, dunes, and few permanent rivers",
+            "Folded mountain ranges, of recent formation, occupying the entire interior of the continent",
+            "Extensive plains, such as the Great Plains and the Mississippi basin, between the Rockies and the Appalachians",
+            "Extensive high plateaus, of recent volcanic formation, similar to those of the Andes range"
+          ],
+          "explanation": "The central portion of North America is occupied by extensive plains, such as the Great Plains and the Mississippi basin, between the Rockies, to the west, and the Appalachians, to the east. There are no high volcanic plateaus in the center: the high areas form the ranges along the edges. The interior is not a desert depression with dunes, as it is crossed by large rivers such as the Mississippi and the Missouri. Recent folded ranges exist to the west, in the Rockies, and do not occupy the interior of the continent."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué forma de relieve predomina en la parte central de América del Norte?",
+          "options": [
+            "Una amplia depresión desértica, de clima árido, con dunas y pocos ríos permanentes",
+            "Cordilleras plegadas, de formación reciente, que ocupan todo el interior del continente",
+            "Extensas llanuras, como las Grandes Llanuras y la cuenca del Misisipi, entre las Rocosas y los Apalaches",
+            "Extensas mesetas elevadas, de formación volcánica reciente, semejantes a las de la cordillera andina"
+          ],
+          "explanation": "En la parte central de América del Norte predominan extensas llanuras, como las Grandes Llanuras y la cuenca del Misisipi, entre las Rocosas al oeste y los Apalaches al este. En el centro no hay mesetas volcánicas elevadas: las zonas altas forman las cordilleras de los bordes. El interior no es una depresión desértica con dunas, pues lo atraviesan grandes ríos como el Misisipi y el Misuri. Las cordilleras plegadas de formación reciente se encuentran al oeste, en las Rocosas, y no ocupan el interior del continente."
+        }
+      ]
+    },
+    {
+      "question_id": "a2f4946d-b583-f109-063f-dffc7c510fe2",
+      "source_hash": "df5c7d3d1cf18aaa8e1eb3cd1a41ca2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em 1965, o Canadá adotou uma nova bandeira, com uma folha de bordo vermelha sobre fundo branco entre duas faixas vermelhas, substituindo pavilhões que continham a Union Jack. A mudança refletiu principalmente",
+        "options": [
+          "a busca por um símbolo nacional próprio, que não remetesse só à herança britânica",
+          "a separação definitiva do Quebec, que passou a ser Estado independente naquele ano",
+          "a adoção do regime republicano, em substituição à monarquia constitucional existente",
+          "a entrada do país em uma união política com os Estados Unidos e o México"
+        ],
+        "explanation": "A folha de bordo foi escolhida para dar ao país um emblema próprio, em um contexto de debate sobre identidade que incluía franco-canadenses e imigrantes. O Quebec não se tornou independente, apesar de referendos posteriores. O Canadá não integrou união política com EUA e México, apenas acordos comerciais. O país continua monarquia constitucional, com o monarca britânico como chefe de Estado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In 1965, Canada adopted a new flag, with a red maple leaf on a white background between two red bands, replacing flags that contained the Union Jack. The change mainly reflected",
+          "options": [
+            "the search for a national symbol of its own, one that did not refer only to the British heritage",
+            "the definitive separation of Quebec, which became an independent state that year",
+            "the adoption of a republican regime, replacing the existing constitutional monarchy",
+            "the country's entry into a political union with the United States and Mexico"
+          ],
+          "explanation": "The maple leaf was chosen to give the country its own emblem, in a context of debate about identity that included French Canadians and immigrants. Quebec did not become independent, despite later referendums. Canada did not join a political union with the US and Mexico, only trade agreements. The country remains a constitutional monarchy, with the British monarch as head of state."
+        },
+        {
+          "locale": "es",
+          "prompt": "En 1965, Canadá adoptó una nueva bandera con una hoja de arce roja sobre fondo blanco entre dos franjas rojas, en sustitución de pabellones que incluían la Union Jack. El cambio reflejó principalmente",
+          "options": [
+            "la búsqueda de un símbolo nacional propio que no remitiera únicamente a la herencia británica",
+            "la separación definitiva de Quebec, que se convirtió en un Estado independiente ese año",
+            "la adopción de un régimen republicano en sustitución de la monarquía constitucional vigente",
+            "el ingreso del país en una unión política con Estados Unidos y México"
+          ],
+          "explanation": "La hoja de arce se eligió para dar al país un emblema propio, en el contexto de un debate sobre la identidad que incluía a francocanadienses e inmigrantes. Quebec no se independizó, pese a los referendos posteriores. Canadá firmó acuerdos comerciales con Estados Unidos y México, sin integrarse en una unión política. El país sigue siendo una monarquía constitucional, con el monarca británico como jefe de Estado."
+        }
+      ]
+    },
+    {
+      "question_id": "bf55a8e7-e8cb-8623-365c-49a0c173444e",
+      "source_hash": "e638a712f8bb224710ff8f1e564f027f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No sul da baía de São Francisco, na Califórnia, um conjunto de universidades, empresas de tecnologia e fundos de investimento formou um dos principais polos mundiais de inovação, o Vale do Silício. A concentração dessas atividades na região deve-se, sobretudo,",
+        "options": [
+          "à existência de uma zona franca instalada pelo governo federal, que isenta de impostos todas as empresas",
+          "à proximidade de centros de pesquisa como a Universidade Stanford e à oferta de capital de risco",
+          "à disponibilidade local de grandes jazidas de silício, que atraíram as indústrias de semicondutores para a região",
+          "à ausência de universidades, que obrigou as empresas a desenvolver sozinhas toda a tecnologia que utilizam"
+        ],
+        "explanation": "O Vale do Silício cresceu a partir da relação entre universidades, laboratórios, investimento público em eletrônica e capital de risco, que permitiu a criação rápida de empresas. O nome vem do silício usado em chips, e não de minas locais. Não há zona franca que isente toda a região de impostos. Pelo contrário, a presença de universidades de ponta, como Stanford, é um dos pilares do polo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "South of San Francisco Bay, in California, a cluster of universities, technology companies, and investment funds formed one of the world's leading innovation hubs, Silicon Valley. The concentration of these activities in the region is due, above all,",
+          "options": [
+            "to the existence of a free trade zone set up by the federal government, which exempts all companies from taxes",
+            "to the proximity of research centers such as Stanford University and the availability of venture capital",
+            "to the local availability of large silicon deposits, which attracted the semiconductor industries to the region",
+            "to the absence of universities, which forced companies to develop all the technology they use on their own"
+          ],
+          "explanation": "Silicon Valley grew from the relationship among universities, laboratories, public investment in electronics, and venture capital, which allowed companies to be created quickly. The name comes from the silicon used in chips, not from local mines. There is no free trade zone exempting the whole region from taxes. On the contrary, the presence of top universities, such as Stanford, is one of the pillars of the hub."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al sur de la bahía de San Francisco, en California, un conjunto de universidades, empresas tecnológicas y fondos de inversión formó uno de los principales polos de innovación del mundo, Silicon Valley. La concentración de estas actividades en la región se debe sobre todo",
+          "options": [
+            "a la existencia de una zona franca establecida por el Gobierno federal, que exime de impuestos a todas las empresas",
+            "a la cercanía de centros de investigación como la Universidad de Stanford y a la disponibilidad de capital de riesgo",
+            "a la existencia local de grandes yacimientos de silicio, que atrajeron a la industria de semiconductores a la región",
+            "a la ausencia de universidades, que obligó a las empresas a desarrollar por sí solas toda la tecnología que utilizan"
+          ],
+          "explanation": "Silicon Valley creció gracias a la relación entre universidades, laboratorios, inversión pública en electrónica y capital de riesgo, que permitió crear empresas rápidamente. El nombre proviene del silicio utilizado en los chips, no de minas locales. No hay una zona franca que exima de impuestos a toda la región. Por el contrario, la presencia de universidades de primer nivel, como Stanford, es uno de los pilares del polo."
+        }
+      ]
+    },
+    {
+      "question_id": "c52d9d8e-ab96-71df-8331-399799378f5e",
+      "source_hash": "632cf8562f6814ca6a98899362cac746",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Desde a década de 1970, estados do Sul e do Oeste dos Estados Unidos, como Texas, Flórida e Arizona, vêm crescendo mais do que os do Nordeste industrial. Entre os fatores dessa mudança, está",
+        "options": [
+          "o esgotamento do carvão no Sul e a decisão do governo federal de transferir a capital para a Flórida",
+          "a proibição de indústrias no Nordeste, que levou as empresas a se instalar em estados de menor renda",
+          "o fechamento da fronteira com o México, que obrigou a população a deixar os estados vizinhos do Sul",
+          "o clima ameno, os incentivos fiscais, o custo de vida menor e a expansão de setores de tecnologia"
+        ],
+        "explanation": "O chamado Sun Belt atraiu pessoas e empresas pelo clima, pela tributação mais baixa, por um custo de vida menor e pela expansão de energia, aeroespacial, tecnologia e turismo, enquanto o Nordeste industrial perdeu empregos fabris. A fronteira com o México não foi fechada de modo a gerar esse deslocamento. A capital continua em Washington. Não houve proibição de indústrias no Nordeste, e sim perda de competitividade em alguns setores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Since the 1970s, states in the South and West of the United States, such as Texas, Florida, and Arizona, have been growing more than those of the industrial Northeast. Among the factors of this change is",
+          "options": [
+            "the depletion of coal in the South and the federal government's decision to move the capital to Florida",
+            "the prohibition of industries in the Northeast, which led companies to settle in lower-income states",
+            "the closing of the border with Mexico, which forced the population to leave the neighboring Southern states",
+            "the mild climate, tax incentives, lower cost of living, and expansion of technology sectors"
+          ],
+          "explanation": "The so-called Sun Belt attracted people and companies through its climate, lower taxation, lower cost of living, and the expansion of energy, aerospace, technology, and tourism, while the industrial Northeast lost manufacturing jobs. The border with Mexico was not closed in a way that generated this shift. The capital remains in Washington. There was no prohibition of industries in the Northeast, but rather a loss of competitiveness in some sectors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Desde la década de 1970, estados del sur y el oeste de Estados Unidos, como Texas, Florida y Arizona, han crecido más que los del noreste industrial. Entre los factores de este cambio se encuentra",
+          "options": [
+            "el agotamiento del carbón en el sur y la decisión del Gobierno federal de trasladar la capital a Florida",
+            "la prohibición de las industrias en el noreste, que llevó a las empresas a instalarse en estados de menores ingresos",
+            "el cierre de la frontera con México, que obligó a la población a abandonar los estados limítrofes del sur",
+            "el clima templado, los incentivos fiscales, el menor costo de vida y la expansión de los sectores tecnológicos"
+          ],
+          "explanation": "El llamado Sun Belt atrajo a personas y empresas por el clima, la menor carga tributaria, el menor costo de vida y la expansión de la energía, la industria aeroespacial, la tecnología y el turismo, mientras que el noreste industrial perdió empleos fabriles. La frontera con México no se cerró de una manera que provocara ese desplazamiento. La capital sigue en Washington. En el noreste no se prohibieron las industrias: hubo una pérdida de competitividad en algunos sectores."
+        }
+      ]
+    },
+    {
+      "question_id": "e318dafc-4bc4-2417-a7a5-fd276c38ec2b",
+      "source_hash": "ba14ab83261a402ced991dfbc4c75d2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No Meio-Oeste dos Estados Unidos, estados como Iowa e Illinois formam uma região onde o milho e a soja são cultivados em grande escala, integrados à criação de porcos e bovinos e a indústrias de processamento de alimentos. Essa região agrícola é conhecida como",
+        "options": [
+          "Cinturão do Algodão, típico do Sul, que foi base da economia escravista do século XIX",
+          "Cinturão da Ferrugem, antiga região industrial do nordeste, hoje com fábricas desativadas",
+          "Cinturão do Milho (Corn Belt), de solos férteis, relevo plano e produção mecanizada",
+          "Cinturão do Trigo, típico das planícies do Canadá, voltado ao cultivo de cereais de clima frio"
+        ],
+        "explanation": "O Corn Belt reúne solos férteis de pradaria, relevo plano e produção mecanizada de milho e soja, associada à pecuária e à agroindústria. O Cinturão do Algodão situa-se no Sul do país e remete ao período escravista. Cultivos de trigo estão nas Grandes Planícies e nas pradarias canadenses. O Cinturão da Ferrugem designa antigas áreas industriais do nordeste, afetadas pela desindustrialização, e não uma região agrícola."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the Midwest of the United States, states such as Iowa and Illinois form a region where corn and soybeans are grown on a large scale, integrated with hog and cattle raising and food processing industries. This agricultural region is known as the",
+          "options": [
+            "Cotton Belt, typical of the South, which was the basis of the 19th-century slave economy",
+            "Rust Belt, a former industrial region in the northeast, now with closed factories",
+            "Corn Belt, with fertile soils, flat terrain, and mechanized production",
+            "Wheat Belt, typical of the Canadian plains, focused on growing cold-climate cereals"
+          ],
+          "explanation": "The Corn Belt combines fertile prairie soils, flat terrain, and mechanized corn and soybean production, associated with livestock and agribusiness. The Cotton Belt is located in the South of the country and refers to the slavery period. Wheat crops are on the Great Plains and the Canadian prairies. The Rust Belt designates former industrial areas of the northeast, affected by deindustrialization, and not an agricultural region."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el Medio Oeste de Estados Unidos, estados como Iowa e Illinois forman una región donde se cultivan maíz y soya a gran escala, en combinación con la cría de cerdos y ganado bovino y la industria de procesamiento de alimentos. Esta región agrícola se conoce como",
+          "options": [
+            "Cinturón del Algodón, típico del sur, que fue la base de la economía esclavista del siglo XIX",
+            "Cinturón del Óxido, antigua región industrial del noreste, hoy con fábricas inactivas",
+            "Cinturón del Maíz (Corn Belt), de suelos fértiles, relieve llano y producción mecanizada",
+            "Cinturón del Trigo, típico de las llanuras de Canadá, dedicado al cultivo de cereales de clima frío"
+          ],
+          "explanation": "El Corn Belt combina suelos fértiles de pradera, relieve llano y producción mecanizada de maíz y soya, asociada con la ganadería y la agroindustria. El Cinturón del Algodón se sitúa al sur del país y remite al período esclavista. Los cultivos de trigo se encuentran en las Grandes Llanuras y las praderas canadienses. El Cinturón del Óxido designa antiguas zonas industriales del noreste afectadas por la desindustrialización, no una región agrícola."
+        }
+      ]
+    },
+    {
+      "question_id": "075b023f-471a-771b-4290-7fbb475fec7e",
+      "source_hash": "0f967bab6668bd91b4a5a0489c5ae96b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "As bandeiras da Colômbia, do Equador e da Venezuela apresentam faixas horizontais amarela, azul e vermelha. Essa semelhança se explica porque os três países",
+        "options": [
+          "integraram a Grã-Colômbia, projeto de Simón Bolívar, e herdaram o tricolor desse Estado",
+          "foram colonizados pela mesma metrópole e por isso adotaram as cores do pavilhão real espanhol",
+          "tiveram a independência negociada pela mesma potência, que impôs o desenho do pavilhão nacional",
+          "formaram um bloco aduaneiro no século XX, que definiu símbolos comuns entre os países membros"
+        ],
+        "explanation": "A Grã-Colômbia, existente entre 1819 e 1831, reuniu os atuais territórios da Colômbia, da Venezuela, do Equador e do Panamá. Com a dissolução, cada país manteve o tricolor com variações. A metrópole espanhola é comum a quase toda a América hispânica, e isso não explica a semelhança específica desses três. Blocos aduaneiros recentes não definem bandeiras. A independência decorreu de guerras lideradas por criollos, não de imposição de uma potência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The flags of Colombia, Ecuador, and Venezuela feature horizontal yellow, blue, and red bands. This similarity is explained because the three countries",
+          "options": [
+            "were part of Gran Colombia, Simón Bolívar's project, and inherited that state's tricolor",
+            "were colonized by the same colonial power and therefore adopted the colors of the Spanish royal flag",
+            "had their independence negotiated by the same power, which imposed the design of the national flag",
+            "formed a customs bloc in the 20th century, which defined common symbols among the member countries"
+          ],
+          "explanation": "Gran Colombia, which existed between 1819 and 1831, brought together the present-day territories of Colombia, Venezuela, Ecuador, and Panama. With its dissolution, each country kept the tricolor with variations. The Spanish colonial power is common to almost all of Hispanic America, and this does not explain the specific similarity of these three. Recent customs blocs do not define flags. Independence resulted from wars led by criollos, not from imposition by a power."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las banderas de Colombia, Ecuador y Venezuela presentan franjas horizontales amarilla, azul y roja. Esta semejanza se explica porque los tres países",
+          "options": [
+            "formaron parte de la Gran Colombia, proyecto de Simón Bolívar, y heredaron la bandera tricolor de ese Estado",
+            "fueron colonizados por la misma metrópoli y por eso adoptaron los colores del pabellón real español",
+            "negociaron su independencia con la misma potencia, que impuso el diseño del pabellón nacional",
+            "formaron un bloque aduanero en el siglo XX que definió símbolos comunes para los países miembros"
+          ],
+          "explanation": "La Gran Colombia, que existió entre 1819 y 1831, reunió los actuales territorios de Colombia, Venezuela, Ecuador y Panamá. Tras su disolución, cada país mantuvo la bandera tricolor con variaciones. Casi toda Hispanoamérica compartió la misma metrópoli española, lo cual no explica la semejanza específica de estas tres banderas. Los bloques aduaneros recientes no definen banderas. La independencia surgió de guerras lideradas por criollos, no de la imposición de una potencia."
+        }
+      ]
+    },
+    {
+      "question_id": "0de00145-b3e8-755b-87d5-17dd692024b5",
+      "source_hash": "89550b7f7dcdfb907c9528a0455d7e31",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O Distrito Federal tem uma situação peculiar na organização do Estado brasileiro. De acordo com a Constituição, ele",
+        "options": [
+          "equivale a uma região metropolitana, formada por vários municípios autônomos",
+          "é território federal administrado diretamente pela União, sem eleições locais",
+          "acumula competências de estado e de município e não pode ser dividido",
+          "tem estatuto igual ao de um município, subordinado ao governo do estado de Goiás"
+        ],
+        "explanation": "O Distrito Federal é uma unidade da federação, com autonomia política, que reúne competências estaduais e municipais e não pode ser subdividido em municípios. Não está subordinado a Goiás. Também não é território federal, pois elege governador e deputados distritais. Suas regiões administrativas não são municípios, de modo que ele difere de uma região metropolitana com vários municípios autônomos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Distrito Federal (Federal District) has a peculiar situation in the organization of the Brazilian State. According to the Constitution, it",
+          "options": [
+            "is equivalent to a metropolitan region, formed by several autonomous municipalities",
+            "is a federal territory administered directly by the Union, without local elections",
+            "combines the powers of a state and of a municipality and cannot be divided",
+            "has a status equal to that of a municipality, subordinate to the government of the state of Goiás"
+          ],
+          "explanation": "The Distrito Federal is a unit of the federation, with political autonomy, that combines state and municipal powers and cannot be subdivided into municipalities. It is not subordinate to Goiás. Nor is it a federal territory, since it elects a governor and district deputies. Its administrative regions are not municipalities, so it differs from a metropolitan region with several autonomous municipalities."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Distrito Federal tiene una situación particular en la organización del Estado brasileño. De acuerdo con la Constitución,",
+          "options": [
+            "equivale a una región metropolitana formada por varios municipios autónomos",
+            "es un territorio federal administrado directamente por la Unión, sin elecciones locales",
+            "reúne competencias estatales y municipales y no puede dividirse",
+            "tiene la misma condición que un municipio, subordinado al gobierno del estado de Goiás"
+          ],
+          "explanation": "El Distrito Federal es una unidad de la federación con autonomía política que reúne competencias estatales y municipales y no puede subdividirse en municipios. No está subordinado a Goiás. Tampoco es un territorio federal, pues elige a su gobernador y a sus diputados distritales. Sus regiones administrativas no son municipios, por lo que se distingue de una región metropolitana con varios municipios autónomos."
+        }
+      ]
+    },
+    {
+      "question_id": "146214c4-1166-04d0-e0cf-ce258d483f39",
+      "source_hash": "4a5544f9cfd5d0494de877aa973d56d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere a lacuna: o único bioma exclusivamente brasileiro, de clima semiárido e vegetação xerófila e caducifólia, que perde as folhas na estação seca, é a ____.",
+        "options": [
+          "Floresta Amazônica, que cobre a Região Norte e partes do Centro-Oeste, com clima equatorial",
+          "Caatinga, que ocupa grande parte do sertão nordestino e o norte de Minas Gerais",
+          "Pampa, que ocupa o Rio Grande do Sul e tem predomínio de gramíneas e clima subtropical",
+          "Mata Atlântica, que se estende do Rio Grande do Norte ao Rio Grande do Sul pela faixa litorânea"
+        ],
+        "explanation": "A Caatinga está restrita ao território brasileiro, tem clima semiárido e plantas adaptadas à seca, como cactos e árvores que perdem as folhas. A Mata Atlântica é úmida e litorânea. A Floresta Amazônica é equatorial e se estende por outros países sul-americanos. O Pampa tem campos de gramíneas e clima subtropical, e também ocorre no Uruguai e na Argentina, o que o torna um bioma não exclusivo do Brasil."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the blank: the only exclusively Brazilian biome, with a semi-arid climate and xerophytic, deciduous vegetation that loses its leaves in the dry season, is the ____.",
+          "options": [
+            "Amazon Rainforest, which covers the North Region and parts of the Center-West, with an equatorial climate",
+            "Caatinga, which occupies much of the northeastern sertão (backlands) and northern Minas Gerais",
+            "Pampa, which occupies Rio Grande do Sul and has a predominance of grasses and a subtropical climate",
+            "Mata Atlântica (Atlantic Forest), which extends from Rio Grande do Norte to Rio Grande do Sul along the coastal strip"
+          ],
+          "explanation": "The Caatinga is restricted to Brazilian territory, has a semi-arid climate and drought-adapted plants, such as cacti and trees that lose their leaves. The Mata Atlântica is humid and coastal. The Amazon Rainforest is equatorial and extends into other South American countries. The Pampa has grasslands and a subtropical climate, and it also occurs in Uruguay and Argentina, which makes it a biome not exclusive to Brazil."
+        },
+        {
+          "locale": "es",
+          "prompt": "Completa el espacio en blanco: el único bioma exclusivamente brasileño, de clima semiárido y vegetación xerófila y caducifolia, que pierde las hojas en la estación seca, es ____.",
+          "options": [
+            "la Selva Amazónica, que cubre la Región Norte y partes de la Región Centro-Oeste, con clima ecuatorial",
+            "la Caatinga, que ocupa gran parte del sertão nordestino y el norte de Minas Gerais",
+            "el Pampa, que ocupa Rio Grande do Sul y presenta un predominio de gramíneas y clima subtropical",
+            "la Mata Atlántica, que se extiende de Rio Grande do Norte a Rio Grande do Sul por la franja costera"
+          ],
+          "explanation": "La Caatinga se limita al territorio brasileño, tiene un clima semiárido y alberga plantas adaptadas a la sequía, como cactus y árboles que pierden las hojas. La Mata Atlántica es húmeda y costera. La Selva Amazónica es ecuatorial y se extiende por otros países sudamericanos. El Pampa presenta praderas de gramíneas y clima subtropical. También se encuentra en Uruguay y Argentina, por lo que no es un bioma exclusivo de Brasil."
+        }
+      ]
+    },
+    {
+      "question_id": "8228d7e3-dd50-af55-feb0-58836bc80145",
+      "source_hash": "9e420f40de110cf6f3de1279868cbee2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A bandeira da Argentina tem faixas celestes e brancas e, ao centro, um sol de feições humanas conhecido como Sol de Maio. Esse símbolo remete",
+        "options": [
+          "à Revolução de Maio de 1810, em Buenos Aires, início do processo de independência",
+          "à vitória sobre o Paraguai na guerra travada pela Tríplice Aliança no século XIX",
+          "à fundação da cidade de Buenos Aires pelos colonizadores espanhóis no século XVI",
+          "à declaração formal de independência, proclamada em Tucumã no ano de 1816"
+        ],
+        "explanation": "O Sol de Maio lembra a Revolução de Maio de 1810, quando o vice-reinado do Rio da Prata formou a primeira junta própria. A declaração de independência de 1816 também é fato real, mas não é o evento evocado pelo símbolo. A fundação de Buenos Aires é anterior e não inspirou o sol. A Guerra da Tríplice Aliança ocorreu nos anos 1860, e a Argentina participou dela, mas esse conflito não está associado à bandeira."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The flag of Argentina has light blue and white bands and, in the center, a sun with human features known as the Sun of May. This symbol refers",
+          "options": [
+            "to the May Revolution of 1810, in Buenos Aires, the beginning of the independence process",
+            "to the victory over Paraguay in the war waged by the Triple Alliance in the 19th century",
+            "to the founding of the city of Buenos Aires by the Spanish colonizers in the 16th century",
+            "to the formal declaration of independence, proclaimed in Tucumán in 1816"
+          ],
+          "explanation": "The Sun of May recalls the May Revolution of 1810, when the Viceroyalty of the Río de la Plata formed its first own junta. The 1816 declaration of independence is also a real fact, but it is not the event evoked by the symbol. The founding of Buenos Aires is earlier and did not inspire the sun. The War of the Triple Alliance took place in the 1860s, and Argentina took part in it, but that conflict is not associated with the flag."
+        },
+        {
+          "locale": "es",
+          "prompt": "La bandera de Argentina tiene franjas celestes y blancas y, en el centro, un sol con rasgos humanos conocido como Sol de Mayo. Este símbolo remite",
+          "options": [
+            "a la Revolución de Mayo de 1810, en Buenos Aires, que inició el proceso de independencia",
+            "a la victoria sobre Paraguay en la guerra librada por la Triple Alianza en el siglo XIX",
+            "a la fundación de la ciudad de Buenos Aires por los colonizadores españoles en el siglo XVI",
+            "a la declaración formal de independencia, proclamada en Tucumán en 1816"
+          ],
+          "explanation": "El Sol de Mayo recuerda la Revolución de Mayo de 1810, cuando en el Virreinato del Río de la Plata se constituyó la primera junta propia. La declaración de independencia de 1816 también es un hecho histórico, pero no es el acontecimiento al que alude el símbolo. La fundación de Buenos Aires es anterior y no inspiró el sol. La Guerra de la Triple Alianza tuvo lugar en la década de 1860 y Argentina participó en ella, pero el conflicto no está asociado con la bandera."
+        }
+      ]
+    },
+    {
+      "question_id": "85188dda-fae3-11f4-021d-90a5fab0f3a1",
+      "source_hash": "09fac64a82735fe02d755377b84dc9bb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O Pampa, presente no sul do Brasil, no Uruguai e na Argentina, tem paisagem típica de campos. Quais condições naturais o caracterizam?",
+        "options": [
+          "Florestas altas e fechadas, em clima equatorial muito úmido, com solos pobres e grande diversidade de espécies de árvores",
+          "Savanas de árvores tortuosas e gramíneas, em clima tropical com estação seca definida, sobre solos ácidos e antigos",
+          "Predomínio de gramíneas em clima subtropical úmido, sem estação seca marcada, com solos adequados à pecuária",
+          "Vegetação espinhosa de cactos e arbustos, em clima semiárido, com solos rasos, rios temporários e longa estiagem"
+        ],
+        "explanation": "O Pampa é um bioma de campos naturais, com gramíneas, em clima subtropical úmido, sem época seca bem definida, e o solo se presta bem à pecuária extensiva. Florestas fechadas e clima equatorial descrevem a Amazônia, cactos e arbustos espinhosos em clima semiárido lembram a Caatinga, e savanas de árvores tortuosas com estação seca marcada e solos ácidos caracterizam o Cerrado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Pampa, present in southern Brazil, Uruguay, and Argentina, has a typical grassland landscape. Which natural conditions characterize it?",
+          "options": [
+            "Tall, dense forests, in a very humid equatorial climate, with poor soils and great diversity of tree species",
+            "Savannas of twisted trees and grasses, in a tropical climate with a defined dry season, on acidic, ancient soils",
+            "Predominance of grasses in a humid subtropical climate, with no marked dry season, with soils suitable for livestock",
+            "Thorny vegetation of cacti and shrubs, in a semi-arid climate, with shallow soils, seasonal rivers, and long droughts"
+          ],
+          "explanation": "The Pampa is a biome of natural grasslands, with grasses, in a humid subtropical climate, with no well-defined dry season, and the soil is well suited to extensive livestock farming. Dense forests and an equatorial climate describe the Amazon, cacti and thorny shrubs in a semi-arid climate are reminiscent of the Caatinga, and savannas of twisted trees with a marked dry season and acidic soils characterize the Cerrado."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Pampa, presente en el sur de Brasil, Uruguay y Argentina, tiene un paisaje típico de praderas. ¿Qué condiciones naturales lo caracterizan?",
+          "options": [
+            "Bosques altos y densos, en un clima ecuatorial muy húmedo, con suelos pobres y gran diversidad de especies arbóreas",
+            "Sabanas de árboles retorcidos y gramíneas, en un clima tropical con una estación seca definida, sobre suelos ácidos y antiguos",
+            "Predominio de gramíneas en un clima subtropical húmedo, sin una estación seca marcada, con suelos aptos para la ganadería",
+            "Vegetación espinosa de cactus y arbustos en un clima semiárido, con suelos poco profundos, ríos temporales y sequías prolongadas"
+          ],
+          "explanation": "El Pampa es un bioma de praderas naturales con gramíneas y clima subtropical húmedo, sin época seca bien definida, y sus suelos se prestan a la ganadería extensiva. Los bosques densos y el clima ecuatorial describen la Amazonia. Los cactus y arbustos espinosos en clima semiárido corresponden a la Caatinga, y las sabanas de árboles retorcidos, con estación seca marcada y suelos ácidos, caracterizan el Cerrado."
+        }
+      ]
+    },
+    {
+      "question_id": "ae551a60-acf8-ede7-3481-5f09512f4533",
+      "source_hash": "bb8c57cd8db9c3d2d26c23f816dc5cd6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A Mata Atlântica originalmente cobria grande parte do litoral brasileiro, mas hoje resta apenas pequena fração de sua área. Entre os fatores que explicam essa redução, destaca-se que",
+        "options": [
+          "o bioma coincide com a faixa de ocupação mais antiga do país, com ciclos agrícolas e cidades",
+          "o clima da faixa litorânea tornou-se desértico, e a floresta foi substituída por vegetação rasteira",
+          "a legislação sempre autorizou a derrubada integral da cobertura, em troca de áreas de preservação",
+          "a floresta ocupava solos inférteis, o que levou ao abandono de terras e à perda gradual da vegetação"
+        ],
+        "explanation": "A Mata Atlântica abrange a região de colonização mais antiga, com cana-de-açúcar, café, expansão urbana e industrial, e hoje abriga grande parte da população brasileira, o que explica a perda de vegetação. A tese de solos inférteis e abandono não se sustenta, pois muitas áreas foram intensamente cultivadas. O clima litorâneo é úmido, e não desértico. Há leis de proteção específicas, e não autorização irrestrita."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Mata Atlântica (Atlantic Forest) originally covered much of the Brazilian coast, but today only a small fraction of its area remains. Among the factors that explain this reduction, it stands out that",
+          "options": [
+            "the biome coincides with the country's oldest settlement strip, with agricultural cycles and cities",
+            "the climate of the coastal strip became desert, and the forest was replaced by low-lying vegetation",
+            "legislation has always authorized the complete clearing of the cover, in exchange for preservation areas",
+            "the forest occupied infertile soils, which led to land abandonment and the gradual loss of vegetation"
+          ],
+          "explanation": "The Mata Atlântica covers the region of oldest colonization, with sugarcane, coffee, and urban and industrial expansion, and today is home to a large part of the Brazilian population, which explains the loss of vegetation. The thesis of infertile soils and abandonment does not hold up, since many areas were intensively cultivated. The coastal climate is humid, not desert. There are specific protection laws, not unrestricted authorization."
+        },
+        {
+          "locale": "es",
+          "prompt": "La Mata Atlántica cubría originalmente gran parte de la costa brasileña, pero hoy solo queda una pequeña fracción de su superficie. Entre los factores que explican esta reducción, se destaca que",
+          "options": [
+            "el bioma coincide con la franja de ocupación más antigua del país, con ciclos agrícolas y ciudades",
+            "el clima de la franja costera se volvió desértico y el bosque fue reemplazado por vegetación baja",
+            "la legislación siempre autorizó la tala total de la cubierta vegetal a cambio de zonas de conservación",
+            "el bosque ocupaba suelos poco fértiles, lo que provocó el abandono de las tierras y la pérdida gradual de la vegetación"
+          ],
+          "explanation": "La Mata Atlántica abarca la región de colonización más antigua, donde hubo cultivo de caña de azúcar y café, así como expansión urbana e industrial. Actualmente alberga gran parte de la población brasileña, lo que explica la pérdida de vegetación. La hipótesis de los suelos poco fértiles y el abandono no se sostiene, pues muchas zonas se cultivaron intensamente. El clima costero es húmedo, no desértico. Existen leyes específicas de protección, en lugar de una autorización irrestricta."
+        }
+      ]
+    },
+    {
+      "question_id": "bb6b9c5f-34b6-f847-8eef-cdcced7b3dc7",
+      "source_hash": "440748394da44d61030216e3bff3f874",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Nas últimas décadas, áreas de campos nativos do Rio Grande do Sul vêm sendo convertidas em lavouras de soja e plantios de eucalipto. A perda de cobertura vegetal original afeta sobretudo o bioma",
+        "options": [
+          "Pantanal, formado por planícies sazonalmente alagadas e vegetação de transição",
+          "Amazônia, formada por floresta densa e perene sobre solos de baixa fertilidade natural",
+          "Pampa, formado por campos de gramíneas, usado tradicionalmente na pecuária extensiva",
+          "Caatinga, formada por arbustos espinhosos adaptados ao clima semiárido nordestino"
+        ],
+        "explanation": "Os campos sulinos pertencem ao Pampa, bioma de gramíneas onde a pecuária extensiva convive com a vegetação nativa, que vem sendo substituída por lavouras e silvicultura. O Pantanal fica em Mato Grosso e Mato Grosso do Sul. A Caatinga situa-se no semiárido nordestino. A Amazônia não ocorre no Rio Grande do Sul, de modo que a referência ao estado já elimina essas três opções."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In recent decades, areas of native grasslands in Rio Grande do Sul have been converted into soybean fields and eucalyptus plantations. The loss of original vegetation cover mainly affects the biome",
+          "options": [
+            "Pantanal, formed by seasonally flooded plains and transitional vegetation",
+            "Amazon, formed by dense, evergreen forest on soils of low natural fertility",
+            "Pampa, formed by grasslands, traditionally used for extensive livestock farming",
+            "Caatinga, formed by thorny shrubs adapted to the semi-arid climate of the Northeast"
+          ],
+          "explanation": "The southern grasslands belong to the Pampa, a grassland biome where extensive livestock farming coexists with native vegetation, which is being replaced by crops and forestry. The Pantanal is in Mato Grosso and Mato Grosso do Sul. The Caatinga is located in the semi-arid Northeast. The Amazon does not occur in Rio Grande do Sul, so the reference to the state already eliminates these three options."
+        },
+        {
+          "locale": "es",
+          "prompt": "En las últimas décadas, zonas de praderas nativas de Rio Grande do Sul se han convertido en campos de soya y plantaciones de eucalipto. La pérdida de cubierta vegetal original afecta principalmente al bioma",
+          "options": [
+            "Pantanal, formado por llanuras que se inundan estacionalmente y vegetación de transición",
+            "Amazonia, formada por bosque denso y perenne sobre suelos de baja fertilidad natural",
+            "Pampa, formado por praderas de gramíneas, aprovechadas tradicionalmente para la ganadería extensiva",
+            "Caatinga, formada por arbustos espinosos adaptados al clima semiárido del nordeste"
+          ],
+          "explanation": "Las praderas del sur pertenecen al Pampa, bioma de gramíneas donde la ganadería extensiva convive con la vegetación nativa, que está siendo reemplazada por cultivos y plantaciones forestales. El Pantanal se encuentra en Mato Grosso y Mato Grosso do Sul. La Caatinga está en el nordeste semiárido. La Amazonia no se encuentra en Rio Grande do Sul, de modo que la mención del estado ya permite descartar esas tres opciones."
+        }
+      ]
+    },
+    {
+      "question_id": "c2c78d5c-90e5-f9be-1d2b-85582eac3b2b",
+      "source_hash": "dd1c8de00152c8ae63f282efd7413a61",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O Aconcágua, na Argentina, com cerca de 6.960 metros, é o ponto culminante do continente americano e de todo o hemisfério sul. Essa montanha pertence à cordilheira dos",
+        "options": [
+          "Andes, que se formam pela subducção da placa de Nazca sob a Sul-Americana",
+          "Urais, que se formam como limite natural entre Europa e Ásia, na Rússia",
+          "Alpes, que se formam pela colisão entre as placas Africana e Euroasiática na Europa",
+          "Apalaches, que se formam pelo desgaste de antigos dobramentos na América do Norte"
+        ],
+        "explanation": "O Aconcágua fica na província de Mendoza, nos Andes, a cordilheira mais longa da América do Sul. Os Alpes estão na Europa central, e os Apalaches, no leste dos Estados Unidos. Os Urais ficam na Rússia, sem relação com a América do Sul. Reconhecer a cordilheira dependia de associar a Argentina e a altitude, que ultrapassa a de qualquer pico fora da Ásia, aos Andes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Aconcagua, in Argentina, at about 6,960 meters, is the highest point of the American continent and of the entire Southern Hemisphere. This mountain belongs to the",
+          "options": [
+            "Andes, formed by the subduction of the Nazca plate under the South American plate",
+            "Urals, formed as a natural boundary between Europe and Asia, in Russia",
+            "Alps, formed by the collision between the African and Eurasian plates in Europe",
+            "Appalachians, formed by the erosion of ancient folds in North America"
+          ],
+          "explanation": "Aconcagua is in the province of Mendoza, in the Andes, the longest mountain range in South America. The Alps are in central Europe, and the Appalachians are in the eastern United States. The Urals are in Russia, unrelated to South America. Recognizing the range depended on associating Argentina and the altitude, which exceeds that of any peak outside Asia, with the Andes."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Aconcagua, en Argentina, con unos 6.960 metros, es el punto más alto del continente americano y de todo el hemisferio sur. Esta montaña pertenece a la cordillera de los",
+          "options": [
+            "Andes, que se forman por la subducción de la placa de Nazca bajo la Sudamericana",
+            "Urales, que constituyen una frontera natural entre Europa y Asia, en Rusia",
+            "Alpes, que se forman por la colisión entre las placas Africana y Euroasiática en Europa",
+            "Apalaches, que se forman por la erosión de antiguos plegamientos en América del Norte"
+          ],
+          "explanation": "El Aconcagua se encuentra en la provincia de Mendoza, en los Andes, la cordillera más larga de América del Sur. Los Alpes están en Europa central y los Apalaches, en el este de Estados Unidos. Los Urales están en Rusia y no tienen relación con América del Sur. Para reconocer la cordillera, había que asociar con los Andes tanto a Argentina como a la altitud, superior a la de cualquier pico fuera de Asia."
+        }
+      ]
+    },
+    {
+      "question_id": "d4d4e6b5-6a08-256e-3228-3d2e3aaeb287",
+      "source_hash": "a3c1b36166bdceb286f1fbcbfae64c91",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A França, o Japão e Portugal são Estados unitários, enquanto Alemanha, Índia e México são federações. A diferença fundamental entre esses dois modelos está em que, nas federações,",
+        "options": [
+          "o território é dividido em regiões que não possuem nenhum governo, e todas as decisões vêm do centro",
+          "os estados são impedidos de eleger governantes, pois o chefe do governo nacional os nomeia diretamente",
+          "as fronteiras internas são fixas e não podem ser alteradas, mesmo por emenda constitucional",
+          "as unidades subnacionais têm autonomia política garantida pela Constituição e governos próprios"
+        ],
+        "explanation": "No Estado federal, as unidades como estados, províncias ou länder possuem governo e competências próprios assegurados pela Constituição, ao passo que, no Estado unitário, o poder se concentra no governo central, que pode delegar tarefas. Federação não significa ausência de governos regionais, e eleição de governantes locais é comum nela. Também não existe regra geral de imutabilidade das fronteiras internas: elas podem mudar por procedimentos previstos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "France, Japan, and Portugal are unitary states, while Germany, India, and Mexico are federations. The fundamental difference between these two models is that, in federations,",
+          "options": [
+            "the territory is divided into regions that have no government at all, and all decisions come from the center",
+            "the states are prevented from electing their leaders, since the head of the national government appoints them directly",
+            "the internal borders are fixed and cannot be changed, even by constitutional amendment",
+            "the subnational units have political autonomy guaranteed by the Constitution and their own governments"
+          ],
+          "explanation": "In a federal state, units such as states, provinces, or Länder have their own government and powers ensured by the Constitution, whereas in a unitary state power is concentrated in the central government, which may delegate tasks. Federation does not mean the absence of regional governments, and the election of local leaders is common in it. Nor is there a general rule of immutability of internal borders: they may change through established procedures."
+        },
+        {
+          "locale": "es",
+          "prompt": "Francia, Japón y Portugal son Estados unitarios, mientras que Alemania, India y México son federaciones. La diferencia fundamental entre ambos modelos es que, en las federaciones,",
+          "options": [
+            "el territorio se divide en regiones que no tienen gobierno alguno y todas las decisiones se toman en el centro",
+            "los estados no pueden elegir a sus gobernantes, porque el jefe del Gobierno nacional los designa directamente",
+            "las fronteras internas son fijas y no pueden modificarse, ni siquiera mediante una reforma constitucional",
+            "las entidades subnacionales tienen una autonomía política garantizada por la Constitución y gobiernos propios"
+          ],
+          "explanation": "En un Estado federal, las entidades como los estados, las provincias o los Länder tienen gobierno y competencias propios garantizados por la Constitución. En un Estado unitario, el poder se concentra en el Gobierno central, que puede delegar funciones. Una federación sí tiene gobiernos regionales y es común que se elija a sus gobernantes locales. Tampoco hay una regla general que impida modificar las fronteras internas: pueden cambiar mediante los procedimientos previstos."
+        }
+      ]
+    },
+    {
+      "question_id": "e3d7157d-0cb0-3c7b-3b06-3ec60cf9b930",
+      "source_hash": "e881d1b16d2a5b24c38fb0c72fe3b807",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Brasília foi inaugurada em 1960 como nova capital federal, a partir de um projeto urbanístico de Lúcio Costa, com edifícios de Oscar Niemeyer. Entre os objetivos dessa mudança, estava",
+        "options": [
+          "transferir a sede do governo para o Nordeste, com o intuito de combater a seca na região",
+          "integrar o interior ao restante do país, estimulando a ocupação do Centro-Oeste",
+          "afastar o governo do litoral norte, onde a Amazônia ameaçava o controle político do poder central",
+          "reduzir o poder da região Sul, que concentrava o comando da economia exportadora de café"
+        ],
+        "explanation": "A transferência da capital, prevista desde a Constituição de 1891 e executada no governo de Juscelino Kubitschek, buscava interiorizar o desenvolvimento e integrar o território por rodovias. O objetivo não era se afastar da Amazônia nem enfraquecer o Sul, pois o café era do Sudeste. O Nordeste não recebeu a capital: Brasília fica no Planalto Central, em Goiás à época do projeto, hoje no Distrito Federal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Brasília was inaugurated in 1960 as the new federal capital, based on an urban plan by Lúcio Costa, with buildings by Oscar Niemeyer. Among the goals of this move was",
+          "options": [
+            "transferring the seat of government to the Northeast, with the aim of combating drought in the region",
+            "integrating the interior with the rest of the country, stimulating the settlement of the Center-West",
+            "moving the government away from the northern coast, where the Amazon threatened the political control of the central power",
+            "reducing the power of the South region, which concentrated control of the coffee export economy"
+          ],
+          "explanation": "The transfer of the capital, provided for since the 1891 Constitution and carried out under the government of Juscelino Kubitschek, sought to move development inland and integrate the territory by highways. The goal was not to move away from the Amazon or to weaken the South, since coffee was in the Southeast. The Northeast did not receive the capital: Brasília is on the Central Plateau, in Goiás at the time of the project, today in the Distrito Federal (Federal District)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Brasilia fue inaugurada en 1960 como nueva capital federal, a partir de un proyecto urbanístico de Lúcio Costa y con edificios de Oscar Niemeyer. Entre los objetivos del traslado estaba",
+          "options": [
+            "trasladar la sede del Gobierno al nordeste para combatir la sequía en esa región",
+            "integrar el interior con el resto del país, impulsando la ocupación de la Región Centro-Oeste",
+            "alejar al Gobierno de la costa norte, donde la Amazonia amenazaba el control político del poder central",
+            "reducir el poder de la Región Sur, que dirigía la economía exportadora de café"
+          ],
+          "explanation": "El traslado de la capital, previsto desde la Constitución de 1891 y realizado durante el Gobierno de Juscelino Kubitschek, buscaba llevar el desarrollo al interior e integrar el territorio mediante carreteras. El objetivo no era alejarse de la Amazonia ni debilitar al sur, pues el café provenía del sureste. La capital no fue trasladada al nordeste: Brasilia se encuentra en la Meseta Central, en lo que entonces era Goiás y hoy es el Distrito Federal."
+        }
+      ]
+    },
+    {
+      "question_id": "ef7f9728-8b44-60f0-7415-0adf9b116a94",
+      "source_hash": "06603fe2fb999d7db26967dd7806788b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "geografia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A divisão regional do Brasil elaborada pelo IBGE reúne os estados em cinco grandes regiões. A única dessas regiões formada por apenas três estados, sem Distrito Federal, é a",
+        "options": [
+          "Sudeste, composta por São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo",
+          "Norte, composta por sete estados, entre os quais Amazonas, Pará, Tocantins e Rondônia",
+          "Sul, composta por Paraná, Santa Catarina e Rio Grande do Sul, no extremo do país",
+          "Centro-Oeste, composta por Goiás, Mato Grosso, Mato Grosso do Sul e o Distrito Federal"
+        ],
+        "explanation": "A Região Sul é a única com três estados: PR, SC e RS. O Sudeste tem quatro estados. O Centro-Oeste tem três estados e o Distrito Federal, que é uma unidade federativa sem ser estado. O Norte tem sete estados, o maior número de unidades por região depois do Nordeste, que tem nove. A divisão regional oficial foi definida em 1970 e foi ajustada em 1988 com a criação do Tocantins."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The regional division of Brazil prepared by the IBGE (Brazilian Institute of Geography and Statistics) groups the states into five major regions. The only one of these regions made up of just three states, without the Distrito Federal, is the",
+          "options": [
+            "Southeast, composed of São Paulo, Rio de Janeiro, Minas Gerais, and Espírito Santo",
+            "North, composed of seven states, including Amazonas, Pará, Tocantins, and Rondônia",
+            "South, composed of Paraná, Santa Catarina, and Rio Grande do Sul, at the far end of the country",
+            "Center-West, composed of Goiás, Mato Grosso, Mato Grosso do Sul, and the Distrito Federal"
+          ],
+          "explanation": "The South Region is the only one with three states: PR, SC, and RS. The Southeast has four states. The Center-West has three states and the Distrito Federal (Federal District), which is a federative unit without being a state. The North has seven states, the largest number of units per region after the Northeast, which has nine. The official regional division was defined in 1970 and adjusted in 1988 with the creation of Tocantins."
+        },
+        {
+          "locale": "es",
+          "prompt": "La división regional de Brasil elaborada por el IBGE (Instituto Brasileño de Geografía y Estadística) reúne los estados en cinco grandes regiones. La única región formada por solo tres estados, sin el Distrito Federal, es",
+          "options": [
+            "la Región Sudeste, integrada por São Paulo, Rio de Janeiro, Minas Gerais y Espírito Santo",
+            "la Región Norte, integrada por siete estados, entre ellos Amazonas, Pará, Tocantins y Rondônia",
+            "la Región Sur, integrada por Paraná, Santa Catarina y Rio Grande do Sul, en el extremo del país",
+            "la Región Centro-Oeste, integrada por Goiás, Mato Grosso, Mato Grosso do Sul y el Distrito Federal"
+          ],
+          "explanation": "La Región Sur es la única con tres estados: PR, SC y RS. La Región Sudeste tiene cuatro estados. La Región Centro-Oeste tiene tres estados y el Distrito Federal, que es una unidad federativa sin ser un estado. La Región Norte tiene siete estados, la mayor cantidad de unidades en una región después de la Región Nordeste, que tiene nueve. La división regional oficial se definió en 1970 y se ajustó en 1988 con la creación de Tocantins."
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "question_id": "49053129-b192-7d09-3ed0-9504d045cbf7",
+      "reason": "O enunciado diz que as estrelas estão distribuídas sobre a faixa. Há estrelas acima e abaixo dela."
+    }
+  ]
+}

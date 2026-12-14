@@ -1,0 +1,396 @@
+{
+  "batch_id": "chatgpt-ldb-019",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Brazilian education law references preserved as source content, no current-law audit. Independent review pending.",
+  "count": 8,
+  "translations_count": 16,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "38b24eca-b9ed-bda9-922f-3e8f9aa049ca",
+      "source_hash": "2fc45c3ee75c3f66c1e9f2dc348ccbc5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Um colégio da rede federal de ensino médio cumpriu 188 dias de efetivo trabalho escolar, com 4,5 horas de trabalho escolar por dia. Quantas horas ainda faltam para a carga horária mínima anual?",
+        "options": [
+          "154 horas",
+          "1.846 horas",
+          "77 horas",
+          "100 horas"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Cumpridas = 188·4,5 = 846,00 h; faltam 1.000 − 846,00 = 154,00 h. O valor correto é 154 horas. Os demais valores vêm de erros comuns de raciocínio: 77 horas resulta de quem considerou só metade das horas que faltam; 100 horas resulta de quem tomou 200 dias, e não os dias efetivamente cumpridos, como já realizados; 1.846 horas resulta de quem somou as horas cumpridas à carga mínima em vez de subtrair. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 1,000 hours per year in upper secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A federally run school providing upper secondary education completed 188 days of actual school work, with 4.5 hours of school work per day. How many hours are still needed to meet the annual minimum?",
+          "options": [
+            "154 hours",
+            "1,846 hours",
+            "77 hours",
+            "100 hours"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 1,000 hours per year in upper secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Completed = 188·4.5 = 846.00 h; remaining 1,000 − 846.00 = 154.00 h. The correct value is 154 hours. The other values result from common reasoning errors: 77 hours comes from someone who considered only half the remaining hours; 100 hours comes from someone who treated 200 days rather than the days actually completed as already completed; 1,846 hours comes from someone who added the completed hours to the minimum workload instead of subtracting them. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 1.000 horas en educación secundaria superior, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Un colegio de la red federal de educación secundaria superior cumplió 188 días de trabajo escolar efectivo, con 4,5 horas de trabajo escolar por día. ¿Cuántas horas faltan aún para la carga horaria mínima anual?",
+          "options": [
+            "154 horas",
+            "1.846 horas",
+            "77 horas",
+            "100 horas"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 1.000 horas en educación secundaria superior, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Cumplidas = 188·4,5 = 846,00 h; faltan 1.000 − 846,00 = 154,00 h. El valor correcto es 154 horas. Los demás valores provienen de errores comunes de razonamiento: 77 horas resulta de quien consideró solo la mitad de las horas que faltan; 100 horas resulta de quien tomó 200 días, y no los efectivamente cumplidos, como ya realizados; 1.846 horas resulta de quien sumó las horas cumplidas a la carga mínima en lugar de restarlas. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "65b6074d-5a53-60ef-69e8-72257f80838b",
+      "source_hash": "7832822613e44f85f69c94bc1dab5d11",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Uma escola do campo de ensino fundamental teve 194 dias de calendário com atividades, dos quais 7 foram reservados exclusivamente a exames finais. Quantos dias de efetivo trabalho escolar ainda faltam para atingir o mínimo legal de dias?",
+        "options": [
+          "13 dias",
+          "7 dias",
+          "33 dias",
+          "6 dias"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Dias efetivos = 194 − 7 = 187; faltam 200 − 187 = 13. O valor correto é 13 dias. Os demais valores vêm de erros comuns de raciocínio: 6 dias resulta de quem não descontou os dias reservados aos exames finais; 7 dias resulta de quem informou apenas os dias de exames finais; 33 dias resulta de quem usou 220 dias como mínimo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 800 hours per year in elementary and lower secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A rural school providing elementary and lower secondary education had 194 calendar days with activities, of which 7 were reserved exclusively for final examinations. How many days of actual school work are still needed to reach the legal minimum number of days?",
+          "options": [
+            "13 days",
+            "7 days",
+            "33 days",
+            "6 days"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 800 hours per year in elementary and lower secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Actual days = 194 − 7 = 187; remaining 200 − 187 = 13. The correct value is 13 days. The other values result from common reasoning errors: 6 days comes from someone who did not deduct the days reserved for final examinations; 7 days comes from someone who reported only the final examination days; 33 days comes from someone who used 220 days as the minimum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 800 horas en educación primaria y secundaria básica, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Una escuela rural de educación primaria y secundaria básica tuvo 194 días de calendario con actividades, de los cuales 7 se reservaron exclusivamente a exámenes finales. ¿Cuántos días de trabajo escolar efectivo faltan para alcanzar el mínimo legal de días?",
+          "options": [
+            "13 dias",
+            "7 dias",
+            "33 dias",
+            "6 dias"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 800 horas en educación primaria y secundaria básica, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Días efectivos = 194 − 7 = 187; faltan 200 − 187 = 13. El valor correcto es 13 dias. Los demás valores provienen de errores comunes de razonamiento: 6 dias resulta de quien no descontó los días reservados a exámenes finales; 7 dias resulta de quien indicó solo los días de exámenes finales; 33 dias resulta de quien usó 220 días como mínimo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "6d6cc5c5-bb48-f8ea-6d1e-ca162182e083",
+      "source_hash": "a51fcf83ff9b2ffe93c17f0a8cfd80a9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Uma escola da rede estadual de ensino médio cumpriu 199 dias de efetivo trabalho escolar, com 4,4 horas de trabalho escolar por dia. Quantas horas ainda faltam para a carga horária mínima anual?",
+        "options": [
+          "204 horas",
+          "124,40 horas",
+          "62,20 horas",
+          "5 horas"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Cumpridas = 199·4,4 = 875,60 h; faltam 1.000 − 875,60 = 124,40 h. O valor correto é 124,40 horas. Os demais valores vêm de erros comuns de raciocínio: 5 horas resulta de quem arredondou para cima as horas diárias; 62,20 horas resulta de quem considerou só metade das horas que faltam; 204 horas resulta de quem desprezou a fração de hora diária. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 1,000 hours per year in upper secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A state-run school providing upper secondary education completed 199 days of actual school work, with 4.4 hours of school work per day. How many hours are still needed to meet the annual minimum?",
+          "options": [
+            "204 hours",
+            "124.40 hours",
+            "62.20 hours",
+            "5 hours"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 1,000 hours per year in upper secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Completed = 199·4.4 = 875.60 h; remaining 1,000 − 875.60 = 124.40 h. The correct value is 124.40 hours. The other values result from common reasoning errors: 5 hours comes from someone who rounded the daily hours up; 62.20 hours comes from someone who considered only half the remaining hours; 204 hours comes from someone who discarded the fractional part of the daily hours. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 1.000 horas en educación secundaria superior, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Una escuela de la red estatal de educación secundaria superior cumplió 199 días de trabajo escolar efectivo, con 4,4 horas de trabajo escolar por día. ¿Cuántas horas faltan aún para la carga horaria mínima anual?",
+          "options": [
+            "204 horas",
+            "124,40 horas",
+            "62,20 horas",
+            "5 horas"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 1.000 horas en educación secundaria superior, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Cumplidas = 199·4,4 = 875,60 h; faltan 1.000 − 875,60 = 124,40 h. El valor correcto es 124,40 horas. Los demás valores provienen de errores comunes de razonamiento: 5 horas resulta de quien redondeó hacia arriba las horas diarias; 62,20 horas resulta de quien consideró solo la mitad de las horas que faltan; 204 horas resulta de quien descartó la fracción de hora diaria. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "73a6e433-3de2-16b3-ac21-5560674c0447",
+      "source_hash": "9a06370bc9b53d68b2ac8912efa52b94",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Um colégio da rede federal de ensino médio teve 189 dias de calendário com atividades, dos quais 6 foram reservados exclusivamente a exames finais. Quantos dias de efetivo trabalho escolar ainda faltam para atingir o mínimo legal de dias?",
+        "options": [
+          "17 dias",
+          "11 dias",
+          "8 dias",
+          "6 dias"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Dias efetivos = 189 − 6 = 183; faltam 200 − 183 = 17. O valor correto é 17 dias. Os demais valores vêm de erros comuns de raciocínio: 8 dias resulta de quem considerou só metade dos dias que faltam; 11 dias resulta de quem não descontou os dias reservados aos exames finais; 6 dias resulta de quem informou apenas os dias de exames finais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 1,000 hours per year in upper secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A federally run school providing upper secondary education had 189 calendar days with activities, of which 6 were reserved exclusively for final examinations. How many days of actual school work are still needed to reach the legal minimum number of days?",
+          "options": [
+            "17 days",
+            "11 days",
+            "8 days",
+            "6 days"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 1,000 hours per year in upper secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Actual days = 189 − 6 = 183; remaining 200 − 183 = 17. The correct value is 17 days. The other values result from common reasoning errors: 8 days comes from someone who considered only half the remaining days; 11 days comes from someone who did not deduct the days reserved for final examinations; 6 days comes from someone who reported only the final examination days. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 1.000 horas en educación secundaria superior, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Un colegio de la red federal de educación secundaria superior tuvo 189 días de calendario con actividades, de los cuales 6 se reservaron exclusivamente a exámenes finales. ¿Cuántos días de trabajo escolar efectivo faltan para alcanzar el mínimo legal de días?",
+          "options": [
+            "17 dias",
+            "11 dias",
+            "8 dias",
+            "6 dias"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 1.000 horas en educación secundaria superior, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Días efectivos = 189 − 6 = 183; faltan 200 − 183 = 17. El valor correcto es 17 dias. Los demás valores provienen de errores comunes de razonamiento: 8 dias resulta de quien consideró solo la mitad de los días que faltan; 11 dias resulta de quien no descontó los días reservados a exámenes finales; 6 dias resulta de quien indicó solo los días de exámenes finales. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "96cbf39f-8394-9842-91f8-a508ede852bd",
+      "source_hash": "fcc8f48603b49143643a45a754de4a6a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Uma escola da rede municipal de ensino médio teve 193 dias de calendário com atividades, dos quais 5 foram reservados exclusivamente a exames finais. Quantos dias de efetivo trabalho escolar ainda faltam para atingir o mínimo legal de dias?",
+        "options": [
+          "12 dias",
+          "6 dias",
+          "27 dias",
+          "2 dias"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Dias efetivos = 193 − 5 = 188; faltam 200 − 188 = 12 dias. O valor correto é 12 dias. Os demais valores vêm de erros de raciocínio: 6 dias resulta de considerar só metade do que falta; 2 dias resulta de somar os 5 dias de exames (193 + 5 = 198) em vez de descontá-los; 27 dias resulta de descontar 20 dias, e não os 5 reservados aos exames finais (193 − 20 = 173). Conferir o que o enunciado pede evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 1,000 hours per year in upper secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A municipal school providing upper secondary education had 193 calendar days with activities, of which 5 were reserved exclusively for final examinations. How many days of actual school work are still needed to reach the legal minimum number of days?",
+          "options": [
+            "12 days",
+            "6 days",
+            "27 days",
+            "2 days"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 1,000 hours per year in upper secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Actual days = 193 − 5 = 188; remaining 200 − 188 = 12 days. The correct value is 12 days. The other values result from reasoning errors: 6 days results from considering only half of what remains; 2 days results from adding the 5 examination days (193 + 5 = 198) instead of deducting them; 27 days results from deducting 20 days rather than the 5 reserved for final examinations (193 − 20 = 173). Checking what the question asks helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 1.000 horas en educación secundaria superior, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Una escuela de la red municipal de educación secundaria superior tuvo 193 días de calendario con actividades, de los cuales 5 se reservaron exclusivamente a exámenes finales. ¿Cuántos días de trabajo escolar efectivo faltan para alcanzar el mínimo legal de días?",
+          "options": [
+            "12 dias",
+            "6 dias",
+            "27 dias",
+            "2 dias"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 1.000 horas en educación secundaria superior, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Días efectivos = 193 − 5 = 188; faltan 200 − 188 = 12 días. El valor correcto es 12 dias. Los demás valores provienen de errores de razonamiento: 6 dias resulta de considerar solo la mitad de lo que falta; 2 dias resulta de sumar los 5 días de exámenes (193 + 5 = 198) en lugar de descontarlos; 27 dias resulta de descontar 20 días, y no los 5 reservados a exámenes finales (193 − 20 = 173). Comprobar qué pide el enunciado ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "a214af74-2597-73e1-efe2-4e3a8163039b",
+      "source_hash": "d250b594dc27baf560e454d19b32edb8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Uma escola da rede estadual de ensino fundamental cumpriu 180 dias de efetivo trabalho escolar, com 4,0 horas de trabalho escolar por dia. Quantas horas ainda faltam para a carga horária mínima anual?",
+        "options": [
+          "280 horas",
+          "76 horas",
+          "80 horas",
+          "40 horas"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Cumpridas = 180·4,0 = 720,00 h; faltam 800 − 720,00 = 80,00 h. O valor correto é 80 horas. Os demais valores vêm de erros comuns de raciocínio: 76 horas resulta de quem contou um dia de efetivo trabalho a mais do que o cumprido; 40 horas resulta de quem considerou só metade das horas que faltam; 280 horas resulta de quem usou a carga mínima da outra etapa da educação básica (1.000 h). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 800 hours per year in elementary and lower secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A state-run school providing elementary and lower secondary education completed 180 days of actual school work, with 4.0 hours of school work per day. How many hours are still needed to meet the annual minimum?",
+          "options": [
+            "280 hours",
+            "76 hours",
+            "80 hours",
+            "40 hours"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 800 hours per year in elementary and lower secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Completed = 180·4.0 = 720.00 h; remaining 800 − 720.00 = 80.00 h. The correct value is 80 hours. The other values result from common reasoning errors: 76 hours comes from someone who counted one more day of actual school work than was completed; 40 hours comes from someone who considered only half the remaining hours; 280 hours comes from someone who used the minimum workload for the other stage of basic education (1,000 h). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 800 horas en educación primaria y secundaria básica, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Una escuela de la red estatal de educación primaria y secundaria básica cumplió 180 días de trabajo escolar efectivo, con 4,0 horas de trabajo escolar por día. ¿Cuántas horas faltan aún para la carga horaria mínima anual?",
+          "options": [
+            "280 horas",
+            "76 horas",
+            "80 horas",
+            "40 horas"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 800 horas en educación primaria y secundaria básica, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Cumplidas = 180·4,0 = 720,00 h; faltan 800 − 720,00 = 80,00 h. El valor correcto es 80 horas. Los demás valores provienen de errores comunes de razonamiento: 76 horas resulta de quien contó un día de trabajo efectivo más de los cumplidos; 40 horas resulta de quien consideró solo la mitad de las horas que faltan; 280 horas resulta de quien usó la carga mínima de la otra etapa de la educación básica (1.000 h). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f6e4a13f-bf97-4410-e393-0ead50990290",
+      "source_hash": "a89d44c6046c814f44a2b5c24738d922",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Um colégio da rede federal de ensino fundamental cumpriu 157 dias de efetivo trabalho escolar, com 4,9 horas de trabalho escolar por dia. Quantas horas ainda faltam para a carga horária mínima anual?",
+        "options": [
+          "25,80 horas",
+          "15,35 horas",
+          "172 horas",
+          "30,70 horas"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 800 horas no ensino fundamental, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Cumpridas = 157·4,9 = 769,30 h; faltam 800 − 769,30 = 30,70 h. O valor correto é 30,70 horas. Os demais valores vêm de erros comuns de raciocínio: 15,35 horas resulta de quem considerou só metade das horas que faltam; 25,80 horas resulta de quem contou um dia de efetivo trabalho a mais do que o cumprido; 172 horas resulta de quem desprezou a fração de hora diária. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 800 hours per year in elementary and lower secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A federally run school providing elementary and lower secondary education completed 157 days of actual school work, with 4.9 hours of school work per day. How many hours are still needed to meet the annual minimum?",
+          "options": [
+            "25.80 hours",
+            "15.35 hours",
+            "172 hours",
+            "30.70 hours"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 800 hours per year in elementary and lower secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Completed = 157·4.9 = 769.30 h; remaining 800 − 769.30 = 30.70 h. The correct value is 30.70 hours. The other values result from common reasoning errors: 15.35 hours comes from someone who considered only half the remaining hours; 25.80 hours comes from someone who counted one more day of actual school work than was completed; 172 hours comes from someone who discarded the fractional part of the daily hours. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 800 horas en educación primaria y secundaria básica, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Un colegio de la red federal de educación primaria y secundaria básica cumplió 157 días de trabajo escolar efectivo, con 4,9 horas de trabajo escolar por día. ¿Cuántas horas faltan aún para la carga horaria mínima anual?",
+          "options": [
+            "25,80 horas",
+            "15,35 horas",
+            "172 horas",
+            "30,70 horas"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 800 horas en educación primaria y secundaria básica, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Cumplidas = 157·4,9 = 769,30 h; faltan 800 − 769,30 = 30,70 h. El valor correcto es 30,70 horas. Los demás valores provienen de errores comunes de razonamiento: 15,35 horas resulta de quien consideró solo la mitad de las horas que faltan; 25,80 horas resulta de quien contó un día de trabajo efectivo más de los cumplidos; 172 horas resulta de quien descartó la fracción de hora diaria. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "fa4cef1f-364b-acbb-bd13-04818a6b1266",
+      "source_hash": "21c70c031696620aa6f9dc86538f4ab4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "legislacao_educacional",
+      "family": "ldb_carga_horaria",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Considere o art. 24, I, da LDB (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, em, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado a exames finais. Um colégio da rede federal de ensino médio programa 4,5 horas de efetivo trabalho escolar por dia. Qual é o número mínimo de dias letivos de efetivo trabalho necessário para cumprir, ao mesmo tempo, a carga horária mínima anual e o mínimo de dias?",
+        "options": [
+          "178 dias",
+          "223 dias",
+          "267 dias",
+          "250 dias"
+        ],
+        "explanation": "Resolução: LDB, art. 24, I (redação da Lei 14.945/2024): carga mínima anual de 1.000 horas no ensino médio, distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. Pela carga: 1.000/4,5 = 222,22 → 223 dias, valor acima do mínimo de 200 dias, que portanto não é o limite que prevalece. O valor correto é 223 dias. Os demais valores vêm de erros comuns de raciocínio: 178 dias resulta de quem usou a carga mínima da outra etapa (800 h); 267 dias resulta de quem converteu a carga em horas-aula de 50 minutos (multiplicou por 60/50); 250 dias resulta de quem descontou 30 minutos de recreio das horas diárias, que já eram de efetivo trabalho. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider Article 24, item I, of Brazil's National Education Guidelines and Framework Law (LDB), as amended by Law 14.945/2024: a minimum of 1,000 hours per year in upper secondary education, over at least 200 days of actual school work, excluding time reserved for final examinations. A federally run school providing upper secondary education schedules 4.5 hours of actual school work per day. What is the minimum number of school days of actual work needed to meet both the annual minimum hours and minimum days?",
+          "options": [
+            "178 days",
+            "223 days",
+            "267 days",
+            "250 days"
+          ],
+          "explanation": "Solution: LDB, Article 24, item I (as amended by Law 14.945/2024): a minimum of 1,000 hours per year in upper secondary education, distributed over at least 200 days of actual school work, excluding time for final examinations. Based on hours: 1,000/4.5 = 222.22 → 223 days, above the minimum of 200 days, which is therefore not the binding constraint. The correct value is 223 days. The other values result from common reasoning errors: 178 days comes from someone who used the minimum workload for the other stage (800 h); 267 days comes from someone who converted the workload into 50-minute class periods (multiplied by 60/50); 250 days comes from someone who deducted 30 minutes of recess from the daily hours, which were already actual work hours. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera el art. 24, inciso I, de la Ley brasileña de Directrices y Bases de la Educación (LDB), en la redacción de la Ley 14.945/2024: carga mínima anual de 1.000 horas en educación secundaria superior, en al menos 200 días de trabajo escolar efectivo, excluido el tiempo reservado a exámenes finales. Un colegio de la red federal de educación secundaria superior programa 4,5 horas de trabajo escolar efectivo por día. ¿Cuál es el número mínimo de días lectivos de trabajo efectivo necesarios para cumplir simultáneamente la carga horaria mínima anual y el mínimo de días?",
+          "options": [
+            "178 dias",
+            "223 dias",
+            "267 dias",
+            "250 dias"
+          ],
+          "explanation": "Resolución: LDB, art. 24, inciso I (redacción de la Ley 14.945/2024): carga mínima anual de 1.000 horas en educación secundaria superior, distribuida en al menos 200 días de trabajo escolar efectivo, excluido el tiempo de los exámenes finales. Según la carga horaria: 1.000/4,5 = 222,22 → 223 días, por encima del mínimo de 200 días, que por tanto no es el límite que prevalece. El valor correcto es 223 dias. Los demás valores provienen de errores comunes de razonamiento: 178 dias resulta de quien usó la carga mínima de la otra etapa (800 h); 267 dias resulta de quien convirtió la carga en horas de clase de 50 minutos (multiplicó por 60/50); 250 dias resulta de quien descontó 30 minutos de recreo de las horas diarias, que ya eran de trabajo efectivo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}

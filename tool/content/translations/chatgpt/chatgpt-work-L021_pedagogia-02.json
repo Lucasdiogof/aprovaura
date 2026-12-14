@@ -1,0 +1,348 @@
+{
+  "batch_id": "chatgpt-work-L021_pedagogia-02",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual complete EN and ES translations. L021 Portuguese snapshot matched current servable question content and answer index exactly. Independent linguistic review pending.",
+  "count": 8,
+  "translations_count": 16,
+  "questions": [
+    {
+      "question_id": "7a8c07f5-277e-d502-3ba2-75752c7467a1",
+      "source_hash": "48dc3765faadf6a3380bdc5b0d7a9556",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Durante uma sequência de aulas, um professor observa as produções dos alunos, devolve comentários sobre o que já foi aprendido e o que falta e ajusta as atividades seguintes. Essa prática caracteriza avaliação",
+        "options": [
+          "normativa, pois compara o desempenho de cada aluno com o dos colegas",
+          "formativa, pois o retorno orienta a aprendizagem durante o processo",
+          "somativa, pois verifica o resultado final ao encerrar o período letivo",
+          "diagnóstica, pois identifica pré-requisitos antes do início do ensino"
+        ],
+        "explanation": "Na avaliação formativa, o retorno acompanha o processo e permite regular ensino e aprendizagem. A somativa fecha o período com um resultado, a diagnóstica ocorre sobretudo antes de começar e a normativa compara os alunos entre si. O professor aqui devolve comentários e ajusta as aulas ao longo do percurso, o que é típico da avaliação formativa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Over a series of lessons, a teacher reviews students' work, gives feedback on what they have learned and what they still need to learn, and adjusts the next activities. This is an example of assessment that is",
+          "options": [
+            "norm-referenced, because it compares each student's performance with that of their peers",
+            "formative, because feedback guides learning while it is taking place",
+            "summative, because it evaluates the outcome at the end of the school term",
+            "diagnostic, because it identifies prerequisite knowledge before instruction begins"
+          ],
+          "explanation": "In formative assessment, feedback accompanies the process and helps guide teaching and learning. Summative assessment gives an outcome at the end of a term. Diagnostic assessment takes place mainly before instruction starts. Norm-referenced assessment compares students with one another. Here, the teacher gives feedback and adjusts the lessons as students progress, which is typical of formative assessment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante una secuencia de clases, un profesor observa las producciones de los estudiantes, les da comentarios sobre lo que ya aprendieron y lo que les falta, y ajusta las actividades siguientes. Esta práctica caracteriza una evaluación",
+          "options": [
+            "referida a normas, pues compara el desempeño de cada estudiante con el de sus compañeros",
+            "formativa, pues la retroalimentación orienta el aprendizaje durante el proceso",
+            "sumativa, pues verifica el resultado final al cerrar el período lectivo",
+            "diagnóstica, pues identifica los requisitos previos antes de iniciar la enseñanza"
+          ],
+          "explanation": "En la evaluación formativa, la retroalimentación acompaña el proceso y permite regular la enseñanza y el aprendizaje. La evaluación sumativa cierra el período con un resultado. La diagnóstica se realiza sobre todo antes de comenzar y la referida a normas compara a los estudiantes entre sí. En este caso, el profesor comenta el trabajo y ajusta sus clases a lo largo del proceso, algo propio de la evaluación formativa."
+        }
+      ]
+    },
+    {
+      "question_id": "917cbef1-74ab-1f12-60b5-0b549c84e601",
+      "source_hash": "b8f2c243235ca8a8f40d895aaff1f6a2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Sobre a relação entre avaliações externas em larga escala e a avaliação realizada pelo professor em sala, qual afirmação é adequada?",
+        "options": [
+          "As externas oferecem indicadores de redes e sistemas, mas não substituem a avaliação do professor sobre a aprendizagem de cada aluno",
+          "As avaliações externas diagnosticam com precisão a dificuldade de cada aluno individual e dispensam a avaliação feita em sala",
+          "A avaliação em sala deve reproduzir o formato das avaliações externas para ser considerada válida e confiável",
+          "Os resultados das avaliações externas servem para premiar escolas, sem qualquer possibilidade de uso pedagógico"
+        ],
+        "explanation": "Avaliações externas fornecem uma visão agregada do sistema, útil para políticas e planejamento, mas trabalham com amostras de itens e não captam o percurso de cada aluno, tarefa da avaliação de sala. Por isso não a dispensam, nem esta precisa copiar o formato delas. Seus resultados também podem orientar ações pedagógicas, e não só premiações."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly describes the relationship between large-scale external assessments and a teacher's classroom assessment?",
+          "options": [
+            "External assessments provide indicators for school networks and education systems but do not replace a teacher's assessment of each student's learning.",
+            "External assessments accurately diagnose every student's individual difficulties and eliminate the need for classroom assessment.",
+            "Classroom assessment must reproduce the format of external assessments to be considered valid and reliable.",
+            "External assessment results are used to reward schools and have no possible use in teaching."
+          ],
+          "explanation": "External assessments offer an aggregate view of the system that is useful for policy and planning. They use samples of test items and do not capture each student's learning over time, which is the role of classroom assessment. They therefore do not replace classroom assessment, and classroom assessment does not have to copy their format. Their results can also guide teaching activities, in addition to informing awards."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación describe adecuadamente la relación entre las evaluaciones externas a gran escala y la evaluación que realiza el profesor en el aula?",
+          "options": [
+            "Las evaluaciones externas ofrecen indicadores de redes escolares y sistemas educativos, pero no sustituyen la evaluación del aprendizaje de cada estudiante que hace el profesor.",
+            "Las evaluaciones externas diagnostican con precisión las dificultades de cada estudiante y hacen innecesaria la evaluación en el aula.",
+            "Para considerarse válida y fiable, la evaluación en el aula debe reproducir el formato de las evaluaciones externas.",
+            "Los resultados de las evaluaciones externas sirven para premiar escuelas y no tienen ningún uso pedagógico posible."
+          ],
+          "explanation": "Las evaluaciones externas ofrecen una visión agregada del sistema, útil para las políticas y la planificación. Trabajan con muestras de preguntas y no captan la trayectoria de cada estudiante, tarea propia de la evaluación de aula. Por ello, no la hacen innecesaria y esta no tiene que copiar su formato. Sus resultados también pueden orientar acciones pedagógicas, además de servir para conceder premios."
+        }
+      ]
+    },
+    {
+      "question_id": "a3f772e5-20bc-da0b-2ca4-bce8dbda668f",
+      "source_hash": "404ed98e234d59514fb80cf58efee84f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual característica define um feedback eficaz ao aluno na avaliação formativa?",
+        "options": [
+          "É genérico, limitado a expressões de aprovação, sem indicação de critérios nem de caminhos para melhorar.",
+          "É descritivo, focado na tarefa e nos critérios, e indica o que o aluno pode fazer para avançar.",
+          "É restrito à divulgação da nota final, sem comentários, para evitar influenciar a revisão do aluno.",
+          "É comparativo, destacando a posição do aluno em relação à turma para estimular a competição saudável."
+        ],
+        "explanation": "Feedback eficaz informa em que ponto o aluno está em relação aos critérios e como avançar, orientando sua ação. Elogios genéricos não indicam o que melhorar; comparações com a turma deslocam o foco da tarefa para o ranking; divulgar apenas a nota impede o aluno de entender seus erros e de reorganizar o estudo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What distinguishes effective feedback to students in formative assessment?",
+          "options": [
+            "It is generic and limited to expressions of approval, without specifying criteria or ways to improve.",
+            "It is descriptive, focuses on the task and the criteria, and tells the student what they can do to make progress.",
+            "It is limited to stating the final grade without comments, to avoid influencing the student's review.",
+            "It is comparative and highlights the student's position relative to the class to encourage healthy competition."
+          ],
+          "explanation": "Effective feedback tells students where they stand against the criteria and how to move forward, guiding their next steps. Generic praise does not explain what to improve. Comparison with the class shifts the focus from the task to rankings. Reporting the grade alone prevents students from understanding their mistakes and changing how they study."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué característica define una retroalimentación eficaz para el estudiante en la evaluación formativa?",
+          "options": [
+            "Es genérica y se limita a expresiones de aprobación, sin indicar criterios ni formas de mejorar.",
+            "Es descriptiva, se centra en la tarea y los criterios, e indica lo que el estudiante puede hacer para avanzar.",
+            "Se limita a comunicar la calificación final sin comentarios, para evitar influir en la revisión del estudiante.",
+            "Es comparativa y destaca la posición del estudiante respecto al grupo para estimular una competencia sana."
+          ],
+          "explanation": "Una retroalimentación eficaz indica en qué punto se encuentra el estudiante respecto de los criterios y cómo avanzar, con lo que orienta sus acciones. Los elogios genéricos no indican qué mejorar. Las comparaciones con el grupo desplazan el foco de la tarea a la clasificación. Comunicar solo la calificación impide que el estudiante entienda sus errores y reorganice su estudio."
+        }
+      ]
+    },
+    {
+      "question_id": "b095ac52-189d-fabc-8e18-48e68b8e4315",
+      "source_hash": "947d0c72dedafee4bbef5c2c232eb864",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é uma crítica pertinente à avaliação meramente classificatória?",
+        "options": [
+          "Foca na autoavaliação do aluno, sem qualquer papel do professor na interpretação dos resultados",
+          "Reduz a avaliação a uma nota que hierarquiza os alunos, sem usar os resultados para reorientar a aprendizagem",
+          "Dispensa critérios, deixando o julgamento à impressão pessoal do professor sobre cada aluno",
+          "Impede que o professor registre notas, pois exige que todos os resultados sejam descritos apenas em relatórios"
+        ],
+        "explanation": "A crítica central à lógica classificatória é que ela se esgota na atribuição de notas e na hierarquização, sem retroalimentar o ensino nem apoiar quem não aprendeu. Ela, em geral, usa critérios, notas e papel central do professor; por isso, dispensar critérios, focar só em autoavaliação ou proibir notas não descrevem o problema apontado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is a valid criticism of assessment used only to rank students?",
+          "options": [
+            "It focuses on students' self-assessment and gives the teacher no role in interpreting the results.",
+            "It reduces assessment to a grade that ranks students without using the results to redirect learning.",
+            "It dispenses with criteria and leaves judgment to the teacher's personal impression of each student.",
+            "It prevents teachers from recording grades by requiring all results to be reported only in written reports."
+          ],
+          "explanation": "The central criticism of a rank-based approach is that it stops at assigning grades and ranking students, without feeding back into instruction or supporting those who have not learned the material. It generally uses criteria and grades and gives the teacher a central role. Dispensing with criteria, focusing only on self-assessment, or prohibiting grades therefore does not describe the problem raised."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es una crítica pertinente a la evaluación meramente clasificatoria?",
+          "options": [
+            "Se centra en la autoevaluación del estudiante, sin que el profesor intervenga en la interpretación de los resultados.",
+            "Reduce la evaluación a una calificación que jerarquiza a los estudiantes, sin emplear los resultados para reorientar el aprendizaje.",
+            "Prescinde de criterios y deja el juicio a la impresión personal del profesor sobre cada estudiante.",
+            "Impide que el profesor registre calificaciones, pues exige que todos los resultados se describan únicamente en informes."
+          ],
+          "explanation": "La crítica central a la lógica clasificatoria es que se agota en la asignación de calificaciones y la jerarquización, sin retroalimentar la enseñanza ni apoyar a quienes no aprendieron. Por lo general utiliza criterios y calificaciones, y el profesor desempeña un papel central. Por eso, prescindir de criterios, centrarse solo en la autoevaluación o prohibir las calificaciones no describe el problema señalado."
+        }
+      ]
+    },
+    {
+      "question_id": "b27a209a-eae6-489e-dd3c-87180ca4f322",
+      "source_hash": "410e0ab1dbea429c0ca6d45bfc8eeff7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A LDB estabelece que a verificação do rendimento escolar na educação básica (níveis fundamental e médio) observará, entre outros, o critério de avaliação contínua e cumulativa do desempenho do aluno, com prevalência:",
+        "options": [
+          "dos aspectos qualitativos sobre os quantitativos e dos resultados obtidos ao longo do período sobre os de eventuais provas finais.",
+          "dos aspectos quantitativos sobre os qualitativos, para garantir objetividade e uniformidade na atribuição das notas de todos os alunos.",
+          "dos resultados da prova final sobre os obtidos ao longo do período, para assegurar a comparabilidade entre as turmas da mesma escola.",
+          "do desempenho coletivo da turma sobre o individual, de modo que a média da sala defina a aprovação de cada estudante isoladamente."
+        ],
+        "explanation": "O art. 24, V, a, da LDB manda avaliar de modo contínuo e cumulativo, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais. As alternativas que invertem essa prevalência (prova final sobre o percurso, quantidade sobre qualidade) contrariam o texto legal, e a que subordina o aluno à média da sala ignora que a avaliação recai sobre o desempenho individual, não sobre uma média coletiva."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LDB (Lei de Diretrizes e Bases da Educação Nacional) establishes that academic achievement in basic education (Ensino Fundamental and Ensino Médio) must be assessed by criteria that include continuous and cumulative assessment of student performance, giving precedence to",
+          "options": [
+            "qualitative aspects over quantitative aspects and results achieved during the term over those of any final exams.",
+            "quantitative aspects over qualitative aspects to ensure objectivity and consistency in assigning grades to all students.",
+            "the results of the final exam over those obtained during the term to ensure comparability among classes in the same school.",
+            "class performance as a whole over individual performance, so the class average determines whether each student passes."
+          ],
+          "explanation": "Art. 24, V, a, of the LDB requires continuous and cumulative assessment, giving precedence to qualitative aspects over quantitative ones and to results throughout the term over those of any final exams. The choices that reverse these priorities, placing the final exam over ongoing performance or quantity over quality, conflict with the law. Using the class average ignores that assessment concerns individual performance rather than a group average."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LDB (Lei de Diretrizes e Bases da Educação Nacional) establece que el rendimiento escolar en la educación básica (Ensino Fundamental y Ensino Médio) se comprobará, entre otros criterios, mediante la evaluación continua y acumulativa del desempeño del estudiante, con prevalencia",
+          "options": [
+            "de los aspectos cualitativos sobre los cuantitativos y de los resultados obtenidos a lo largo del período sobre los de eventuales pruebas finales.",
+            "de los aspectos cuantitativos sobre los cualitativos, para garantizar objetividad y uniformidad al calificar a todos los estudiantes.",
+            "de los resultados de la prueba final sobre los obtenidos durante el período, para garantizar la comparabilidad entre los grupos de la misma escuela.",
+            "del desempeño colectivo del grupo sobre el individual, de modo que el promedio del grupo determine si cada estudiante aprueba."
+          ],
+          "explanation": "El art. 24, V, a, de la LDB exige evaluar de forma continua y acumulativa, con prevalencia de los aspectos cualitativos sobre los cuantitativos y de los resultados obtenidos durante el período sobre los de eventuales pruebas finales. Las alternativas que invierten esa prioridad (la prueba final sobre la trayectoria, la cantidad sobre la calidad) contradicen el texto legal. Subordinar al estudiante al promedio del grupo pasa por alto que la evaluación recae sobre el desempeño individual y no sobre un promedio colectivo."
+        }
+      ]
+    },
+    {
+      "question_id": "bb5a0c7b-cd7e-904d-b5dc-50ca54403023",
+      "source_hash": "269e81f1c807c43eb6a0e777fc649a34",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma escola, a média anual é calculada com pesos 1, 2, 3 e 4 para os quatro bimestres. Um aluno obteve 6,0; 7,0; 5,0 e 8,0, nessa ordem. A aprovação exige média anual mínima de 6,5. Em relação à situação do aluno, é correto afirmar que ele",
+        "options": [
+          "foi aprovado, pois a média ponderada anual é 6,7, acima do mínimo",
+          "foi reprovado, pois a média ponderada anual é 6,4, abaixo do mínimo",
+          "foi reprovado, pois a nota de 5,0 em um bimestre está abaixo do mínimo",
+          "foi aprovado, pois a média simples anual é 6,5, igual ao mínimo"
+        ],
+        "explanation": "Com pesos crescentes, a média anual é (6×1 + 7×2 + 5×3 + 8×4)/10 = (6+14+15+32)/10 = 6,7, acima do mínimo de 6,5; logo, aprovado. A média simples 6,5 ignora os pesos e não é o critério adotado. O valor 6,4 resulta de pesos aplicados de forma incorreta, e reprovar pela nota isolada de 5,0 desconsidera que o critério é a média anual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school calculates the annual average using weights of 1, 2, 3, and 4 for the four two-month terms. A student earned 6.0, 7.0, 5.0, and 8.0, in that order. Passing requires an annual average of at least 6.5. Which statement correctly describes the student's situation?",
+          "options": [
+            "The student passed because the weighted annual average is 6.7, above the minimum.",
+            "The student failed because the weighted annual average is 6.4, below the minimum.",
+            "The student failed because the grade of 5.0 in one term is below the minimum.",
+            "The student passed because the simple annual average is 6.5, equal to the minimum."
+          ],
+          "explanation": "With increasing weights, the annual average is (6×1 + 7×2 + 5×3 + 8×4)/10 = (6+14+15+32)/10 = 6.7. This exceeds the minimum of 6.5, so the student passed. The simple average of 6.5 ignores the weights and is not the criterion the school uses. The value 6.4 results from applying the weights incorrectly. Failing the student based on the individual grade of 5.0 ignores that the criterion is the annual average."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una escuela, el promedio anual se calcula con pesos de 1, 2, 3 y 4 para los cuatro bimestres. Un estudiante obtuvo 6,0, 7,0, 5,0 y 8,0, en ese orden. Para aprobar se exige un promedio anual mínimo de 6,5. ¿Qué afirmación describe correctamente la situación del estudiante?",
+          "options": [
+            "Aprobó, pues su promedio anual ponderado es de 6,7, superior al mínimo.",
+            "Reprobó, pues su promedio anual ponderado es de 6,4, inferior al mínimo.",
+            "Reprobó, pues la calificación de 5,0 de un bimestre está por debajo del mínimo.",
+            "Aprobó, pues su promedio anual simple es de 6,5, igual al mínimo."
+          ],
+          "explanation": "Con pesos crecientes, el promedio anual es (6×1 + 7×2 + 5×3 + 8×4)/10 = (6+14+15+32)/10 = 6,7. Supera el mínimo de 6,5, por lo que el estudiante aprobó. El promedio simple de 6,5 no toma en cuenta los pesos y no es el criterio adoptado. El valor de 6,4 resulta de aplicar los pesos incorrectamente. Reprobarlo por la calificación aislada de 5,0 pasa por alto que el criterio es el promedio anual."
+        }
+      ]
+    },
+    {
+      "question_id": "c5d525cc-4ea3-acfe-f82d-92e502a23932",
+      "source_hash": "bb767b029a93053cea49b0e368a36fe4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Após uma avaliação de Língua Portuguesa, uma professora organiza o seguinte quadro de acertos da turma: leitura de gráficos, 85%; identificação de argumentos, 40%; uso de conectivos, 78%. Com base nesses dados, a intervenção pedagógica mais coerente é",
+        "options": [
+          "reprovar os alunos que erraram as questões sobre identificação de argumentos",
+          "planejar atividades de retomada sobre a identificação de argumentos",
+          "retirar do currículo a leitura de gráficos e o uso de conectivos",
+          "repetir toda a unidade com o mesmo ritmo e as mesmas atividades"
+        ],
+        "explanation": "A interpretação do quadro mostra a habilidade com menor domínio, a identificação de argumentos, a ser retomada de forma focalizada, conforme a função formativa da avaliação. Repetir toda a unidade desperdiça o que já foi aprendido, reprovar por uma questão confunde avaliação com punição, e retirar leitura de gráficos e conectivos exclui habilidades em que a turma foi bem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a Portuguese language assessment, a teacher summarizes the class's correct responses as follows: reading graphs, 85%; identifying arguments, 40%; using connectives, 78%. Based on these data, the most appropriate teaching intervention is to",
+          "options": [
+            "fail students who got the questions on identifying arguments wrong",
+            "plan activities to revisit the identification of arguments",
+            "remove graph reading and the use of connectives from the curriculum",
+            "repeat the entire unit at the same pace and with the same activities"
+          ],
+          "explanation": "The results show that identifying arguments is the skill students have mastered least. Revisiting that skill through targeted work is consistent with the formative purpose of assessment. Repeating the entire unit repeats work already mastered. Failing students over a question confuses assessment with punishment. Removing graph reading and connectives excludes skills in which the class performed well."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de una evaluación de Lengua Portuguesa, una profesora organiza el siguiente cuadro de aciertos del grupo: lectura de gráficos, 85%; identificación de argumentos, 40%; uso de conectores, 78%. Según estos datos, la intervención pedagógica más coherente es",
+          "options": [
+            "reprobar a los estudiantes que respondieron mal las preguntas sobre identificación de argumentos",
+            "planificar actividades para retomar la identificación de argumentos",
+            "retirar del currículo la lectura de gráficos y el uso de conectores",
+            "repetir toda la unidad al mismo ritmo y con las mismas actividades"
+          ],
+          "explanation": "El cuadro muestra que la habilidad con menor dominio es la identificación de argumentos. Conviene retomarla con actividades específicas, de acuerdo con la función formativa de la evaluación. Repetir toda la unidad desaprovecha lo que ya se aprendió, reprobar por una pregunta confunde la evaluación con el castigo y retirar la lectura de gráficos y los conectores excluye habilidades en las que el grupo se desempeñó bien."
+        }
+      ]
+    },
+    {
+      "question_id": "e9acbfb3-61ae-454d-5b6b-b0c957b25218",
+      "source_hash": "277f99c95ce35efc9de0e9f4a7678805",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "L021_pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma prova de Matemática apresenta problemas com textos longos e vocabulário complexo. Alunos com bom raciocínio matemático, mas com dificuldade de leitura, obtêm notas baixas. Do ponto de vista da qualidade do instrumento, o principal problema é a",
+        "options": [
+          "falta de praticidade, pois a prova demora para ser corrigida",
+          "falta de objetividade, pois há mais de uma resposta correta",
+          "falta de fidedignidade, pois a prova dá resultados diferentes em aplicações repetidas",
+          "falta de validade, pois a prova mede também a leitura, e não apenas a matemática"
+        ],
+        "explanation": "Um instrumento é válido quando mede o que pretende medir; aqui, a dificuldade de leitura interfere no resultado e compromete a validade para avaliar matemática. A fidedignidade diz respeito à consistência dos resultados em medições repetidas, o que o caso não menciona. Objetividade e praticidade tratam de outro aspecto: correção e custo, não do que a prova mede."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A math test presents problems with long passages and complex vocabulary. Students with good mathematical reasoning but reading difficulties get low scores. In terms of assessment quality, the main problem is",
+          "options": [
+            "lack of practicality, because the test takes a long time to grade",
+            "lack of objectivity, because there is more than one correct answer",
+            "lack of reliability, because the test gives different results when administered repeatedly",
+            "lack of validity, because the test measures reading as well as math"
+          ],
+          "explanation": "An assessment is valid when it measures what it is intended to measure. Here, reading difficulty affects scores and compromises the test's validity as a measure of math ability. Reliability concerns the consistency of results across repeated measurements, which the scenario does not address. Objectivity and practicality concern different aspects, such as grading and cost."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una prueba de Matemáticas presenta problemas con textos largos y vocabulario complejo. Los estudiantes con buen razonamiento matemático, pero con dificultades de lectura, obtienen calificaciones bajas. En cuanto a la calidad del instrumento, el problema principal es",
+          "options": [
+            "la falta de practicidad, pues se tarda mucho en corregir la prueba",
+            "la falta de objetividad, pues hay más de una respuesta correcta",
+            "la falta de fiabilidad, pues la prueba da resultados diferentes cuando se aplica repetidamente",
+            "la falta de validez, pues la prueba también mide la lectura, además de las matemáticas"
+          ],
+          "explanation": "Un instrumento es válido cuando mide lo que pretende medir. En este caso, la dificultad de lectura afecta el resultado y compromete la validez para evaluar matemáticas. La fiabilidad se refiere a la consistencia de los resultados en mediciones repetidas, un aspecto que el caso no menciona. La objetividad y la practicidad se refieren a otros aspectos, como la corrección y el costo, y no a lo que mide la prueba."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

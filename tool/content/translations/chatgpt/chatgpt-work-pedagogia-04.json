@@ -1,0 +1,516 @@
+{
+  "batch_id": "chatgpt-work-pedagogia-04",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual complete EN/ES from fresh source export; Brazilian names, institutions, education stages, and code kept; independent review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "questions": [
+    {
+      "question_id": "d4a0daea-a0b4-eb61-b847-b1b3697fdad3",
+      "source_hash": "1704e7c82dfbe5d1a00317cc3b13af42",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma rede adota apostilas padronizadas, metas comportamentais e treinamento, enquanto outra parte de temas geradores do cotidiano dos alunos e do diálogo. Essas orientações correspondem, respectivamente, a quais tendências?",
+        "options": [
+          "Pedagogia libertadora e pedagogia tecnicista",
+          "Pedagogia tecnicista e pedagogia libertadora",
+          "Pedagogia escolanovista e pedagogia tradicional",
+          "Pedagogia tradicional e pedagogia histórico-crítica"
+        ],
+        "explanation": "Materiais padronizados, metas comportamentais e treinamento caracterizam o tecnicismo; temas geradores extraídos da vida dos educandos e o diálogo são marcas da pedagogia libertadora de Freire. A combinação escolanovista e tradicional ignora esses traços; tradicional e histórico-crítica também não se encaixam; a ordem inversa troca as duas concepções."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "One school system uses standardized workbooks, behavioral objectives, and training. Another starts with generative themes drawn from students' daily lives and with dialogue. Which approaches do these correspond to, respectively?",
+          "options": [
+            "Liberating pedagogy and technicist pedagogy",
+            "Technicist pedagogy and liberating pedagogy",
+            "Progressive education and traditional pedagogy",
+            "Traditional pedagogy and historical-critical pedagogy"
+          ],
+          "explanation": "Standardized materials, behavioral goals, and training characterize technicist pedagogy. Generative themes drawn from learners' lives and dialogue are hallmarks of Freire's liberating pedagogy. Pairing progressive education with traditional pedagogy overlooks these features, while pairing traditional and historical-critical pedagogy does not fit either. Reversing the order switches the two approaches."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una red escolar utiliza cuadernos estandarizados, objetivos conductuales y entrenamiento, mientras que otra parte de temas generadores de la vida cotidiana de los estudiantes y del diálogo. ¿A qué corrientes corresponden, respectivamente?",
+          "options": [
+            "Pedagogía liberadora y pedagogía tecnicista",
+            "Pedagogía tecnicista y pedagogía liberadora",
+            "Pedagogía de la Escuela Nueva y pedagogía tradicional",
+            "Pedagogía tradicional y pedagogía histórico-crítica"
+          ],
+          "explanation": "Los materiales estandarizados, los objetivos conductuales y el entrenamiento caracterizan al tecnicismo. Los temas generadores extraídos de la vida de los educandos y el diálogo son rasgos de la pedagogía liberadora de Freire. La combinación de Escuela Nueva y pedagogía tradicional pasa por alto esos rasgos. La pedagogía tradicional y la histórico-crítica tampoco encajan. Invertir el orden intercambia las dos concepciones."
+        }
+      ]
+    },
+    {
+      "question_id": "e25cd027-f9de-90df-8e9e-cf65dbb663b0",
+      "source_hash": "a38224c684192549991f39ad7873c8f4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O Manifesto dos Pioneiros da Educação Nova, divulgado no Brasil em 1932, defendia, entre outros pontos, a construção de um sistema de",
+        "options": [
+          "escola pública, gratuita, laica e obrigatória, aberta a todos",
+          "escolas privadas dirigidas pelas famílias e sem controle do Estado",
+          "ensino religioso confessional obrigatório nas escolas oficiais",
+          "ensino profissional restrito às classes populares após a alfabetização"
+        ],
+        "explanation": "O Manifesto de 1932 propunha uma escola pública, gratuita, laica e obrigatória, com responsabilidade do Estado e acesso universal, em linha com os ideais da Escola Nova. Ensino religioso obrigatório e escola sem controle estatal contrariam a defesa da laicidade e do dever público, e a ideia de reservar o ensino profissional às classes populares é a dualidade que o documento criticava."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Manifesto dos Pioneiros da Educação Nova (Manifesto of the Pioneers of New Education), released in Brazil in 1932, advocated, among other things, building a system of",
+          "options": [
+            "public, free, secular, and compulsory schooling open to all",
+            "private schools run by families and free from state oversight",
+            "compulsory denominational religious instruction in public schools",
+            "vocational education limited to the working classes once they learned to read and write"
+          ],
+          "explanation": "The 1932 manifesto proposed public, free, secular, and compulsory education, with state responsibility and universal access, in keeping with the ideals of the Escola Nova (New School movement). Compulsory religious instruction and schools without state oversight conflict with its defense of secular education and public responsibility. Reserving vocational education for the working classes reflects the dual system the document criticized."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Manifesto dos Pioneiros da Educação Nova (Manifiesto de los Pioneros de la Escuela Nueva), difundido en Brasil en 1932, defendía, entre otros puntos, la construcción de un sistema de",
+          "options": [
+            "escuela pública, gratuita, laica y obligatoria, abierta a todos",
+            "escuelas privadas dirigidas por las familias y sin supervisión del Estado",
+            "enseñanza religiosa confesional obligatoria en las escuelas públicas",
+            "enseñanza profesional reservada a las clases populares después de la alfabetización"
+          ],
+          "explanation": "El manifiesto de 1932 proponía una escuela pública, gratuita, laica y obligatoria, bajo responsabilidad del Estado y con acceso universal, en consonancia con los ideales de la Escuela Nueva. La enseñanza religiosa obligatoria y una escuela sin supervisión estatal contradicen la defensa de la laicidad y del deber público. Reservar la enseñanza profesional a las clases populares reproduce la dualidad que criticaba el documento."
+        }
+      ]
+    },
+    {
+      "question_id": "d7ed0a02-2d7e-0840-4067-66ec37ce63c3",
+      "source_hash": "c06b9aa9a2b9b0bdd12bbf343723f5fd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A diretora de uma escola afirma que o regimento escolar e o projeto político-pedagógico são o mesmo documento. A distinção correta entre eles é que",
+        "options": [
+          "o regimento é elaborado pelos alunos, e o PPP, pelo órgão estadual",
+          "o regimento define as concepções pedagógicas, e o PPP, os horários escolares",
+          "o PPP define rumos e ações pedagógicas, e o regimento regula o funcionamento",
+          "ambos cumprem a mesma função e variam conforme o nome adotado pela rede"
+        ],
+        "explanation": "O PPP expressa a identidade e o plano de trabalho pedagógico da escola; o regimento fixa normas de organização, direitos e deveres e funcionamento. Trocar essas funções, tratá-los como idênticos ou atribuir autorias desse tipo, como alunos ou órgão estadual, desconhece que ambos são elaborados no âmbito da escola, ainda que cumprindo funções distintas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school principal says the school regulations and the projeto político-pedagógico (PPP, political and pedagogical plan) are the same document. The correct distinction is that",
+          "options": [
+            "students draw up the regulations, and the state agency draws up the PPP",
+            "the regulations set out pedagogical principles, and the PPP sets school hours",
+            "the PPP sets pedagogical directions and actions, and the regulations govern how the school operates",
+            "both serve the same function and differ only in the name the school system uses"
+          ],
+          "explanation": "The PPP expresses the school's identity and its plan for teaching and learning. The regulations set out rules for organization and operation, along with rights and responsibilities. Swapping these roles, treating the documents as identical, or attributing them to students or a state agency overlooks that both are developed within the school, though they serve different purposes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La directora de una escuela afirma que el reglamento escolar y el projeto político-pedagógico (PPP, proyecto político-pedagógico) son el mismo documento. La distinción correcta consiste en que",
+          "options": [
+            "el reglamento lo elaboran los estudiantes y el PPP, el organismo estatal",
+            "el reglamento define las concepciones pedagógicas y el PPP, los horarios escolares",
+            "el PPP define orientaciones y acciones pedagógicas y el reglamento regula el funcionamiento",
+            "ambos cumplen la misma función y varían según el nombre que adopte la red escolar"
+          ],
+          "explanation": "El PPP expresa la identidad de la escuela y su plan de trabajo pedagógico. El reglamento establece las normas de organización y funcionamiento, junto con los derechos y deberes. Intercambiar esas funciones, considerar los documentos idénticos o atribuirlos a los estudiantes o al organismo estatal pasa por alto que ambos se elaboran en el ámbito de la escuela, aunque cumplen funciones distintas."
+        }
+      ]
+    },
+    {
+      "question_id": "f2505d74-0129-3ad2-a31e-431a351e3b8f",
+      "source_hash": "0e1bdcd56260bc2c5b58de98018a49d1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma escola, o professor propõe que os alunos montem uma horta, registrem o crescimento das plantas e, a partir dessa experiência, discutam conceitos de biologia e matemática. A proposta se aproxima do lema \"aprender fazendo\", associado a",
+        "options": [
+          "Émile Durkheim e à transmissão da cultura adulta",
+          "John Dewey e ao movimento da Escola Nova",
+          "Johann Herbart e à instrução por etapas formais",
+          "Burrhus Skinner e ao ensino programado"
+        ],
+        "explanation": "Dewey, referência da Escola Nova, defendia que a experiência vivida e a resolução de problemas são o eixo da aprendizagem, daí o aprender fazendo. Herbart propôs passos formais conduzidos pelo professor, mais próximos do ensino tradicional. Durkheim via a educação como socialização das novas gerações, e Skinner trabalhou com ensino programado e reforço, não com projetos de experiência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher proposes that students plant a vegetable garden, record plant growth, and use the experience to discuss concepts in biology and math. This approach reflects the idea of \"learning by doing,\" associated with",
+          "options": [
+            "Émile Durkheim and the transmission of adult culture",
+            "John Dewey and the Escola Nova (New School movement)",
+            "Johann Herbart and instruction in formal steps",
+            "Burrhus Skinner and programmed instruction"
+          ],
+          "explanation": "Dewey, a leading figure of the Escola Nova movement, argued that lived experience and problem-solving are central to learning, hence learning by doing. Herbart proposed formal steps directed by the teacher, closer to traditional instruction. Durkheim saw education as the socialization of new generations. Skinner worked on programmed instruction and reinforcement rather than projects based on experience."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una escuela, el profesor propone que los estudiantes hagan un huerto, registren el crecimiento de las plantas y, a partir de la experiencia, analicen conceptos de biología y matemáticas. La propuesta se acerca al lema \"aprender haciendo\", asociado a",
+          "options": [
+            "Émile Durkheim y la transmisión de la cultura adulta",
+            "John Dewey y el movimiento de la Escuela Nueva",
+            "Johann Herbart y la instrucción por etapas formales",
+            "Burrhus Skinner y la enseñanza programada"
+          ],
+          "explanation": "Dewey, referente de la Escuela Nueva, defendía que la experiencia vivida y la resolución de problemas son el eje del aprendizaje, de ahí el aprender haciendo. Herbart propuso pasos formales dirigidos por el profesor, más cercanos a la enseñanza tradicional. Durkheim veía la educación como socialización de las nuevas generaciones. Skinner trabajó con la enseñanza programada y el refuerzo, no con proyectos basados en la experiencia."
+        }
+      ]
+    },
+    {
+      "question_id": "9909ef22-11b7-b7b6-2a01-024b57ab9ffe",
+      "source_hash": "d9db4c02fa82ea20feb4c25e9bebd203",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o papel do coordenador pedagógico em relação ao PPP?",
+        "options": [
+          "Gerir os recursos financeiros da escola e a prestação de contas feita perante a secretaria de educação",
+          "Fiscalizar o cumprimento de horários e aplicar sanções aos professores que descumprirem as normas da escola",
+          "Articular a construção coletiva, a formação continuada dos professores e o acompanhamento do projeto",
+          "Elaborar o projeto por conta própria e apresentá-lo ao conselho escolar apenas para aprovação formal"
+        ],
+        "explanation": "O coordenador pedagógico é articulador do trabalho coletivo: promove a discussão do PPP, organiza a formação em serviço e acompanha a prática à luz das metas. Fiscalização punitiva de horários não é seu papel central; elaborar sozinho o projeto contraria a participação coletiva; gerir recursos financeiros cabe à gestão administrativa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What role does the teaching coordinator play in relation to the school's PPP (projeto político-pedagógico)?",
+          "options": [
+            "Manage the school's financial resources and report on their use to the education department.",
+            "Monitor compliance with schedules and sanction teachers who break school rules.",
+            "Coordinate the joint development of the plan, teachers' continuing professional development, and monitoring of the plan.",
+            "Develop the plan alone and present it to the school council only for formal approval."
+          ],
+          "explanation": "The teaching coordinator organizes the work done together, fostering discussion of the PPP, organizing in-service training, and monitoring classroom practice against the plan's targets. Punitive enforcement of schedules is not the coordinator's central role. Developing the document alone would run counter to collective participation. Managing funds is the responsibility of the school's administrative leadership."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué papel desempeña el coordinador pedagógico con respecto al PPP (projeto político-pedagógico)?",
+          "options": [
+            "Gestionar los recursos financieros de la escuela y rendir cuentas ante la secretaría de educación.",
+            "Fiscalizar el cumplimiento de los horarios y sancionar a los profesores que incumplan las normas de la escuela.",
+            "Articular la elaboración colectiva, la formación continua de los profesores y el seguimiento del proyecto.",
+            "Elaborar el proyecto por su cuenta y presentarlo al consejo escolar solo para su aprobación formal."
+          ],
+          "explanation": "El coordinador pedagógico articula el trabajo colectivo. Promueve el debate del PPP, organiza la formación en servicio y acompaña la práctica a la luz de las metas. Fiscalizar los horarios con fines punitivos no es su papel central. Elaborar el proyecto en solitario contradice la participación colectiva. Gestionar los recursos financieros corresponde a la dirección administrativa."
+        }
+      ]
+    },
+    {
+      "question_id": "7b956cf3-21ec-aafa-ebc3-92e3cd52209b",
+      "source_hash": "37a5945129df1cc23ac801b62ae2b3f7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma professora elogia e dá um adesivo ao aluno sempre que ele entrega a tarefa no prazo, e a pontualidade das entregas aumenta ao longo das semanas. Em termos do condicionamento operante de Skinner, o elogio e o adesivo funcionam como",
+        "options": [
+          "reforço negativo, que retira um estímulo aversivo",
+          "extinção, que enfraquece o comportamento por falta de consequência",
+          "reforço positivo, que aumenta a probabilidade do comportamento",
+          "punição positiva, que suprime o comportamento"
+        ],
+        "explanation": "Um estímulo agradável apresentado após o comportamento, que passa a ocorrer com mais frequência, é reforço positivo. No reforço negativo, o comportamento aumenta pela retirada de algo aversivo, o que não ocorre aqui. Punição suprime o comportamento, o contrário do observado, e extinção é a queda do comportamento quando deixa de haver consequência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher praises a student and gives them a sticker whenever they submit an assignment on time. Over several weeks, they submit work on time more often. In Skinner's operant conditioning, the praise and sticker function as",
+          "options": [
+            "negative reinforcement, which removes an aversive stimulus",
+            "extinction, which weakens behavior through the absence of a consequence",
+            "positive reinforcement, which increases the likelihood of the behavior",
+            "positive punishment, which suppresses the behavior"
+          ],
+          "explanation": "A pleasant stimulus presented after a behavior that then occurs more frequently is positive reinforcement. In negative reinforcement, the behavior increases because something aversive is removed, which does not occur here. Punishment suppresses a behavior, the opposite of what was observed. Extinction is a decline in the behavior when the consequence stops occurring."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una profesora elogia a un estudiante y le da una calcomanía cada vez que entrega la tarea a tiempo. La puntualidad de las entregas aumenta a lo largo de las semanas. En el condicionamiento operante de Skinner, el elogio y la calcomanía funcionan como",
+          "options": [
+            "refuerzo negativo, que retira un estímulo aversivo",
+            "extinción, que debilita la conducta por falta de una consecuencia",
+            "refuerzo positivo, que aumenta la probabilidad de la conducta",
+            "castigo positivo, que suprime la conducta"
+          ],
+          "explanation": "Cuando se presenta un estímulo agradable después de una conducta y esta pasa a ocurrir con mayor frecuencia, se trata de refuerzo positivo. En el refuerzo negativo, la conducta aumenta al retirarse algo aversivo, lo que no ocurre aquí. El castigo suprime la conducta, lo contrario de lo observado. La extinción es la disminución de la conducta cuando deja de haber una consecuencia."
+        }
+      ]
+    },
+    {
+      "question_id": "576caf16-8d4d-70e8-8f6b-f076f80cc534",
+      "source_hash": "185541e67d889150b89cc707b6931947",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na BNCC do Ensino Fundamental, o código EF35LP03 identifica uma habilidade. Interpretando a estrutura do código, é correto concluir que se trata de uma habilidade de",
+        "options": [
+          "Língua Portuguesa, a ser desenvolvida entre o 3º e o 5º ano do Ensino Fundamental",
+          "Língua Inglesa, a ser desenvolvida nos 3º e 5º anos do Ensino Fundamental",
+          "Língua Portuguesa, a ser desenvolvida no 35º dia letivo do Ensino Fundamental",
+          "Linguagens, aplicável apenas ao 5º ano, com numeração 03 do eixo"
+        ],
+        "explanation": "No código, EF indica a etapa Ensino Fundamental, os dois números seguintes indicam o ano ou a faixa de anos, aqui 35 para do 3º ao 5º ano, as letras identificam o componente, LP para Língua Portuguesa, e o número final é a sequência da habilidade. Interpretar 35 como dia letivo, ler LP como Língua Inglesa ou restringir ao 5º ano contraria essa estrutura."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the BNCC (Base Nacional Comum Curricular) for Ensino Fundamental, the code EF35LP03 identifies a skill. Based on the structure of the code, the skill concerns",
+          "options": [
+            "Portuguese language, to be developed from the 3rd to the 5th year of Ensino Fundamental",
+            "English language, to be developed in the 3rd and 5th years of Ensino Fundamental",
+            "Portuguese language, to be developed on the 35th school day of Ensino Fundamental",
+            "Languages, applying only to the 5th year, with 03 as the number of the strand"
+          ],
+          "explanation": "EF stands for the Ensino Fundamental stage. The next two digits indicate the year or range of years, with 35 here meaning the 3rd through the 5th year. The letters identify the subject, with LP standing for Língua Portuguesa (Portuguese language), and the final number indicates the skill's position in the sequence. Interpreting 35 as a school day, reading LP as English language, or limiting the skill to the 5th year is inconsistent with the code's structure."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la BNCC (Base Nacional Comum Curricular) del Ensino Fundamental, el código EF35LP03 identifica una habilidad. Al interpretar la estructura del código, se concluye que corresponde a una habilidad de",
+          "options": [
+            "Lengua Portuguesa, que se debe desarrollar del 3.º al 5.º año del Ensino Fundamental",
+            "Lengua Inglesa, que se debe desarrollar en el 3.º y el 5.º año del Ensino Fundamental",
+            "Lengua Portuguesa, que se debe desarrollar el 35.º día lectivo del Ensino Fundamental",
+            "Lenguajes, aplicable solo al 5.º año, con la numeración 03 del eje"
+          ],
+          "explanation": "En el código, EF indica la etapa de Ensino Fundamental. Las dos cifras siguientes indican el año o el intervalo de años, aquí 35 para el 3.º al 5.º año. Las letras identifican el componente curricular, LP para Língua Portuguesa (Lengua Portuguesa), y el número final indica el orden de la habilidad. Interpretar 35 como día lectivo, leer LP como Lengua Inglesa o restringir la habilidad al 5.º año contradice esa estructura."
+        }
+      ]
+    },
+    {
+      "question_id": "85936568-2aa0-140f-39dd-7348a6ca357a",
+      "source_hash": "a9c254825edaa151de4e40ddd63f7d3d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual característica é coerente com uma concepção emancipadora de PPP?",
+        "options": [
+          "Conjunto de normas disciplinares que uniformiza condutas dos alunos e define as sanções aplicáveis",
+          "Texto técnico elaborado por especialista, validado uma única vez e arquivado para fins de fiscalização",
+          "Processo permanente de reflexão e ação coletiva, revisado conforme a avaliação da prática e as mudanças da realidade",
+          "Cópia de modelo de outra escola, o que garante qualidade por ter sido testado em contexto semelhante"
+        ],
+        "explanation": "Na concepção emancipadora o PPP é processo vivo: construído coletivamente, avaliado e reformulado conforme a prática e o contexto. Documento técnico arquivado, só para fiscalização, é burocratização; regras disciplinares tratam do regimento, não do projeto; copiar modelo alheio ignora a identidade e as necessidades da própria comunidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which feature is consistent with an emancipatory view of a school's PPP (projeto político-pedagógico)?",
+          "options": [
+            "A set of disciplinary rules that standardizes students' behavior and sets out applicable sanctions.",
+            "A technical document written by an expert, approved once, and filed for inspection purposes.",
+            "An ongoing process of reflection and collective action, revised in response to evaluations of practice and changes in circumstances.",
+            "A copy of another school's model that guarantees quality because it has been tested in a similar setting."
+          ],
+          "explanation": "In an emancipatory approach, the PPP is a continuing process. The school community builds it together, evaluates it, and revises it in light of practice and local conditions. Filing a technical document only for inspection turns the process into bureaucracy. Disciplinary rules belong in school regulations. Copying another school's model overlooks the local community's identity and needs."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué característica es coherente con una concepción emancipadora del PPP (projeto político-pedagógico)?",
+          "options": [
+            "Un conjunto de normas disciplinarias que uniforma las conductas de los estudiantes y define las sanciones aplicables.",
+            "Un texto técnico elaborado por un especialista, validado una única vez y archivado para fines de inspección.",
+            "Un proceso permanente de reflexión y acción colectiva, que se revisa según la evaluación de la práctica y los cambios de la realidad.",
+            "Una copia del modelo de otra escuela que garantiza la calidad porque se probó en un contexto similar."
+          ],
+          "explanation": "En la concepción emancipadora, el PPP es un proceso vivo. Se elabora de forma colectiva, se evalúa y se reformula según la práctica y el contexto. Archivar un documento técnico solo para fines de inspección lo convierte en un trámite burocrático. Las reglas disciplinarias corresponden al reglamento. Copiar un modelo externo pasa por alto la identidad y las necesidades de la comunidad escolar."
+        }
+      ]
+    },
+    {
+      "question_id": "cc3895f8-4561-8cfa-f63b-1e4b0ea65ecf",
+      "source_hash": "00a436d0940189b5f9f69eacd858a786",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na BNCC, o que se entende por competência?",
+        "options": [
+          "O domínio de uma lista de conteúdos memorizados por componente curricular, verificado por meio de prova escrita",
+          "A capacidade de executar tarefas padronizadas com rapidez, treinada por repetição até a completa automatização",
+          "O resultado esperado em um exame externo, usado para classificar as escolas pertencentes a uma mesma rede",
+          "A mobilização de conhecimentos, habilidades, atitudes e valores para resolver demandas da vida e do trabalho"
+        ],
+        "explanation": "A BNCC conceitua competência como mobilização de conhecimentos, habilidades, atitudes e valores diante de demandas da vida e do trabalho, indo além do saber memorizado. Listas de conteúdos memorizados, automatização por repetição e resultados de exames externos são entendimentos reducionistas que não correspondem à definição adotada no documento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What does the BNCC (Base Nacional Comum Curricular) mean by competence?",
+          "options": [
+            "Mastering a list of memorized content by subject, as checked through a written test.",
+            "Performing standardized tasks quickly after practicing them repeatedly until they are fully automatic.",
+            "An expected result on an external test used to rank the schools in a single school system.",
+            "Drawing on knowledge, skills, attitudes, and values to address demands in life and work."
+          ],
+          "explanation": "The BNCC defines competence as drawing on knowledge, skills, attitudes, and values to meet the demands of life and work. It goes beyond memorized knowledge. Lists of memorized content, tasks made automatic through repetition, and external test results are narrower notions that do not match the definition in the document."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué se entiende por competencia en la BNCC (Base Nacional Comum Curricular)?",
+          "options": [
+            "El dominio de una lista de contenidos memorizados por componente curricular, verificado mediante una prueba escrita.",
+            "La capacidad de realizar con rapidez tareas estandarizadas, entrenada por repetición hasta su completa automatización.",
+            "El resultado esperado en un examen externo, utilizado para clasificar las escuelas de una misma red.",
+            "La movilización de conocimientos, habilidades, actitudes y valores para responder a las exigencias de la vida y el trabajo."
+          ],
+          "explanation": "La BNCC define la competencia como la movilización de conocimientos, habilidades, actitudes y valores ante las demandas de la vida y del trabajo, más allá del saber memorizado. Las listas de contenidos memorizados, la automatización por repetición y los resultados de pruebas externas son visiones reduccionistas que no se corresponden con la definición que adopta el documento."
+        }
+      ]
+    },
+    {
+      "question_id": "f62a0f18-9bef-7af1-28aa-044f05a41d83",
+      "source_hash": "3763411f62a8ef702034abfce9b9988e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na elaboração do PPP, qual é a função do diagnóstico da realidade escolar?",
+        "options": [
+          "Levantar dados e necessidades da comunidade e da aprendizagem para fundamentar objetivos, metas e ações",
+          "Substituir a definição da concepção de educação e de ensino que orienta o trabalho da escola",
+          "Avaliar o desempenho funcional de cada professor para fins de punição ou de promoção na carreira docente",
+          "Definir o calendário letivo nacional, que a escola deve apenas seguir em seus detalhes de execução"
+        ],
+        "explanation": "O diagnóstico reúne informações sobre alunos, famílias, resultados de aprendizagem e condições da escola, e embasa objetivos, metas e ações. Ele não substitui a concepção de educação do projeto, que o complementa; não é instrumento de punição de professores; e o calendário letivo não é definido por ele, nem decidido nacionalmente em detalhes de execução."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When developing a school's PPP (projeto político-pedagógico), what is the purpose of assessing the school's current situation?",
+          "options": [
+            "Gather data and identify community and learning needs as a basis for objectives, targets, and actions.",
+            "Replace the project's statement of its view of education and instruction, which guides the school's work.",
+            "Appraise each teacher's job performance for disciplinary action or career advancement.",
+            "Set the national school calendar, which the school must simply follow as written."
+          ],
+          "explanation": "The assessment gathers information about students, families, learning outcomes, and school conditions. It informs objectives, targets, and actions. The project's educational principles complement it. The assessment does not replace them or serve to punish teachers. It does not set the school calendar, and implementation details of the calendar are not determined nationally."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la elaboración del PPP (projeto político-pedagógico), ¿qué función cumple el diagnóstico de la realidad escolar?",
+          "options": [
+            "Recopilar datos e identificar necesidades de la comunidad y de aprendizaje para fundamentar objetivos, metas y acciones.",
+            "Sustituir la definición de la concepción de la educación y la enseñanza que orienta el trabajo de la escuela.",
+            "Evaluar el desempeño laboral de cada profesor para decidir si corresponde una sanción o un ascenso en la carrera docente.",
+            "Definir el calendario lectivo nacional, que la escuela solo debe seguir en sus detalles de aplicación."
+          ],
+          "explanation": "El diagnóstico reúne información sobre estudiantes, familias, resultados de aprendizaje y condiciones de la escuela, y sirve de base para los objetivos, las metas y las acciones. No reemplaza la concepción educativa del proyecto, que lo complementa. Tampoco es un instrumento para sancionar a los docentes. El diagnóstico no define el calendario lectivo y los detalles de su aplicación no se deciden a nivel nacional."
+        }
+      ]
+    },
+    {
+      "question_id": "93754245-1833-57d6-6ea2-ad9e282a8587",
+      "source_hash": "5c1da01691aefe214901bf9990280a23",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual alternativa distingue corretamente o PPP do regimento escolar?",
+        "options": [
+          "O PPP regula normas de funcionamento e sanções disciplinares; o regimento define a identidade e a intenção pedagógica",
+          "O PPP define identidade e intencionalidade pedagógica; o regimento disciplina normas de funcionamento e relações",
+          "O PPP trata do orçamento anual da escola; o regimento trata das metas de aprendizagem a serem alcançadas",
+          "São sinônimos, pois os dois nomes se referem ao mesmo documento orientador da organização da escola"
+        ],
+        "explanation": "O PPP expressa o que a escola quer ser e fazer pedagogicamente; o regimento organiza normas de funcionamento, direitos e deveres. Inverter as funções confunde os documentos; tratá-los como sinônimos ignora a diferença entre projeto e norma; atribuir ao PPP só o orçamento e ao regimento só as metas de aprendizagem inverte seu objeto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which option correctly distinguishes the PPP (projeto político-pedagógico) from school regulations?",
+          "options": [
+            "The PPP sets operating rules and disciplinary sanctions, while the regulations define the school's identity and pedagogical purpose.",
+            "The PPP defines the school's identity and pedagogical purpose, while the regulations govern school operations and relationships.",
+            "The PPP concerns the school's annual budget, while the regulations set the learning targets to be achieved.",
+            "They are synonyms, because the two names refer to the same document that guides school organization."
+          ],
+          "explanation": "The PPP expresses what the school wants to be and do in its teaching. Regulations set rules for school operations, rights, and duties. Reversing the roles confuses the documents. Treating them as synonyms overlooks the difference between a plan and a set of rules. Limiting the PPP to the budget and the regulations to learning targets misstates their purposes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué alternativa distingue correctamente el PPP (projeto político-pedagógico) del reglamento escolar?",
+          "options": [
+            "El PPP regula las normas de funcionamiento y las sanciones disciplinarias. El reglamento define la identidad y la intención pedagógica.",
+            "El PPP define la identidad y la intención pedagógica. El reglamento establece las normas de funcionamiento y las relaciones.",
+            "El PPP trata del presupuesto anual de la escuela. El reglamento se ocupa de las metas de aprendizaje que deben alcanzarse.",
+            "Son sinónimos, pues ambos nombres se refieren al mismo documento orientador de la organización escolar."
+          ],
+          "explanation": "El PPP expresa lo que la escuela quiere ser y hacer en lo pedagógico. El reglamento organiza las normas de funcionamiento, los derechos y los deberes. Invertir las funciones confunde los documentos. Tratarlos como sinónimos ignora la diferencia entre proyecto y norma. Atribuir al PPP solo el presupuesto y al reglamento solo las metas de aprendizaje desvirtúa su objeto."
+        }
+      ]
+    },
+    {
+      "question_id": "39697b63-e95f-4a36-a101-d9fa2780abb9",
+      "source_hash": "990c84055246b3b0ad87e2ee80acfb9e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na vertente tecnicista, que ganhou força no Brasil nas décadas de 1960 e 1970, a eficiência do ensino é buscada principalmente por meio de",
+        "options": [
+          "diálogo central, valorização da cultura popular e conscientização política dos alunos",
+          "planejamento por objetivos operacionais, instrução programada e controle de resultados",
+          "ênfase na ordem dos conteúdos clássicos transmitidos pela exposição do professor",
+          "atividade espontânea da criança, jogos livres e respeito aos interesses individuais"
+        ],
+        "explanation": "O tecnicismo transpôs para a escola a racionalidade da produção: objetivos operacionais, instrução programada e mensuração do rendimento. O diálogo e a cultura popular marcam a pedagogia libertadora; a atividade espontânea e os interesses individuais são centrais na Escola Nova; a exposição de conteúdos clássicos em ordem fixa descreve a pedagogia tradicional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The technicist approach gained influence in Brazil during the 1960s and 1970s. It seeks teaching efficiency primarily through",
+          "options": [
+            "a central role for dialogue, recognition of popular culture, and development of students' political awareness",
+            "planning based on operational objectives, programmed instruction, and monitoring of outcomes",
+            "emphasis on the sequence of classic material delivered through teacher exposition",
+            "spontaneous activity by children, free play, and respect for individual interests"
+          ],
+          "explanation": "Technicist pedagogy brought the logic of production into schools through operational objectives, programmed instruction, and measurement of performance. Dialogue and popular culture characterize liberating pedagogy. Spontaneous activity and individual interests are central to Escola Nova (the New School movement). Presenting classic content in a fixed sequence describes traditional pedagogy."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la corriente tecnicista, que cobró fuerza en Brasil en las décadas de 1960 y 1970, se busca la eficiencia de la enseñanza principalmente por medio de",
+          "options": [
+            "un papel central del diálogo, la valoración de la cultura popular y la toma de conciencia política de los estudiantes",
+            "la planificación por objetivos operativos, la instrucción programada y el control de los resultados",
+            "el énfasis en el orden de los contenidos clásicos que se transmiten mediante la exposición del profesor",
+            "la actividad espontánea del niño, el juego libre y el respeto por los intereses individuales"
+          ],
+          "explanation": "El tecnicismo trasladó a la escuela la lógica de la producción mediante objetivos operativos, instrucción programada y medición del rendimiento. El diálogo y la cultura popular caracterizan a la pedagogía liberadora. La actividad espontánea y los intereses individuales son centrales para la Escuela Nueva. Exponer contenidos clásicos en un orden fijo describe la pedagogía tradicional."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

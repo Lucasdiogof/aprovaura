@@ -1,0 +1,516 @@
+{
+  "batch_id": "chatgpt-work-pedagogia-03",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual complete EN/ES from fresh source export. Original Brazilian institutional terms and citations preserved; independent review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "questions": [
+    {
+      "question_id": "ffa78f82-0d30-85b8-0e58-cb40869005d2",
+      "source_hash": "b7b25b5187e32f69db8378f392c503aa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo Sacristán, o currículo passa por níveis de concretização. O que é efetivamente trabalhado pelo professor em sala de aula, com as adaptações feitas à turma, corresponde ao currículo",
+        "options": [
+          "prescrito",
+          "nulo",
+          "oculto",
+          "em ação"
+        ],
+        "explanation": "O currículo em ação é o que se concretiza nas práticas da sala de aula, com mediações do professor e da turma. O prescrito é a orientação oficial que regula o conteúdo. O oculto é implícito nas relações e rotinas, e o nulo é o que se deixa de ensinar, de modo que nenhum dos dois descreve o que o professor trabalha de fato."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Sacristán, the curriculum takes shape at several levels. What a teacher actually covers in the classroom, with adaptations for the class, corresponds to the",
+          "options": [
+            "prescribed curriculum",
+            "null curriculum",
+            "hidden curriculum",
+            "curriculum in action"
+          ],
+          "explanation": "The curriculum in action is what takes shape in classroom practice through the involvement of the teacher and the class. The prescribed curriculum is the official guidance governing content. The hidden curriculum is implicit in relationships and routines, and the null curriculum is what is left untaught. Neither of the latter two describes what the teacher actually covers."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según Sacristán, el currículo pasa por distintos niveles de concreción. Lo que el profesor trabaja en el aula, con las adaptaciones hechas para el grupo, corresponde al currículo",
+          "options": [
+            "prescrito",
+            "nulo",
+            "oculto",
+            "en acción"
+          ],
+          "explanation": "El currículo en acción es el que se concreta en las prácticas del aula con la mediación del profesor y del grupo. El prescrito es la orientación oficial que regula el contenido. El oculto está implícito en las relaciones y las rutinas, y el nulo es lo que se deja de enseñar. Ninguno de esos dos últimos describe lo que el profesor trabaja efectivamente."
+        }
+      ]
+    },
+    {
+      "question_id": "f4283e36-cc01-3061-e1ab-07572bbd3080",
+      "source_hash": "bf95dfeffa7dae44f27e715713a540ae",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Sobre a alfabetização no Ensino Fundamental, a BNCC define que o processo seja o foco da ação pedagógica",
+        "options": [
+          "nos dois primeiros anos da etapa",
+          "no Ensino Médio, em itinerário específico",
+          "na Educação Infantil, antes do ingresso na etapa",
+          "no 5º ano, ao final da etapa"
+        ],
+        "explanation": "A BNCC estabelece que a alfabetização seja o foco do trabalho nos dois primeiros anos do Ensino Fundamental, o que a distingue da Educação Infantil, na qual se trabalha o contato com a linguagem escrita sem sistematização formal. Concentrá-la no 5º ano ou no Ensino Médio contraria o ciclo previsto, que busca consolidá-la logo no início da etapa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding literacy in Ensino Fundamental, the BNCC (Base Nacional Comum Curricular) specifies that it should be the focus of teaching",
+          "options": [
+            "in the first two years of that stage",
+            "in Ensino Médio (high school), in a specific learning pathway",
+            "in Educação Infantil (early childhood education), before students enter that stage",
+            "in the 5th year, at the end of that stage"
+          ],
+          "explanation": "The BNCC makes literacy the focus of teaching in the first two years of Ensino Fundamental. This distinguishes it from Educação Infantil, where children encounter written language without formal systematic instruction. Concentrating literacy instruction in the 5th year or in Ensino Médio is inconsistent with the planned cycle, which aims to consolidate literacy at the start of Ensino Fundamental."
+        },
+        {
+          "locale": "es",
+          "prompt": "Con respecto a la alfabetización en el Ensino Fundamental, la BNCC (Base Nacional Comum Curricular) establece que el proceso sea el eje del trabajo pedagógico",
+          "options": [
+            "en los dos primeros años de esa etapa",
+            "en el Ensino Médio (educación media), en un itinerario específico",
+            "en la Educação Infantil (educación infantil), antes de entrar en esa etapa",
+            "en el 5º año, al final de esa etapa"
+          ],
+          "explanation": "La BNCC establece que la alfabetización sea el eje del trabajo en los dos primeros años del Ensino Fundamental. Esto la distingue de la Educação Infantil, en la que se propicia el contacto con la lengua escrita sin una enseñanza formal y sistemática. Concentrarla en el 5º año o en el Ensino Médio contraría el ciclo previsto, que busca consolidarla desde el comienzo del Ensino Fundamental."
+        }
+      ]
+    },
+    {
+      "question_id": "69146eee-1aa2-e076-3593-458c5513e76e",
+      "source_hash": "6236865269110acbeb7f40d8dd11d752",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma professora percebe que, mesmo sem constar do plano, a escola transmite aos alunos valores como competição, obediência e hierarquia por meio de rituais, disposição das carteiras e formas de premiação. Esse conjunto de aprendizagens não explícitas é chamado de",
+        "options": [
+          "currículo nulo",
+          "currículo prescrito",
+          "currículo oculto",
+          "currículo formal"
+        ],
+        "explanation": "O currículo oculto reúne normas, valores e atitudes aprendidos nas relações e rotinas escolares, sem estarem explícitos nos planos. O formal e o prescrito são os que constam de documentos e orientações oficiais. O currículo nulo é aquele constituído pelo que a escola deixa de ensinar, e não pelo que é transmitido de modo implícito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher notices that the school passes on values such as competition, obedience, and hierarchy through rituals, classroom seating arrangements, and rewards, even though those values are not included in the plan. This implicit learning is known as the",
+          "options": [
+            "null curriculum",
+            "prescribed curriculum",
+            "hidden curriculum",
+            "formal curriculum"
+          ],
+          "explanation": "The hidden curriculum consists of norms, values, and attitudes learned through school relationships and routines that are not explicit in plans. The formal and prescribed curricula appear in official documents and guidelines. The null curriculum consists of what the school leaves untaught rather than what it conveys implicitly."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una profesora advierte que, aunque no figure en la planificación, la escuela transmite a los estudiantes valores como la competencia, la obediencia y la jerarquía a través de rituales, la disposición de los pupitres y las formas de premiación. Este conjunto de aprendizajes implícitos se denomina",
+          "options": [
+            "currículo nulo",
+            "currículo prescrito",
+            "currículo oculto",
+            "currículo formal"
+          ],
+          "explanation": "El currículo oculto reúne normas, valores y actitudes que se aprenden en las relaciones y rutinas escolares, sin estar explícitos en los planes. El formal y el prescrito constan en documentos y orientaciones oficiales. El currículo nulo se compone de lo que la escuela deja de enseñar, no de lo que transmite implícitamente."
+        }
+      ]
+    },
+    {
+      "question_id": "d755047e-7d97-03fe-5750-146338e067cf",
+      "source_hash": "60f684438b0abb8dc4313f4d1d761fc7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Autor da obra Didática Magna, no século XVII, defendia ensinar tudo a todos e organizar o ensino de modo gradual, com o uso de materiais e imagens, o que o torna uma referência fundadora da didática. Trata-se de",
+        "options": [
+          "Jan Amos Comenius",
+          "Johann Pestalozzi",
+          "Jean-Jacques Rousseau",
+          "Friedrich Fröbel"
+        ],
+        "explanation": "Comenius, no século XVII, sistematizou na Didática Magna a ideia de ensino universal, graduado e apoiado em material intuitivo. Rousseau, no século XVIII, escreveu Emílio e destacou a educação segundo a natureza da criança. Pestalozzi desenvolveu o método intuitivo com foco no desenvolvimento harmônico, e Fröbel criou o jardim de infância, voltado à educação das crianças pequenas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The 17th-century author of Didática Magna (The Great Didactic) advocated teaching everything to everyone and organizing instruction in gradual steps with the use of materials and images. This made him a foundational figure in didactics. Who was he?",
+          "options": [
+            "Jan Amos Comenius",
+            "Johann Pestalozzi",
+            "Jean-Jacques Rousseau",
+            "Friedrich Fröbel"
+          ],
+          "explanation": "In the 17th century, Comenius set out in Didática Magna the idea of universal, gradual instruction supported by intuitive learning materials. In the 18th century, Rousseau wrote Emílio (Émile) and emphasized education according to the child's nature. Pestalozzi developed the intuitive method with a focus on harmonious development. Fröbel created the kindergarten for educating young children."
+        },
+        {
+          "locale": "es",
+          "prompt": "El autor de la Didática Magna (Didáctica magna), en el siglo XVII, defendía enseñar todo a todos y organizar la enseñanza de forma gradual, con materiales e imágenes. Esto lo convierte en una figura fundacional de la didáctica. ¿De quién se trata?",
+          "options": [
+            "Jan Amos Comenius",
+            "Johann Pestalozzi",
+            "Jean-Jacques Rousseau",
+            "Friedrich Fröbel"
+          ],
+          "explanation": "En el siglo XVII, Comenius sistematizó en la Didática Magna la idea de una enseñanza universal, gradual y apoyada en materiales intuitivos. Rousseau, en el siglo XVIII, escribió Emílio (Emilio) y destacó la educación según la naturaleza del niño. Pestalozzi desarrolló el método intuitivo con énfasis en el desarrollo armónico y Fröbel creó el jardín de infancia, orientado a la educación de los niños pequeños."
+        }
+      ]
+    },
+    {
+      "question_id": "1a108ea9-cc62-d0d5-8e1a-9f1a9e5843ff",
+      "source_hash": "768c4217a456345ac38c002350b3af9d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quando se afirma que o PPP é, ao mesmo tempo, político e pedagógico, a dimensão política refere-se ao fato de que ele",
+        "options": [
+          "dispensa a discussão sobre as práticas de ensino na escola",
+          "é elaborado por órgãos de governo, que o impõem às escolas",
+          "refere-se às decisões partidárias dos profissionais da escola",
+          "expressa os compromissos da escola com a formação do cidadão"
+        ],
+        "explanation": "A dimensão política do PPP diz respeito aos compromissos da escola com determinada formação de cidadãos e sociedade, e a pedagógica, à forma de concretizá-los em ensino e aprendizagem. Não se refere a filiação partidária, não é produzido por órgão de governo e não dispensa o debate das práticas, que é a parte pedagógica."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When a school's PPP (projeto político-pedagógico) is described as both political and pedagogical, its political dimension refers to the fact that it",
+          "options": [
+            "dispenses with discussion of teaching practices at the school",
+            "is drawn up by government agencies that impose it on schools",
+            "concerns decisions about political parties made by school staff",
+            "expresses the school's commitments to citizenship education"
+          ],
+          "explanation": "The political dimension of the PPP concerns the school's commitments to a particular vision of citizenship and society. The pedagogical dimension concerns how the school puts those commitments into practice through teaching and learning. The PPP does not refer to party affiliation, is not produced by a government agency, and does not dispense with discussion of teaching practices, which is the pedagogical part."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuando se afirma que el PPP (projeto político-pedagógico) es al mismo tiempo político y pedagógico, la dimensión política se refiere a que",
+          "options": [
+            "prescinde de debatir las prácticas de enseñanza en la escuela",
+            "lo elaboran organismos gubernamentales que lo imponen a las escuelas",
+            "se refiere a las decisiones partidarias de los profesionales de la escuela",
+            "expresa los compromisos de la escuela con la formación ciudadana"
+          ],
+          "explanation": "La dimensión política del PPP se refiere a los compromisos de la escuela con una determinada formación ciudadana y visión de la sociedad. La pedagógica se refiere a cómo concretar esos compromisos en la enseñanza y el aprendizaje. No se refiere a la afiliación partidaria, no lo produce un organismo gubernamental y no prescinde del debate de las prácticas, que corresponde a la parte pedagógica."
+        }
+      ]
+    },
+    {
+      "question_id": "8b17b628-dffc-078f-f479-d34a1a52c4f1",
+      "source_hash": "9e5e1ce7c630759280da56b5f9341573",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Quais são os seis direitos de aprendizagem e desenvolvimento previstos na BNCC para a educação infantil?",
+        "options": [
+          "Conviver, brincar, participar, explorar, expressar e conhecer-se",
+          "Alfabetizar-se, memorizar, obedecer, copiar, repetir e comportar-se",
+          "Observar, classificar, medir, reproduzir, registrar e avaliar",
+          "Ler, escrever, contar, calcular, desenhar e cantar"
+        ],
+        "explanation": "Os seis direitos da BNCC na educação infantil são conviver, brincar, participar, explorar, expressar e conhecer-se, pensados a partir de experiências e interações. As demais listas reduzem a etapa a habilidades escolarizantes, como ler e calcular, ou a condutas de treino e controle (copiar, repetir, obedecer), alheias à concepção da Base."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What six learning and development rights does the BNCC (Base Nacional Comum Curricular) set out for early childhood education?",
+          "options": [
+            "Interacting with others, playing, participating, exploring, expressing oneself, and getting to know oneself",
+            "Becoming literate, memorizing, obeying, copying, repeating, and behaving",
+            "Observing, classifying, measuring, reproducing, recording, and evaluating",
+            "Reading, writing, counting, calculating, drawing, and singing"
+          ],
+          "explanation": "The BNCC sets out six rights in early childhood education: interacting with others, playing, participating, exploring, expressing oneself, and getting to know oneself. They are based on experiences and interactions. The other lists reduce this stage to formal academic skills such as reading and calculating or to drill and control, including copying, repeating, and obeying. These do not reflect the approach taken by the BNCC."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuáles son los seis derechos de aprendizaje y desarrollo que prevé la BNCC (Base Nacional Comum Curricular) para la educación infantil?",
+          "options": [
+            "Convivir, jugar, participar, explorar, expresarse y conocerse",
+            "Alfabetizarse, memorizar, obedecer, copiar, repetir y portarse bien",
+            "Observar, clasificar, medir, reproducir, registrar y evaluar",
+            "Leer, escribir, contar, calcular, dibujar y cantar"
+          ],
+          "explanation": "Los seis derechos de la BNCC en la educación infantil son convivir, jugar, participar, explorar, expresarse y conocerse. Se conciben a partir de experiencias e interacciones. Las otras listas reducen esta etapa a habilidades de la escolarización formal, como leer y calcular, o a conductas de repetición y control (copiar, repetir, obedecer), ajenas al enfoque de la BNCC."
+        }
+      ]
+    },
+    {
+      "question_id": "e3ab6490-fabe-c5b8-cf72-4f6c344031a6",
+      "source_hash": "681cf2190b0f1f7166c8eccbfa1912d8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O projeto político-pedagógico (PPP) de uma escola é um documento que",
+        "options": [
+          "registra o calendário letivo, a grade de horários e as datas das provas",
+          "expressa a identidade e as ações da escola, construído com sua comunidade",
+          "é elaborado por órgão externo e aplicado igualmente a todas as escolas",
+          "reúne as normas disciplinares aplicáveis aos alunos e às famílias"
+        ],
+        "explanation": "O PPP traduz a identidade da escola, suas finalidades e o plano de ação, sendo construído com a participação de seus segmentos. As normas disciplinares compõem o regimento, e não resumem o PPP. Um documento externo, igual para todas as escolas, nega a autonomia e a identidade de cada unidade, e o calendário e a grade são apenas elementos operacionais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school's projeto político-pedagógico (PPP, political and pedagogical plan) is a document that",
+          "options": [
+            "records the academic calendar, class schedules, and exam dates",
+            "expresses the school's identity and actions and is developed with its community",
+            "is drawn up by an outside agency and applied in the same way to every school",
+            "brings together the disciplinary rules for students and families"
+          ],
+          "explanation": "The PPP reflects the school's identity, goals, and plan of action and is developed with participation from groups within the school community. Disciplinary rules are part of the school's regulations and do not sum up the PPP. An external document identical for all schools would negate the autonomy and identity of each school. The calendar and schedules concern only day-to-day operations."
+        },
+        {
+          "locale": "es",
+          "prompt": "El projeto político-pedagógico (PPP, proyecto político-pedagógico) de una escuela es un documento que",
+          "options": [
+            "registra el calendario lectivo, los horarios y las fechas de las pruebas",
+            "expresa la identidad y las acciones de la escuela y se elabora con su comunidad",
+            "es elaborado por un organismo externo y se aplica por igual a todas las escuelas",
+            "reúne las normas disciplinarias aplicables a los estudiantes y las familias"
+          ],
+          "explanation": "El PPP refleja la identidad de la escuela, sus finalidades y el plan de acción, y se elabora con la participación de los distintos sectores de la comunidad escolar. Las normas disciplinarias forman parte del reglamento y no resumen el PPP. Un documento externo, idéntico para todas las escuelas, niega la autonomía y la identidad de cada centro. El calendario y los horarios son solo elementos operativos."
+        }
+      ]
+    },
+    {
+      "question_id": "87cace8b-5c6d-c0ec-be7b-f18351e9ede5",
+      "source_hash": "801334458e36e1397481cb5ac951c6c9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um trecho do PPP de uma escola lê-se: \"Até o fim do próximo ano, reduzir de 18% para 10% a taxa de alunos com defasagem de leitura, por meio de grupos de apoio semanais\". Esse trecho corresponde, no PPP, a",
+        "options": [
+          "regimento, que fixa direitos e deveres dos alunos",
+          "diagnóstico, que apenas descreve a realidade atual",
+          "meta com ação prevista, que compõe o plano de ação",
+          "marco conceitual, que apresenta a concepção de educação"
+        ],
+        "explanation": "O trecho traz uma meta quantificada e um prazo, além da ação para alcançá-la, elementos do plano de ação. O marco conceitual trata de concepções, o diagnóstico descreve a situação atual sem propor mudança, e o regimento regula direitos e deveres, o que não é o caso de metas de aprendizagem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school's PPP (projeto político-pedagógico) reads: \"By the end of next year, reduce the percentage of students who are behind in reading from 18% to 10% through weekly support groups.\" Which part of the PPP does this excerpt represent?",
+          "options": [
+            "school regulations, which set students' rights and duties",
+            "a needs assessment, which only describes the current situation",
+            "a target with a planned action, which forms part of the action plan",
+            "a conceptual framework, which sets out the school's view of education"
+          ],
+          "explanation": "The excerpt gives a quantified target and a deadline, plus the action to achieve it. These are elements of the action plan. The conceptual framework deals with educational ideas. The needs assessment describes the present situation without proposing changes. Regulations govern rights and duties, which is different from setting learning targets."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el PPP (projeto político-pedagógico) de una escuela se lee: \"Antes de que termine el próximo año, reducir del 18% al 10% la proporción de estudiantes con rezago en lectura, mediante grupos de apoyo semanales\". ¿A qué parte del PPP corresponde este fragmento?",
+          "options": [
+            "al reglamento, que fija los derechos y deberes de los estudiantes",
+            "al diagnóstico, que solo describe la situación actual",
+            "a una meta con una acción prevista, que forma parte del plan de acción",
+            "al marco conceptual, que presenta la concepción de la educación"
+          ],
+          "explanation": "El fragmento incluye una meta cuantificada, un plazo y la acción para alcanzarla, todos ellos elementos del plan de acción. El marco conceptual aborda las concepciones educativas. El diagnóstico describe la situación actual sin proponer cambios. El reglamento regula derechos y deberes, algo distinto de establecer metas de aprendizaje."
+        }
+      ]
+    },
+    {
+      "question_id": "a0a71888-1ffd-fc46-f263-5902de3ec559",
+      "source_hash": "8d02aa674e827c0e7abb7f3e1550b063",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Após ver colegas serem elogiados por trabalhar em silêncio, vários alunos passam a imitar esse comportamento, mesmo sem terem sido diretamente reforçados. Esse fenômeno é explicado pela teoria de Bandura como",
+        "options": [
+          "aprendizagem por descoberta orientada pelo professor",
+          "condicionamento clássico entre estímulos neutros",
+          "assimilação de novos esquemas por equilibração",
+          "aprendizagem por observação e imitação de modelos"
+        ],
+        "explanation": "Bandura mostrou que se aprende observando modelos e as consequências que recebem, o que dispensa reforço direto ao observador. A descoberta guiada é proposta de Bruner, o condicionamento clássico trata da associação entre estímulos, como em Pavlov, e a assimilação por equilibração é conceito de Piaget."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After seeing classmates praised for working quietly, several students begin to imitate that behavior, even though they have not received reinforcement themselves. How does Bandura's theory explain this?",
+          "options": [
+            "discovery learning guided by the teacher",
+            "classical conditioning between neutral stimuli",
+            "assimilation of new schemas through equilibration",
+            "learning through observation and imitation of models"
+          ],
+          "explanation": "Bandura showed that people learn by observing models and the consequences those models receive, which does not require direct reinforcement of the observer. Guided discovery is associated with Bruner. Classical conditioning involves associations between stimuli, as in Pavlov. Assimilation through equilibration is a concept from Piaget."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de ver que elogiaban a sus compañeros por trabajar en silencio, varios estudiantes empiezan a imitar esa conducta, aunque no hayan recibido un refuerzo directo. ¿Cómo explica este fenómeno la teoría de Bandura?",
+          "options": [
+            "aprendizaje por descubrimiento guiado por el profesor",
+            "condicionamiento clásico entre estímulos neutros",
+            "asimilación de nuevos esquemas por equilibración",
+            "aprendizaje por observación e imitación de modelos"
+          ],
+          "explanation": "Bandura mostró que se aprende observando modelos y las consecuencias que reciben, sin necesidad de un refuerzo directo para quien observa. El descubrimiento guiado es una propuesta de Bruner. El condicionamiento clásico se ocupa de la asociación entre estímulos, como en Pavlov, y la asimilación por equilibración es un concepto de Piaget."
+        }
+      ]
+    },
+    {
+      "question_id": "5fc28e3d-1750-1524-767c-17cfa3c93ac9",
+      "source_hash": "49bf5463a09408a3b5af3600781e09b4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Após o primeiro ano de implementação do PPP, a equipe se reúne para analisar o que foi alcançado, o que precisa mudar e que metas serão revistas. Essa prática revela que o PPP deve ser",
+        "options": [
+          "um registro burocrático guardado para fins de fiscalização",
+          "um plano restrito às ações da direção, sem avaliação coletiva",
+          "um documento definitivo, que não admite alterações depois de aprovado",
+          "um documento em construção contínua, avaliado e reformulado periodicamente"
+        ],
+        "explanation": "O PPP é processo: precisa ser acompanhado, avaliado e revisto periodicamente pela comunidade escolar. Tratá-lo como definitivo, como registro burocrático ou como plano só da direção contraria o caráter participativo e dinâmico do projeto, pois sem avaliação coletiva as metas não são revistas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After the first year of implementing the PPP (projeto político-pedagógico), the team meets to review what has been achieved, what needs to change, and which targets will be revised. This practice shows that the PPP should be",
+          "options": [
+            "a bureaucratic record kept for inspection purposes",
+            "a plan limited to the leadership team's actions, with no collective evaluation",
+            "a final document that cannot be changed once it is approved",
+            "a document under continual development that is assessed and revised periodically"
+          ],
+          "explanation": "The PPP is an ongoing process. The school community needs to monitor, evaluate, and revise it periodically. Treating it as final, as a bureaucratic record, or as a plan for leadership alone contradicts its participatory and evolving nature. Without collective evaluation, targets are not revised."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después del primer año de implementación del PPP (projeto político-pedagógico), el equipo se reúne para analizar lo que se logró, lo que debe cambiar y qué metas se revisarán. Esta práctica muestra que el PPP debe ser",
+          "options": [
+            "un registro burocrático que se conserva para fines de inspección",
+            "un plan limitado a las acciones de la dirección, sin evaluación colectiva",
+            "un documento definitivo que no admite cambios después de su aprobación",
+            "un documento en construcción continua, evaluado y reformulado periódicamente"
+          ],
+          "explanation": "El PPP es un proceso continuo. La comunidad escolar debe darle seguimiento, evaluarlo y revisarlo periódicamente. Tratarlo como definitivo, como un registro burocrático o como un plan exclusivo de la dirección contradice su carácter participativo y dinámico. Sin evaluación colectiva no se revisan las metas."
+        }
+      ]
+    },
+    {
+      "question_id": "671a4bf8-769d-5f29-d8c2-fd53dc50f0c4",
+      "source_hash": "4689664b941512b68fb115c1a60b0f4b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Pavlov associou repetidamente o som de uma campainha ao alimento e verificou que o cão passou a salivar apenas com o som. Esse procedimento ilustra",
+        "options": [
+          "condicionamento operante, com reforço da resposta voluntária",
+          "aprendizagem por descoberta, com ação do sujeito sobre o objeto",
+          "aprendizagem significativa, com ancoragem em subsunçores",
+          "condicionamento clássico, com associação entre estímulos"
+        ],
+        "explanation": "O pareamento entre um estímulo neutro, a campainha, e outro que provoca resposta reflexa, o alimento, produz a resposta condicionada: é o condicionamento clássico. O operante depende de consequências que reforçam respostas emitidas pelo organismo. Descoberta e aprendizagem significativa são conceitos cognitivistas que não se aplicam a um reflexo salivar condicionado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Pavlov repeatedly paired the sound of a bell with food and found that the dog began to salivate at the sound alone. What does this procedure illustrate?",
+          "options": [
+            "operant conditioning, with reinforcement of a voluntary response",
+            "discovery learning, with the learner acting on the object",
+            "meaningful learning, anchored in subsumers",
+            "classical conditioning, with an association between stimuli"
+          ],
+          "explanation": "Pairing a neutral stimulus, the bell, with one that triggers a reflex response, the food, produces a conditioned response. This is classical conditioning. Operant conditioning depends on consequences that reinforce responses produced by the organism. Discovery and meaningful learning are cognitive concepts that do not apply to a conditioned salivary reflex."
+        },
+        {
+          "locale": "es",
+          "prompt": "Pavlov asoció repetidamente el sonido de una campana con el alimento y comprobó que el perro empezó a salivar solo con el sonido. ¿Qué ilustra este procedimiento?",
+          "options": [
+            "condicionamiento operante, con refuerzo de la respuesta voluntaria",
+            "aprendizaje por descubrimiento, con la acción del sujeto sobre el objeto",
+            "aprendizaje significativo, con anclaje en subsumidores",
+            "condicionamiento clásico, con asociación entre estímulos"
+          ],
+          "explanation": "Emparejar un estímulo neutro, la campana, con otro que provoca una respuesta refleja, el alimento, produce una respuesta condicionada. Es el condicionamiento clásico. El condicionamiento operante depende de consecuencias que refuerzan las respuestas que emite el organismo. El descubrimiento y el aprendizaje significativo son conceptos cognitivistas que no se aplican a un reflejo salival condicionado."
+        }
+      ]
+    },
+    {
+      "question_id": "b1eaec40-6de5-02aa-c7b7-793ee8c196c6",
+      "source_hash": "317101cd2b6fd771f78586cd5aa8a338",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma escola constata que o PPP, elaborado há anos, tem pouca relação com o que acontece nas salas de aula e é consultado apenas em vistorias. Para recuperar seu sentido, a equipe deve",
+        "options": [
+          "manter o documento atual e restringir sua revisão à equipe diretiva",
+          "substituí-lo por um modelo padrão adotado por outra rede de ensino",
+          "arquivar o PPP e orientar o trabalho pelo regimento escolar",
+          "rediscutir o PPP com a comunidade e articulá-lo às práticas da escola"
+        ],
+        "explanation": "O PPP só orienta a prática quando é apropriado coletivamente e articulado aos planos de ensino e às ações da escola; por isso deve ser rediscutido com a comunidade. Arquivar o PPP, restringir a revisão à direção ou trocá-lo por modelo de outra rede perpetuam o distanciamento e negam a identidade própria da escola."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school finds that its PPP (projeto político-pedagógico), written years ago, has little connection with what happens in classrooms and is consulted only during inspections. To make it meaningful again, what should the team do?",
+          "options": [
+            "retain the current document and have only the leadership team revise it",
+            "replace it with a standard model adopted by another school system",
+            "archive the PPP and use the school regulations to guide its work",
+            "discuss the PPP again with the community and connect it to school practices"
+          ],
+          "explanation": "The PPP guides practice only when the school community takes collective ownership of it and connects it with lesson plans and school activities. This is why it should be discussed again with the community. Archiving the PPP, restricting its revision to leadership, or replacing it with another school system's model perpetuates the disconnect and disregards the school's own identity."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela constata que el PPP (projeto político-pedagógico), elaborado hace años, tiene poca relación con lo que sucede en las aulas y solo se consulta durante las inspecciones. ¿Qué debe hacer el equipo para recuperar el sentido del documento?",
+          "options": [
+            "mantener el documento actual y limitar su revisión al equipo directivo",
+            "sustituirlo por un modelo estándar adoptado por otra red escolar",
+            "archivar el PPP y orientar el trabajo mediante el reglamento escolar",
+            "volver a debatir el PPP con la comunidad y vincularlo a las prácticas de la escuela"
+          ],
+          "explanation": "El PPP solo orienta la práctica cuando la comunidad escolar se apropia de él de forma colectiva y lo articula con los planes de enseñanza y las acciones de la escuela. Por eso debe volver a debatirse con la comunidad. Archivarlo, limitar su revisión a la dirección o sustituirlo por un modelo de otra red perpetúa el distanciamiento y niega la identidad propia de la escuela."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

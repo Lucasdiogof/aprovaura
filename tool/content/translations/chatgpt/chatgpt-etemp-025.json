@@ -1,0 +1,881 @@
+{
+  "batch_id": "chatgpt-etemp-025",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual conceptual translation. Legal questions translated from the source without a current-law audit. Global duplicate audit and independent review pending. No database writes.",
+  "count": 18,
+  "translations_count": 36,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "020fd0d7-69f4-0d49-0f6d-420be6cd13f8",
+      "source_hash": "8ccceb9226c2e1b9f9b13246204d9a72",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa mapeia seus grupos de stakeholders e interesses sem julgar prioridades. Depois, defende o bom relacionamento com a comunidade porque isso reduz litígios e protege a receita. Por fim, afirma que a comunidade deve ser respeitada como fim em si mesma. Na tipologia de Donaldson e Preston, a justificativa baseada em redução de litígios e proteção da receita corresponde à abordagem:",
+        "options": [
+          "normativa, que trata os stakeholders como fins em si mesmos, independentemente do retorno que tragam.",
+          "de primazia do acionista, que subordina os demais grupos à maximização do retorno de quem investe capital.",
+          "instrumental, que liga a gestão dos stakeholders aos resultados financeiros da empresa.",
+          "descritiva, que apenas modela os grupos de stakeholders e seus interesses, sem prescrever conduta."
+        ],
+        "explanation": "Donaldson e Preston distinguem três abordagens: a descritiva modela os grupos e seus interesses; a instrumental associa a gestão dos stakeholders aos resultados financeiros; a normativa os trata como fins em si mesmos. Justificar o relacionamento por menos litígios e mais receita é típico da instrumental. A normativa corresponde à terceira afirmação da empresa, não à segunda. A descritiva corresponde ao primeiro passo (o mapeamento). A primazia do acionista não é uma das três abordagens e contradiria a própria preocupação com a comunidade, ainda que a justificativa seja financeira."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company maps its stakeholder groups and interests without judging priorities. It then advocates good relations with the community because this reduces litigation and protects revenue. Finally, it states that the community should be respected as an end in itself. In Donaldson and Preston's typology, the justification based on reducing litigation and protecting revenue corresponds to which approach?",
+          "options": [
+            "Normative, which treats stakeholders as ends in themselves regardless of the returns they bring.",
+            "Shareholder primacy, which subordinates other groups to maximizing returns for capital investors.",
+            "Instrumental, which links stakeholder management to the company's financial performance.",
+            "Descriptive, which merely models stakeholder groups and their interests without prescribing conduct."
+          ],
+          "explanation": "Donaldson and Preston distinguish three approaches: the descriptive models groups and their interests; the instrumental links stakeholder management to financial performance; and the normative treats stakeholders as ends in themselves. Justifying the relationship by reduced litigation and increased revenue is characteristic of the instrumental approach. The normative corresponds to the company's third statement, not its second. The descriptive corresponds to the first step (mapping). Shareholder primacy is not one of the three approaches and would contradict the concern for the community itself, even if the justification is financial."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa identifica sus grupos de stakeholders (partes interesadas) y sus intereses sin juzgar prioridades. Después defiende una buena relación con la comunidad porque reduce los litigios y protege los ingresos. Por último, afirma que la comunidad debe ser respetada como un fin en sí misma. En la tipología de Donaldson y Preston, ¿a qué enfoque corresponde la justificación basada en reducir los litigios y proteger los ingresos?",
+          "options": [
+            "Normativo, que trata a las partes interesadas como fines en sí mismas, independientemente del rendimiento que aporten.",
+            "De primacía del accionista, que subordina a los demás grupos a la maximización del rendimiento de quienes invierten capital.",
+            "Instrumental, que vincula la gestión de las partes interesadas con los resultados financieros de la empresa.",
+            "Descriptivo, que únicamente modela los grupos de partes interesadas y sus intereses, sin prescribir conductas."
+          ],
+          "explanation": "Donaldson y Preston distinguen tres enfoques: el descriptivo modela los grupos y sus intereses; el instrumental asocia su gestión con los resultados financieros; y el normativo los trata como fines en sí mismos. Justificar la relación por la reducción de litigios y el aumento de ingresos es propio del enfoque instrumental. El normativo corresponde a la tercera afirmación de la empresa, no a la segunda. El descriptivo corresponde al primer paso (la identificación de los grupos). La primacía del accionista no es uno de los tres enfoques y contradiría la propia preocupación por la comunidad, aunque la justificación sea financiera."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0ec9ab85-f181-07eb-0240-e78a2973d403",
+      "source_hash": "6efb7f8ce8dd570d10161386da016dac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Dois empregados de uma varejista têm atividades paralelas sem autorização formal. A fotografa casamentos nos fins de semana. O analista de compras presta consultoria a um fornecedor cujos preços ele avalia na empresa. Segundo os deveres de lealdade e o tratamento de conflitos de interesse, qual conclusão é adequada?",
+        "options": [
+          "O analista tem conflito de interesses, pois o ganho externo pode enviesar a escolha de fornecedores; a fotografia não compete.",
+          "O analista viola a lealdade se vazar informações, pois o conflito de interesses depende da quebra de sigilo para existir.",
+          "Nenhum viola a lealdade, pois o tempo fora da jornada pertence ao empregado e o dever de lealdade se restringe ao horário de trabalho.",
+          "Ambos violam a lealdade, pois atividade paralela sem consentimento formal quebra o contrato mesmo quando não compete com o emprego."
+        ],
+        "explanation": "O conflito de interesses surge quando um ganho pessoal externo pode distorcer o julgamento profissional: o analista de compras que presta consultoria a um fornecedor cujos preços avalia está nessa situação, mesmo sem vazar informação. A fotografia de casamentos não concorre com a varejista nem influencia decisões dela. Vedar toda atividade paralela sem consentimento confunde formalidade com conflito, e liberar tudo por ser tempo livre ignora o dever de lealdade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two employees of a retailer have outside jobs without formal authorization. One photographs weddings on weekends. The purchasing analyst provides consulting services to a supplier whose prices he evaluates at the company. In light of duties of loyalty and the handling of conflicts of interest, which conclusion is appropriate?",
+          "options": [
+            "The analyst has a conflict of interest because outside earnings may bias supplier selection; the photography does not compete with the employer.",
+            "The analyst breaches loyalty if he leaks information, because a conflict of interest requires a breach of confidentiality.",
+            "Neither breaches loyalty, because time outside working hours belongs to the employee and loyalty is limited to working hours.",
+            "Both breach loyalty, because outside employment without formal consent violates the contract even when it does not compete with the job."
+          ],
+          "explanation": "A conflict of interest arises when an external personal gain may distort professional judgment: the purchasing analyst who advises a supplier whose prices he evaluates is in this situation, even without leaking information. Wedding photography neither competes with the retailer nor influences its decisions. Prohibiting all outside work without consent confuses formality with conflict, and allowing everything because it occurs in free time ignores the duty of loyalty."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos empleados de una empresa minorista realizan actividades paralelas sin autorización formal. Una fotografía bodas los fines de semana. El analista de compras presta servicios de consultoría a un proveedor cuyos precios evalúa en la empresa. Según los deberes de lealtad y el tratamiento de los conflictos de intereses, ¿qué conclusión es adecuada?",
+          "options": [
+            "El analista tiene un conflicto de intereses, pues los ingresos externos pueden sesgar la elección de proveedores; la fotografía no compite con la empresa.",
+            "El analista incumple el deber de lealtad si divulga información, pues el conflicto de intereses depende de que se vulnere la confidencialidad.",
+            "Ninguno incumple la lealtad, pues el tiempo fuera de la jornada pertenece al empleado y el deber de lealtad se limita al horario laboral.",
+            "Ambos incumplen la lealtad, pues una actividad paralela sin consentimiento formal vulnera el contrato incluso cuando no compite con el empleo."
+          ],
+          "explanation": "El conflicto de intereses surge cuando un beneficio personal externo puede distorsionar el juicio profesional: el analista de compras que asesora a un proveedor cuyos precios evalúa se encuentra en esa situación, incluso sin divulgar información. La fotografía de bodas no compite con la empresa minorista ni influye en sus decisiones. Prohibir toda actividad paralela sin consentimiento confunde la formalidad con el conflicto, y permitirlo todo por realizarse en el tiempo libre ignora el deber de lealtad."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Original contém erro de digitação em 'A fotografa'; interpretar como uma empregada que fotografa casamentos.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "11990478-6835-283c-a918-aed7a475d472",
+      "source_hash": "386a35186a9bc16ce9320a3459cb52b7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma empresa familiar, uma conselheira defende que a boa conduta profissional se aprende pela educação e pela autorregulação, que o alicerce ético das relações no trabalho é a família e que a meta é a harmonia da ordem social. Entre os pensadores a seguir, a posição que mais se aproxima da dela é a de:",
+        "options": [
+          "Aristóteles, para quem a responsabilidade ética recai sobretudo no indivíduo e o objetivo é a felicidade ligada ao caráter.",
+          "Mill, para quem o poder só pode ser exercido contra a vontade de alguém para evitar dano a terceiros.",
+          "Kant, para quem o valor da ação está no motivo do dever, independentemente das consequências para a ordem social.",
+          "Confúcio, para quem a família funda as relações pessoais e profissionais e o objetivo é a ordem social harmoniosa."
+        ],
+        "explanation": "A comparação entre ética das virtudes do Oriente e do Ocidente mostra pontos em comum, como o papel da educação e do autocontrole, mas diferenças decisivas: Confúcio coloca a família como fundamento das relações e busca a harmonia do ordenamento social; Aristóteles localiza a responsabilidade sobretudo no indivíduo e busca a felicidade. Kant avalia o motivo do dever, não a harmonia, e Mill formula o princípio do dano, que trata de limites ao poder sobre indivíduos, e não de educação ou família. Os traços mencionados (família e harmonia) distinguem Confúcio."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a family business, a board member argues that good professional conduct is learned through education and self-regulation, that the ethical foundation of workplace relationships is the family, and that the goal is harmony in the social order. Which of the following thinkers holds the position closest to hers?",
+          "options": [
+            "Aristotle, for whom ethical responsibility rests mainly with the individual and the goal is happiness connected to character.",
+            "Mill, for whom power may be exercised against someone's will only to prevent harm to others.",
+            "Kant, for whom the value of an action lies in the motive of duty, regardless of its consequences for the social order.",
+            "Confucius, for whom the family underpins personal and professional relationships and the goal is a harmonious social order."
+          ],
+          "explanation": "Comparing Eastern and Western virtue ethics reveals common points, such as the role of education and self-control, but decisive differences: Confucius places the family at the foundation of relationships and seeks harmony in the social order; Aristotle locates responsibility primarily in the individual and seeks happiness. Kant evaluates the motive of duty, not harmony, and Mill formulates the harm principle, which concerns limits on power over individuals, not education or family. The features mentioned (family and harmony) distinguish Confucius."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una empresa familiar, una consejera sostiene que la buena conducta profesional se aprende mediante la educación y la autorregulación, que el fundamento ético de las relaciones laborales es la familia y que el objetivo es la armonía del orden social. ¿Cuál de los siguientes pensadores mantiene la posición más cercana a la suya?",
+          "options": [
+            "Aristóteles, para quien la responsabilidad ética recae principalmente en el individuo y el objetivo es la felicidad vinculada al carácter.",
+            "Mill, para quien el poder solo puede ejercerse contra la voluntad de alguien para evitar daños a terceros.",
+            "Kant, para quien el valor de la acción reside en el motivo del deber, independientemente de sus consecuencias para el orden social.",
+            "Confucio, para quien la familia fundamenta las relaciones personales y profesionales y el objetivo es un orden social armonioso."
+          ],
+          "explanation": "La comparación entre la ética de las virtudes de Oriente y Occidente muestra puntos en común, como el papel de la educación y el autocontrol, pero diferencias decisivas: Confucio sitúa a la familia como fundamento de las relaciones y busca la armonía del orden social; Aristóteles sitúa la responsabilidad principalmente en el individuo y busca la felicidad. Kant evalúa el motivo del deber, no la armonía, y Mill formula el principio del daño, que trata de los límites del poder sobre los individuos, no de la educación ni de la familia. Los rasgos mencionados (familia y armonía) distinguen a Confucio."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2a365e24-a808-ca43-a85c-736fc1e68699",
+      "source_hash": "c0cfe3ea83b3994552c50f844b1259d6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma química com licenças regulares e sem descumprimento de padrões sofre um vazamento acidental que contamina o rio e afeta ribeirinhos. A empresa sustenta que não houve culpa e, portanto, não deve reparar os danos. Segundo o art. 14, § 1º, da Lei 6.938/1981, a posição correta é que:",
+        "options": [
+          "o poluidor só repara os danos se houver comprovação de culpa, pois a licença regular afasta a obrigação de indenizar.",
+          "o poluidor só repara os danos se tiver descumprido padrões ambientais, pois o dano acidental com padrões cumpridos é risco social.",
+          "o poluidor repara apenas os danos ao meio ambiente, pois os prejuízos de terceiros dependem de prova de dolo da empresa.",
+          "o poluidor deve reparar os danos ao meio ambiente e a terceiros afetados por sua atividade, independentemente de culpa."
+        ],
+        "explanation": "O art. 14, § 1º, da Lei 6.938/1981 impõe ao poluidor o dever de indenizar ou reparar os danos causados ao meio ambiente e a terceiros afetados por sua atividade, independentemente da existência de culpa, sem prejuízo das penalidades. Assim, a ausência de culpa e a regularidade da licença não afastam o dever. Exigir culpa ou descumprimento de padrões contraria o texto, que dispensa a culpa. E separar o dano ambiental do dano a terceiros, com exigência de dolo para estes, também contraria o dispositivo, que cobre ambos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A chemical company with valid permits and no breach of standards suffers an accidental spill that contaminates a river and affects riverside residents. The company argues that it was not at fault and therefore need not remedy the damage. Under Article 14, paragraph 1, of Brazilian Law 6,938/1981, the correct position is that:",
+          "options": [
+            "the polluter must remedy damage only if fault is proven, because a valid permit removes the obligation to compensate.",
+            "the polluter must remedy damage only if environmental standards were breached, because accidental damage when standards are met is a social risk.",
+            "the polluter must remedy only environmental damage, because losses suffered by third parties require proof of intent on the company's part.",
+            "the polluter must remedy damage to the environment and to third parties affected by its activity, regardless of fault."
+          ],
+          "explanation": "Article 14, paragraph 1, of Law 6,938/1981 requires the polluter to compensate for or remedy damage caused to the environment and to third parties affected by its activity, regardless of fault and without prejudice to penalties. Thus, absence of fault and a valid permit do not remove the obligation. Requiring fault or a breach of standards contradicts the text, which dispenses with fault. Separating environmental damage from damage to third parties and requiring intent for the latter also contradicts the provision, which covers both."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa química con licencias en regla y sin incumplimiento de normas sufre un vertido accidental que contamina un río y afecta a los habitantes ribereños. La empresa sostiene que no hubo culpa y que, por tanto, no debe reparar los daños. Según el art. 14, § 1, de la Ley brasileña 6.938/1981, la posición correcta es que:",
+          "options": [
+            "el contaminador solo repara los daños si se demuestra la culpa, pues la licencia en regla elimina la obligación de indemnizar.",
+            "el contaminador solo repara los daños si ha incumplido las normas ambientales, pues el daño accidental cuando se cumplen las normas constituye un riesgo social.",
+            "el contaminador repara únicamente los daños ambientales, pues los perjuicios de terceros dependen de que se pruebe el dolo de la empresa.",
+            "el contaminador debe reparar los daños al medio ambiente y a los terceros afectados por su actividad, independientemente de la culpa."
+          ],
+          "explanation": "El art. 14, § 1, de la Ley 6.938/1981 impone al contaminador el deber de indemnizar o reparar los daños causados al medio ambiente y a terceros afectados por su actividad, independientemente de que exista culpa y sin perjuicio de las sanciones. Por tanto, la ausencia de culpa y la regularidad de la licencia no eliminan el deber. Exigir culpa o incumplimiento de normas contradice el texto, que prescinde de la culpa. Separar el daño ambiental del daño a terceros y exigir dolo para estos últimos también contradice la disposición, que abarca ambos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2c848c87-09f9-01f0-a1e1-5199569af4c9",
+      "source_hash": "e39c98f0d894ec8ca7c00c35cd58e5dc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empresa informa a seus empregados, de forma específica e explícita, que coletará biometria e localização para controlar a jornada. Os dados são compatíveis com essa finalidade, mas ela os coleta a cada cinco minutos durante todo o dia, embora um registro de entrada e saída bastasse. Qual princípio do art. 6º da Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018) está sendo descumprido?",
+        "options": [
+          "Adequação, que exige compatibilidade do tratamento com as finalidades informadas ao titular.",
+          "Boa-fé, que o caput do artigo exige que o controlador observe, e que bastaria para vedar excessos.",
+          "Finalidade, que exige propósitos legítimos, específicos, explícitos e informados ao titular.",
+          "Necessidade, que limita o tratamento ao mínimo necessário para realizar suas finalidades."
+        ],
+        "explanation": "O art. 6º, III, da LGPD define a necessidade como a limitação do tratamento ao mínimo necessário para atingir as finalidades. Aqui a finalidade existe, é específica e foi informada, e os dados são compatíveis com ela; o vício está na quantidade, pois um registro de entrada e saída bastaria. Por isso não há violação de finalidade (art. 6º, I) nem de adequação (art. 6º, II), que tratam de propósito informado e de compatibilidade com ele. A boa-fé do caput é geral e não é o princípio que mede o excesso de coleta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company specifically and explicitly informs its employees that it will collect biometric and location data to track working hours. The data are compatible with this purpose, but it collects them every five minutes throughout the day, although a clock-in and clock-out record would suffice. Which principle in Article 6 of Brazil's General Personal Data Protection Law (Law 13,709/2018) is being violated?",
+          "options": [
+            "Adequacy, which requires processing to be compatible with the purposes communicated to the data subject.",
+            "Good faith, which the opening paragraph requires the controller to observe and which would suffice to prohibit excesses.",
+            "Purpose, which requires legitimate, specific, explicit purposes communicated to the data subject.",
+            "Necessity, which limits processing to the minimum necessary to fulfill its purposes."
+          ],
+          "explanation": "Article 6, III, of the LGPD defines necessity as limiting processing to the minimum necessary to achieve its purposes. Here the purpose exists, is specific and has been communicated, and the data are compatible with it; the problem is the amount, since a clock-in and clock-out record would suffice. Thus there is no violation of purpose (Article 6, I) or adequacy (Article 6, II), which concern the stated purpose and compatibility with it. Good faith in the opening paragraph is general and is not the principle that measures excessive collection."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa informa a sus empleados, de manera específica y explícita, de que recogerá datos biométricos y de ubicación para controlar la jornada laboral. Los datos son compatibles con esa finalidad, pero los recoge cada cinco minutos durante todo el día, aunque bastaría con un registro de entrada y salida. ¿Qué principio del art. 6 de la Ley General de Protección de Datos Personales de Brasil (Ley 13.709/2018) se está incumpliendo?",
+          "options": [
+            "Adecuación, que exige la compatibilidad del tratamiento con las finalidades comunicadas al titular.",
+            "Buena fe, que el encabezamiento del artículo exige al responsable del tratamiento y que bastaría para prohibir los excesos.",
+            "Finalidad, que exige propósitos legítimos, específicos, explícitos y comunicados al titular.",
+            "Necesidad, que limita el tratamiento al mínimo necesario para alcanzar sus finalidades."
+          ],
+          "explanation": "El art. 6, III, de la LGPD define la necesidad como la limitación del tratamiento al mínimo necesario para alcanzar las finalidades. Aquí la finalidad existe, es específica y se ha comunicado, y los datos son compatibles con ella; el defecto está en la cantidad, pues bastaría con registrar la entrada y la salida. Por ello no hay vulneración de la finalidad (art. 6, I) ni de la adecuación (art. 6, II), que se refieren al propósito comunicado y a la compatibilidad con él. La buena fe del encabezamiento es general y no es el principio que mide el exceso de recogida."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "350667b2-2fb4-c0f5-63ab-0b63f1c6f46c",
+      "source_hash": "8fe7b7257420c7c24ba4799556957029",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Dois diretores de uma operadora de energia, após anos no setor privado, assumem cargos na agência que a regula; anos depois, um deles retorna à operadora. Um defensor da prática afirma que o conhecimento técnico justifica a circulação entre os dois lados. Qual objeção é coerente com a discussão sobre governo e setor privado?",
+        "options": [
+          "A restrição deve alcançar quem volta ao setor privado, mas a entrada de executivos na agência não afeta a imparcialidade.",
+          "O problema depende de prova de pagamento ilícito, pois conflito de interesses sem dinheiro não tem relevância ética.",
+          "Há risco de conflito de interesses na circulação entre regulador e regulada, o que justifica quarentena e limites a contatos.",
+          "O conhecimento técnico compensa o risco, e a transparência do processo seletivo basta para afastar o conflito de interesses."
+        ],
+        "explanation": "A circulação de dirigentes entre uma empresa e a agência que a regula (porta giratória) cria risco de conflito de interesses e de captura regulatória, por exemplo quando o regulador favorece a futura empregadora. Por isso se justificam quarentena e limites a contatos após o emprego. O conhecimento técnico é uma vantagem real, mas não elimina o risco, e o conflito de interesses existe mesmo sem pagamento ilícito comprovado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two directors of an energy company, after years in the private sector, take positions at the agency that regulates it; years later, one returns to the company. An advocate of the practice argues that technical knowledge justifies movement between the two sides. Which objection is consistent with the discussion of government and the private sector?",
+          "options": [
+            "Restrictions should apply to those returning to the private sector, but executives joining the agency do not affect impartiality.",
+            "The problem depends on proof of an illicit payment, because conflicts of interest without money have no ethical relevance.",
+            "Movement between regulator and regulated company creates a risk of conflicts of interest, justifying cooling-off periods and limits on contacts.",
+            "Technical knowledge outweighs the risk, and transparency in the selection process is enough to eliminate conflicts of interest."
+          ],
+          "explanation": "Movement of executives between a company and its regulator (the revolving door) creates a risk of conflicts of interest and regulatory capture, for example when the regulator favors a future employer. This justifies cooling-off periods and restrictions on post-employment contacts. Technical knowledge is a real benefit but does not eliminate the risk, and conflicts of interest exist even without proven illicit payments."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos directivos de una empresa energética, tras años en el sector privado, asumen cargos en la agencia que la regula; años después, uno vuelve a la empresa. Un defensor de la práctica afirma que el conocimiento técnico justifica la circulación entre ambos lados. ¿Qué objeción es coherente con el debate sobre el gobierno y el sector privado?",
+          "options": [
+            "La restricción debe alcanzar a quienes regresan al sector privado, pero la incorporación de ejecutivos a la agencia no afecta a la imparcialidad.",
+            "El problema depende de que se pruebe un pago ilícito, pues los conflictos de intereses sin dinero carecen de relevancia ética.",
+            "Existe riesgo de conflicto de intereses en la circulación entre el regulador y la empresa regulada, lo que justifica períodos de incompatibilidad y límites a los contactos.",
+            "El conocimiento técnico compensa el riesgo y la transparencia del proceso de selección basta para eliminar el conflicto de intereses."
+          ],
+          "explanation": "La circulación de directivos entre una empresa y la agencia que la regula (puerta giratoria) crea un riesgo de conflicto de intereses y captura regulatoria, por ejemplo, cuando el regulador favorece a su futuro empleador. Por ello se justifican períodos de incompatibilidad y límites a los contactos posteriores al empleo. El conocimiento técnico es una ventaja real, pero no elimina el riesgo, y el conflicto de intereses existe incluso sin un pago ilícito demostrado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "3ca12c11-7731-333e-e324-13d29057cc8c",
+      "source_hash": "ddfc2104b1c3305d08e5f994f77c5085",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa contrata equipes de origens variadas, mas adota reuniões em horários e formatos que excluem parte das pessoas e oferece benefícios pensados para um único perfil. Os resultados de engajamento são baixos. Qual medida atende à diferença entre diversidade e inclusão?",
+        "options": [
+          "Publicar estudos sobre a relação entre diversidade e desempenho financeiro da empresa.",
+          "Divulgar o cumprimento da lei antidiscriminação como prova de que a cultura já é inclusiva.",
+          "Ajustar horários, formatos de reunião e benefícios para que todos participem da cultura da empresa.",
+          "Fixar metas de contratação em cargos de liderança até o quadro refletir a diversidade da sociedade."
+        ],
+        "explanation": "Diversidade trata da composição do quadro (quem está na empresa); inclusão trata de como as pessoas participam e são valorizadas. A empresa já contrata equipes variadas, mas mantém reuniões e benefícios pensados para um só perfil, o que gera baixo engajamento. A medida coerente é adaptar horários, formatos e benefícios. Metas de contratação, prova de conformidade legal e estudos sobre desempenho financeiro atuam sobre diversidade ou sobre argumentos de negócio, não sobre a experiência de inclusão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company hires teams from diverse backgrounds but holds meetings at times and in formats that exclude some people and offers benefits designed for a single profile. Engagement results are low. Which measure addresses the distinction between diversity and inclusion?",
+          "options": [
+            "Publish studies on the relationship between diversity and the company's financial performance.",
+            "Publicize compliance with anti-discrimination law as proof that the culture is already inclusive.",
+            "Adjust schedules, meeting formats and benefits so that everyone can participate in the company's culture.",
+            "Set hiring targets for leadership positions until the workforce reflects society's diversity."
+          ],
+          "explanation": "Diversity concerns workforce composition (who is in the company); inclusion concerns how people participate and are valued. The company already hires diverse teams but maintains meetings and benefits designed for one profile, resulting in low engagement. The appropriate measure is to adapt schedules, formats and benefits. Hiring targets, evidence of legal compliance and studies on financial performance address diversity or business arguments, not the experience of inclusion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa contrata equipos de distintos orígenes, pero organiza reuniones en horarios y formatos que excluyen a parte de las personas y ofrece beneficios pensados para un único perfil. Los resultados de compromiso laboral son bajos. ¿Qué medida atiende a la diferencia entre diversidad e inclusión?",
+          "options": [
+            "Publicar estudios sobre la relación entre diversidad y resultados financieros de la empresa.",
+            "Divulgar el cumplimiento de la ley antidiscriminación como prueba de que la cultura ya es inclusiva.",
+            "Adaptar los horarios, los formatos de reunión y los beneficios para que todos participen en la cultura de la empresa.",
+            "Fijar objetivos de contratación en puestos de liderazgo hasta que la plantilla refleje la diversidad de la sociedad."
+          ],
+          "explanation": "La diversidad se refiere a la composición de la plantilla (quién está en la empresa); la inclusión se refiere a cómo participan las personas y cómo se las valora. La empresa ya contrata equipos diversos, pero mantiene reuniones y beneficios pensados para un solo perfil, lo que genera un bajo compromiso laboral. La medida coherente es adaptar horarios, formatos y beneficios. Los objetivos de contratación, las pruebas de cumplimiento legal y los estudios de resultados financieros inciden en la diversidad o en los argumentos empresariales, no en la experiencia de inclusión."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4ca3d503-9d4b-e0cc-bde3-45aafc537aa3",
+      "source_hash": "dc564667d97122efcf4d4ff236710785",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma funcionária preterida em promoção descobre provas documentais de fraude grave contra clientes e a denuncia diretamente ao órgão regulador, sem consultar canais internos. Parte de sua motivação é ressentimento. À luz dos critérios de denúncia justificada, qual avaliação é mais precisa?",
+        "options": [
+          "A denúncia só se justificaria se ela não tivesse sido preterida, pois o prejuízo pessoal a desqualifica como denunciante.",
+          "A denúncia dispensa o canal interno, pois recorrer à empresa daria chance de destruição das provas e inutilizaria a denúncia.",
+          "A denúncia se justifica pela evidência e pela gravidade, apesar do ressentimento, embora fosse melhor tentar antes o canal interno.",
+          "A denúncia perde a justificativa, pois o ressentimento compromete o motivo e anula o valor da evidência apresentada."
+        ],
+        "explanation": "Nos critérios usuais de denúncia justificada (whistleblowing), pesam a gravidade do dano, a solidez das provas e a tentativa prévia de resolver internamente; o motivo pessoal do denunciante, como o ressentimento, não invalida uma denúncia bem documentada de fraude contra clientes. Por isso a denúncia se justifica, embora o ideal fosse tentar antes o canal interno. Anular a denúncia pelo motivo ou dispensar o canal interno são extremos que ignoram esses critérios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee passed over for promotion discovers documentary evidence of serious fraud against customers and reports it directly to the regulator without consulting internal channels. Part of her motivation is resentment. In light of the criteria for justified whistleblowing, which assessment is most accurate?",
+          "options": [
+            "The report would be justified only if she had not been passed over, because personal harm disqualifies her as a whistleblower.",
+            "The report need not go through internal channels, because approaching the company would give it a chance to destroy the evidence and make the report useless.",
+            "The report is justified by the evidence and the seriousness of the fraud despite the resentment, although trying internal channels first would have been preferable.",
+            "The report loses its justification because resentment compromises the motive and nullifies the value of the evidence presented."
+          ],
+          "explanation": "Common criteria for justified whistleblowing emphasize the seriousness of the harm, the strength of the evidence and a prior attempt at internal resolution; the whistleblower's personal motivation, such as resentment, does not invalidate a well-documented report of fraud against customers. The report is therefore justified, although trying an internal channel first would have been ideal. Invalidating the report because of the motive or dispensing with internal channels altogether are extremes that ignore these criteria."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empleada a la que se le ha denegado un ascenso descubre pruebas documentales de un fraude grave contra clientes y lo denuncia directamente ante el organismo regulador, sin consultar los canales internos. Parte de su motivación es el resentimiento. A la luz de los criterios de denuncia justificada, ¿qué evaluación es más precisa?",
+          "options": [
+            "La denuncia solo estaría justificada si no se le hubiera denegado el ascenso, pues el perjuicio personal la descalifica como denunciante.",
+            "La denuncia prescinde del canal interno, pues recurrir a la empresa daría ocasión de destruir las pruebas e inutilizaría la denuncia.",
+            "La denuncia se justifica por las pruebas y la gravedad, a pesar del resentimiento, aunque habría sido preferible intentar antes el canal interno.",
+            "La denuncia pierde su justificación, pues el resentimiento compromete el motivo y anula el valor de las pruebas presentadas."
+          ],
+          "explanation": "En los criterios habituales de denuncia justificada (whistleblowing) pesan la gravedad del daño, la solidez de las pruebas y el intento previo de resolver el asunto internamente; el motivo personal de la denunciante, como el resentimiento, no invalida una denuncia bien documentada de fraude contra clientes. Por ello, la denuncia se justifica, aunque lo ideal habría sido intentar antes el canal interno. Anular la denuncia por el motivo o prescindir del canal interno son extremos que ignoran estos criterios."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização sobre a preferência pelo canal interno; há situações de risco de retaliação ou destruição de provas.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "70517ac1-984e-8cf9-0c33-fc44ba8c0815",
+      "source_hash": "9f74be3f534c6ce8b3526eb54789f6ba",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma advogada contratada por escritório externo trabalha em uma fusão sigilosa e, antes do anúncio, compra ações da empresa-alvo. Ela alega que as regras sobre uso de informação privilegiada valem só para empregados da empresa. Qual avaliação é adequada?",
+        "options": [
+          "Ela atua como insider temporária, e negociar com informação relevante ainda não pública viola o dever de sigilo com o cliente.",
+          "A operação é regular enquanto nenhum outro investidor comprovar prejuízo causado pela compra antecipada.",
+          "A irregularidade depende de ela revender as ações depois do anúncio e obter lucro com a operação.",
+          "Ela está fora da regra, pois só diretores, executivos e empregados da empresa negociada são considerados insiders."
+        ],
+        "explanation": "Quem recebe informação relevante e não pública em razão de uma relação profissional, como a advogada de um escritório contratado para a fusão, é tratado como insider temporário: o dever de sigilo ao cliente a impede de negociar valores mobiliários com base nessa informação. A regra não se limita a empregados da própria empresa, e a irregularidade não depende de revenda, de lucro ou de prejuízo comprovado a outro investidor, pois o uso indevido da informação já é a falta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A lawyer employed by an external law firm works on a confidential merger and buys shares in the target company before the announcement. She claims that insider trading rules apply only to company employees. Which assessment is appropriate?",
+          "options": [
+            "She acts as a temporary insider, and trading on material nonpublic information violates her duty of confidentiality to the client.",
+            "The transaction is lawful unless another investor proves a loss caused by the early purchase.",
+            "The violation depends on her reselling the shares after the announcement and making a profit.",
+            "She is outside the rule, because only directors, executives and employees of the company involved are considered insiders."
+          ],
+          "explanation": "Anyone who receives material nonpublic information through a professional relationship, such as a lawyer at a firm hired for the merger, is treated as a temporary insider: the duty of confidentiality to the client prevents trading securities based on that information. The rule is not limited to employees of the company itself, and the violation does not depend on resale, profit or proven harm to another investor, because misuse of the information is itself the violation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una abogada contratada por un bufete externo trabaja en una fusión confidencial y, antes del anuncio, compra acciones de la empresa objetivo. Alega que las normas sobre uso de información privilegiada solo se aplican a los empleados de la empresa. ¿Qué evaluación es adecuada?",
+          "options": [
+            "Actúa como insider temporal, y negociar con información relevante aún no pública vulnera su deber de confidencialidad con el cliente.",
+            "La operación es regular mientras ningún otro inversor demuestre un perjuicio causado por la compra anticipada.",
+            "La irregularidad depende de que revenda las acciones después del anuncio y obtenga beneficios de la operación.",
+            "Queda fuera de la norma, pues solo los directores, ejecutivos y empleados de la empresa objeto de la operación se consideran insiders."
+          ],
+          "explanation": "Quien recibe información relevante y no pública en virtud de una relación profesional, como la abogada de un bufete contratado para la fusión, se considera insider temporal: el deber de confidencialidad con el cliente le impide negociar valores basándose en esa información. La norma no se limita a los empleados de la propia empresa, y la irregularidad no depende de la reventa, del beneficio ni de un perjuicio demostrado a otro inversor, pues el uso indebido de la información constituye por sí mismo la infracción."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "712cdda3-8638-b918-8d01-c3b5af132eb9",
+      "source_hash": "10448fcd98a331d5abce91535398130a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa deseja reduzir o tempo ocioso dos empregados. A diretoria cogita instalar um programa que registre tudo o que é digitado, sem avisar, sob o argumento de que os computadores pertencem à empresa. Qual ajuste é coerente com as boas práticas de monitoramento no trabalho?",
+        "options": [
+          "Monitorar sem aviso, para que os empregados não alterem o comportamento e o controle reflita a rotina real.",
+          "Adotar ferramenta proporcional ao objetivo, como medir a ociosidade, com política clara comunicada aos empregados.",
+          "Manter o registro de teclas, já que os computadores pertencem à empresa e ela decide como usá-los.",
+          "Suspender qualquer monitoramento, já que a privacidade do empregado prevalece sobre o interesse do empregador."
+        ],
+        "explanation": "Boas práticas de monitoramento no trabalho combinam proporcionalidade (a medida deve ser adequada ao objetivo, aqui reduzir ociosidade) e transparência (política clara, comunicada aos empregados). Registrar tudo o que é digitado, sem aviso, excede o objetivo, e a propriedade do equipamento não elimina a expectativa de privacidade. Abandonar o monitoramento ignora o interesse legítimo do empregador, e monitorar em segredo contraria a transparência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company wants to reduce employee idle time. Management considers installing software that records everything typed, without notice, arguing that the computers belong to the company. Which adjustment is consistent with good workplace monitoring practices?",
+          "options": [
+            "Monitor without notice so employees do not alter their behavior and monitoring reflects their actual routine.",
+            "Adopt a tool proportionate to the objective, such as measuring idle time, with a clear policy communicated to employees.",
+            "Retain keystroke logging, since the computers belong to the company and it decides how to use them.",
+            "Suspend all monitoring, because employee privacy takes precedence over the employer's interests."
+          ],
+          "explanation": "Good workplace monitoring practices combine proportionality (the measure must be appropriate to the objective, here reducing idle time) and transparency (a clear policy communicated to employees). Recording everything typed without notice exceeds the objective, and ownership of the equipment does not eliminate the expectation of privacy. Abandoning monitoring ignores the employer's legitimate interest, and secret monitoring contradicts transparency."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa desea reducir el tiempo de inactividad de los empleados. La dirección considera instalar un programa que registre todo lo que se escribe, sin avisar, con el argumento de que los ordenadores pertenecen a la empresa. ¿Qué ajuste es coherente con las buenas prácticas de supervisión laboral?",
+          "options": [
+            "Supervisar sin avisar para que los empleados no modifiquen su comportamiento y el control refleje la rutina real.",
+            "Adoptar una herramienta proporcional al objetivo, como medir el tiempo de inactividad, con una política clara comunicada a los empleados.",
+            "Mantener el registro de pulsaciones de teclas, dado que los ordenadores pertenecen a la empresa y esta decide cómo utilizarlos.",
+            "Suspender toda supervisión, pues la privacidad del empleado prevalece sobre el interés del empleador."
+          ],
+          "explanation": "Las buenas prácticas de supervisión laboral combinan proporcionalidad (la medida debe ser adecuada al objetivo, aquí reducir la inactividad) y transparencia (una política clara, comunicada a los empleados). Registrar todo lo que se escribe sin avisar excede el objetivo, y la propiedad del equipo no elimina la expectativa de privacidad. Abandonar la supervisión ignora el interés legítimo del empleador, y supervisar en secreto contradice la transparencia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "85bc1a8d-30e3-1f7a-3a97-8b74d052eae5",
+      "source_hash": "9683a9c73de4eb76c1834328c66c0247",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa adota teletrabalho, mas concede mais projetos e promoções aos empregados vistos diariamente no escritório. Qual medida é coerente com os deveres do empregador em relação aos teletrabalhadores?",
+        "options": [
+          "Exigir disponibilidade online constante dos teletrabalhadores para equiparar sua visibilidade à dos presenciais.",
+          "Definir projetos e promoções por entregas, com critérios iguais para quem trabalha à distância e no escritório.",
+          "Registrar continuamente as telas e as teclas dos teletrabalhadores para compensar a menor visibilidade.",
+          "Reservar o teletrabalho a quem já provou alta produtividade presencial, mantendo os demais no escritório."
+        ],
+        "explanation": "O problema descrito é o viés de proximidade: quem é visto no escritório recebe mais projetos e promoções. O empregador coerente define critérios objetivos e iguais, baseados em entregas, para todos, e mantém comunicação aberta. Vigilância contínua e exigência de disponibilidade constante criam controle excessivo sem corrigir o critério injusto, e restringir o teletrabalho aos já provados apenas desloca a desigualdade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company adopts remote work but awards more projects and promotions to employees seen in the office every day. Which measure is consistent with the employer's duties toward remote workers?",
+          "options": [
+            "Require remote workers to be constantly available online to match the visibility of office-based employees.",
+            "Allocate projects and promotions based on deliverables, with equal criteria for remote and office-based workers.",
+            "Continuously record remote workers' screens and keystrokes to compensate for their lower visibility.",
+            "Reserve remote work for those who have already demonstrated high office-based productivity, keeping the others in the office."
+          ],
+          "explanation": "The problem described is proximity bias: those seen in the office receive more projects and promotions. A consistent employer establishes objective, equal, deliverable-based criteria for everyone and maintains open communication. Continuous surveillance and constant availability requirements create excessive control without correcting the unfair criterion, while limiting remote work to those already proven merely shifts the inequality."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa adopta el teletrabajo, pero concede más proyectos y ascensos a los empleados que se ven diariamente en la oficina. ¿Qué medida es coherente con los deberes del empleador respecto a los teletrabajadores?",
+          "options": [
+            "Exigir disponibilidad en línea constante a los teletrabajadores para equiparar su visibilidad a la de los presenciales.",
+            "Asignar proyectos y ascensos según los resultados entregados, con criterios iguales para quienes trabajan a distancia y en la oficina.",
+            "Registrar continuamente las pantallas y pulsaciones de teclas de los teletrabajadores para compensar su menor visibilidad.",
+            "Reservar el teletrabajo a quienes ya han demostrado una alta productividad presencial, manteniendo a los demás en la oficina."
+          ],
+          "explanation": "El problema descrito es el sesgo de proximidad: quienes se ven en la oficina reciben más proyectos y ascensos. Un empleador coherente define criterios objetivos e iguales, basados en los resultados entregados, para todos, y mantiene una comunicación abierta. La vigilancia continua y la exigencia de disponibilidad constante generan un control excesivo sin corregir el criterio injusto, y restringir el teletrabajo a quienes ya han demostrado su rendimiento solo desplaza la desigualdad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a6597fa4-5737-7964-5a91-bb561862be49",
+      "source_hash": "f9e496ba55a231ccefda2ec6fd484b9f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um diretor industrial propõe não recolher um lote com falha rara que causará lesões leves em poucos consumidores, argumentando que o recall custaria trezentos empregos e que o saldo de bem-estar geral favorece a manutenção das vendas. Qual crítica a esse raciocínio decorre da ética deontológica kantiana?",
+        "options": [
+          "Ele pondera mal a intensidade, a duração e a certeza das consequências, que precisariam ser recalculadas com dados melhores sobre os lesionados.",
+          "Ele desconsidera a reputação de longo prazo, que tornaria o recall a opção mais rentável e, portanto, a única eticamente aceitável.",
+          "Ele usa os consumidores lesionados como mero meio para um resultado agregado, ignorando que pessoas são fins em si mesmas.",
+          "Ele confunde motivo com resultado, pois o dever só tem valor moral quando a ação produz a maior felicidade possível para o maior número."
+        ],
+        "explanation": "Para Kant, a pergunta central é se o ato é correto em si, e uma das formulações do imperativo categórico manda tratar as pessoas sempre como fins, nunca apenas como meios; sacrificar os lesionados para preservar um saldo agregado viola isso. A crítica sobre intensidade, duração e certeza das consequências é interna ao utilitarismo (cálculo hedônico de Bentham), não deontológica. Afirmar que o dever só vale se gerar o maior bem para o maior número inverte a relação, pois descreve o utilitarismo, e não Kant. O argumento da reputação é instrumental: justifica o recall por lucro futuro, e não por dever."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An industrial director proposes not recalling a batch with a rare defect that will cause minor injuries to a few consumers, arguing that a recall would cost three hundred jobs and that overall net welfare favors continuing sales. Which criticism of this reasoning follows from Kantian deontological ethics?",
+          "options": [
+            "He incorrectly weighs the intensity, duration and certainty of consequences, which should be recalculated using better data about those injured.",
+            "He disregards long-term reputation, which would make a recall the most profitable option and therefore the only ethically acceptable one.",
+            "He uses injured consumers as mere means to an aggregate outcome, ignoring that people are ends in themselves.",
+            "He confuses motive with outcome, because duty has moral value only when the action produces the greatest happiness for the greatest number."
+          ],
+          "explanation": "For Kant, the central question is whether the act is right in itself, and one formulation of the categorical imperative requires treating people always as ends, never merely as means; sacrificing those injured to preserve an aggregate balance violates this. Criticism of the intensity, duration and certainty of consequences is internal to utilitarianism (Bentham's hedonic calculus), not deontological. Claiming that duty matters only if it generates the greatest good for the greatest number reverses the relationship, describing utilitarianism rather than Kant. The reputation argument is instrumental: it justifies a recall through future profit, not duty."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un director industrial propone no retirar un lote con un defecto poco frecuente que causará lesiones leves a unos pocos consumidores, argumentando que la retirada costaría trescientos empleos y que el saldo de bienestar general favorece mantener las ventas. ¿Qué crítica a este razonamiento se deriva de la ética deontológica kantiana?",
+          "options": [
+            "Pondera mal la intensidad, la duración y la certeza de las consecuencias, que deberían recalcularse con mejores datos sobre los lesionados.",
+            "No considera la reputación a largo plazo, que convertiría la retirada en la opción más rentable y, por tanto, en la única éticamente aceptable.",
+            "Utiliza a los consumidores lesionados como meros medios para un resultado agregado, ignorando que las personas son fines en sí mismas.",
+            "Confunde el motivo con el resultado, pues el deber solo tiene valor moral cuando la acción produce la mayor felicidad posible para el mayor número."
+          ],
+          "explanation": "Para Kant, la pregunta central es si el acto es correcto en sí mismo, y una de las formulaciones del imperativo categórico exige tratar a las personas siempre como fines, nunca solo como medios; sacrificar a los lesionados para preservar un saldo agregado vulnera ese principio. La crítica sobre intensidad, duración y certeza de las consecuencias es interna al utilitarismo (cálculo hedónico de Bentham), no deontológica. Afirmar que el deber solo vale si genera el mayor bien para el mayor número invierte la relación, pues describe el utilitarismo, no a Kant. El argumento de la reputación es instrumental: justifica la retirada por el beneficio futuro, no por el deber."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a8309fde-175f-015f-b67f-a465074bd744",
+      "source_hash": "e51327f90a6775da3772aa26be093867",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa vai definir quais empregados poderão trabalhar remotamente. Alguns gestores sugerem critérios diferentes. Qual critério é mais coerente com uma política justa e transparente de teletrabalho?",
+        "options": [
+          "A preferência declarada de cada empregado, pois o teletrabalho é uma escolha pessoal que independe da natureza do cargo.",
+          "A produtividade individual medida no escritório, pois ela indica de forma confiável o desempenho à distância.",
+          "A adequação de cada cargo ao trabalho remoto, com uma política clara e igual para quem ocupa os cargos adequados.",
+          "O grau de confiança do gestor em cada empregado, pois o trabalho remoto impede a observação informal do desempenho."
+        ],
+        "explanation": "Uma política justa avalia a adequação do trabalho remoto por cargo e não por pessoa, fixando regras claras e iguais, e reconhece que há funções, como medicina e policiamento, que não se adaptam ao modo remoto por sua natureza. Confiar no gestor abre espaço para favoritismo e agrava o viés de visibilidade. Usar a produtividade presencial avalia o indivíduo, não o cargo, e parte da premissa falsa de que o desempenho no escritório prediz o desempenho à distância. E tratar o teletrabalho como mera preferência ignora que há cargos inadequados ao modo remoto, ao lado de outros plenamente compatíveis."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company will determine which employees may work remotely. Some managers propose different criteria. Which criterion is most consistent with a fair and transparent remote work policy?",
+          "options": [
+            "Each employee's stated preference, because remote work is a personal choice independent of the nature of the role.",
+            "Individual productivity measured in the office, because it reliably indicates remote performance.",
+            "The suitability of each role for remote work, with a clear, equal policy for those in suitable roles.",
+            "The manager's level of trust in each employee, because remote work prevents informal observation of performance."
+          ],
+          "explanation": "A fair policy assesses suitability for remote work by role rather than by person, establishes clear and equal rules, and recognizes that some functions, such as medicine and policing, are inherently unsuitable for remote work. Relying on the manager opens the door to favoritism and worsens visibility bias. Using office-based productivity evaluates the individual, not the role, and assumes falsely that office performance predicts remote performance. Treating remote work as a mere preference ignores that some roles are unsuitable for remote work while others are fully compatible."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa va a determinar qué empleados podrán trabajar a distancia. Algunos gestores proponen distintos criterios. ¿Qué criterio es más coherente con una política justa y transparente de teletrabajo?",
+          "options": [
+            "La preferencia declarada de cada empleado, pues el teletrabajo es una elección personal que no depende de la naturaleza del puesto.",
+            "La productividad individual medida en la oficina, pues indica de manera fiable el rendimiento a distancia.",
+            "La adecuación de cada puesto al trabajo a distancia, con una política clara e igual para quienes ocupan puestos adecuados.",
+            "El grado de confianza del gestor en cada empleado, pues el trabajo a distancia impide la observación informal del rendimiento."
+          ],
+          "explanation": "Una política justa evalúa la adecuación al trabajo a distancia por puesto y no por persona, fija reglas claras e iguales y reconoce que hay funciones, como la medicina y la actividad policial, que por su naturaleza no se adaptan al trabajo a distancia. Confiar en el gestor abre la puerta al favoritismo y agrava el sesgo de visibilidad. Utilizar la productividad presencial evalúa al individuo, no al puesto, y parte de la premisa falsa de que el rendimiento en la oficina predice el rendimiento a distancia. Tratar el teletrabajo como mera preferencia ignora que hay puestos inadecuados para el trabajo a distancia, junto a otros plenamente compatibles."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização sobre medicina e policiamento; determinadas funções admitem teletrabalho.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "bd3c0704-80a9-506d-de48-c33ac3fa4204",
+      "source_hash": "aae1e1cfedbca7caa73c5fca204a8dd7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Ao sair de uma consultoria, um vendedor abre empresa em outro setor, não faz comentários negativos sobre o ex-empregador e não revela nenhuma informação sigilosa. Contudo, passa a convidar para sua nova empresa dois ex-colegas e a oferecer serviços aos antigos clientes, cuja identidade é pública. Qual cláusula contratual teria sido violada?",
+        "options": [
+          "A de não concorrência, que veda atuar em atividade semelhante à do ex-empregador.",
+          "A de não aliciamento, que veda atrair clientes e colegas do ex-empregador.",
+          "A de confidencialidade, que veda divulgar informações reservadas do ex-empregador.",
+          "A de não depreciação, que veda falar mal do ex-empregador."
+        ],
+        "explanation": "A cláusula de não aliciamento (non-solicitation) proíbe o ex-empregado de atrair clientes e colegas do antigo empregador, que é exatamente o que o vendedor faz ao convidar dois ex-colegas e oferecer serviços aos antigos clientes. A de não concorrência não incide porque ele atua em outro setor, a de não depreciação porque ele não faz comentários negativos, e a de confidencialidade porque não usa dado sigiloso, já que a identidade dos clientes é pública."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After leaving a consulting firm, a salesperson starts a company in another industry, makes no negative comments about the former employer and discloses no confidential information. However, he begins inviting two former colleagues to join his new company and offering services to former clients whose identities are public. Which contractual clause would have been breached?",
+          "options": [
+            "The non-compete clause, which prohibits engaging in an activity similar to the former employer's.",
+            "The non-solicitation clause, which prohibits attracting the former employer's clients and colleagues.",
+            "The confidentiality clause, which prohibits disclosing the former employer's confidential information.",
+            "The non-disparagement clause, which prohibits speaking negatively about the former employer."
+          ],
+          "explanation": "The non-solicitation clause prohibits former employees from attracting clients and colleagues from their former employer, which is exactly what the salesperson does by inviting two former colleagues and offering services to former clients. The non-compete clause does not apply because he works in another industry, the non-disparagement clause does not apply because he makes no negative comments, and confidentiality does not apply because he uses no confidential data, as the clients' identities are public."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al salir de una consultora, un vendedor crea una empresa en otro sector, no hace comentarios negativos sobre su antiguo empleador y no revela información confidencial. Sin embargo, empieza a invitar a dos antiguos compañeros a su nueva empresa y a ofrecer servicios a antiguos clientes cuya identidad es pública. ¿Qué cláusula contractual se habría vulnerado?",
+          "options": [
+            "La de no competencia, que prohíbe realizar una actividad similar a la del antiguo empleador.",
+            "La de no captación, que prohíbe atraer a clientes y compañeros del antiguo empleador.",
+            "La de confidencialidad, que prohíbe divulgar información reservada del antiguo empleador.",
+            "La de no denigración, que prohíbe hablar mal del antiguo empleador."
+          ],
+          "explanation": "La cláusula de no captación (non-solicitation) prohíbe al exempleado atraer a clientes y compañeros del antiguo empleador, que es exactamente lo que hace el vendedor al invitar a dos antiguos compañeros y ofrecer servicios a antiguos clientes. La de no competencia no se aplica porque trabaja en otro sector; la de no denigración, porque no hace comentarios negativos; y la de confidencialidad, porque no utiliza datos reservados, ya que la identidad de los clientes es pública."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar aplicabilidade contratual conforme cláusula efetiva e jurisdição; tradução preservada.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c8a613c2-e557-d4a5-7567-bcef46751a07",
+      "source_hash": "6f59032a0c469e0fd7a35cba7f5b6443",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma fábrica não contabiliza em seus custos as despesas de saúde dos moradores vizinhos, causadas pela fumaça que emite. Esse custo recai sobre terceiros, e o poder público estuda um tributo para que o poluidor passe a arcar com ele. O conceito que descreve esse custo e o instrumento estudado são, respectivamente:",
+        "options": [
+          "externalidade negativa e tributo pigouviano, que faz o poluidor internalizar o custo.",
+          "tragédia dos comuns e subsídio ao produtor, que reduz o custo de produção do poluidor.",
+          "bem público e tributo pigouviano, que faz o poluidor internalizar o custo.",
+          "externalidade negativa e subsídio ao produtor, que reduz o custo de produção do poluidor."
+        ],
+        "explanation": "O custo da fumaça recai sobre terceiros que não participam da transação: é uma externalidade negativa. O tributo pigouviano (como um imposto sobre carbono ou emissões) faz o poluidor internalizar esse custo ao pagá-lo. O bem público é outra falha de mercado (não rival e não excludente), e a tragédia dos comuns trata do uso excessivo de recurso compartilhado. O subsídio ao produtor reduziria o custo do poluidor, em vez de fazê-lo arcar com o dano."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A factory does not include in its costs the healthcare expenses incurred by nearby residents because of the smoke it emits. This cost falls on third parties, and the government is considering a tax so the polluter bears it. The concept describing this cost and the instrument under consideration are, respectively:",
+          "options": [
+            "a negative externality and a Pigouvian tax, which makes the polluter internalize the cost.",
+            "the tragedy of the commons and a producer subsidy, which reduces the polluter's production cost.",
+            "a public good and a Pigouvian tax, which makes the polluter internalize the cost.",
+            "a negative externality and a producer subsidy, which reduces the polluter's production cost."
+          ],
+          "explanation": "The cost of the smoke falls on third parties who do not participate in the transaction: it is a negative externality. A Pigouvian tax (such as a carbon or emissions tax) makes the polluter internalize that cost by paying it. A public good is another market failure (non-rival and non-excludable), and the tragedy of the commons concerns overuse of a shared resource. A producer subsidy would reduce the polluter's costs instead of making it bear the damage."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una fábrica no contabiliza entre sus costes los gastos sanitarios de los vecinos causados por el humo que emite. Ese coste recae sobre terceros y el poder público estudia un tributo para que el contaminador lo asuma. El concepto que describe ese coste y el instrumento estudiado son, respectivamente:",
+          "options": [
+            "externalidad negativa y tributo pigouviano, que hace que el contaminador internalice el coste.",
+            "tragedia de los comunes y subsidio al productor, que reduce el coste de producción del contaminador.",
+            "bien público y tributo pigouviano, que hace que el contaminador internalice el coste.",
+            "externalidad negativa y subsidio al productor, que reduce el coste de producción del contaminador."
+          ],
+          "explanation": "El coste del humo recae sobre terceros que no participan en la transacción: es una externalidad negativa. El tributo pigouviano (como un impuesto sobre el carbono o las emisiones) hace que el contaminador internalice ese coste al pagarlo. El bien público es otro fallo de mercado (no rival y no excluible), y la tragedia de los comunes trata del uso excesivo de un recurso compartido. El subsidio al productor reduciría el coste del contaminador en vez de hacerle asumir el daño."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar formulação de bem público como falha de mercado em si, em vez de problemas associados à sua provisão.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e033ac98-73d3-b3ed-7239-08b58ff8974d",
+      "source_hash": "184d745f5c8f14c2aeb1e823adb229d4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um hospital paga menos aos técnicos de enfermagem, maioria mulheres, do que aos técnicos de manutenção, maioria homens, embora os dois cargos tenham exigências equivalentes de qualificação e responsabilidade. Afirma que respeita a igualdade salarial porque nunca paga menos a mulheres na mesma função. Qual conceito permite questionar essa defesa?",
+        "options": [
+          "Igualdade na mesma função, que compara ocupantes do mesmo cargo com tarefas idênticas.",
+          "Razão de remuneração do executivo, que compara o pagamento do topo com o do trabalhador típico.",
+          "Salário de eficiência, que paga acima do mercado para reter e motivar os empregados.",
+          "Remuneração por trabalho de valor equivalente, que compara cargos distintos de exigência semelhante."
+        ],
+        "explanation": "O hospital alega respeitar a igualdade salarial por não pagar menos a mulheres na mesma função. O conceito de remuneração por trabalho de valor equivalente (comparable worth) questiona essa defesa, porque compara cargos diferentes com exigências semelhantes de qualificação e responsabilidade, nos quais a diferença de pagamento acompanha a composição por sexo. A igualdade na mesma função é justamente o critério que o hospital diz cumprir. A razão de remuneração do executivo e o salário de eficiência tratam de outros temas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A hospital pays nursing technicians, most of whom are women, less than maintenance technicians, most of whom are men, although both jobs have equivalent qualification and responsibility requirements. It claims to respect pay equality because it never pays women less in the same role. Which concept challenges this defense?",
+          "options": [
+            "Equal pay in the same role, which compares holders of the same position with identical tasks.",
+            "The executive pay ratio, which compares top-level compensation with that of the typical worker.",
+            "Efficiency wages, which pay above market rates to retain and motivate employees.",
+            "Pay for work of comparable worth, which compares different jobs with similar requirements."
+          ],
+          "explanation": "The hospital claims to respect pay equality by not paying women less in the same role. Pay for work of comparable worth challenges this defense because it compares different jobs with similar qualification and responsibility requirements, in which pay differences track the gender composition. Equal pay in the same role is precisely the criterion the hospital claims to satisfy. The executive pay ratio and efficiency wages concern other issues."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hospital paga menos a los técnicos de enfermería, en su mayoría mujeres, que a los técnicos de mantenimiento, en su mayoría hombres, aunque ambos puestos tengan exigencias equivalentes de cualificación y responsabilidad. Afirma que respeta la igualdad salarial porque nunca paga menos a las mujeres en la misma función. ¿Qué concepto permite cuestionar esa defensa?",
+          "options": [
+            "Igualdad salarial en la misma función, que compara a quienes ocupan el mismo puesto con tareas idénticas.",
+            "Ratio de remuneración de los directivos, que compara la remuneración de la cúpula con la del trabajador típico.",
+            "Salario de eficiencia, que paga por encima del mercado para retener y motivar a los empleados.",
+            "Remuneración por trabajo de valor equivalente, que compara puestos distintos con exigencias semejantes."
+          ],
+          "explanation": "El hospital alega respetar la igualdad salarial por no pagar menos a las mujeres en la misma función. El concepto de remuneración por trabajo de valor equivalente (comparable worth) cuestiona esa defensa, porque compara puestos diferentes con exigencias semejantes de cualificación y responsabilidad, en los que la diferencia salarial acompaña a la composición por sexo. La igualdad en la misma función es precisamente el criterio que el hospital afirma cumplir. La ratio de remuneración de los directivos y el salario de eficiencia tratan de otros temas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ec0fe18a-3a71-a9a4-a5cb-946f4e52307e",
+      "source_hash": "047e5b6ee6b6b85afcd4fd16dd5947e0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa de tecnologia cumpre todas as exigências legais de segurança, mas sabe de uma vulnerabilidade em seu sistema e adia a correção para não afetar o resultado trimestral. Um diretor afirma: \"Estamos em conformidade, logo a ética está satisfeita.\" A objeção mais precisa a essa afirmação é que:",
+        "options": [
+          "a ética empresarial se resume ao dever de maximizar o resultado dos acionistas dentro dos limites da lei.",
+          "a lei fixa um mínimo de conduta, e a empresa ainda deve avaliar o dano que a falha pode causar a clientes.",
+          "a conformidade legal só basta quando a empresa mantém programa de integridade certificado por auditoria externa.",
+          "a omissão se torna antiética quando a falha é explorada por terceiros e gera prejuízo comprovado a algum cliente."
+        ],
+        "explanation": "A conformidade legal indica o mínimo exigido e não esgota a responsabilidade ética: quem conhece uma falha de segurança e adia a correção por motivo financeiro expõe clientes a um risco evitável, mesmo sem infração legal. Exigir certificação externa, esperar o dano comprovado ou reduzir a ética à maximização do lucro dentro da lei são respostas incompletas, pois todas tratam o cumprimento formal como suficiente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A technology company meets all legal security requirements but knows of a vulnerability in its system and postpones the fix to avoid affecting quarterly results. A director states: “We are compliant, so ethics is satisfied.” The most precise objection to this statement is that:",
+          "options": [
+            "business ethics consists solely of the duty to maximize shareholder returns within the law.",
+            "the law sets a minimum standard of conduct, and the company must still assess the harm the flaw may cause customers.",
+            "legal compliance is sufficient only when the company maintains a compliance program certified by an external audit.",
+            "the omission becomes unethical when the flaw is exploited by third parties and causes proven harm to a customer."
+          ],
+          "explanation": "Legal compliance indicates the minimum required and does not exhaust ethical responsibility: someone who knows about a security flaw and delays fixing it for financial reasons exposes customers to avoidable risk, even without a legal violation. Requiring external certification, waiting for proven harm, or reducing ethics to maximizing profits within the law are incomplete responses, because they all treat formal compliance as sufficient."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa tecnológica cumple todos los requisitos legales de seguridad, pero conoce una vulnerabilidad en su sistema y aplaza su corrección para no afectar al resultado trimestral. Un director afirma: «Cumplimos la normativa, por tanto, la ética está satisfecha». La objeción más precisa a esta afirmación es que:",
+          "options": [
+            "la ética empresarial se reduce al deber de maximizar el resultado de los accionistas dentro de los límites de la ley.",
+            "la ley fija un mínimo de conducta, y la empresa aún debe evaluar el daño que el fallo puede causar a los clientes.",
+            "el cumplimiento legal solo basta cuando la empresa mantiene un programa de integridad certificado por una auditoría externa.",
+            "la omisión se vuelve antiética cuando terceros explotan el fallo y causan un perjuicio demostrado a algún cliente."
+          ],
+          "explanation": "El cumplimiento legal indica el mínimo exigido y no agota la responsabilidad ética: quien conoce un fallo de seguridad y aplaza su corrección por motivos financieros expone a los clientes a un riesgo evitable, incluso sin infringir la ley. Exigir certificación externa, esperar un daño demostrado o reducir la ética a la maximización del beneficio dentro de la ley son respuestas incompletas, pues todas consideran suficiente el cumplimiento formal."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ee69bdf6-83db-94e4-c74a-9b9cf4ed1cf0",
+      "source_hash": "d04e3cd1e7ae953e6c600eeccc82aca1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_empresarial",
+      "family": "etica_empresarial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa mantém conduta impecável durante auditorias, mas seus gestores relaxam as mesmas regras em operações sem fiscalização, afirmando que a vida pública e a vida privada do profissional seguem lógicas diferentes. Para a ética das virtudes, o problema central é:",
+        "options": [
+          "o excesso de rigor nas auditorias, que desestimula o exercício voluntário da virtude e substitui o caráter pela obediência.",
+          "a falta de uma regra universalizável que defina sanções específicas para cada operação, o que tornaria a conduta previsível.",
+          "a compartimentalização dos ideais, pois a virtude não se divide entre contextos e o caráter se revela quando ninguém observa.",
+          "a ausência de um cálculo do maior bem para o maior número, que deveria orientar em quais operações a fiscalização é aplicada."
+        ],
+        "explanation": "Na ética das virtudes, a conduta virtuosa é unificada: o caráter é uma disposição estável, formada pela educação e pelo hábito, que leva a agir bem mesmo sem observadores, de modo que separar ideais públicos e privados revela falha de caráter. Falar em cálculo do maior bem para o maior número é linguagem utilitarista; exigir regra universalizável com sanções remete ao imperativo categórico e a um modelo de conformidade externa, não de caráter. Criticar o rigor das auditorias não decorre da teoria: o defeito descrito não é o excesso de controle, mas a conduta que muda quando o controle some."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company maintains impeccable conduct during audits, but its managers relax the same rules in unmonitored operations, arguing that professionals' public and private lives follow different logics. From the perspective of virtue ethics, the central problem is:",
+          "options": [
+            "excessive rigor in audits, which discourages the voluntary exercise of virtue and replaces character with obedience.",
+            "the lack of a universalizable rule defining specific penalties for each operation, which would make conduct predictable.",
+            "the compartmentalization of ideals, because virtue is not divided between contexts and character is revealed when no one is watching.",
+            "the absence of a calculation of the greatest good for the greatest number, which should guide which operations are monitored."
+          ],
+          "explanation": "In virtue ethics, virtuous conduct is unified: character is a stable disposition, formed through education and habit, that leads one to act well even without observers, so separating public and private ideals reveals a flaw in character. Calculating the greatest good for the greatest number is utilitarian language; demanding a universalizable rule with sanctions refers to the categorical imperative and a model of external compliance rather than character. Criticizing audit rigor does not follow from the theory: the problem described is not excessive control but conduct that changes when control disappears."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa mantiene una conducta impecable durante las auditorías, pero sus gestores relajan las mismas reglas en operaciones sin fiscalización, afirmando que la vida pública y la vida privada del profesional siguen lógicas distintas. Para la ética de las virtudes, el problema central es:",
+          "options": [
+            "el exceso de rigor en las auditorías, que desincentiva el ejercicio voluntario de la virtud y sustituye el carácter por la obediencia.",
+            "la falta de una regla universalizable que defina sanciones específicas para cada operación, lo que haría previsible la conducta.",
+            "la compartimentación de los ideales, pues la virtud no se divide entre contextos y el carácter se revela cuando nadie observa.",
+            "la ausencia de un cálculo del mayor bien para el mayor número, que debería orientar en qué operaciones se aplica la fiscalización."
+          ],
+          "explanation": "En la ética de las virtudes, la conducta virtuosa es unitaria: el carácter es una disposición estable, formada mediante la educación y el hábito, que lleva a actuar bien incluso sin observadores, de modo que separar los ideales públicos y privados revela un defecto de carácter. Hablar del cálculo del mayor bien para el mayor número es lenguaje utilitarista; exigir una regla universalizable con sanciones remite al imperativo categórico y a un modelo de cumplimiento externo, no de carácter. Criticar el rigor de las auditorías no se deriva de la teoría: el defecto descrito no es el exceso de control, sino la conducta que cambia cuando desaparece el control."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

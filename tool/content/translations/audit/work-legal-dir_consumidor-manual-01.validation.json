@@ -1,0 +1,42 @@
+{
+  "batch_id": "work-legal-dir_consumidor-manual-01",
+  "approved": 15,
+  "checked": 15,
+  "source_file": "work-legal-dir_consumidor-manual-01.json",
+  "source_file_sha256": "d24928dfa30cf9f19bf81789878c0cdb0e4d9c102ff19e4c835c966e58514adf",
+  "review": "Revisão independente por agente de STEM. Fidelidade de enunciados, distratores e explicações, gabaritos e referências preservados; datas e contas foram recalculadas nos itens aplicáveis.",
+  "reviewed_at": "2026-12-02T12:06:30.717170+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "275c4266-fa39-39b9-3e63-b8835ebb8913",
+      "locale": "es",
+      "field": "option:1",
+      "before": "sometido a intimidación",
+      "after": "sometido a presiones indebidas"
+    },
+    {
+      "question_id": "275c4266-fa39-39b9-3e63-b8835ebb8913",
+      "locale": "es",
+      "field": "explanation",
+      "before": "a cualquier forma de intimidación",
+      "after": "a cualquier forma de presión indebida"
+    },
+    {
+      "question_id": "314c3c01-14c6-7937-436b-1fafa072fd87",
+      "locale": "es",
+      "field": "option:3",
+      "before": "ni intimidarlo",
+      "after": "ni ejercer presiones indebidas sobre él"
+    },
+    {
+      "question_id": "314c3c01-14c6-7937-436b-1fafa072fd87",
+      "locale": "es",
+      "field": "explanation",
+      "before": "el ridículo y la intimidación",
+      "after": "la exposición al ridículo y la presión indebida"
+    }
+  ],
+  "held": [],
+  "source_skips": []
+}

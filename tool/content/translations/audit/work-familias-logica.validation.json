@@ -1,0 +1,18 @@
+{
+  "batch_id": "work-familias-logica",
+  "approved": 17,
+  "checked": 17,
+  "source_file": "review-familias-logica.json",
+  "source_file_sha256": "1fee4e2e28946bb3b0a14dabe9836664d19c405d50d8e214f76405c2d31e31d5",
+  "review": "Versão da revisão independente feita pela equipe de Tecnologia. Recalculou as tabelas-verdade e reteve um original com contagem incorreta de linhas; esclareceu a leitura dos distratores do ID d4145959.",
+  "reviewed_at": "2026-12-02T12:06:30.720426+00:00",
+  "flags_reviewed": [],
+  "adjustments": [],
+  "held": [],
+  "source_skips": [
+    {
+      "id": "bbeb3788-07b1-1427-a741-3141ebc9e294",
+      "reason": "O original afirma que ¬p ∧ q difere de p→q em três linhas, mas difere em duas (p=q=V e p=q=F)."
+    }
+  ]
+}

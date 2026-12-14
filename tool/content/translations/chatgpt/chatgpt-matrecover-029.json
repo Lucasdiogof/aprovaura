@@ -1,0 +1,995 @@
+{
+  "batch_id": "chatgpt-matrecover-029",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exact templates, numerical review and manual conditional probability translation. Exclude previous relevant batch IDs. Block original distractor issues; independent review pending.",
+  "count": 20,
+  "translations_count": 40,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "8b828bcf-7dff-77d9-a473-ffff4da4ecd4",
+      "source_hash": "77f849de87a4483f1da3801541869071",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 2,
+      "source": {
+        "prompt": "2 impressoras idênticas produzem 80 páginas em 4 horas de funcionamento. Nas mesmas condições, quantas páginas 3 dessas impressoras produzem em 2 horas?",
+        "options": [
+          "120",
+          "27",
+          "60",
+          "240"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 80/(2·4) = 10; resultado = 10·3·2 = 60. O valor correto é 60. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 240 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 120 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "2 identical printers produce 80 pages in 4 operating hours. Under the same conditions, how many pages do 3 of these printers produce in 2 hours?",
+          "options": [
+            "120",
+            "27",
+            "60",
+            "240"
+          ],
+          "explanation": "Solution: Output per machine-hour = 80/(2·4) = 10; result = 10·3·2 = 60. The correct value is 60. The other values arise from common reasoning errors: 27 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 240 results from someone who reversed the proportion for hours (more hours produce more, not less); 120 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "2 impresoras idénticas producen 80 páginas en 4 horas de funcionamiento. En las mismas condiciones, ¿cuántas páginas producen 3 de estas impresoras en 2 horas?",
+          "options": [
+            "120",
+            "27",
+            "60",
+            "240"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 80/(2·4) = 10; resultado = 10·3·2 = 60. El valor correcto es 60. Los demás valores proceden de errores comunes de razonamiento: 27 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 240 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 120 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d944d462-fb8e-17c1-ce73-f591d855c060",
+      "source_hash": "f9d938aa7d48cc634c8ed001743df689",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 1,
+      "source": {
+        "prompt": "3 máquinas idênticas produzem 225 peças em 5 horas de funcionamento. Nas mesmas condições, quantas peças 5 dessas máquinas produzem em 2 horas?",
+        "options": [
+          "375",
+          "150",
+          "54",
+          "938"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 225/(3·5) = 15; resultado = 15·5·2 = 150. O valor correto é 150. Os demais valores vêm de erros comuns de raciocínio: 54 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 938 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 375 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "3 identical machines produce 225 parts in 5 operating hours. Under the same conditions, how many parts do 5 of these machines produce in 2 hours?",
+          "options": [
+            "375",
+            "150",
+            "54",
+            "938"
+          ],
+          "explanation": "Solution: Output per machine-hour = 225/(3·5) = 15; result = 15·5·2 = 150. The correct value is 150. The other values arise from common reasoning errors: 54 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 938 results from someone who reversed the proportion for hours (more hours produce more, not less); 375 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "3 máquinas idénticas producen 225 piezas en 5 horas de funcionamiento. En las mismas condiciones, ¿cuántas piezas producen 5 de estas máquinas en 2 horas?",
+          "options": [
+            "375",
+            "150",
+            "54",
+            "938"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 225/(3·5) = 15; resultado = 15·5·2 = 150. El valor correcto es 150. Los demás valores proceden de errores comunes de razonamiento: 54 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 938 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 375 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a3857c10-d6f9-fb63-b7d9-338fd062a81e",
+      "source_hash": "c54050736f03d100e0bd6b1751f4fc90",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 2,
+      "source": {
+        "prompt": "5 impressoras idênticas produzem 120 páginas em 2 horas de funcionamento. Nas mesmas condições, quantas páginas 2 dessas impressoras produzem em 5 horas?",
+        "options": [
+          "48",
+          "750",
+          "120",
+          "19"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 120/(5·2) = 12; resultado = 12·2·5 = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 750 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 19 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 48 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "5 identical printers produce 120 pages in 2 operating hours. Under the same conditions, how many pages do 2 of these printers produce in 5 hours?",
+          "options": [
+            "48",
+            "750",
+            "120",
+            "19"
+          ],
+          "explanation": "Solution: Output per machine-hour = 120/(5·2) = 12; result = 12·2·5 = 120. The correct value is 120. The other values arise from common reasoning errors: 750 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 19 results from someone who reversed the proportion for hours (more hours produce more, not less); 48 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "5 impresoras idénticas producen 120 páginas en 2 horas de funcionamiento. En las mismas condiciones, ¿cuántas páginas producen 2 de estas impresoras en 5 horas?",
+          "options": [
+            "48",
+            "750",
+            "120",
+            "19"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 120/(5·2) = 12; resultado = 12·2·5 = 120. El valor correcto es 120. Los demás valores proceden de errores comunes de razonamiento: 750 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 19 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 48 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "95ef6ccd-c707-8414-c3f7-67c02bf633f7",
+      "source_hash": "02b1591e6ada92e4a57d4a3cc0656841",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 2,
+      "source": {
+        "prompt": "5 impressoras idênticas produzem 250 páginas em 5 horas de funcionamento. Nas mesmas condições, quantas páginas 3 dessas impressoras produzem em 4 horas?",
+        "options": [
+          "188",
+          "150",
+          "120",
+          "333"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 250/(5·5) = 10; resultado = 10·3·4 = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 333 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 188 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 150 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "5 identical printers produce 250 pages in 5 operating hours. Under the same conditions, how many pages do 3 of these printers produce in 4 hours?",
+          "options": [
+            "188",
+            "150",
+            "120",
+            "333"
+          ],
+          "explanation": "Solution: Output per machine-hour = 250/(5·5) = 10; result = 10·3·4 = 120. The correct value is 120. The other values arise from common reasoning errors: 333 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 188 results from someone who reversed the proportion for hours (more hours produce more, not less); 150 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "5 impresoras idénticas producen 250 páginas en 5 horas de funcionamiento. En las mismas condiciones, ¿cuántas páginas producen 3 de estas impresoras en 4 horas?",
+          "options": [
+            "188",
+            "150",
+            "120",
+            "333"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 250/(5·5) = 10; resultado = 10·3·4 = 120. El valor correcto es 120. Los demás valores proceden de errores comunes de razonamiento: 333 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 188 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 150 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "13fd98c5-d033-f4a4-ede1-bc02d745332e",
+      "source_hash": "a1267443c1c917ae19100b6affa352ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 3,
+      "source": {
+        "prompt": "5 máquinas idênticas produzem 500 peças em 5 horas de funcionamento. Nas mesmas condições, quantas peças 4 dessas máquinas produzem em 3 horas?",
+        "options": [
+          "375",
+          "667",
+          "400",
+          "240"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 500/(5·5) = 20; resultado = 20·4·3 = 240. O valor correto é 240. Os demais valores vêm de erros comuns de raciocínio: 375 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 667 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 400 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "5 identical machines produce 500 parts in 5 operating hours. Under the same conditions, how many parts do 4 of these machines produce in 3 hours?",
+          "options": [
+            "375",
+            "667",
+            "400",
+            "240"
+          ],
+          "explanation": "Solution: Output per machine-hour = 500/(5·5) = 20; result = 20·4·3 = 240. The correct value is 240. The other values arise from common reasoning errors: 375 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 667 results from someone who reversed the proportion for hours (more hours produce more, not less); 400 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "5 máquinas idénticas producen 500 piezas en 5 horas de funcionamiento. En las mismas condiciones, ¿cuántas piezas producen 4 de estas máquinas en 3 horas?",
+          "options": [
+            "375",
+            "667",
+            "400",
+            "240"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 500/(5·5) = 20; resultado = 20·4·3 = 240. El valor correcto es 240. Los demás valores proceden de errores comunes de razonamiento: 375 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 667 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 400 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "45c0e5b1-822c-874b-54c6-4851d9370eaa",
+      "source_hash": "27e6aa64ad0ae211fddfa5a9a40351fc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 0,
+      "source": {
+        "prompt": "5 máquinas idênticas produzem 600 peças em 6 horas de funcionamento. Nas mesmas condições, quantas peças 8 dessas máquinas produzem em 3 horas?",
+        "options": [
+          "480",
+          "1.920",
+          "188",
+          "960"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 600/(5·6) = 20; resultado = 20·8·3 = 480. O valor correto é 480. Os demais valores vêm de erros comuns de raciocínio: 188 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 1.920 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 960 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "5 identical machines produce 600 parts in 6 operating hours. Under the same conditions, how many parts do 8 of these machines produce in 3 hours?",
+          "options": [
+            "480",
+            "1,920",
+            "188",
+            "960"
+          ],
+          "explanation": "Solution: Output per machine-hour = 600/(5·6) = 20; result = 20·8·3 = 480. The correct value is 480. The other values arise from common reasoning errors: 188 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 1,920 results from someone who reversed the proportion for hours (more hours produce more, not less); 960 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "5 máquinas idénticas producen 600 piezas en 6 horas de funcionamiento. En las mismas condiciones, ¿cuántas piezas producen 8 de estas máquinas en 3 horas?",
+          "options": [
+            "480",
+            "1.920",
+            "188",
+            "960"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 600/(5·6) = 20; resultado = 20·8·3 = 480. El valor correcto es 480. Los demás valores proceden de errores comunes de razonamiento: 188 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 1.920 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 960 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7b3e84ab-e276-798b-0c38-276b5777123b",
+      "source_hash": "9781fbeb74a355ac0db0193161cac712",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 3,
+      "source": {
+        "prompt": "6 máquinas idênticas produzem 540 peças em 6 horas de funcionamento. Nas mesmas condições, quantas peças 8 dessas máquinas produzem em 5 horas?",
+        "options": [
+          "720",
+          "338",
+          "864",
+          "600"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 540/(6·6) = 15; resultado = 15·8·5 = 600. O valor correto é 600. Os demais valores vêm de erros comuns de raciocínio: 338 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 864 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 720 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "6 identical machines produce 540 parts in 6 operating hours. Under the same conditions, how many parts do 8 of these machines produce in 5 hours?",
+          "options": [
+            "720",
+            "338",
+            "864",
+            "600"
+          ],
+          "explanation": "Solution: Output per machine-hour = 540/(6·6) = 15; result = 15·8·5 = 600. The correct value is 600. The other values arise from common reasoning errors: 338 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 864 results from someone who reversed the proportion for hours (more hours produce more, not less); 720 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "6 máquinas idénticas producen 540 piezas en 6 horas de funcionamiento. En las mismas condiciones, ¿cuántas piezas producen 8 de estas máquinas en 5 horas?",
+          "options": [
+            "720",
+            "338",
+            "864",
+            "600"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 540/(6·6) = 15; resultado = 15·8·5 = 600. El valor correcto es 600. Los demás valores proceden de errores comunes de razonamiento: 338 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 864 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 720 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2fec4895-007f-27d9-175f-82e609b0a24f",
+      "source_hash": "99962fae115dedaef370c2543974a639",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "compound_proportion",
+      "correct_index": 3,
+      "source": {
+        "prompt": "8 impressoras idênticas produzem 800 páginas em 5 horas de funcionamento. Nas mesmas condições, quantas páginas 4 dessas impressoras produzem em 4 horas?",
+        "options": [
+          "500",
+          "1.280",
+          "400",
+          "320"
+        ],
+        "explanation": "Resolução: Produção por máquina-hora = 800/(8·5) = 20; resultado = 20·4·4 = 320. O valor correto é 320. Os demais valores vêm de erros comuns de raciocínio: 1.280 resulta de quem inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos); 500 resulta de quem inverteu a proporção das horas (mais horas produzem mais, não menos); 400 resulta de quem considerou só a variação do número de máquinas e ignorou a mudança no tempo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "8 identical printers produce 800 pages in 5 operating hours. Under the same conditions, how many pages do 4 of these printers produce in 4 hours?",
+          "options": [
+            "500",
+            "1,280",
+            "400",
+            "320"
+          ],
+          "explanation": "Solution: Output per machine-hour = 800/(8·5) = 20; result = 20·4·4 = 320. The correct value is 320. The other values arise from common reasoning errors: 1,280 results from someone who reversed the proportion for the number of machines (more machines produce more, not less); 500 results from someone who reversed the proportion for hours (more hours produce more, not less); 400 results from someone who considered only the change in the number of machines and ignored the change in time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "8 impresoras idénticas producen 800 páginas en 5 horas de funcionamiento. En las mismas condiciones, ¿cuántas páginas producen 4 de estas impresoras en 4 horas?",
+          "options": [
+            "500",
+            "1.280",
+            "400",
+            "320"
+          ],
+          "explanation": "Resolución: Producción por máquina-hora = 800/(8·5) = 20; resultado = 20·4·4 = 320. El valor correcto es 320. Los demás valores proceden de errores comunes de razonamiento: 1.280 resulta de quien invirtió la proporción del número de máquinas (más máquinas producen más, no menos); 500 resulta de quien invirtió la proporción de las horas (más horas producen más, no menos); 400 resulta de quien consideró solo la variación del número de máquinas e ignoró el cambio de tiempo. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "dc6e1527-be72-ab5c-aeba-4e2bba43175d",
+      "source_hash": "2eb58b23ba630a182db196bd5a88352d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "exponential_growth",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma cultura de bactérias tem 100 indivíduos e seu número multiplica por 2 a cada hora. Quantos indivíduos haverá após 5 horas?",
+        "options": [
+          "3.100 indivíduos",
+          "1.000 indivíduos",
+          "1.600 indivíduos",
+          "3.200 indivíduos"
+        ],
+        "explanation": "Resolução: P·kⁿ = 100·2⁵ = 3200. O valor correto é 3.200 indivíduos. Os demais valores vêm de erros comuns de raciocínio: 1.000 indivíduos resulta de quem multiplicou por k·n em vez de elevar k a n; 3.100 indivíduos resulta de quem subtraiu 1 do fator, calculando apenas o acréscimo; 1.600 indivíduos resulta de quem elevou k a n − 1 (contou um período a menos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bacterial culture has 100 individuals and its population is multiplied by 2 every hour. How many individuals will there be after 5 hours?",
+          "options": [
+            "3,100 individuals",
+            "1,000 individuals",
+            "1,600 individuals",
+            "3,200 individuals"
+          ],
+          "explanation": "Solution: P·kⁿ = 100·2⁵ = 3200. The correct value is 3,200 individuals. The other values arise from common reasoning errors: 1,000 individuals results from someone who multiplied by k·n instead of raising k to the power n; 3,100 individuals results from someone who subtracted 1 from the factor, calculating only the increase; 1,600 individuals results from someone who raised k to the power n − 1 (counted one fewer period). Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cultivo de bacterias tiene 100 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 5 horas?",
+          "options": [
+            "3.100 indivíduos",
+            "1.000 indivíduos",
+            "1.600 indivíduos",
+            "3.200 indivíduos"
+          ],
+          "explanation": "Resolución: P·kⁿ = 100·2⁵ = 3200. El valor correcto es 3.200 indivíduos. Los demás valores proceden de errores comunes de razonamiento: 1.000 indivíduos resulta de quien multiplicó por k·n en lugar de elevar k a n; 3.100 indivíduos resulta de quien restó 1 al factor, calculando únicamente el incremento; 1.600 indivíduos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "dbda181e-e3af-7969-b153-18c7cd93d075",
+      "source_hash": "a62636ff1783e8b235c751a42bd069e5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "exponential_growth",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma cultura de bactérias tem 500 indivíduos e seu número multiplica por 2 a cada hora. Quantos indivíduos haverá após 6 horas?",
+        "options": [
+          "6.000 indivíduos",
+          "32.000 indivíduos",
+          "31.500 indivíduos",
+          "16.000 indivíduos"
+        ],
+        "explanation": "Resolução: P·kⁿ = 500·2⁶ = 32000. O valor correto é 32.000 indivíduos. Os demais valores vêm de erros comuns de raciocínio: 6.000 indivíduos resulta de quem multiplicou por k·n em vez de elevar k a n; 31.500 indivíduos resulta de quem subtraiu 1 do fator, calculando apenas o acréscimo; 16.000 indivíduos resulta de quem elevou k a n − 1 (contou um período a menos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bacterial culture has 500 individuals and its population is multiplied by 2 every hour. How many individuals will there be after 6 hours?",
+          "options": [
+            "6,000 individuals",
+            "32,000 individuals",
+            "31,500 individuals",
+            "16,000 individuals"
+          ],
+          "explanation": "Solution: P·kⁿ = 500·2⁶ = 32000. The correct value is 32,000 individuals. The other values arise from common reasoning errors: 6,000 individuals results from someone who multiplied by k·n instead of raising k to the power n; 31,500 individuals results from someone who subtracted 1 from the factor, calculating only the increase; 16,000 individuals results from someone who raised k to the power n − 1 (counted one fewer period). Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cultivo de bacterias tiene 500 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 6 horas?",
+          "options": [
+            "6.000 indivíduos",
+            "32.000 indivíduos",
+            "31.500 indivíduos",
+            "16.000 indivíduos"
+          ],
+          "explanation": "Resolución: P·kⁿ = 500·2⁶ = 32000. El valor correcto es 32.000 indivíduos. Los demás valores proceden de errores comunes de razonamiento: 6.000 indivíduos resulta de quien multiplicó por k·n en lugar de elevar k a n; 31.500 indivíduos resulta de quien restó 1 al factor, calculando únicamente el incremento; 16.000 indivíduos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2e4b9d51-f7c6-c6d7-51fa-f7135b1c6945",
+      "source_hash": "85ccf9c43c00e0f1c03e8d802cc70d8c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "exponential_growth",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma cultura de bactérias tem 500 indivíduos e seu número multiplica por 3 a cada hora. Quantos indivíduos haverá após 4 horas?",
+        "options": [
+          "40.000 indivíduos",
+          "6.000 indivíduos",
+          "13.500 indivíduos",
+          "40.500 indivíduos"
+        ],
+        "explanation": "Resolução: P·kⁿ = 500·3⁴ = 40500. O valor correto é 40.500 indivíduos. Os demais valores vêm de erros comuns de raciocínio: 6.000 indivíduos resulta de quem multiplicou por k·n em vez de elevar k a n; 40.000 indivíduos resulta de quem subtraiu 1 do fator, calculando apenas o acréscimo; 13.500 indivíduos resulta de quem elevou k a n − 1 (contou um período a menos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bacterial culture has 500 individuals and its population is multiplied by 3 every hour. How many individuals will there be after 4 hours?",
+          "options": [
+            "40,000 individuals",
+            "6,000 individuals",
+            "13,500 individuals",
+            "40,500 individuals"
+          ],
+          "explanation": "Solution: P·kⁿ = 500·3⁴ = 40500. The correct value is 40,500 individuals. The other values arise from common reasoning errors: 6,000 individuals results from someone who multiplied by k·n instead of raising k to the power n; 40,000 individuals results from someone who subtracted 1 from the factor, calculating only the increase; 13,500 individuals results from someone who raised k to the power n − 1 (counted one fewer period). Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cultivo de bacterias tiene 500 individuos y su población se multiplica por 3 cada hora. ¿Cuántos individuos habrá después de 4 horas?",
+          "options": [
+            "40.000 indivíduos",
+            "6.000 indivíduos",
+            "13.500 indivíduos",
+            "40.500 indivíduos"
+          ],
+          "explanation": "Resolución: P·kⁿ = 500·3⁴ = 40500. El valor correcto es 40.500 indivíduos. Los demás valores proceden de errores comunes de razonamiento: 6.000 indivíduos resulta de quien multiplicó por k·n en lugar de elevar k a n; 40.000 indivíduos resulta de quien restó 1 al factor, calculando únicamente el incremento; 13.500 indivíduos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "dee9c77d-9c9b-14a1-1371-3c1b00d63317",
+      "source_hash": "c756379a2fe99178e086278677148b33",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "arithmetic_savings",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma pessoa guarda R$ 100 no primeiro mês e, a cada mês seguinte, guarda R$ 20 a mais que no mês anterior. Quanto terá guardado ao todo ao final do 10º mês?",
+        "options": [
+          "R$ 3.800,00",
+          "R$ 280,00",
+          "R$ 1.200,00",
+          "R$ 1.900,00"
+        ],
+        "explanation": "Resolução: aₙ = 280; Sₙ = (a₁ + aₙ)·n/2 = (100 + 280)·10/2 = 1900. O valor correto é R$ 1.900,00. Os demais valores vêm de erros comuns de raciocínio: R$ 280,00 resulta de quem informou só o último depósito; R$ 3.800,00 resulta de quem esqueceu de dividir por 2 na fórmula da soma; R$ 1.200,00 resulta de quem somou a razão n vezes em vez de usar a soma da progressão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person saves R$ 100 in the first month and saves R$ 20 more than in the preceding month each subsequent month. How much will they have saved in total by the end of month 10?",
+          "options": [
+            "R$ 3,800.00",
+            "R$ 280.00",
+            "R$ 1,200.00",
+            "R$ 1,900.00"
+          ],
+          "explanation": "Solution: aₙ = 280; Sₙ = (a₁ + aₙ)·n/2 = (100 + 280)·10/2 = 1900. The correct value is R$ 1,900.00. The other values arise from common reasoning errors: R$ 280.00 results from someone who reported only the last deposit; R$ 3,800.00 results from someone who forgot to divide by 2 in the sum formula; R$ 1,200.00 results from someone who added the common difference n times instead of using the sum of the progression. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona ahorra R$ 100 el primer mes y, en cada mes siguiente, ahorra R$ 20 más que el mes anterior. ¿Cuánto habrá ahorrado en total al final del mes 10?",
+          "options": [
+            "R$ 3.800,00",
+            "R$ 280,00",
+            "R$ 1.200,00",
+            "R$ 1.900,00"
+          ],
+          "explanation": "Resolución: aₙ = 280; Sₙ = (a₁ + aₙ)·n/2 = (100 + 280)·10/2 = 1900. El valor correcto es R$ 1.900,00. Los demás valores proceden de errores comunes de razonamiento: R$ 280,00 resulta de quien indicó únicamente el último depósito; R$ 3.800,00 resulta de quien olvidó dividir por 2 en la fórmula de la suma; R$ 1.200,00 resulta de quien sumó la diferencia común n veces en lugar de utilizar la suma de la progresión. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação original do distrator de soma da razão não explicita que a razão foi somada a cada depósito inicial, sem progressão.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "3df0bf85-bb93-c4cf-67d3-112cc7c8b252",
+      "source_hash": "6aefbb45d5ad5f8c68f424b3f71e8dbf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "arithmetic_savings",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma pessoa guarda R$ 150 no primeiro mês e, a cada mês seguinte, guarda R$ 10 a mais que no mês anterior. Quanto terá guardado ao todo ao final do 12º mês?",
+        "options": [
+          "R$ 4.920,00",
+          "R$ 2.460,00",
+          "R$ 1.920,00",
+          "R$ 260,00"
+        ],
+        "explanation": "Resolução: aₙ = 260; Sₙ = (a₁ + aₙ)·n/2 = (150 + 260)·12/2 = 2460. O valor correto é R$ 2.460,00. Os demais valores vêm de erros comuns de raciocínio: R$ 260,00 resulta de quem informou só o último depósito; R$ 4.920,00 resulta de quem esqueceu de dividir por 2 na fórmula da soma; R$ 1.920,00 resulta de quem somou a razão n vezes em vez de usar a soma da progressão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person saves R$ 150 in the first month and saves R$ 10 more than in the preceding month each subsequent month. How much will they have saved in total by the end of month 12?",
+          "options": [
+            "R$ 4,920.00",
+            "R$ 2,460.00",
+            "R$ 1,920.00",
+            "R$ 260.00"
+          ],
+          "explanation": "Solution: aₙ = 260; Sₙ = (a₁ + aₙ)·n/2 = (150 + 260)·12/2 = 2460. The correct value is R$ 2,460.00. The other values arise from common reasoning errors: R$ 260.00 results from someone who reported only the last deposit; R$ 4,920.00 results from someone who forgot to divide by 2 in the sum formula; R$ 1,920.00 results from someone who added the common difference n times instead of using the sum of the progression. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona ahorra R$ 150 el primer mes y, en cada mes siguiente, ahorra R$ 10 más que el mes anterior. ¿Cuánto habrá ahorrado en total al final del mes 12?",
+          "options": [
+            "R$ 4.920,00",
+            "R$ 2.460,00",
+            "R$ 1.920,00",
+            "R$ 260,00"
+          ],
+          "explanation": "Resolución: aₙ = 260; Sₙ = (a₁ + aₙ)·n/2 = (150 + 260)·12/2 = 2460. El valor correcto es R$ 2.460,00. Los demás valores proceden de errores comunes de razonamiento: R$ 260,00 resulta de quien indicó únicamente el último depósito; R$ 4.920,00 resulta de quien olvidó dividir por 2 en la fórmula de la suma; R$ 1.920,00 resulta de quien sumó la diferencia común n veces en lugar de utilizar la suma de la progresión. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação original do distrator de soma da razão não explicita que a razão foi somada a cada depósito inicial, sem progressão.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5a0d9ec4-546d-6f3e-94bd-b770aa59d291",
+      "source_hash": "927c54f43f142c30248a3f40a5a35504",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "arithmetic_savings",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma pessoa guarda R$ 50 no primeiro mês e, a cada mês seguinte, guarda R$ 30 a mais que no mês anterior. Quanto terá guardado ao todo ao final do 6º mês?",
+        "options": [
+          "R$ 750,00",
+          "R$ 480,00",
+          "R$ 200,00",
+          "R$ 1.500,00"
+        ],
+        "explanation": "Resolução: aₙ = 200; Sₙ = (a₁ + aₙ)·n/2 = (50 + 200)·6/2 = 750. O valor correto é R$ 750,00. Os demais valores vêm de erros comuns de raciocínio: R$ 200,00 resulta de quem informou só o último depósito; R$ 1.500,00 resulta de quem esqueceu de dividir por 2 na fórmula da soma; R$ 480,00 resulta de quem somou a razão n vezes em vez de usar a soma da progressão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person saves R$ 50 in the first month and saves R$ 30 more than in the preceding month each subsequent month. How much will they have saved in total by the end of month 6?",
+          "options": [
+            "R$ 750.00",
+            "R$ 480.00",
+            "R$ 200.00",
+            "R$ 1,500.00"
+          ],
+          "explanation": "Solution: aₙ = 200; Sₙ = (a₁ + aₙ)·n/2 = (50 + 200)·6/2 = 750. The correct value is R$ 750.00. The other values arise from common reasoning errors: R$ 200.00 results from someone who reported only the last deposit; R$ 1,500.00 results from someone who forgot to divide by 2 in the sum formula; R$ 480.00 results from someone who added the common difference n times instead of using the sum of the progression. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona ahorra R$ 50 el primer mes y, en cada mes siguiente, ahorra R$ 30 más que el mes anterior. ¿Cuánto habrá ahorrado en total al final del mes 6?",
+          "options": [
+            "R$ 750,00",
+            "R$ 480,00",
+            "R$ 200,00",
+            "R$ 1.500,00"
+          ],
+          "explanation": "Resolución: aₙ = 200; Sₙ = (a₁ + aₙ)·n/2 = (50 + 200)·6/2 = 750. El valor correcto es R$ 750,00. Los demás valores proceden de errores comunes de razonamiento: R$ 200,00 resulta de quien indicó únicamente el último depósito; R$ 1.500,00 resulta de quien olvidó dividir por 2 en la fórmula de la suma; R$ 480,00 resulta de quien sumó la diferencia común n veces en lugar de utilizar la suma de la progresión. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação original do distrator de soma da razão não explicita que a razão foi somada a cada depósito inicial, sem progressão.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8c64bc90-0589-f98d-9f7b-53da5dad16a8",
+      "source_hash": "b53bea331f715a3e68e0f755274ecad5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "urn_probability",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma urna tem 2 bolas vermelhas, 8 azuis e 4 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade, em %, de que ela seja de cor azul?",
+        "options": [
+          "28,57%",
+          "42,86%",
+          "57,14%",
+          "64,29%"
+        ],
+        "explanation": "Resolução: P = 8/14 = 57,14%. O valor correto é 57,14%. Os demais valores vêm de erros comuns de raciocínio: 64,29% resulta de quem contou uma bola favorável a mais; 42,86% resulta de quem informou a probabilidade do evento complementar; 28,57% resulta de quem contou só metade dos casos favoráveis. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 2 red, 8 blue and 4 green balls. If one ball is drawn at random, what is the probability, in %, that it is blue?",
+          "options": [
+            "28.57%",
+            "42.86%",
+            "57.14%",
+            "64.29%"
+          ],
+          "explanation": "Solution: P = 8/14 = 57.14%. The correct value is 57.14%. The other values arise from common reasoning errors: 64.29% results from someone who counted one extra favorable ball; 42.86% results from someone who reported the probability of the complementary event; 28.57% results from someone who counted only half of the favorable outcomes. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 2 bolas rojas, 8 azules y 4 verdes. Si se extrae una bola al azar, ¿cuál es la probabilidad, en %, de que sea azul?",
+          "options": [
+            "28,57%",
+            "42,86%",
+            "57,14%",
+            "64,29%"
+          ],
+          "explanation": "Resolución: P = 8/14 = 57,14%. El valor correcto es 57,14%. Los demás valores proceden de errores comunes de razonamiento: 64,29% resulta de quien contó una bola favorable de más; 42,86% resulta de quien indicó la probabilidad del suceso complementario; 28,57% resulta de quien contó solo la mitad de los casos favorables. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "755b92c5-5185-10bf-bec3-6c949e5ac666",
+      "source_hash": "4c946bcb807a0f82b92275ca5a7afae9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "urn_probability",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma urna tem 3 bolas vermelhas, 5 azuis e 2 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade, em %, de que ela seja de cor verde?",
+        "options": [
+          "30,00%",
+          "20,00%",
+          "80,00%",
+          "10,00%"
+        ],
+        "explanation": "Resolução: P = 2/10 = 20,00%. O valor correto é 20,00%. Os demais valores vêm de erros comuns de raciocínio: 30,00% resulta de quem contou uma bola favorável a mais; 80,00% resulta de quem informou a probabilidade do evento complementar; 10,00% resulta de quem contou só metade dos casos favoráveis. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 3 red, 5 blue and 2 green balls. If one ball is drawn at random, what is the probability, in %, that it is green?",
+          "options": [
+            "30.00%",
+            "20.00%",
+            "80.00%",
+            "10.00%"
+          ],
+          "explanation": "Solution: P = 2/10 = 20.00%. The correct value is 20.00%. The other values arise from common reasoning errors: 30.00% results from someone who counted one extra favorable ball; 80.00% results from someone who reported the probability of the complementary event; 10.00% results from someone who counted only half of the favorable outcomes. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 3 bolas rojas, 5 azules y 2 verdes. Si se extrae una bola al azar, ¿cuál es la probabilidad, en %, de que sea verde?",
+          "options": [
+            "30,00%",
+            "20,00%",
+            "80,00%",
+            "10,00%"
+          ],
+          "explanation": "Resolución: P = 2/10 = 20,00%. El valor correcto es 20,00%. Los demás valores proceden de errores comunes de razonamiento: 30,00% resulta de quien contó una bola favorable de más; 80,00% resulta de quien indicó la probabilidad del suceso complementario; 10,00% resulta de quien contó solo la mitad de los casos favorables. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "55f93b13-fc78-377e-e702-e81bb1d7856e",
+      "source_hash": "da66822c2d288c7c28a7733142bfcc4d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "urn_probability",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma urna tem 4 bolas vermelhas, 6 azuis e 5 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade, em %, de que ela seja de cor vermelha?",
+        "options": [
+          "73,33%",
+          "13,33%",
+          "26,67%",
+          "33,33%"
+        ],
+        "explanation": "Resolução: P = 4/15 = 26,67%. O valor correto é 26,67%. Os demais valores vêm de erros comuns de raciocínio: 33,33% resulta de quem contou uma bola favorável a mais; 73,33% resulta de quem informou a probabilidade do evento complementar; 13,33% resulta de quem contou só metade dos casos favoráveis. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 4 red, 6 blue and 5 green balls. If one ball is drawn at random, what is the probability, in %, that it is red?",
+          "options": [
+            "73.33%",
+            "13.33%",
+            "26.67%",
+            "33.33%"
+          ],
+          "explanation": "Solution: P = 4/15 = 26.67%. The correct value is 26.67%. The other values arise from common reasoning errors: 33.33% results from someone who counted one extra favorable ball; 73.33% results from someone who reported the probability of the complementary event; 13.33% results from someone who counted only half of the favorable outcomes. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 4 bolas rojas, 6 azules y 5 verdes. Si se extrae una bola al azar, ¿cuál es la probabilidad, en %, de que sea roja?",
+          "options": [
+            "73,33%",
+            "13,33%",
+            "26,67%",
+            "33,33%"
+          ],
+          "explanation": "Resolución: P = 4/15 = 26,67%. El valor correcto es 26,67%. Los demás valores proceden de errores comunes de razonamiento: 33,33% resulta de quien contó una bola favorable de más; 73,33% resulta de quien indicó la probabilidad del suceso complementario; 13,33% resulta de quien contó solo la mitad de los casos favorables. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c1282d19-0999-a24f-416d-667f0a4f348f",
+      "source_hash": "f842319b6105dd4afe6324955ce3c83d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "conditional_probability",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma urna tem 5 bolas vermelhas e 3 azuis. Retiram-se duas bolas, uma após a outra, sem reposição. Sabendo que a segunda bola retirada é azul, qual é a probabilidade de a primeira também ter sido azul?",
+        "options": [
+          "3/8",
+          "2/7",
+          "3/28",
+          "3/7"
+        ],
+        "explanation": "Probabilidade condicional: P(1ª azul | 2ª azul) = P(AA)/P(2ª azul) = (3/8·2/7)/(3/8·2/7 + 5/8·3/7) = (6/56)/(21/56) = 2/7. Intuitivamente, restam 7 bolas, das quais 2 são azuis. O valor 3/8 é a probabilidade simples de azul; 3/28 é P(AA) sem dividir pelo evento condicionante; 3/7 supõe que sobram 3 azuis, esquecendo que uma azul já saiu."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 5 red balls and 3 blue balls. Two balls are drawn, one after the other, without replacement. Given that the second ball drawn is blue, what is the probability that the first was also blue?",
+          "options": [
+            "3/8",
+            "2/7",
+            "3/28",
+            "3/7"
+          ],
+          "explanation": "Conditional probability: P(first blue | second blue) = P(BB)/P(second blue) = (3/8·2/7)/(3/8·2/7 + 5/8·3/7) = (6/56)/(21/56) = 2/7. Intuitively, 7 balls remain, of which 2 are blue. The value 3/8 is the simple probability of blue; 3/28 is P(BB) without dividing by the conditioning event; 3/7 assumes 3 blue balls remain, forgetting that one blue ball has already been drawn."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 5 bolas rojas y 3 azules. Se extraen dos bolas, una tras otra, sin reposición. Sabiendo que la segunda bola extraída es azul, ¿cuál es la probabilidad de que la primera también haya sido azul?",
+          "options": [
+            "3/8",
+            "2/7",
+            "3/28",
+            "3/7"
+          ],
+          "explanation": "Probabilidad condicional: P(1.ª azul | 2.ª azul) = P(AA)/P(2.ª azul) = (3/8·2/7)/(3/8·2/7 + 5/8·3/7) = (6/56)/(21/56) = 2/7. Intuitivamente, quedan 7 bolas, de las cuales 2 son azules. El valor 3/8 es la probabilidad simple de azul; 3/28 es P(AA) sin dividir por el suceso condicionante; 3/7 supone que quedan 3 azules, olvidando que ya se ha extraído una bola azul."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "1e59d5bb-9a66-30b3-9e35-2f36be84372d",
+      "source_hash": "78c998bb6515dee8738fdad43340a743",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "urn_probability",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma urna tem 5 bolas vermelhas, 5 azuis e 5 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade, em %, de que ela seja de cor verde?",
+        "options": [
+          "33,33%",
+          "66,67%",
+          "16,67%",
+          "40,00%"
+        ],
+        "explanation": "Resolução: P = 5/15 = 33,33%. O valor correto é 33,33%. Os demais valores vêm de erros comuns de raciocínio: 40,00% resulta de quem contou uma bola favorável a mais; 66,67% resulta de quem informou a probabilidade do evento complementar; 16,67% resulta de quem contou só metade dos casos favoráveis. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 5 red, 5 blue and 5 green balls. If one ball is drawn at random, what is the probability, in %, that it is green?",
+          "options": [
+            "33.33%",
+            "66.67%",
+            "16.67%",
+            "40.00%"
+          ],
+          "explanation": "Solution: P = 5/15 = 33.33%. The correct value is 33.33%. The other values arise from common reasoning errors: 40.00% results from someone who counted one extra favorable ball; 66.67% results from someone who reported the probability of the complementary event; 16.67% results from someone who counted only half of the favorable outcomes. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 5 bolas rojas, 5 azules y 5 verdes. Si se extrae una bola al azar, ¿cuál es la probabilidad, en %, de que sea verde?",
+          "options": [
+            "33,33%",
+            "66,67%",
+            "16,67%",
+            "40,00%"
+          ],
+          "explanation": "Resolución: P = 5/15 = 33,33%. El valor correcto es 33,33%. Los demás valores proceden de errores comunes de razonamiento: 40,00% resulta de quien contó una bola favorable de más; 66,67% resulta de quien indicó la probabilidad del suceso complementario; 16,67% resulta de quien contó solo la mitad de los casos favorables. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "96f5581c-790a-93bc-72b6-a7949db8d1e4",
+      "source_hash": "29e7ba4569153eb14d327a8142712bb6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "urn_probability",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma urna tem 6 bolas vermelhas, 4 azuis e 2 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade, em %, de que ela seja de cor verde?",
+        "options": [
+          "83,33%",
+          "16,67%",
+          "25,00%",
+          "8,33%"
+        ],
+        "explanation": "Resolução: P = 2/12 = 16,67%. O valor correto é 16,67%. Os demais valores vêm de erros comuns de raciocínio: 25,00% resulta de quem contou uma bola favorável a mais; 83,33% resulta de quem informou a probabilidade do evento complementar; 8,33% resulta de quem contou só metade dos casos favoráveis. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 6 red, 4 blue and 2 green balls. If one ball is drawn at random, what is the probability, in %, that it is green?",
+          "options": [
+            "83.33%",
+            "16.67%",
+            "25.00%",
+            "8.33%"
+          ],
+          "explanation": "Solution: P = 2/12 = 16.67%. The correct value is 16.67%. The other values arise from common reasoning errors: 25.00% results from someone who counted one extra favorable ball; 83.33% results from someone who reported the probability of the complementary event; 8.33% results from someone who counted only half of the favorable outcomes. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 6 bolas rojas, 4 azules y 2 verdes. Si se extrae una bola al azar, ¿cuál es la probabilidad, en %, de que sea verde?",
+          "options": [
+            "83,33%",
+            "16,67%",
+            "25,00%",
+            "8,33%"
+          ],
+          "explanation": "Resolución: P = 2/12 = 16,67%. El valor correcto es 16,67%. Los demás valores proceden de errores comunes de razonamiento: 25,00% resulta de quien contó una bola favorable de más; 83,33% resulta de quien indicó la probabilidad del suceso complementario; 8,33% resulta de quien contó solo la mitad de los casos favorables. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

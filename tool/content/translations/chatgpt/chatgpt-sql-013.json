@@ -1,0 +1,2658 @@
+{
+  "batch_id": "chatgpt-sql-013",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "SQL identifiers and literals preserved. Numeric calculations checked. Pending independent linguistic review. No database writes.",
+  "count": 55,
+  "translations_count": 110,
+  "families": {
+    "sql_max_region": 7,
+    "sql_count_region": 16,
+    "sql_sum_region": 23,
+    "sql_avg_region": 9
+  },
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "02a4c370-c806-eaa4-9544-9f7e27db78f2",
+      "source_hash": "ad79bfdd485240debd7f1df515aac371",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 150); (2, 'Norte', 80); (3, 'Sul', 150); (4, 'Norte', 50); (5, 'Leste', 50); (6, 'Sul', 100); (7, 'Leste', 200). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "200",
+          "50",
+          "130",
+          "80"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [80, 50]; MAX = 80. O valor correto é 80. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 130 resulta de quem somou os valores filtrados em vez de tomar o maior; 50 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 150); (2, 'Norte', 80); (3, 'Sul', 150); (4, 'Norte', 50); (5, 'Leste', 50); (6, 'Sul', 100); (7, 'Leste', 200). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "50",
+            "130",
+            "80"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [80, 50]; MAX = 80. The correct value is 80. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 130 comes from someone who summed the filtered values instead of taking the maximum; 50 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 150); (2, 'Norte', 80); (3, 'Sul', 150); (4, 'Norte', 50); (5, 'Leste', 50); (6, 'Sul', 100); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "50",
+            "130",
+            "80"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [80, 50]; MAX = 80. El valor correcto es 80. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 130 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 50 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "0453551f-e12b-f9c2-465a-65ef86450885",
+      "source_hash": "4543249923a12a4897238a975a4a7b94",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 80); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Leste', 100); (5, 'Norte', 50); (6, 'Sul', 80); (7, 'Norte', 50). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "3",
+          "7",
+          "130",
+          "2"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [50, 80]; COUNT = 2. O valor correto é 2. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 130 resulta de quem somou os valores em vez de contar as linhas; 3 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 80); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Leste', 100); (5, 'Norte', 50); (6, 'Sul', 80); (7, 'Norte', 50). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "130",
+            "2"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [50, 80]; COUNT = 2. The correct value is 2. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 130 comes from someone who summed the values instead of counting rows; 3 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 80); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Leste', 100); (5, 'Norte', 50); (6, 'Sul', 80); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "130",
+            "2"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [50, 80]; COUNT = 2. El valor correcto es 2. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 130 resulta de quien sumó los valores en lugar de contar las filas; 3 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "09134e20-a6f0-243c-f980-398bc003a5ae",
+      "source_hash": "6f1d8e27b8c4ef510177f97263097448",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Sul', 150); (3, 'Norte', 150); (4, 'Leste', 200); (5, 'Sul', 100); (6, 'Sul', 80); (7, 'Leste', 200). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "410",
+          "4",
+          "150",
+          "960"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [80, 150, 100, 80]; SUM = 410. O valor correto é 410. Os demais valores vêm de erros comuns de raciocínio: 960 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 4 resulta de quem contou as linhas em vez de somar os valores; 150 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Sul', 150); (3, 'Norte', 150); (4, 'Leste', 200); (5, 'Sul', 100); (6, 'Sul', 80); (7, 'Leste', 200). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "410",
+            "4",
+            "150",
+            "960"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [80, 150, 100, 80]; SUM = 410. The correct value is 410. The other values result from common reasoning errors: 960 comes from someone who summed all rows, ignoring the WHERE filter; 4 comes from someone who counted the rows instead of summing the values; 150 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Sul', 150); (3, 'Norte', 150); (4, 'Leste', 200); (5, 'Sul', 100); (6, 'Sul', 80); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "410",
+            "4",
+            "150",
+            "960"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [80, 150, 100, 80]; SUM = 410. El valor correcto es 410. Los demás valores provienen de errores comunes de razonamiento: 960 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 4 resulta de quien contó las filas en lugar de sumar los valores; 150 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "115704ad-fbeb-c10e-c0fe-274256294cdd",
+      "source_hash": "cad944cf9e42f5eb6574bea315eb3a98",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 150); (2, 'Sul', 100); (3, 'Leste', 50); (4, 'Sul', 50); (5, 'Leste', 80); (6, 'Norte', 100); (7, 'Norte', 200). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "2",
+          "730",
+          "150",
+          "100"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [100, 50]; SUM = 150. O valor correto é 150. Os demais valores vêm de erros comuns de raciocínio: 730 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 100 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 150); (2, 'Sul', 100); (3, 'Leste', 50); (4, 'Sul', 50); (5, 'Leste', 80); (6, 'Norte', 100); (7, 'Norte', 200). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "730",
+            "150",
+            "100"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [100, 50]; SUM = 150. The correct value is 150. The other values result from common reasoning errors: 730 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 100 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 150); (2, 'Sul', 100); (3, 'Leste', 50); (4, 'Sul', 50); (5, 'Leste', 80); (6, 'Norte', 100); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "730",
+            "150",
+            "100"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [100, 50]; SUM = 150. El valor correcto es 150. Los demás valores provienen de errores comunes de razonamiento: 730 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 100 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1ae15898-c3ea-bac3-dd09-d8373ad59f25",
+      "source_hash": "ccd68a9203794c229dd9959ccb9c4c9a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 50); (2, 'Sul', 120); (3, 'Norte', 80); (4, 'Sul', 100); (5, 'Sul', 50); (6, 'Norte', 50); (7, 'Leste', 50). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "18,57",
+          "71,43",
+          "130",
+          "65"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [80, 50]; AVG = 65. O valor correto é 65. Os demais valores vêm de erros comuns de raciocínio: 71,43 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 18,57 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 130 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 50); (2, 'Sul', 120); (3, 'Norte', 80); (4, 'Sul', 100); (5, 'Sul', 50); (6, 'Norte', 50); (7, 'Leste', 50). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "18.57",
+            "71.43",
+            "130",
+            "65"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [80, 50]; AVG = 65. The correct value is 65. The other values result from common reasoning errors: 71.43 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 18.57 comes from someone who divided the filtered sum by the total number of table rows; 130 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 50); (2, 'Sul', 120); (3, 'Norte', 80); (4, 'Sul', 100); (5, 'Sul', 50); (6, 'Norte', 50); (7, 'Leste', 50). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "18,57",
+            "71,43",
+            "130",
+            "65"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [80, 50]; AVG = 65. El valor correcto es 65. Los demás valores provienen de errores comunes de razonamiento: 71,43 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 18,57 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 130 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "232a1118-5ea2-1eaa-6ee0-2f5f9ceef770",
+      "source_hash": "f80b1106f31422b7aeb2a16db16ed904",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 50); (2, 'Leste', 120); (3, 'Sul', 200); (4, 'Norte', 200); (5, 'Norte', 50); (6, 'Sul', 100); (7, 'Leste', 120). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "200",
+          "2",
+          "250",
+          "840"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 50]; SUM = 250. O valor correto é 250. Os demais valores vêm de erros comuns de raciocínio: 840 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 50); (2, 'Leste', 120); (3, 'Sul', 200); (4, 'Norte', 200); (5, 'Norte', 50); (6, 'Sul', 100); (7, 'Leste', 120). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "2",
+            "250",
+            "840"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 50]; SUM = 250. The correct value is 250. The other values result from common reasoning errors: 840 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 50); (2, 'Leste', 120); (3, 'Sul', 200); (4, 'Norte', 200); (5, 'Norte', 50); (6, 'Sul', 100); (7, 'Leste', 120). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "2",
+            "250",
+            "840"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 50]; SUM = 250. El valor correcto es 250. Los demás valores provienen de errores comunes de razonamiento: 840 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "251bbffe-e68f-6148-273b-7485cd31353b",
+      "source_hash": "4814e962c9ee141da84022d45e4f9de1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Norte', 150); (4, 'Sul', 150); (5, 'Leste', 150); (6, 'Leste', 80); (7, 'Leste', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "2",
+          "3",
+          "7",
+          "230"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [80, 150]; COUNT = 2. O valor correto é 2. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 230 resulta de quem somou os valores em vez de contar as linhas; 3 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Norte', 150); (4, 'Sul', 150); (5, 'Leste', 150); (6, 'Leste', 80); (7, 'Leste', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "3",
+            "7",
+            "230"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [80, 150]; COUNT = 2. The correct value is 2. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 230 comes from someone who summed the values instead of counting rows; 3 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Norte', 150); (4, 'Sul', 150); (5, 'Leste', 150); (6, 'Leste', 80); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "3",
+            "7",
+            "230"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [80, 150]; COUNT = 2. El valor correcto es 2. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 230 resulta de quien sumó los valores en lugar de contar las filas; 3 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "256671d6-3a1d-5d44-ca91-a913ae213de9",
+      "source_hash": "2eff05657b92710fbb46de747ae5e607",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 80); (2, 'Leste', 100); (3, 'Sul', 80); (4, 'Sul', 80); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Norte', 50). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "3",
+          "640",
+          "300",
+          "200"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [50, 200, 50]; SUM = 300. O valor correto é 300. Os demais valores vêm de erros comuns de raciocínio: 640 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 80); (2, 'Leste', 100); (3, 'Sul', 80); (4, 'Sul', 80); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Norte', 50). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "640",
+            "300",
+            "200"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [50, 200, 50]; SUM = 300. The correct value is 300. The other values result from common reasoning errors: 640 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 80); (2, 'Leste', 100); (3, 'Sul', 80); (4, 'Sul', 80); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "640",
+            "300",
+            "200"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [50, 200, 50]; SUM = 300. El valor correcto es 300. Los demás valores provienen de errores comunes de razonamiento: 640 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "26d5a481-821b-39a8-d63c-6a88e5d1648c",
+      "source_hash": "853815aa4fb69a205c8373340353524c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 150); (2, 'Norte', 150); (3, 'Norte', 120); (4, 'Leste', 150); (5, 'Norte', 100); (6, 'Sul', 200); (7, 'Leste', 80). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "2",
+          "7",
+          "350",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [150, 200]; COUNT = 2. O valor correto é 2. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 350 resulta de quem somou os valores em vez de contar as linhas; 3 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 150); (2, 'Norte', 150); (3, 'Norte', 120); (4, 'Leste', 150); (5, 'Norte', 100); (6, 'Sul', 200); (7, 'Leste', 80). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "7",
+            "350",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [150, 200]; COUNT = 2. The correct value is 2. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 350 comes from someone who summed the values instead of counting rows; 3 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 150); (2, 'Norte', 150); (3, 'Norte', 120); (4, 'Leste', 150); (5, 'Norte', 100); (6, 'Sul', 200); (7, 'Leste', 80). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "7",
+            "350",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [150, 200]; COUNT = 2. El valor correcto es 2. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 350 resulta de quien sumó los valores en lugar de contar las filas; 3 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "29c4fc05-5e7d-4ac8-34b4-734b357f862a",
+      "source_hash": "7066e6d48ae63055a4968e33cb1d0172",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 200); (2, 'Sul', 100); (3, 'Norte', 120); (4, 'Sul', 100); (5, 'Leste', 200); (6, 'Leste', 120); (7, 'Norte', 100). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "134,29",
+          "160",
+          "45,71",
+          "320"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [200, 120]; AVG = 160. O valor correto é 160. Os demais valores vêm de erros comuns de raciocínio: 134,29 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 45,71 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 320 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 200); (2, 'Sul', 100); (3, 'Norte', 120); (4, 'Sul', 100); (5, 'Leste', 200); (6, 'Leste', 120); (7, 'Norte', 100). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "134.29",
+            "160",
+            "45.71",
+            "320"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [200, 120]; AVG = 160. The correct value is 160. The other values result from common reasoning errors: 134.29 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 45.71 comes from someone who divided the filtered sum by the total number of table rows; 320 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 200); (2, 'Sul', 100); (3, 'Norte', 120); (4, 'Sul', 100); (5, 'Leste', 200); (6, 'Leste', 120); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "134,29",
+            "160",
+            "45,71",
+            "320"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [200, 120]; AVG = 160. El valor correcto es 160. Los demás valores provienen de errores comunes de razonamiento: 134,29 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 45,71 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 320 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "329b4349-0f3d-128c-a577-c57e7fff3d06",
+      "source_hash": "feb45849fca1f837276338401a9b812e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 200); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Sul', 120); (5, 'Norte', 100); (6, 'Norte', 120); (7, 'Sul', 100). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "120",
+          "220",
+          "100",
+          "200"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 120]; MAX = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 220 resulta de quem somou os valores filtrados em vez de tomar o maior; 100 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 200); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Sul', 120); (5, 'Norte', 100); (6, 'Norte', 120); (7, 'Sul', 100). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "120",
+            "220",
+            "100",
+            "200"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 120]; MAX = 120. The correct value is 120. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 220 comes from someone who summed the filtered values instead of taking the maximum; 100 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 200); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Sul', 120); (5, 'Norte', 100); (6, 'Norte', 120); (7, 'Sul', 100). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "120",
+            "220",
+            "100",
+            "200"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 120]; MAX = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 220 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 100 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "36b35aa6-d335-a40a-7349-25610a57fac4",
+      "source_hash": "22805d991e6a30580c56a57db89d615a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Leste', 120); (4, 'Leste', 120); (5, 'Leste', 50); (6, 'Norte', 120); (7, 'Sul', 150). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "50",
+          "150",
+          "290",
+          "120"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [120, 120, 50]; MAX = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 150 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 290 resulta de quem somou os valores filtrados em vez de tomar o maior; 50 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Leste', 120); (4, 'Leste', 120); (5, 'Leste', 50); (6, 'Norte', 120); (7, 'Sul', 150). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "50",
+            "150",
+            "290",
+            "120"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [120, 120, 50]; MAX = 120. The correct value is 120. The other values result from common reasoning errors: 150 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 290 comes from someone who summed the filtered values instead of taking the maximum; 50 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Norte', 150); (3, 'Leste', 120); (4, 'Leste', 120); (5, 'Leste', 50); (6, 'Norte', 120); (7, 'Sul', 150). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "50",
+            "150",
+            "290",
+            "120"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [120, 120, 50]; MAX = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 150 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 290 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 50 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "38d98e54-68a3-e873-079b-27186afcc9d2",
+      "source_hash": "b4da2e9020316ce6c6f21bd530958b27",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 200); (2, 'Norte', 100); (3, 'Sul', 200); (4, 'Sul', 200); (5, 'Norte', 200); (6, 'Sul', 120); (7, 'Norte', 150). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "4",
+          "7",
+          "5",
+          "650"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 100, 200, 150]; COUNT = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 650 resulta de quem somou os valores em vez de contar as linhas; 5 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 200); (2, 'Norte', 100); (3, 'Sul', 200); (4, 'Sul', 200); (5, 'Norte', 200); (6, 'Sul', 120); (7, 'Norte', 150). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "650"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 100, 200, 150]; COUNT = 4. The correct value is 4. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 650 comes from someone who summed the values instead of counting rows; 5 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 200); (2, 'Norte', 100); (3, 'Sul', 200); (4, 'Sul', 200); (5, 'Norte', 200); (6, 'Sul', 120); (7, 'Norte', 150). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "650"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 100, 200, 150]; COUNT = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 650 resulta de quien sumó los valores en lugar de contar las filas; 5 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "3cff522f-5519-fd42-817a-ed30fb57d546",
+      "source_hash": "31a316a7e0f554dd26e1c5f74509a23c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 120); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 200); (5, 'Norte', 200); (6, 'Sul', 80); (7, 'Leste', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "200",
+          "3",
+          "1.000",
+          "400"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [100, 200, 100]; SUM = 400. O valor correto é 400. Os demais valores vêm de erros comuns de raciocínio: 1.000 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 120); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 200); (5, 'Norte', 200); (6, 'Sul', 80); (7, 'Leste', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "3",
+            "1,000",
+            "400"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [100, 200, 100]; SUM = 400. The correct value is 400. The other values result from common reasoning errors: 1,000 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 120); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 200); (5, 'Norte', 200); (6, 'Sul', 80); (7, 'Leste', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "3",
+            "1.000",
+            "400"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [100, 200, 100]; SUM = 400. El valor correcto es 400. Los demás valores provienen de errores comunes de razonamiento: 1.000 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "450b59bc-3b22-b657-ac49-1a6f07963ccd",
+      "source_hash": "f73ff230acb41417a08b1ff5544aebdf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 120); (2, 'Leste', 80); (3, 'Norte', 150); (4, 'Sul', 200); (5, 'Sul', 200); (6, 'Sul', 150); (7, 'Leste', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "550",
+          "7",
+          "3",
+          "4"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [200, 200, 150]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 550 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 120); (2, 'Leste', 80); (3, 'Norte', 150); (4, 'Sul', 200); (5, 'Sul', 200); (6, 'Sul', 150); (7, 'Leste', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "550",
+            "7",
+            "3",
+            "4"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [200, 200, 150]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 550 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 120); (2, 'Leste', 80); (3, 'Norte', 150); (4, 'Sul', 200); (5, 'Sul', 200); (6, 'Sul', 150); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "550",
+            "7",
+            "3",
+            "4"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [200, 200, 150]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 550 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "45485e63-b3ab-9cc4-da12-c623052d8c79",
+      "source_hash": "a25b2f4bc8b3a7c43c9c0aa2f0fe9966",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 200); (2, 'Sul', 200); (3, 'Sul', 200); (4, 'Sul', 120); (5, 'Sul', 80); (6, 'Norte', 100); (7, 'Norte', 200). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "600",
+          "1.100",
+          "200",
+          "4"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [200, 200, 120, 80]; SUM = 600. O valor correto é 600. Os demais valores vêm de erros comuns de raciocínio: 1.100 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 4 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 200); (2, 'Sul', 200); (3, 'Sul', 200); (4, 'Sul', 120); (5, 'Sul', 80); (6, 'Norte', 100); (7, 'Norte', 200). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "600",
+            "1,100",
+            "200",
+            "4"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [200, 200, 120, 80]; SUM = 600. The correct value is 600. The other values result from common reasoning errors: 1,100 comes from someone who summed all rows, ignoring the WHERE filter; 4 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 200); (2, 'Sul', 200); (3, 'Sul', 200); (4, 'Sul', 120); (5, 'Sul', 80); (6, 'Norte', 100); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "600",
+            "1.100",
+            "200",
+            "4"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [200, 200, 120, 80]; SUM = 600. El valor correcto es 600. Los demás valores provienen de errores comunes de razonamiento: 1.100 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 4 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "467f1970-31db-c685-f349-dfc8f1c0f580",
+      "source_hash": "f09ce991a3dc24141ccbe5f2736c9d13",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 80); (2, 'Sul', 120); (3, 'Norte', 150); (4, 'Norte', 80); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "3",
+          "7",
+          "420",
+          "4"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [120, 200, 100]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 420 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 80); (2, 'Sul', 120); (3, 'Norte', 150); (4, 'Norte', 80); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "420",
+            "4"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [120, 200, 100]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 420 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 80); (2, 'Sul', 120); (3, 'Norte', 150); (4, 'Norte', 80); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "420",
+            "4"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [120, 200, 100]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 420 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4789078e-3321-3f09-d94f-32858bfaa6e1",
+      "source_hash": "ff055925b72a6a249c87f0394ff48f58",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 200); (2, 'Leste', 120); (3, 'Norte', 120); (4, 'Norte', 200); (5, 'Leste', 120); (6, 'Leste', 80); (7, 'Sul', 100). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "300",
+          "3",
+          "2",
+          "7"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [200, 100]; COUNT = 2. O valor correto é 2. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 300 resulta de quem somou os valores em vez de contar as linhas; 3 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 200); (2, 'Leste', 120); (3, 'Norte', 120); (4, 'Norte', 200); (5, 'Leste', 120); (6, 'Leste', 80); (7, 'Sul', 100). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "300",
+            "3",
+            "2",
+            "7"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [200, 100]; COUNT = 2. The correct value is 2. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 300 comes from someone who summed the values instead of counting rows; 3 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 200); (2, 'Leste', 120); (3, 'Norte', 120); (4, 'Norte', 200); (5, 'Leste', 120); (6, 'Leste', 80); (7, 'Sul', 100). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "300",
+            "3",
+            "2",
+            "7"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [200, 100]; COUNT = 2. El valor correcto es 2. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 300 resulta de quien sumó los valores en lugar de contar las filas; 3 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "512b9bcc-daed-6009-aa6a-c2298aea68b2",
+      "source_hash": "61efb409893fca3e7cf93493d0e7a752",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 100); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 50); (5, 'Leste', 120); (6, 'Norte', 150); (7, 'Sul', 200). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "120",
+          "370",
+          "50",
+          "200"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [100, 100, 50, 120]; MAX = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 370 resulta de quem somou os valores filtrados em vez de tomar o maior; 50 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 100); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 50); (5, 'Leste', 120); (6, 'Norte', 150); (7, 'Sul', 200). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "120",
+            "370",
+            "50",
+            "200"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [100, 100, 50, 120]; MAX = 120. The correct value is 120. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 370 comes from someone who summed the filtered values instead of taking the maximum; 50 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 100); (2, 'Leste', 100); (3, 'Sul', 200); (4, 'Leste', 50); (5, 'Leste', 120); (6, 'Norte', 150); (7, 'Sul', 200). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "120",
+            "370",
+            "50",
+            "200"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [100, 100, 50, 120]; MAX = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 370 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 50 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "5584df44-4024-67aa-5cc5-88af0df690de",
+      "source_hash": "40b69a9afd12415ca117e8508c9b587c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 120); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 50); (5, 'Leste', 200); (6, 'Sul', 50); (7, 'Norte', 150). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "200",
+          "400",
+          "890",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 50, 150]; SUM = 400. O valor correto é 400. Os demais valores vêm de erros comuns de raciocínio: 890 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 120); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 50); (5, 'Leste', 200); (6, 'Sul', 50); (7, 'Norte', 150). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "400",
+            "890",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 50, 150]; SUM = 400. The correct value is 400. The other values result from common reasoning errors: 890 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 120); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 50); (5, 'Leste', 200); (6, 'Sul', 50); (7, 'Norte', 150). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "400",
+            "890",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 50, 150]; SUM = 400. El valor correcto es 400. Los demás valores provienen de errores comunes de razonamiento: 890 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "58c45cb6-f6db-c661-bd4f-54031662847b",
+      "source_hash": "f0c8e482dd3925f2f04761ecc0946e37",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 50); (2, 'Sul', 80); (3, 'Norte', 120); (4, 'Norte', 80); (5, 'Norte', 150); (6, 'Sul', 100); (7, 'Norte', 100). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "500",
+          "100",
+          "71,43",
+          "97,14"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [50, 120, 80, 150, 100]; AVG = 100. O valor correto é 100. Os demais valores vêm de erros comuns de raciocínio: 97,14 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 71,43 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 500 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 50); (2, 'Sul', 80); (3, 'Norte', 120); (4, 'Norte', 80); (5, 'Norte', 150); (6, 'Sul', 100); (7, 'Norte', 100). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "500",
+            "100",
+            "71.43",
+            "97.14"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [50, 120, 80, 150, 100]; AVG = 100. The correct value is 100. The other values result from common reasoning errors: 97.14 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 71.43 comes from someone who divided the filtered sum by the total number of table rows; 500 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 50); (2, 'Sul', 80); (3, 'Norte', 120); (4, 'Norte', 80); (5, 'Norte', 150); (6, 'Sul', 100); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "500",
+            "100",
+            "71,43",
+            "97,14"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [50, 120, 80, 150, 100]; AVG = 100. El valor correcto es 100. Los demás valores provienen de errores comunes de razonamiento: 97,14 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 71,43 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 500 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "59ab4f62-85b0-3658-3ebb-c1ad90658e2e",
+      "source_hash": "6b249d1716dce8a9c2bf435f61f807da",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 150); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Norte', 200); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 200). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "111,43",
+          "140",
+          "156",
+          "780"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [80, 200, 150, 150, 200]; AVG = 156. O valor correto é 156. Os demais valores vêm de erros comuns de raciocínio: 140 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 111,43 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 780 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 150); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Norte', 200); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 200). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "111.43",
+            "140",
+            "156",
+            "780"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [80, 200, 150, 150, 200]; AVG = 156. The correct value is 156. The other values result from common reasoning errors: 140 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 111.43 comes from someone who divided the filtered sum by the total number of table rows; 780 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 150); (2, 'Sul', 50); (3, 'Norte', 80); (4, 'Norte', 200); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "111,43",
+            "140",
+            "156",
+            "780"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [80, 200, 150, 150, 200]; AVG = 156. El valor correcto es 156. Los demás valores provienen de errores comunes de razonamiento: 140 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 111,43 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 780 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "62054a28-fc92-0d1c-e04e-305a848721ea",
+      "source_hash": "0ba6f9c8bfffd90fb2dfc83db5a92e60",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 80); (2, 'Leste', 200); (3, 'Norte', 200); (4, 'Sul', 80); (5, 'Sul', 50); (6, 'Sul', 200); (7, 'Leste', 80). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "200",
+          "2",
+          "280",
+          "890"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [80, 200]; SUM = 280. O valor correto é 280. Os demais valores vêm de erros comuns de raciocínio: 890 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 80); (2, 'Leste', 200); (3, 'Norte', 200); (4, 'Sul', 80); (5, 'Sul', 50); (6, 'Sul', 200); (7, 'Leste', 80). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "2",
+            "280",
+            "890"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [80, 200]; SUM = 280. The correct value is 280. The other values result from common reasoning errors: 890 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 80); (2, 'Leste', 200); (3, 'Norte', 200); (4, 'Sul', 80); (5, 'Sul', 50); (6, 'Sul', 200); (7, 'Leste', 80). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "200",
+            "2",
+            "280",
+            "890"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [80, 200]; SUM = 280. El valor correcto es 280. Los demás valores provienen de errores comunes de razonamiento: 890 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "62fc3ba0-46d1-c8ac-f840-94c820e5a087",
+      "source_hash": "e97f152978f14e1b921c0dcca62a23d3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 50); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 150); (7, 'Sul', 80). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "4",
+          "5",
+          "7",
+          "480"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [50, 200, 80, 150]; COUNT = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 480 resulta de quem somou os valores em vez de contar as linhas; 5 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 50); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 150); (7, 'Sul', 80). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "480"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [50, 200, 80, 150]; COUNT = 4. The correct value is 4. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 480 comes from someone who summed the values instead of counting rows; 5 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 50); (2, 'Leste', 120); (3, 'Norte', 200); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 150); (7, 'Sul', 80). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "480"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [50, 200, 80, 150]; COUNT = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 480 resulta de quien sumó los valores en lugar de contar las filas; 5 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "641ea521-f26c-0c7d-1135-3e3f1827dafe",
+      "source_hash": "e98094ab41df2fa72f5e734f088cfd84",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 100); (2, 'Norte', 150); (3, 'Sul', 50); (4, 'Sul', 50); (5, 'Sul', 100); (6, 'Leste', 150); (7, 'Leste', 50). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "7",
+          "4",
+          "300",
+          "5"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [100, 50, 50, 100]; COUNT = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 300 resulta de quem somou os valores em vez de contar as linhas; 5 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 100); (2, 'Norte', 150); (3, 'Sul', 50); (4, 'Sul', 50); (5, 'Sul', 100); (6, 'Leste', 150); (7, 'Leste', 50). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "7",
+            "4",
+            "300",
+            "5"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [100, 50, 50, 100]; COUNT = 4. The correct value is 4. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 300 comes from someone who summed the values instead of counting rows; 5 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 100); (2, 'Norte', 150); (3, 'Sul', 50); (4, 'Sul', 50); (5, 'Sul', 100); (6, 'Leste', 150); (7, 'Leste', 50). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "7",
+            "4",
+            "300",
+            "5"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [100, 50, 50, 100]; COUNT = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 300 resulta de quien sumó los valores en lugar de contar las filas; 5 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "7048bfd0-d122-8453-74be-82e46e183320",
+      "source_hash": "2633d04c39e9bacc508fea1570b2be98",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 150); (4, 'Leste', 50); (5, 'Norte', 120); (6, 'Leste', 80); (7, 'Norte', 200). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "470",
+          "3",
+          "880",
+          "200"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [150, 120, 200]; SUM = 470. O valor correto é 470. Os demais valores vêm de erros comuns de raciocínio: 880 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 150); (4, 'Leste', 50); (5, 'Norte', 120); (6, 'Leste', 80); (7, 'Norte', 200). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "470",
+            "3",
+            "880",
+            "200"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [150, 120, 200]; SUM = 470. The correct value is 470. The other values result from common reasoning errors: 880 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 150); (4, 'Leste', 50); (5, 'Norte', 120); (6, 'Leste', 80); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "470",
+            "3",
+            "880",
+            "200"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [150, 120, 200]; SUM = 470. El valor correcto es 470. Los demás valores provienen de errores comunes de razonamiento: 880 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "70e989c6-fc9f-e5c6-c647-2d6347971ec9",
+      "source_hash": "732292e73174c688020829e23addcb86",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 120); (2, 'Leste', 80); (3, 'Norte', 200); (4, 'Norte', 100); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "3",
+          "420",
+          "200",
+          "920"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 100, 120]; SUM = 420. O valor correto é 420. Os demais valores vêm de erros comuns de raciocínio: 920 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 120); (2, 'Leste', 80); (3, 'Norte', 200); (4, 'Norte', 100); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "420",
+            "200",
+            "920"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 100, 120]; SUM = 420. The correct value is 420. The other values result from common reasoning errors: 920 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 120); (2, 'Leste', 80); (3, 'Norte', 200); (4, 'Norte', 100); (5, 'Sul', 200); (6, 'Sul', 100); (7, 'Norte', 120). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "420",
+            "200",
+            "920"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 100, 120]; SUM = 420. El valor correcto es 420. Los demás valores provienen de errores comunes de razonamiento: 920 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "75583daf-6fc9-e991-dd00-696c38a007a9",
+      "source_hash": "79afc70a121f8497789d1f49bfaf62e8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 50); (2, 'Sul', 200); (3, 'Sul', 50); (4, 'Norte', 80); (5, 'Leste', 200); (6, 'Leste', 200); (7, 'Norte', 80). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "860",
+          "80",
+          "3",
+          "210"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [50, 80, 80]; SUM = 210. O valor correto é 210. Os demais valores vêm de erros comuns de raciocínio: 860 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 80 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 50); (2, 'Sul', 200); (3, 'Sul', 50); (4, 'Norte', 80); (5, 'Leste', 200); (6, 'Leste', 200); (7, 'Norte', 80). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "860",
+            "80",
+            "3",
+            "210"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [50, 80, 80]; SUM = 210. The correct value is 210. The other values result from common reasoning errors: 860 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 80 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 50); (2, 'Sul', 200); (3, 'Sul', 50); (4, 'Norte', 80); (5, 'Leste', 200); (6, 'Leste', 200); (7, 'Norte', 80). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "860",
+            "80",
+            "3",
+            "210"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [50, 80, 80]; SUM = 210. El valor correcto es 210. Los demás valores provienen de errores comunes de razonamiento: 860 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 80 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "76882dc0-1bc8-6026-283b-0ab2d3ac3f50",
+      "source_hash": "5da897592d975f9269e8ec8f12abd866",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 120); (2, 'Leste', 200); (3, 'Sul', 120); (4, 'Sul', 200); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "200",
+          "2",
+          "300",
+          "990"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [200, 100]; SUM = 300. O valor correto é 300. Os demais valores vêm de erros comuns de raciocínio: 990 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 120); (2, 'Leste', 200); (3, 'Sul', 120); (4, 'Sul', 200); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "2",
+            "300",
+            "990"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [200, 100]; SUM = 300. The correct value is 300. The other values result from common reasoning errors: 990 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 120); (2, 'Leste', 200); (3, 'Sul', 120); (4, 'Sul', 200); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "2",
+            "300",
+            "990"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [200, 100]; SUM = 300. El valor correcto es 300. Los demás valores provienen de errores comunes de razonamiento: 990 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "773b7433-b684-9b5d-0adb-3d41cb92f1db",
+      "source_hash": "6d0ebb10e24b50a8cfaf3148ce9673d6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 100); (2, 'Sul', 80); (3, 'Leste', 100); (4, 'Norte', 200); (5, 'Norte', 100); (6, 'Leste', 200); (7, 'Sul', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "2",
+          "880",
+          "100",
+          "180"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [80, 100]; SUM = 180. O valor correto é 180. Os demais valores vêm de erros comuns de raciocínio: 880 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 100 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 100); (2, 'Sul', 80); (3, 'Leste', 100); (4, 'Norte', 200); (5, 'Norte', 100); (6, 'Leste', 200); (7, 'Sul', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "880",
+            "100",
+            "180"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [80, 100]; SUM = 180. The correct value is 180. The other values result from common reasoning errors: 880 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 100 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 100); (2, 'Sul', 80); (3, 'Leste', 100); (4, 'Norte', 200); (5, 'Norte', 100); (6, 'Leste', 200); (7, 'Sul', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "2",
+            "880",
+            "100",
+            "180"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [80, 100]; SUM = 180. El valor correcto es 180. Los demás valores provienen de errores comunes de razonamiento: 880 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 100 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "7b09c776-3381-8f13-8d65-d28f705bbde1",
+      "source_hash": "d3677d1a024d18e927a1411b3d27834c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 100); (2, 'Sul', 50); (3, 'Sul', 80); (4, 'Leste', 80); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Leste', 50). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "7",
+          "2",
+          "300",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 200]; COUNT = 2. O valor correto é 2. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 300 resulta de quem somou os valores em vez de contar as linhas; 3 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 100); (2, 'Sul', 50); (3, 'Sul', 80); (4, 'Leste', 80); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Leste', 50). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "7",
+            "2",
+            "300",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 200]; COUNT = 2. The correct value is 2. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 300 comes from someone who summed the values instead of counting rows; 3 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 100); (2, 'Sul', 50); (3, 'Sul', 80); (4, 'Leste', 80); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Leste', 50). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "7",
+            "2",
+            "300",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 200]; COUNT = 2. El valor correcto es 2. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 300 resulta de quien sumó los valores en lugar de contar las filas; 3 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "813a56d8-9078-fe9d-fdd6-e7a89d3b64b7",
+      "source_hash": "ed180fb1eb76164961d30e0c6b4810c4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 100); (2, 'Norte', 100); (3, 'Leste', 150); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Leste', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "4",
+          "5",
+          "7",
+          "450"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 100, 50, 200]; COUNT = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 450 resulta de quem somou os valores em vez de contar as linhas; 5 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 100); (2, 'Norte', 100); (3, 'Leste', 150); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Leste', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "450"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 100, 50, 200]; COUNT = 4. The correct value is 4. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 450 comes from someone who summed the values instead of counting rows; 5 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 100); (2, 'Norte', 100); (3, 'Leste', 150); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Norte', 200); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "450"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 100, 50, 200]; COUNT = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 450 resulta de quien sumó los valores en lugar de contar las filas; 5 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "88c3b9c2-72e0-e452-5338-44d90456c567",
+      "source_hash": "219d6d5f19aafec9333ab91df508783a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 50); (4, 'Sul', 80); (5, 'Sul', 150); (6, 'Leste', 80); (7, 'Sul', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "4",
+          "7",
+          "180",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [50, 50, 80]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 180 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 50); (4, 'Sul', 80); (5, 'Sul', 150); (6, 'Leste', 80); (7, 'Sul', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "4",
+            "7",
+            "180",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [50, 50, 80]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 180 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 50); (4, 'Sul', 80); (5, 'Sul', 150); (6, 'Leste', 80); (7, 'Sul', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "4",
+            "7",
+            "180",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [50, 50, 80]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 180 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "92a2a8bc-5705-919c-2a82-acb201828bbd",
+      "source_hash": "828fdea54ada35f6de56adbf8d05055e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 200); (2, 'Sul', 80); (3, 'Norte', 200); (4, 'Leste', 80); (5, 'Sul', 50); (6, 'Sul', 50); (7, 'Norte', 50). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "3",
+          "7",
+          "4",
+          "180"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [80, 50, 50]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 180 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 200); (2, 'Sul', 80); (3, 'Norte', 200); (4, 'Leste', 80); (5, 'Sul', 50); (6, 'Sul', 50); (7, 'Norte', 50). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "4",
+            "180"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [80, 50, 50]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 180 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 200); (2, 'Sul', 80); (3, 'Norte', 200); (4, 'Leste', 80); (5, 'Sul', 50); (6, 'Sul', 50); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "3",
+            "7",
+            "4",
+            "180"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [80, 50, 50]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 180 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "99808aa3-4322-9092-6c42-9ce063d1d7d8",
+      "source_hash": "dd8cc103f22dc5e30a08807dae855f9b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 100); (2, 'Norte', 80); (3, 'Sul', 50); (4, 'Leste', 100); (5, 'Norte', 200); (6, 'Leste', 80); (7, 'Leste', 200). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "3",
+          "810",
+          "200",
+          "380"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 80, 200]; SUM = 380. O valor correto é 380. Os demais valores vêm de erros comuns de raciocínio: 810 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 100); (2, 'Norte', 80); (3, 'Sul', 50); (4, 'Leste', 100); (5, 'Norte', 200); (6, 'Leste', 80); (7, 'Leste', 200). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "810",
+            "200",
+            "380"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 80, 200]; SUM = 380. The correct value is 380. The other values result from common reasoning errors: 810 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 100); (2, 'Norte', 80); (3, 'Sul', 50); (4, 'Leste', 100); (5, 'Norte', 200); (6, 'Leste', 80); (7, 'Leste', 200). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "810",
+            "200",
+            "380"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 80, 200]; SUM = 380. El valor correcto es 380. Los demás valores provienen de errores comunes de razonamiento: 810 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9b019571-0d76-3f02-e4d9-7a2310385c9f",
+      "source_hash": "a627a4c64d080cd920f461831caa75ba",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 100); (2, 'Sul', 80); (3, 'Norte', 100); (4, 'Leste', 80); (5, 'Leste', 150); (6, 'Leste', 120); (7, 'Norte', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "730",
+          "2",
+          "100",
+          "180"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [100, 80]; SUM = 180. O valor correto é 180. Os demais valores vêm de erros comuns de raciocínio: 730 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 100 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 100); (2, 'Sul', 80); (3, 'Norte', 100); (4, 'Leste', 80); (5, 'Leste', 150); (6, 'Leste', 120); (7, 'Norte', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "730",
+            "2",
+            "100",
+            "180"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [100, 80]; SUM = 180. The correct value is 180. The other values result from common reasoning errors: 730 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 100 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 100); (2, 'Sul', 80); (3, 'Norte', 100); (4, 'Leste', 80); (5, 'Leste', 150); (6, 'Leste', 120); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "730",
+            "2",
+            "100",
+            "180"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [100, 80]; SUM = 180. El valor correcto es 180. Los demás valores provienen de errores comunes de razonamiento: 730 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 100 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "a953f8b7-5ca3-e3c1-8b49-13ce5b019470",
+      "source_hash": "529f84844599288c3cd980cc9d9a8e8a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 200); (2, 'Leste', 100); (3, 'Sul', 120); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 200); (7, 'Norte', 50). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "4",
+          "7",
+          "5",
+          "530"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 80, 200, 50]; COUNT = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 530 resulta de quem somou os valores em vez de contar as linhas; 5 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 200); (2, 'Leste', 100); (3, 'Sul', 120); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 200); (7, 'Norte', 50). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "530"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 80, 200, 50]; COUNT = 4. The correct value is 4. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 530 comes from someone who summed the values instead of counting rows; 5 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 200); (2, 'Leste', 100); (3, 'Sul', 120); (4, 'Norte', 80); (5, 'Leste', 50); (6, 'Norte', 200); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "530"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 80, 200, 50]; COUNT = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 530 resulta de quien sumó los valores en lugar de contar las filas; 5 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "b3164dd6-8b01-f466-2aa6-324a2785c0b4",
+      "source_hash": "3b5792d54fe28c0ac4df329f602a8f77",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 80); (2, 'Leste', 150); (3, 'Leste', 100); (4, 'Sul', 100); (5, 'Norte', 200); (6, 'Leste', 100); (7, 'Norte', 120). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "45,71",
+          "320",
+          "160",
+          "121,43"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [200, 120]; AVG = 160. O valor correto é 160. Os demais valores vêm de erros comuns de raciocínio: 121,43 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 45,71 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 320 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 80); (2, 'Leste', 150); (3, 'Leste', 100); (4, 'Sul', 100); (5, 'Norte', 200); (6, 'Leste', 100); (7, 'Norte', 120). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "45.71",
+            "320",
+            "160",
+            "121.43"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [200, 120]; AVG = 160. The correct value is 160. The other values result from common reasoning errors: 121.43 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 45.71 comes from someone who divided the filtered sum by the total number of table rows; 320 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 80); (2, 'Leste', 150); (3, 'Leste', 100); (4, 'Sul', 100); (5, 'Norte', 200); (6, 'Leste', 100); (7, 'Norte', 120). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "45,71",
+            "320",
+            "160",
+            "121,43"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [200, 120]; AVG = 160. El valor correcto es 160. Los demás valores provienen de errores comunes de razonamiento: 121,43 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 45,71 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 320 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "b6aefbba-d37f-e1ca-1678-26a611a26fe0",
+      "source_hash": "93612a44aad1a678ee4067cb3149b3ea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 100); (4, 'Leste', 100); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 120). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "220",
+          "120",
+          "200",
+          "100"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 120]; MAX = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 220 resulta de quem somou os valores filtrados em vez de tomar o maior; 100 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 100); (4, 'Leste', 100); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 120). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "220",
+            "120",
+            "200",
+            "100"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 120]; MAX = 120. The correct value is 120. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 220 comes from someone who summed the filtered values instead of taking the maximum; 100 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Leste', 200); (3, 'Norte', 100); (4, 'Leste', 100); (5, 'Sul', 150); (6, 'Leste', 100); (7, 'Norte', 120). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "220",
+            "120",
+            "200",
+            "100"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 120]; MAX = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 220 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 100 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "bc5430c3-b438-94ef-2440-8c4813da8a56",
+      "source_hash": "3e1e5c4355de3c0056a74b1aa49b9d0c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Leste', 150); (7, 'Sul', 150). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "200",
+          "50",
+          "350",
+          "150"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [50, 150, 150]; MAX = 150. O valor correto é 150. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 350 resulta de quem somou os valores filtrados em vez de tomar o maior; 50 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Leste', 150); (7, 'Sul', 150). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "50",
+            "350",
+            "150"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [50, 150, 150]; MAX = 150. The correct value is 150. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 350 comes from someone who summed the filtered values instead of taking the maximum; 50 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 100); (2, 'Leste', 50); (3, 'Leste', 150); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Leste', 150); (7, 'Sul', 150). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "50",
+            "350",
+            "150"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [50, 150, 150]; MAX = 150. El valor correcto es 150. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 350 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 50 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c1d49274-b20d-c2b5-66c7-f448c7ead776",
+      "source_hash": "644a62d9e35b9458c4cc872ef903b35b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 120); (2, 'Sul', 100); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Sul', 120); (6, 'Sul', 50); (7, 'Norte', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "270",
+          "3",
+          "7",
+          "4"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [100, 120, 50]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 270 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 120); (2, 'Sul', 100); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Sul', 120); (6, 'Sul', 50); (7, 'Norte', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "270",
+            "3",
+            "7",
+            "4"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [100, 120, 50]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 270 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 120); (2, 'Sul', 100); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Sul', 120); (6, 'Sul', 50); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "270",
+            "3",
+            "7",
+            "4"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [100, 120, 50]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 270 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c4057af3-b7e8-112f-f9c9-0cd01d61ae45",
+      "source_hash": "8161f0e74889e052fcae6cf21df0c64d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 50); (2, 'Sul', 80); (3, 'Sul', 200); (4, 'Norte', 150); (5, 'Leste', 150); (6, 'Norte', 100); (7, 'Leste', 120). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "250",
+          "2",
+          "850",
+          "150"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [150, 100]; SUM = 250. O valor correto é 250. Os demais valores vêm de erros comuns de raciocínio: 850 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 150 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 50); (2, 'Sul', 80); (3, 'Sul', 200); (4, 'Norte', 150); (5, 'Leste', 150); (6, 'Norte', 100); (7, 'Leste', 120). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "250",
+            "2",
+            "850",
+            "150"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [150, 100]; SUM = 250. The correct value is 250. The other values result from common reasoning errors: 850 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 150 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 50); (2, 'Sul', 80); (3, 'Sul', 200); (4, 'Norte', 150); (5, 'Leste', 150); (6, 'Norte', 100); (7, 'Leste', 120). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "250",
+            "2",
+            "850",
+            "150"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [150, 100]; SUM = 250. El valor correcto es 250. Los demás valores provienen de errores comunes de razonamiento: 850 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 150 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "cd9d6212-e30a-e335-0a17-9cd9cdd6bb0d",
+      "source_hash": "3712fc030779fcf3b1ce36d469901654",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 200); (2, 'Norte', 80); (3, 'Leste', 50); (4, 'Sul', 150); (5, 'Leste', 100); (6, 'Sul', 50); (7, 'Norte', 150). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "100",
+          "2",
+          "780",
+          "150"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [50, 100]; SUM = 150. O valor correto é 150. Os demais valores vêm de erros comuns de raciocínio: 780 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 100 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 200); (2, 'Norte', 80); (3, 'Leste', 50); (4, 'Sul', 150); (5, 'Leste', 100); (6, 'Sul', 50); (7, 'Norte', 150). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "100",
+            "2",
+            "780",
+            "150"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [50, 100]; SUM = 150. The correct value is 150. The other values result from common reasoning errors: 780 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 100 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 200); (2, 'Norte', 80); (3, 'Leste', 50); (4, 'Sul', 150); (5, 'Leste', 100); (6, 'Sul', 50); (7, 'Norte', 150). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "100",
+            "2",
+            "780",
+            "150"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [50, 100]; SUM = 150. El valor correcto es 150. Los demás valores provienen de errores comunes de razonamiento: 780 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 100 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "cdc515b8-53d1-64e8-e975-94eadb83541d",
+      "source_hash": "b9ad9f2aaa97440e1d8b7746238da192",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 120); (2, 'Sul', 50); (3, 'Sul', 200); (4, 'Sul', 80); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 50). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "200",
+          "330",
+          "800",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [50, 200, 80]; SUM = 330. O valor correto é 330. Os demais valores vêm de erros comuns de raciocínio: 800 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 120); (2, 'Sul', 50); (3, 'Sul', 200); (4, 'Sul', 80); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 50). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "200",
+            "330",
+            "800",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [50, 200, 80]; SUM = 330. The correct value is 330. The other values result from common reasoning errors: 800 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 120); (2, 'Sul', 50); (3, 'Sul', 200); (4, 'Sul', 80); (5, 'Norte', 150); (6, 'Norte', 150); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "200",
+            "330",
+            "800",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [50, 200, 80]; SUM = 330. El valor correcto es 330. Los demás valores provienen de errores comunes de razonamiento: 800 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d0988ebe-16e6-71ab-362a-1441a0aeb031",
+      "source_hash": "cf97714856c05e1f248f2ddd42e10772",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 150); (2, 'Norte', 50); (3, 'Sul', 200); (4, 'Norte', 50); (5, 'Leste', 150); (6, 'Leste', 50); (7, 'Norte', 120). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "110",
+          "175",
+          "50",
+          "350"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [150, 200]; AVG = 175. O valor correto é 175. Os demais valores vêm de erros comuns de raciocínio: 110 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 50 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 350 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 150); (2, 'Norte', 50); (3, 'Sul', 200); (4, 'Norte', 50); (5, 'Leste', 150); (6, 'Leste', 50); (7, 'Norte', 120). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "110",
+            "175",
+            "50",
+            "350"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [150, 200]; AVG = 175. The correct value is 175. The other values result from common reasoning errors: 110 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 50 comes from someone who divided the filtered sum by the total number of table rows; 350 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 150); (2, 'Norte', 50); (3, 'Sul', 200); (4, 'Norte', 50); (5, 'Leste', 150); (6, 'Leste', 50); (7, 'Norte', 120). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "110",
+            "175",
+            "50",
+            "350"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [150, 200]; AVG = 175. El valor correcto es 175. Los demás valores provienen de errores comunes de razonamiento: 110 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 50 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 350 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d1774423-3228-830c-b794-32c896df5932",
+      "source_hash": "759b6b2e34d4556a6da3b3ca77eeb8ed",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 80); (2, 'Sul', 100); (3, 'Sul', 150); (4, 'Leste', 50); (5, 'Norte', 200); (6, 'Leste', 200); (7, 'Norte', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "200",
+          "250",
+          "2",
+          "880"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [50, 200]; SUM = 250. O valor correto é 250. Os demais valores vêm de erros comuns de raciocínio: 880 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 200 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 80); (2, 'Sul', 100); (3, 'Sul', 150); (4, 'Leste', 50); (5, 'Norte', 200); (6, 'Leste', 200); (7, 'Norte', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "250",
+            "2",
+            "880"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [50, 200]; SUM = 250. The correct value is 250. The other values result from common reasoning errors: 880 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 200 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 80); (2, 'Sul', 100); (3, 'Sul', 150); (4, 'Leste', 50); (5, 'Norte', 200); (6, 'Leste', 200); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "200",
+            "250",
+            "2",
+            "880"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [50, 200]; SUM = 250. El valor correcto es 250. Los demás valores provienen de errores comunes de razonamiento: 880 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 200 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d2b208c2-8377-502f-0764-62f3d2adfc60",
+      "source_hash": "421f2f44dd467e71804c91426c9011eb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 50); (2, 'Norte', 100); (3, 'Leste', 200); (4, 'Sul', 150); (5, 'Norte', 120); (6, 'Sul', 80); (7, 'Norte', 50). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "150",
+          "750",
+          "280",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [50, 150, 80]; SUM = 280. O valor correto é 280. Os demais valores vêm de erros comuns de raciocínio: 750 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 150 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 50); (2, 'Norte', 100); (3, 'Leste', 200); (4, 'Sul', 150); (5, 'Norte', 120); (6, 'Sul', 80); (7, 'Norte', 50). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "150",
+            "750",
+            "280",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [50, 150, 80]; SUM = 280. The correct value is 280. The other values result from common reasoning errors: 750 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 150 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 50); (2, 'Norte', 100); (3, 'Leste', 200); (4, 'Sul', 150); (5, 'Norte', 120); (6, 'Sul', 80); (7, 'Norte', 50). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "150",
+            "750",
+            "280",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [50, 150, 80]; SUM = 280. El valor correcto es 280. Los demás valores provienen de errores comunes de razonamiento: 750 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 150 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d5679636-6f29-bfab-770f-31c7d7d52c08",
+      "source_hash": "27adae87c84e8ec2885d3ca42e6ccd87",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_count_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 100); (2, 'Leste', 150); (3, 'Norte', 100); (4, 'Sul', 80); (5, 'Sul', 200); (6, 'Norte', 120); (7, 'Norte', 200). Qual é o resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "4",
+          "3",
+          "7",
+          "420"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 120, 200]; COUNT = 3. O valor correto é 3. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem contou todas as linhas, ignorando o filtro WHERE; 420 resulta de quem somou os valores em vez de contar as linhas; 4 resulta de quem contou uma linha a mais (de outra região). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 100); (2, 'Leste', 150); (3, 'Norte', 100); (4, 'Sul', 80); (5, 'Sul', 200); (6, 'Norte', 120); (7, 'Norte', 200). What is the result of SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "3",
+            "7",
+            "420"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 120, 200]; COUNT = 3. The correct value is 3. The other values result from common reasoning errors: 7 comes from someone who counted all rows, ignoring the WHERE filter; 420 comes from someone who summed the values instead of counting rows; 4 comes from someone who counted one extra row (from another region). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 100); (2, 'Leste', 150); (3, 'Norte', 100); (4, 'Sul', 80); (5, 'Sul', 200); (6, 'Norte', 120); (7, 'Norte', 200). ¿Cuál es el resultado de SELECT COUNT(*) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "4",
+            "3",
+            "7",
+            "420"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 120, 200]; COUNT = 3. El valor correcto es 3. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien contó todas las filas, ignorando el filtro WHERE; 420 resulta de quien sumó los valores en lugar de contar las filas; 4 resulta de quien contó una fila de más (de otra región). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d5806b21-4f15-ce0a-d9cc-0a0f81288de3",
+      "source_hash": "07f3993988f2b477b6eee9cb86a2605f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_max_region",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Sul', 100); (2, 'Sul', 50); (3, 'Sul', 50); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Norte', 150); (7, 'Sul', 120). Qual é o resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "370",
+          "50",
+          "200",
+          "120"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [100, 50, 50, 50, 120]; MAX = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 200 resulta de quem tomou o maior valor de toda a tabela, ignorando o filtro WHERE; 370 resulta de quem somou os valores filtrados em vez de tomar o maior; 50 resulta de quem tomou o menor valor em vez do maior. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Sul', 100); (2, 'Sul', 50); (3, 'Sul', 50); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Norte', 150); (7, 'Sul', 120). What is the result of SELECT MAX(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "370",
+            "50",
+            "200",
+            "120"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [100, 50, 50, 50, 120]; MAX = 120. The correct value is 120. The other values result from common reasoning errors: 200 comes from someone who took the maximum value in the entire table, ignoring the WHERE filter; 370 comes from someone who summed the filtered values instead of taking the maximum; 50 comes from someone who took the minimum value instead of the maximum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Sul', 100); (2, 'Sul', 50); (3, 'Sul', 50); (4, 'Norte', 200); (5, 'Sul', 50); (6, 'Norte', 150); (7, 'Sul', 120). ¿Cuál es el resultado de SELECT MAX(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "370",
+            "50",
+            "200",
+            "120"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [100, 50, 50, 50, 120]; MAX = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 200 resulta de quien tomó el valor máximo de toda la tabla, ignorando el filtro WHERE; 370 resulta de quien sumó los valores filtrados en lugar de tomar el máximo; 50 resulta de quien tomó el valor mínimo en lugar del máximo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e804350e-3069-d2d9-74a4-43af25f1b1c4",
+      "source_hash": "0f3823e27312b6d270a9e5c48fea0fcb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 80); (2, 'Norte', 200); (3, 'Norte', 200); (4, 'Norte', 120); (5, 'Leste', 120); (6, 'Leste', 50); (7, 'Norte', 100). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "870",
+          "120",
+          "250",
+          "3"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [80, 120, 50]; SUM = 250. O valor correto é 250. Os demais valores vêm de erros comuns de raciocínio: 870 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 120 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 80); (2, 'Norte', 200); (3, 'Norte', 200); (4, 'Norte', 120); (5, 'Leste', 120); (6, 'Leste', 50); (7, 'Norte', 100). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "870",
+            "120",
+            "250",
+            "3"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [80, 120, 50]; SUM = 250. The correct value is 250. The other values result from common reasoning errors: 870 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 120 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 80); (2, 'Norte', 200); (3, 'Norte', 200); (4, 'Norte', 120); (5, 'Leste', 120); (6, 'Leste', 50); (7, 'Norte', 100). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "870",
+            "120",
+            "250",
+            "3"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [80, 120, 50]; SUM = 250. El valor correcto es 250. Los demás valores provienen de errores comunes de razonamiento: 870 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 120 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e9543c8b-aee1-cfcf-59ed-5e25b8225cfe",
+      "source_hash": "0adef77b339ddef765b77dfdba2e4166",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 120); (2, 'Leste', 200); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Leste', 50); (6, 'Sul', 80); (7, 'Sul', 100). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+        "options": [
+          "124",
+          "114,29",
+          "620",
+          "88,57"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Leste': valores [120, 200, 100, 150, 50]; AVG = 124. O valor correto é 124. Os demais valores vêm de erros comuns de raciocínio: 114,29 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 88,57 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 620 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 120); (2, 'Leste', 200); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Leste', 50); (6, 'Sul', 80); (7, 'Sul', 100). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "124",
+            "114.29",
+            "620",
+            "88.57"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Leste': values [120, 200, 100, 150, 50]; AVG = 124. The correct value is 124. The other values result from common reasoning errors: 114.29 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 88.57 comes from someone who divided the filtered sum by the total number of table rows; 620 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 120); (2, 'Leste', 200); (3, 'Leste', 100); (4, 'Leste', 150); (5, 'Leste', 50); (6, 'Sul', 80); (7, 'Sul', 100). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Leste'?",
+          "options": [
+            "124",
+            "114,29",
+            "620",
+            "88,57"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Leste': valores [120, 200, 100, 150, 50]; AVG = 124. El valor correcto es 124. Los demás valores provienen de errores comunes de razonamiento: 114,29 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 88,57 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 620 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "ecae02ca-d2d1-bcfa-5bfd-ba74fb3717fc",
+      "source_hash": "190d14427887c12ff8fcad3ece8a9fd0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 100); (2, 'Norte', 100); (3, 'Norte', 80); (4, 'Leste', 50); (5, 'Leste', 100); (6, 'Norte', 100); (7, 'Leste', 50). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "3",
+          "280",
+          "100",
+          "580"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 80, 100]; SUM = 280. O valor correto é 280. Os demais valores vêm de erros comuns de raciocínio: 580 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 3 resulta de quem contou as linhas em vez de somar os valores; 100 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 100); (2, 'Norte', 100); (3, 'Norte', 80); (4, 'Leste', 50); (5, 'Leste', 100); (6, 'Norte', 100); (7, 'Leste', 50). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "280",
+            "100",
+            "580"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 80, 100]; SUM = 280. The correct value is 280. The other values result from common reasoning errors: 580 comes from someone who summed all rows, ignoring the WHERE filter; 3 comes from someone who counted the rows instead of summing the values; 100 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 100); (2, 'Norte', 100); (3, 'Norte', 80); (4, 'Leste', 50); (5, 'Leste', 100); (6, 'Norte', 100); (7, 'Leste', 50). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "3",
+            "280",
+            "100",
+            "580"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 80, 100]; SUM = 280. El valor correcto es 280. Los demás valores provienen de errores comunes de razonamiento: 580 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 3 resulta de quien contó las filas en lugar de sumar los valores; 100 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "ecc4a970-9bbc-62e4-0d86-287c82acfcdd",
+      "source_hash": "df5f85cc6eabded323a3441655c9b2d7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Norte', 150); (2, 'Leste', 120); (3, 'Sul', 100); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Leste', 50); (7, 'Leste', 150). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "28,57",
+          "100",
+          "102,86",
+          "200"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [150, 50]; AVG = 100. O valor correto é 100. Os demais valores vêm de erros comuns de raciocínio: 102,86 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 28,57 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 200 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Norte', 150); (2, 'Leste', 120); (3, 'Sul', 100); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Leste', 50); (7, 'Leste', 150). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "28.57",
+            "100",
+            "102.86",
+            "200"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [150, 50]; AVG = 100. The correct value is 100. The other values result from common reasoning errors: 102.86 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 28.57 comes from someone who divided the filtered sum by the total number of table rows; 200 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Norte', 150); (2, 'Leste', 120); (3, 'Sul', 100); (4, 'Sul', 100); (5, 'Norte', 50); (6, 'Leste', 50); (7, 'Leste', 150). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "28,57",
+            "100",
+            "102,86",
+            "200"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [150, 50]; AVG = 100. El valor correcto es 100. Los demás valores provienen de errores comunes de razonamiento: 102,86 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 28,57 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 200 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f6049160-9760-1749-65bd-34a7cff4ecc9",
+      "source_hash": "48d41ad3a5ea5ae0a9495be51b627e85",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_sum_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 150); (2, 'Sul', 80); (3, 'Sul', 150); (4, 'Norte', 200); (5, 'Leste', 100); (6, 'Leste', 100); (7, 'Norte', 150). Qual é o resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+        "options": [
+          "230",
+          "2",
+          "150",
+          "930"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Sul': valores [80, 150]; SUM = 230. O valor correto é 230. Os demais valores vêm de erros comuns de raciocínio: 930 resulta de quem somou todas as linhas, ignorando o filtro WHERE; 2 resulta de quem contou as linhas em vez de somar os valores; 150 resulta de quem tomou o maior valor em vez da soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 150); (2, 'Sul', 80); (3, 'Sul', 150); (4, 'Norte', 200); (5, 'Leste', 100); (6, 'Leste', 100); (7, 'Norte', 150). What is the result of SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "230",
+            "2",
+            "150",
+            "930"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Sul': values [80, 150]; SUM = 230. The correct value is 230. The other values result from common reasoning errors: 930 comes from someone who summed all rows, ignoring the WHERE filter; 2 comes from someone who counted the rows instead of summing the values; 150 comes from someone who took the maximum value instead of the sum. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 150); (2, 'Sul', 80); (3, 'Sul', 150); (4, 'Norte', 200); (5, 'Leste', 100); (6, 'Leste', 100); (7, 'Norte', 150). ¿Cuál es el resultado de SELECT SUM(valor) FROM vendas WHERE regiao = 'Sul'?",
+          "options": [
+            "230",
+            "2",
+            "150",
+            "930"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Sul': valores [80, 150]; SUM = 230. El valor correcto es 230. Los demás valores provienen de errores comunes de razonamiento: 930 resulta de quien sumó todas las filas, ignorando el filtro WHERE; 2 resulta de quien contó las filas en lugar de sumar los valores; 150 resulta de quien tomó el valor máximo en lugar de la suma. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f9ba5c6c-2bd3-5966-64d1-2316e87926d8",
+      "source_hash": "a43f2596b5a130235b63e42d026e6040",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "sql_avg_region",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela vendas(id, regiao, valor) contém as linhas: (1, 'Leste', 80); (2, 'Sul', 50); (3, 'Norte', 100); (4, 'Sul', 200); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Sul', 80). Qual é o resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+        "options": [
+          "150",
+          "42,86",
+          "300",
+          "118,57"
+        ],
+        "explanation": "Resolução: Linhas com regiao = 'Norte': valores [100, 200]; AVG = 150. O valor correto é 150. Os demais valores vêm de erros comuns de raciocínio: 118,57 resulta de quem calculou a média de toda a tabela, ignorando o filtro WHERE; 42,86 resulta de quem dividiu a soma filtrada pelo total de linhas da tabela; 300 resulta de quem informou a soma em vez da média. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table vendas(id, regiao, valor) contains the following rows: (1, 'Leste', 80); (2, 'Sul', 50); (3, 'Norte', 100); (4, 'Sul', 200); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Sul', 80). What is the result of SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "150",
+            "42.86",
+            "300",
+            "118.57"
+          ],
+          "explanation": "Solution: Rows with regiao = 'Norte': values [100, 200]; AVG = 150. The correct value is 150. The other values result from common reasoning errors: 118.57 comes from someone who calculated the average of the entire table, ignoring the WHERE filter; 42.86 comes from someone who divided the filtered sum by the total number of table rows; 300 comes from someone who reported the sum instead of the average. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla ventas (vendas(id, regiao, valor)) contiene las siguientes filas: (1, 'Leste', 80); (2, 'Sul', 50); (3, 'Norte', 100); (4, 'Sul', 200); (5, 'Leste', 120); (6, 'Norte', 200); (7, 'Sul', 80). ¿Cuál es el resultado de SELECT AVG(valor) FROM vendas WHERE regiao = 'Norte'?",
+          "options": [
+            "150",
+            "42,86",
+            "300",
+            "118,57"
+          ],
+          "explanation": "Resolución: Filas con regiao = 'Norte': valores [100, 200]; AVG = 150. El valor correcto es 150. Los demás valores provienen de errores comunes de razonamiento: 118,57 resulta de quien calculó la media de toda la tabla, ignorando el filtro WHERE; 42,86 resulta de quien dividió la suma filtrada entre el número total de filas de la tabla; 300 resulta de quien indicó la suma en lugar de la media. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}

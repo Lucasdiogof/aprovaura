@@ -1,0 +1,485 @@
+{
+  "batch_id": "work-portugues-01",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 11,
+  "translations_count": 22,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "01035cc4-a868-ac77-3c28-25d027334479",
+      "source_hash": "4e49a5fdfa513df4b1d477cc6478cc4f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Assinale a frase em que 'meio' e 'meia' estão empregados de acordo com a norma-padrão.",
+        "options": [
+          "Ela chegou meio cansada à reunião das duas e meio.",
+          "Ela chegou meia cansada à reunião das duas e meia.",
+          "Ela chegou meio cansada à reunião das duas e meia.",
+          "Ela chegou meia cansada à reunião das duas e meio."
+        ],
+        "explanation": "Antes de adjetivo, 'meio' é advérbio ('um tanto') e fica invariável: 'meio cansada'. Já em 'duas e meia', 'meia' é numeral que concorda com 'hora' subentendida. As alternativas erram ao flexionar o advérbio, ao deixar o numeral no masculino, ou ao cometer os dois equívocos."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence in which “meio” and “meia” are used in accordance with standard Brazilian Portuguese.",
+          "options": [
+            "Ela chegou meio cansada à reunião das duas e meio.",
+            "Ela chegou meia cansada à reunião das duas e meia.",
+            "Ela chegou meio cansada à reunião das duas e meia.",
+            "Ela chegou meia cansada à reunião das duas e meio."
+          ],
+          "explanation": "Before an adjective, “meio” is an adverb meaning “somewhat” and does not change form, as in “meio cansada.” In “duas e meia,” however, “meia” is a numeral that agrees with the implied noun “hora.” The other options incorrectly inflect the adverb, leave the numeral in the masculine form, or make both mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en la que “meio” y “meia” se emplean de acuerdo con la norma estándar del portugués brasileño.",
+          "options": [
+            "Ela chegou meio cansada à reunião das duas e meio.",
+            "Ela chegou meia cansada à reunião das duas e meia.",
+            "Ela chegou meio cansada à reunião das duas e meia.",
+            "Ela chegou meia cansada à reunião das duas e meio."
+          ],
+          "explanation": "Ante un adjetivo, “meio” es un adverbio que significa “un tanto” y no cambia de forma, como en “meio cansada”. En “duas e meia”, en cambio, “meia” es un numeral que concuerda con el sustantivo implícito “hora”. Las demás opciones flexionan el adverbio, dejan el numeral en masculino o cometen ambos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "3028ae7d-25d2-975b-3550-848c391ed362",
+      "source_hash": "9bba2cf2c5f61ac151e662bf1f0996d6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase em que 'mesmo' e 'obrigado' concordam de acordo com a norma-padrão.",
+        "options": [
+          "Elas mesmo prepararam o jantar e disseram: 'Muito obrigadas'.",
+          "Elas mesmas prepararam o jantar e disseram: 'Muito obrigado'.",
+          "Elas mesmo prepararam o jantar e disseram: 'Muito obrigado'.",
+          "Elas mesmas prepararam o jantar e disseram: 'Muito obrigadas'."
+        ],
+        "explanation": "'Mesmo', com valor de reforço, concorda com o pronome ('elas mesmas'). 'Obrigado' é adjetivo e concorda com quem fala; sendo mulheres, 'obrigadas'. As outras frases mantêm um dos dois ou ambos no masculino singular."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence in which “mesmo” and “obrigado” agree correctly in standard Brazilian Portuguese.",
+          "options": [
+            "Elas mesmo prepararam o jantar e disseram: 'Muito obrigadas'.",
+            "Elas mesmas prepararam o jantar e disseram: 'Muito obrigado'.",
+            "Elas mesmo prepararam o jantar e disseram: 'Muito obrigado'.",
+            "Elas mesmas prepararam o jantar e disseram: 'Muito obrigadas'."
+          ],
+          "explanation": "When “mesmo” is used for emphasis, it agrees with the pronoun, as in “elas mesmas.” “Obrigado” is an adjective that agrees with the speaker. Because the speakers are women, the form is “obrigadas.” The other sentences leave one or both words in the masculine singular."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en la que “mesmo” y “obrigado” concuerdan según la norma estándar del portugués brasileño.",
+          "options": [
+            "Elas mesmo prepararam o jantar e disseram: 'Muito obrigadas'.",
+            "Elas mesmas prepararam o jantar e disseram: 'Muito obrigado'.",
+            "Elas mesmo prepararam o jantar e disseram: 'Muito obrigado'.",
+            "Elas mesmas prepararam o jantar e disseram: 'Muito obrigadas'."
+          ],
+          "explanation": "“Mesmo”, cuando se usa para dar énfasis, concuerda con el pronombre, como en “elas mesmas”. “Obrigado” es un adjetivo que concuerda con quien habla. Como las hablantes son mujeres, corresponde “obrigadas”. Las demás oraciones dejan una de las dos palabras, o ambas, en masculino singular."
+        }
+      ]
+    },
+    {
+      "question_id": "485408e3-ab4f-cdb7-c505-edb4b3960361",
+      "source_hash": "81e9cbc22c525708453a2f253328cb30",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Assinale a frase que obedece à norma-padrão quanto aos adjetivos de cor.",
+        "options": [
+          "Comprei camisas azuis-marinhos e saias verde-claras.",
+          "Comprei camisas azul-marinho e saias verde-claras.",
+          "Comprei camisas azul-marinho e saias verdes-claras.",
+          "Comprei camisas azuis-marinho e saias verdes-claras."
+        ],
+        "explanation": "Cor formada por cor + substantivo (azul-marinho) fica invariável; cor composta de dois adjetivos (verde-clara) varia apenas o último elemento. As demais frases flexionam os dois elementos ou pluralizam o primeiro, o que a norma não admite."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence whose color adjectives follow standard Brazilian Portuguese.",
+          "options": [
+            "Comprei camisas azuis-marinhos e saias verde-claras.",
+            "Comprei camisas azul-marinho e saias verde-claras.",
+            "Comprei camisas azul-marinho e saias verdes-claras.",
+            "Comprei camisas azuis-marinho e saias verdes-claras."
+          ],
+          "explanation": "A compound color adjective formed by a color and a noun, such as “azul-marinho,” does not change form. In a compound formed by two adjectives, such as “verde-clara,” only the last element changes form. The other sentences inflect both elements or make the first element plural, which the standard does not allow."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración cuyos adjetivos de color se ajustan a la norma estándar del portugués brasileño.",
+          "options": [
+            "Comprei camisas azuis-marinhos e saias verde-claras.",
+            "Comprei camisas azul-marinho e saias verde-claras.",
+            "Comprei camisas azul-marinho e saias verdes-claras.",
+            "Comprei camisas azuis-marinho e saias verdes-claras."
+          ],
+          "explanation": "Un adjetivo de color formado por un color y un sustantivo, como “azul-marinho”, es invariable. En un adjetivo compuesto por dos adjetivos, como “verde-clara”, solo se flexiona el último elemento. Las demás oraciones flexionan ambos elementos o pluralizan el primero, algo que la norma no admite."
+        }
+      ]
+    },
+    {
+      "question_id": "4f00d1f4-7e35-98b5-3b1a-cd901830c544",
+      "source_hash": "ec63fc144512de5ea8f3e233026f2b1e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase que obedece à norma-padrão quanto à concordância nominal.",
+        "options": [
+          "É necessárias a presença dos responsáveis na reunião.",
+          "É necessário a presença dos responsáveis na reunião.",
+          "São necessário a presença dos responsáveis na reunião.",
+          "É necessária a presença dos responsáveis na reunião."
+        ],
+        "explanation": "Quando o sujeito vem determinado por artigo, o adjetivo concorda com ele: 'a presença' pede 'necessária', e 'é' fica no singular. As outras frases deixam o adjetivo no masculino, concordam em plural com o verbo ou com 'responsáveis', ignorando o núcleo do sujeito."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence that follows the rules of nominal agreement in standard Brazilian Portuguese.",
+          "options": [
+            "É necessárias a presença dos responsáveis na reunião.",
+            "É necessário a presença dos responsáveis na reunião.",
+            "São necessário a presença dos responsáveis na reunião.",
+            "É necessária a presença dos responsáveis na reunião."
+          ],
+          "explanation": "When the subject is specified by an article, the adjective agrees with it. “A presença” requires “necessária,” and “é” stays singular. The other sentences leave the adjective masculine or use plural agreement on the verb or with “responsáveis,” overlooking the head of the subject."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración que se ajusta a la norma estándar del portugués brasileño en cuanto a la concordancia nominal.",
+          "options": [
+            "É necessárias a presença dos responsáveis na reunião.",
+            "É necessário a presença dos responsáveis na reunião.",
+            "São necessário a presença dos responsáveis na reunião.",
+            "É necessária a presença dos responsáveis na reunião."
+          ],
+          "explanation": "Cuando el sujeto está determinado por un artículo, el adjetivo concuerda con él. “A presença” exige “necessária”, y “é” se mantiene en singular. Las demás oraciones dejan el adjetivo en masculino o usan el plural en el verbo o por concordancia con “responsáveis”, sin tener en cuenta el núcleo del sujeto."
+        }
+      ]
+    },
+    {
+      "question_id": "52e496b7-317c-8536-9d73-ccd35a5e59cf",
+      "source_hash": "3d7c5f9eb0b954d4b10202ee2a45584c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Está de acordo com a norma-padrão a frase:",
+        "options": [
+          "Seguem anexos os documentos solicitados pela diretoria.",
+          "É proibido a entrada de pessoas estranhas ao serviço aqui.",
+          "Segue anexo os documentos solicitados pela diretoria.",
+          "Ela ficou meia cansada depois da longa viagem de ônibus."
+        ],
+        "explanation": "\"Anexo\" é adjetivo e concorda com o substantivo a que se refere (\"os documentos\"), por isso \"anexos\"; o verbo também fica no plural. Por que as demais estão erradas: \"Segue anexo os documentos solicitados pela diretoria.\": \"Anexo\" tem de ir ao plural para concordar com \"documentos\", e o verbo \"segue\" não concorda com o sujeito plural. \"Ela ficou meia cansada depois da longa viagem de ônibus.\": \"Meio\", como advérbio de intensidade, é invariável: \"meio cansada\". \"É proibido a entrada de pessoas estranhas ao serviço aqui.\": Com artigo definido, o adjetivo concorda com o substantivo: \"É proibida a entrada\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which sentence follows standard Brazilian Portuguese?",
+          "options": [
+            "Seguem anexos os documentos solicitados pela diretoria.",
+            "É proibido a entrada de pessoas estranhas ao serviço aqui.",
+            "Segue anexo os documentos solicitados pela diretoria.",
+            "Ela ficou meia cansada depois da longa viagem de ônibus."
+          ],
+          "explanation": "“Anexo” is an adjective and agrees with the noun it modifies, “os documentos,” so it takes the form “anexos.” The verb is also plural. “Segue anexo os documentos solicitados pela diretoria.” is incorrect because “anexo” should be plural to agree with “documentos,” and “segue” does not agree with the plural subject. “Ela ficou meia cansada depois da longa viagem de ônibus.” is incorrect because “meio,” as an adverb of degree, does not change form: “meio cansada.” “É proibido a entrada de pessoas estranhas ao serviço aqui.” is incorrect because with a definite article the adjective agrees with the noun: “É proibida a entrada.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué oración se ajusta a la norma estándar del portugués brasileño?",
+          "options": [
+            "Seguem anexos os documentos solicitados pela diretoria.",
+            "É proibido a entrada de pessoas estranhas ao serviço aqui.",
+            "Segue anexo os documentos solicitados pela diretoria.",
+            "Ela ficou meia cansada depois da longa viagem de ônibus."
+          ],
+          "explanation": "“Anexo” es un adjetivo y concuerda con el sustantivo al que se refiere, “os documentos”, por lo que toma la forma “anexos”. El verbo también va en plural. “Segue anexo os documentos solicitados pela diretoria.” es incorrecta porque “anexo” debe ir en plural para concordar con “documentos”, y “segue” no concuerda con el sujeto plural. “Ela ficou meia cansada depois da longa viagem de ônibus.” es incorrecta porque “meio”, como adverbio de intensidad, es invariable: “meio cansada”. “É proibido a entrada de pessoas estranhas ao serviço aqui.” es incorrecta porque, cuando hay un artículo definido, el adjetivo concuerda con el sustantivo: “É proibida a entrada”."
+        }
+      ]
+    },
+    {
+      "question_id": "9804de34-ade2-01c1-95eb-20f9b2870e61",
+      "source_hash": "0c1f6007db20c2e4d29f218cbef627ee",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a norma-padrão, assinale a frase em que a concordância nominal está correta.",
+        "options": [
+          "Ela chegou meia cansada ao final da maratona de domingo passado.",
+          "Obrigada, disse o rapaz ao receber o presente das colegas de turma.",
+          "Seguem anexas as planilhas solicitadas pela diretoria financeira.",
+          "Era proibido a entrada de menores desacompanhados no salão de festas."
+        ],
+        "explanation": "Resposta correta («Seguem anexas as planilhas solicitadas pela diretoria financeira»): \"Anexo\" é adjetivo e concorda com o substantivo a que se refere: planilhas, logo \"anexas\". Por que as demais estão erradas: «Era proibido a entrada de menores desacompanhados no salão de festas»: com artigo (\"a entrada\"), \"proibido\" concorda com o substantivo: \"proibida\". «Ela chegou meia cansada ao final da maratona de domingo passado»: \"meio\", advérbio com sentido de \"um pouco\", é invariável: \"meio cansada\". «Obrigada, disse o rapaz ao receber o presente das colegas de turma»: \"obrigado\" concorda com quem agradece; sendo um rapaz, o correto é \"obrigado\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence whose nominal agreement is correct in standard Brazilian Portuguese.",
+          "options": [
+            "Ela chegou meia cansada ao final da maratona de domingo passado.",
+            "Obrigada, disse o rapaz ao receber o presente das colegas de turma.",
+            "Seguem anexas as planilhas solicitadas pela diretoria financeira.",
+            "Era proibido a entrada de menores desacompanhados no salão de festas."
+          ],
+          "explanation": "The correct answer is “Seguem anexas as planilhas solicitadas pela diretoria financeira.” “Anexo” is an adjective and agrees with the noun it modifies, “planilhas,” so the form is “anexas.” “Era proibido a entrada de menores desacompanhados no salão de festas” is incorrect because, with the article in “a entrada,” the adjective must agree with the noun, giving “proibida.” “Ela chegou meia cansada ao final da maratona de domingo passado” is incorrect because “meio” is an invariable adverb meaning “somewhat,” as in “meio cansada.” “Obrigada, disse o rapaz ao receber o presente das colegas de turma” is incorrect because “obrigado” agrees with the speaker. Since the speaker is a young man, the correct form is “obrigado.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración cuya concordancia nominal es correcta según la norma estándar del portugués brasileño.",
+          "options": [
+            "Ela chegou meia cansada ao final da maratona de domingo passado.",
+            "Obrigada, disse o rapaz ao receber o presente das colegas de turma.",
+            "Seguem anexas as planilhas solicitadas pela diretoria financeira.",
+            "Era proibido a entrada de menores desacompanhados no salão de festas."
+          ],
+          "explanation": "La respuesta correcta es “Seguem anexas as planilhas solicitadas pela diretoria financeira”. “Anexo” es un adjetivo y concuerda con el sustantivo al que se refiere, “planilhas”, por lo que la forma es “anexas”. “Era proibido a entrada de menores desacompanhados no salão de festas” es incorrecta porque, con el artículo de “a entrada”, el adjetivo debe concordar con el sustantivo y la forma es “proibida”. “Ela chegou meia cansada ao final da maratona de domingo passado” es incorrecta porque “meio” es un adverbio invariable que significa “un poco”, como en “meio cansada”. “Obrigada, disse o rapaz ao receber o presente das colegas de turma” es incorrecta porque “obrigado” concuerda con quien agradece. Como habla un muchacho, la forma correcta es “obrigado”."
+        }
+      ]
+    },
+    {
+      "question_id": "9ff6c0e5-f1d6-f22a-10bc-1129de1e61cd",
+      "source_hash": "a96fa457bffa4ba49208f9b72ab83a4a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância nominal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Assinale a frase que está de acordo com a norma-padrão quanto à concordância de 'anexo'.",
+        "options": [
+          "Seguem anexo as fotos do evento.",
+          "Seguem anexas as fotos do evento.",
+          "Segue anexas as fotos do evento.",
+          "Segue anexo as fotos do evento."
+        ],
+        "explanation": "'Anexo', como adjetivo, concorda com o substantivo a que se refere: 'fotos' pede 'anexas', e o verbo 'seguir' concorda com 'as fotos'. As demais frases deixam 'anexo' no masculino singular ou o verbo no singular diante de sujeito plural. A locução 'em anexo' seria invariável, mas não aparece aqui."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence in which “anexo” agrees according to standard Brazilian Portuguese.",
+          "options": [
+            "Seguem anexo as fotos do evento.",
+            "Seguem anexas as fotos do evento.",
+            "Segue anexas as fotos do evento.",
+            "Segue anexo as fotos do evento."
+          ],
+          "explanation": "As an adjective, “anexo” agrees with the noun it modifies. “Fotos” requires “anexas,” and the verb “seguir” agrees with “as fotos.” The other sentences leave “anexo” in the masculine singular or use a singular verb with a plural subject. The expression “em anexo” would be invariable, but it does not appear here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en que “anexo” concuerda de acuerdo con la norma estándar del portugués brasileño.",
+          "options": [
+            "Seguem anexo as fotos do evento.",
+            "Seguem anexas as fotos do evento.",
+            "Segue anexas as fotos do evento.",
+            "Segue anexo as fotos do evento."
+          ],
+          "explanation": "Como adjetivo, “anexo” concuerda con el sustantivo al que se refiere. “Fotos” exige “anexas”, y el verbo “seguir” concuerda con “as fotos”. Las demás oraciones dejan “anexo” en masculino singular o usan un verbo en singular con un sujeto plural. La locución “em anexo” sería invariable, pero no aparece aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "43ebe832-ddcf-48c4-b320-53d3f3f01912",
+      "source_hash": "a27ebadb307a49d1d0e392eedd8abfdb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância verbal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Assinale a frase em que a concordância com a expressão 'a gente' está de acordo com a norma-padrão.",
+        "options": [
+          "A gente chegaram cedo e conseguiram bons lugares.",
+          "A gente chegou cedo e conseguiu bons lugares.",
+          "A gente chegamos cedo e conseguiu bons lugares.",
+          "A gente chegamos cedo e conseguimos bons lugares."
+        ],
+        "explanation": "'A gente' equivale a 'nós', mas gramaticalmente é uma expressão de 3ª pessoa do singular e pede o verbo nessa forma: 'chegou', 'conseguiu'. Flexionar em 'chegamos' ou 'chegaram' ignora essa regra, e misturar singular e plural no mesmo período rompe a uniformidade."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence in which the verb agrees with “a gente” according to standard Brazilian Portuguese.",
+          "options": [
+            "A gente chegaram cedo e conseguiram bons lugares.",
+            "A gente chegou cedo e conseguiu bons lugares.",
+            "A gente chegamos cedo e conseguiu bons lugares.",
+            "A gente chegamos cedo e conseguimos bons lugares."
+          ],
+          "explanation": "“A gente” means the same as “nós,” but is grammatically third-person singular, so it takes singular verb forms such as “chegou” and “conseguiu.” Inflecting the verb as “chegamos” or “chegaram” ignores this rule. Mixing singular and plural in the same sentence makes the agreement inconsistent."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en que el verbo concuerda con “a gente” según la norma estándar del portugués brasileño.",
+          "options": [
+            "A gente chegaram cedo e conseguiram bons lugares.",
+            "A gente chegou cedo e conseguiu bons lugares.",
+            "A gente chegamos cedo e conseguiu bons lugares.",
+            "A gente chegamos cedo e conseguimos bons lugares."
+          ],
+          "explanation": "“A gente” equivale a “nós”, pero gramaticalmente es una expresión de tercera persona del singular y exige formas como “chegou” y “conseguiu”. Flexionar el verbo como “chegamos” o “chegaram” desconoce esta regla. Mezclar singular y plural en una misma oración rompe la uniformidad de la concordancia."
+        }
+      ]
+    },
+    {
+      "question_id": "63e56c45-ad12-c8aa-a373-89b91cb14d27",
+      "source_hash": "bd997297efb9cae315dd8c35218106d3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância verbal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+        "options": [
+          "Devem haver soluções simples para o problema das filas nos postos de saúde.",
+          "Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+          "Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+          "Houveram muitas reclamações sobre o atraso dos ônibus na avenida central."
+        ],
+        "explanation": "Resposta correta («Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura»): O verbo fazer, indicando tempo decorrido, é impessoal e fica na 3ª pessoa do singular: \"Faz dois anos\". Por que as demais estão erradas: «Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura»: \"dois anos\" não é sujeito; fazer indicando tempo é impessoal e não vai ao plural. «Devem haver soluções simples para o problema das filas nos postos de saúde»: haver com sentido de existir é impessoal e o auxiliar também fica no singular: \"Deve haver\". «Houveram muitas reclamações sobre o atraso dos ônibus na avenida central»: haver no sentido de existir é impessoal; o correto é \"Houve muitas reclamações\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the option whose subject–verb agreement follows standard Brazilian Portuguese.",
+          "options": [
+            "Devem haver soluções simples para o problema das filas nos postos de saúde.",
+            "Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+            "Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+            "Houveram muitas reclamações sobre o atraso dos ônibus na avenida central."
+          ],
+          "explanation": "The correct answer is “Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura.” The verb “fazer,” when it denotes elapsed time, is impersonal and stays in the third-person singular, “Faz dois anos.” “Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura” is incorrect because “dois anos” is not the subject and impersonal “fazer” does not take the plural. “Devem haver soluções simples para o problema das filas nos postos de saúde” is incorrect because “haver,” in the sense of “existir,” is impersonal and its auxiliary also stays in the singular, “Deve haver.” “Houveram muitas reclamações sobre o atraso dos ônibus na avenida central” is incorrect because “haver” in the sense of “existir” is impersonal, so the correct form is “Houve muitas reclamações.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la opción cuya concordancia verbal se ajusta a la norma estándar del portugués brasileño.",
+          "options": [
+            "Devem haver soluções simples para o problema das filas nos postos de saúde.",
+            "Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+            "Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura.",
+            "Houveram muitas reclamações sobre o atraso dos ônibus na avenida central."
+          ],
+          "explanation": "La respuesta correcta es “Faz dois anos que a biblioteca do bairro foi reformada pela prefeitura”. El verbo “fazer”, cuando indica tiempo transcurrido, es impersonal y va en tercera persona del singular, “Faz dois anos”. “Fazem dois anos que a biblioteca do bairro foi reformada pela prefeitura” es incorrecta porque “dois anos” no es el sujeto y el verbo impersonal “fazer” no se pone en plural. “Devem haver soluções simples para o problema das filas nos postos de saúde” es incorrecta porque “haver” con el sentido de “existir” es impersonal y el auxiliar también va en singular, “Deve haver”. “Houveram muitas reclamações sobre o atraso dos ônibus na avenida central” es incorrecta porque “haver” con el sentido de “existir” es impersonal, así que corresponde “Houve muitas reclamações”."
+        }
+      ]
+    },
+    {
+      "question_id": "70c70fe6-22cc-1810-eaec-b22bb4d2471f",
+      "source_hash": "1723e99a33325cd4c6686da2ac5d1058",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância verbal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual das frases a seguir respeita a norma-padrão quanto à concordância verbal?",
+        "options": [
+          "Fazem dois anos que a loja mudou de endereço.",
+          "Devem haver soluções simples para esse problema antigo.",
+          "Faz dois anos que a loja mudou de endereço.",
+          "Houveram muitos candidatos na primeira fase da seleção."
+        ],
+        "explanation": "\"Fazer\" indicando tempo decorrido é impessoal e fica na terceira pessoa do singular: \"Faz dois anos\". É a única frase sem desvio da norma. Por que as demais estão erradas: \"Fazem dois anos que a loja mudou de endereço.\": \"Fazem\" flexiona um verbo impessoal; \"dois anos\" não é sujeito. \"Houveram muitos candidatos na primeira fase da seleção.\": \"Haver\" no sentido de existir é impessoal: \"Houve muitos candidatos\". \"Devem haver soluções simples para esse problema antigo.\": Quando \"haver\" é impessoal, o verbo auxiliar também fica no singular: \"Deve haver soluções\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following sentences follows the rules of subject–verb agreement in standard Brazilian Portuguese?",
+          "options": [
+            "Fazem dois anos que a loja mudou de endereço.",
+            "Devem haver soluções simples para esse problema antigo.",
+            "Faz dois anos que a loja mudou de endereço.",
+            "Houveram muitos candidatos na primeira fase da seleção."
+          ],
+          "explanation": "“Fazer” is impersonal when it indicates elapsed time and stays in the third-person singular, “Faz dois anos.” It is the only sentence that follows the standard. “Fazem dois anos que a loja mudou de endereço.” is incorrect because “fazem” inflects an impersonal verb and “dois anos” is not the subject. “Houveram muitos candidatos na primeira fase da seleção.” is incorrect because “haver” is impersonal in the sense of “existir,” so it should be “Houve muitos candidatos.” “Devem haver soluções simples para esse problema antigo.” is incorrect because the auxiliary also stays singular when “haver” is impersonal, giving “Deve haver soluções.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes oraciones respeta la norma estándar del portugués brasileño en cuanto a la concordancia verbal?",
+          "options": [
+            "Fazem dois anos que a loja mudou de endereço.",
+            "Devem haver soluções simples para esse problema antigo.",
+            "Faz dois anos que a loja mudou de endereço.",
+            "Houveram muitos candidatos na primeira fase da seleção."
+          ],
+          "explanation": "“Fazer”, cuando indica tiempo transcurrido, es impersonal y se mantiene en tercera persona del singular, “Faz dois anos”. Es la única oración que respeta la norma. “Fazem dois anos que a loja mudou de endereço.” es incorrecta porque “fazem” flexiona un verbo impersonal y “dois anos” no es el sujeto. “Houveram muitos candidatos na primeira fase da seleção.” es incorrecta porque “haver”, con el sentido de “existir”, es impersonal y corresponde “Houve muitos candidatos”. “Devem haver soluções simples para esse problema antigo.” es incorrecta porque, cuando “haver” es impersonal, el auxiliar también queda en singular, de modo que corresponde “Deve haver soluções”."
+        }
+      ]
+    },
+    {
+      "question_id": "79ac5876-55eb-1355-694d-d90ac6a65554",
+      "source_hash": "f94558bd6854949f5747a5a42e1db8c6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Concordância verbal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase em que o verbo concorda adequadamente com a norma-padrão.",
+        "options": [
+          "Existe várias razões para o adiamento.",
+          "Fazem dez anos que não nos vemos.",
+          "Haviam muitas pessoas na fila do banco.",
+          "Faz dez anos que não nos vemos."
+        ],
+        "explanation": "'Fazer' indicando tempo decorrido é impessoal e fica na 3ª pessoa do singular. Com 'haver' no sentido de existir, o verbo também é impessoal (havia, não 'haviam'). 'Existe' deveria concordar com 'várias razões': 'existem'."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence that uses correct verb agreement in standard Brazilian Portuguese.",
+          "options": [
+            "Existe várias razões para o adiamento.",
+            "Fazem dez anos que não nos vemos.",
+            "Haviam muitas pessoas na fila do banco.",
+            "Faz dez anos que não nos vemos."
+          ],
+          "explanation": "When “fazer” indicates elapsed time, it is impersonal and remains in the third-person singular. “Haver” in the sense of “existir” is also impersonal, so the correct form is “havia” instead of “haviam.” “Existe” should agree with “várias razões” and take the form “existem.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en que el verbo concuerda de acuerdo con la norma estándar del portugués brasileño.",
+          "options": [
+            "Existe várias razões para o adiamento.",
+            "Fazem dez anos que não nos vemos.",
+            "Haviam muitas pessoas na fila do banco.",
+            "Faz dez anos que não nos vemos."
+          ],
+          "explanation": "“Fazer”, cuando indica tiempo transcurrido, es impersonal y se mantiene en tercera persona del singular. “Haver” con el sentido de “existir” también es impersonal, por lo que corresponde “havia” y no “haviam”. “Existe” debería concordar con “várias razões” y tomar la forma “existem”."
+        }
+      ]
+    }
+  ]
+}

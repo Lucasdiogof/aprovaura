@@ -1,0 +1,332 @@
+{
+  "round": "work-04",
+  "project": "cesuqfgrtcitatxvokez",
+  "validated_at": "2026-12-02T17:29:19.219Z",
+  "question_count": 91,
+  "dry": [
+    {
+      "considered": 64,
+      "eligible": 64,
+      "excluded": null
+    },
+    {
+      "considered": 27,
+      "eligible": 27,
+      "excluded": null
+    }
+  ],
+  "batches": [
+    {
+      "batch": "chatgpt-work-L020_inclusiva-01",
+      "source_blob_sha": "e678a74ebf231af11b475f107fab71a5b8cb84fa",
+      "review": "Revisão independente pelo agente Gestão. Revisou fidelidade EN/ES e referências à LBI e LDB. Aprovou os 15 itens.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 15,
+      "source_hashes": {
+        "02f19120-1889-7314-3f75-1a80e2c76b58": "dcb713b04aeb7fc7dbdb16c108c292fe",
+        "1c777ddd-8e9a-0b22-3dc2-f06813de6553": "853dc1ddd2eb67f30a08a486d29c6c2b",
+        "35dd9587-8835-42d2-bedb-f9d5748bc433": "1113228a09f6e4f734fab75347b8b4c5",
+        "57e697bb-10d0-df6e-7187-08c3a88279bb": "1aec0ba1128d5c45d5deb7fd180019ab",
+        "5ea637d1-1a5b-9542-7816-52124d43372f": "e410ee0129725b1f373b63bb4dcb2aa5",
+        "69ad0364-eb5d-a9b0-9fc5-9242908d4688": "77e41a1c3d56a20dd7f46562c797c757",
+        "6a331868-19ac-ac43-ff7e-97300ccc2200": "c94cf037b328f938048d62f97db54739",
+        "70c93d61-6c5d-e867-48ee-f8e63c4ee926": "a30c6a7c9c8081b5f6e01bfe53d75d28",
+        "a684a29f-1a98-59a7-3e22-980f32b1508d": "87c27b06049410b966a25656a6894460",
+        "bdda9944-edc7-53fa-6e23-c4d92d67254a": "24fa201f2b1e76e2db9aca7289f911ad",
+        "cef8bf93-e2fc-b217-cd32-2790a2fb0a50": "89669441334a18801b470ef59ece1e7a",
+        "e25f94c5-5172-36e9-bad7-73c33de82fe3": "3d38da74f0fe055472057c34f2c58547",
+        "f30e7986-8320-28e4-504b-5ba804af6cda": "c1bffb27a304cf97a5911d3df1685ee6",
+        "fb2cd30c-9408-1e28-9cbd-816021896d30": "7220a796ff0e3ef71a6263b9155cb9e9",
+        "fc20fd43-bf2e-b782-91cf-90e15c2570fd": "50b3409a3d37e6c61f8ec34ecedebc91"
+      }
+    },
+    {
+      "batch": "work-familias-logica-02",
+      "source_blob_sha": "88437c34124e0b6c89d8efb365ff51389196dc43",
+      "review": "Revisão independente pelo agente Tecnologia. Conferiu idiomas, reconstrução de hipóteses, gabaritos, ordem, cálculos e MD5.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 10,
+      "source_hashes": {
+        "0816bec4-ee04-9430-dd1b-b6879e7683ae": "fe704b22a516ab9efede094d3e29d84e",
+        "0ee8648b-1b44-a2ad-cfc2-289bf6f1aba8": "b980e561b38a60bff3b52d4d53d320d6",
+        "12986a76-c748-d9c3-5deb-88a2a5ca6657": "1874d287afab92a86680c424abb49a39",
+        "54962193-b265-2004-17ec-bfcb9b76e4ce": "87ddd5eb99be26aa7ec12a4b11f0f97d",
+        "8bad34d8-0787-f543-7200-173cea78ccac": "bf0698ab6f895ba3496c96295036959c",
+        "8e931106-c4d5-ecde-d4d0-9a56e7305b0a": "48c1add7efe9427116320a536a9cead9",
+        "9b5a3adc-72c9-513d-39c1-3a279a34249a": "287880ac71fe79af00987795a0efa925",
+        "a20ce53f-accc-f6f1-f893-d6b56d1bba9f": "22a0ec80e2fccbae9007b14fa4b01cd0",
+        "d70ffe83-e2ff-cde4-f691-4a8d14d03d5c": "262574a4addc68098754b54b3c9e75f5",
+        "e31072cf-edd8-a18d-70fe-97fb52e69b63": "e34d4630e275019be64df874c1ab8edb"
+      }
+    },
+    {
+      "batch": "work-tech-db-b",
+      "source_blob_sha": "9a542a4406c4f810466a5ebee1590b49003d00c6",
+      "review": "Revisão independente pelo coordenador. Recalculou os resultados SQL e conferiu todos os enunciados, alternativas e explicações EN/ES. Preservou exemplos de SQL e nomes de colunas.",
+      "observations": [],
+      "held": {},
+      "source_skips": [
+        {
+          "id": "dffdc203-ff4a-3f6b-6ca4-b80b5ead7d0c",
+          "reason": "O enunciado pede acessos a nós, mas a solução conta arestas e omite o nó raiz."
+        },
+        {
+          "id": "f9d575a3-f1a1-5d49-8690-e9fe06cc2edd",
+          "reason": "O enunciado pede acessos a nós, mas a solução conta arestas e omite o nó raiz."
+        }
+      ],
+      "adjustments": [],
+      "question_count": 11,
+      "source_hashes": {
+        "a8418fcb-1f4b-6911-ce52-3821d8067bb7": "93def389efb17b86ee3aede50a1bf4f7",
+        "b99a4649-ccff-e216-1fa1-855d5311ba1c": "f5db1a039623ef563e5b979dc172e517",
+        "babe3c35-b810-898d-91ce-d01f9db9f31f": "88cadc0fca0b6382f2bd4f375eb528c1",
+        "c09e6e21-201e-0322-08b8-110fdb288b84": "1a13c2066c184760ed1b1d90bcbc9687",
+        "c7206f95-e8ae-82a7-25b0-0d7d835be387": "053fe9b40a91bad661df785dffaaa6cc",
+        "c8eb7882-3fe1-8982-7b59-04b22b6c0ff9": "f28c73685fc607a085662f0f3cc8fea0",
+        "d4a41d05-077e-d35b-3d07-666cacf020f6": "49a7e1cdfbabe6dfc0b500cd434d63a4",
+        "e4d0ee59-91fa-2f1d-2a9a-177268997979": "9cc9d1c2c181e631c1888a4c4da8d9a0",
+        "e8b29628-3e33-29bd-b01b-e021ff773fad": "e1a51fc6c9939a9581718d607f8dcbb8",
+        "e92d7a6b-ff5d-634c-bb65-0f145f555351": "91d1638f5a2a33d335aa0c9ddd49618d",
+        "f3e4bf15-8b39-ab77-0513-7caeaa7c0b37": "9457ee01a182eceade200fcc14eb8ea7"
+      }
+    },
+    {
+      "batch": "work-tech-l20-c",
+      "source_blob_sha": "d5f538c592280d1dd263b668b3e0708598df52da",
+      "review": "Revisão independente por agente de Idiomas. Conferiu fidelidade e escopo defensivo e conceitual. Ajustes de idioma aplicados pelo coordenador.",
+      "observations": [],
+      "held": {},
+      "source_skips": [
+        {
+          "id": "21130fd0-77c2-8d3e-fd05-783f30e1ca4d",
+          "reason": "Instrução operacional sobre evasão de bloqueio de autenticação no enunciado; manter fora da tradução automatizada."
+        }
+      ],
+      "adjustments": [
+        {
+          "question_id": "0291ee82-ed44-1cd0-2acc-92c9ecb1b258",
+          "locale": "en",
+          "field": "option:1",
+          "before": "send massive traffic",
+          "after": "send large volumes of traffic"
+        },
+        {
+          "question_id": "106756e6-13b3-56e8-f1f0-c294598e4289",
+          "locale": "en",
+          "field": "explanation",
+          "before": "causes advertising annoyance",
+          "after": "displays intrusive ads"
+        },
+        {
+          "question_id": "6192588f-e4e5-c904-1acc-80297f55b29d",
+          "locale": "es",
+          "field": "option:0",
+          "before": "procesar y codificar en la salida",
+          "after": "sanear y codificar al generar la salida"
+        },
+        {
+          "question_id": "deeaf4e0-17a4-cfa3-e0ec-f8c408afb790",
+          "locale": "en",
+          "field": "prompt",
+          "before": "while the fix is not released",
+          "after": "until a fix is released"
+        }
+      ],
+      "question_count": 12,
+      "source_hashes": {
+        "002e0892-a71d-4f09-f4d7-e719269405aa": "ebf978834d89d6aa1f62c311635991be",
+        "0291ee82-ed44-1cd0-2acc-92c9ecb1b258": "40c0aec9b08bb6d00b133710c0fbf13d",
+        "0fe9b038-cec2-a0a6-54d9-ba06db122e1b": "eeb6f6bead7cdf2230a5c12c12c76420",
+        "106756e6-13b3-56e8-f1f0-c294598e4289": "d1c67037b28d64c70509fc2b762e2fc8",
+        "217ce793-2c53-e093-2b16-0df86a4a18f7": "2f994bc4236840dc869817787d22ba22",
+        "45ad4e55-c86c-afb5-1884-d8023baf169c": "b8b4da0e3d29e7666ed6bbaec46b089e",
+        "4e081f2c-f228-776c-ab52-616ba56efd9b": "e9046c63760639b0e78aec91067098db",
+        "6192588f-e4e5-c904-1acc-80297f55b29d": "5a50b45be623ca6a4f055971bc0f238b",
+        "7ed91bd9-fdd5-bf6e-2bea-e68ac6e0e5fc": "7ded6ea10c57c53ea62c16b43af4610e",
+        "9d42f1cb-4e73-f724-1f62-d4b0d677d785": "f097fd66ddb394c0f404329adc3c1c3f",
+        "be175901-14e3-95e9-33a6-44c07f23ecf1": "777f6abcdf0383ff438db370dd294bad",
+        "deeaf4e0-17a4-cfa3-e0ec-f8c408afb790": "b12bee04d3b343b3d4f4ae12bd7b14af"
+      }
+    },
+    {
+      "batch": "work-draft-auditoria-01",
+      "source_blob_sha": "56b4152e711632997bf14cfa4160356360a7f31c",
+      "review": "Revisão independente por agente de Direito. Conferiu as 13 questões e respectivos gabaritos, alternativas e explicações. Ajustes terminológicos e de clareza aplicados pelo coordenador.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [
+        {
+          "question_id": "2866499b-3400-88ab-9189-a7b177a7027a",
+          "locale": "en",
+          "field": "explanation",
+          "before": "Its significance depends on materiality and the nature of the issue.",
+          "after": "Nor is the issue automatically immaterial. Its significance depends on materiality and the nature of the issue."
+        },
+        {
+          "question_id": "2d6a8ecb-f98d-23c0-6d92-9453907278a7",
+          "locale": "en",
+          "field": "prompt",
+          "before": ", without drawing a conclusion about how it operates or taking responsibility for the final decision.",
+          "after": ". The internal audit unit does not draw a conclusion about how the workflow operates or assume responsibility for the final decision."
+        },
+        {
+          "question_id": "2d6a8ecb-f98d-23c0-6d92-9453907278a7",
+          "locale": "es",
+          "field": "prompt",
+          "before": ", sin emitir una conclusión sobre su funcionamiento ni asumir la decisión final.",
+          "after": ". La unidad no emite una conclusión sobre el funcionamiento del flujo ni asume la decisión final."
+        },
+        {
+          "question_id": "96d4ae2b-150b-002c-98a2-236fa4570d8f",
+          "locale": "es",
+          "field": "option:1",
+          "before": "puede limitar su acceso",
+          "after": "puede limitar el acceso a ellos"
+        },
+        {
+          "question_id": "a5963406-c81d-91a5-684f-79e54d085352",
+          "locale": "en",
+          "field": "explanation",
+          "before": "they are reviewing their own work and may be less critical of their own mistakes",
+          "after": "this is self-review, and they may be less critical of their own mistakes"
+        },
+        {
+          "question_id": "c8ece48d-a086-c31a-5425-53fe13c81ab1",
+          "locale": "es",
+          "field": "option:2",
+          "before": "procedimientos acordados",
+          "after": "procedimientos previamente acordados"
+        },
+        {
+          "question_id": "c949f343-3d82-5e18-5bad-c9e69b1ef8a8",
+          "locale": "en",
+          "field": "explanation",
+          "before": "obtain reasonable assurance regarding material misstatements, whether due to error or fraud",
+          "after": "obtain reasonable assurance that the financial statements are free of material misstatement, whether due to error or fraud"
+        },
+        {
+          "question_id": "c949f343-3d82-5e18-5bad-c9e69b1ef8a8",
+          "locale": "es",
+          "field": "explanation",
+          "before": "obtener seguridad razonable respecto de las incorrecciones materiales, ya se deban a error o a fraude",
+          "after": "obtener una seguridad razonable de que los estados financieros están libres de incorrecciones materiales, ya se deban a error o a fraude"
+        }
+      ],
+      "question_count": 13,
+      "source_hashes": {
+        "05eb2ec5-5d9b-25b1-d5d0-05e986fe8f4b": "dea05ad42c43cc0af356bfc2d157d0ef",
+        "1be6d7d5-cbd3-9cf4-072f-9cb7d47e2702": "984b610e6304530314e7adb4b6eb5b7d",
+        "22027c03-2b0a-50fe-46b0-64ee09ffb643": "e6ee278823c90bdfd496f2a00dda1d24",
+        "2866499b-3400-88ab-9189-a7b177a7027a": "10d2958c09f6c79d57f4fcedd2e2a1bd",
+        "2d6a8ecb-f98d-23c0-6d92-9453907278a7": "e060a97cfcbe05a97c9317f891c67392",
+        "63bab2bc-03f1-9c0b-8d17-ab85b20edd2a": "efd68e1f1604a732390775267f36a364",
+        "6a07d37e-cfb3-86ed-7014-5eb72cf8ee31": "33df18011df4ac9e740a72947b56af73",
+        "8e097e32-8a34-a2ac-993c-262f8fc92f6a": "c5953c3957f1d7b61437f1aabe1f7a9e",
+        "96d4ae2b-150b-002c-98a2-236fa4570d8f": "6f555a2da6079ecb57a527d09b8ae9d9",
+        "a5963406-c81d-91a5-684f-79e54d085352": "a7d98d6049ae8a9835151078e55fbced",
+        "c71a0871-adf0-0178-58e5-ee0f55b714a6": "3cab598c716e3107b56a3fa504eef731",
+        "c8ece48d-a086-c31a-5425-53fe13c81ab1": "9ea05b970b843e3a93e430a610984326",
+        "c949f343-3d82-5e18-5bad-c9e69b1ef8a8": "72a13f998900b20c49df942f84137fbf"
+      }
+    },
+    {
+      "batch": "chatgpt-work-L021_pedagogia-01",
+      "source_blob_sha": "66066e2fdb44b4b456bc358c596bcf31f035d373",
+      "review": "Revisão independente por agente de Idiomas. Terminologia pedagógica, gabarito, referências LDB e Saeb e média ponderada conferidos.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 12,
+      "source_hashes": {
+        "087b083c-458a-1994-d9b2-c937e089504b": "351083b9e829d1ce5e0955cea636df3d",
+        "1a52aaa4-f3d2-f20c-c0ab-c5ab5d84f9a6": "51c60c7f07fe1a8074da046e7d4fa81b",
+        "254cf3a3-7853-be52-130b-96ab38abd06d": "58dc262b1b59d052de55c6a928678ec6",
+        "26355d6e-8152-0f29-0d4f-75ae447e0ba9": "8ecb6b3d3d875626d495ba301903ead1",
+        "33d3d27e-8fde-7d0d-b346-729c84fdaa1b": "1ee9daefa79c9f63a74b3b05add9c04c",
+        "39e3c8df-04dc-33ae-390d-ab90a2e414df": "cdd8643d1eef29b54191be72c8431cea",
+        "45a3ee0b-3183-3760-caab-0d2318988313": "af1e19840dd610bf86c2f05a8b79d0b5",
+        "4e93273f-4316-5116-17c0-0d71aebcc166": "56182085c21b27daa8c268d38d7305b5",
+        "50ced0d3-3351-ab4d-1018-bf916bbe8ec7": "e5aa1d498b1d8a308083287fd3772348",
+        "66635f00-3840-9755-1d53-89ff85e683aa": "fd3ff561305f833b422f1460eec0b780",
+        "6de87ec3-1e20-cb2a-54f7-0a341ee2abad": "7eb2f8b673d6ee34a9a5256ba1a3d8f5",
+        "6df1f7f7-8063-be37-2753-f25cb284f3a6": "a2224b703e6dbe8e311d79a56bfff8e1"
+      }
+    },
+    {
+      "batch": "work-portugues-01",
+      "source_blob_sha": "1fc2ede5d98b38db27dd5602641d3f181ac20ff7",
+      "review": "Revisão independente pelo coordenador. Conferiu instruções localizadas, preservação de expressões e opções cujo objeto é o português, concordância, ortografia e explicações completas.",
+      "observations": [],
+      "held": {
+        "485408e3-ab4f-cdb7-c505-edb4b3960361": "Azul-marinho é invariável, mas a justificativa do original o trata como caso regular da composição por cor e substantivo. Referência: TRF3, Concordância nominal (II), https://www.trf3.jus.br/emag/emagconecta/conexaoemag-lingua-portuguesa/concordancia-nominal-ii."
+      },
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 10,
+      "source_hashes": {
+        "01035cc4-a868-ac77-3c28-25d027334479": "4e49a5fdfa513df4b1d477cc6478cc4f",
+        "3028ae7d-25d2-975b-3550-848c391ed362": "9bba2cf2c5f61ac151e662bf1f0996d6",
+        "4f00d1f4-7e35-98b5-3b1a-cd901830c544": "ec63fc144512de5ea8f3e233026f2b1e",
+        "52e496b7-317c-8536-9d73-ccd35a5e59cf": "3d7c5f9eb0b954d4b10202ee2a45584c",
+        "9804de34-ade2-01c1-95eb-20f9b2870e61": "0c1f6007db20c2e4d29f218cbef627ee",
+        "9ff6c0e5-f1d6-f22a-10bc-1129de1e61cd": "a96fa457bffa4ba49208f9b72ab83a4a",
+        "43ebe832-ddcf-48c4-b320-53d3f3f01912": "a27ebadb307a49d1d0e392eedd8abfdb",
+        "63e56c45-ad12-c8aa-a373-89b91cb14d27": "bd997297efb9cae315dd8c35218106d3",
+        "70c70fe6-22cc-1810-eaec-b22bb4d2471f": "1723e99a33325cd4c6686da2ac5d1058",
+        "79ac5876-55eb-1355-694d-d90ac6a65554": "f94558bd6854949f5747a5a42e1db8c6"
+      }
+    },
+    {
+      "batch": "work-portugues-02",
+      "source_blob_sha": "4da919ad1e7870a09a6876334a99ec942647452d",
+      "review": "Revisão independente pelo coordenador. Conferiu instruções localizadas, preservação de expressões e opções cujo objeto é o português, concordância, ortografia e explicações completas.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 5,
+      "source_hashes": {
+        "635fa1b8-98bf-a68a-1b39-e29a9999d4a6": "857feb73afb43d381076d73dc754d15f",
+        "7131fec2-98fd-6a61-2335-b9bd5d3b7643": "a8892c0a2816cb285d058301233ccc3c",
+        "bae31bbc-e360-3f69-c57a-3c03bc2631a2": "3d34bff6ca5fe314d841967677d462c9",
+        "bed678a8-0fc3-3e73-2286-b1ea56560382": "a2b91aeccf77da92180667a9a7515ad5",
+        "c6a8f80f-eeb0-7220-23fb-b6b7a4d228bd": "966de905191c589cae76585af77f2953"
+      }
+    },
+    {
+      "batch": "work-portugues-03",
+      "source_blob_sha": "df2294e1f8043b267118c4005cbc3bfbff05e601",
+      "review": "Revisão independente pelo coordenador. Conferiu instruções localizadas, preservação de expressões e opções cujo objeto é o português, concordância, ortografia e explicações completas.",
+      "observations": [
+        "c9581661-6ce7-6e28-ffd0-f06566c3cee8: a menção à terminação em l é uma regra geral sem exemplo na lista; as três palavras e o gabarito permanecem corretos."
+      ],
+      "held": {},
+      "source_skips": [
+        {
+          "question_id": "7b253af9-da32-64fd-d886-fd01c2b9b8a9",
+          "reason": "A explicação original considera que o erro de “previlégio” está na segunda sílaba, mas a divergência em relação a “privilégio” está na primeira (pre/pri). Mantida para revisão editorial."
+        },
+        {
+          "question_id": "e9864022-8465-3688-f16a-d6e253bdb6bd",
+          "reason": "O original atribui a “leêm” um “e” adicional, mas há dois “e” tanto em “leêm” quanto em “leem”. O problema é o circunflexo. Manter para revisão editorial."
+        }
+      ],
+      "adjustments": [],
+      "question_count": 3,
+      "source_hashes": {
+        "369c072a-30e0-52d6-8fc1-e880b32c6b2f": "35c3943c816adb5dea9b62f05aa8e031",
+        "c9581661-6ce7-6e28-ffd0-f06566c3cee8": "d45ec9bc50f1185b75e89fcc6e7706b8",
+        "dbf6c205-0f78-274d-374d-4db2df17435c": "7f3892749b8a677b29824987de99fb8b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "batch_id": "chatgpt-work-marketing-004",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 5,
+  "translations_count": 10,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "d7c0d13a-9cbb-bee2-8682-8492b47cd34b",
+      "source_hash": "d9f2c4b96c76d2498c92f392fc067671",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma rede de restaurantes redesenha o salão, padroniza os uniformes, melhora a limpeza e reforça o cardápio visual, na tentativa de tornar a qualidade da experiência mais perceptível ao cliente. No composto de marketing de serviços, esse conjunto de ações atua principalmente em",
+        "options": [
+          "preço, que envolve valor percebido e condições de pagamento na decisão do cliente",
+          "processos, que definem o fluxo de atividades pelas quais o serviço é entregue",
+          "evidências físicas, que tornam tangíveis atributos difíceis de avaliar antes",
+          "pessoas, que reúnem os funcionários e os clientes presentes na prestação do serviço"
+        ],
+        "explanation": "Em serviços, o composto ampliado inclui pessoas, processos e evidências físicas. Ambiente, uniformes e materiais visuais são evidências físicas, que ajudam a tangibilizar algo intangível. Processos seriam o fluxo de pedido e entrega, pessoas envolveriam treinamento e atitude da equipe, e preço trata de valor e pagamento, que não estão no foco."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A restaurant chain redesigns its dining area, standardizes uniforms, improves cleanliness, and makes its menu more visually prominent so customers can better perceive the quality of the experience. Which part of the services marketing mix do these actions primarily address?",
+          "options": [
+            "price, which involves perceived value and payment terms in the customer's decision",
+            "processes, which define the flow of activities through which the service is delivered",
+            "physical evidence, which makes attributes that are hard to evaluate beforehand tangible",
+            "people, which includes the staff and customers present when the service is delivered"
+          ],
+          "explanation": "The expanded services marketing mix includes people, processes, and physical evidence. The setting, uniforms, and visual materials are physical evidence that helps make an intangible service tangible. Processes would cover the flow from order to delivery. People would involve staff training and attitude. Price concerns value and payment, which are outside the focus here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de restaurantes rediseña el salón, unifica los uniformes, mejora la limpieza y da más presencia visual al menú para que el cliente perciba mejor la calidad de la experiencia. ¿Sobre qué elemento de la mezcla de marketing de servicios actúa principalmente este conjunto de medidas?",
+          "options": [
+            "precio, que comprende el valor percibido y las condiciones de pago en la decisión del cliente",
+            "procesos, que definen el flujo de actividades mediante el que se presta el servicio",
+            "evidencia física, que hace tangibles atributos difíciles de evaluar de antemano",
+            "personas, que abarca al personal y a los clientes presentes durante la prestación del servicio"
+          ],
+          "explanation": "La mezcla ampliada de marketing de servicios incluye personas, procesos y evidencia física. El entorno, los uniformes y los materiales visuales son evidencia física y ayudan a hacer tangible algo intangible. Los procesos abarcarían el flujo de pedido y entrega. Las personas incluirían la capacitación y la actitud del equipo. El precio se refiere al valor y al pago, que quedan fuera del foco de estas medidas."
+        }
+      ]
+    },
+    {
+      "question_id": "11e84afc-98d2-f965-79a6-c7524f16bf54",
+      "source_hash": "dd79b99f337935c992dc94ab1d32e0ed",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa de brinquedos veicula anúncios de um lanche com brinde em intervalos de programas infantis, usando personagens e frases de impacto que induzem as crianças a pedir o produto aos pais, sem explicar nada sobre composição nutricional. Em termos éticos, a principal crítica é a",
+        "options": [
+          "falta de segmentação, pois o produto deveria atingir o mercado como um todo e não só crianças",
+          "ausência de diferenciação, já que todos os lanches com brinde seguem o mesmo padrão de comunicação",
+          "exploração da vulnerabilidade do público infantil, com menor capacidade de avaliar criticamente",
+          "escolha de mídia inadequada, uma vez que a televisão é pouco eficiente para atingir o público infantil"
+        ],
+        "explanation": "Crianças ainda não conseguem distinguir persuasão de informação nem avaliar escolhas alimentares, e por isso a comunicação dirigida a elas, com personagens e apelos emocionais, gera questionamento ético. A segmentação por faixa etária é legítima e a questão não é de eficiência de mídia. A ausência de diferenciação é questão competitiva e não ética."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A toy company advertises a snack with a free gift during breaks in children's shows. It uses characters and catchy phrases that prompt children to ask their parents for the product and gives no details about its nutritional composition. What is the main ethical criticism?",
+          "options": [
+            "lack of segmentation, because the product should target the entire market, rather than just children",
+            "lack of differentiation, because all snacks with free gifts follow the same communication pattern",
+            "exploitation of the vulnerability of children, who are less able to evaluate the message critically",
+            "poor choice of media, because television is ineffective at reaching children"
+          ],
+          "explanation": "Children cannot yet distinguish persuasion from information or evaluate food choices, so targeting them with characters and emotional appeals raises ethical concerns. Age segmentation is legitimate, and the issue is unrelated to media efficiency. Lack of differentiation is a competitive issue rather than an ethical one."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa de juguetes anuncia un bocadillo con un regalo durante las pausas de programas infantiles. Utiliza personajes y frases llamativas que inducen a los niños a pedirles el producto a sus padres y no explica nada sobre su composición nutricional. ¿Cuál es la principal crítica ética?",
+          "options": [
+            "falta de segmentación, porque el producto debería llegar a todo el mercado y no solo a los niños",
+            "ausencia de diferenciación, porque todos los bocadillos con regalo siguen el mismo patrón de comunicación",
+            "explotación de la vulnerabilidad del público infantil, que tiene menor capacidad de evaluar el mensaje de manera crítica",
+            "elección inadecuada del medio, porque la televisión es poco eficaz para llegar al público infantil"
+          ],
+          "explanation": "Los niños aún no pueden distinguir la persuasión de la información ni evaluar sus opciones alimentarias. Por eso, la comunicación que se dirige a ellos con personajes y apelaciones emocionales plantea dudas éticas. La segmentación por edad es legítima y la cuestión no es de eficacia del medio. La falta de diferenciación es una cuestión competitiva, no ética."
+        }
+      ]
+    },
+    {
+      "question_id": "83d238c5-a030-a9fb-6b86-e4aba917a528",
+      "source_hash": "418cca81eebca3b79193b9046880bea8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para um consumidor que compra fósforos, há pouca diferença entre marcas e baixíssimo envolvimento; ele pega o que estiver à vista na prateleira, sem pesquisar nem comparar. Esse padrão corresponde ao comportamento de compra",
+        "options": [
+          "complexo, típico de produtos caros, arriscados e com diferenças significativas entre marcas",
+          "habitual, típico de baixo envolvimento e poucas diferenças percebidas entre as marcas",
+          "com dissonância reduzida, típico de compras caras em que as marcas parecem semelhantes",
+          "de busca de variedade, em que a troca de marca se dá pelo desejo de experimentar algo novo"
+        ],
+        "explanation": "Baixo envolvimento e pouca diferença entre marcas levam à compra habitual, guiada por familiaridade ou disponibilidade. A compra complexa exige alto envolvimento e diferenças marcantes. A compra com dissonância reduzida também tem alto envolvimento, mas marcas parecidas. Na busca de variedade, a diferença entre marcas existe e o consumidor troca por curiosidade, o que não é o caso dos fósforos pegos no balcão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A consumer buying matches sees little difference between brands and is barely involved in the decision. The consumer takes whatever is visible on the shelf, without looking up information or comparing brands. Which buying behavior does this pattern represent?",
+          "options": [
+            "complex buying behavior, typical for expensive or risky products with significant differences between brands",
+            "habitual buying behavior, typical of low involvement and few perceived differences between brands",
+            "dissonance-reducing buying behavior, typical of expensive purchases when brands seem similar",
+            "variety-seeking buying behavior, in which consumers change brands because they want to try something new"
+          ],
+          "explanation": "Low involvement and little difference between brands lead to habitual buying, guided by familiarity or availability. Complex buying requires high involvement and marked differences between brands. Dissonance-reducing buying also involves high involvement, but with similar brands. In variety-seeking, differences between brands exist and consumers switch out of curiosity, which is unlike picking up the matches at the counter."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un consumidor que compra fósforos percibe pocas diferencias entre marcas y se implica muy poco en la decisión. Toma lo que está a la vista en el estante, sin buscar información ni comparar. ¿A qué comportamiento de compra corresponde este patrón?",
+          "options": [
+            "compra compleja, típica de productos caros o arriesgados y con diferencias importantes entre marcas",
+            "compra habitual, típica de baja implicación y pocas diferencias percibidas entre marcas",
+            "compra reductora de disonancia, típica de compras costosas en las que las marcas parecen similares",
+            "compra por búsqueda de variedad, en la que el consumidor cambia de marca porque quiere probar algo nuevo"
+          ],
+          "explanation": "La baja implicación y las escasas diferencias entre marcas dan lugar a la compra habitual, guiada por la familiaridad o la disponibilidad. La compra compleja exige una alta implicación y diferencias marcadas. La compra reductora de disonancia también implica una alta implicación, pero las marcas se parecen. En la búsqueda de variedad, hay diferencias entre las marcas y el consumidor cambia por curiosidad, lo que no ocurre cuando toma los fósforos del mostrador."
+        }
+      ]
+    },
+    {
+      "question_id": "64960b26-94a9-faf6-4cfb-4ad2d72e63bc",
+      "source_hash": "a379aa987660f1f12e925cf17279c650",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um fabricante de pagers vê as vendas caírem há cinco anos, mas a margem unitária permanece positiva e a base de clientes hospitalares ainda é fiel. A diretoria decide reduzir gastos de promoção e pesquisa, manter apenas o atendimento à base e retirar o produto quando a margem acabar. Essa decisão corresponde a",
+        "options": [
+          "uma estratégia de rejuvenescimento, que renova o produto para reabrir o ciclo de vida",
+          "uma estratégia de extensão de marca, que usa o nome do produto em categorias novas de oferta",
+          "uma estratégia de colheita, que reduz o investimento para maximizar o caixa antes de abandonar",
+          "uma estratégia de manutenção, que mantém o investimento em níveis estáveis para permanecer no mercado"
+        ],
+        "explanation": "Reduzir investimento e extrair caixa de uma base ainda lucrativa antes da saída é colheita, uma das decisões típicas do declínio. O rejuvenescimento exigiria novo investimento no produto. A manutenção preservaria os gastos, em vez de cortá-los. A extensão de marca transfere o nome a outras categorias, o que não foi cogitado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A pager manufacturer's sales have been falling for five years, but its margin per unit remains positive and its hospital customers are still loyal. Management decides to reduce promotional and research spending, continue serving only existing customers, and withdraw the product when the margin disappears. Which strategy does this decision represent?",
+          "options": [
+            "a rejuvenation strategy, which renews the product to restart its life cycle",
+            "a brand extension strategy, which uses the product name in new product categories",
+            "a harvesting strategy, which reduces investment to maximize cash before discontinuing the product",
+            "a maintenance strategy, which keeps investment stable to remain in the market"
+          ],
+          "explanation": "Reducing investment and drawing cash from a customer base that remains profitable before exiting is harvesting, a typical decision in the decline stage. Rejuvenation would require renewed investment in the product. Maintenance would keep spending steady rather than cutting it. Brand extension takes the name into other categories, which was not considered."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de buscapersonas observa que las ventas llevan cinco años cayendo, pero el margen por unidad sigue siendo positivo y su base de clientes hospitalarios mantiene su fidelidad. La dirección decide reducir los gastos de promoción e investigación, atender solo a los clientes actuales y retirar el producto cuando se agote el margen. ¿A qué corresponde esta decisión?",
+          "options": [
+            "una estrategia de rejuvenecimiento, que renueva el producto para reiniciar su ciclo de vida",
+            "una estrategia de extensión de marca, que utiliza el nombre del producto en nuevas categorías de oferta",
+            "una estrategia de cosecha, que reduce la inversión para maximizar el efectivo antes de abandonar el producto",
+            "una estrategia de mantenimiento, que mantiene la inversión estable para permanecer en el mercado"
+          ],
+          "explanation": "Reducir la inversión y extraer efectivo de una base todavía rentable antes de retirarse es una estrategia de cosecha, una decisión típica de la etapa de declive. El rejuvenecimiento exigiría volver a invertir en el producto. El mantenimiento conservaría el gasto en lugar de reducirlo. La extensión de marca lleva el nombre a otras categorías, algo que no se planteó."
+        }
+      ]
+    },
+    {
+      "question_id": "803d1812-30f8-08ce-a40d-34f123e1c556",
+      "source_hash": "f6c38faf9c34b88d12db90c7f213913a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um consumidor, convicto de que a marca X de eletrônicos tem baixa qualidade, não retém as informações de um anúncio de grande destaque da marca, mas lembra de forma detalhada de uma crítica a ela. Esse processo ilustra",
+        "options": [
+          "o papel de iniciador na compra, em que alguém sugere primeiro a ideia de adquirir o produto",
+          "a percepção seletiva, na qual crenças prévias filtram o que se atenta, retém e interpreta",
+          "a aprendizagem por reforço, em que a experiência positiva repetida aumenta a probabilidade de compra",
+          "a dissonância pós-compra, em que o consumidor se arrepende de escolha já feita"
+        ],
+        "explanation": "Percepção seletiva envolve atenção, distorção e retenção seletivas: o indivíduo filtra mensagens de acordo com crenças e atitudes anteriores. Por isso descarta o anúncio e retém a crítica que confirma o que pensa. A aprendizagem por reforço depende de experiência positiva repetida, que não existe aqui. O papel de iniciador pertence à análise de decisão em grupo. E dissonância pós-compra exige uma compra já realizada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A consumer who is convinced that electronics brand X is low quality fails to remember information from a prominent advertisement for the brand but recalls a criticism of it in detail. What does this process illustrate?",
+          "options": [
+            "the initiator's role in purchasing, in which someone first suggests buying a product",
+            "selective perception, in which prior beliefs filter what people pay attention to, retain, and interpret",
+            "learning through reinforcement, in which repeated positive experience increases the likelihood of purchase",
+            "postpurchase dissonance, in which a consumer regrets a choice they have already made"
+          ],
+          "explanation": "Selective perception includes selective attention, distortion, and retention. People filter messages according to prior beliefs and attitudes. That is why the consumer disregards the ad and remembers the criticism that confirms their view. Learning through reinforcement depends on repeated positive experiences, which are absent here. The initiator role belongs to the analysis of group decisions. Postpurchase dissonance requires a purchase to have taken place."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un consumidor que está convencido de que la marca X de productos electrónicos es de baja calidad no retiene la información de un anuncio destacado de la marca, pero recuerda con detalle una crítica a esa marca. ¿Qué ilustra este proceso?",
+          "options": [
+            "el papel de iniciador en la compra, cuando alguien sugiere por primera vez adquirir el producto",
+            "la percepción selectiva, en la que las creencias previas filtran aquello a lo que se presta atención, lo que se retiene y lo que se interpreta",
+            "el aprendizaje por refuerzo, en el que la experiencia positiva repetida aumenta la probabilidad de compra",
+            "la disonancia posterior a la compra, en la que el consumidor se arrepiente de una elección ya hecha"
+          ],
+          "explanation": "La percepción selectiva incluye la atención, la distorsión y la retención selectivas: la persona filtra los mensajes según sus creencias y actitudes previas. Por eso descarta el anuncio y retiene la crítica que confirma su opinión. El aprendizaje por refuerzo depende de experiencias positivas repetidas, que aquí no existen. El papel de iniciador corresponde al análisis de las decisiones en grupo. La disonancia posterior a la compra exige que ya se haya realizado una compra."
+        }
+      ]
+    }
+  ]
+}

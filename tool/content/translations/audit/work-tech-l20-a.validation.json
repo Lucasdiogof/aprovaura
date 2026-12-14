@@ -1,0 +1,35 @@
+{
+  "batch_id": "work-tech-l20-a",
+  "approved": 18,
+  "checked": 18,
+  "source_file": "work-tech-l20-a.json",
+  "source_file_sha256": "52dab0aead6cde00cd947fbee2f37eb252f8c5a522a3988a21cf4aee5d1ec973",
+  "review": "Revisão independente por agente de Idiomas; ajuste do erro de validação aplicado e verificado pelo coordenador.",
+  "reviewed_at": "2026-12-02T12:02:57.446529+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "592ed42c-d3af-9690-bf16-ea3acfee95f9",
+      "locale": "en",
+      "field": "prompt",
+      "before": "obtains an excellent error",
+      "after": "obtains a very low validation error"
+    },
+    {
+      "question_id": "592ed42c-d3af-9690-bf16-ea3acfee95f9",
+      "locale": "es",
+      "field": "prompt",
+      "before": "obtiene un nivel de error excelente",
+      "after": "obtiene un error de validación muy bajo"
+    },
+    {
+      "question_id": "592ed42c-d3af-9690-bf16-ea3acfee95f9",
+      "locale": "en",
+      "field": "option:0",
+      "before": "an optimistic error",
+      "after": "an overly optimistic error estimate"
+    }
+  ],
+  "held": [],
+  "source_skips": []
+}

@@ -1,0 +1,1698 @@
+{
+  "batch_id": "chatgpt-short-038",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translations of shortest uncovered prompts; numeric formatting only for numeric alternatives; source editorial and independent review pending.",
+  "count": 35,
+  "translations_count": 70,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "859df938-7ccb-8bdf-6749-e0738df6dc11",
+      "source_hash": "042a487d8cf61e2c63bfe5991c4d7f4e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "São premissas: (1) p → q; (2) q → r; (3) p. Qual das conclusões abaixo decorre validamente dessas premissas?",
+        "options": [
+          "¬q",
+          "¬p ∨ ¬r",
+          "r",
+          "q ∧ ¬r"
+        ],
+        "explanation": "Por modus ponens: p e p→q dão q; q e q→r dão r. A única valoração que satisfaz as três premissas é p=q=r=V. A conclusão ¬q contradiz q, que é verdadeira; q ∧ ¬r exige r falsa, mas r é consequência das premissas; ¬p ∨ ¬r é falsa quando p e r são verdadeiras."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The premises are: (1) p → q; (2) q → r; (3) p. Which conclusion follows validly from these premises?",
+          "options": [
+            "¬q",
+            "¬p ∨ ¬r",
+            "r",
+            "q ∧ ¬r"
+          ],
+          "explanation": "By modus ponens, p and p→q give q; q and q→r give r. The only valuation satisfying all three premises is p=q=r=true. The conclusion ¬q contradicts q, which is true; q ∧ ¬r requires r to be false, but r follows from the premises; ¬p ∨ ¬r is false when p and r are true."
+        },
+        {
+          "locale": "es",
+          "prompt": "Son premisas: (1) p → q; (2) q → r; (3) p. ¿Cuál de las conclusiones siguientes se deriva válidamente de estas premisas?",
+          "options": [
+            "¬q",
+            "¬p ∨ ¬r",
+            "r",
+            "q ∧ ¬r"
+          ],
+          "explanation": "Por modus ponens: p y p→q dan q; q y q→r dan r. La única valoración que satisface las tres premisas es p=q=r=V. La conclusión ¬q contradice q, que es verdadera; q ∧ ¬r exige que r sea falsa, pero r es consecuencia de las premisas; ¬p ∨ ¬r es falsa cuando p y r son verdaderas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a027929d-a6c7-70f8-5610-0a7bc5fa6ad5",
+      "source_hash": "8edfa35534f657bf75a818dfce571615",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é o menor número de termos da progressão aritmética 5, 8, 11, ... cuja soma é maior que 500?",
+        "options": [
+          "16",
+          "19",
+          "17",
+          "18"
+        ],
+        "explanation": "Com a₁ = 5 e r = 3, Sn = n(10 + 3(n − 1))/2 = n(3n + 7)/2. Para n = 17, S = 17·58/2 = 493 (não supera 500); para n = 18, S = 18·61/2 = 549 > 500. O menor n é 18. O valor 17 resulta de arredondar a solução da equação quadrática para baixo; 19 e 16 são vizinhos sem justificativa na soma."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the smallest number of terms of the arithmetic progression 5, 8, 11, ... whose sum exceeds 500?",
+          "options": [
+            "16",
+            "19",
+            "17",
+            "18"
+          ],
+          "explanation": "With a₁ = 5 and common difference r = 3, Sn = n(10 + 3(n − 1))/2 = n(3n + 7)/2. For n = 17, S = 17·58/2 = 493 (not above 500); for n = 18, S = 18·61/2 = 549 > 500. The smallest n is 18. The value 17 comes from rounding the quadratic equation's solution down; 19 and 16 are nearby values without justification in the sum."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el menor número de términos de la progresión aritmética 5, 8, 11, ... cuya suma supera 500?",
+          "options": [
+            "16",
+            "19",
+            "17",
+            "18"
+          ],
+          "explanation": "Con a₁ = 5 y diferencia r = 3, Sn = n(10 + 3(n − 1))/2 = n(3n + 7)/2. Para n = 17, S = 17·58/2 = 493 (no supera 500); para n = 18, S = 18·61/2 = 549 > 500. El menor n es 18. El valor 17 resulta de redondear hacia abajo la solución de la ecuación cuadrática; 19 y 16 son valores cercanos sin justificación en la suma."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "551ef093-02e0-cc68-adc5-be07c4d7031d",
+      "source_hash": "019b5e9feac45886c213e21c76084e35",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "educacao_financeira",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No contrato de seguro, como se chama o valor que o segurado paga à seguradora em troca da cobertura?",
+        "options": [
+          "Sinistro",
+          "Franquia",
+          "Indenização",
+          "Prêmio"
+        ],
+        "explanation": "O prêmio é o preço do seguro, pago pelo segurado à seguradora. A indenização é o que a seguradora paga ao segurado quando ocorre o dano coberto; a franquia é a parte do prejuízo que o segurado assume; o sinistro é o próprio evento danoso previsto no contrato."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an insurance contract, what is the amount paid by the insured to the insurer in exchange for coverage called?",
+          "options": [
+            "Insured event",
+            "Deductible",
+            "Indemnity",
+            "Premium"
+          ],
+          "explanation": "The premium is the price of insurance, paid by the insured to the insurer. Indemnity is what the insurer pays the insured when covered damage occurs; the deductible is the portion of the loss borne by the insured; the insured event is the damaging event itself specified in the contract."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un contrato de seguro, ¿cómo se llama el importe que el asegurado paga a la aseguradora a cambio de la cobertura?",
+          "options": [
+            "Siniestro",
+            "Franquicia",
+            "Indemnización",
+            "Prima"
+          ],
+          "explanation": "La prima es el precio del seguro, pagado por el asegurado a la aseguradora. La indemnización es lo que la aseguradora paga al asegurado cuando ocurre el daño cubierto; la franquicia es la parte del perjuicio que asume el asegurado; el siniestro es el propio evento dañoso previsto en el contrato."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5e79cd7c-a887-8ad8-17c7-5a7ffec17409",
+      "source_hash": "15a527d131cd4d58267d2dc448bfcbbd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "engenharia_software",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No Scrum, quem é responsável por maximizar o valor do produto e gerenciar o Product Backlog?",
+        "options": [
+          "O Product Owner.",
+          "O Scrum Master.",
+          "O gerente de projeto.",
+          "Os Desenvolvedores."
+        ],
+        "explanation": "O Product Owner responde pelo valor do produto e pelo Product Backlog. O Scrum Master cuida da eficácia do time e da adoção do Scrum; os Desenvolvedores criam o incremento; o Scrum não prevê o papel de gerente de projeto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Scrum, who is accountable for maximizing product value and managing the Product Backlog?",
+          "options": [
+            "The Product Owner.",
+            "The Scrum Master.",
+            "The project manager.",
+            "The Developers."
+          ],
+          "explanation": "The Product Owner is accountable for product value and the Product Backlog. The Scrum Master is responsible for team effectiveness and Scrum adoption; the Developers create the Increment; Scrum does not define a project manager role."
+        },
+        {
+          "locale": "es",
+          "prompt": "En Scrum, ¿quién es responsable de maximizar el valor del producto y gestionar el Product Backlog?",
+          "options": [
+            "El Product Owner.",
+            "El Scrum Master.",
+            "El gerente de proyectos.",
+            "Los Desarrolladores."
+          ],
+          "explanation": "El Product Owner responde por el valor del producto y el Product Backlog. El Scrum Master se ocupa de la eficacia del equipo y de la adopción de Scrum; los Desarrolladores crean el Incremento; Scrum no contempla el rol de gerente de proyectos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5e815710-571b-17d7-5105-835466e35599",
+      "source_hash": "e78990f5a3da15c46f81f8e9a54af7d2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "engenharia_software",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na UML, a relação em que a parte não existe sem o todo, de modo que destruir o todo destrói suas partes, é denominada:",
+        "options": [
+          "Composição.",
+          "Generalização.",
+          "Agregação.",
+          "Dependência."
+        ],
+        "explanation": "A composição é a agregação forte, com ciclo de vida das partes atrelado ao todo (losango preenchido). Na agregação as partes podem existir independentemente. Dependência é um uso temporário; generalização é herança entre tipos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In UML, the relationship in which the part cannot exist without the whole, so destroying the whole destroys its parts, is called:",
+          "options": [
+            "Composition.",
+            "Generalization.",
+            "Aggregation.",
+            "Dependency."
+          ],
+          "explanation": "Composition is strong aggregation, with the lifetime of parts tied to the whole (filled diamond). In aggregation, parts may exist independently. Dependency is temporary use; generalization is inheritance between types."
+        },
+        {
+          "locale": "es",
+          "prompt": "En UML, la relación en la que la parte no existe sin el todo, de modo que destruir el todo destruye sus partes, se denomina:",
+          "options": [
+            "Composición.",
+            "Generalización.",
+            "Agregación.",
+            "Dependencia."
+          ],
+          "explanation": "La composición es la agregación fuerte, con el ciclo de vida de las partes vinculado al todo (rombo relleno). En la agregación las partes pueden existir independientemente. La dependencia es un uso temporal; la generalización es la herencia entre tipos."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Composição UML admite remoção prévia da parte; dependência não é necessariamente uso temporário. Revisar precisão conceitual.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "1d52f085-21f7-9657-20d7-00a064d91b6a",
+      "source_hash": "0d04892f9ca0bbe1de5329c6bea85728",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logica_programacao",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Observe o trecho: k <- 0; PARA i DE 1 ATÉ 10 PASSO 3 FAÇA k <- k + i; FIM-PARA. Qual o valor final de k?",
+        "options": [
+          "4",
+          "55",
+          "12",
+          "22"
+        ],
+        "explanation": "Com passo 3, i assume 1, 4, 7 e 10 (o limite 10 é alcançado e incluído). A soma é 1 + 4 + 7 + 10 = 22. O valor 55 é a soma de 1 a 10 com passo 1. O valor 12 omite o último valor 10, como se o limite fosse exclusivo. O valor 4 é a quantidade de repetições, não a soma acumulada em k."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the code: k <- 0; FOR i FROM 1 TO 10 STEP 3 DO k <- k + i; END-FOR. What is the final value of k?",
+          "options": [
+            "4",
+            "55",
+            "12",
+            "22"
+          ],
+          "explanation": "With step 3, i takes the values 1, 4, 7 and 10 (the limit 10 is reached and included). The sum is 1 + 4 + 7 + 10 = 22. The value 55 is the sum from 1 to 10 with step 1. The value 12 omits the last value 10, as if the limit were exclusive. The value 4 is the number of repetitions, not the accumulated sum in k."
+        },
+        {
+          "locale": "es",
+          "prompt": "Observe el fragmento: k <- 0; PARA i DESDE 1 HASTA 10 PASO 3 HACER k <- k + i; FIN-PARA. ¿Cuál es el valor final de k?",
+          "options": [
+            "4",
+            "55",
+            "12",
+            "22"
+          ],
+          "explanation": "Con paso 3, i toma los valores 1, 4, 7 y 10 (se alcanza e incluye el límite 10). La suma es 1 + 4 + 7 + 10 = 22. El valor 55 es la suma de 1 a 10 con paso 1. El valor 12 omite el último valor 10, como si el límite fuera exclusivo. El valor 4 es la cantidad de repeticiones, no la suma acumulada en k."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "b96ad2ff-e70b-61af-2bdd-0e51c0971be9",
+      "source_hash": "610f4d33023aed760ab0b25f23b4bb03",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Sejam as matrizes A = [[2, 1], [3, 4]] e B = [[1, 0], [2, 5]], escritas por linhas. Qual é o determinante do produto A·B?",
+        "options": [
+          "5",
+          "10",
+          "40",
+          "25"
+        ],
+        "explanation": "Vale det(A·B) = det(A)·det(B). Aqui det A = 2·4 − 1·3 = 5 e det B = 1·5 − 0·2 = 5, logo o resultado é 25. O valor 10 soma os determinantes; 5 considera só det A; 40 é o determinante da matriz formada pelo produto elemento a elemento (que não é o produto matricial)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Let A = [[2, 1], [3, 4]] and B = [[1, 0], [2, 5]] be matrices written by rows. What is the determinant of the product A·B?",
+          "options": [
+            "5",
+            "10",
+            "40",
+            "25"
+          ],
+          "explanation": "det(A·B) = det(A)·det(B). Here det A = 2·4 − 1·3 = 5 and det B = 1·5 − 0·2 = 5, so the result is 25. The value 10 adds the determinants; 5 considers only det A; 40 is the determinant of the matrix formed by element-wise multiplication (which is not matrix multiplication)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Sean las matrices A = [[2, 1], [3, 4]] y B = [[1, 0], [2, 5]], escritas por filas. ¿Cuál es el determinante del producto A·B?",
+          "options": [
+            "5",
+            "10",
+            "40",
+            "25"
+          ],
+          "explanation": "Se cumple det(A·B) = det(A)·det(B). Aquí det A = 2·4 − 1·3 = 5 y det B = 1·5 − 0·2 = 5, por lo que el resultado es 25. El valor 10 suma los determinantes; 5 considera solo det A; 40 es el determinante de la matriz formada por el producto elemento a elemento (que no es el producto matricial)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4987e862-d943-2ab9-99a7-c2f061763129",
+      "source_hash": "6595cc0c2a264793acf3ce4951589456",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na tabela-verdade da proposição (p ∨ q) → (r ∧ ¬p), quantas das 8 linhas têm valor lógico falso?",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "8"
+        ],
+        "explanation": "Só é verdadeira com p=q=F (2 linhas) ou com p=F, q=V, r=V (1 linha): 3 verdadeiras e 5 falsas. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 3 é o número de linhas verdadeiras; 4 metade das linhas, sem cálculo; 8 supõe todas falsas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the truth table of the proposition (p ∨ q) → (r ∧ ¬p), how many of the 8 rows have the truth value false?",
+          "options": [
+            "5",
+            "3",
+            "4",
+            "8"
+          ],
+          "explanation": "It is true only when p=q=false (2 rows) or when p=false, q=true, r=true (1 row): 3 true and 5 false. Always check the unit and interpretation before choosing. Why the others are wrong: 3 is the number of true rows; 4 is half the rows without calculation; 8 assumes all are false."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la tabla de verdad de la proposición (p ∨ q) → (r ∧ ¬p), ¿cuántas de las 8 filas tienen valor lógico falso?",
+          "options": [
+            "5",
+            "3",
+            "4",
+            "8"
+          ],
+          "explanation": "Solo es verdadera con p=q=F (2 filas) o con p=F, q=V, r=V (1 fila): 3 verdaderas y 5 falsas. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 3 es el número de filas verdaderas; 4 es la mitad de las filas, sin calcular; 8 supone que todas son falsas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "aa815e2b-e00f-ef3f-7fb2-3c5f2078a83c",
+      "source_hash": "f4421d86b0375bb592d1936ffe0481d5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_materiais",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O saldo de um item é 100 unidades a R$ 8,00. Entram 200 unidades a R$ 5,00. Pelo custo médio ponderado móvel, qual é o novo custo unitário médio?",
+        "options": [
+          "R$ 6,00",
+          "R$ 6,50",
+          "R$ 8,00",
+          "R$ 5,00"
+        ],
+        "explanation": "Custo médio = (100·8 + 200·5)/300 = 1.800/300 = R$ 6,00. R$ 6,50 é a média simples dos dois preços, que ignora as quantidades; R$ 5,00 e R$ 8,00 mantêm apenas o preço da entrada ou do saldo anterior, sem ponderar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An item's stock balance is 100 units at R$ 8.00. Another 200 units are received at R$ 5.00. Using moving weighted average cost, what is the new average unit cost?",
+          "options": [
+            "R$ 6.00",
+            "R$ 6.50",
+            "R$ 8.00",
+            "R$ 5.00"
+          ],
+          "explanation": "Average cost = (100·8 + 200·5)/300 = 1,800/300 = R$ 6.00. R$ 6.50 is the simple mean of the two prices, ignoring quantities; R$ 5.00 and R$ 8.00 retain only the receipt price or the previous balance price, without weighting."
+        },
+        {
+          "locale": "es",
+          "prompt": "El saldo de un artículo es de 100 unidades a R$ 8,00. Entran 200 unidades a R$ 5,00. Según el costo medio ponderado móvil, ¿cuál es el nuevo costo unitario medio?",
+          "options": [
+            "R$ 6,00",
+            "R$ 6,50",
+            "R$ 8,00",
+            "R$ 5,00"
+          ],
+          "explanation": "Costo medio = (100·8 + 200·5)/300 = 1.800/300 = R$ 6,00. R$ 6,50 es la media simple de los dos precios, que ignora las cantidades; R$ 5,00 y R$ 8,00 mantienen solo el precio de la entrada o del saldo anterior, sin ponderar."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "feaf05dc-44a3-0f59-5765-ba7bb836e1ea",
+      "source_hash": "1f5ea29ed066ac9a6a6613cd82de7760",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um controle que impede um pagamento sem aprovação prévia registrada no sistema é classificado como:",
+        "options": [
+          "preventivo",
+          "detectivo",
+          "compensatório",
+          "corretivo"
+        ],
+        "explanation": "Controles preventivos atuam antes da ocorrência, impedindo o evento indesejado, como o pagamento sem aprovação prévia. Detectivos identificam depois de ocorrido; corretivos reparam o efeito; compensatórios suprem a ausência ou fraqueza de outro controle."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A control that prevents payment without prior approval recorded in the system is classified as:",
+          "options": [
+            "preventive",
+            "detective",
+            "compensating",
+            "corrective"
+          ],
+          "explanation": "Preventive controls act before an event occurs, preventing undesirable events such as payment without prior approval. Detective controls identify events after occurrence; corrective controls repair the effect; compensating controls address the absence or weakness of another control."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un control que impide un pago sin aprobación previa registrada en el sistema se clasifica como:",
+          "options": [
+            "preventivo",
+            "detectivo",
+            "compensatorio",
+            "correctivo"
+          ],
+          "explanation": "Los controles preventivos actúan antes de que ocurra el evento, impidiendo sucesos indeseados como el pago sin aprobación previa. Los detectivos identifican el evento después de ocurrido; los correctivos reparan su efecto; los compensatorios suplen la ausencia o debilidad de otro control."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7f7b3831-fdf1-26c1-dd33-b045937e4666",
+      "source_hash": "5aac75ad6381740d700188b427537564",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual comando encerra de forma forçada (sem permitir tratamento) um processo com PID 1234?",
+        "options": [
+          "kill -15 1234",
+          "kill -9 1234",
+          "kill -19 1234",
+          "kill -1 1234"
+        ],
+        "explanation": "O sinal 9 (SIGKILL) não pode ser capturado nem ignorado, por isso encerra o processo de forma forçada. O sinal 15 (SIGTERM, padrão do kill) e o 1 (SIGHUP) podem ser tratados pelo processo; o 19 (SIGSTOP) suspende a execução sem encerrar o processo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which command forcibly terminates (without allowing signal handling) a process with PID 1234?",
+          "options": [
+            "kill -15 1234",
+            "kill -9 1234",
+            "kill -19 1234",
+            "kill -1 1234"
+          ],
+          "explanation": "Signal 9 (SIGKILL) cannot be caught or ignored, so it forcibly terminates the process. Signals 15 (SIGTERM, the default for kill) and 1 (SIGHUP) can be handled by the process; 19 (SIGSTOP) suspends execution without terminating the process."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué comando termina de forma forzada (sin permitir el manejo de la señal) un proceso con PID 1234?",
+          "options": [
+            "kill -15 1234",
+            "kill -9 1234",
+            "kill -19 1234",
+            "kill -1 1234"
+          ],
+          "explanation": "La señal 9 (SIGKILL) no puede capturarse ni ignorarse, por lo que termina el proceso de forma forzada. Las señales 15 (SIGTERM, predeterminada de kill) y 1 (SIGHUP) pueden ser manejadas por el proceso; la 19 (SIGSTOP) suspende la ejecución sin terminar el proceso."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Números de sinais dependem da arquitetura; enunciado deve delimitar Linux usual.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "52a0531e-3ad3-e775-70ff-c9282d995471",
+      "source_hash": "f1f84e5731ac7fd3a04efa4d1c0dcac4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No desenvolvimento do binômio (x + 2)⁵ em potências decrescentes de x, qual é o coeficiente do termo em x²?",
+        "options": [
+          "40",
+          "20",
+          "80",
+          "10"
+        ],
+        "explanation": "O termo geral é C(5,k) · x^(5−k) · 2^k. Para x², 5 − k = 2, logo k = 3: C(5,3) · 2³ = 10 · 8 = 80. O valor 40 usa 2² no lugar de 2³, confundindo o expoente de x com o de 2. O valor 10 é só o número binomial, esquecendo a potência de 2. O valor 20 usa 2¹, errando o índice do termo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the expansion of the binomial (x + 2)⁵ in descending powers of x, what is the coefficient of the x² term?",
+          "options": [
+            "40",
+            "20",
+            "80",
+            "10"
+          ],
+          "explanation": "The general term is C(5,k) · x^(5−k) · 2^k. For x², 5 − k = 2, hence k = 3: C(5,3) · 2³ = 10 · 8 = 80. The value 40 uses 2² instead of 2³, confusing the exponent of x with that of 2. The value 10 is only the binomial coefficient, omitting the power of 2. The value 20 uses 2¹, using the wrong term index."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el desarrollo del binomio (x + 2)⁵ en potencias decrecientes de x, ¿cuál es el coeficiente del término en x²?",
+          "options": [
+            "40",
+            "20",
+            "80",
+            "10"
+          ],
+          "explanation": "El término general es C(5,k) · x^(5−k) · 2^k. Para x², 5 − k = 2, por tanto k = 3: C(5,3) · 2³ = 10 · 8 = 80. El valor 40 utiliza 2² en lugar de 2³, confundiendo el exponente de x con el de 2. El valor 10 es solo el coeficiente binomial, olvidando la potencia de 2. El valor 20 utiliza 2¹, con un índice de término equivocado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "bab30f16-ad9d-0955-e67d-9f6aac37b5f9",
+      "source_hash": "14a73c9edb5d2556b4dd9187d427ed89",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "educacao_fisica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em que ano a cidade do Rio de Janeiro sediou os Jogos Olímpicos de verão, primeira edição realizada na América do Sul?",
+        "options": [
+          "2020",
+          "2012",
+          "2016",
+          "2014"
+        ],
+        "explanation": "Os Jogos Olímpicos do Rio de Janeiro ocorreram em 2016. O ano de 2014 é o da Copa do Mundo de futebol masculino no Brasil, o que costuma gerar confusão. Em 2012 os Jogos foram em Londres e a edição de 2020 foi realizada em Tóquio, em 2021, por causa da pandemia."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In what year did Rio de Janeiro host the Summer Olympic Games, the first edition held in South America?",
+          "options": [
+            "2020",
+            "2012",
+            "2016",
+            "2014"
+          ],
+          "explanation": "The Rio de Janeiro Olympic Games took place in 2016. The year 2014 was that of the men's football World Cup in Brazil, which often causes confusion. The 2012 Games were in London, and the 2020 edition took place in Tokyo in 2021 because of the pandemic."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿En qué año acogió Río de Janeiro los Juegos Olímpicos de verano, primera edición celebrada en América del Sur?",
+          "options": [
+            "2020",
+            "2012",
+            "2016",
+            "2014"
+          ],
+          "explanation": "Los Juegos Olímpicos de Río de Janeiro se celebraron en 2016. El año 2014 corresponde al Mundial de fútbol masculino en Brasil, lo que suele generar confusión. En 2012 los Juegos se celebraron en Londres y la edición de 2020 tuvo lugar en Tokio, en 2021, debido a la pandemia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "74c79356-34f1-7e2e-1430-28a7b52ceab8",
+      "source_hash": "5af6a22e62d3ed651979f89761d315b6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um número IEEE 754 de precisão simples tem sinal 0, expoente 10000010 e mantissa 01000000000000000000000. Com viés 127, qual é o valor?",
+        "options": [
+          "8,25",
+          "5,0",
+          "20,0",
+          "10,0"
+        ],
+        "explanation": "Expoente 130-127 = 3; significando 1,01 (binário) = 1,25; valor = 1,25×2³ = 10. Errado: 20 vem de usar viés 126; 5 vem de viés 128; 8,25 soma 2³ com a fração 0,25, esquecendo de multiplicar o significando (com o 1 implícito) pela potência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An IEEE 754 single-precision number has sign 0, exponent 10000010 and mantissa 01000000000000000000000. With bias 127, what is its value?",
+          "options": [
+            "8.25",
+            "5.0",
+            "20.0",
+            "10.0"
+          ],
+          "explanation": "Exponent 130-127 = 3; significand 1.01 (binary) = 1.25; value = 1.25×2³ = 10. Incorrect: 20 comes from using bias 126; 5 from bias 128; 8.25 adds 2³ to the fraction 0.25, omitting multiplication of the significand (with the implicit 1) by the power."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un número IEEE 754 de precisión simple tiene signo 0, exponente 10000010 y mantisa 01000000000000000000000. Con sesgo 127, ¿cuál es su valor?",
+          "options": [
+            "8,25",
+            "5,0",
+            "20,0",
+            "10,0"
+          ],
+          "explanation": "Exponente 130-127 = 3; significando 1,01 (binario) = 1,25; valor = 1,25×2³ = 10. Incorrecto: 20 procede de utilizar sesgo 126; 5, sesgo 128; 8,25 suma 2³ y la fracción 0,25, olvidando multiplicar el significando (con el 1 implícito) por la potencia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7d98fbe9-828b-0003-61f9-ef5f1083b662",
+      "source_hash": "be778863a0b982aa1880c5e968fa70e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_materiais",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um inventário, 400 itens foram contados e 372 apresentaram saldo físico igual ao saldo do sistema. Qual é a acuracidade do estoque nesse inventário?",
+        "options": [
+          "28%",
+          "13,3%",
+          "93%",
+          "7%"
+        ],
+        "explanation": "Acuracidade = itens sem divergência / itens contados = 372/400 = 93%. 7% é a taxa de divergência (complemento); 28% é o número absoluto de itens divergentes lido como percentual; 13,3% vem da razão 372/28, que não mede acuracidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an inventory count, 400 items were counted and 372 had physical balances equal to the system balances. What is the inventory accuracy?",
+          "options": [
+            "28%",
+            "13.3%",
+            "93%",
+            "7%"
+          ],
+          "explanation": "Accuracy = items without discrepancies / counted items = 372/400 = 93%. 7% is the discrepancy rate (complement); 28% is the absolute number of discrepant items read as a percentage; 13.3% comes from the ratio 372/28, which does not measure accuracy."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un inventario se contaron 400 artículos y 372 presentaron un saldo físico igual al saldo del sistema. ¿Cuál es la exactitud del inventario?",
+          "options": [
+            "28%",
+            "13,3%",
+            "93%",
+            "7%"
+          ],
+          "explanation": "Exactitud = artículos sin discrepancias / artículos contados = 372/400 = 93%. El 7% es la tasa de discrepancias (complemento); el 28% es el número absoluto de artículos discrepantes interpretado como porcentaje; el 13,3% procede de la razón 372/28, que no mide exactitud."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Razão 372/28 ≈13,3, não 13,3%; revisar unidade do distrator.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "da58806f-0b28-2c0d-ffe5-67617b38af57",
+      "source_hash": "9c1ac4b1f9d0c7a68960990aeb437e47",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o valor do determinante da matriz com linhas (2, 1, 0), (1, 3, 1) e (0, 1, 2)?",
+        "options": [
+          "16",
+          "12",
+          "8",
+          "4"
+        ],
+        "explanation": "Pela regra de Sarrus: diagonais principais 2·3·2 + 1·1·0 + 0·1·1 = 12; diagonais secundárias 0·3·0 + 2·1·1 + 1·1·2 = 4. Determinante = 12 − 4 = 8. Por que as demais estão erradas: 12 usa só o produto da diagonal principal; 16 soma as diagonais em vez de subtrair; 4 usa só a soma das diagonais secundárias."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the determinant of the matrix with rows (2, 1, 0), (1, 3, 1) and (0, 1, 2)?",
+          "options": [
+            "16",
+            "12",
+            "8",
+            "4"
+          ],
+          "explanation": "By Sarrus's rule: main diagonals 2·3·2 + 1·1·0 + 0·1·1 = 12; secondary diagonals 0·3·0 + 2·1·1 + 1·1·2 = 4. Determinant = 12 − 4 = 8. Why the others are wrong: 12 uses only the product of the main diagonal; 16 adds the diagonals instead of subtracting; 4 uses only the sum of the secondary diagonals."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el determinante de la matriz con filas (2, 1, 0), (1, 3, 1) y (0, 1, 2)?",
+          "options": [
+            "16",
+            "12",
+            "8",
+            "4"
+          ],
+          "explanation": "Por la regla de Sarrus: diagonales principales 2·3·2 + 1·1·0 + 0·1·1 = 12; diagonales secundarias 0·3·0 + 2·1·1 + 1·1·2 = 4. Determinante = 12 − 4 = 8. Por qué las demás son incorrectas: 12 utiliza solo el producto de la diagonal principal; 16 suma las diagonales en lugar de restarlas; 4 utiliza solo la suma de las diagonales secundarias."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "9a519f0a-4c9f-e82f-0e50-8ef84122c12c",
+      "source_hash": "d62847ed6d95279b5547c2fac618f018",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Calcule o valor numérico da expressão 0,25 × 0,4 + 1,2 ÷ 0,03.",
+        "options": [
+          "4,1",
+          "0,5",
+          "41",
+          "40,1"
+        ],
+        "explanation": "0,25 × 0,4 = 0,10 e 1,2 ÷ 0,03 = 120 ÷ 3 = 40 (multiplicando dividendo e divisor por 100). Soma: 0,10 + 40 = 40,1. Por que as demais estão erradas: 0,5 erra a divisão, obtendo 0,4 por deslocar as vírgulas no sentido errado; 4,1 divide 1,2 por 0,3 em vez de 0,03; 41 erra a casa decimal do produto 0,25 × 0,4, obtendo 1."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Calculate the numerical value of 0.25 × 0.4 + 1.2 ÷ 0.03.",
+          "options": [
+            "4.1",
+            "0.5",
+            "41",
+            "40.1"
+          ],
+          "explanation": "0.25 × 0.4 = 0.10 and 1.2 ÷ 0.03 = 120 ÷ 3 = 40 (multiplying dividend and divisor by 100). Sum: 0.10 + 40 = 40.1. Why the others are wrong: 0.5 gets the division wrong, obtaining 0.4 by moving the decimal points the wrong way; 4.1 divides 1.2 by 0.3 instead of 0.03; 41 misplaces the decimal point in 0.25 × 0.4, obtaining 1."
+        },
+        {
+          "locale": "es",
+          "prompt": "Calcule el valor numérico de la expresión 0,25 × 0,4 + 1,2 ÷ 0,03.",
+          "options": [
+            "4,1",
+            "0,5",
+            "41",
+            "40,1"
+          ],
+          "explanation": "0,25 × 0,4 = 0,10 y 1,2 ÷ 0,03 = 120 ÷ 3 = 40 (multiplicando dividendo y divisor por 100). Suma: 0,10 + 40 = 40,1. Por qué las demás son incorrectas: 0,5 se equivoca en la división, obteniendo 0,4 al desplazar las comas en sentido incorrecto; 4,1 divide 1,2 por 0,3 en lugar de 0,03; 41 se equivoca en la posición decimal del producto 0,25 × 0,4, obteniendo 1."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ae31a8c7-3e25-7179-c17f-4dbc1429c74f",
+      "source_hash": "2f347a8313dc9429d61efe25f0de7b05",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_custos",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um produto é vendido a R$ 80,00 por unidade e tem custo variável de R$ 48,00. Qual é o índice (razão) de margem de contribuição?",
+        "options": [
+          "37,50%",
+          "60,00%",
+          "40,00%",
+          "66,67%"
+        ],
+        "explanation": "O índice de margem de contribuição é (preço − custo variável) ÷ preço = 32 ÷ 80 = 40,00%. 60,00% é o índice de custos variáveis, complemento do pedido; 66,67% usa o custo variável como base; 37,50% usa uma soma que não define nenhum índice."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A product sells for R$ 80.00 per unit and has a variable cost of R$ 48.00. What is its contribution margin ratio?",
+          "options": [
+            "37.50%",
+            "60.00%",
+            "40.00%",
+            "66.67%"
+          ],
+          "explanation": "The contribution margin ratio is (price − variable cost) ÷ price = 32 ÷ 80 = 40.00%. 60.00% is the variable cost ratio, the complement of the requested value; 66.67% uses variable cost as the base; 37.50% uses a sum that does not define any ratio."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un producto se vende a R$ 80,00 por unidad y tiene un costo variable de R$ 48,00. ¿Cuál es el índice (razón) del margen de contribución?",
+          "options": [
+            "37,50%",
+            "60,00%",
+            "40,00%",
+            "66,67%"
+          ],
+          "explanation": "El índice del margen de contribución es (precio − costo variable) ÷ precio = 32 ÷ 80 = 40,00%. El 60,00% es el índice de costos variables, complemento del solicitado; el 66,67% utiliza el costo variable como base; el 37,50% utiliza una suma que no define ningún índice."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c3f920a3-5e3c-6153-0917-690c57e0a977",
+      "source_hash": "6411259f17f6ec49e9203ae5c5915377",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Ao simplificar √72 + √50 − √18, obtém-se um resultado em função de √2. Qual é esse resultado?",
+        "options": [
+          "14√2",
+          "11√2",
+          "8√2",
+          "√104"
+        ],
+        "explanation": "Fatorando os radicandos: √72 = 6√2, √50 = 5√2 e √18 = 3√2. Então 6√2 + 5√2 − 3√2 = 8√2. A resposta 14√2 soma o último termo em vez de subtraí-lo. A resposta 11√2 esquece de subtrair √18. A resposta √104 soma e subtrai os radicandos (72 + 50 − 18), o que não é permitido: √a + √b não é √(a + b)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Simplifying √72 + √50 − √18 gives a result in terms of √2. What is that result?",
+          "options": [
+            "14√2",
+            "11√2",
+            "8√2",
+            "√104"
+          ],
+          "explanation": "Factoring the radicands: √72 = 6√2, √50 = 5√2 and √18 = 3√2. Then 6√2 + 5√2 − 3√2 = 8√2. The answer 14√2 adds the last term instead of subtracting it. The answer 11√2 forgets to subtract √18. The answer √104 adds and subtracts the radicands (72 + 50 − 18), which is not allowed: √a + √b is not √(a + b)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al simplificar √72 + √50 − √18 se obtiene un resultado en función de √2. ¿Cuál es ese resultado?",
+          "options": [
+            "14√2",
+            "11√2",
+            "8√2",
+            "√104"
+          ],
+          "explanation": "Factorizando los radicandos: √72 = 6√2, √50 = 5√2 y √18 = 3√2. Entonces 6√2 + 5√2 − 3√2 = 8√2. La respuesta 14√2 suma el último término en lugar de restarlo. La respuesta 11√2 olvida restar √18. La respuesta √104 suma y resta los radicandos (72 + 50 − 18), lo que no está permitido: √a + √b no es √(a + b)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4c0307dd-e331-bad0-babc-1b080f6d89c7",
+      "source_hash": "25b46f4d7868391e9a6fc9206f08e6b3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é a fração geratriz da dízima periódica 0,454545...?",
+        "options": [
+          "5/11",
+          "9/20",
+          "1/2",
+          "4/9"
+        ],
+        "explanation": "Seja x = 0,4545... Então 100x = 45,4545..., e 100x − x = 45, logo x = 45/99 = 5/11. Por que as demais estão erradas: 9/20 é o decimal exato 0,45, que não repete o período; 1/2 usa 90 no denominador (um zero para cada algarismo do período em vez de noves); 4/9 é a geratriz de 0,444..., considerando só o primeiro algarismo do período."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What fraction generates the recurring decimal 0.454545...?",
+          "options": [
+            "5/11",
+            "9/20",
+            "1/2",
+            "4/9"
+          ],
+          "explanation": "Let x = 0.4545... Then 100x = 45.4545..., and 100x − x = 45, so x = 45/99 = 5/11. Why the others are wrong: 9/20 is the terminating decimal 0.45, which does not repeat; 1/2 uses 90 in the denominator (a zero for each digit of the repeating block instead of nines); 4/9 generates 0.444..., considering only the first digit of the repeating block."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la fracción generatriz del decimal periódico 0,454545...?",
+          "options": [
+            "5/11",
+            "9/20",
+            "1/2",
+            "4/9"
+          ],
+          "explanation": "Sea x = 0,4545... Entonces 100x = 45,4545..., y 100x − x = 45, por tanto x = 45/99 = 5/11. Por qué las demás son incorrectas: 9/20 es el decimal exacto 0,45, que no repite el período; 1/2 utiliza 90 en el denominador (un cero por cada cifra del período en lugar de nueves); 4/9 es la generatriz de 0,444..., considerando solo la primera cifra del período."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação de denominador 90 contradiz a frase 'um zero para cada algarismo'; revisar.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "385fa605-cb50-a037-0d35-1d3d33651f3f",
+      "source_hash": "088347ee84b16fc5b43cd30477e7844b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o produto dos números complexos (2 + 3i) e (1 − 2i)?",
+        "options": [
+          "8 + i",
+          "8 − i",
+          "2 − 6i",
+          "−4 − i"
+        ],
+        "explanation": "Distribuindo: (2 + 3i)(1 − 2i) = 2 − 4i + 3i − 6i². Como i² = −1, o termo −6i² vale +6, e o resultado é 8 − i. O resultado −4 − i toma i² como +1. O resultado 8 + i erra o sinal ao somar −4i + 3i. O resultado 2 − 6i multiplica partes reais entre si e partes imaginárias entre si, em vez de distribuir todos os produtos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the product of the complex numbers (2 + 3i) and (1 − 2i)?",
+          "options": [
+            "8 + i",
+            "8 − i",
+            "2 − 6i",
+            "−4 − i"
+          ],
+          "explanation": "Expanding: (2 + 3i)(1 − 2i) = 2 − 4i + 3i − 6i². Since i² = −1, the term −6i² equals +6, and the result is 8 − i. The result −4 − i takes i² as +1. The result 8 + i gets the sign wrong when adding −4i + 3i. The result 2 − 6i multiplies real parts together and imaginary parts together instead of distributing all products."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el producto de los números complejos (2 + 3i) y (1 − 2i)?",
+          "options": [
+            "8 + i",
+            "8 − i",
+            "2 − 6i",
+            "−4 − i"
+          ],
+          "explanation": "Distribuyendo: (2 + 3i)(1 − 2i) = 2 − 4i + 3i − 6i². Como i² = −1, el término −6i² vale +6 y el resultado es 8 − i. El resultado −4 − i toma i² como +1. El resultado 8 + i se equivoca de signo al sumar −4i + 3i. El resultado 2 − 6i multiplica las partes reales entre sí y las imaginarias entre sí, en lugar de distribuir todos los productos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "23d86b1d-6969-2acf-1fe7-9f5582825f09",
+      "source_hash": "7bfb54b56643d7200d3f7797cc5847fd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Simplifique 2⁵ · 2³ ÷ 2⁴ e indique o valor numérico.",
+        "options": [
+          "256",
+          "2.048",
+          "16",
+          "4.096"
+        ],
+        "explanation": "Na multiplicação de potências de mesma base somam-se os expoentes e na divisão subtraem-se: 2⁵ · 2³ = 2⁸ e 2⁸ ÷ 2⁴ = 2⁴ = 16. Por que as demais estão erradas: 2.048 multiplica os expoentes 5 e 3 em vez de somá-los (2¹¹); 256 multiplica as bases 2 · 2 = 4 e mantém os expoentes (4⁴); 4.096 soma o expoente do denominador em vez de subtrair (2¹²)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Simplify 2⁵ · 2³ ÷ 2⁴ and give its numerical value.",
+          "options": [
+            "256",
+            "2,048",
+            "16",
+            "4,096"
+          ],
+          "explanation": "When multiplying powers with the same base, add the exponents; when dividing, subtract them: 2⁵ · 2³ = 2⁸ and 2⁸ ÷ 2⁴ = 2⁴ = 16. Why the others are wrong: 2,048 multiplies exponents 5 and 3 rather than adding them (2¹¹); 256 multiplies bases 2 · 2 = 4 and retains the exponents (4⁴); 4,096 adds the denominator's exponent instead of subtracting it (2¹²)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Simplifique 2⁵ · 2³ ÷ 2⁴ e indique el valor numérico.",
+          "options": [
+            "256",
+            "2.048",
+            "16",
+            "4.096"
+          ],
+          "explanation": "En la multiplicación de potencias de igual base se suman los exponentes y en la división se restan: 2⁵ · 2³ = 2⁸ y 2⁸ ÷ 2⁴ = 2⁴ = 16. Por qué las demás son incorrectas: 2.048 multiplica los exponentes 5 y 3 en vez de sumarlos (2¹¹); 256 multiplica las bases 2 · 2 = 4 y mantiene los exponentes (4⁴); 4.096 suma el exponente del denominador en vez de restarlo (2¹²)."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar justificativa de 256: 'mantém os expoentes' é ambígua; 4⁴ = 256.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "62be0186-ac14-8ee4-91d7-60174a1cde25",
+      "source_hash": "1313c838f0bfd8679f57c7974e381a34",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um posto vende combustível a R$ 5,86 o litro. Qual é o valor a pagar por 12,5 litros?",
+        "options": [
+          "R$ 732,50",
+          "R$ 18,36",
+          "R$ 70,32",
+          "R$ 73,25"
+        ],
+        "explanation": "Multiplica-se o preço pelo volume: 5,86 × 12,5 = 73,25. Para conferir, 5,86 × 12 = 70,32 e 5,86 × 0,5 = 2,93, somando 73,25. R$ 70,32 ignora os 0,5 L finais; R$ 732,50 erra a posição da vírgula (calcula 5,86 × 125 sem dividir por 10); R$ 18,36 soma preço e volume em vez de multiplicar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A filling station sells fuel at R$ 5.86 per liter. How much must be paid for 12.5 liters?",
+          "options": [
+            "R$ 732.50",
+            "R$ 18.36",
+            "R$ 70.32",
+            "R$ 73.25"
+          ],
+          "explanation": "Multiply the price by the volume: 5.86 × 12.5 = 73.25. To check, 5.86 × 12 = 70.32 and 5.86 × 0.5 = 2.93, totaling 73.25. R$ 70.32 ignores the final 0.5 L; R$ 732.50 misplaces the decimal point (calculates 5.86 × 125 without dividing by 10); R$ 18.36 adds price and volume instead of multiplying."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una gasolinera vende combustible a R$ 5,86 por litro. ¿Cuál es el importe que se debe pagar por 12,5 litros?",
+          "options": [
+            "R$ 732,50",
+            "R$ 18,36",
+            "R$ 70,32",
+            "R$ 73,25"
+          ],
+          "explanation": "Se multiplica el precio por el volumen: 5,86 × 12,5 = 73,25. Para comprobarlo, 5,86 × 12 = 70,32 y 5,86 × 0,5 = 2,93, sumando 73,25. R$ 70,32 ignora los 0,5 L finales; R$ 732,50 se equivoca en la posición de la coma (calcula 5,86 × 125 sin dividir por 10); R$ 18,36 suma precio y volumen en lugar de multiplicarlos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a665a54f-9a5c-0ae3-bb96-91462e8e5436",
+      "source_hash": "b8185ed0817b132fda595608e32e2561",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual comando altera o proprietário e o grupo de um arquivo para ana e dev, respectivamente?",
+        "options": [
+          "chown ana:dev arquivo",
+          "chgrp ana:dev arquivo",
+          "usermod ana:dev arquivo",
+          "chmod ana:dev arquivo"
+        ],
+        "explanation": "chown usuario:grupo altera dono e grupo de uma vez. chmod muda permissões, não propriedade; chgrp muda só o grupo e não aceita usuário nesse formato; usermod altera atributos de contas de usuário, não a propriedade de arquivos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which command changes a file's owner and group to ana and dev, respectively?",
+          "options": [
+            "chown ana:dev arquivo",
+            "chgrp ana:dev arquivo",
+            "usermod ana:dev arquivo",
+            "chmod ana:dev arquivo"
+          ],
+          "explanation": "chown user:group changes owner and group at once. chmod changes permissions, not ownership; chgrp changes only the group and does not accept a user in this format; usermod changes user account attributes, not file ownership."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué comando cambia el propietario y el grupo de un archivo a ana y dev, respectivamente?",
+          "options": [
+            "chown ana:dev arquivo",
+            "chgrp ana:dev arquivo",
+            "usermod ana:dev arquivo",
+            "chmod ana:dev arquivo"
+          ],
+          "explanation": "chown usuario:grupo cambia propietario y grupo a la vez. chmod cambia permisos, no propiedad; chgrp cambia solo el grupo y no acepta un usuario en este formato; usermod cambia atributos de cuentas de usuario, no la propiedad de archivos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "17536e7d-cd95-5140-2a24-3ecbc26181f7",
+      "source_hash": "62247ba41332189b0d3ca34ea2fd8615",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um capital de R$ 2.000,00 é aplicado a juros simples, à taxa de 3% ao mês, durante 5 meses. Qual é o valor dos juros ao final do período?",
+        "options": [
+          "R$ 300,00",
+          "R$ 60,00",
+          "R$ 30.000,00",
+          "R$ 2.300,00"
+        ],
+        "explanation": "Juros simples: J = C·i·t = 2000 × 0,03 × 5 = 300. R$ 2.300,00 é o montante (capital + juros), não os juros; R$ 60,00 corresponde ao juro de apenas um mês; R$ 30.000,00 usa a taxa como 3 em vez de 0,03 (esquece de dividir por 100)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A principal of R$ 2,000.00 is invested at simple interest of 3% per month for 5 months. What is the interest at the end of the period?",
+          "options": [
+            "R$ 300.00",
+            "R$ 60.00",
+            "R$ 30,000.00",
+            "R$ 2,300.00"
+          ],
+          "explanation": "Simple interest: J = C·i·t = 2000 × 0.03 × 5 = 300. R$ 2,300.00 is the accumulated amount (principal + interest), not the interest; R$ 60.00 corresponds to one month's interest; R$ 30,000.00 uses the rate as 3 instead of 0.03 (omitting division by 100)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un capital de R$ 2.000,00 se invierte a interés simple, a una tasa del 3% mensual, durante 5 meses. ¿Cuál es el importe de los intereses al final del período?",
+          "options": [
+            "R$ 300,00",
+            "R$ 60,00",
+            "R$ 30.000,00",
+            "R$ 2.300,00"
+          ],
+          "explanation": "Interés simple: J = C·i·t = 2000 × 0,03 × 5 = 300. R$ 2.300,00 es el monto (capital + intereses), no los intereses; R$ 60,00 corresponde al interés de un solo mes; R$ 30.000,00 utiliza la tasa como 3 en lugar de 0,03 (olvida dividir por 100)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "61f0e448-3f0a-9131-f8a1-340bcd984753",
+      "source_hash": "b3d225ae03a18feff4ef7524705cc3bb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "engenharia_software",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em UML, qual diagrama é estrutural e representa classes, atributos, operações e seus relacionamentos?",
+        "options": [
+          "Diagrama de atividades.",
+          "Diagrama de estados.",
+          "Diagrama de classes.",
+          "Diagrama de sequência."
+        ],
+        "explanation": "O diagrama de classes é estrutural e mostra a estrutura estática. Sequência, atividades e estados são comportamentais: mostram trocas de mensagens ao longo do tempo, fluxo de ações e ciclo de vida de estados de um objeto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In UML, which diagram is structural and represents classes, attributes, operations and their relationships?",
+          "options": [
+            "Activity diagram.",
+            "State diagram.",
+            "Class diagram.",
+            "Sequence diagram."
+          ],
+          "explanation": "The class diagram is structural and shows the static structure. Sequence, activity and state diagrams are behavioral: they show message exchanges over time, action flow and an object's state lifecycle."
+        },
+        {
+          "locale": "es",
+          "prompt": "En UML, ¿qué diagrama es estructural y representa clases, atributos, operaciones y sus relaciones?",
+          "options": [
+            "Diagrama de actividades.",
+            "Diagrama de estados.",
+            "Diagrama de clases.",
+            "Diagrama de secuencia."
+          ],
+          "explanation": "El diagrama de clases es estructural y muestra la estructura estática. Los de secuencia, actividades y estados son de comportamiento: muestran intercambios de mensajes a lo largo del tiempo, flujo de acciones y ciclo de vida de los estados de un objeto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "95060632-8ce3-c64e-54b5-5d9005f1f08d",
+      "source_hash": "1d7e122699d140a88776dcdbb6b4b527",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Carlos comprou 0,75 kg de queijo a R$ 38,40 o quilo e pagou com uma nota de R$ 50,00. Qual foi o troco?",
+        "options": [
+          "R$ 40,40",
+          "R$ 21,20",
+          "R$ 30,80",
+          "R$ 28,80"
+        ],
+        "explanation": "O queijo custa 0,75 × 38,40 = 28,80 reais; o troco é 50,00 − 28,80 = 21,20. O valor R$ 40,40 toma 0,75 como 1/4 e calcula só R$ 9,60 de queijo. O valor R$ 30,80 toma 0,75 como se fosse 1/2 e calcula só R$ 19,20 de queijo. O valor R$ 28,80 é o preço do queijo, não o troco."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Carlos bought 0.75 kg of cheese at R$ 38.40 per kilogram and paid with a R$ 50.00 note. How much change did he receive?",
+          "options": [
+            "R$ 40.40",
+            "R$ 21.20",
+            "R$ 30.80",
+            "R$ 28.80"
+          ],
+          "explanation": "The cheese costs 0.75 × 38.40 = 28.80 reais; the change is 50.00 − 28.80 = 21.20. R$ 40.40 treats 0.75 as 1/4 and calculates only R$ 9.60 for the cheese. R$ 30.80 treats 0.75 as 1/2 and calculates only R$ 19.20 for the cheese. R$ 28.80 is the price of the cheese, not the change."
+        },
+        {
+          "locale": "es",
+          "prompt": "Carlos compró 0,75 kg de queso a R$ 38,40 el kilo y pagó con un billete de R$ 50,00. ¿Cuánto recibió de cambio?",
+          "options": [
+            "R$ 40,40",
+            "R$ 21,20",
+            "R$ 30,80",
+            "R$ 28,80"
+          ],
+          "explanation": "El queso cuesta 0,75 × 38,40 = 28,80 reales; el cambio es 50,00 − 28,80 = 21,20. R$ 40,40 toma 0,75 como 1/4 y calcula solo R$ 9,60 de queso. R$ 30,80 toma 0,75 como si fuera 1/2 y calcula solo R$ 19,20 de queso. R$ 28,80 es el precio del queso, no el cambio."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "9b9cd489-e123-be49-3592-a3cfb81126b5",
+      "source_hash": "d4e2dca9b330efe23a5e1c8a7819b616",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma cache de mapeamento direto tem 16 KiB, linhas de 64 bytes e endereços de 32 bits (byte-endereçável). Quantos bits tem a tag?",
+        "options": [
+          "20",
+          "24",
+          "18",
+          "26"
+        ],
+        "explanation": "Linhas = 16384/64 = 256, logo índice de 8 bits; deslocamento (offset) de 6 bits; tag = 32-8-6 = 18. Errado: 20 resulta de subtrair 6 bits de offset e mais 6 bits de índice (32-6-6), usando um índice menor que o correto; 24 subtrai só o índice (32-8); 26 subtrai só o offset (32-6)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A direct-mapped cache has a capacity of 16 KiB, 64-byte lines and 32-bit addresses (byte-addressable). How many bits does the tag have?",
+          "options": [
+            "20",
+            "24",
+            "18",
+            "26"
+          ],
+          "explanation": "Lines = 16384/64 = 256, so the index is 8 bits; offset is 6 bits; tag = 32-8-6 = 18. Incorrect: 20 results from subtracting 6 offset bits and another 6 index bits (32-6-6), using a smaller index than required; 24 subtracts only the index (32-8); 26 subtracts only the offset (32-6)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una caché de mapeo directo tiene 16 KiB, líneas de 64 bytes y direcciones de 32 bits (direccionable por byte). ¿Cuántos bits tiene la etiqueta (tag)?",
+          "options": [
+            "20",
+            "24",
+            "18",
+            "26"
+          ],
+          "explanation": "Líneas = 16384/64 = 256, por tanto índice de 8 bits; desplazamiento (offset) de 6 bits; tag = 32-8-6 = 18. Incorrecto: 20 resulta de restar 6 bits de offset y otros 6 bits de índice (32-6-6), utilizando un índice menor que el correcto; 24 resta solo el índice (32-8); 26 resta solo el offset (32-6)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f1c40728-7831-74e2-b7dd-63b5a2fa22d8",
+      "source_hash": "256305f5929c75add5ccd0f0d7dc3f1a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Quando há distorção relevante e generalizada nas demonstrações, o auditor deve emitir opinião:",
+        "options": [
+          "adversa",
+          "não modificada com ênfase",
+          "com abstenção por limitação de escopo",
+          "com ressalva"
+        ],
+        "explanation": "Distorção relevante e generalizada leva à opinião adversa: as demonstrações não representam adequadamente a posição. Ressalva é para efeito localizado; ênfase não modifica opinião; abstenção cabe quando não se obtém evidência suficiente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When financial statements contain a material and pervasive misstatement, the auditor should issue which opinion?",
+          "options": [
+            "adverse",
+            "unmodified with emphasis of matter",
+            "disclaimer due to scope limitation",
+            "qualified"
+          ],
+          "explanation": "A material and pervasive misstatement leads to an adverse opinion: the financial statements do not fairly present the position. A qualified opinion applies to a localized effect; an emphasis of matter does not modify the opinion; a disclaimer of opinion applies when sufficient evidence cannot be obtained."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuando existe una incorrección material y generalizada en los estados financieros, el auditor debe emitir una opinión:",
+          "options": [
+            "desfavorable",
+            "no modificada con énfasis",
+            "denegada por limitación del alcance",
+            "con salvedades"
+          ],
+          "explanation": "Una incorrección material y generalizada conduce a una opinión desfavorable: los estados financieros no representan adecuadamente la situación. La opinión con salvedades corresponde a un efecto localizado; el párrafo de énfasis no modifica la opinión; la denegación de opinión procede cuando no se obtiene evidencia suficiente."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Abstenção requer impossibilidade de obter evidência e possíveis efeitos relevantes e generalizados, não qualquer ausência de evidência.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5aed8cab-08a4-1b6a-10e4-3b70b1d56382",
+      "source_hash": "49753e578263b6a67fbc53b9c180f84b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é a representação de -37 em complemento de 2 com 8 bits?",
+        "options": [
+          "11011010",
+          "01011011",
+          "10100101",
+          "11011011"
+        ],
+        "explanation": "37 = 00100101; invertendo todos os bits: 11011010; somando 1: 11011011. Errado: 11011010 para no complemento de 1 (falta somar 1); 10100101 é -37 em sinal-magnitude (apenas o bit de sinal é ligado); 01011011 é +91, valor positivo que não resulta de nenhum passo correto, servindo de distrator para quem erra a inversão de bits."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the 8-bit two's-complement representation of -37?",
+          "options": [
+            "11011010",
+            "01011011",
+            "10100101",
+            "11011011"
+          ],
+          "explanation": "37 = 00100101; invert all bits: 11011010; add 1: 11011011. Incorrect: 11011010 stops at one's complement (omits adding 1); 10100101 is -37 in sign-magnitude (only the sign bit is set in addition to the magnitude); 01011011 is +91, a positive value that does not result from any correct step, serving as a distractor for incorrect bit inversion."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la representación de -37 en complemento a dos de 8 bits?",
+          "options": [
+            "11011010",
+            "01011011",
+            "10100101",
+            "11011011"
+          ],
+          "explanation": "37 = 00100101; invirtiendo todos los bits: 11011010; sumando 1: 11011011. Incorrecto: 11011010 se queda en el complemento a uno (falta sumar 1); 10100101 es -37 en signo y magnitud (solo se activa el bit de signo además de la magnitud); 01011011 es +91, valor positivo que no resulta de ningún paso correcto y sirve de distractor para quien se equivoca al invertir los bits."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "78aa1453-e911-4048-4a4e-b0ae83eb55d1",
+      "source_hash": "a508809f729ba79f58dcf9850b93d007",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um barramento de dados de 64 bits opera a 100 MHz, com uma transferência por ciclo e sem overhead. A taxa máxima de transferência é (1 MB = 10⁶ bytes):",
+        "options": [
+          "6.400 MB/s",
+          "1.600 MB/s",
+          "100 MB/s",
+          "800 MB/s"
+        ],
+        "explanation": "Taxa = largura em bytes × frequência = 8 B × 100e6 = 800 MB/s. Errado: 6.400 MB/s usa bits em vez de bytes; 100 MB/s ignora a largura do barramento; 1.600 MB/s dobraria a taxa, mas o enunciado fixa uma transferência por ciclo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A 64-bit data bus operates at 100 MHz, with one transfer per cycle and no overhead. The maximum transfer rate is (1 MB = 10⁶ bytes):",
+          "options": [
+            "6,400 MB/s",
+            "1,600 MB/s",
+            "100 MB/s",
+            "800 MB/s"
+          ],
+          "explanation": "Rate = width in bytes × frequency = 8 B × 100e6 = 800 MB/s. Incorrect: 6,400 MB/s uses bits instead of bytes; 100 MB/s ignores the bus width; 1,600 MB/s would double the rate, but the question specifies one transfer per cycle."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bus de datos de 64 bits funciona a 100 MHz, con una transferencia por ciclo y sin sobrecarga. La tasa máxima de transferencia es (1 MB = 10⁶ bytes):",
+          "options": [
+            "6.400 MB/s",
+            "1.600 MB/s",
+            "100 MB/s",
+            "800 MB/s"
+          ],
+          "explanation": "Tasa = ancho en bytes × frecuencia = 8 B × 100e6 = 800 MB/s. Incorrecto: 6.400 MB/s utiliza bits en lugar de bytes; 100 MB/s ignora el ancho del bus; 1.600 MB/s duplicaría la tasa, pero el enunciado fija una transferencia por ciclo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c47a0fc5-7e66-996b-98f5-37951a50351b",
+      "source_hash": "a7b5f3f20d24e8ebd07e08cf3cb1d1c3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um objeto é solto, a partir do repouso, de uma altura de 80 m, em um local onde g = 10 m/s². Desprezando a resistência do ar, quanto tempo ele leva para chegar ao solo?",
+        "options": [
+          "16,0 s",
+          "8,0 s",
+          "2,8 s",
+          "4,0 s"
+        ],
+        "explanation": "Em queda livre, h = g·t²/2, logo t = √(2h/g) = √16 = 4,0 s. O valor 8,0 s divide a altura pela gravidade, sem extrair a raiz. O valor 16,0 s é o próprio t², sem extrair a raiz. O valor 2,8 s esquece o fator 2 dentro da raiz."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An object is released from rest at a height of 80 m where g = 10 m/s². Neglecting air resistance, how long does it take to reach the ground?",
+          "options": [
+            "16.0 s",
+            "8.0 s",
+            "2.8 s",
+            "4.0 s"
+          ],
+          "explanation": "In free fall, h = g·t²/2, so t = √(2h/g) = √16 = 4.0 s. The value 8.0 s divides height by gravity without taking the square root. The value 16.0 s is t² itself, without taking the square root. The value 2.8 s omits the factor 2 inside the square root."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se suelta un objeto, partiendo del reposo, desde una altura de 80 m en un lugar donde g = 10 m/s². Despreciando la resistencia del aire, ¿cuánto tarda en llegar al suelo?",
+          "options": [
+            "16,0 s",
+            "8,0 s",
+            "2,8 s",
+            "4,0 s"
+          ],
+          "explanation": "En caída libre, h = g·t²/2, por tanto t = √(2h/g) = √16 = 4,0 s. El valor 8,0 s divide la altura por la gravedad, sin extraer la raíz. El valor 16,0 s es el propio t², sin extraer la raíz. El valor 2,8 s olvida el factor 2 dentro de la raíz."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4c8d02a4-517a-ff21-c911-00d331719a3b",
+      "source_hash": "fab4ab19ea54dd5a37edc24b462b2209",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma taxa de juros compostos de 1% ao mês equivale a qual taxa anual? Arredonde para duas casas decimais.",
+        "options": [
+          "12,00%",
+          "10,46%",
+          "12,68%",
+          "112,68%"
+        ],
+        "explanation": "Taxas compostas se compõem por multiplicação: (1 + iₐ) = (1,01)¹², logo iₐ = 1,126825 − 1 ≈ 12,68% a.a. O valor 12,00% usa juros simples (12 × 1%), ignorando o efeito dos juros sobre juros; 112,68% é o fator de capitalização, sem subtrair 1; 10,46% usa apenas 10 períodos em vez de 12."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A compound interest rate of 1% per month is equivalent to what annual rate? Round to two decimal places.",
+          "options": [
+            "12.00%",
+            "10.46%",
+            "12.68%",
+            "112.68%"
+          ],
+          "explanation": "Compound rates are combined multiplicatively: (1 + iₐ) = (1.01)¹², hence iₐ = 1.126825 − 1 ≈ 12.68% per year. The value 12.00% uses simple interest (12 × 1%), ignoring interest on interest; 112.68% is the capitalization factor without subtracting 1; 10.46% uses only 10 periods instead of 12."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tasa de interés compuesto del 1% mensual equivale a ¿qué tasa anual? Redondee a dos decimales.",
+          "options": [
+            "12,00%",
+            "10,46%",
+            "12,68%",
+            "112,68%"
+          ],
+          "explanation": "Las tasas compuestas se combinan por multiplicación: (1 + iₐ) = (1,01)¹², por tanto iₐ = 1,126825 − 1 ≈ 12,68% anual. El valor 12,00% utiliza interés simple (12 × 1%), ignorando el efecto de los intereses sobre intereses; el 112,68% es el factor de capitalización, sin restar 1; el 10,46% utiliza solo 10 períodos en lugar de 12."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5c711128-a6fd-77b4-caf4-287c56e591f4",
+      "source_hash": "d2e34206a51bb7031179db8fc5266de6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o valor de (1 + i√3)⁶, em que i é a unidade imaginária?",
+        "options": [
+          "−26",
+          "64",
+          "64i",
+          "−64"
+        ],
+        "explanation": "Forma polar: 1 + i√3 = 2(cos 60° + i sen 60°). Pela fórmula de De Moivre, (…)⁶ = 2⁶(cos 360° + i sen 360°) = 64. Por que as demais estão erradas: −64 toma o argumento como 30° em vez de 60°, obtendo cos 180°; −26 eleva só o termo i√3 à sexta potência, esquecendo que a base é a soma inteira; 64i toma o argumento como 15°, obtendo cos 90° + i sen 90°."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the value of (1 + i√3)⁶, where i is the imaginary unit?",
+          "options": [
+            "−26",
+            "64",
+            "64i",
+            "−64"
+          ],
+          "explanation": "Polar form: 1 + i√3 = 2(cos 60° + i sin 60°). By De Moivre's formula, (…)⁶ = 2⁶(cos 360° + i sin 360°) = 64. Why the others are wrong: −64 takes the argument as 30° instead of 60°, obtaining cos 180°; −26 raises only the term i√3 to the sixth power, forgetting the base is the entire sum; 64i takes the argument as 15°, obtaining cos 90° + i sin 90°."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el valor de (1 + i√3)⁶, donde i es la unidad imaginaria?",
+          "options": [
+            "−26",
+            "64",
+            "64i",
+            "−64"
+          ],
+          "explanation": "Forma polar: 1 + i√3 = 2(cos 60° + i sen 60°). Por la fórmula de De Moivre, (…)⁶ = 2⁶(cos 360° + i sen 360°) = 64. Por qué las demás son incorrectas: −64 toma el argumento como 30° en lugar de 60°, obteniendo cos 180°; −26 eleva solo el término i√3 a la sexta potencia, olvidando que la base es toda la suma; 64i toma el argumento como 15°, obteniendo cos 90° + i sen 90°."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "98a8e0b8-bba3-4088-8ecb-2d2b787f2a98",
+      "source_hash": "59ccc3f0e4c9296e08b63f9a31280f7c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual codificação de caracteres usa 1 byte para os caracteres do conjunto ASCII e de 2 a 4 bytes para os demais caracteres Unicode?",
+        "options": [
+          "UTF-16",
+          "UTF-32",
+          "UTF-8",
+          "ISO-8859-1 (Latin-1)"
+        ],
+        "explanation": "UTF-8 tem tamanho variável (1 a 4 bytes) e é compatível com ASCII nos primeiros 128 pontos de código. UTF-16 usa 2 ou 4 bytes (nunca 1); UTF-32 usa sempre 4 bytes; ISO-8859-1 usa sempre 1 byte e cobre só 256 caracteres, sem representar o Unicode completo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which character encoding uses 1 byte for ASCII characters and 2 to 4 bytes for other Unicode characters?",
+          "options": [
+            "UTF-16",
+            "UTF-32",
+            "UTF-8",
+            "ISO-8859-1 (Latin-1)"
+          ],
+          "explanation": "UTF-8 has variable length (1 to 4 bytes) and is compatible with ASCII for the first 128 code points. UTF-16 uses 2 or 4 bytes (never 1); UTF-32 always uses 4 bytes; ISO-8859-1 always uses 1 byte and covers only 256 characters, without representing all of Unicode."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué codificación de caracteres utiliza 1 byte para los caracteres ASCII y de 2 a 4 bytes para los demás caracteres Unicode?",
+          "options": [
+            "UTF-16",
+            "UTF-32",
+            "UTF-8",
+            "ISO-8859-1 (Latin-1)"
+          ],
+          "explanation": "UTF-8 tiene longitud variable (1 a 4 bytes) y es compatible con ASCII en los primeros 128 puntos de código. UTF-16 utiliza 2 o 4 bytes (nunca 1); UTF-32 utiliza siempre 4 bytes; ISO-8859-1 utiliza siempre 1 byte y abarca solo 256 caracteres, sin representar Unicode completo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

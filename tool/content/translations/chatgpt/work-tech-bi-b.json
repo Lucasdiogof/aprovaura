@@ -1,0 +1,386 @@
+{
+  "batch_id": "work-tech-bi-b",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 9,
+  "translations_count": 18,
+  "notes": "EN/ES produzidos no Work. Campos, ordem e hashes conferidos; revisão independente pendente.",
+  "skipped": [
+    {
+      "id": "5055e67f-7af3-b0de-9829-f4f9036ad1f9",
+      "reason": "Original afirma que qualquer lift maior que 1 necessariamente indica associação positiva forte, quando indica apenas direção positiva."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "3a4149ca-369f-e74e-d985-4860fe8ea363",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "63c670a2a0ba44c5127fc6e9213a8985",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma variável varia de 10 a 60 na base. Aplicando a normalização min-max para o intervalo [0, 1], qual é o valor transformado de uma observação igual a 35?",
+        "options": [
+          "0,35",
+          "0,70",
+          "0,58",
+          "0,50"
+        ],
+        "explanation": "Min-max: (x − mín)/(máx − mín) = (35 − 10)/(60 − 10) = 25/50 = 0,50. O valor 0,35 aparece ao apenas dividir 35 por 100 sem usar a faixa real. O valor 0,58 resulta de dividir 35 por 60, ignorando o mínimo. O valor 0,70 vem de dividir 35 por 50, usando a amplitude no lugar da diferença em relação ao mínimo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A variable ranges from 10 to 60 in the dataset. When min-max normalization to the interval [0, 1] is applied, what is the transformed value of an observation equal to 35?",
+          "options": [
+            "0.35",
+            "0.70",
+            "0.58",
+            "0.50"
+          ],
+          "explanation": "Min-max: (x − min)/(max − min) = (35 − 10)/(60 − 10) = 25/50 = 0.50. The value 0.35 comes from simply dividing 35 by 100 without using the actual range. The value 0.58 comes from dividing 35 by 60, ignoring the minimum. The value 0.70 comes from dividing 35 by 50, using the range in place of the difference from the minimum."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una variable toma valores de 10 a 60 en la base. Al aplicar la normalización mín-máx al intervalo [0, 1], ¿cuál es el valor transformado de una observación igual a 35?",
+          "options": [
+            "0,35",
+            "0,70",
+            "0,58",
+            "0,50"
+          ],
+          "explanation": "Mín-máx: (x − mín)/(máx − mín) = (35 − 10)/(60 − 10) = 25/50 = 0,50. El 0,35 aparece al dividir 35 por 100 sin usar el intervalo real. El 0,58 resulta de dividir 35 entre 60, sin tener en cuenta el mínimo. El 0,70 resulta de dividir 35 entre 50, usando la amplitud en lugar de la diferencia con respecto al mínimo."
+        }
+      ]
+    },
+    {
+      "question_id": "42cef658-0fdd-65cf-aae1-10e29dd04b0c",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "0c3eb2573566f55e60b38bdca8b19d56",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em 500 transações, o item X aparece em 100, o item Y em 150 e ambos juntos em 60. Qual é o lift da regra X → Y?",
+        "options": [
+          "0,12",
+          "0,6",
+          "0,4",
+          "2,0"
+        ],
+        "explanation": "Confiança de X → Y = 60/100 = 0,6; suporte de Y = 150/500 = 0,3. Lift = confiança ÷ suporte do consequente = 0,6/0,3 = 2,0, indicando associação positiva. O valor 0,6 é só a confiança da regra. O valor 0,4 é a confiança da regra inversa (Y → X = 60/150). O valor 0,12 é o suporte da regra (60/500), que não leva em conta a frequência do consequente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Of 500 transactions, item X appears in 100, item Y in 150, and both appear together in 60. What is the lift of the rule X → Y?",
+          "options": [
+            "0.12",
+            "0.6",
+            "0.4",
+            "2.0"
+          ],
+          "explanation": "Confidence of X → Y = 60/100 = 0.6. Support of Y = 150/500 = 0.3. Lift = confidence ÷ support of the consequent = 0.6/0.3 = 2.0, indicating a positive association. The value 0.6 is just the rule's confidence. The value 0.4 is the confidence of the reverse rule (Y → X = 60/150). The value 0.12 is the support of the rule (60/500), which does not account for the frequency of the consequent."
+        },
+        {
+          "locale": "es",
+          "prompt": "De 500 transacciones, el elemento X aparece en 100, el elemento Y en 150 y ambos juntos en 60. ¿Cuál es el lift de la regla X → Y?",
+          "options": [
+            "0,12",
+            "0,6",
+            "0,4",
+            "2,0"
+          ],
+          "explanation": "Confianza de X → Y = 60/100 = 0,6. Soporte de Y = 150/500 = 0,3. Lift = confianza ÷ soporte del consecuente = 0,6/0,3 = 2,0, lo que indica una asociación positiva. El valor 0,6 es solo la confianza de la regla. El 0,4 es la confianza de la regla inversa (Y → X = 60/150). El 0,12 es el soporte de la regla (60/500), que no tiene en cuenta la frecuencia del consecuente."
+        }
+      ]
+    },
+    {
+      "question_id": "4baf15a4-0301-6220-bcf5-167f3b3f15e8",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "f710c6f64ce54ee7c812f7e9019556b9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um gestor visualiza as vendas totais por ano e, em seguida, deseja ver o detalhamento dessas mesmas vendas por mês. Em termos de operações OLAP, essa navegação é denominada",
+        "options": [
+          "slice, que fixa um valor de uma dimensão para recortar o cubo",
+          "drill-down, que desce na hierarquia rumo ao detalhe",
+          "roll-up, que sobe na hierarquia agregando os valores",
+          "pivot, que gira os eixos da visão trocando linhas e colunas"
+        ],
+        "explanation": "Drill-down desce na hierarquia de uma dimensão, indo do dado mais agregado (ano) para o mais detalhado (mês). Roll-up faz o caminho inverso, agregando. Slice fixa um valor em uma dimensão para recortar o cubo (por exemplo, apenas 2025). Pivot gira os eixos da visão, trocando linhas e colunas, sem mudar o nível de detalhe."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A manager views total sales by year and then wants a breakdown of those same sales by month. In terms of OLAP operations, this navigation is called",
+          "options": [
+            "slice, which fixes one value of a dimension to select a slice of the cube",
+            "drill-down, which moves down the hierarchy toward greater detail",
+            "roll-up, which moves up the hierarchy by aggregating the values",
+            "pivot, which rotates the view's axes by swapping rows and columns"
+          ],
+          "explanation": "Drill-down moves down the hierarchy of a dimension, from more aggregated data (year) to more detailed data (month). Roll-up moves in the opposite direction by aggregating. Slice fixes one value in a dimension to select a slice of the cube (for example, just 2025). Pivot rotates the view's axes by swapping rows and columns without changing the level of detail."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un gerente consulta las ventas totales por año y después quiere ver el desglose de esas mismas ventas por mes. En términos de las operaciones OLAP, esta navegación se denomina",
+          "options": [
+            "slice, que fija un valor de una dimensión para seleccionar una porción del cubo",
+            "drill-down, que baja en la jerarquía hacia un mayor nivel de detalle",
+            "roll-up, que sube en la jerarquía agregando los valores",
+            "pivot, que gira los ejes de la vista intercambiando filas y columnas"
+          ],
+          "explanation": "El drill-down baja en la jerarquía de una dimensión, desde los datos más agregados (año) a los más detallados (mes). El roll-up hace el recorrido inverso y agrega los datos. El slice fija un valor de una dimensión para seleccionar una porción del cubo (por ejemplo, solo 2025). El pivot gira los ejes de la vista al intercambiar filas y columnas, sin cambiar el nivel de detalle."
+        }
+      ]
+    },
+    {
+      "question_id": "5bfb3fa4-6441-66c5-bbda-cb049183daad",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "f3b0ea66626921a1c075783e809c3d0b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um analista aplica k-means sobre clientes descritos por renda anual (em reais) e idade (em anos), sem nenhum pré-processamento. Qual problema é esperado?",
+        "options": [
+          "O algoritmo converge sempre para o ótimo global, tornando inútil repetir a execução.",
+          "A idade passa a dominar as distâncias por ter menor variabilidade.",
+          "A renda, de escala maior, domina as distâncias e define os grupos.",
+          "Os grupos obtidos terão sempre o mesmo número de clientes cada um."
+        ],
+        "explanation": "K-means usa distância euclidiana, sensível à escala: atributos com valores grandes pesam mais, então a renda em reais domina e a idade quase não influencia. A solução é normalizar ou padronizar (min-max, z-score). A ideia de que a idade domina inverte o efeito: sua escala é menor, logo pesa menos. K-means só garante convergência a um mínimo local e depende da inicialização, por isso se repete a execução com várias sementes. Ele também não equilibra o tamanho dos grupos, que podem ter quantidades muito diferentes de clientes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An analyst applies k-means to customers described by annual income (in reais) and age (in years), without preprocessing. What problem is expected?",
+          "options": [
+            "The algorithm always converges to the global optimum, making repeat runs pointless.",
+            "Age ends up dominating the distances because its variability is lower.",
+            "Income, which is on a larger scale, dominates the distances and determines the clusters.",
+            "The resulting clusters will always have the same number of customers."
+          ],
+          "explanation": "K-means uses Euclidean distance, which is sensitive to scale. Features with large values have greater weight, so income in reais dominates and age has almost no effect. The solution is to normalize or standardize (min-max or z-score). The idea that age dominates reverses the effect: it is on a smaller scale, so it weighs less. K-means only guarantees convergence to a local minimum and depends on initialization, which is why it is run repeatedly with different seeds. It also does not balance cluster sizes, which can differ widely in the number of customers."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un analista aplica k-means sobre clientes descritos por su ingreso anual (en reales) y su edad (en años), sin preprocesamiento. ¿Qué problema se puede esperar?",
+          "options": [
+            "El algoritmo siempre converge al óptimo global, lo que vuelve inútil repetir la ejecución.",
+            "La edad acaba dominando las distancias por tener menor variabilidad.",
+            "El ingreso, que se mide en una escala mayor, domina las distancias y define los grupos.",
+            "Todos los grupos obtenidos tendrán siempre la misma cantidad de clientes."
+          ],
+          "explanation": "K-means usa la distancia euclidiana, que es sensible a la escala. Los atributos con valores grandes pesan más, por lo que el ingreso en reales domina y la edad apenas influye. La solución es normalizar o estandarizar (mín-máx o puntuación z). La idea de que domina la edad invierte el efecto: la edad tiene menor escala y por eso pesa menos. K-means solo garantiza la convergencia a un mínimo local y depende de la inicialización, por eso se repite con distintas semillas. Tampoco equilibra el tamaño de los grupos, que pueden tener cantidades muy diferentes de clientes."
+        }
+      ]
+    },
+    {
+      "question_id": "698e1079-d2b8-0447-cbf5-2913384ed877",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "e8fd24f36c40d026b43277787d9fe0e4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma base de varejo, uma regra de associação apresenta lift de 0,7. A interpretação correta é que",
+        "options": [
+          "o consequente surge com o antecedente acima do esperado ao acaso, o que indica associação positiva",
+          "a regra tem suporte de 0,7, ou seja, está presente em 70% das transações da base",
+          "a ocorrência conjunta é inferior à esperada se fossem independentes, indicando associação negativa",
+          "a regra tem confiança de 70%, ou seja, em 70% dos casos o consequente ocorre após o antecedente"
+        ],
+        "explanation": "Lift menor que 1 indica associação negativa: a ocorrência conjunta é inferior à esperada sob independência. Lift maior que 1 indicaria o oposto. Confiança e suporte são outras medidas, com escalas próprias; o valor do lift não equivale a nenhuma delas, e uma regra pode ter lift 0,7 com confiança ou suporte bem diferentes de 0,7."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a retail dataset, an association rule has a lift of 0.7. The correct interpretation is that",
+          "options": [
+            "the consequent occurs with the antecedent more often than expected by chance, indicating a positive association",
+            "the rule has a support of 0.7, meaning it appears in 70% of the transactions in the dataset",
+            "the joint occurrence is lower than expected under independence, indicating a negative association",
+            "the rule has 70% confidence, meaning that in 70% of cases the consequent occurs after the antecedent"
+          ],
+          "explanation": "Lift below 1 indicates a negative association: joint occurrence is lower than expected under independence. Lift above 1 indicates the opposite. Confidence and support are different measures with scales of their own. Lift is equivalent to neither, and a rule can have a lift of 0.7 with confidence or support very different from 0.7."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una base de datos de comercio minorista, una regla de asociación tiene un lift de 0,7. La interpretación correcta es que",
+          "options": [
+            "el consecuente aparece junto con el antecedente con más frecuencia de la esperada por azar, lo que indica una asociación positiva",
+            "la regla tiene un soporte de 0,7, es decir, está presente en el 70% de las transacciones de la base",
+            "la ocurrencia conjunta es inferior a la esperada si fueran independientes, lo que indica una asociación negativa",
+            "la regla tiene una confianza del 70%, es decir, en el 70% de los casos el consecuente ocurre después del antecedente"
+          ],
+          "explanation": "Un lift inferior a 1 indica una asociación negativa: la ocurrencia conjunta es inferior a la esperada bajo independencia. Un lift superior a 1 indicaría lo contrario. La confianza y el soporte son otras medidas con escalas propias. El valor del lift no equivale a ninguna de ellas, y una regla puede tener un lift de 0,7 con una confianza o un soporte muy distintos de 0,7."
+        }
+      ]
+    },
+    {
+      "question_id": "7351a491-2144-d6ff-1ff5-bacaa4c5bba7",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "79804301ec7e9808b416a973227e1a35",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere dois registros descritos por três atributos numéricos: a = (1, 2, 3) e b = (4, 0, 3). Qual é a distância de Manhattan entre eles?",
+        "options": [
+          "3,00",
+          "3,61",
+          "13,00",
+          "5,00"
+        ],
+        "explanation": "A distância de Manhattan soma as diferenças absolutas: |1−4| + |2−0| + |3−3| = 3 + 2 + 0 = 5. O valor 3,61 é a distância euclidiana (√13). O valor 13 é a soma dos quadrados das diferenças, sem a raiz. O valor 3 é a maior diferença em um único atributo (distância de Chebyshev)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider two records described by three numerical features: a = (1, 2, 3) and b = (4, 0, 3). What is the Manhattan distance between them?",
+          "options": [
+            "3.00",
+            "3.61",
+            "13.00",
+            "5.00"
+          ],
+          "explanation": "Manhattan distance sums the absolute differences: |1−4| + |2−0| + |3−3| = 3 + 2 + 0 = 5. The value 3.61 is the Euclidean distance (√13). The value 13 is the sum of squared differences without taking the square root. The value 3 is the largest difference in a single feature (Chebyshev distance)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera dos registros descritos por tres atributos numéricos: a = (1, 2, 3) y b = (4, 0, 3). ¿Cuál es la distancia de Manhattan entre ellos?",
+          "options": [
+            "3,00",
+            "3,61",
+            "13,00",
+            "5,00"
+          ],
+          "explanation": "La distancia de Manhattan suma las diferencias absolutas: |1−4| + |2−0| + |3−3| = 3 + 2 + 0 = 5. El valor 3,61 es la distancia euclidiana (√13). El 13 es la suma de los cuadrados de las diferencias, sin calcular la raíz. El 3 es la mayor diferencia en un solo atributo (distancia de Chebyshev)."
+        }
+      ]
+    },
+    {
+      "question_id": "7d7ee1a2-05c5-1583-bff8-8f9459c9b2cd",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "d24368530f1143885bd31c0c1d81b3ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em 200 transações de mercado, o item A aparece em 50, o item B em 80 e ambos juntos em 30. Qual é o lift da regra A → B?",
+        "options": [
+          "0,6",
+          "0,75",
+          "1,5",
+          "0,15"
+        ],
+        "explanation": "Confiança(A→B) = 30/50 = 0,6; suporte de B = 80/200 = 0,4; lift = 0,6/0,4 = 1,5, indicando associação positiva (compram B 50% mais entre quem comprou A do que na base geral). 0,6 é a confiança, não o lift. 0,15 é o suporte da regra (30/200). 0,75 não corresponde ao lift: surge de confundir os denominadores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Out of 200 retail transactions, item A appears in 50, item B in 80, and both appear together in 30. What is the lift of the rule A → B?",
+          "options": [
+            "0.6",
+            "0.75",
+            "1.5",
+            "0.15"
+          ],
+          "explanation": "Confidence(A→B) = 30/50 = 0.6. Support of B = 80/200 = 0.4. Lift = 0.6/0.4 = 1.5, indicating a positive association (customers who buy A buy B 50% more often than customers in the overall dataset). The value 0.6 is the confidence, not the lift. The value 0.15 is the support of the rule (30/200). The value 0.75 is not the lift and results from confusing the denominators."
+        },
+        {
+          "locale": "es",
+          "prompt": "De 200 transacciones de comercio minorista, el elemento A aparece en 50, el elemento B en 80 y ambos juntos en 30. ¿Cuál es el lift de la regla A → B?",
+          "options": [
+            "0,6",
+            "0,75",
+            "1,5",
+            "0,15"
+          ],
+          "explanation": "Confianza(A→B) = 30/50 = 0,6. Soporte de B = 80/200 = 0,4. Lift = 0,6/0,4 = 1,5, lo que indica una asociación positiva (quienes compran A compran B con una frecuencia un 50% mayor que la del conjunto de datos general). El 0,6 es la confianza, no el lift. El 0,15 es el soporte de la regla (30/200). El 0,75 no corresponde al lift y resulta de confundir los denominadores."
+        }
+      ]
+    },
+    {
+      "question_id": "83593a99-a04c-3208-cc9a-b03bda8b7dfc",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "c5e02a29848845746b66ef882d236667",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na modelagem dimensional, a principal diferença entre o esquema estrela e o esquema floco de neve (snowflake) é que, no floco de neve,",
+        "options": [
+          "as tabelas de dimensão são normalizadas em subtabelas, reduzindo redundância ao custo de mais junções",
+          "as medidas são armazenadas nas dimensões e os atributos descritivos ficam na tabela fato",
+          "as dimensões são substituídas por colunas dentro da própria tabela fato, eliminando junções",
+          "a tabela fato é dividida em várias tabelas menores, uma para cada medida numérica registrada"
+        ],
+        "explanation": "O floco de neve normaliza as dimensões em hierarquias de tabelas (por exemplo, produto → categoria → departamento), diminuindo redundância, mas exigindo mais junções nas consultas. A tabela fato continua central, com medidas e chaves das dimensões. Incorporar dimensões à fato ou inverter os papéis (medidas nas dimensões) contraria a estrutura dimensional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In dimensional modeling, the main difference between the star schema and the snowflake schema is that in the snowflake schema,",
+          "options": [
+            "dimension tables are normalized into subtables, reducing redundancy at the cost of more joins",
+            "measures are stored in the dimensions and descriptive attributes are stored in the fact table",
+            "dimensions are replaced by columns in the fact table itself, eliminating joins",
+            "the fact table is split into smaller tables, one for each recorded numerical measure"
+          ],
+          "explanation": "The snowflake schema normalizes dimensions into table hierarchies (for example, product → category → department). This reduces redundancy but requires more joins in queries. The fact table remains central, with measures and dimension keys. Incorporating dimensions into the fact table or reversing the roles (putting measures in dimensions) conflicts with the dimensional structure."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelado dimensional, la principal diferencia entre el esquema en estrella y el esquema en copo de nieve (snowflake) es que en el esquema en copo de nieve,",
+          "options": [
+            "las tablas de dimensiones se normalizan en subtablas, lo que reduce la redundancia a costa de más uniones",
+            "las medidas se almacenan en las dimensiones y los atributos descriptivos quedan en la tabla de hechos",
+            "las dimensiones se sustituyen por columnas dentro de la propia tabla de hechos, lo que elimina las uniones",
+            "la tabla de hechos se divide en varias tablas más pequeñas, una por cada medida numérica registrada"
+          ],
+          "explanation": "El esquema en copo de nieve normaliza las dimensiones en jerarquías de tablas (por ejemplo, producto → categoría → departamento). Esto reduce la redundancia, pero requiere más uniones en las consultas. La tabla de hechos sigue siendo central, con medidas y claves de las dimensiones. Incorporar las dimensiones a la tabla de hechos o invertir los papeles (ubicar las medidas en las dimensiones) contradice la estructura dimensional."
+        }
+      ]
+    },
+    {
+      "question_id": "892fb3e5-9a81-239f-34d3-b7f27fa66ce4",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "f15fec2efa0a301c4562d3cd531cb451",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma operadora deseja descobrir quais serviços costumam ser contratados em conjunto pelos clientes, sem prever nenhum valor-alvo. A técnica de mineração mais adequada é",
+        "options": [
+          "classificação por árvore de decisão",
+          "regressão linear",
+          "redução de dimensionalidade",
+          "regras de associação"
+        ],
+        "explanation": "Regras de associação identificam itens que ocorrem juntos em transações, que é exatamente o objetivo descrito. Regressão linear prevê um valor numérico contínuo a partir de variáveis. Classificação por árvore exige uma classe-alvo conhecida para treinar. Redução de dimensionalidade diminui o número de atributos, mas não descobre co-ocorrências entre serviços."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A service provider wants to discover which services customers tend to subscribe to together, without predicting a target value. The most appropriate mining technique is",
+          "options": [
+            "decision tree classification",
+            "linear regression",
+            "dimensionality reduction",
+            "association rules"
+          ],
+          "explanation": "Association rules identify items that occur together in transactions, which is exactly the stated objective. Linear regression predicts a continuous numerical value from variables. Decision tree classification requires a known target class for training. Dimensionality reduction reduces the number of features, but does not discover co-occurrences among services."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa operadora quiere descubrir qué servicios suelen contratar juntos los clientes, sin predecir ningún valor objetivo. La técnica de minería más adecuada es",
+          "options": [
+            "clasificación con un árbol de decisión",
+            "regresión lineal",
+            "reducción de dimensionalidad",
+            "reglas de asociación"
+          ],
+          "explanation": "Las reglas de asociación identifican elementos que aparecen juntos en las transacciones, que es exactamente el objetivo descrito. La regresión lineal predice un valor numérico continuo a partir de variables. La clasificación mediante árboles de decisión requiere una clase objetivo conocida para el entrenamiento. La reducción de dimensionalidad disminuye el número de atributos, pero no descubre ocurrencias conjuntas de servicios."
+        }
+      ]
+    }
+  ]
+}

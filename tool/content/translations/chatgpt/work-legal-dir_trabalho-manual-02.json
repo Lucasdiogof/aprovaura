@@ -1,0 +1,432 @@
+{
+  "batch_id": "work-legal-dir_trabalho-manual-02",
+  "status": "prepared_self_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "010649cc-2340-68df-3d4e-22a69dfd1c3a",
+      "source_hash": "eedff4be9afd6c7761c65b214187f5b4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um empregado sofreu acidente do trabalho em outubro de 2024, recebeu auxílio-doença acidentário até 20 de agosto de 2025 e foi dispensado sem justa causa em 15 de dezembro de 2025, sem receber auxílio-acidente. Segundo a Lei 8.213/1991, a dispensa é válida?",
+        "options": [
+          "Sim, pois os doze meses se contam da data do acidente e já foram superados antes da dispensa",
+          "Não, pois a garantia dura, no mínimo, doze meses após a cessação do auxílio-doença acidentário",
+          "Sim, pois a garantia só existe para quem passa a receber auxílio-acidente depois da alta médica do segurado",
+          "Sim, pois a garantia dura enquanto o segurado estiver em gozo do auxílio-doença acidentário"
+        ],
+        "explanation": "O art. 118 da Lei 8.213/1991 garante ao segurado acidentado a manutenção do contrato, pelo prazo mínimo de doze meses, após a cessação do auxílio-doença acidentário, independentemente de percepção de auxílio-acidente. A alta ocorreu em agosto de 2025 e a dispensa em dezembro, dentro do período protegido. Exigir auxílio-acidente contraria a expressão independentemente. Contar os doze meses do acidente desloca o termo inicial, que é a cessação do auxílio-doença acidentário. Limitar a garantia ao período de gozo do benefício elimina justamente o prazo posterior previsto em lei."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee suffered a workplace accident in October 2024, received the work-related sickness benefit through August 20, 2025, and was dismissed without cause on December 15, 2025, without receiving the accident benefit. Under Law 8.213/1991, is the dismissal valid?",
+          "options": [
+            "Yes, because the twelve months run from the accident date and had already elapsed before the dismissal",
+            "No, because the protection lasts at least twelve months after the work-related sickness benefit ends",
+            "Yes, because protection is available only to those who start receiving the accident benefit after being medically cleared",
+            "Yes, because the protection lasts while the insured worker is receiving the work-related sickness benefit"
+          ],
+          "explanation": "Art. 118 of Law 8.213/1991 guarantees continuation of an insured employee's employment contract for at least twelve months after the work-related sickness benefit ends, regardless of whether the employee receives the accident benefit. The employee was medically cleared in August 2025 and dismissed in December, within the protected period. Requiring receipt of the accident benefit contradicts the term “regardless.” Counting the twelve months from the accident moves the starting date away from the date the work-related sickness benefit ends. Limiting protection to the period in which the benefit is received eliminates the very period after it that the law provides for."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un empleado sufrió un accidente de trabajo en octubre de 2024, recibió el subsidio por incapacidad temporal de origen laboral hasta el 20 de agosto de 2025 y fue despedido sin justa causa el 15 de diciembre de 2025, sin recibir la prestación por accidente. Según la Ley 8.213/1991, ¿es válido el despido?",
+          "options": [
+            "Sí, porque los doce meses se cuentan desde la fecha del accidente y ya habían transcurrido cuando se produjo el despido",
+            "No, porque la garantía dura como mínimo doce meses después de que cese el subsidio por incapacidad temporal de origen laboral",
+            "Sí, porque la garantía solo protege a quien empieza a recibir la prestación por accidente tras recibir el alta médica",
+            "Sí, porque la garantía se mantiene mientras el asegurado percibe el subsidio por incapacidad temporal de origen laboral"
+          ],
+          "explanation": "El art. 118 de la Ley 8.213/1991 garantiza a la persona asegurada que sufre un accidente la continuidad del contrato durante un mínimo de doce meses después de que cese el subsidio por incapacidad temporal de origen laboral, con independencia de que perciba la prestación por accidente. El alta se produjo en agosto de 2025 y el despido en diciembre, dentro del período protegido. Exigir la prestación por accidente contradice la expresión «con independencia». Contar los doce meses desde el accidente desplaza el inicio, que es el cese del subsidio por incapacidad temporal de origen laboral. Limitar la garantía al período de percepción del subsidio elimina precisamente el período posterior que prevé la ley."
+        }
+      ]
+    },
+    {
+      "question_id": "068d98bd-6465-c2b0-a277-97b633a84bfd",
+      "source_hash": "6a8a2ad3b61706277b23f9ce0691f87e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa exige que o candidato selecionado pague do próprio bolso o exame médico de admissão. Segundo o art. 168 da CLT, como funciona a obrigação de realizar exames médicos?",
+        "options": [
+          "O exame é obrigatório na admissão, na demissão e periodicamente, mas o custo pode ser repassado ao empregado se este concordar.",
+          "O exame é obrigatório, por conta do empregador, na admissão, na demissão e periodicamente, nas condições fixadas em lei e em instruções complementares.",
+          "O exame é obrigatório, por conta do empregador, apenas na admissão e na demissão, não havendo exigência de exames durante o contrato.",
+          "O exame é obrigatório na admissão e periodicamente, por conta do empregado, que pode obter reembolso se comprovar a necessidade."
+        ],
+        "explanation": "O art. 168 da CLT impõe exame médico obrigatório por conta do empregador, nas condições estabelecidas no próprio artigo e nas instruções complementares, na admissão, na demissão e periodicamente. Por isso a exigência de que o candidato pague o exame admissional é indevida. Limitar o exame à admissão e à demissão ignora o exame periódico. Prever repasse do custo ao empregado ou atribuí-lo ao empregado, com reembolso eventual, contraria a regra de que o ônus é do empregador."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company requires the successful applicant to pay out of pocket for the pre-employment medical examination. Under art. 168 of the CLT (Brazil's Consolidation of Labor Laws), what are the rules on mandatory medical examinations?",
+          "options": [
+            "The examination is mandatory at hiring, at termination, and periodically, but the cost can be passed on to the employee with their consent.",
+            "The examination is mandatory at the employer's expense at hiring, at termination, and periodically, under the conditions set by law and supplementary instructions.",
+            "The examination is mandatory at the employer's expense only at hiring and at termination, with no examinations required during employment.",
+            "The examination is mandatory at hiring and periodically at the employee's expense, with reimbursement available if they prove it was necessary."
+          ],
+          "explanation": "Art. 168 of the CLT requires medical examinations at the employer's expense under the conditions set out in the article and in supplementary instructions, at hiring, at termination, and periodically. Requiring the applicant to pay for the pre-employment examination is therefore improper. Limiting examinations to hiring and termination overlooks the periodic requirement. Passing the cost on to the employee or making the employee pay with possible reimbursement violates the rule that the employer bears the cost."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa exige que el candidato seleccionado pague de su bolsillo el examen médico de ingreso. Según el art. 168 de la CLT (Consolidación de las Leyes del Trabajo de Brasil), ¿cómo funciona la obligación de realizar exámenes médicos?",
+          "options": [
+            "El examen es obligatorio al ingresar, al finalizar la relación laboral y periódicamente, pero el costo se puede trasladar al empleado si este acepta.",
+            "El examen es obligatorio, a cargo del empleador, al ingresar, al finalizar la relación laboral y periódicamente, en las condiciones establecidas por la ley y las instrucciones complementarias.",
+            "El examen es obligatorio, a cargo del empleador, solo al ingresar y al finalizar la relación laboral, sin exigencia de exámenes durante el contrato.",
+            "El examen es obligatorio al ingresar y periódicamente, a cargo del empleado, quien puede obtener un reembolso si acredita su necesidad."
+          ],
+          "explanation": "El art. 168 de la CLT establece la obligatoriedad del examen médico a cargo del empleador, en las condiciones fijadas en el propio artículo y en las instrucciones complementarias, al ingresar, al finalizar la relación laboral y periódicamente. Por lo tanto, es indebido exigir que el candidato pague el examen de ingreso. Limitarlo al inicio y al fin de la relación laboral pasa por alto el examen periódico. Trasladar el costo al empleado o asignárselo con un posible reembolso contradice la regla que pone ese costo a cargo del empleador."
+        }
+      ]
+    },
+    {
+      "question_id": "3331c131-6697-5bea-f299-55610ca9ae67",
+      "source_hash": "8564da62005254dbbe33e0b35389acac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Entre as condutas abaixo, qual não está entre as incumbências das empresas em matéria de segurança e medicina do trabalho, segundo o art. 157 da CLT?",
+        "options": [
+          "Dispensar a fiscalização da autoridade competente quando mantiver serviço próprio de segurança e medicina do trabalho",
+          "Cumprir e fazer cumprir as normas de segurança e medicina do trabalho em seus locais de trabalho",
+          "Adotar as medidas que lhes sejam determinadas pelo órgão regional competente em matéria de segurança",
+          "Instruir os empregados, por ordens de serviço, quanto às precauções para evitar acidentes e doenças ocupacionais"
+        ],
+        "explanation": "O art. 157 da CLT atribui às empresas cumprir e fazer cumprir as normas de segurança e medicina do trabalho, instruir os empregados por ordens de serviço, adotar as medidas determinadas pelo órgão regional competente e facilitar o exercício da fiscalização pela autoridade competente. Cumprir as normas, instruir os empregados e adotar as medidas determinadas correspondem aos incisos I, II e III. Dispensar a fiscalização por manter serviço próprio inverte o inciso IV, que obriga a empresa a facilitar a fiscalização, e não a afastá-la."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is not a duty of employers regarding occupational safety and medicine under art. 157 of the CLT (Brazil's Consolidation of Labor Laws)?",
+          "options": [
+            "Waive inspection by the competent authority when they maintain an in-house occupational safety and medicine service",
+            "Comply with and enforce occupational safety and medicine standards in their workplaces",
+            "Implement measures ordered by the competent regional authority on safety",
+            "Use work orders to instruct employees on precautions to prevent occupational accidents and illnesses"
+          ],
+          "explanation": "Art. 157 of the CLT requires employers to comply with and enforce occupational safety and medicine standards, instruct employees through work orders, implement measures ordered by the competent regional authority, and facilitate inspection by the competent authority. Complying with standards, instructing employees, and implementing the required measures correspond to items I, II, and III. Waiving inspection because the company has its own service reverses item IV, which requires the employer to facilitate inspection instead of preventing it."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes conductas no forma parte de las obligaciones de las empresas en materia de seguridad y medicina del trabajo, según el art. 157 de la CLT (Consolidación de las Leyes del Trabajo de Brasil)?",
+          "options": [
+            "Prescindir de la inspección de la autoridad competente cuando se mantiene un servicio propio de seguridad y medicina del trabajo",
+            "Cumplir y hacer cumplir las normas de seguridad y medicina del trabajo en sus centros de trabajo",
+            "Adoptar las medidas que les ordene el organismo regional competente en materia de seguridad",
+            "Instruir a los empleados, mediante órdenes de servicio, sobre las precauciones para evitar accidentes y enfermedades laborales"
+          ],
+          "explanation": "El art. 157 de la CLT encarga a las empresas cumplir y hacer cumplir las normas de seguridad y medicina del trabajo, instruir a los empleados mediante órdenes de servicio, adoptar las medidas ordenadas por el organismo regional competente y facilitar la inspección de la autoridad competente. Cumplir las normas, instruir a los empleados y adoptar las medidas ordenadas corresponden a los incisos I, II y III. Prescindir de la inspección por disponer de un servicio propio invierte el inciso IV, que obliga a facilitarla."
+        }
+      ]
+    },
+    {
+      "question_id": "3d43201c-8b85-5e11-fcab-a697d8159c58",
+      "source_hash": "a9dba74fc6de1e4122fa0e0631216486",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empregada é dispensada sem justa causa e cumpre aviso prévio indenizado. Durante o prazo do aviso, ela confirma que está grávida. Segundo a CLT, ela tem estabilidade provisória?",
+        "options": [
+          "Não, pois a dispensa já havia sido comunicada e o contrato se considera extinto na data em que o aviso foi dado.",
+          "Sim, mas apenas se o aviso prévio estivesse sendo trabalhado, pois no indenizado o contrato se encerra de imediato.",
+          "Não, pois só há estabilidade quando a gravidez é confirmada antes de qualquer comunicação de dispensa.",
+          "Sim, pois a gravidez confirmada no curso do contrato, mesmo durante o aviso prévio indenizado, garante a estabilidade do ADCT."
+        ],
+        "explanation": "O art. 391-A da CLT assegura à empregada gestante a estabilidade prevista no art. 10, II, b, do ADCT quando a gravidez é confirmada no curso do contrato, ainda que durante o prazo do aviso prévio trabalhado ou indenizado. Por isso o aviso indenizado não afasta a garantia. As hipóteses que tratam o contrato como já extinto, que distinguem aviso trabalhado de indenizado ou que exigem confirmação antes da comunicação da dispensa criam restrições que o texto legal não contém."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee is dismissed without cause and receives pay in lieu of working through the notice period. Her pregnancy is confirmed during that period. Under the CLT (Brazil's Consolidation of Labor Laws), does she have temporary job protection?",
+          "options": [
+            "No, because she had already been told she was being dismissed, and the contract is deemed to have ended on the date notice was given.",
+            "Yes, but only if she were working through the notice period, because pay in lieu ends the contract immediately.",
+            "No, because job protection applies only if the pregnancy is confirmed before any notice of dismissal.",
+            "Yes, because pregnancy confirmed while the contract is in effect, including during the period covered by pay in lieu of notice, guarantees the protection in the ADCT (Transitional Constitutional Provisions Act)."
+          ],
+          "explanation": "Art. 391-A of the CLT grants a pregnant employee the protection provided for in art. 10, II, b, of the ADCT if pregnancy is confirmed while the employment contract is in effect, including during a notice period whether the employee works or receives pay in lieu. Pay in lieu of notice therefore does not remove the protection. Treating the contract as already ended, distinguishing between working through the notice period and receiving pay in lieu, or requiring confirmation before the dismissal is communicated introduces restrictions not found in the law."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empleada es despedida sin justa causa y recibe el pago del preaviso sin trabajar durante ese período. En el transcurso del preaviso se confirma su embarazo. Según la CLT (Consolidación de las Leyes del Trabajo de Brasil), ¿tiene estabilidad laboral provisional?",
+          "options": [
+            "No, porque el despido ya se había comunicado y el contrato se considera extinguido en la fecha en que se dio el preaviso.",
+            "Sí, pero solo si trabajara durante el preaviso, pues con el preaviso indemnizado el contrato termina de inmediato.",
+            "No, porque solo existe estabilidad si el embarazo se confirma antes de cualquier comunicación de despido.",
+            "Sí, porque el embarazo confirmado durante la vigencia del contrato, incluso en el período del preaviso indemnizado, garantiza la estabilidad prevista en el ADCT (Acto de las Disposiciones Constitucionales Transitorias)."
+          ],
+          "explanation": "El art. 391-A de la CLT garantiza a la empleada embarazada la estabilidad del art. 10, II, b, del ADCT cuando se confirma el embarazo durante la vigencia del contrato, incluido el período de preaviso, sea trabajado o indemnizado. El preaviso indemnizado, por tanto, no elimina la garantía. Considerar que el contrato ya se extinguió, distinguir entre el preaviso trabajado y el indemnizado o exigir la confirmación antes de comunicar el despido añade restricciones que no figuran en la ley."
+        }
+      ]
+    },
+    {
+      "question_id": "83c754e3-3fff-fe43-a97e-deaccf163c0b",
+      "source_hash": "67b093c48fb66fd81cb90caba4258ee0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo o Ato das Disposições Constitucionais Transitórias, em que período é vedada a dispensa arbitrária ou sem justa causa da empregada gestante?",
+        "options": [
+          "Desde a confirmação da gravidez até cinco meses após o parto",
+          "Desde a confirmação da gravidez até doze meses após o parto",
+          "Desde a concepção até o término da licença-maternidade",
+          "Desde a comunicação formal da gravidez ao empregador até cinco meses após o parto"
+        ],
+        "explanation": "O art. 10, II, b, do ADCT veda a dispensa arbitrária ou sem justa causa da empregada gestante desde a confirmação da gravidez até cinco meses após o parto. A opção que fala em concepção e fim da licença-maternidade usa marcos que o texto constitucional não adota. A que estende a garantia a doze meses confunde a estabilidade da gestante com a garantia do acidentado. E a que exige comunicação formal ao empregador cria um requisito que a Constituição não prevê: o marco inicial é a confirmação da gravidez."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the Ato das Disposições Constitucionais Transitórias (Transitional Constitutional Provisions Act), during what period is a pregnant employee protected against arbitrary dismissal or dismissal without cause?",
+          "options": [
+            "From confirmation of pregnancy through five months after childbirth",
+            "From confirmation of pregnancy through twelve months after childbirth",
+            "From conception through the end of maternity leave",
+            "From formally notifying the employer of the pregnancy through five months after childbirth"
+          ],
+          "explanation": "Art. 10, II, b, of the ADCT prohibits arbitrary dismissal or dismissal without cause from confirmation of pregnancy through five months after childbirth. The option referring to conception and the end of maternity leave uses milestones that the Constitution does not adopt. Extending the protection to twelve months confuses protection for a pregnant employee with the protection following a workplace accident. Requiring formal notice to the employer adds a requirement not found in the Constitution. The starting point is confirmation of pregnancy."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Ato das Disposições Constitucionais Transitórias (Acto de las Disposiciones Constitucionales Transitorias), ¿durante qué período se prohíbe el despido arbitrario o sin justa causa de la empleada embarazada?",
+          "options": [
+            "Desde la confirmación del embarazo hasta cinco meses después del parto",
+            "Desde la confirmación del embarazo hasta doce meses después del parto",
+            "Desde la concepción hasta el final de la licencia por maternidad",
+            "Desde la comunicación formal del embarazo al empleador hasta cinco meses después del parto"
+          ],
+          "explanation": "El art. 10, II, b, del ADCT prohíbe el despido arbitrario o sin justa causa de la empleada embarazada desde la confirmación del embarazo hasta cinco meses después del parto. La opción que habla de concepción y final de la licencia por maternidad utiliza hitos que el texto constitucional no adopta. Extender la garantía a doce meses confunde la estabilidad de la empleada embarazada con la garantía de quien sufre un accidente de trabajo. Exigir una comunicación formal al empleador añade un requisito que la Constitución no prevé. El punto de partida es la confirmación del embarazo."
+        }
+      ]
+    },
+    {
+      "question_id": "ad5c7553-01f6-9481-0087-8d2cbd33a76f",
+      "source_hash": "8d6fdca17f20675e4f0ae2b4a9225a54",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A empresa fornece gratuitamente ao empregado equipamento de proteção individual adequado ao risco, mas ele se recusa, sem motivo justificado, a usá-lo. Segundo a CLT, a recusa constitui ato faltoso do empregado?",
+        "options": [
+          "Sim, pois a recusa injustificada ao uso do equipamento fornecido é prevista em lei como ato faltoso",
+          "Sim, desde que a empresa tenha cobrado do empregado o custo do equipamento de proteção",
+          "Não, pois cabe à empresa, e não ao empregado, zelar pelo uso efetivo do equipamento que fornece",
+          "Não, pois o uso do equipamento é mera faculdade do empregado enquanto não ocorrer algum acidente de trabalho"
+        ],
+        "explanation": "O art. 166 da CLT obriga a empresa a fornecer gratuitamente o equipamento de proteção individual adequado ao risco, quando as medidas gerais não bastarem, e o art. 158, parágrafo único, b, considera ato faltoso do empregado a recusa injustificada ao uso do equipamento fornecido. Tratar o uso como faculdade contraria o art. 158, I, que impõe ao empregado observar as normas de segurança. Atribuir à empresa toda a responsabilidade pelo uso efetivo ignora o dever do empregado. E condicionar a falta à cobrança do custo é incoerente, pois o fornecimento deve ser gratuito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company provides an employee with personal protective equipment appropriate to the risk, free of charge. The employee refuses to use it without justification. Under the CLT (Brazil's Consolidation of Labor Laws), does the refusal constitute employee misconduct?",
+          "options": [
+            "Yes, because the law treats unjustified refusal to use the equipment provided as misconduct",
+            "Yes, provided the company charged the employee for the protective equipment",
+            "No, because the company, rather than the employee, is responsible for ensuring that the equipment it supplies is actually used",
+            "No, because using the equipment is optional for the employee until a workplace accident occurs"
+          ],
+          "explanation": "Art. 166 of the CLT requires the company to provide personal protective equipment appropriate to the risk at no cost when general measures are insufficient. Art. 158, sole paragraph, b, treats unjustified refusal to use the supplied equipment as employee misconduct. Treating use as optional contradicts art. 158, I, which requires employees to comply with safety rules. Assigning the company sole responsibility for actual use overlooks the employee's duty. Making misconduct conditional on charging for the equipment is inconsistent because it must be provided free of charge."
+        },
+        {
+          "locale": "es",
+          "prompt": "La empresa entrega gratuitamente al empleado un equipo de protección personal adecuado al riesgo, pero este se niega a usarlo sin motivo justificado. Según la CLT (Consolidación de las Leyes del Trabajo de Brasil), ¿constituye esa negativa una falta del empleado?",
+          "options": [
+            "Sí, pues la ley considera una falta la negativa injustificada a usar el equipo proporcionado",
+            "Sí, siempre que la empresa haya cobrado al empleado el costo del equipo de protección",
+            "No, pues le corresponde a la empresa, y no al empleado, velar por el uso efectivo del equipo que entrega",
+            "No, pues el uso del equipo es una mera opción del empleado mientras no ocurra un accidente de trabajo"
+          ],
+          "explanation": "El art. 166 de la CLT obliga a la empresa a entregar gratuitamente el equipo de protección personal adecuado al riesgo cuando las medidas generales no sean suficientes. El art. 158, párrafo único, b, considera una falta del empleado la negativa injustificada a usar el equipo proporcionado. Considerar su uso opcional contradice el art. 158, I, que obliga al empleado a respetar las normas de seguridad. Atribuir a la empresa toda la responsabilidad por el uso efectivo desconoce el deber del empleado. Condicionar la falta al cobro del costo es incoherente, pues el equipo debe entregarse gratuitamente."
+        }
+      ]
+    },
+    {
+      "question_id": "dfa5b4dc-8cb4-3ded-1513-fc31563d20c6",
+      "source_hash": "5d74c9112fb1a1bd9315f738a16db6fc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo o Ato das Disposições Constitucionais Transitórias, em que período é vedada a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção de comissão interna de prevenção de acidentes?",
+        "options": [
+          "Desde o registro da candidatura até um ano após o final do mandato",
+          "Desde o registro da candidatura até noventa dias após o final do mandato",
+          "Desde a eleição até o final do mandato, sem extensão para período posterior",
+          "Desde a posse até cinco meses após o final do mandato"
+        ],
+        "explanation": "O art. 10, II, a, do ADCT veda a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção de comissão interna de prevenção de acidentes desde o registro de sua candidatura até um ano após o final do mandato. A opção que termina com o mandato ignora o período posterior. A que fala em posse e cinco meses confunde com a estabilidade da gestante, também do art. 10, II. E a que fala em noventa dias não corresponde ao prazo constitucional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the Ato das Disposições Constitucionais Transitórias (Transitional Constitutional Provisions Act), during what period is an employee elected to a leadership position on an internal accident prevention committee protected from arbitrary dismissal or dismissal without cause?",
+          "options": [
+            "From registration of the candidacy through one year after the term ends",
+            "From registration of the candidacy through ninety days after the term ends",
+            "From the election until the end of the term, with no extension afterward",
+            "From taking office through five months after the term ends"
+          ],
+          "explanation": "Art. 10, II, a, of the ADCT prohibits arbitrary dismissal or dismissal without cause of an employee elected to a leadership position on an internal accident prevention committee from registration of the candidacy through one year after the term ends. The option ending at the end of the term overlooks the subsequent period. The option referring to taking office and five months confuses this rule with protection for pregnant employees, also under art. 10, II. Ninety days is not the constitutional time limit."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Ato das Disposições Constitucionais Transitórias (Acto de las Disposiciones Constitucionales Transitorias), ¿durante qué período se prohíbe el despido arbitrario o sin justa causa del empleado elegido para un cargo directivo de una comisión interna de prevención de accidentes?",
+          "options": [
+            "Desde el registro de la candidatura hasta un año después de que termine el mandato",
+            "Desde el registro de la candidatura hasta noventa días después de que termine el mandato",
+            "Desde la elección hasta el fin del mandato, sin extenderse al período posterior",
+            "Desde la toma de posesión hasta cinco meses después de que termine el mandato"
+          ],
+          "explanation": "El art. 10, II, a, del ADCT prohíbe el despido arbitrario o sin justa causa del empleado elegido para un cargo directivo de una comisión interna de prevención de accidentes desde el registro de su candidatura hasta un año después de que termine el mandato. La opción que concluye con el mandato desconoce el período posterior. La que se refiere a la toma de posesión y a cinco meses confunde la regla con la estabilidad de la empleada embarazada, también regulada en el art. 10, II. Noventa días no corresponde al plazo constitucional."
+        }
+      ]
+    },
+    {
+      "question_id": "32bd3558-6d9a-3235-9d46-d047e9c7e31d",
+      "source_hash": "4a01cc53ff4d1876218c7aed65d38ed0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um empregado completou 12 meses de contrato e, nesse período aquisitivo, teve 7 faltas injustificadas ao serviço e outras 9 ausências justificadas pela empresa, sem desconto do salário. Segundo a CLT, a quantos dias corridos de férias ele tem direito?",
+        "options": [
+          "23 dias",
+          "18 dias",
+          "30 dias",
+          "24 dias"
+        ],
+        "explanation": "O art. 130 da CLT fixa os dias de férias conforme as faltas no período aquisitivo: 30 dias até 5 faltas, 24 dias de 6 a 14, 18 dias de 15 a 23 e 12 dias de 24 a 32. Pelo art. 131, IV, não é falta a ausência justificada pela empresa, entendida como aquela em que o salário não foi descontado. Contam-se, portanto, só as 7 faltas injustificadas, o que leva a 24 dias. Quem somou as 16 ausências chegou a 18 dias. Quem descontou 7 dias dos 30 chegou a 23, o que o art. 130, § 1º, veda. Quem ignorou as faltas ficou em 30."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed 12 months under an employment contract. During that qualifying period he had 7 unexcused absences and 9 additional absences excused by the company without a deduction from pay. Under the CLT (Brazil's Consolidation of Labor Laws), how many calendar days of vacation is he entitled to?",
+          "options": [
+            "23 days",
+            "18 days",
+            "30 days",
+            "24 days"
+          ],
+          "explanation": "Art. 130 of the CLT determines the number of vacation days by the absences in the qualifying period: 30 days for up to 5 absences, 24 days for 6 to 14, 18 days for 15 to 23, and 12 days for 24 to 32. Under art. 131, IV, an absence excused by the company does not count. An excused absence is one for which pay was not deducted. Only the 7 unexcused absences are counted, giving 24 days. Adding all 16 absences gives 18 days. Deducting 7 from 30 gives 23, which art. 130, § 1, prohibits. Ignoring the absences leaves 30 days."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un empleado cumplió 12 meses de contrato y, durante ese período de devengo, tuvo 7 ausencias injustificadas y otras 9 justificadas por la empresa, sin descuento del salario. Según la CLT (Consolidación de las Leyes del Trabajo de Brasil), ¿a cuántos días naturales de vacaciones tiene derecho?",
+          "options": [
+            "23 días",
+            "18 días",
+            "30 días",
+            "24 días"
+          ],
+          "explanation": "El art. 130 de la CLT fija los días de vacaciones según las ausencias durante el período de devengo: 30 días por hasta 5 ausencias, 24 días por entre 6 y 14, 18 días por entre 15 y 23 y 12 días por entre 24 y 32. Según el art. 131, IV, no se computa una ausencia justificada por la empresa, entendida como aquella por la que no se descontó el salario. Por ello, se cuentan solo las 7 ausencias injustificadas, lo que da 24 días. Sumar las 16 ausencias da 18 días. Restar 7 días de los 30 da 23, lo que prohíbe el art. 130, § 1. Si se ignoran las ausencias, quedan 30 días."
+        }
+      ]
+    },
+    {
+      "question_id": "9e41a937-c321-d3af-0059-897e36066d45",
+      "source_hash": "829d47c5fab9328b36181115e9558e2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um empregado completou doze meses de vigência do contrato e teve dez faltas injustificadas no período aquisitivo, sem se enquadrar em nenhuma hipótese de falta considerada justificada em lei. Segundo o art. 130 da CLT, o período de férias a que ele tem direito é de:",
+        "options": [
+          "doze dias corridos, pois dez faltas injustificadas correspondem à faixa de vinte e quatro a trinta e duas faltas do inciso IV.",
+          "trinta dias corridos, pois só perde dias de férias quem tem mais de quinze faltas injustificadas no período aquisitivo.",
+          "vinte e quatro dias corridos, pois teve entre seis e quatorze faltas no período aquisitivo.",
+          "dezoito dias corridos, pois dez faltas injustificadas correspondem à faixa de quinze a vinte e três faltas do inciso III."
+        ],
+        "explanation": "O art. 130 da CLT escalona as férias após doze meses: 30 dias corridos se não houver mais de 5 faltas (I); 24 dias para 6 a 14 faltas (II); 18 dias para 15 a 23 faltas (III); e 12 dias para 24 a 32 faltas (IV). Com 10 faltas injustificadas aplica-se o inciso II, ou seja, 24 dias. Trinta dias exige no máximo 5 faltas; 18 e 12 dias exigem faixas de faltas bem superiores às do caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed twelve months under an employment contract and had ten absences in the qualifying period, none of which met any legal ground for an excused absence. Under art. 130 of the CLT (Brazil's Consolidation of Labor Laws), the employee is entitled to:",
+          "options": [
+            "twelve calendar days, because ten unexcused absences fall in the bracket of twenty-four to thirty-two absences in item IV.",
+            "thirty calendar days, because only those who have more than fifteen unexcused absences in the qualifying period lose vacation days.",
+            "twenty-four calendar days, because the employee had between six and fourteen absences in the qualifying period.",
+            "eighteen calendar days, because ten unexcused absences fall in the bracket of fifteen to twenty-three absences in item III."
+          ],
+          "explanation": "Art. 130 of the CLT sets the vacation entitlement after twelve months at 30 calendar days if there are no more than 5 absences (I), 24 days for 6 to 14 absences (II), 18 days for 15 to 23 absences (III), and 12 days for 24 to 32 absences (IV). With 10 unexcused absences, item II applies, giving 24 days. Thirty days requires no more than 5 absences, while 18 and 12 days require substantially more absences than in this case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un empleado cumplió doce meses de vigencia del contrato y tuvo diez ausencias injustificadas en el período de devengo, sin que concurriera ningún supuesto de ausencia considerada justificada por la ley. Según el art. 130 de la CLT (Consolidación de las Leyes del Trabajo de Brasil), el período de vacaciones al que tiene derecho es de:",
+          "options": [
+            "doce días naturales, pues diez ausencias injustificadas corresponden al tramo de veinticuatro a treinta y dos ausencias del inciso IV.",
+            "treinta días naturales, pues solo pierde días de vacaciones quien tenga más de quince ausencias injustificadas en el período de devengo.",
+            "veinticuatro días naturales, pues tuvo entre seis y catorce ausencias en el período de devengo.",
+            "dieciocho días naturales, pues diez ausencias injustificadas corresponden al tramo de quince a veintitrés ausencias del inciso III."
+          ],
+          "explanation": "El art. 130 de la CLT escalona las vacaciones después de doce meses: 30 días naturales si no hay más de 5 ausencias (I), 24 días por entre 6 y 14 (II), 18 días por entre 15 y 23 (III) y 12 días por entre 24 y 32 (IV). Con 10 ausencias injustificadas se aplica el inciso II, es decir, 24 días. Los treinta días exigen como máximo 5 ausencias, mientras que 18 y 12 días requieren franjas de ausencias muy superiores a las del caso."
+        }
+      ]
+    },
+    {
+      "question_id": "e4e51423-dfab-0d8f-b27a-b22ba96c2d12",
+      "source_hash": "8d5ac104985ec51c6053e1b6ebbcb8f2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "direito_do_trabalho",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um empregado tem salário-hora normal de R$ 20,00. Em determinado mês, fez quatro horas extras, sem que norma coletiva fixasse percentual superior. Aplicando o percentual mínimo do art. 59, § 1º, da CLT, o valor devido por essas horas extras, no mês, é de:",
+        "options": [
+          "R$ 160,00, pois o adicional legal mínimo da hora extra é de cem por cento sobre a hora normal do empregado.",
+          "R$ 120,00, pois a hora extra é remunerada com, pelo menos, cinquenta por cento a mais que a hora normal.",
+          "R$ 100,00, pois o adicional legal mínimo da hora extra é de vinte e cinco por cento sobre a hora normal.",
+          "R$ 80,00, pois o adicional de hora extra só existe quando previsto em convenção ou acordo coletivo da categoria."
+        ],
+        "explanation": "O art. 59, § 1º, da CLT estabelece que a remuneração da hora extra será, pelo menos, cinquenta por cento superior à da hora normal. Assim: R$ 20,00 × 1,5 = R$ 30,00 por hora extra, e quatro horas resultam em R$ 120,00. R$ 80,00 desconsidera o adicional; R$ 100,00 usa 25%; R$ 160,00 usa 100%, percentuais que não são o mínimo legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee has a regular hourly rate of R$ 20.00. In a given month the employee worked four overtime hours, and no collective labor rule established a higher rate. Applying the minimum premium under art. 59, § 1, of the CLT (Brazil's Consolidation of Labor Laws), the amount owed for those overtime hours in that month is:",
+          "options": [
+            "R$ 160.00, because the statutory minimum overtime premium is one hundred percent of the employee's regular hourly rate.",
+            "R$ 120.00, because overtime is paid at least fifty percent above the regular hourly rate.",
+            "R$ 100.00, because the statutory minimum overtime premium is twenty-five percent of the regular hourly rate.",
+            "R$ 80.00, because an overtime premium applies only if it is provided for in a collective labor convention or agreement covering the occupation."
+          ],
+          "explanation": "Art. 59, § 1, of the CLT provides that overtime pay is at least fifty percent higher than the regular hourly rate. So R$ 20.00 × 1.5 = R$ 30.00 per overtime hour, and four overtime hours come to R$ 120.00. R$ 80.00 omits the premium, R$ 100.00 uses 25%, and R$ 160.00 uses 100%. These are not the statutory minimum."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un empleado tiene una tarifa ordinaria de R$ 20,00 por hora. En un mes determinado trabajó cuatro horas extras, sin que una norma colectiva fijara un porcentaje más alto. Aplicando el porcentaje mínimo del art. 59, § 1, de la CLT (Consolidación de las Leyes del Trabajo de Brasil), el importe adeudado por esas horas extras en ese mes es de:",
+          "options": [
+            "R$ 160,00, pues el recargo legal mínimo de la hora extra es del cien por ciento sobre la tarifa por hora ordinaria del empleado.",
+            "R$ 120,00, pues la hora extra se remunera al menos un cincuenta por ciento por encima de la hora ordinaria.",
+            "R$ 100,00, pues el recargo legal mínimo de la hora extra es del veinticinco por ciento sobre la tarifa por hora ordinaria.",
+            "R$ 80,00, pues el recargo de la hora extra solo existe si está previsto en una convención o acuerdo colectivo de la categoría."
+          ],
+          "explanation": "El art. 59, § 1, de la CLT establece que la remuneración de la hora extra es al menos un cincuenta por ciento superior a la de la hora ordinaria. Así, R$ 20,00 × 1,5 = R$ 30,00 por hora extra, y cuatro horas suman R$ 120,00. R$ 80,00 no incluye el recargo, R$ 100,00 aplica un 25% y R$ 160,00 aplica un 100%. Esos porcentajes no corresponden al mínimo legal."
+        }
+      ]
+    }
+  ]
+}

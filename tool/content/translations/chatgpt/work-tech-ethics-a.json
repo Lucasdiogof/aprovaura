@@ -1,0 +1,258 @@
+{
+  "batch_id": "work-tech-ethics-a",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 6,
+  "translations_count": 12,
+  "notes": "EN/ES produzidos no Work com referência à LGPD preservada. Estrutura e hashes conferidos.",
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "08edf4c6-0532-68fe-2b07-7a048aa09fa2",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "d6170f4b942bcd205dcda39a825a4550",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma abordagem de governança de IA baseada em risco, é correto afirmar que",
+        "options": [
+          "os sistemas devem receber o mesmo nível de controle, qualquer que seja a finalidade ou o impacto",
+          "os sistemas de IA generativa são os que precisam de avaliação, por serem os mais recentes no mercado",
+          "sistemas com maior impacto potencial sobre direitos das pessoas exigem controles e avaliações mais rigorosos",
+          "os controles são definidos depois da ocorrência de um incidente, a partir das lições aprendidas"
+        ],
+        "explanation": "A lógica baseada em risco gradua as exigências: quanto maior a chance e a gravidade de danos a pessoas, mais avaliação de impacto, documentação e supervisão. Tratar tudo igual gasta esforço onde o risco é baixo e protege pouco onde é alto. O risco não depende de o sistema ser generativo. Esperar o incidente para definir controles é postura reativa, contrária à ideia de prevenção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement is correct in a risk-based approach to AI governance?",
+          "options": [
+            "systems should receive the same level of oversight regardless of their purpose or impact",
+            "generative AI systems are the ones that need evaluation because they are the newest on the market",
+            "systems with greater potential impact on people's rights require stricter controls and assessments",
+            "controls are defined after an incident based on lessons learned"
+          ],
+          "explanation": "The risk-based approach scales requirements: the greater the likelihood and severity of harm to people, the more impact assessment, documentation, and oversight are needed. Treating everything the same expends effort where risk is low and provides too little protection where it is high. Risk does not depend on whether the system is generative. Waiting for an incident before defining controls is a reactive approach that runs counter to prevention."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un enfoque de gobernanza de la IA basado en el riesgo, ¿qué afirmación es correcta?",
+          "options": [
+            "los sistemas deben recibir el mismo nivel de control, independientemente de su finalidad o impacto",
+            "los sistemas de IA generativa son los que necesitan evaluarse por ser los más recientes del mercado",
+            "los sistemas con mayor impacto potencial sobre los derechos de las personas exigen controles y evaluaciones más rigurosos",
+            "los controles se definen después de que ocurre un incidente, a partir de las lecciones aprendidas"
+          ],
+          "explanation": "El enfoque basado en el riesgo ajusta las exigencias: cuanto mayores sean la probabilidad y la gravedad del daño para las personas, más evaluaciones de impacto, documentación y supervisión se necesitan. Tratar todos los sistemas por igual consume esfuerzos donde el riesgo es bajo y protege poco donde es alto. El riesgo no depende de que el sistema sea generativo. Esperar a que ocurra un incidente para definir los controles es una postura reactiva y contraria a la prevención."
+        }
+      ]
+    },
+    {
+      "question_id": "245af9d6-c69b-4e85-0012-3a488e8f65ea",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "e97ce8ce21057e6c4d4ef59ae0af89d5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um analista de benefícios passa a aceitar as recomendações de um sistema inteligente mesmo quando elas contrariam seu próprio julgamento e as evidências do processo. Esse comportamento é conhecido como",
+        "options": [
+          "viés de sobrevivência",
+          "viés de seleção",
+          "viés de rótulo",
+          "viés de automação"
+        ],
+        "explanation": "Viés de automação é a tendência de confiar excessivamente na saída de um sistema automatizado, deixando de questionar erros evidentes. Viés de seleção ocorre quando a amostra de dados não representa a população. Viés de sobrevivência decorre de analisar apenas casos que 'sobreviveram' a um filtro. Viés de rótulo vem de classificações humanas enviesadas nos dados de treino; nenhum deles descreve a conduta do usuário diante da recomendação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A benefits analyst begins accepting recommendations from an intelligent system even when they conflict with the analyst's own judgment and the evidence in the case. This behavior is known as",
+          "options": [
+            "survivorship bias",
+            "selection bias",
+            "label bias",
+            "automation bias"
+          ],
+          "explanation": "Automation bias is the tendency to place too much trust in an automated system's output and to stop questioning obvious errors. Selection bias occurs when the data sample does not represent the population. Survivorship bias comes from analyzing only cases that \"survived\" a filter. Label bias comes from biased human classifications in the training data. None of these other biases describes how the user responds to the recommendation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un analista de prestaciones empieza a aceptar las recomendaciones de un sistema inteligente incluso cuando contradicen su propio criterio y las pruebas del caso. Este comportamiento se conoce como",
+          "options": [
+            "sesgo de supervivencia",
+            "sesgo de selección",
+            "sesgo de etiquetado",
+            "sesgo de automatización"
+          ],
+          "explanation": "El sesgo de automatización es la tendencia a confiar en exceso en la salida de un sistema automatizado y dejar de cuestionar errores evidentes. El sesgo de selección ocurre cuando la muestra de datos no representa a la población. El sesgo de supervivencia surge al analizar solo los casos que \"sobrevivieron\" a un filtro. El sesgo de etiquetado proviene de clasificaciones humanas sesgadas en los datos de entrenamiento. Ninguno de estos otros sesgos describe cómo actúa el usuario ante la recomendación."
+        }
+      ]
+    },
+    {
+      "question_id": "2adf298e-0c79-698d-4a8b-6cc13ccb7ec5",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "6f7f8177d66e065f0509fe404d58a4d1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um banco usa uma rede neural complexa para negar crédito e não consegue indicar quais fatores pesaram em cada decisão. Qual abordagem ajuda a mitigar esse problema?",
+        "options": [
+          "Aplicar explicabilidade (importância de atributos) ou modelos interpretáveis.",
+          "Treinar a rede por mais épocas, o que revela os fatores de cada decisão.",
+          "Adotar um modelo ainda maior, pois interpretabilidade cresce com a complexidade.",
+          "Divulgar só a acurácia global como justificativa de cada decisão individual."
+        ],
+        "explanation": "Técnicas de IA explicável (importância de atributos, explicações locais por instância) ou modelos intrinsecamente interpretáveis permitem justificar decisões e atender a exigências de transparência. Treinar por mais épocas melhora o ajuste, mas não torna os fatores visíveis e pode até agravar o sobreajuste. A acurácia global descreve o modelo como um todo e não explica uma decisão individual. Modelos maiores costumam ser menos interpretáveis, não mais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bank uses a complex neural network to deny credit and cannot identify the factors that influenced each decision. Which approach helps mitigate this problem?",
+          "options": [
+            "Use explainability techniques (feature importance) or interpretable models.",
+            "Train the network for more epochs, which reveals the factors behind each decision.",
+            "Adopt an even larger model, because interpretability increases with complexity.",
+            "Report only overall accuracy as the justification for each individual decision."
+          ],
+          "explanation": "Explainable AI techniques (feature importance and local explanations for individual instances) or inherently interpretable models make it possible to justify decisions and meet transparency requirements. Training for more epochs improves the fit but does not make the factors visible and may even worsen overfitting. Overall accuracy describes the model as a whole and does not explain an individual decision. Larger models tend to be less interpretable."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un banco utiliza una red neuronal compleja para rechazar solicitudes de crédito y no puede indicar qué factores influyeron en cada decisión. ¿Qué enfoque ayudaría a mitigar el problema?",
+          "options": [
+            "Aplicar técnicas de explicabilidad (importancia de los atributos) o usar modelos interpretables.",
+            "Entrenar la red durante más épocas, lo que revela los factores de cada decisión.",
+            "Adoptar un modelo aún mayor, porque la interpretabilidad crece con la complejidad.",
+            "Publicar solo la exactitud global como justificación de cada decisión individual."
+          ],
+          "explanation": "Las técnicas de IA explicable (importancia de los atributos y explicaciones locales por instancia) o los modelos intrínsecamente interpretables permiten justificar las decisiones y cumplir requisitos de transparencia. Entrenar durante más épocas mejora el ajuste, pero no hace visibles los factores y hasta puede agravar el sobreajuste. La exactitud global describe el modelo en su conjunto y no explica una decisión individual. Los modelos más grandes suelen ser menos interpretables."
+        }
+      ]
+    },
+    {
+      "question_id": "2cf80f15-aa95-3a07-a856-50ea866658bf",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "196fa6f4d70f12484afd43e09fc164cc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma clínica coletou dados de pacientes para agendamento de consultas e, meses depois, passou a usá-los para treinar um modelo de ofertas comerciais sem informar os titulares. Qual princípio de proteção de dados foi mais diretamente desrespeitado?",
+        "options": [
+          "Minimização, pois a clínica coletou campos além dos necessários para agendar consultas",
+          "Finalidade, pois o novo uso é incompatível com o propósito informado na coleta",
+          "Segurança, pois houve acesso indevido ao banco de dados por terceiros não autorizados",
+          "Qualidade dos dados, pois os registros deixaram de ser exatos e atualizados"
+        ],
+        "explanation": "O princípio da finalidade exige que o tratamento siga propósitos legítimos e informados ao titular; reaproveitar os dados para marketing sem comunicação rompe essa vinculação. Minimização trata da quantidade de dados coletados, e o enunciado não diz que foram excessivos. Qualidade refere-se a exatidão e atualização, e segurança a proteção contra acessos indevidos; nenhum deles é descrito no caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A clinic collected patient data to schedule appointments. Months later, it began using the data to train a model for commercial offers without informing the data subjects. Which data protection principle was most directly violated?",
+          "options": [
+            "Data minimization, because the clinic collected more fields than were necessary to schedule appointments",
+            "Purpose limitation, because the new use is incompatible with the purpose communicated at collection",
+            "Security, because unauthorized third parties improperly accessed the database",
+            "Data quality, because the records were no longer accurate and up to date"
+          ],
+          "explanation": "The purpose limitation principle requires processing to follow legitimate purposes communicated to data subjects. Using the data again for marketing without informing them breaks that link. Data minimization concerns the amount collected, and the question does not say that it was excessive. Quality concerns accuracy and currency, and security concerns protection against unauthorized access. Neither issue is described in this case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una clínica recopiló datos de pacientes para programar consultas y, meses después, comenzó a usarlos para entrenar un modelo de ofertas comerciales sin informar a los titulares. ¿Qué principio de protección de datos se incumplió más directamente?",
+          "options": [
+            "Minimización, porque la clínica recopiló más campos de los necesarios para programar las consultas",
+            "Finalidad, porque el nuevo uso es incompatible con el propósito informado al recopilar los datos",
+            "Seguridad, porque terceros no autorizados accedieron indebidamente a la base de datos",
+            "Calidad de los datos, porque los registros dejaron de ser exactos y actuales"
+          ],
+          "explanation": "El principio de finalidad exige que el tratamiento se ajuste a propósitos legítimos comunicados al titular. Reutilizar los datos con fines de marketing sin avisarle rompe ese vínculo. La minimización se refiere a la cantidad de datos recopilados y el enunciado no afirma que fuera excesiva. La calidad se refiere a la exactitud y la actualización, y la seguridad, a la protección frente a accesos indebidos. Ninguna de estas dos situaciones se describe en el caso."
+        }
+      ]
+    },
+    {
+      "question_id": "2d70bda6-714d-39c4-d878-a942bc3fd027",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "891d55734599136e3ea5983368e7a98e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual prática contribui para o princípio da minimização de dados no desenvolvimento de um modelo de IA?",
+        "options": [
+          "Compartilhar a base completa com parceiros para enriquecer o modelo.",
+          "Coletar e manter só os dados necessários à finalidade declarada.",
+          "Manter indefinidamente os dados brutos, ainda que o projeto tenha terminado.",
+          "Coletar o máximo de dados possível para uso em finalidades futuras ainda indefinidas."
+        ],
+        "explanation": "O princípio da necessidade (LGPD, art. 6º, III) limita o tratamento ao mínimo necessário à finalidade. Coletar tudo para usos futuros indefinidos contraria finalidade e necessidade. Reter dados indefinidamente após o fim do projeto também contraria a lei. Compartilhar a base inteira com parceiros ignora a limitação à finalidade e amplia o risco."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which practice supports the data minimization principle when developing an AI model?",
+          "options": [
+            "Share the entire dataset with partners to improve the model.",
+            "Collect and retain only the data necessary for the stated purpose.",
+            "Keep the raw data indefinitely, even after the project ends.",
+            "Collect as much data as possible for future purposes that have not yet been defined."
+          ],
+          "explanation": "The necessity principle (LGPD, art. 6º, III) limits processing to the minimum required for the purpose. Collecting everything for undefined future uses violates the principles of purpose limitation and necessity. Retaining data indefinitely after a project ends also violates the law. Sharing the entire dataset with partners disregards the purpose limitation and increases risk."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué práctica contribuye a cumplir el principio de minimización de datos en el desarrollo de un modelo de IA?",
+          "options": [
+            "Compartir toda la base con socios para enriquecer el modelo.",
+            "Recopilar y conservar solo los datos necesarios para la finalidad declarada.",
+            "Conservar los datos en bruto indefinidamente, aunque el proyecto haya terminado.",
+            "Recopilar todos los datos posibles para finalidades futuras aún no definidas."
+          ],
+          "explanation": "El principio de necesidad (LGPD, art. 6º, III) limita el tratamiento al mínimo necesario para la finalidad. Recopilar todos los datos para usos futuros indefinidos contraviene los principios de finalidad y necesidad. Conservar datos indefinidamente después de que termine el proyecto también contraviene la ley. Compartir toda la base con socios pasa por alto la limitación a la finalidad y aumenta el riesgo."
+        }
+      ]
+    },
+    {
+      "question_id": "329de70f-d6a1-eaf0-91fd-f8df8e3c50e9",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "696d327e21384422f438442baaaad350",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é a finalidade principal de um 'cartão do modelo' (model card) em um projeto de IA?",
+        "options": [
+          "Registrar as credenciais de acesso ao servidor onde o modelo é executado em produção",
+          "Listar os custos de infraestrutura e a previsão de retorno financeiro do projeto",
+          "Substituir a validação independente, já que resume o desempenho obtido pela própria equipe",
+          "Documentar uso pretendido, dados de treino, métricas por subgrupo e limitações conhecidas do modelo"
+        ],
+        "explanation": "O cartão do modelo é um documento de transparência: descreve para que o modelo foi feito, com quais dados, como se comporta em diferentes grupos e onde não deve ser usado. Credenciais não devem constar em documentação e são tratadas por gestão de segredos. O cartão não substitui validação independente, pois resume o que a equipe mediu. Custos e retorno financeiro pertencem ao plano de negócio, não à documentação ética do modelo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the main purpose of a model card in an AI project?",
+          "options": [
+            "To record the access credentials for the server where the model runs in production",
+            "To list infrastructure costs and the expected financial return of the project",
+            "To replace independent validation because it summarizes the team's own performance results",
+            "To document the model's intended use, training data, subgroup metrics, and known limitations"
+          ],
+          "explanation": "A model card is a transparency document. It describes what the model was built for, what data it used, how it behaves across groups, and where it should not be used. Credentials do not belong in documentation and are handled through secrets management. The card does not replace independent validation because it summarizes what the team measured. Costs and financial returns belong in the business plan rather than the model's ethical documentation."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la finalidad principal de una ficha del modelo (model card) en un proyecto de IA?",
+          "options": [
+            "Registrar las credenciales de acceso al servidor donde se ejecuta el modelo en producción",
+            "Enumerar los costos de infraestructura y el retorno financiero previsto del proyecto",
+            "Sustituir la validación independiente, porque resume el rendimiento obtenido por el propio equipo",
+            "Documentar el uso previsto, los datos de entrenamiento, las métricas por subgrupo y las limitaciones conocidas del modelo"
+          ],
+          "explanation": "La ficha del modelo es un documento de transparencia. Describe para qué se hizo el modelo, con qué datos, cómo se comporta en distintos grupos y dónde no debería usarse. Las credenciales no deben figurar en la documentación y se administran mediante la gestión de secretos. La ficha no sustituye la validación independiente porque resume lo que midió el equipo. Los costos y el retorno financiero corresponden al plan de negocio, no a la documentación ética del modelo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "batch_id": "work-portugues-07",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "18fbcff9-1c31-8113-9567-1b24f50377a1",
+      "source_hash": "c4350eb8b786895060bad7c5ee3e5fcf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O trabalho remoto permite economizar o tempo gasto no trânsito e organizar melhor a rotina da família. Por outro lado, a fronteira entre expediente e descanso se torna difusa, e muitos profissionais relatam isolamento. Por isso, esse modelo exige regras claras de horário e momentos planejados de convivência. Qual é a ideia principal do texto?",
+        "options": [
+          "O trabalho remoto deve ser abolido porque causa isolamento aos profissionais.",
+          "A economia de tempo no trânsito é a única vantagem do trabalho remoto.",
+          "O trabalho remoto traz vantagens, mas exige cuidados para evitar seus problemas.",
+          "As famílias que trabalham em casa têm sempre a rotina mais organizada."
+        ],
+        "explanation": "O texto apresenta vantagens (tempo, rotina familiar), desvantagens (limites difusos, isolamento) e conclui que é preciso estabelecer regras; a ideia principal reúne esses três movimentos. A opção «O trabalho remoto deve ser abolido porque causa isolamento aos profissionais» radicaliza uma desvantagem e propõe uma abolição que o texto não defende. A opção «A economia de tempo no trânsito é a única vantagem do trabalho remoto» diz única vantagem, mas há também a organização da rotina. A opção «As famílias que trabalham em casa têm sempre a rotina mais organizada» usa sempre, generalização que o texto não faz."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Remote work saves time that would be spent commuting and makes it easier to organize family routines. On the other hand, the boundary between work hours and rest becomes blurry, and many workers report feeling isolated. This model therefore requires clear rules about work hours and planned opportunities to spend time together. What is the main idea of the passage?",
+          "options": [
+            "Remote work should be abolished because it isolates workers.",
+            "Saving commuting time is the only advantage of remote work.",
+            "Remote work has benefits but requires precautions to avoid its drawbacks.",
+            "Families that work from home always have a more organized routine."
+          ],
+          "explanation": "The passage presents advantages, such as time savings and family routines, and disadvantages, such as blurred boundaries and isolation. It concludes that clear rules are needed. The main idea brings all three parts together. “Remote work should be abolished because it isolates workers” takes one drawback to an extreme and proposes abolishing remote work, which the passage does not advocate. “Saving commuting time is the only advantage of remote work” overlooks the benefit of organizing family routines. “Families that work from home always have a more organized routine” uses “always,” a generalization the passage does not make."
+        },
+        {
+          "locale": "es",
+          "prompt": "El trabajo remoto permite ahorrar tiempo de traslado y organizar mejor la rutina familiar. Por otro lado, se difumina el límite entre el horario laboral y el descanso, y muchos trabajadores afirman sentirse aislados. Por eso, este modelo exige reglas claras de horario y momentos planificados para convivir. ¿Cuál es la idea principal del texto?",
+          "options": [
+            "El trabajo remoto debería eliminarse porque provoca el aislamiento de los trabajadores.",
+            "Ahorrar tiempo de traslado es la única ventaja del trabajo remoto.",
+            "El trabajo remoto tiene ventajas, pero exige precauciones para evitar sus problemas.",
+            "Las familias que trabajan en casa siempre tienen una rutina más organizada."
+          ],
+          "explanation": "El texto presenta ventajas, como el ahorro de tiempo y la organización familiar, y desventajas, como los límites difusos y el aislamiento. Concluye que hay que establecer reglas. La idea principal reúne esos tres elementos. “El trabajo remoto debería eliminarse porque provoca el aislamiento de los trabajadores” lleva una desventaja al extremo y propone eliminarlo, algo que el texto no defiende. “Ahorrar tiempo de traslado es la única ventaja del trabajo remoto” pasa por alto la organización de la rutina. “Las familias que trabajan en casa siempre tienen una rutina más organizada” usa “siempre”, una generalización que el texto no hace."
+        }
+      ]
+    },
+    {
+      "question_id": "20dfda65-0a91-88ba-9443-2f20ee953dfa",
+      "source_hash": "8ffb38bc92450fe43c0005f500c989a1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Estudos indicam que adolescentes tendem a dormir mais tarde por causa de mudanças no relógio biológico próprias dessa fase. Escolas que adiaram o início das aulas registraram menos atrasos e maior atenção em sala. Assim, o horário escolar deveria levar em conta o ritmo de sono dos jovens. A ideia principal do texto é:",
+        "options": [
+          "adolescentes dormem pouco porque usam aparelhos eletrônicos à noite.",
+          "o horário das aulas deveria respeitar o ritmo de sono característico dos jovens.",
+          "as escolas que adiaram as aulas tiveram notas melhores em todas as disciplinas.",
+          "o relógio biológico dos adolescentes é igual ao dos adultos e das crianças."
+        ],
+        "explanation": "O texto termina com a tese: o horário escolar deveria considerar o ritmo de sono dos jovens; os dados sobre atrasos e atenção são argumentos que a sustentam. A opção «adolescentes dormem pouco porque usam aparelhos eletrônicos à noite» traz uma causa que o texto não menciona. A opção «as escolas que adiaram as aulas tiveram notas melhores em todas as disciplinas» exagera, pois o texto cita menos atrasos e mais atenção, não notas melhores em todas as disciplinas. A opção «o relógio biológico dos adolescentes é igual ao dos adultos e das crianças» contradiz o texto, que fala em mudanças próprias da adolescência no relógio biológico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Studies indicate that teenagers tend to go to sleep later because of changes in their biological clocks that are typical of this stage of life. Schools that moved their start times later reported fewer late arrivals and greater attention in class. School schedules should therefore take young people's sleep patterns into account. What is the main idea of the passage?",
+          "options": [
+            "Teenagers get too little sleep because they use electronic devices at night.",
+            "School schedules should respect young people's characteristic sleep patterns.",
+            "Schools that started classes later saw better grades in every subject.",
+            "Teenagers have the same biological clock as adults and children."
+          ],
+          "explanation": "The passage ends with its thesis: school schedules should account for young people's sleep patterns. The observations about late arrivals and classroom attention support that thesis. “Teenagers get too little sleep because they use electronic devices at night” introduces a cause the text does not mention. “Schools that started classes later saw better grades in every subject” exaggerates, since the text reports fewer late arrivals and greater attention without saying grades improved in all subjects. “Teenagers have the same biological clock as adults and children” contradicts the teenage-specific changes described in the text."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los estudios indican que los adolescentes tienden a dormirse más tarde debido a cambios en el reloj biológico propios de esta etapa. Las escuelas que retrasaron el inicio de las clases registraron menos llegadas tarde y más atención en el aula. Por lo tanto, el horario escolar debería tener en cuenta el ritmo de sueño de los jóvenes. ¿Cuál es la idea principal del texto?",
+          "options": [
+            "Los adolescentes duermen poco porque usan aparatos electrónicos por la noche.",
+            "El horario de las clases debería respetar el ritmo de sueño propio de los jóvenes.",
+            "Las escuelas que retrasaron el inicio de las clases registraron mejores calificaciones en todas las materias.",
+            "El reloj biológico de los adolescentes es igual al de los adultos y los niños."
+          ],
+          "explanation": "El texto termina con la tesis de que el horario escolar debería considerar el ritmo de sueño de los jóvenes. Los datos sobre las llegadas tarde y la atención respaldan esta idea. “Los adolescentes duermen poco porque usan aparatos electrónicos por la noche” introduce una causa que no se menciona. “Las escuelas que retrasaron el inicio de las clases registraron mejores calificaciones en todas las materias” exagera, ya que se mencionan menos llegadas tarde y más atención, sin hablar de mejores calificaciones en todas las materias. “El reloj biológico de los adolescentes es igual al de los adultos y los niños” contradice los cambios propios de la adolescencia que describe el texto."
+        }
+      ]
+    },
+    {
+      "question_id": "21de88d2-9157-9635-8dd5-2854317f1491",
+      "source_hash": "d518acab0dedc30df2baf2ad37144ffa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Hortas em telhados reduzem a temperatura dos prédios, retêm água da chuva e ainda fornecem alimentos frescos aos moradores. Por isso, cresce o número de condomínios que adotam esse tipo de cultivo. A ideia principal do texto é que",
+        "options": [
+          "as hortas em telhados trazem vantagens diversas e vêm sendo adotadas.",
+          "os prédios sem horta registram temperaturas sempre mais altas.",
+          "a retenção da água da chuva é a principal função de um telhado verde.",
+          "os condomínios devem cultivar alimentos para vender aos vizinhos."
+        ],
+        "explanation": "O texto reúne benefícios (temperatura, água, alimento) e conclui que a prática se expande; essa é a ideia central. Propor cultivo para venda, apontar a água como função principal ou afirmar que prédios sem horta são sempre mais quentes extrapola o que foi dito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Rooftop gardens lower building temperatures, retain rainwater, and provide fresh food for residents. That is why more residential buildings are adopting this form of growing food. The main idea of the passage is that",
+          "options": [
+            "rooftop gardens offer several benefits and are being adopted.",
+            "buildings without rooftop gardens always have higher temperatures.",
+            "retaining rainwater is the main function of a green roof.",
+            "residential buildings should grow food to sell to their neighbors."
+          ],
+          "explanation": "The passage brings together benefits related to temperature, water, and food, and concludes that the practice is spreading. That is the main idea. Proposing that the food be grown for sale, claiming that water retention is the main purpose, or saying that buildings without gardens are always hotter goes beyond what the text says."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los huertos en las azoteas reducen la temperatura de los edificios, retienen el agua de lluvia y también brindan alimentos frescos a los residentes. Por eso, cada vez más edificios residenciales adoptan este tipo de cultivo. La idea principal del texto es que",
+          "options": [
+            "los huertos en las azoteas ofrecen diversas ventajas y su adopción va en aumento.",
+            "los edificios sin huerto siempre registran temperaturas más altas.",
+            "la retención de agua de lluvia es la función principal de una azotea verde.",
+            "los edificios residenciales deberían cultivar alimentos para vendérselos a los vecinos."
+          ],
+          "explanation": "El texto reúne ventajas relacionadas con la temperatura, el agua y los alimentos, y concluye que la práctica se extiende. Esa es su idea central. Proponer que se cultive para vender, señalar la retención de agua como función principal o afirmar que los edificios sin huerto siempre son más calurosos va más allá de lo que dice el texto."
+        }
+      ]
+    },
+    {
+      "question_id": "282e79e7-b503-18bf-fd53-43060bfc6ed7",
+      "source_hash": "00275d4d01eab51d906e148b231c69ce",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Durante muito tempo, o silêncio nas bibliotecas foi regra inegociável. Hoje, muitas oferecem salas de estudo em grupo, áreas de conversa e até cafés, sem abandonar os espaços de leitura silenciosa. A biblioteca deixou de ser apenas um depósito de livros para se tornar um lugar de encontro. A ideia principal do texto é a",
+        "options": [
+          "extinção dos espaços de leitura silenciosa em favor de salas de conversa e cafés.",
+          "transformação da biblioteca em espaço plural, que ainda preserva a leitura silenciosa.",
+          "substituição dos livros por cafés e salas de estudo nas bibliotecas públicas.",
+          "manutenção do silêncio como regra para todos os espaços das bibliotecas."
+        ],
+        "explanation": "O texto descreve uma mudança de função: a biblioteca passa a abrigar convivência sem abandonar a leitura silenciosa. A opção sobre extinção do silêncio contraria 'sem abandonar'; a substituição de livros por cafés exagera; e a regra única do silêncio descreve o passado, não o presente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For a long time, silence was a nonnegotiable rule in libraries. Many now offer group study rooms, areas where visitors can talk, and even cafés, while keeping spaces for quiet reading. The library has become a gathering place with a role beyond storing books. What is the main idea of the passage?",
+          "options": [
+            "the disappearance of quiet reading spaces in favor of areas for conversation and cafés.",
+            "the library's transformation into a multipurpose space that still preserves quiet reading.",
+            "the replacement of books with cafés and study rooms in public libraries.",
+            "the continued use of silence as a rule in every area of a library."
+          ],
+          "explanation": "The passage describes a change in the library's role: it now makes room for social interaction while retaining quiet reading. The option about eliminating silence contradicts the phrase “while keeping.” Replacing books with cafés is an exaggeration. The universal rule of silence describes the past rather than the present."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante mucho tiempo, el silencio en las bibliotecas fue una regla innegociable. Hoy, muchas ofrecen salas de estudio en grupo, zonas para conversar e incluso cafeterías, sin abandonar los espacios de lectura silenciosa. La biblioteca ha pasado de ser solo un depósito de libros a ser un lugar de encuentro. ¿Cuál es la idea principal del texto?",
+          "options": [
+            "la desaparición de los espacios de lectura silenciosa en favor de zonas de conversación y cafeterías.",
+            "la transformación de la biblioteca en un espacio con diversas funciones que aún conserva la lectura silenciosa.",
+            "la sustitución de los libros por cafeterías y salas de estudio en las bibliotecas públicas.",
+            "el mantenimiento del silencio como regla en todos los espacios de la biblioteca."
+          ],
+          "explanation": "El texto describe un cambio de función: la biblioteca da cabida a la convivencia sin abandonar la lectura silenciosa. La opción que habla de eliminar los espacios de silencio contradice “sin abandonar”. La sustitución de los libros por cafeterías exagera la idea, y el silencio como regla para todos los espacios corresponde al pasado y no al presente."
+        }
+      ]
+    },
+    {
+      "question_id": "496868e6-e34b-76fe-7926-f40a37dc40bb",
+      "source_hash": "0a01dff6a6004450468841f7d5babff0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Há quem acredite que o talento nasce pronto. Mas músicos de destaque costumam relatar anos de treino diário, repetição de trechos difíceis e erros corrigidos com paciência. O que parece dom, muitas vezes, é prática acumulada. A ideia principal do texto é",
+        "options": [
+          "o treino diário é desnecessário para quem já possui talento reconhecido.",
+          "os músicos de destaque nunca dependem de qualquer habilidade natural.",
+          "os erros cometidos durante o estudo impedem o avanço dos músicos.",
+          "o bom desempenho vem mais de treino constante do que de dom."
+        ],
+        "explanation": "O texto contesta a ideia de talento pronto e dá peso à prática; o tom é de 'muitas vezes', não de exclusão total. Negar qualquer habilidade natural exagera; dizer que o treino é desnecessário inverte a tese; e os erros aparecem como parte do processo, corrigidos com paciência, e não como obstáculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Some people believe talent is fully formed at birth. But accomplished musicians often describe years of daily practice, repeating difficult passages and patiently correcting mistakes. What looks like natural ability is often the result of accumulated practice. What is the main idea of the passage?",
+          "options": [
+            "Daily practice is unnecessary for those whose talent is already recognized.",
+            "Accomplished musicians never rely on natural ability of any kind.",
+            "Mistakes made during practice keep musicians from making progress.",
+            "Good performance comes more from constant practice than natural ability."
+          ],
+          "explanation": "The text challenges the idea of ready-made talent and emphasizes practice. The wording “often” leaves room for natural ability. Denying any natural ability is an exaggeration, and saying practice is unnecessary reverses the thesis. Mistakes are part of the process and are corrected patiently instead of holding musicians back."
+        },
+        {
+          "locale": "es",
+          "prompt": "Hay quienes creen que el talento nace completamente desarrollado. Pero los músicos destacados suelen contar que pasaron años practicando a diario, repitiendo pasajes difíciles y corrigiendo errores con paciencia. Lo que parece un don muchas veces es el resultado de la práctica acumulada. ¿Cuál es la idea principal del texto?",
+          "options": [
+            "La práctica diaria es innecesaria para quienes ya tienen un talento reconocido.",
+            "Los músicos destacados nunca dependen de ninguna aptitud natural.",
+            "Los errores cometidos durante la práctica impiden que los músicos progresen.",
+            "El buen desempeño se debe más a la práctica constante que a un don."
+          ],
+          "explanation": "El texto cuestiona la idea de un talento con el que ya se nace y resalta la práctica. La expresión “muchas veces” deja lugar para las aptitudes naturales. Negar toda aptitud natural es exagerar, y afirmar que la práctica es innecesaria invierte la tesis. Los errores forman parte del proceso y se corrigen con paciencia en lugar de ser un obstáculo."
+        }
+      ]
+    },
+    {
+      "question_id": "8854e155-dfff-3015-0308-4579411ae9b4",
+      "source_hash": "a36e80e3f58ce1caac5290b950a78d48",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Muitas cidades têm trocado o asfalto comum por pisos que absorvem a água da chuva. Com isso, parte do volume penetra no solo e as enxurradas diminuem, o que reduz os alagamentos. O custo inicial é maior, mas a manutenção das galerias de drenagem tende a ficar mais barata. Qual é a ideia principal do texto?",
+        "options": [
+          "O asfalto comum é sempre mais caro do que qualquer tipo de piso permeável.",
+          "As galerias de drenagem devem ser abandonadas nas cidades que mudarem o piso.",
+          "A chuva é o principal problema enfrentado pelas administrações municipais.",
+          "Pisos que absorvem a chuva ajudam as cidades a reduzir os alagamentos."
+        ],
+        "explanation": "A ideia principal é o que sustenta todo o parágrafo: o piso permeável deixa a água entrar no solo e, por isso, reduz alagamentos. A opção «O asfalto comum é sempre mais caro do que qualquer tipo de piso permeável» inverte um detalhe, pois o texto diz que o custo inicial do piso permeável é maior. A opção «As galerias de drenagem devem ser abandonadas nas cidades que mudarem o piso» extrapola: o texto fala em manutenção mais barata das galerias, não em abandoná-las. A opção «A chuva é o principal problema enfrentado pelas administrações municipais» generaliza demais, já que o texto trata de um recurso contra alagamentos, não da chuva como problema central das prefeituras."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Many cities have replaced conventional asphalt with pavement that absorbs rainwater. Some of the water then seeps into the ground and runoff decreases, which reduces flooding. The initial cost is higher, but maintaining storm drains tends to become cheaper. What is the main idea of the passage?",
+          "options": [
+            "Conventional asphalt is always more expensive than any kind of permeable pavement.",
+            "Cities that replace their pavement should abandon their storm drains.",
+            "Rain is the main problem municipal governments face.",
+            "Pavement that absorbs rainwater helps cities reduce flooding."
+          ],
+          "explanation": "The main idea ties the entire paragraph together: permeable pavement lets water soak into the ground and therefore reduces flooding. “Conventional asphalt is always more expensive than any kind of permeable pavement” reverses a detail, since the passage says the initial cost of permeable pavement is higher. “Cities that replace their pavement should abandon their storm drains” goes beyond the text, which mentions cheaper maintenance and does not propose abandoning drains. “Rain is the main problem municipal governments face” overgeneralizes. The passage is about a way to reduce flooding and does not present rain as municipal governments' central problem."
+        },
+        {
+          "locale": "es",
+          "prompt": "Muchas ciudades han reemplazado el asfalto convencional por pavimentos que absorben el agua de lluvia. Así, parte del agua penetra en el suelo y disminuye la escorrentía, lo que reduce las inundaciones. El costo inicial es mayor, pero el mantenimiento de los conductos de drenaje suele ser más barato. ¿Cuál es la idea principal del texto?",
+          "options": [
+            "El asfalto convencional siempre cuesta más que cualquier pavimento permeable.",
+            "Las ciudades que cambien su pavimento deben abandonar los conductos de drenaje.",
+            "La lluvia es el principal problema de las administraciones municipales.",
+            "Los pavimentos que absorben la lluvia ayudan a las ciudades a reducir las inundaciones."
+          ],
+          "explanation": "La idea principal sostiene todo el párrafo: el pavimento permeable deja que el agua penetre en el suelo y así reduce las inundaciones. “El asfalto convencional siempre cuesta más que cualquier pavimento permeable” invierte un detalle, pues el texto dice que el costo inicial del pavimento permeable es mayor. “Las ciudades que cambien su pavimento deben abandonar los conductos de drenaje” va más allá del texto, que plantea un mantenimiento más barato, sin proponer abandonarlos. “La lluvia es el principal problema de las administraciones municipales” generaliza demasiado. El texto trata de un recurso para reducir las inundaciones y no presenta la lluvia como el problema central de las autoridades municipales."
+        }
+      ]
+    },
+    {
+      "question_id": "9ec45d90-06a4-e906-804c-6642b5521166",
+      "source_hash": "98020a4b944a8cf545c9b1d92904e2e7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Houve um tempo em que a biblioteca era apenas um depósito silencioso de livros. Hoje, muitas oferecem oficinas, acesso à internet e espaço de estudo em grupo. A biblioteca deixou de ser lugar de guardar livros para ser ponto de encontro da comunidade. Assinale a ideia central do texto.",
+        "options": [
+          "A biblioteca atual ampliou suas funções e se tornou um espaço de convivência.",
+          "O silêncio é a característica mais importante de qualquer biblioteca.",
+          "Os livros impressos perderam o valor e foram trocados pela internet.",
+          "As oficinas são a única atividade realizada hoje nas bibliotecas."
+        ],
+        "explanation": "O texto contrasta o passado (depósito de livros) com o presente (oficinas, internet, estudo em grupo) para concluir que a biblioteca virou ponto de encontro da comunidade. A opção «Os livros impressos perderam o valor e foram trocados pela internet» diz que livros perderam valor, o que não aparece. A opção «O silêncio é a característica mais importante de qualquer biblioteca» trata o silêncio como virtude, quando o texto o associa ao passado. A opção «As oficinas são a única atividade realizada hoje nas bibliotecas» restringe tudo às oficinas, ignorando internet e espaço de estudo, que também são citados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "There was a time when a library was simply a quiet place to store books. Today, many libraries offer workshops, internet access, and spaces for group study. The library has gone from storing books to serving as a meeting place for the community. Select the main idea of the text.",
+          "options": [
+            "Today's libraries have expanded their roles and become places for social interaction.",
+            "Silence is the most important feature of any library.",
+            "Printed books lost their value and were replaced by the internet.",
+            "Workshops are the only activity in libraries today."
+          ],
+          "explanation": "The passage contrasts libraries' past as places to store books with their current workshops, internet access, and group study. It concludes that the library has become a community meeting place. “Printed books lost their value and were replaced by the internet” introduces a claim about books losing value that the text does not make. “Silence is the most important feature of any library” treats silence as a virtue, but the text associates it with the past. “Workshops are the only activity in libraries today” overlooks internet access and study spaces, which are also mentioned."
+        },
+        {
+          "locale": "es",
+          "prompt": "Hubo una época en la que la biblioteca solo era un depósito silencioso de libros. Hoy, muchas ofrecen talleres, acceso a internet y espacios de estudio en grupo. La biblioteca dejó de ser un lugar para guardar libros y se convirtió en un punto de encuentro de la comunidad. Selecciona la idea central del texto.",
+          "options": [
+            "La biblioteca actual amplió sus funciones y se convirtió en un espacio de convivencia.",
+            "El silencio es la característica más importante de cualquier biblioteca.",
+            "Los libros impresos perdieron su valor y fueron sustituidos por internet.",
+            "Los talleres son la única actividad que se realiza hoy en las bibliotecas."
+          ],
+          "explanation": "El texto contrasta el pasado, cuando se guardaban libros, con el presente, en el que hay talleres, internet y estudio en grupo. Concluye que la biblioteca se ha convertido en un punto de encuentro para la comunidad. “Los libros impresos perdieron su valor y fueron sustituidos por internet” añade una pérdida de valor que el texto no menciona. “El silencio es la característica más importante de cualquier biblioteca” presenta el silencio como virtud, pero el texto lo asocia con el pasado. “Los talleres son la única actividad que se realiza hoy en las bibliotecas” ignora el acceso a internet y los espacios de estudio, que también se mencionan."
+        }
+      ]
+    },
+    {
+      "question_id": "a9ea6a54-ba06-a9bb-b9b0-1c6e3430cd48",
+      "source_hash": "ed7b785acc07b8a3c8000e3cd1788a8c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O transporte por aplicativo ampliou a oferta de corridas e baixou preços em muitas cidades. Em contrapartida, motoristas relatam jornadas longas e renda instável, e taxistas reclamam da concorrência. Em síntese, o texto sustenta que",
+        "options": [
+          "a novidade ajudou o passageiro, mas pressionou quem trabalha no setor.",
+          "os taxistas e os motoristas de aplicativo enfrentam os mesmos problemas.",
+          "a renda dos motoristas de aplicativo cresceu com a oferta de corridas.",
+          "o transporte por aplicativo prejudicou os passageiros ao elevar os preços."
+        ],
+        "explanation": "O texto apresenta ganho (oferta e preços menores) e custo (jornadas longas, renda instável, queixa dos taxistas), formando a ideia central. Dizer que os preços subiram inverte o dado; igualar os problemas das duas categorias apaga a diferença do texto; e afirmar que a renda cresceu contraria a menção a renda instável."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "App-based ride services increased the availability of rides and lowered prices in many cities. On the other hand, drivers report long hours and unstable incomes, and taxi drivers complain about competition. In summary, the text argues that",
+          "options": [
+            "the innovation helped passengers but put pressure on those working in the sector.",
+            "taxi drivers and app-based drivers face the same problems.",
+            "app-based drivers' earnings rose as rides became more available.",
+            "app-based ride services hurt passengers by raising prices."
+          ],
+          "explanation": "The passage presents gains in availability and lower prices, but also costs in the form of long hours, unstable incomes, and complaints from taxi drivers. Together, these form the main idea. Saying that prices rose reverses the fact presented. Equating the problems of the two groups erases the distinction made in the passage. Claiming that incomes have risen runs against the reference to unstable earnings."
+        },
+        {
+          "locale": "es",
+          "prompt": "El transporte mediante aplicaciones aumentó la oferta de viajes y redujo los precios en muchas ciudades. En cambio, los conductores informan de jornadas largas e ingresos inestables, y los taxistas se quejan de la competencia. En síntesis, el texto sostiene que",
+          "options": [
+            "la novedad benefició a los pasajeros, pero puso presión sobre quienes trabajan en el sector.",
+            "los taxistas y los conductores de aplicaciones afrontan los mismos problemas.",
+            "los ingresos de los conductores de aplicaciones crecieron con la oferta de viajes.",
+            "el transporte mediante aplicaciones perjudicó a los pasajeros al elevar los precios."
+          ],
+          "explanation": "El texto presenta beneficios en la oferta y los precios más bajos, junto con costos como jornadas largas, ingresos inestables y quejas de los taxistas. En conjunto, forman la idea central. Decir que los precios subieron invierte el dato. Equiparar los problemas de ambos grupos borra la distinción que plantea el texto. Afirmar que aumentaron los ingresos contradice la mención de ingresos inestables."
+        }
+      ]
+    },
+    {
+      "question_id": "c51ad799-7ab7-7071-36db-c05a6f2c0ed6",
+      "source_hash": "43ef95e53adc3fc265709555c19663ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Dizem que ler no celular empobrece a leitura. É verdade que as notificações distraem e interrompem o raciocínio. Contudo, o problema está na forma de uso, e não no aparelho: com os avisos desligados e um horário reservado, a leitura digital pode render tanto quanto a impressa. Qual alternativa expressa a ideia principal, considerando o movimento de objeção e refutação do texto?",
+        "options": [
+          "O prejuízo na leitura digital decorre do modo de uso, não do suporte em si.",
+          "A leitura impressa deve ser abandonada em favor do celular nas escolas.",
+          "A leitura no celular é inferior à impressa porque as notificações distraem.",
+          "As notificações são úteis porque ajudam o leitor a manter a concentração."
+        ],
+        "explanation": "O texto reconhece a objeção (notificações distraem), mas a refuta com Contudo: o problema é o uso, não o aparelho. A ideia principal está nessa refutação. A opção «A leitura no celular é inferior à impressa porque as notificações distraem» repete a opinião que o texto contesta, tomando a concessão como tese. A opção «A leitura impressa deve ser abandonada em favor do celular nas escolas» extrapola ao propor abandonar o impresso. A opção «As notificações são úteis porque ajudam o leitor a manter a concentração» contradiz o texto, que apresenta as notificações como fonte de distração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "People say that reading on a phone lowers the quality of reading. It is true that notifications are distracting and interrupt one's train of thought. However, the problem comes from how the device is used. With notifications turned off and time set aside, digital reading can be as productive as reading print. Which option captures the main idea, given the passage's objection and rebuttal?",
+          "options": [
+            "Problems with digital reading come from how the device is used rather than from the medium itself.",
+            "Schools should give up print reading in favor of cell phones.",
+            "Reading on a phone is inferior to reading print because notifications are distracting.",
+            "Notifications are useful because they help readers stay focused."
+          ],
+          "explanation": "The passage acknowledges the objection that notifications are distracting, then rebuts it with “However.” The issue is how the device is used. This rebuttal contains the main idea. “Reading on a phone is inferior to reading print because notifications are distracting” repeats the view the text challenges and takes the concession as the thesis. “Schools should give up print reading in favor of cell phones” goes too far by proposing that print be abandoned. “Notifications are useful because they help readers stay focused” contradicts the description of notifications as a source of distraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se dice que leer en el celular empobrece la lectura. Es cierto que las notificaciones distraen e interrumpen el razonamiento. Sin embargo, el problema está en la forma de usarlo. Con las notificaciones desactivadas y un horario reservado, la lectura digital puede rendir tanto como la impresa. ¿Qué opción expresa la idea principal si se considera la objeción y la refutación del texto?",
+          "options": [
+            "Las dificultades de la lectura digital se deben al modo de uso y no al soporte en sí.",
+            "Las escuelas deberían abandonar la lectura impresa en favor del celular.",
+            "Leer en el celular es inferior a leer en papel porque las notificaciones distraen.",
+            "Las notificaciones son útiles porque ayudan a mantener la concentración."
+          ],
+          "explanation": "El texto reconoce la objeción de que las notificaciones distraen y la refuta con “Sin embargo”. El problema está en cómo se usa el aparato. La idea principal está en esa refutación. “Leer en el celular es inferior a leer en papel porque las notificaciones distraen” repite la opinión que el texto cuestiona y toma la concesión como tesis. “Las escuelas deberían abandonar la lectura impresa en favor del celular” va más allá al proponer que se deje de leer en papel. “Las notificaciones son útiles porque ayudan a mantener la concentración” contradice el texto, que las presenta como una fuente de distracción."
+        }
+      ]
+    },
+    {
+      "question_id": "ef4df109-d952-fe56-853e-71301ad4e193",
+      "source_hash": "68254f27b92fb645867521b0217fa442",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ideia principal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Rios urbanos canalizados perdem a vegetação das margens, o que aumenta o risco de enchentes e empobrece a fauna. Recuperar esses cursos d'água, com parques lineares e áreas permeáveis, devolve à cidade proteção contra cheias e áreas de convivência. A principal ideia do texto é que",
+        "options": [
+          "canalizar rios é a solução mais eficaz contra as enchentes urbanas.",
+          "os parques lineares servem principalmente para a prática de esportes.",
+          "a fauna dos rios urbanos desapareceu por causa dos parques lineares.",
+          "recuperar rios urbanos protege contra enchentes e cria espaços de convivência."
+        ],
+        "explanation": "O texto critica a canalização e propõe a recuperação, com dois ganhos: proteção contra cheias e convivência. Dizer que canalizar é a solução mais eficaz inverte a tese; a finalidade esportiva dos parques e a perda de fauna por causa deles não estão no texto, que associa a perda de fauna à canalização."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Channelized urban rivers lose vegetation along their banks, which increases flood risk and diminishes wildlife. Restoring these waterways with linear parks and permeable areas gives the city back protection against floods and places where people can spend time together. The main idea of the text is that",
+          "options": [
+            "channelizing rivers is the most effective solution to urban flooding.",
+            "linear parks are mainly for playing sports.",
+            "wildlife in urban rivers has disappeared because of linear parks.",
+            "restoring urban rivers protects against flooding and creates places for social interaction."
+          ],
+          "explanation": "The passage criticizes channelization and proposes restoration, with two benefits: protection from floods and spaces for social interaction. Saying that channelization is the most effective solution reverses the thesis. The passage does not say that parks are for sports or that they cause a loss of wildlife. It links the loss of wildlife to channelization."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ríos urbanos canalizados pierden la vegetación de las orillas, lo que aumenta el riesgo de inundaciones y empobrece la fauna. Recuperar estos cursos de agua con parques lineales y áreas permeables devuelve a la ciudad la protección ante las crecidas y los espacios de convivencia. La idea principal del texto es que",
+          "options": [
+            "canalizar los ríos es la solución más eficaz contra las inundaciones urbanas.",
+            "los parques lineales sirven principalmente para practicar deportes.",
+            "la fauna de los ríos urbanos desapareció por los parques lineales.",
+            "recuperar los ríos urbanos protege contra las inundaciones y crea espacios de convivencia."
+          ],
+          "explanation": "El texto critica la canalización y propone la recuperación, con dos beneficios: la protección contra las crecidas y la convivencia. Decir que la canalización es la solución más eficaz invierte la tesis. El texto no menciona que los parques tengan una finalidad deportiva ni que causen la pérdida de fauna. Relaciona esa pérdida con la canalización."
+        }
+      ]
+    }
+  ]
+}

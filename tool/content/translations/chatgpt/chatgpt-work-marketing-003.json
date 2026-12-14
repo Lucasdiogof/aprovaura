@@ -1,0 +1,422 @@
+{
+  "batch_id": "chatgpt-work-marketing-003",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "289257db-aff0-9756-6620-c24514efa8d0",
+      "source_hash": "62112d5deb9d74e903e6571295b6531a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma pequena fabricante de bicicletas com poucos recursos decide atuar apenas no segmento de bicicletas elétricas dobráveis para moradores de grandes cidades, em vez de disputar o mercado inteiro. Essa é uma estratégia de cobertura",
+        "options": [
+          "indiferenciada, que ignora diferenças entre segmentos e oferece um único produto ao mercado",
+          "concentrada, que dirige o esforço a um único segmento no qual busca forte posição",
+          "de micromarketing, que adapta o produto individualmente a cada cliente do mercado",
+          "diferenciada, que atua em vários segmentos com ofertas distintas para cada um deles"
+        ],
+        "explanation": "Atender um só segmento com foco profundo é cobertura concentrada, indicada para empresas de recursos limitados. A indiferenciada trata o mercado como um todo, o oposto da escolha descrita. A diferenciada atua em vários segmentos, o que exigiria mais recursos. O micromarketing customiza para indivíduos ou localidades, e a empresa define um nicho, não clientes isolados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A small bicycle manufacturer with limited resources decides to serve only the market for folding electric bikes for residents of large cities, rather than compete in the whole market. What market coverage strategy is this?",
+          "options": [
+            "undifferentiated marketing, which ignores differences between segments and offers a single product to the market",
+            "concentrated marketing, which focuses on a single segment and seeks a strong position in it",
+            "micromarketing, which adapts the product to each individual customer in the market",
+            "differentiated marketing, which targets several segments with distinct offerings for each"
+          ],
+          "explanation": "Focusing closely on just one segment is concentrated marketing, which suits businesses with limited resources. Undifferentiated marketing treats the market as a whole, the opposite of the choice described. Differentiated marketing targets several segments, which would require more resources. Micromarketing customizes offers for individuals or localities. The company is defining a niche, not targeting individual customers."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un pequeño fabricante de bicicletas con recursos limitados decide operar solo en el segmento de bicicletas eléctricas plegables para habitantes de grandes ciudades, en lugar de competir en todo el mercado. ¿Qué estrategia de cobertura utiliza?",
+          "options": [
+            "marketing indiferenciado, que ignora las diferencias entre segmentos y ofrece un solo producto al mercado",
+            "marketing concentrado, que dirige sus esfuerzos a un único segmento en el que busca una posición sólida",
+            "micromarketing, que adapta el producto individualmente a cada cliente del mercado",
+            "marketing diferenciado, que atiende varios segmentos con ofertas distintas para cada uno"
+          ],
+          "explanation": "Atender con especial dedicación un solo segmento es marketing concentrado, una estrategia apropiada para empresas con recursos limitados. La cobertura indiferenciada trata al mercado como un todo, lo contrario de la decisión descrita. La diferenciada atiende varios segmentos y exigiría más recursos. El micromarketing adapta las ofertas a personas o localidades. La empresa define un nicho, no clientes individuales."
+        }
+      ]
+    },
+    {
+      "question_id": "d317c02c-5868-0689-11bb-54e8b4a15d84",
+      "source_hash": "a25d082bb589b4a3cc28da04e9d03ba1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma farmacêutica lança um medicamento inovador, protegido por patente, sem substitutos diretos e com um público disposto a pagar mais por eficácia superior. Nessas condições, a estratégia de preço de lançamento mais coerente é",
+        "options": [
+          "preço de linha, que fixa faixas únicas para itens de uma mesma linha de produtos",
+          "penetração, com preço baixo para ganhar volume imediato e dificultar a entrada de rivais",
+          "desnatação, com preço alto inicial para captar o segmento menos sensível ao preço",
+          "preço psicológico, que explora terminações como ,90 para parecer mais barato"
+        ],
+        "explanation": "Quando o produto é inovador, protegido e de alto valor, a desnatação capta consumidores dispostos a pagar mais e recupera o investimento rapidamente. A penetração é indicada quando a demanda é sensível ao preço e há ameaça de concorrência. O preço psicológico e o de linha são táticas de apresentação e organização de preços, não estratégias de lançamento para esse contexto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A pharmaceutical company launches an innovative patent-protected medicine with no direct substitutes and an audience willing to pay more for superior effectiveness. What launch pricing strategy is most appropriate in these conditions?",
+          "options": [
+            "product line pricing, which sets uniform price ranges for items in the same product line",
+            "penetration pricing, which uses a low price to gain immediate volume and make it harder for competitors to enter",
+            "price skimming, which starts with a high price to attract the least price-sensitive segment",
+            "psychological pricing, which uses price endings like .90 to make the product seem cheaper"
+          ],
+          "explanation": "When a product is innovative, protected, and high-value, price skimming attracts consumers willing to pay more and recovers the investment quickly. Penetration pricing is appropriate when demand is price-sensitive and competitors may enter. Psychological and product line pricing are tactics for presenting and organizing prices, rather than launch strategies for this situation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una farmacéutica lanza un medicamento innovador protegido por patente, sin sustitutos directos y con un público dispuesto a pagar más por una eficacia superior. En estas condiciones, ¿qué estrategia de precio de lanzamiento es la más coherente?",
+          "options": [
+            "precio de línea, que fija rangos de precios uniformes para los artículos de una misma línea",
+            "penetración, con un precio bajo para lograr un volumen inmediato y dificultar la entrada de competidores",
+            "descremado, con un precio inicial alto para captar el segmento menos sensible al precio",
+            "precio psicológico, que aprovecha terminaciones como ,90 para que el producto parezca más barato"
+          ],
+          "explanation": "Cuando el producto es innovador, está protegido y tiene un alto valor, el descremado capta consumidores dispuestos a pagar más y permite recuperar rápidamente la inversión. La penetración se recomienda cuando la demanda es sensible al precio y existe una amenaza de competencia. El precio psicológico y el de línea son tácticas de presentación y organización de precios, no estrategias de lanzamiento para este contexto."
+        }
+      ]
+    },
+    {
+      "question_id": "0b1f424f-7ec1-7f76-8d24-88f5fccab46d",
+      "source_hash": "c92ae0046dd5c5374afb3cfe30844252",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma empresa de produtos de higiene tem quatro linhas: sabonetes (5 itens), xampus (3 itens), desodorantes (4 itens) e cremes dentais (3 itens). Em relação ao mix de produtos, é correto afirmar que a largura e a extensão do mix são, respectivamente,",
+        "options": [
+          "4 linhas e 15 itens",
+          "5 linhas e 12 itens",
+          "4 linhas e 3,75 itens",
+          "15 linhas e 4 itens"
+        ],
+        "explanation": "A largura do mix é o número de linhas de produtos (4), e a extensão é o total de itens em todas as linhas (5 + 3 + 4 + 3 = 15). Inverter os conceitos dá o par 15 e 4. O valor 3,75 é a média de itens por linha, que se aproxima de uma medida de profundidade, não de extensão. A combinação de 5 linhas e 12 itens traz contagens que não correspondem aos dados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A personal care company has four product lines: soaps (5 items), shampoos (3 items), deodorants (4 items), and toothpastes (3 items). What are the width and length of its product mix, respectively?",
+          "options": [
+            "4 lines and 15 items",
+            "5 lines and 12 items",
+            "4 lines and 3.75 items",
+            "15 lines and 4 items"
+          ],
+          "explanation": "Product mix width is the number of product lines (4), and its length is the total number of items across all lines (5 + 3 + 4 + 3 = 15). Reversing the concepts gives 15 and 4. The value 3.75 is the average number of items per line, which is closer to a measure of depth than length. The combination of 5 lines and 12 items does not match the counts in the question."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa de productos de higiene tiene cuatro líneas: jabones (5 artículos), champús (3 artículos), desodorantes (4 artículos) y pastas dentales (3 artículos). ¿Cuáles son, respectivamente, la amplitud y la longitud de su mezcla de productos?",
+          "options": [
+            "4 líneas y 15 artículos",
+            "5 líneas y 12 artículos",
+            "4 líneas y 3,75 artículos",
+            "15 líneas y 4 artículos"
+          ],
+          "explanation": "La amplitud de la mezcla es el número de líneas de productos (4) y la longitud es el total de artículos de todas las líneas (5 + 3 + 4 + 3 = 15). Invertir los conceptos da el par 15 y 4. El valor 3,75 es el promedio de artículos por línea, más cercano a una medida de profundidad que de longitud. La combinación de 5 líneas y 12 artículos no coincide con los datos."
+        }
+      ]
+    },
+    {
+      "question_id": "6a0df7a8-beb4-844d-a584-ec947e6b4df7",
+      "source_hash": "d1a00d19656577567cc0df574e46e649",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma rede de lojas testa, em seis unidades escolhidas por sorteio, uma nova faixa de preço, mantém o preço antigo em outras seis e acompanha as vendas por oito semanas para ver se a mudança de preço provoca alteração nas vendas. O tipo de pesquisa é",
+        "options": [
+          "de dados secundários, que reutiliza informações coletadas anteriormente por terceiros",
+          "descritiva, que apenas mede características de um grupo, sem testar a causa de fenômenos",
+          "exploratória, que levanta ideias e hipóteses com pesquisas qualitativas e flexíveis",
+          "causal, que usa experimento controlado para avaliar causa e efeito entre variáveis"
+        ],
+        "explanation": "A pesquisa causal manipula uma variável (preço) e compara grupos controlados para avaliar o efeito sobre outra (vendas). A exploratória busca hipóteses iniciais, e a descritiva mede e descreve sem manipular. O uso de dados secundários refere-se à fonte da informação e não ao delineamento, e aqui os dados são coletados no experimento, ou seja, são primários."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A retail chain tests a new price range at six randomly selected stores, keeps the old price at six others, and tracks sales for eight weeks to see whether the price change affects sales. What type of research is this?",
+          "options": [
+            "secondary data research, which reuses information previously collected by others",
+            "descriptive research, which only measures characteristics of a group without testing what causes a phenomenon",
+            "exploratory research, which generates ideas and hypotheses through flexible, qualitative research",
+            "causal research, which uses a controlled experiment to evaluate cause and effect between variables"
+          ],
+          "explanation": "Causal research manipulates one variable (price) and compares controlled groups to evaluate the effect on another (sales). Exploratory research looks for initial hypotheses. Descriptive research measures and describes without manipulating variables. Secondary data refers to the source of information rather than the research design. Here the data is collected during the experiment and is therefore primary."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de tiendas prueba un nuevo rango de precios en seis sucursales elegidas al azar, mantiene el precio anterior en otras seis y registra las ventas durante ocho semanas para ver si el cambio de precio provoca una variación en las ventas. ¿Qué tipo de investigación es?",
+          "options": [
+            "con datos secundarios, que reutiliza información recopilada anteriormente por terceros",
+            "descriptiva, que se limita a medir las características de un grupo sin poner a prueba las causas de los fenómenos",
+            "exploratoria, que genera ideas e hipótesis por medio de investigaciones cualitativas y flexibles",
+            "causal, que utiliza un experimento controlado para evaluar la causa y el efecto entre variables"
+          ],
+          "explanation": "La investigación causal manipula una variable (el precio) y compara grupos controlados para evaluar el efecto sobre otra (las ventas). La exploratoria busca hipótesis iniciales y la descriptiva mide y describe sin manipular variables. El uso de datos secundarios se refiere a la fuente de información, no al diseño. Aquí los datos se recopilan durante el experimento, por lo que son primarios."
+        }
+      ]
+    },
+    {
+      "question_id": "fe624347-ae04-925d-d131-96b86925dc9d",
+      "source_hash": "8f5a8d6bcbcee27675c37520a77555ac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma marca de cosméticos quer entender por que parte das clientes abandona o produto sem reclamar, e não apenas quantas o fazem. Reúne oito clientes em uma sala, com um moderador, para conversar livremente sobre percepções e sensações. Essa abordagem é",
+        "options": [
+          "observacional, adequada para registrar comportamentos sem que os participantes saibam",
+          "quantitativa, adequada para medir frequências e estimar proporções em toda a população",
+          "experimental, adequada para manipular uma variável e medir o impacto sobre as vendas",
+          "qualitativa, adequada para explorar motivações em profundidade, sem generalização estatística"
+        ],
+        "explanation": "Grupos focais são técnica qualitativa: exploram percepções e motivações em profundidade, com poucos participantes e sem pretensão de medir proporções. A pesquisa quantitativa mediria frequências com amostras grandes. A observação registra comportamento sem diálogo, e o experimento manipula variáveis e mede efeitos, o que não é o caso de uma conversa moderada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cosmetics brand wants to understand why some customers stop using its product without complaining, beyond finding out how many do so. It brings eight customers into a room with a moderator to talk freely about their perceptions and feelings. What kind of approach is this?",
+          "options": [
+            "observational, suited to recording behaviors without the participants' knowledge",
+            "quantitative, suited to measuring frequencies and estimating proportions across the population",
+            "experimental, suited to manipulating a variable and measuring its impact on sales",
+            "qualitative, suited to exploring motivations in depth without statistical generalization"
+          ],
+          "explanation": "Focus groups are a qualitative technique. They explore perceptions and motivations in depth with a small number of participants and do not aim to measure proportions. Quantitative research would measure frequencies with large samples. Observation records behavior without dialogue, and experiments manipulate variables and measure effects, neither of which is the case in a moderated conversation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca de cosméticos quiere entender por qué algunas clientas dejan de usar el producto sin presentar quejas, además de saber cuántas lo hacen. Reúne a ocho clientas en una sala con un moderador para conversar libremente sobre sus percepciones y sensaciones. ¿Qué tipo de enfoque es?",
+          "options": [
+            "observacional, adecuado para registrar conductas sin que las participantes lo sepan",
+            "cuantitativo, adecuado para medir frecuencias y estimar proporciones en toda la población",
+            "experimental, adecuado para manipular una variable y medir su impacto en las ventas",
+            "cualitativo, adecuado para explorar motivaciones en profundidad sin generalización estadística"
+          ],
+          "explanation": "Los grupos focales son una técnica cualitativa: exploran percepciones y motivaciones en profundidad con pocas participantes y sin buscar medir proporciones. La investigación cuantitativa mediría frecuencias con muestras grandes. La observación registra conductas sin diálogo, y el experimento manipula variables y mide efectos, lo que no sucede en una conversación moderada."
+        }
+      ]
+    },
+    {
+      "question_id": "eefd1765-b1ec-0964-dc20-91368d1d3cf7",
+      "source_hash": "4da6481703c35b6a43f8752336cd05bf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma prefeitura divulga em redes sociais e rádio comunitária o calendário de coleta seletiva e as regras para descarte de entulho, sem qualquer apelo de promoção de autoridades. Em marketing no setor público, esse tipo de comunicação é classificado como",
+        "options": [
+          "publicidade comercial, voltada a vender produtos e gerar receita para o ente público",
+          "propaganda eleitoral, voltada a obter votos e promover candidaturas em períodos específicos",
+          "relações públicas corporativas, voltadas exclusivamente à imagem pessoal do governante",
+          "comunicação de utilidade pública, voltada a informar e orientar o cidadão sobre serviços"
+        ],
+        "explanation": "Informar horários e regras de serviços públicos é comunicação de utilidade pública, que serve à cidadania e ao uso adequado dos serviços. Não é propaganda eleitoral, que visa a candidaturas, nem publicidade comercial, que busca vender produtos e gerar receita. Também não se trata de promover a imagem pessoal do governante, que o enunciado exclui expressamente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipal government announces its recycling collection calendar and rules for disposing of construction debris on social media and community radio, without promoting any officials. In public sector marketing, how is this communication classified?",
+          "options": [
+            "commercial advertising intended to sell products and generate revenue for the public entity",
+            "election advertising intended to win votes and promote candidacies during certain periods",
+            "corporate public relations focused exclusively on the leader's personal image",
+            "public service communication intended to inform citizens about services and guide their use"
+          ],
+          "explanation": "Communicating public service schedules and rules is public service communication, which serves citizens and supports proper use of services. It differs from election advertising, which focuses on candidacies, and commercial advertising, which seeks to sell products and generate revenue. It also does not promote the leader's personal image, which the question expressly rules out."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un gobierno municipal difunde en redes sociales y radio comunitaria el calendario de recolección selectiva y las reglas para desechar escombros, sin buscar promocionar a ninguna autoridad. En marketing del sector público, ¿cómo se clasifica esta comunicación?",
+          "options": [
+            "publicidad comercial, orientada a vender productos y generar ingresos para la entidad pública",
+            "propaganda electoral, orientada a obtener votos y promover candidaturas en períodos específicos",
+            "relaciones públicas corporativas, orientadas exclusivamente a la imagen personal del gobernante",
+            "comunicación de utilidad pública, orientada a informar y guiar a la ciudadanía sobre el uso de los servicios"
+          ],
+          "explanation": "Informar sobre los horarios y las reglas de los servicios públicos es comunicación de utilidad pública, que sirve a la ciudadanía y favorece el uso adecuado de los servicios. Se distingue de la propaganda electoral, que promueve candidaturas, y de la publicidad comercial, que busca vender productos y generar ingresos. Tampoco promueve la imagen personal del gobernante, algo que el enunciado excluye expresamente."
+        }
+      ]
+    },
+    {
+      "question_id": "db162b53-cbea-b30f-03f3-015833b7a876",
+      "source_hash": "f9a6c6d82316312a70ee313dc29c2a92",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma fabricante de sorvetes anuncia que, durante o verão, destinará 5% da receita de cada pote vendido a um hospital infantil. A empresa espera atrair consumidores sensíveis à causa e fortalecer a imagem da marca. Essa estratégia é conhecida como",
+        "options": [
+          "merchandising, em que o produto é exposto no ponto de venda para estimular a compra",
+          "marketing social, em que órgãos públicos buscam mudar comportamentos para o bem coletivo",
+          "greenwashing, em que a empresa divulga benefícios ambientais que na prática não existem",
+          "marketing relacionado a causas, em que a empresa associa a compra ao apoio a uma causa"
+        ],
+        "explanation": "No marketing relacionado a causas, a empresa vincula parte da receita a uma causa e comunica isso aos consumidores, o que também beneficia sua imagem. O marketing social busca mudar comportamentos, em geral por entes públicos ou ONGs. Greenwashing é a promessa ambiental enganosa, e merchandising trata de exposição em loja. Nenhum se aplica à doação por unidade vendida."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An ice cream manufacturer announces that during the summer it will donate 5% of the revenue from every tub sold to a children's hospital. The company expects to attract consumers who care about the cause and strengthen its brand image. What is this strategy called?",
+          "options": [
+            "merchandising, in which the product is displayed at the point of sale to encourage purchases",
+            "social marketing, in which public agencies seek to change behavior for the common good",
+            "greenwashing, in which a company advertises environmental benefits that do not actually exist",
+            "cause-related marketing, in which a company links a purchase to support for a cause"
+          ],
+          "explanation": "In cause-related marketing, the company links part of its revenue to a cause and tells consumers about it, which also benefits its image. Social marketing aims to change behavior and is generally carried out by public agencies or NGOs. Greenwashing uses misleading environmental claims, while merchandising concerns how products are displayed in stores. None of these three describes a donation for each unit sold."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de helados anuncia que, durante el verano, destinará el 5% de los ingresos por cada envase vendido a un hospital infantil. La empresa espera atraer a consumidores sensibles a la causa y fortalecer la imagen de la marca. ¿Cómo se conoce esta estrategia?",
+          "options": [
+            "merchandising, en el que el producto se exhibe en el punto de venta para estimular la compra",
+            "marketing social, en el que los organismos públicos buscan cambiar conductas en beneficio de la comunidad",
+            "greenwashing, en el que la empresa anuncia beneficios ambientales que en la práctica no existen",
+            "marketing vinculado a una causa, en el que la empresa vincula la compra con el apoyo a una causa"
+          ],
+          "explanation": "En el marketing vinculado a una causa, la empresa destina parte de sus ingresos a una causa y lo comunica a los consumidores, lo que también beneficia su imagen. El marketing social busca cambiar conductas y suele estar a cargo de entidades públicas u ONG. El greenwashing utiliza promesas ambientales engañosas, y el merchandising se refiere a la exhibición en tienda. Ninguno de los tres describe una donación por unidad vendida."
+        }
+      ]
+    },
+    {
+      "question_id": "f5dd6d26-9aaa-6602-5013-3183c59d4417",
+      "source_hash": "2ae35ac1401a955e978e29f6b6d13ed0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa de consultoria identifica, em uma cidade média, apenas 30 gestores de hospitais com orçamento para seu novo sistema de gestão. Ao avaliar se vale tratar esse grupo como segmento, o requisito de segmentação eficaz que provavelmente não é atendido é",
+        "options": [
+          "mensurabilidade, pois o grupo não pode ser identificado nem seu tamanho dimensionado",
+          "acessibilidade, pois os gestores não podem ser alcançados por canais específicos",
+          "substancialidade, pois o grupo é pequeno demais para justificar um programa de marketing",
+          "diferenciabilidade, pois o grupo responde da mesma forma que outros segmentos"
+        ],
+        "explanation": "Um segmento deve ser mensurável, acessível, substancial, diferenciável e acionável. O grupo é bem identificado (mensurável) e alcançável, e nada indica que se confunda com outro; o problema é de tamanho: 30 gestores rendem pouco para sustentar um plano próprio, o que viola a substancialidade. As demais alternativas apontam falhas que o enunciado não sugere."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A consulting firm identifies just 30 hospital managers in a medium-sized city who have the budget for its new management system. When considering whether to treat this group as a market segment, which requirement for effective segmentation is probably unmet?",
+          "options": [
+            "measurability, because the group cannot be identified and its size cannot be measured",
+            "accessibility, because the managers cannot be reached through specific channels",
+            "substantiality, because the group is too small to justify a marketing program",
+            "differentiability, because the group responds in the same way as other segments"
+          ],
+          "explanation": "A segment should be measurable, accessible, substantial, differentiable, and actionable. The group is clearly identified, so it is measurable. It is also accessible, and nothing indicates that it overlaps with another group. The problem is its size: 30 managers are too few to support a dedicated plan, which fails the substantiality requirement. The other options describe failures the question does not suggest."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una consultora identifica en una ciudad mediana solo a 30 gerentes de hospitales con presupuesto para su nuevo sistema de gestión. Al evaluar si conviene tratar a este grupo como segmento, ¿qué requisito de una segmentación eficaz probablemente no se cumple?",
+          "options": [
+            "mensurabilidad, porque no se puede identificar al grupo ni medir su tamaño",
+            "accesibilidad, porque no es posible llegar a los gerentes por canales específicos",
+            "tamaño suficiente, porque el grupo es demasiado pequeño para justificar un programa de marketing",
+            "diferenciación, porque el grupo responde de la misma manera que otros segmentos"
+          ],
+          "explanation": "Un segmento debe ser mensurable, accesible, suficientemente grande, diferenciable y susceptible de ser atendido. El grupo está bien identificado, por lo que es mensurable. Es accesible y nada indica que se confunda con otro. El problema es el tamaño: 30 gerentes no justifican un plan propio, por lo que no se cumple el requisito de tamaño suficiente. Las demás opciones indican problemas que el enunciado no sugiere."
+        }
+      ]
+    },
+    {
+      "question_id": "31977b73-4481-e341-bdef-8ee54bb69fca",
+      "source_hash": "558e740569e990507601f36eebaa4233",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma marca de cosméticos de alto padrão quer preservar a imagem e o atendimento especializado, e por isso vende apenas em perfumarias selecionadas, que cumprem critérios de ambiente e treinamento, sem chegar a conceder exclusividade territorial. O tipo de distribuição é",
+        "options": [
+          "seletiva, que escolhe alguns pontos de venda segundo critérios definidos",
+          "direta, que dispensa intermediários e entrega o produto ao consumidor final",
+          "exclusiva, que concede a um único revendedor o direito de vender em dada região",
+          "intensiva, que coloca o produto no maior número possível de pontos de venda"
+        ],
+        "explanation": "A distribuição seletiva usa mais de um e menos que todos os intermediários disponíveis, escolhidos por critérios de imagem e serviço. A intensiva é típica de produtos de conveniência e se opõe à escolha criteriosa. A exclusiva dá um único ponto por região, o que o enunciado exclui expressamente. A direta elimina intermediários, mas aqui eles existem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A high-end cosmetics brand wants to preserve its image and specialized customer service. It sells only through selected beauty retailers that meet store environment and training criteria, without granting territorial exclusivity. What type of distribution is this?",
+          "options": [
+            "selective distribution, which chooses some outlets according to defined criteria",
+            "direct distribution, which bypasses intermediaries to deliver the product to the end consumer",
+            "exclusive distribution, which gives one retailer the right to sell in a given region",
+            "intensive distribution, which places the product in as many outlets as possible"
+          ],
+          "explanation": "Selective distribution uses more than one but fewer than all available intermediaries, chosen according to image and service criteria. Intensive distribution is typical for convenience products and takes the opposite approach to careful selection. Exclusive distribution gives one outlet the rights in each region, which the question explicitly rules out. Direct distribution eliminates intermediaries, but there are intermediaries here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca de cosméticos de alta gama quiere preservar su imagen y su atención especializada. Solo vende en perfumerías seleccionadas que cumplen criterios de ambiente y capacitación, sin conceder exclusividad territorial. ¿Qué tipo de distribución utiliza?",
+          "options": [
+            "selectiva, que elige algunos puntos de venta de acuerdo con criterios definidos",
+            "directa, que prescinde de intermediarios y entrega el producto al consumidor final",
+            "exclusiva, que concede a un solo revendedor el derecho de vender en una región determinada",
+            "intensiva, que coloca el producto en el mayor número posible de puntos de venta"
+          ],
+          "explanation": "La distribución selectiva utiliza más de un intermediario, pero menos que todos los disponibles, elegidos con criterios de imagen y servicio. La intensiva es típica de los productos de conveniencia y se opone a la selección cuidadosa. La exclusiva asigna un solo punto de venta por región, lo que el enunciado excluye expresamente. La directa elimina a los intermediarios, pero aquí sí los hay."
+        }
+      ]
+    },
+    {
+      "question_id": "05e549a0-b467-7bbd-5da5-4d5fe8708aa1",
+      "source_hash": "0ecf49428a321eceb397503ca512243b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um adolescente passa a usar determinada marca de tênis depois que seus colegas de time e um atleta que ele admira aparecem calçando o modelo. O principal fator que influencia a decisão, entre os que moldam o comportamento do consumidor, é",
+        "options": [
+          "pessoal, por meio da ocupação e da situação econômica do consumidor",
+          "social, por meio de grupos de referência e pessoas que servem de modelo",
+          "psicológico, por meio da percepção, da motivação e da aprendizagem individual",
+          "cultural, por meio dos valores e costumes gerais da sociedade em que vive"
+        ],
+        "explanation": "Grupos de referência, como colegas de time e ídolos, integram os fatores sociais. Os fatores culturais abarcam valores e subculturas amplos, sem foco em grupos específicos. Os pessoais envolvem idade, ocupação, renda e estilo de vida. Os psicológicos tratam de processos internos, como motivação e percepção. Aqui, o gatilho é a influência de pessoas concretas ligadas ao adolescente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teenager starts wearing a particular brand of sneakers after seeing his teammates and an athlete he admires wear the same model. Which factor shaping consumer behavior chiefly influences this decision?",
+          "options": [
+            "personal, through the consumer's occupation and financial situation",
+            "social, through reference groups and people who serve as role models",
+            "psychological, through perception, motivation, and individual learning",
+            "cultural, through the general values and customs of the society in which the consumer lives"
+          ],
+          "explanation": "Reference groups, such as teammates and idols, are among the social factors. Cultural factors cover broader values and subcultures without focusing on specific groups. Personal factors include age, occupation, income, and lifestyle. Psychological factors concern internal processes such as motivation and perception. Here, the trigger is the influence of specific people connected to the teenager."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un adolescente empieza a usar una marca de zapatillas después de ver el mismo modelo en sus compañeros de equipo y en un deportista al que admira. Entre los factores que influyen en el comportamiento del consumidor, ¿cuál pesa más en esta decisión?",
+          "options": [
+            "personal, por medio de la ocupación y la situación económica del consumidor",
+            "social, por medio de grupos de referencia y personas que sirven de modelo",
+            "psicológico, por medio de la percepción, la motivación y el aprendizaje individual",
+            "cultural, por medio de los valores y las costumbres generales de la sociedad en la que vive"
+          ],
+          "explanation": "Los grupos de referencia, como compañeros de equipo e ídolos, forman parte de los factores sociales. Los factores culturales abarcan valores y subculturas amplios, sin centrarse en grupos específicos. Los personales abarcan edad, ocupación, ingresos y estilo de vida. Los psicológicos se refieren a procesos internos como la motivación y la percepción. Aquí el desencadenante es la influencia de personas concretas vinculadas al adolescente."
+        }
+      ]
+    }
+  ]
+}

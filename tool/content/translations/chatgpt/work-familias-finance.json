@@ -1,0 +1,558 @@
+{
+  "batch_id": "work-familias-finance",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução integral EN/ES de juros e variação percentual, com cálculos, ordem e gabaritos conferidos. Revisão independente pendente. Retida e1b9dba5: distrator de juros compostos no original arredonda R$ 666,925203... a R$ 666,92.",
+  "count": 13,
+  "translations_count": 26,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "2f0d88ce-34f3-35d0-2ac0-5b0919d86bc6",
+      "source_hash": "aa310753e1209ffd300061be000922ab",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um capital rende juros compostos de 5% ao mês. Qual é o menor número inteiro de meses necessário para que ele mais do que dobre de valor?",
+        "options": [
+          "15 meses",
+          "20 meses",
+          "10 meses",
+          "14 meses"
+        ],
+        "explanation": "Procura-se o menor n com 1,05ⁿ > 2: n = ln2/ln1,05 ≈ 14,2; logo, 15 meses (1,05¹⁴ ≈ 1,98 ainda não dobrou). Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 14 meses 1,05¹⁴ ≈ 1,98, ainda abaixo de 2; 20 meses é a resposta de juros simples (100/5); 10 meses 1,05¹⁰ ≈ 1,63, longe de dobrar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A principal earns compound interest at 5% per month. What is the smallest whole number of months needed for its value to more than double?",
+          "options": [
+            "15 months",
+            "20 months",
+            "10 months",
+            "14 months"
+          ],
+          "explanation": "Find the smallest n for which 1.05ⁿ > 2: the threshold is ln2/ln1.05 ≈ 14.2, so 15 months are needed (1.05¹⁴ ≈ 1.98 has not yet doubled). Always check the unit and how the question is interpreted before choosing. The other answers are wrong because at 14 months, 1.05¹⁴ ≈ 1.98 is still below 2; 20 months is the simple-interest answer (100/5); at 10 months, 1.05¹⁰ ≈ 1.63 is far from double."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un capital genera intereses compuestos del 5% mensual. ¿Cuál es el menor número entero de meses necesario para que su valor supere el doble?",
+          "options": [
+            "15 meses",
+            "20 meses",
+            "10 meses",
+            "14 meses"
+          ],
+          "explanation": "Se busca el menor n para el que 1,05ⁿ > 2: el umbral es ln2/ln1,05 ≈ 14,2, por lo que se necesitan 15 meses (1,05¹⁴ ≈ 1,98 aún no ha duplicado el capital). Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque a los 14 meses, 1,05¹⁴ ≈ 1,98 sigue por debajo de 2; 20 meses es la respuesta con interés simple (100/5); a los 10 meses, 1,05¹⁰ ≈ 1,63 está lejos del doble."
+        }
+      ]
+    },
+    {
+      "question_id": "31c4fceb-f8f4-2568-2175-9d8dd38313aa",
+      "source_hash": "8247b477c7fe9e483187c9db249a977a",
+      "subject": "matematica_financeira",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um capital aplicado a juros simples, à taxa de 2% ao mês, dobra de valor após quantos meses?",
+        "options": [
+          "100 meses",
+          "25 meses",
+          "50 meses",
+          "35 meses"
+        ],
+        "explanation": "Para dobrar, os juros devem igualar o capital: C·0,02·n = C, então n = 1/0,02 = 50 meses. Por que as demais estão erradas: 35 meses é o prazo aproximado para dobrar com juros compostos (1,02ⁿ = 2), o que não é o caso aqui; 100 meses usaria 1% ao mês, e não 2%, dobrando o prazo; 25 meses é a metade do prazo correto e corresponderia a taxa de 4% ao mês."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After how many months does a principal invested at 2% simple interest per month double in value?",
+          "options": [
+            "100 months",
+            "25 months",
+            "50 months",
+            "35 months"
+          ],
+          "explanation": "For the value to double, interest must equal the principal: C·0.02·n = C, so n = 1/0.02 = 50 months. The other answers are wrong because 35 months is the approximate doubling time at compound interest (1.02ⁿ = 2), which does not apply here; 100 months would use 1% per month instead of 2%, doubling the time; 25 months is half the correct period and would correspond to a rate of 4% per month."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Al cabo de cuántos meses se duplica un capital invertido a una tasa de interés simple del 2% mensual?",
+          "options": [
+            "100 meses",
+            "25 meses",
+            "50 meses",
+            "35 meses"
+          ],
+          "explanation": "Para duplicarse, los intereses deben igualar el capital: C·0,02·n = C, de modo que n = 1/0,02 = 50 meses. Las demás respuestas son incorrectas porque 35 meses es el tiempo aproximado para duplicar el capital con interés compuesto (1,02ⁿ = 2), que no es el caso; 100 meses usaría 1% mensual en vez de 2% y duplicaría el plazo; 25 meses es la mitad del plazo correcto y correspondería a una tasa del 4% mensual."
+        }
+      ]
+    },
+    {
+      "question_id": "4cf6ba8f-6cad-df80-2517-5488efc9c26d",
+      "source_hash": "bcc55ba6d53fc058d66e75c7a9e43d2b",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um salário de R$ 2.000 ficou sem reajuste durante um período em que os preços subiram 20% (inflação acumulada). Em reais do início do período, qual passou a ser o poder de compra desse salário?",
+        "options": [
+          "R$ 1.666,67",
+          "R$ 1.600,00",
+          "R$ 2.400,00",
+          "R$ 1.980,00"
+        ],
+        "explanation": "Resolução: valor real = 2.000/(1 + 0,20) = 1.666,67. O valor correto é R$ 1.666,67. Os demais valores vêm de erros comuns de raciocínio: R$ 1.600,00 resulta de quem descontou a inflação diretamente do valor (X·(1 − i)); R$ 2.400,00 resulta de quem aumentou o valor em vez de deflacioná-lo; R$ 1.980,00 resulta de quem subtraiu a taxa, em pontos, do valor monetário. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A R$ 2,000 salary was not adjusted over a period when prices rose by 20% (cumulative inflation). What was the resulting purchasing power of the salary in reais at the start of the period?",
+          "options": [
+            "R$ 1,666.67",
+            "R$ 1,600.00",
+            "R$ 2,400.00",
+            "R$ 1,980.00"
+          ],
+          "explanation": "Solution: real value = 2,000/(1 + 0.20) = 1,666.67. The correct amount is R$ 1,666.67. The other values reflect common reasoning errors: R$ 1,600.00 deducts inflation directly from the amount (X·(1 − i)); R$ 2,400.00 increases the amount instead of deflating it; R$ 1,980.00 subtracts the rate in points from the monetary amount. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un salario de R$ 2.000 no se ajustó durante un período en el que los precios subieron un 20% (inflación acumulada). En reales de comienzos del período, ¿cuál pasó a ser el poder adquisitivo del salario?",
+          "options": [
+            "R$ 1.666,67",
+            "R$ 1.600,00",
+            "R$ 2.400,00",
+            "R$ 1.980,00"
+          ],
+          "explanation": "Resolución: valor real = 2.000/(1 + 0,20) = 1.666,67. El valor correcto es R$ 1.666,67. Los demás valores se deben a errores comunes de razonamiento: R$ 1.600,00 descuenta la inflación directamente del importe (X·(1 − i)); R$ 2.400,00 aumenta el importe en vez de deflactarlo; R$ 1.980,00 resta la tasa, en puntos, del importe monetario. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "57fd4184-c9cd-d2b5-ef47-8da2e7922355",
+      "source_hash": "6aa3c8cc7249301f534226406f853f12",
+      "subject": "matematica_financeira",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma pessoa dividiu R$ 10.000,00 em duas aplicações a juros simples, uma a 2% ao mês e outra a 3% ao mês. Após o mesmo prazo, as duas renderam juros iguais. Qual valor foi aplicado a 2% ao mês?",
+        "options": [
+          "R$ 5.000,00",
+          "R$ 6.000,00",
+          "R$ 4.000,00",
+          "R$ 7.000,00"
+        ],
+        "explanation": "Juros iguais no mesmo prazo: C₁·0,02 = C₂·0,03, logo C₁/C₂ = 3/2. Com C₁ + C₂ = 10.000, C₁ = 6.000 e C₂ = 4.000. Por que as demais estão erradas: R$ 4.000,00 é o valor aplicado a 3%, a outra parcela; R$ 5.000,00 divide em partes iguais, o que renderia mais na taxa de 3%, e os juros não seriam iguais; R$ 7.000,00 não cumpre a proporção 3 para 2, e deixaria R$ 3.000,00 a 3%, com juros menores que os da outra aplicação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person split R$ 10,000.00 between two investments earning simple interest, one at 2% per month and the other at 3% per month. After the same length of time, both earned the same interest. How much was invested at 2% per month?",
+          "options": [
+            "R$ 5,000.00",
+            "R$ 6,000.00",
+            "R$ 4,000.00",
+            "R$ 7,000.00"
+          ],
+          "explanation": "Equal interest over the same period means C₁·0.02 = C₂·0.03, so C₁/C₂ = 3/2. With C₁ + C₂ = 10,000, C₁ = 6,000 and C₂ = 4,000. The other answers are wrong because R$ 4,000.00 is the other portion, invested at 3%; R$ 5,000.00 splits the money into equal portions, which would earn more at the 3% rate and would not yield equal interest; R$ 7,000.00 does not satisfy the 3-to-2 ratio and would leave R$ 3,000.00 at 3%, earning less interest than the other investment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona dividió R$ 10.000,00 entre dos inversiones a interés simple, una al 2% mensual y la otra al 3% mensual. Al cabo del mismo plazo, ambas generaron los mismos intereses. ¿Cuánto invirtió al 2% mensual?",
+          "options": [
+            "R$ 5.000,00",
+            "R$ 6.000,00",
+            "R$ 4.000,00",
+            "R$ 7.000,00"
+          ],
+          "explanation": "Los intereses iguales en el mismo plazo implican C₁·0,02 = C₂·0,03, así que C₁/C₂ = 3/2. Como C₁ + C₂ = 10.000, se obtiene C₁ = 6.000 y C₂ = 4.000. Las demás respuestas son incorrectas porque R$ 4.000,00 es el monto invertido al 3%, la otra parte; R$ 5.000,00 divide en partes iguales, con lo que la tasa del 3% rendiría más y los intereses no serían iguales; R$ 7.000,00 no cumple la proporción de 3 a 2 y dejaría R$ 3.000,00 al 3%, con intereses menores que los de la otra inversión."
+        }
+      ]
+    },
+    {
+      "question_id": "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b",
+      "source_hash": "5e94fee628501e22138b31e5bfeb1ac9",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma aplicação de R$ 5.000,00 resultou em R$ 6.050,00 após 2 meses, em regime de juros compostos. Qual foi a taxa mensal?",
+        "options": [
+          "10% ao mês",
+          "21% ao mês",
+          "12% ao mês",
+          "5% ao mês"
+        ],
+        "explanation": "M/C = 6.050/5.000 = 1,21 = (1 + i)². Logo 1 + i = 1,10, e i = 10% ao mês. Por que as demais estão erradas: 21% é a taxa acumulada nos 2 meses, e não a taxa mensal; 5% daria montante de 5.000 × 1,05² = 5.512,50, muito abaixo do informado; 12% daria montante de 5.000 × 1,12² = 6.272, diferente do informado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment of R$ 5,000.00 grew to R$ 6,050.00 after 2 months at compound interest. What was the monthly rate?",
+          "options": [
+            "10% per month",
+            "21% per month",
+            "12% per month",
+            "5% per month"
+          ],
+          "explanation": "M/C = 6,050/5,000 = 1.21 = (1 + i)². Therefore, 1 + i = 1.10 and i = 10% per month. The other answers are wrong because 21% is the cumulative rate over 2 months, not the monthly rate; 5% would yield 5,000 × 1.05² = 5,512.50, well below the amount given; 12% would yield 5,000 × 1.12² = 6,272, which differs from the amount given."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión de R$ 5.000,00 llegó a R$ 6.050,00 al cabo de 2 meses con interés compuesto. ¿Cuál fue la tasa mensual?",
+          "options": [
+            "10% ao mês",
+            "21% ao mês",
+            "12% ao mês",
+            "5% ao mês"
+          ],
+          "explanation": "M/C = 6.050/5.000 = 1,21 = (1 + i)². Por lo tanto, 1 + i = 1,10 e i = 10% mensual. Las demás respuestas son incorrectas porque 21% es la tasa acumulada en 2 meses, no la mensual; 5% daría un monto de 5.000 × 1,05² = 5.512,50, muy inferior al indicado; 12% daría un monto de 5.000 × 1,12² = 6.272, diferente del indicado."
+        }
+      ]
+    },
+    {
+      "question_id": "6e46fa1c-f819-01bf-0426-65fdae5586f7",
+      "source_hash": "7f0434f05f4ae66ab02233e62f169f51",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma loja aumentou em 20% o preço de um produto que custava R$ 200,00 e, na semana seguinte, deu 20% de desconto sobre o preço já aumentado. Qual é o preço final?",
+        "options": [
+          "R$ 192,00",
+          "R$ 240,00",
+          "R$ 200,00",
+          "R$ 160,00"
+        ],
+        "explanation": "Aumentos e descontos sucessivos se multiplicam: 200 × 1,20 × 0,80 = 192. O desconto incide sobre o preço maior, por isso o resultado fica abaixo do original. Por que as demais estão erradas: R$ 200,00 supõe que +20% e −20% se anulam, o que só vale se as bases fossem iguais; R$ 240,00 é o preço após o aumento, sem aplicar o desconto; R$ 160,00 aplicaria o desconto de 20% sobre o preço original de 200, ignorando o aumento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A store raised the price of a product costing R$ 200.00 by 20%, then offered a 20% discount on the increased price the following week. What is the final price?",
+          "options": [
+            "R$ 192.00",
+            "R$ 240.00",
+            "R$ 200.00",
+            "R$ 160.00"
+          ],
+          "explanation": "Successive increase and discount factors multiply: 200 × 1.20 × 0.80 = 192. The discount applies to the higher price, so the result is below the original price. The other answers are wrong because R$ 200.00 assumes that +20% and −20% cancel, which would only happen if the bases were the same; R$ 240.00 is the price after the increase without the discount; R$ 160.00 would apply the 20% discount to the original price of 200, ignoring the increase."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tienda subió un 20% el precio de un producto que costaba R$ 200,00 y, la semana siguiente, aplicó un descuento del 20% al precio ya aumentado. ¿Cuál es el precio final?",
+          "options": [
+            "R$ 192,00",
+            "R$ 240,00",
+            "R$ 200,00",
+            "R$ 160,00"
+          ],
+          "explanation": "Los factores de aumentos y descuentos sucesivos se multiplican: 200 × 1,20 × 0,80 = 192. El descuento se aplica al precio más alto, por lo que el resultado es inferior al precio inicial. Las demás respuestas son incorrectas porque R$ 200,00 supone que +20% y −20% se anulan, lo cual solo ocurriría si las bases fueran iguales; R$ 240,00 es el precio después del aumento, sin aplicar el descuento; R$ 160,00 aplicaría el descuento del 20% al precio inicial de 200, ignorando el aumento."
+        }
+      ]
+    },
+    {
+      "question_id": "941e07b4-0d3c-bbda-d08a-5f47ff92f4ac",
+      "source_hash": "9b174642197c54e3426a8abe704b5f03",
+      "subject": "matematica_financeira",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "O salário de um trabalhador foi reajustado em 25%. Qual deve ser a redução percentual sobre o novo salário para que ele volte ao valor anterior ao reajuste?",
+        "options": [
+          "Redução de 25%",
+          "Redução de 15%",
+          "Redução de 20%",
+          "Redução de 80%"
+        ],
+        "explanation": "Se o salário inicial é S, o novo é 1,25·S. Para voltar a S, o fator é 1/1,25 = 0,80, ou seja, redução de 20%. Por que as demais estão erradas: reduzir 25% daria 1,25·0,75·S = 0,9375·S, ainda abaixo de S; 80% é o fator de multiplicação (0,80) confundido com a redução; 15% daria 1,25·0,85·S = 1,0625·S, ainda acima do salário original."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker’s salary was increased by 25%. What percentage reduction in the new salary would bring it back to its original amount?",
+          "options": [
+            "25% reduction",
+            "15% reduction",
+            "20% reduction",
+            "80% reduction"
+          ],
+          "explanation": "If the initial salary is S, the new salary is 1.25·S. To return to S, use a factor of 1/1.25 = 0.80, equivalent to a 20% reduction. The other answers are wrong because a 25% cut would give 1.25·0.75·S = 0.9375·S, below S; 80% mistakes the multiplier (0.80) for the reduction; 15% would give 1.25·0.85·S = 1.0625·S, above the original salary."
+        },
+        {
+          "locale": "es",
+          "prompt": "El salario de un trabajador subió un 25%. ¿Qué reducción porcentual debe aplicarse al nuevo salario para que vuelva al valor anterior al aumento?",
+          "options": [
+            "Reducción del 25%",
+            "Reducción del 15%",
+            "Reducción del 20%",
+            "Reducción del 80%"
+          ],
+          "explanation": "Si el salario inicial es S, el nuevo salario es 1,25·S. Para volver a S, el factor es 1/1,25 = 0,80, es decir, una reducción del 20%. Las demás respuestas son incorrectas porque reducirlo un 25% daría 1,25·0,75·S = 0,9375·S, por debajo de S; 80% confunde el factor de multiplicación (0,80) con la reducción; 15% daría 1,25·0,85·S = 1,0625·S, por encima del salario inicial."
+        }
+      ]
+    },
+    {
+      "question_id": "97e1e7c2-1c82-0be2-310e-fd7847c1fc30",
+      "source_hash": "3a566d6ef94443fcdf013f1dd9f13bb3",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um produto recebeu desconto de 15% e, em seguida, aumento de 10% sobre o preço já descontado. Qual é a variação percentual total em relação ao preço inicial?",
+        "options": [
+          "-6,50%",
+          "-5,00%",
+          "6,50%",
+          "5,00%"
+        ],
+        "explanation": "Fator: 0,85·1,10 = 0,935, logo a variação é -6,5%. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: -5,00% soma os percentuais (-15+10), ignorando as bases diferentes; 6,50% tem sinal trocado: o preço final é menor que o inicial; 5,00% considera aumento de 5%, erro de soma com sinal invertido."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A product was discounted by 15%, then its discounted price was increased by 10%. What is the total percentage change relative to the initial price?",
+          "options": [
+            "-6.50%",
+            "-5.00%",
+            "6.50%",
+            "5.00%"
+          ],
+          "explanation": "The factor is 0.85·1.10 = 0.935, so the change is -6.5%. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because -5.00% adds the percentages (-15+10), ignoring their different bases; 6.50% reverses the sign, even though the final price is lower; 5.00% treats the result as a 5% increase, an addition error with the sign reversed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se aplicó un descuento del 15% a un producto y luego se aumentó un 10% el precio ya descontado. ¿Cuál es la variación porcentual total con respecto al precio inicial?",
+          "options": [
+            "-6,50%",
+            "-5,00%",
+            "6,50%",
+            "5,00%"
+          ],
+          "explanation": "El factor es 0,85·1,10 = 0,935, por lo que la variación es de -6,5%. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque -5,00% suma los porcentajes (-15+10) e ignora que tienen bases diferentes; 6,50% invierte el signo, aunque el precio final es menor; 5,00% considera un aumento del 5%, un error al sumar con el signo invertido."
+        }
+      ]
+    },
+    {
+      "question_id": "a90d953f-828d-1ca5-d52f-844a5921eb3b",
+      "source_hash": "2e3225dcbc34c2b719ab06fb91972601",
+      "subject": "matematica_financeira",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um capital de R$ 8.000,00 é aplicado a juros compostos, à taxa de 5% ao mês, por 3 meses. Considerando (1,05)³ = 1,157625, qual o valor dos juros auferidos?",
+        "options": [
+          "R$ 1.200,00",
+          "R$ 9.261,00",
+          "R$ 1.724,05",
+          "R$ 1.261,00"
+        ],
+        "explanation": "Montante: 8.000 × 1,157625 = 9.261. Juros = montante − capital = 9.261 − 8.000 = 1.261. Por que as demais estão erradas: R$ 1.200,00 é o juro simples, 8.000 × 0,05 × 3, que ignora os juros sobre juros; R$ 9.261,00 é o montante, e não os juros; R$ 1.724,05 usa 4 períodos, 8.000 × (1,05⁴ − 1), em vez dos 3 meses do enunciado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A principal of R$ 8,000.00 is invested at 5% compound interest per month for 3 months. Given (1.05)³ = 1.157625, how much interest is earned?",
+          "options": [
+            "R$ 1,200.00",
+            "R$ 9,261.00",
+            "R$ 1,724.05",
+            "R$ 1,261.00"
+          ],
+          "explanation": "Final amount: 8,000 × 1.157625 = 9,261. Interest = final amount − principal = 9,261 − 8,000 = 1,261. The other answers are wrong because R$ 1,200.00 is the simple interest, 8,000 × 0.05 × 3, which ignores interest on interest; R$ 9,261.00 is the final amount, not the interest; R$ 1,724.05 uses 4 periods, 8,000 × (1.05⁴ − 1), rather than the 3 months specified."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se invierte un capital de R$ 8.000,00 a una tasa de interés compuesto del 5% mensual durante 3 meses. Si (1,05)³ = 1,157625, ¿cuánto se obtiene en intereses?",
+          "options": [
+            "R$ 1.200,00",
+            "R$ 9.261,00",
+            "R$ 1.724,05",
+            "R$ 1.261,00"
+          ],
+          "explanation": "Monto final: 8.000 × 1,157625 = 9.261. Intereses = monto final − capital = 9.261 − 8.000 = 1.261. Las demás respuestas son incorrectas porque R$ 1.200,00 es el interés simple, 8.000 × 0,05 × 3, que ignora los intereses sobre los intereses; R$ 9.261,00 es el monto final, no los intereses; R$ 1.724,05 usa 4 períodos, 8.000 × (1,05⁴ − 1), en lugar de los 3 meses del enunciado."
+        }
+      ]
+    },
+    {
+      "question_id": "bdea6f90-af70-5a1b-0ce5-e733f6d41100",
+      "source_hash": "3bb36a0644387459beed8b90f5a1dd04",
+      "subject": "matematica_financeira",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "O preço de um produto sofreu aumento de 20% e, no mês seguinte, uma redução de 20% sobre o novo preço. Qual foi a variação percentual total em relação ao preço original?",
+        "options": [
+          "-4,00%",
+          "0,00%",
+          "-2,00%",
+          "4,00%"
+        ],
+        "explanation": "Fator acumulado: 1,2·0,8 = 0,96, ou seja, variação de -4%. Os percentuais incidem sobre bases diferentes. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 0,00% supõe que aumento e redução de mesmo percentual se anulam; -2,00% divide a perda de 4% pela metade, sem base teórica; 4,00% tem o sinal trocado: o preço final é menor que o original."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The price of a product rose by 20%, and the following month the new price was reduced by 20%. What was the overall percentage change from the original price?",
+          "options": [
+            "-4.00%",
+            "0.00%",
+            "-2.00%",
+            "4.00%"
+          ],
+          "explanation": "The cumulative factor is 1.2·0.8 = 0.96, a change of -4%. The percentages apply to different bases. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 0.00% assumes the increase and decrease of equal percentages cancel; -2.00% divides the 4% loss in half without justification; 4.00% reverses the sign, because the final price is lower than the original price."
+        },
+        {
+          "locale": "es",
+          "prompt": "El precio de un producto aumentó un 20% y, al mes siguiente, el nuevo precio se redujo un 20%. ¿Cuál fue la variación porcentual total con respecto al precio original?",
+          "options": [
+            "-4,00%",
+            "0,00%",
+            "-2,00%",
+            "4,00%"
+          ],
+          "explanation": "El factor acumulado es 1,2·0,8 = 0,96, es decir, una variación de -4%. Los porcentajes se aplican a bases diferentes. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 0,00% supone que el aumento y la reducción del mismo porcentaje se anulan; -2,00% divide a la mitad la pérdida del 4% sin justificación; 4,00% invierte el signo, pues el precio final es menor que el original."
+        }
+      ]
+    },
+    {
+      "question_id": "eb7aba6a-e2f4-1085-7a14-2abe913d1940",
+      "source_hash": "23f6948f558c47fc40b7ed1d1cae8332",
+      "subject": "matematica_financeira",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um investidor compara duas aplicações de R$ 1.000 por 3 meses: A rende 10% ao mês em juros simples; B rende 5% ao mês em juros compostos. Qual é o montante da aplicação que rende mais ao final do período?",
+        "options": [
+          "R$ 1.150,00",
+          "R$ 1.157,63",
+          "R$ 1.331,00",
+          "R$ 1.300,00"
+        ],
+        "explanation": "Resolução: A: 1.000·(1 + 0,10·3) = 1.300,00; B: 1.000·(1 + 0,05)³ = 1.157,63; maior = 1.300,00. O valor correto é R$ 1.300,00. Os demais valores vêm de erros comuns de raciocínio: R$ 1.157,63 resulta de quem informou o montante da aplicação que rende menos; R$ 1.150,00 resulta de quem aplicou o regime simples à taxa composta; R$ 1.331,00 resulta de quem aplicou o regime composto à taxa simples. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investor compares two R$ 1,000 investments over 3 months. A earns 10% simple interest per month and B earns 5% compound interest per month. What is the final amount of the investment that earns more?",
+          "options": [
+            "R$ 1,150.00",
+            "R$ 1,157.63",
+            "R$ 1,331.00",
+            "R$ 1,300.00"
+          ],
+          "explanation": "Solution: A: 1,000·(1 + 0.10·3) = 1,300.00; B: 1,000·(1 + 0.05)³ = 1,157.63; the larger amount is 1,300.00. The correct amount is R$ 1,300.00. The other values reflect common reasoning errors: R$ 1,157.63 gives the amount of the investment with the lower return; R$ 1,150.00 applies simple interest to the compound rate; R$ 1,331.00 applies compound interest to the simple rate. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un inversionista compara dos inversiones de R$ 1.000 durante 3 meses. A rinde 10% mensual con interés simple y B rinde 5% mensual con interés compuesto. ¿Cuál es el monto final de la inversión que más rinde?",
+          "options": [
+            "R$ 1.150,00",
+            "R$ 1.157,63",
+            "R$ 1.331,00",
+            "R$ 1.300,00"
+          ],
+          "explanation": "Resolución: A: 1.000·(1 + 0,10·3) = 1.300,00; B: 1.000·(1 + 0,05)³ = 1.157,63; el mayor monto es 1.300,00. El valor correcto es R$ 1.300,00. Los demás valores se deben a errores comunes de razonamiento: R$ 1.157,63 indica el monto de la inversión que menos rinde; R$ 1.150,00 aplica interés simple a la tasa compuesta; R$ 1.331,00 aplica interés compuesto a la tasa simple. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "edc0c445-f217-1fac-4996-3aa09e92039e",
+      "source_hash": "0d7c3b8d58d7d879ce1ace8041dd669f",
+      "subject": "matematica_financeira",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um capital de R$ 1.000,00 é aplicado a juros compostos, à taxa de 10% ao mês, por 2 meses. Qual é o montante?",
+        "options": [
+          "R$ 1.200,00",
+          "R$ 1.331,00",
+          "R$ 1.210,00",
+          "R$ 1.100,00"
+        ],
+        "explanation": "M = C·(1 + i)ⁿ = 1.000 × 1,10² = 1.210. No segundo mês os juros incidem também sobre os juros do primeiro. Por que as demais estão erradas: R$ 1.200,00 é o montante em juros simples (10% de 1.000 por 2 meses), sem juros sobre juros; R$ 1.100,00 é o montante de apenas 1 mês; R$ 1.331,00 é o montante de 3 meses, 1.000 × 1,10³, usando prazo maior que o do enunciado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A principal of R$ 1,000.00 is invested at 10% compound interest per month for 2 months. What is the final amount?",
+          "options": [
+            "R$ 1,200.00",
+            "R$ 1,331.00",
+            "R$ 1,210.00",
+            "R$ 1,100.00"
+          ],
+          "explanation": "M = C·(1 + i)ⁿ = 1,000 × 1.10² = 1,210. In the second month, interest also accrues on the interest earned in the first month. The other answers are wrong because R$ 1,200.00 is the final amount at simple interest (10% of 1,000 for 2 months), with no interest on interest; R$ 1,100.00 is the final amount after just 1 month; R$ 1,331.00 is the final amount after 3 months, 1,000 × 1.10³, using a longer period than specified."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se invierte un capital de R$ 1.000,00 a una tasa de interés compuesto del 10% mensual durante 2 meses. ¿Cuál es el monto final?",
+          "options": [
+            "R$ 1.200,00",
+            "R$ 1.331,00",
+            "R$ 1.210,00",
+            "R$ 1.100,00"
+          ],
+          "explanation": "M = C·(1 + i)ⁿ = 1.000 × 1,10² = 1.210. En el segundo mes, los intereses también se calculan sobre los intereses del primero. Las demás respuestas son incorrectas porque R$ 1.200,00 es el monto final con interés simple (10% de 1.000 durante 2 meses), sin intereses sobre intereses; R$ 1.100,00 es el monto de solo 1 mes; R$ 1.331,00 es el monto de 3 meses, 1.000 × 1,10³, que usa un plazo mayor al indicado."
+        }
+      ]
+    },
+    {
+      "question_id": "fc26debf-4b38-e979-c351-e8eaec124e17",
+      "source_hash": "4308ab2bfb4d84d442fc8f7d554171d9",
+      "subject": "matematica_financeira",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um capital de R$ 3.000,00 é aplicado a juros simples, à taxa de 2% ao mês, durante 8 meses. Qual é o montante, em reais, ao final do período?",
+        "options": [
+          "R$ 3.514,98",
+          "R$ 3.048,00",
+          "R$ 480,00",
+          "R$ 3.480,00"
+        ],
+        "explanation": "Juros simples: J = 3.000·0,02·8 = 480, e M = C + J = 3.480,00. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: R$ 3.514,98 aplica juros compostos, o que o enunciado não pede; R$ 480,00 é apenas o juro, sem somar o capital; R$ 3.048,00 converte 2% em 0,002 em vez de 0,02."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A principal of R$ 3,000.00 is invested at 2% simple interest per month for 8 months. What is the final amount in reais?",
+          "options": [
+            "R$ 3,514.98",
+            "R$ 3,048.00",
+            "R$ 480.00",
+            "R$ 3,480.00"
+          ],
+          "explanation": "Simple interest: J = 3,000·0.02·8 = 480, and M = C + J = 3,480.00. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because R$ 3,514.98 applies compound interest, which the question does not call for; R$ 480.00 is the interest alone, without adding the principal; R$ 3,048.00 converts 2% to 0.002 instead of 0.02."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se invierte un capital de R$ 3.000,00 a una tasa de interés simple del 2% mensual durante 8 meses. ¿Cuál es el monto final en reales?",
+          "options": [
+            "R$ 3.514,98",
+            "R$ 3.048,00",
+            "R$ 480,00",
+            "R$ 3.480,00"
+          ],
+          "explanation": "Interés simple: J = 3.000·0,02·8 = 480, y M = C + J = 3.480,00. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque R$ 3.514,98 aplica interés compuesto, que el enunciado no pide; R$ 480,00 corresponde solo al interés, sin sumar el capital; R$ 3.048,00 convierte 2% en 0,002 en lugar de 0,02."
+        }
+      ]
+    }
+  ]
+}

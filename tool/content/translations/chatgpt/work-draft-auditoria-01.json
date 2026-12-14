@@ -1,0 +1,541 @@
+{
+  "batch_id": "work-draft-auditoria-01",
+  "status": "draft_pending_independent_review",
+  "count": 13,
+  "translations_count": 26,
+  "questions": [
+    {
+      "question_id": "05eb2ec5-5d9b-25b1-d5d0-05e986fe8f4b",
+      "source_hash": "dea05ad42c43cc0af356bfc2d157d0ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma equipe examina se um programa público alcançou as metas previstas, com que economia utilizou os recursos e se os resultados chegaram ao público-alvo. Esse trabalho caracteriza, predominantemente, uma auditoria:",
+        "options": [
+          "operacional, voltada a economicidade, eficiência, eficácia e efetividade",
+          "financeira, voltada exclusivamente à opinião sobre as demonstrações contábeis",
+          "de conformidade, voltada apenas a verificar o cumprimento formal de leis e regulamentos",
+          "de tecnologia da informação, voltada aos controles gerais dos sistemas computacionais"
+        ],
+        "explanation": "A avaliação de metas, economia no uso dos recursos e resultados entregues ao público é o núcleo da auditoria operacional (ou de desempenho), que examina economicidade, eficiência, eficácia e efetividade. A de conformidade compara a gestão a critérios normativos; a financeira conclui sobre as demonstrações contábeis; a de TI foca controles de sistemas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A team examines whether a public program met its targets, how economically it used resources, and whether its results reached the target population. What type of audit is this primarily?",
+          "options": [
+            "a performance audit focused on economy, efficiency, efficacy in meeting targets, and effectiveness in achieving outcomes",
+            "a financial audit focused exclusively on the opinion on the financial statements",
+            "a compliance audit focused solely on verifying formal compliance with laws and regulations",
+            "an information technology audit focused on general controls over computer systems"
+          ],
+          "explanation": "Assessing targets, economy in the use of resources, and the results delivered to the public is central to performance auditing, which examines economy, efficiency, efficacy, and effectiveness. Compliance auditing compares management practices with regulatory criteria. Financial auditing draws conclusions about financial statements, and IT auditing focuses on system controls."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un equipo examina si un programa público alcanzó las metas previstas, con qué economía utilizó los recursos y si los resultados llegaron a la población destinataria. ¿Qué tipo de auditoría es principalmente?",
+          "options": [
+            "una auditoría de desempeño, orientada a la economía, la eficiencia, la eficacia en el cumplimiento de metas y la efectividad de los resultados",
+            "una auditoría financiera, centrada exclusivamente en la opinión sobre los estados financieros",
+            "una auditoría de cumplimiento, centrada solo en verificar el cumplimiento formal de leyes y reglamentos",
+            "una auditoría de tecnologías de la información, centrada en los controles generales de los sistemas informáticos"
+          ],
+          "explanation": "Evaluar las metas, la economía en el uso de los recursos y los resultados que llegan al público es el núcleo de la auditoría operativa o de desempeño, que examina la economía, la eficiencia, la eficacia y la efectividad. La auditoría de cumplimiento compara la gestión con criterios normativos. La financiera emite conclusiones sobre los estados financieros y la de TI se centra en los controles de los sistemas."
+        }
+      ]
+    },
+    {
+      "question_id": "1be6d7d5-cbd3-9cf4-072f-9cb7d47e2702",
+      "source_hash": "984b610e6304530314e7adb4b6eb5b7d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Durante os testes, o gerente financeiro do cliente explica de modo verossímil uma variação grande de despesas, e o auditor registra a explicação como conclusão, sem pedir qualquer documento que a corrobore. A conduta contraria principalmente o princípio do(a)",
+        "options": [
+          "confidencialidade, que protege as informações obtidas junto ao cliente auditado",
+          "ceticismo profissional, que exige avaliar criticamente as evidências obtidas",
+          "objetividade, que veda a influência de interesses pessoais sobre o julgamento do auditor",
+          "competência técnica, que exige atualização contínua e domínio das normas"
+        ],
+        "explanation": "Ceticismo profissional é a atitude de questionar e avaliar criticamente a evidência, sem aceitar explicações verossímeis apenas por serem plausíveis. Objetividade trata de conflitos de interesse e influências indevidas; confidencialidade, de sigilo das informações; competência, de conhecimento e capacitação. Nenhum desses é o ponto central de aceitar uma explicação sem corroboração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During testing, the client's finance manager gives a plausible explanation for a large change in expenses, and the auditor records it as a conclusion without asking for any supporting documents. The auditor's conduct primarily violates the principle of",
+          "options": [
+            "confidentiality, which protects information obtained from the audit client",
+            "professional skepticism, which requires a critical assessment of the evidence obtained",
+            "objectivity, which bars personal interests from influencing the auditor's judgment",
+            "technical competence, which requires staying up to date and mastering the standards"
+          ],
+          "explanation": "Professional skepticism means questioning and critically assessing the evidence rather than accepting an explanation simply because it sounds plausible. Objectivity concerns conflicts of interest and undue influence. Confidentiality concerns keeping information private, and competence concerns knowledge and training. None of those three principles directly addresses accepting an explanation without corroborating evidence."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante las pruebas, el gerente financiero del cliente da una explicación verosímil sobre una variación importante en los gastos, y el auditor la registra como conclusión sin solicitar ningún documento que la corrobore. La conducta contraviene principalmente el principio de",
+          "options": [
+            "confidencialidad, que protege la información obtenida del cliente auditado",
+            "escepticismo profesional, que exige evaluar críticamente la evidencia obtenida",
+            "objetividad, que impide que los intereses personales influyan en el juicio del auditor",
+            "competencia técnica, que exige actualizarse continuamente y dominar las normas"
+          ],
+          "explanation": "El escepticismo profesional consiste en cuestionar y evaluar críticamente la evidencia, sin aceptar explicaciones solo porque parezcan verosímiles. La objetividad se refiere a los conflictos de intereses y las influencias indebidas. La confidencialidad se refiere a la reserva de la información, y la competencia, a los conocimientos y la capacitación. Ninguno de estos tres principios es el punto central cuando se acepta una explicación sin corroborarla."
+        }
+      ]
+    },
+    {
+      "question_id": "22027c03-2b0a-50fe-46b0-64ee09ffb643",
+      "source_hash": "e6ee278823c90bdfd496f2a00dda1d24",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O princípio segundo o qual o auditor deve ser e parecer livre de influências que comprometam seu julgamento chama-se:",
+        "options": [
+          "amostragem, que permite selecionar itens para teste",
+          "rastreabilidade, que garante a ligação entre documento de origem e registro contábil correspondente",
+          "materialidade, que mede o valor mínimo relevante de uma distorção",
+          "independência, que abrange a postura de fato e a aparência perante terceiros"
+        ],
+        "explanation": "Independência é a atitude e a aparência de imparcialidade do auditor frente a quem é auditado. Materialidade trata de relevância de valores, amostragem de seleção de itens e rastreabilidade da trilha documental; nenhuma delas descreve ausência de influências indevidas sobre o julgamento do auditor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the principle that requires an auditor to be, and to appear to be, free from influences that could compromise their judgment?",
+          "options": [
+            "sampling, which allows items to be selected for testing",
+            "traceability, which ensures a link between a source document and the corresponding accounting record",
+            "materiality, which measures the minimum magnitude at which a misstatement is relevant",
+            "independence, which encompasses the auditor's actual position and how it appears to third parties"
+          ],
+          "explanation": "Independence is the auditor's actual and apparent impartiality toward the audited party. Materiality concerns the significance of amounts, sampling concerns the selection of items, and traceability concerns the documentary trail. None of those terms describes freedom from undue influence on the auditor's judgment."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cómo se llama el principio según el cual el auditor debe estar, y parecer estar, libre de influencias que comprometan su juicio?",
+          "options": [
+            "muestreo, que permite seleccionar elementos para someterlos a prueba",
+            "trazabilidad, que garantiza el vínculo entre un documento de origen y el registro contable correspondiente",
+            "materialidad, que mide el valor mínimo a partir del cual una incorrección es relevante",
+            "independencia, que abarca la postura efectiva del auditor y cómo la perciben terceros"
+          ],
+          "explanation": "La independencia es la imparcialidad real y aparente del auditor frente a la parte auditada. La materialidad se refiere a la relevancia de los importes, el muestreo a la selección de elementos y la trazabilidad al rastro documental. Ninguno de esos términos describe la ausencia de influencias indebidas sobre el juicio del auditor."
+        }
+      ]
+    },
+    {
+      "question_id": "2866499b-3400-88ab-9189-a7b177a7027a",
+      "source_hash": "10d2958c09f6c79d57f4fcedd2e2a1bd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma auditoria de conformidade, o auditor define como critério um decreto que regulamenta a concessão de diárias. Ao constatar que diárias foram pagas acima do limite do decreto, o auditor registra uma:",
+        "options": [
+          "não conformidade frente ao critério, documentada com condição, causa e efeito",
+          "distorção contábil irrelevante, pois diárias nunca afetam a avaliação de legalidade",
+          "limitação de escopo, pois o decreto impede a coleta de evidências",
+          "opinião sobre a eficiência do programa, pois critério e achado se confundem"
+        ],
+        "explanation": "Na conformidade, o achado nasce da comparação entre a situação encontrada e o critério (aqui, o decreto), e deve trazer causa e efeito. Não se trata de avaliar eficiência, nem de limitação de escopo (que decorre de impedimento de obter evidência), nem de irrelevância automática: a relevância depende de materialidade e natureza."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a compliance audit, the auditor uses a decree regulating travel allowances as the audit criterion. After finding that allowances exceeded the limit set by the decree, the auditor records",
+          "options": [
+            "noncompliance with the criterion, documented by describing the condition, cause, and effect",
+            "an immaterial accounting misstatement, since travel allowances never affect the assessment of legality",
+            "a scope limitation, since the decree prevents the collection of evidence",
+            "an opinion on program efficiency, since the criterion and the finding are one and the same"
+          ],
+          "explanation": "In a compliance audit, the finding comes from comparing the observed condition with the criterion, in this case the decree, and should include the cause and effect. The issue concerns neither efficiency nor a scope limitation, which arises when evidence cannot be obtained. Its significance depends on materiality and the nature of the issue."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una auditoría de cumplimiento, el auditor toma como criterio un decreto que regula la concesión de viáticos. Al constatar que los viáticos pagados superaron el límite del decreto, el auditor registra",
+          "options": [
+            "un incumplimiento del criterio, documentado con la condición, la causa y el efecto",
+            "una incorrección contable irrelevante, pues los viáticos nunca afectan la evaluación de la legalidad",
+            "una limitación del alcance, pues el decreto impide recopilar evidencia",
+            "una opinión sobre la eficiencia del programa, pues el criterio y el hallazgo se confunden"
+          ],
+          "explanation": "En una auditoría de cumplimiento, el hallazgo surge de comparar la situación observada con el criterio, en este caso el decreto, y debe incluir la causa y el efecto. No se trata de evaluar la eficiencia ni de una limitación del alcance, que surge cuando no se puede obtener evidencia. Tampoco es irrelevante por definición: su relevancia depende de la materialidad y la naturaleza del asunto."
+        }
+      ]
+    },
+    {
+      "question_id": "2d6a8ecb-f98d-23c0-6d92-9453907278a7",
+      "source_hash": "e060a97cfcbe05a97c9317f891c67392",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A unidade de auditoria interna de uma empresa é chamada pelo gestor de compras para opinar sobre o desenho de um novo fluxo de aprovação, sem emitir conclusão sobre sua operação nem assumir a decisão final. Essa atividade caracteriza",
+        "options": [
+          "gestão de riscos, pois a unidade passa a ser dona do fluxo aprovado",
+          "auditoria de conformidade, pois confronta o fluxo com a legislação vigente",
+          "asseguração, pois conclui de forma independente sobre a eficácia dos controles",
+          "consultoria, pois orienta o gestor, que mantém a responsabilidade pela decisão"
+        ],
+        "explanation": "Na consultoria, a auditoria interna aconselha e a gestão decide e responde pelo resultado. Na asseguração, a unidade avalia e emite conclusão independente, o que não ocorreu. Auditoria de conformidade exigiria critério normativo e verificação do cumprimento, e a unidade não assume a titularidade do fluxo, pois isso comprometeria a objetividade da auditoria."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company's purchasing manager asks the internal audit unit to advise on the design of a new approval workflow, without drawing a conclusion about how it operates or taking responsibility for the final decision. What type of activity is this?",
+          "options": [
+            "risk management, because the unit becomes the owner of the approved workflow",
+            "compliance auditing, because it compares the workflow with current legislation",
+            "assurance, because it independently concludes whether the controls are effective",
+            "advisory services, because the unit advises the manager, who retains responsibility for the decision"
+          ],
+          "explanation": "In an advisory engagement, internal audit provides advice, and management decides and is accountable for the outcome. In an assurance engagement, the unit evaluates the subject and issues an independent conclusion, which did not happen here. A compliance audit would require a regulatory criterion and verification of compliance. The unit does not take ownership of the workflow because that would compromise audit objectivity."
+        },
+        {
+          "locale": "es",
+          "prompt": "El gerente de compras de una empresa solicita a la unidad de auditoría interna que opine sobre el diseño de un nuevo flujo de aprobación, sin emitir una conclusión sobre su funcionamiento ni asumir la decisión final. ¿Qué actividad es esta?",
+          "options": [
+            "gestión de riesgos, pues la unidad pasa a ser responsable del flujo aprobado",
+            "auditoría de cumplimiento, pues compara el flujo con la legislación vigente",
+            "aseguramiento, pues emite una conclusión independiente sobre la eficacia de los controles",
+            "asesoramiento, pues orienta al gerente, que conserva la responsabilidad por la decisión"
+          ],
+          "explanation": "En un trabajo de asesoramiento, la auditoría interna aconseja, mientras que la dirección decide y responde por el resultado. En un trabajo de aseguramiento, la unidad evalúa y emite una conclusión independiente, lo que no ocurrió. Una auditoría de cumplimiento requeriría un criterio normativo y verificar su cumplimiento. La unidad no se hace responsable del flujo, pues eso comprometería la objetividad de la auditoría."
+        }
+      ]
+    },
+    {
+      "question_id": "63bab2bc-03f1-9c0b-8d17-ab85b20edd2a",
+      "source_hash": "efd68e1f1604a732390775267f36a364",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No setor público brasileiro, o controle externo da administração federal é exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União, enquanto cada Poder mantém sistema de controle interno. Sobre a distinção entre ambos, é correto afirmar que o controle interno:",
+        "options": [
+          "atua dentro de cada Poder sobre seus próprios atos, enquanto o externo é feito por órgão alheio à estrutura fiscalizada",
+          "é de competência exclusiva do Poder Judiciário, que anula atos da administração de ofício",
+          "só ocorre após o encerramento do exercício e nunca de forma preventiva ou concomitante",
+          "é realizado pelo Tribunal de Contas da União e substitui, por completo, a necessidade de qualquer controle externo posterior"
+        ],
+        "explanation": "O controle interno opera na própria estrutura do Poder, podendo ser prévio, concomitante ou posterior; o externo é feito por órgão independente da estrutura fiscalizada. O TCU integra o controle externo e não o substitui no interno, e o controle interno não se limita ao posterior nem é exclusivo do Judiciário."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Brazil's public sector, the Congresso Nacional (National Congress) exercises external oversight of the federal administration with the assistance of the Tribunal de Contas da União (Federal Court of Audit). Each branch of government maintains its own internal oversight system. How does internal oversight differ from external oversight?",
+          "options": [
+            "It operates within each branch over that branch's own acts, while external oversight is performed by a body outside the structure being overseen.",
+            "It is the exclusive responsibility of the judiciary, which sets aside administrative acts on its own initiative.",
+            "It occurs only after the fiscal year ends and is never preventive or concurrent.",
+            "It is performed by the Tribunal de Contas da União and completely eliminates the need for any subsequent external oversight."
+          ],
+          "explanation": "Internal oversight operates within the branch's own structure and can occur before, during, or after an act. External oversight is performed by a body independent of the structure being overseen. The TCU is part of the external oversight system and does not replace the branch's internal oversight. Internal oversight is not limited to subsequent review or exclusive to the judiciary."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el sector público brasileño, el Congresso Nacional (Congreso Nacional) ejerce el control externo de la administración federal con el apoyo del Tribunal de Contas da União (Tribunal de Cuentas de la Unión). Cada poder mantiene su propio sistema de control interno. ¿En qué se distingue el control interno del externo?",
+          "options": [
+            "Actúa dentro de cada poder sobre sus propios actos, mientras que el control externo lo ejerce un órgano ajeno a la estructura fiscalizada.",
+            "Es competencia exclusiva del Poder Judicial, que anula de oficio actos de la administración.",
+            "Solo ocurre una vez cerrado el ejercicio y nunca de forma preventiva o simultánea.",
+            "Lo realiza el Tribunal de Contas da União y elimina por completo la necesidad de cualquier control externo posterior."
+          ],
+          "explanation": "El control interno opera dentro de la estructura del propio poder y puede ser previo, simultáneo o posterior. El externo lo ejerce un órgano independiente de la estructura fiscalizada. El TCU forma parte del control externo y no sustituye al control interno del poder correspondiente. El control interno no se limita al posterior ni es exclusivo del Poder Judicial."
+        }
+      ]
+    },
+    {
+      "question_id": "6a07d37e-cfb3-86ed-7014-5eb72cf8ee31",
+      "source_hash": "33df18011df4ac9e740a72947b56af73",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Entre as características a seguir, a que NÃO corresponde à auditoria de asseguração razoável de demonstrações contábeis é:",
+        "options": [
+          "considerar limitações inerentes, como conluio e controles internos que falham",
+          "basear-se em testes e amostragem, e não em exame de 100% das transações",
+          "obter nível de segurança alto, mas não absoluto, quanto à ausência de distorção relevante",
+          "garantir ausência absoluta de qualquer distorção, inclusive de fraudes bem ocultas"
+        ],
+        "explanation": "Asseguração razoável é um nível alto, porém não absoluto, de segurança; o auditor trabalha com testes e reconhece limitações inerentes, como conluio. Prometer ausência absoluta de distorção, inclusive de fraude oculta, não é possível, e por isso essa alternativa é a que não corresponde ao conceito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is NOT a characteristic of a reasonable assurance audit of financial statements?",
+          "options": [
+            "considering inherent limitations such as collusion and failures of internal controls",
+            "relying on testing and sampling rather than examining 100% of transactions",
+            "obtaining a high, though not absolute, level of assurance that there are no material misstatements",
+            "guaranteeing the absolute absence of any misstatement, including well-concealed fraud"
+          ],
+          "explanation": "Reasonable assurance is a high but not absolute level of assurance. The auditor performs tests and recognizes inherent limitations such as collusion. It is impossible to guarantee the complete absence of misstatements, including concealed fraud, so this option does not describe reasonable assurance."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes características NO corresponde a una auditoría de estados financieros que brinda aseguramiento razonable?",
+          "options": [
+            "considerar limitaciones inherentes, como la colusión y las fallas de los controles internos",
+            "basarse en pruebas y muestreo, sin examinar el 100% de las transacciones",
+            "obtener un grado de seguridad alto, aunque no absoluto, de que no hay incorrecciones materiales",
+            "garantizar la ausencia absoluta de cualquier incorrección, incluidos los fraudes bien ocultos"
+          ],
+          "explanation": "El aseguramiento razonable proporciona un grado de seguridad alto, aunque no absoluto. El auditor realiza pruebas y reconoce limitaciones inherentes como la colusión. Es imposible garantizar la ausencia total de incorrecciones, incluido el fraude oculto, por lo que esa opción no describe el concepto."
+        }
+      ]
+    },
+    {
+      "question_id": "8e097e32-8a34-a2ac-993c-262f8fc92f6a",
+      "source_hash": "c5953c3957f1d7b61437f1aabe1f7a9e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um auditor independente usa, em benefício próprio, dados sigilosos sobre um projeto de fusão obtidos durante o trabalho em um cliente. Essa conduta viola principalmente o princípio ético da",
+        "options": [
+          "objetividade, que exige imparcialidade diante de pressões do cliente",
+          "confidencialidade, que impede o uso das informações do cliente para fins pessoais",
+          "integridade, que proíbe associar-se a informações sabidamente enganosas",
+          "competência profissional, que exige a manutenção do conhecimento técnico"
+        ],
+        "explanation": "Usar informação sigilosa do cliente em proveito próprio fere a confidencialidade, que veda tanto a divulgação quanto o uso pessoal das informações obtidas no trabalho. Integridade trata de honestidade e de não se vincular a informações falsas; objetividade, de imparcialidade; competência, de capacidade técnica. O fato descrito é o uso indevido de dados sigilosos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An independent auditor uses confidential information about a planned merger for personal gain. The auditor obtained the information while working for a client. Which ethical principle does this conduct primarily violate?",
+          "options": [
+            "objectivity, which requires impartiality in the face of pressure from the client",
+            "confidentiality, which bars use of client information for personal purposes",
+            "integrity, which prohibits association with information known to be misleading",
+            "professional competence, which requires keeping one's technical knowledge current"
+          ],
+          "explanation": "Using a client's confidential information for personal gain breaches confidentiality, which prohibits both disclosure and personal use of information obtained during the engagement. Integrity concerns honesty and avoiding association with false information. Objectivity concerns impartiality, and competence concerns technical ability. The conduct described is the misuse of confidential information."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un auditor independiente utiliza en beneficio propio información confidencial sobre un proyecto de fusión que obtuvo durante un trabajo para un cliente. ¿Qué principio ético vulnera principalmente esta conducta?",
+          "options": [
+            "objetividad, que exige imparcialidad frente a las presiones del cliente",
+            "confidencialidad, que impide utilizar la información del cliente para fines personales",
+            "integridad, que prohíbe asociarse con información que se sabe engañosa",
+            "competencia profesional, que exige mantener actualizados los conocimientos técnicos"
+          ],
+          "explanation": "Utilizar información confidencial del cliente en provecho propio vulnera la confidencialidad, que prohíbe tanto divulgar como utilizar con fines personales la información obtenida durante el trabajo. La integridad se refiere a la honestidad y a evitar vincularse con información falsa. La objetividad se refiere a la imparcialidad y la competencia, a la capacidad técnica. La conducta descrita es el uso indebido de información confidencial."
+        }
+      ]
+    },
+    {
+      "question_id": "96d4ae2b-150b-002c-98a2-236fa4570d8f",
+      "source_hash": "6f555a2da6079ecb57a527d09b8ae9d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma unidade de auditoria interna reporta administrativamente ao diretor financeiro, cujas áreas ela audita com frequência, e seus planos anuais são aprovados por ele. O principal risco a ser apontado é:",
+        "options": [
+          "risco de detecção elevado, pois a unidade audita com frequência as mesmas áreas",
+          "insuficiência de evidência, pois o diretor financeiro controla e pode limitar o acesso aos documentos",
+          "ameaça à independência e à objetividade, pois a subordinação influencia escopo e conclusões",
+          "excesso de materialidade, pois o plano anual deveria adotar valores de referência menores"
+        ],
+        "explanation": "Quando quem é auditado define o plano e a linha de reporte da auditoria, a independência organizacional fica ameaçada, e a objetividade das conclusões também. Não se trata de materialidade nem de suficiência de evidência; e o risco de detecção, a chance de a auditoria não achar distorções, não decorre da frequência de auditoria nas mesmas áreas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An internal audit unit reports administratively to the chief financial officer, whose departments it frequently audits. The CFO also approves its annual plans. What is the main risk to flag?",
+          "options": [
+            "high detection risk, because the unit frequently audits the same departments",
+            "insufficient evidence, because the CFO controls the documents and can limit access to them",
+            "a threat to independence and objectivity, because the reporting relationship influences scope and conclusions",
+            "an excessively high materiality threshold, because the annual plan should use lower reference amounts"
+          ],
+          "explanation": "When the person being audited sets the audit plan and dictates the reporting relationship, both organizational independence and the objectivity of conclusions are threatened. The issue is separate from materiality and sufficiency of evidence. Detection risk, the chance that the audit will miss misstatements, does not stem from how often the same departments are audited."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una unidad de auditoría interna depende administrativamente del director financiero, cuyas áreas audita con frecuencia. Él también aprueba sus planes anuales. ¿Cuál es el principal riesgo que debe señalarse?",
+          "options": [
+            "un riesgo de detección elevado, pues la unidad audita con frecuencia las mismas áreas",
+            "evidencia insuficiente, pues el director financiero controla los documentos y puede limitar su acceso",
+            "una amenaza a la independencia y la objetividad, pues la subordinación influye en el alcance y las conclusiones",
+            "un umbral de materialidad demasiado alto, pues el plan anual debería utilizar valores de referencia menores"
+          ],
+          "explanation": "Cuando la persona auditada define el plan y la línea jerárquica de auditoría, quedan amenazadas tanto la independencia organizacional como la objetividad de las conclusiones. No se trata de materialidad ni de suficiencia de la evidencia. El riesgo de detección, la posibilidad de que la auditoría no encuentre incorrecciones, tampoco se deriva de la frecuencia con que se auditan las mismas áreas."
+        }
+      ]
+    },
+    {
+      "question_id": "a5963406-c81d-91a5-684f-79e54d085352",
+      "source_hash": "a7d98d6049ae8a9835151078e55fbced",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma firma de auditoria prepara os lançamentos contábeis de um cliente e, no fim do ano, audita as demonstrações elaboradas a partir desses lançamentos. A principal ameaça à independência nessa situação é a de",
+        "options": [
+          "intimidação, pois a firma sofreria pressões da administração para alterar conclusões",
+          "interesse próprio, pois a firma dependeria de honorários vinculados ao resultado",
+          "autorrevisão, pois a firma avaliaria o resultado de seu próprio trabalho",
+          "familiaridade, pois a convivência prolongada reduziria o distanciamento da equipe"
+        ],
+        "explanation": "Quando o auditor examina informação que ele mesmo produziu ou ajudou a produzir, há autorrevisão: dificilmente será crítico com os próprios erros. Intimidação decorre de pressão externa e familiaridade, de relacionamento longo e próximo; nenhuma dessas circunstâncias foi descrita. Interesse próprio envolve vantagem financeira ou outra do auditor no desfecho, o que também não aparece no caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An audit firm prepares a client's accounting entries and, at year-end, audits the financial statements prepared from those entries. What is the main threat to independence in this situation?",
+          "options": [
+            "intimidation, because management would pressure the firm to change its conclusions",
+            "self-interest, because the firm would depend on fees tied to the outcome",
+            "self-review, because the firm would evaluate the results of its own work",
+            "familiarity, because working together for a long time would make it harder for the team to remain detached"
+          ],
+          "explanation": "When auditors examine information they produced or helped produce, they are reviewing their own work and may be less critical of their own mistakes. Intimidation comes from external pressure, while familiarity stems from a long and close relationship. Neither circumstance is described. Self-interest involves a financial or other benefit for the auditor tied to the outcome, which is also absent here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una firma de auditoría prepara los asientos contables de un cliente y, al cierre del año, audita los estados financieros elaborados a partir de esos asientos. ¿Cuál es la principal amenaza para la independencia en este caso?",
+          "options": [
+            "intimidación, pues la dirección presionaría a la firma para que cambiara sus conclusiones",
+            "interés propio, pues la firma dependería de honorarios vinculados al resultado",
+            "autorrevisión, pues la firma evaluaría el resultado de su propio trabajo",
+            "familiaridad, pues una relación prolongada reduciría el distanciamiento del equipo"
+          ],
+          "explanation": "Cuando el auditor examina información que él mismo produjo o ayudó a producir, existe autorrevisión: le resultará difícil evaluar críticamente sus propios errores. La intimidación surge de una presión externa y la familiaridad de una relación larga y estrecha. No se describe ninguna de esas circunstancias. El interés propio supone una ventaja económica o de otro tipo para el auditor ligada al resultado, algo que tampoco aparece en el caso."
+        }
+      ]
+    },
+    {
+      "question_id": "c71a0871-adf0-0178-58e5-ee0f55b714a6",
+      "source_hash": "3cab598c716e3107b56a3fa504eef731",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um auditor constata que um gestor aprovou despesas dentro dos limites legais, mas o programa não reduziu o problema social que motivou sua criação. Qual conclusão é mais coerente com os conceitos de auditoria?",
+        "options": [
+          "Basta a verificação de conformidade, pois a efetividade é avaliada pela auditoria financeira.",
+          "Há conformidade formal, mas a efetividade pode estar comprometida, tema de auditoria operacional.",
+          "A economicidade do gasto está comprovada, logo a efetividade do programa é satisfatória.",
+          "Há irregularidade de legalidade, pois o programa que não atinge seus resultados descumpre a lei."
+        ],
+        "explanation": "Conformidade e efetividade são dimensões distintas: um programa pode cumprir a lei e ainda assim não gerar o impacto desejado, o que a auditoria operacional avalia. Ineficácia não implica, por si, ilegalidade; efetividade não é tema da financeira; e economia no gasto não garante resultado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An auditor finds that a manager approved spending within legal limits, but the program did not reduce the social problem that led to its creation. Which conclusion best fits the concepts of auditing?",
+          "options": [
+            "Checking compliance is enough, since effectiveness is assessed in a financial audit.",
+            "There is formal compliance, but effectiveness may be compromised, a matter for a performance audit.",
+            "Spending economy has been established, so the program's effectiveness is satisfactory.",
+            "There is a breach of legality, because a program that does not achieve its intended results violates the law."
+          ],
+          "explanation": "Compliance and effectiveness are distinct dimensions. A program can follow the law and still fail to produce the desired impact, which is what performance auditing assesses. Failure to achieve the desired impact does not itself imply illegality. Effectiveness is not a matter for financial auditing, and economy in spending does not guarantee results."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un auditor constata que un gestor aprobó gastos dentro de los límites legales, pero el programa no redujo el problema social que motivó su creación. ¿Qué conclusión se ajusta mejor a los conceptos de auditoría?",
+          "options": [
+            "Basta verificar el cumplimiento, pues la efectividad se evalúa en la auditoría financiera.",
+            "Existe un cumplimiento formal, pero la efectividad puede estar comprometida, lo cual corresponde a una auditoría de desempeño.",
+            "La economía del gasto está demostrada, por lo que la efectividad del programa es satisfactoria.",
+            "Existe una irregularidad legal, pues un programa que no logra los resultados previstos incumple la ley."
+          ],
+          "explanation": "El cumplimiento y la efectividad son dimensiones distintas. Un programa puede cumplir la ley sin generar el impacto deseado, que es lo que evalúa la auditoría de desempeño. La falta de efectividad no implica por sí sola ilegalidad. La efectividad no es objeto de la auditoría financiera y la economía del gasto no garantiza resultados."
+        }
+      ]
+    },
+    {
+      "question_id": "c8ece48d-a086-c31a-5425-53fe13c81ab1",
+      "source_hash": "9ea05b970b843e3a93e430a610984326",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma entidade contrata um trabalho em que o profissional realiza principalmente indagações e procedimentos analíticos e conclui na forma negativa, como em 'nada chegou ao nosso conhecimento que nos leve a acreditar que as informações estejam distorcidas'. Trata-se de trabalho de",
+        "options": [
+          "asseguração razoável, com o mesmo nível de segurança da auditoria",
+          "compilação, em que o profissional apenas organiza dados fornecidos pela administração",
+          "procedimentos previamente acordados, sem qualquer conclusão sobre a informação",
+          "asseguração limitada, com menor nível de segurança que a auditoria"
+        ],
+        "explanation": "Procedimentos restritos a indagações e análises, com conclusão em forma negativa, caracterizam asseguração limitada, como na revisão de informações intermediárias. A asseguração razoável exige mais procedimentos e conclusão positiva. Procedimentos acordados relatam achados factuais sem emitir conclusão de asseguração, e a compilação apenas organiza informações, sem testar sua plausibilidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An entity commissions an engagement in which the practitioner mainly conducts inquiries and analytical procedures and expresses a conclusion in negative form, such as \"nothing has come to our attention that causes us to believe the information is misstated.\" Which type of engagement is this?",
+          "options": [
+            "reasonable assurance, with the same assurance level as an audit",
+            "compilation, in which the practitioner only organizes data supplied by management",
+            "agreed-upon procedures, with no conclusion on the information",
+            "limited assurance, with a lower level of assurance than an audit"
+          ],
+          "explanation": "Procedures limited to inquiries and analysis, with a conclusion expressed in negative form, characterize limited assurance, as in a review of interim information. Reasonable assurance requires more procedures and a conclusion expressed in positive form. Agreed-upon procedures report factual findings without issuing an assurance conclusion, and a compilation only organizes information without testing its plausibility."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una entidad contrata un trabajo en el que el profesional realiza principalmente indagaciones y procedimientos analíticos y expresa su conclusión en forma negativa, por ejemplo: \"Nada ha llegado a nuestro conocimiento que nos lleve a creer que la información contiene incorrecciones.\" ¿De qué tipo de trabajo se trata?",
+          "options": [
+            "aseguramiento razonable, con el mismo grado de seguridad que una auditoría",
+            "compilación, en la que el profesional solo organiza los datos aportados por la dirección",
+            "procedimientos acordados, sin ninguna conclusión sobre la información",
+            "aseguramiento limitado, con un grado de seguridad menor que el de una auditoría"
+          ],
+          "explanation": "Los procedimientos limitados a indagaciones y análisis, con una conclusión en forma negativa, caracterizan el aseguramiento limitado, como ocurre en una revisión de información intermedia. El aseguramiento razonable exige más procedimientos y una conclusión en forma positiva. En los procedimientos acordados se comunican hallazgos de hecho, sin emitir una conclusión de aseguramiento. La compilación solo organiza la información, sin comprobar su plausibilidad."
+        }
+      ]
+    },
+    {
+      "question_id": "c949f343-3d82-5e18-5bad-c9e69b1ef8a8",
+      "source_hash": "72a13f998900b20c49df942f84137fbf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "auditoria",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Acerca da diferença entre erro e fraude em auditoria de demonstrações contábeis, é correto afirmar que",
+        "options": [
+          "a fraude se caracteriza pelo valor elevado da distorção, e o erro, pelo valor reduzido",
+          "o auditor responde por detectar fraudes, mas não responde por investigar erros",
+          "o erro envolve apropriação de ativos, e a fraude, apenas falhas de classificação",
+          "o fator que as distingue é a intencionalidade do ato que causa a distorção"
+        ],
+        "explanation": "Tanto erro quanto fraude geram distorção nas demonstrações; a diferença está na intenção: fraude é ato intencional, erro não. O valor da distorção não define o conceito, e a apropriação indevida de ativos é uma das formas de fraude, não de erro. O auditor deve planejar e executar a auditoria para obter segurança razoável quanto a distorções relevantes, sejam por erro ou por fraude."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about the difference between error and fraud in a financial statement audit is correct?",
+          "options": [
+            "Fraud is characterized by a misstatement of high value, and error by one of low value.",
+            "The auditor is responsible for detecting fraud but has no responsibility for investigating errors.",
+            "Error involves misappropriation of assets, and fraud involves only classification mistakes.",
+            "The distinguishing factor is whether the act that causes the misstatement is intentional."
+          ],
+          "explanation": "Both error and fraud cause misstatements in financial statements. The difference is intent: fraud is intentional, while error is not. The magnitude of the misstatement does not define either concept, and misappropriation of assets is a form of fraud, not error. The auditor must plan and carry out the audit to obtain reasonable assurance regarding material misstatements, whether due to error or fraud."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación sobre la diferencia entre error y fraude en una auditoría de estados financieros es correcta?",
+          "options": [
+            "El fraude se caracteriza por una incorrección de importe alto y el error, por una de importe bajo.",
+            "El auditor es responsable de detectar fraudes, pero no de investigar errores.",
+            "El error implica apropiación indebida de activos y el fraude solo fallas de clasificación.",
+            "El factor que los distingue es la intencionalidad del acto que causa la incorrección."
+          ],
+          "explanation": "Tanto el error como el fraude causan incorrecciones en los estados financieros. La diferencia está en la intención: el fraude es un acto intencional y el error no. El importe de la incorrección no define ninguno de los conceptos, y la apropiación indebida de activos es una forma de fraude, no de error. El auditor debe planear y ejecutar la auditoría para obtener seguridad razonable respecto de las incorrecciones materiales, ya se deban a error o a fraude."
+        }
+      ]
+    }
+  ]
+}

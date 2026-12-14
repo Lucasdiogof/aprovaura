@@ -1,0 +1,356 @@
+{
+  "batch_id": "chatgpt-redof-024",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual translation. Preserve Portuguese phrases being tested; translate surrounding instructions and explanations. Not a legal currency audit. Global cross-batch duplicate audit pending.",
+  "count": 7,
+  "translations_count": 14,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "2bffbb8f-d071-dc48-802e-d9ae46397509",
+      "source_hash": "516a3e3d75ed2856f002e69a3424f706",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma chefe de setor revisa um e-mail oficial redigido por um subordinado e precisa indicar a prática que está de acordo com as recomendações do Manual de Redação da Presidência da República. Qual é ela?",
+        "options": [
+          "Empregar emoticons moderados, para suavizar o tom da mensagem sem comprometer sua formalidade",
+          "Pedir confirmação de recebimento na mensagem, se o sistema não oferecer confirmação de leitura",
+          "Usar letras maiúsculas nos trechos mais importantes do texto, para garantir que o destinatário os note",
+          "Incluir o brasão e o logotipo do órgão ao lado da assinatura, para identificar a instituição remetente"
+        ],
+        "explanation": "O item 6.4.5 recomenda usar confirmação de leitura sempre que necessário e, se ela não estiver disponível, pedir a confirmação de recebimento na própria mensagem. O mesmo item desaconselha texto em caixa alta para destaques, pois denota agressividade, orienta evitar imagens no corpo do e-mail, inclusive as Armas da República e logotipos junto à assinatura, e afirma que ícones e emoticons não devem ser utilizados, porque o texto profissional dispensa manifestações emocionais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A department head reviews an official email drafted by a subordinate and needs to identify the practice that complies with the recommendations of the Brazilian Presidency's Official Writing Manual (Manual de Redação da Presidência da República). Which is it?",
+          "options": [
+            "Use emoticons in moderation to soften the tone without compromising formality",
+            "Request acknowledgment of receipt in the message if the system does not offer read receipts",
+            "Use uppercase letters in the most important parts of the text to ensure the recipient notices them",
+            "Include the coat of arms and the agency's logo next to the signature to identify the sending institution"
+          ],
+          "explanation": "Item 6.4.5 recommends using read receipts whenever necessary and, if they are unavailable, requesting acknowledgment of receipt in the message itself. The same item advises against uppercase text for emphasis because it conveys aggressiveness, recommends avoiding images in the email body, including the national coat of arms and logos next to the signature, and states that icons and emoticons should not be used because professional writing does not require emotional expressions."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una jefa de sector revisa un correo electrónico oficial redactado por un subordinado y necesita indicar la práctica que cumple las recomendaciones del Manual de Redação da Presidência da República (Manual de Redacción de la Presidencia de la República de Brasil). ¿Cuál es?",
+          "options": [
+            "Emplear emoticonos con moderación para suavizar el tono del mensaje sin comprometer su formalidad",
+            "Pedir confirmación de recepción en el mensaje si el sistema no ofrece confirmación de lectura",
+            "Utilizar letras mayúsculas en los fragmentos más importantes del texto para garantizar que el destinatario los advierta",
+            "Incluir el escudo y el logotipo del organismo junto a la firma para identificar a la institución remitente"
+          ],
+          "explanation": "El apartado 6.4.5 recomienda utilizar la confirmación de lectura cuando sea necesario y, si no está disponible, pedir la confirmación de recepción en el propio mensaje. El mismo apartado desaconseja el texto en mayúsculas para destacar información, pues denota agresividad; orienta a evitar imágenes en el cuerpo del correo, incluidas las armas de la República y los logotipos junto a la firma; y afirma que no deben utilizarse iconos ni emoticonos, porque el texto profesional prescinde de manifestaciones emocionales."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "2e0ab36d-7e07-2141-24d4-7dc02f6e311b",
+      "source_hash": "4fad49564be26f84a3768478555dfbfe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma assessora de órgão federal envia e-mail a uma colega de mesma hierarquia, de outro órgão, solicitando informações. Segundo o Manual de Redação da Presidência da República, qual afirmativa sobre o fecho de e-mails profissionais está correta?",
+        "options": [
+          "O fecho Abraços é admitido em e-mails entre servidores de mesma hierarquia, por ser comunicação menos formal.",
+          "O fecho deve ser dispensado, pois o bloco de assinatura do sistema de e-mail substitui a fórmula de saudação final.",
+          "O fecho padrão é Atenciosamente; abreviações como Att. e fórmulas como Abraços e Saudações, embora comuns, não são fechos oficiais.",
+          "O fecho Att. é aceito por ser abreviação consagrada pelo uso, desde que acompanhado do nome completo do remetente."
+        ],
+        "explanation": "O item 6.4.3.4 do Manual afirma que Atenciosamente é o fecho padrão em comunicações oficiais e que, apesar de amplamente usados, Att., Abraços e Saudações não são fechos oficiais e não devem ser utilizados em e-mails profissionais. O mesmo item admite que o e-mail às vezes aceita saudação e fecho menos formais, mas mantém a linguagem formal e não inclui Abraços entre os fechos utilizáveis; por isso a alternativa que o admite entre servidores de mesma hierarquia contraria o item. A abreviação Att. não é aceita, mesmo com nome completo do remetente. O bloco de assinatura é sugerido, mas não substitui o fecho."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An adviser at a federal agency sends an email to a colleague of equal rank at another agency requesting information. According to Brazil's Official Writing Manual (Manual de Redação da Presidência da República), which statement about Portuguese professional email closings is correct?",
+          "options": [
+            "The closing Abraços is allowed in emails between public servants of equal rank, since the communication is less formal.",
+            "The closing should be omitted because the email system's signature block replaces the final salutation.",
+            "The standard closing is Atenciosamente; abbreviations such as Att. and expressions such as Abraços and Saudações, although common, are not official closings.",
+            "The closing Att. is accepted as a customary abbreviation, provided it is accompanied by the sender's full name."
+          ],
+          "explanation": "Item 6.4.3.4 states that Atenciosamente is the standard closing in official communications and that, despite being widely used, Att., Abraços and Saudações are not official closings and should not be used in professional emails. The same item acknowledges that email sometimes allows less formal salutations and closings, but retains formal language and does not include Abraços among permissible closings; therefore the option permitting it among public servants of equal rank contradicts the item. The abbreviation Att. is not accepted even with the sender's full name. A signature block is suggested but does not replace the closing."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una asesora de un organismo federal envía un correo electrónico a una colega de igual jerarquía de otro organismo solicitando información. Según el Manual de Redação da Presidência da República de Brasil, ¿qué afirmación sobre las fórmulas de despedida en portugués de los correos profesionales es correcta?",
+          "options": [
+            "La despedida Abraços se admite en correos entre servidores de igual jerarquía, por tratarse de una comunicación menos formal.",
+            "Debe omitirse la despedida, pues el bloque de firma del sistema de correo sustituye la fórmula de saludo final.",
+            "La despedida estándar es Atenciosamente; abreviaturas como Att. y fórmulas como Abraços y Saudações, aunque comunes, no son despedidas oficiales.",
+            "La despedida Att. se acepta por ser una abreviatura consagrada por el uso, siempre que vaya acompañada del nombre completo del remitente."
+          ],
+          "explanation": "El apartado 6.4.3.4 del Manual afirma que Atenciosamente es la despedida estándar en las comunicaciones oficiales y que, pese a su uso generalizado, Att., Abraços y Saudações no son despedidas oficiales y no deben utilizarse en correos profesionales. El mismo apartado admite que el correo electrónico a veces permite saludos y despedidas menos formales, pero mantiene el lenguaje formal y no incluye Abraços entre las despedidas utilizables; por ello, la alternativa que la admite entre servidores de igual jerarquía contradice el apartado. La abreviatura Att. no se acepta, ni siquiera con el nombre completo del remitente. Se sugiere el bloque de firma, pero no sustituye a la despedida."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "3ef7e23d-9c6b-4596-93bc-ee6d0ac4c506",
+      "source_hash": "5a81e93434aed0b9a90fbb55f2f5b3d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em ofício dirigido a uma autoridade tratada por Vossa Senhoria, o redator quer pedir que o destinatário indique quem irá substituí-lo. Segundo o Manual de Redação da Presidência da República, qual redação respeita a concordância dos pronomes de tratamento?",
+        "options": [
+          "Vossa Senhoria designará seu substituto.",
+          "Vossa Senhoria designais vosso substituto.",
+          "Vossa Senhoria designareis seu substituto.",
+          "Vossa Senhoria designará vosso substituto."
+        ],
+        "explanation": "O item 4.1.1 do Manual explica que, embora os pronomes de tratamento se refiram à segunda pessoa gramatical, levam a concordância verbal, nominal e pronominal para a terceira pessoa, e que os possessivos a eles referidos são sempre os de terceira pessoa. Por isso o verbo fica em Vossa Senhoria designará e o possessivo, em seu substituto. As formas designareis e designais usam a segunda pessoa do plural, e o possessivo vosso também é de segunda pessoa, razão pela qual o Manual indica não escrever Vossa Senhoria designará vosso substituto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an official letter addressed to an authority using the Portuguese form of address Vossa Senhoria, the writer wants to ask the recipient to designate their replacement. According to Brazil's Official Writing Manual (Manual de Redação da Presidência da República), which Portuguese wording respects grammatical agreement with forms of address?",
+          "options": [
+            "Vossa Senhoria designará seu substituto.",
+            "Vossa Senhoria designais vosso substituto.",
+            "Vossa Senhoria designareis seu substituto.",
+            "Vossa Senhoria designará vosso substituto."
+          ],
+          "explanation": "Item 4.1.1 explains that, although Portuguese forms of address refer to the grammatical second person, they require third-person verbal, nominal and pronominal agreement, and the possessives referring to them are always third-person forms. Thus the verb is Vossa Senhoria designará and the possessive is seu substituto. The forms designareis and designais use the second-person plural, and the possessive vosso is also second person, which is why the Manual advises against writing Vossa Senhoria designará vosso substituto."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un oficio dirigido a una autoridad mediante la fórmula de tratamiento portuguesa Vossa Senhoria, el redactor quiere pedir al destinatario que designe a quien lo sustituirá. Según el Manual de Redação da Presidência da República de Brasil, ¿qué redacción en portugués respeta la concordancia de los pronombres de tratamiento?",
+          "options": [
+            "Vossa Senhoria designará seu substituto.",
+            "Vossa Senhoria designais vosso substituto.",
+            "Vossa Senhoria designareis seu substituto.",
+            "Vossa Senhoria designará vosso substituto."
+          ],
+          "explanation": "El apartado 4.1.1 del Manual explica que, aunque los pronombres de tratamiento portugueses se refieren a la segunda persona gramatical, requieren concordancia verbal, nominal y pronominal en tercera persona, y los posesivos referidos a ellos son siempre de tercera persona. Por ello, el verbo queda en Vossa Senhoria designará y el posesivo en seu substituto. Las formas designareis y designais utilizan la segunda persona del plural, y el posesivo vosso también es de segunda persona, por lo que el Manual indica que no se debe escribir Vossa Senhoria designará vosso substituto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "54307e96-28c7-d876-a47d-9e7f06412193",
+      "source_hash": "2251a608cf114c2ce2c1a7f2e7f382f4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Ao redigir e-mail institucional, um servidor quer saber quais elementos o Manual de Redação da Presidência da República dispensa no corpo da mensagem. Qual dos elementos a seguir é considerado desnecessário?",
+        "options": [
+          "Campo Assunto específico, dispensável quando o corpo do texto esclarece o tema tratado",
+          "Saudação inicial com vocativo, dispensável em mensagens enviadas a outras instituições",
+          "Local e data, já exibidos automaticamente pelo sistema de correio eletrônico",
+          "Assinatura com nome, cargo, unidade, órgão e telefone, dispensável quando o sistema identifica o remetente"
+        ],
+        "explanation": "O item 6.4.3.2 do Manual considera desnecessários, no corpo do e-mail, o local e a data, porque o sistema já os apresenta. Os demais itens são orientações do Manual: o assunto deve ser claro e específico (6.4.3.1), o texto deve iniciar por saudação, com vocativo como Senhor ou Prezada Senhora quando endereçado a outras instituições ou a particulares (6.4.3.3), e a assinatura deve conter nome completo, cargo, unidade, órgão e telefone (6.4.3.5). Por isso a dispensa de saudação, de assunto específico ou de assinatura completa contraria o Manual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When drafting an institutional email, a public servant wants to know which elements Brazil's Official Writing Manual (Manual de Redação da Presidência da República) considers unnecessary in the body of the message. Which of the following is considered unnecessary?",
+          "options": [
+            "A specific Subject field, which can be omitted when the body explains the topic",
+            "An opening salutation with a form of address, which can be omitted in messages sent to other institutions",
+            "Place and date, which are already displayed automatically by the email system",
+            "A signature containing name, position, unit, agency and telephone number, which can be omitted when the system identifies the sender"
+          ],
+          "explanation": "Item 6.4.3.2 of the Manual considers place and date unnecessary in the email body because the system already displays them. The other items are recommendations of the Manual: the subject must be clear and specific (6.4.3.1); the text must begin with a salutation, with a form of address such as Senhor or Prezada Senhora when addressed to other institutions or private individuals (6.4.3.3); and the signature must include full name, position, unit, agency and telephone number (6.4.3.5). Therefore, omitting the salutation, specific subject or complete signature contradicts the Manual."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al redactar un correo electrónico institucional, un servidor quiere saber qué elementos considera innecesarios el Manual de Redação da Presidência da República de Brasil en el cuerpo del mensaje. ¿Cuál de los siguientes elementos se considera innecesario?",
+          "options": [
+            "Un campo Asunto específico, que puede omitirse cuando el cuerpo del texto aclara el tema tratado",
+            "Un saludo inicial con vocativo, que puede omitirse en mensajes enviados a otras instituciones",
+            "Lugar y fecha, que ya muestra automáticamente el sistema de correo electrónico",
+            "Una firma con nombre, cargo, unidad, organismo y teléfono, que puede omitirse cuando el sistema identifica al remitente"
+          ],
+          "explanation": "El apartado 6.4.3.2 del Manual considera innecesarios el lugar y la fecha en el cuerpo del correo electrónico porque el sistema ya los presenta. Los demás elementos son orientaciones del Manual: el asunto debe ser claro y específico (6.4.3.1); el texto debe comenzar con un saludo, con un vocativo como Senhor o Prezada Senhora cuando se dirige a otras instituciones o a particulares (6.4.3.3); y la firma debe contener nombre completo, cargo, unidad, organismo y teléfono (6.4.3.5). Por ello, prescindir del saludo, de un asunto específico o de una firma completa contradice el Manual."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "672cae16-ea68-31c3-a3bf-41854e6148ff",
+      "source_hash": "caf3a64d5d30764151088afc1db3d39a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um chefe de divisão encaminha ofício ao Ministro de Estado, autoridade de hierarquia superior à sua. Segundo o Manual de Redação da Presidência da República, qual fecho deve ser usado?",
+        "options": [
+          "Cordiais saudações,",
+          "Respeitosamente,",
+          "Atenciosamente,",
+          "Cordialmente,"
+        ],
+        "explanation": "O item 5.1.7 do Manual adota somente dois fechos para todas as comunicações oficiais: Respeitosamente, para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e Atenciosamente, para autoridades de mesma hierarquia, de hierarquia inferior ou demais casos. Como o destinatário é superior ao remetente, o fecho é Respeitosamente. Atenciosamente é o fecho dos demais casos. Cordialmente e Cordiais saudações não integram os fechos do Manual, que estabelece somente os dois modelos citados e substituiu os quinze padrões antigos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A division head sends an official letter to a Minister of State, an authority of higher rank. According to Brazil's Official Writing Manual (Manual de Redação da Presidência da República), which Portuguese closing should be used?",
+          "options": [
+            "Cordiais saudações,",
+            "Respeitosamente,",
+            "Atenciosamente,",
+            "Cordialmente,"
+          ],
+          "explanation": "Item 5.1.7 of the Manual adopts only two closings for all official communications: Respeitosamente, for authorities of higher rank than the sender, including the President of the Republic; and Atenciosamente, for authorities of equal or lower rank or in other cases. Since the recipient outranks the sender, the closing is Respeitosamente. Atenciosamente is the closing for the other cases. Cordialmente and Cordiais saudações are not among the Manual's closings, which establishes only the two stated models and replaced the fifteen older standards."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un jefe de división envía un oficio a un ministro de Estado, una autoridad de jerarquía superior a la suya. Según el Manual de Redação da Presidência da República de Brasil, ¿qué fórmula de despedida en portugués debe utilizarse?",
+          "options": [
+            "Cordiais saudações,",
+            "Respeitosamente,",
+            "Atenciosamente,",
+            "Cordialmente,"
+          ],
+          "explanation": "El apartado 5.1.7 del Manual adopta únicamente dos despedidas para todas las comunicaciones oficiales: Respeitosamente, para autoridades de jerarquía superior a la del remitente, incluido el presidente de la República; y Atenciosamente, para autoridades de igual jerarquía, de jerarquía inferior o en los demás casos. Como el destinatario es superior al remitente, la despedida es Respeitosamente. Atenciosamente es la despedida de los demás casos. Cordialmente y Cordiais saudações no forman parte de las despedidas del Manual, que establece únicamente los dos modelos citados y sustituyó los quince patrones anteriores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "682115d1-6b33-7496-c824-6c42cdd91963",
+      "source_hash": "69db416e9e0e7203a5ad326b9d6d3d6a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um servidor recebe, de outro órgão, e-mail com pedido formal, sem certificação digital. Segundo o Manual de Redação da Presidência da República, o que se pode afirmar sobre o valor documental dessa mensagem?",
+        "options": [
+          "Deve ser aceita pelo ente público, que pode impor o recebimento de documentos eletrônicos fora do padrão ICP-Brasil para agilizar o atendimento",
+          "Não vale como original, mas o destinatário pode reconhecê-la; se questionada, o ato é repetido em documento físico assinado ou por meio da ICP-Brasil",
+          "Vale como documento original, pois o e-mail institucional com extensão gov.br dispensa a certificação digital para comprovar a autoria do pedido",
+          "É nula de pleno direito, pois o destinatário não pode reconhecer a validade de e-mail sem certificação digital, mesmo que decida aceitá-lo na rotina do setor"
+        ],
+        "explanation": "O item 6.4.2 do Manual explica que, para o e-mail ter valor documental, isto é, ser aceito como documento original, é necessária certificação digital da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil). Sem ela, o destinatário pode reconhecer a mensagem como válida, mas, se houver questionamento, será obrigatório repetir o ato por documento físico assinado ou por meio eletrônico reconhecido pela ICP-Brasil. A nulidade absoluta não existe, pois o reconhecimento voluntário é admitido. A extensão gov.br identifica o endereço oficial, mas não supre a certificação. Por fim, salvo lei específica, o ente público não pode impor a aceitação de documento que não atenda aos parâmetros da ICP-Brasil."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public servant receives an email from another agency containing a formal request without digital certification. According to Brazil's Official Writing Manual (Manual de Redação da Presidência da República), what can be said about the documentary value of this message?",
+          "options": [
+            "It must be accepted by the public entity, which may impose the acceptance of electronic documents outside the ICP-Brasil standard to expedite service",
+            "It does not qualify as an original, but the recipient may recognize it; if challenged, the act is repeated in a signed physical document or through ICP-Brasil",
+            "It qualifies as an original document because an institutional email with a gov.br domain does not require digital certification to prove authorship of the request",
+            "It is legally void because the recipient cannot recognize the validity of an email without digital certification, even if they decide to accept it in the department's routine operations"
+          ],
+          "explanation": "Item 6.4.2 of the Manual explains that for an email to have documentary value, that is, to be accepted as an original document, digital certification from the Brazilian Public Key Infrastructure (ICP-Brasil) is necessary. Without it, the recipient may recognize the message as valid, but if it is challenged, the act must be repeated through a signed physical document or electronic means recognized by ICP-Brasil. Absolute nullity does not apply because voluntary recognition is allowed. The gov.br domain identifies the official address but does not replace certification. Finally, except where a specific law provides otherwise, the public entity cannot impose acceptance of a document that fails to meet ICP-Brasil parameters."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor recibe de otro organismo un correo electrónico con una solicitud formal, sin certificación digital. Según el Manual de Redação da Presidência da República de Brasil, ¿qué puede afirmarse sobre el valor documental de este mensaje?",
+          "options": [
+            "Debe ser aceptado por la entidad pública, que puede imponer la recepción de documentos electrónicos ajenos al estándar ICP-Brasil para agilizar la atención",
+            "No vale como original, pero el destinatario puede reconocerlo; si se cuestiona, el acto se repite en un documento físico firmado o mediante ICP-Brasil",
+            "Vale como documento original, pues el correo institucional con dominio gov.br no requiere certificación digital para acreditar la autoría de la solicitud",
+            "Es nulo de pleno derecho, pues el destinatario no puede reconocer la validez de un correo sin certificación digital, aunque decida aceptarlo en la actividad habitual del sector"
+          ],
+          "explanation": "El apartado 6.4.2 del Manual explica que, para que el correo tenga valor documental, es decir, sea aceptado como documento original, se necesita certificación digital de la Infraestructura de Claves Públicas Brasileña (ICP-Brasil). Sin ella, el destinatario puede reconocer el mensaje como válido, pero, si se cuestiona, será obligatorio repetir el acto mediante un documento físico firmado o por medios electrónicos reconocidos por ICP-Brasil. No existe nulidad absoluta, pues se admite el reconocimiento voluntario. El dominio gov.br identifica la dirección oficial, pero no sustituye la certificación. Por último, salvo ley específica, la entidad pública no puede imponer la aceptación de un documento que no cumpla los parámetros de ICP-Brasil."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar vigência das orientações do Manual à luz das normas posteriores sobre assinaturas eletrônicas, sem modificar a fonte.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    },
+    {
+      "question_id": "c41459f0-5e9b-bfe7-a181-dcf8880fd317",
+      "source_hash": "8e276c9bdf16d1f659d51b9ae0763cfb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redacao_oficial",
+      "family": "redacao_oficial",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em ofícios dirigidos a autoridades, o redator precisa escolher o vocativo adequado. Segundo o Manual de Redação da Presidência da República, qual afirmativa sobre o vocativo está correta?",
+        "options": [
+          "Os Chefes de Poder recebem o vocativo Excelentíssimo Senhor ou Excelentíssima Senhora, seguido do cargo e de vírgula",
+          "O vocativo dos Chefes de Poder dispensa a vírgula final, que só se usa nos vocativos dirigidos a particulares",
+          "O vocativo Digníssimo Senhor é o adequado aos Chefes de Poder, e Ilustríssimo Senhor, às demais autoridades de hierarquia elevada",
+          "As autoridades tratadas por Vossa Excelência, como os Ministros de Estado, recebem o vocativo Excelentíssimo Senhor ou Excelentíssima Senhora"
+        ],
+        "explanation": "O item 4.4 do Manual determina que, nas comunicações aos Chefes de Poder, se use Excelentíssimo Senhor ou Excelentíssima Senhora seguido do cargo e de vírgula, e que o vocativo é sempre seguido de vírgula. As demais autoridades, mesmo as tratadas por Vossa Excelência, como os Ministros de Estado, recebem apenas Senhor ou Senhora com o cargo, de modo que estender o Excelentíssimo a elas é erro. O Manual também declara abolido o uso de Digníssimo (DD) e de Ilustríssimo (Ilmo.) nas comunicações oficiais, e a vírgula é exigida em todo vocativo, não apenas nos de particulares."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In official letters addressed to authorities, the writer must choose the appropriate Portuguese salutation. According to Brazil's Official Writing Manual (Manual de Redação da Presidência da República), which statement about the salutation is correct?",
+          "options": [
+            "Heads of branches of government receive the salutation Excelentíssimo Senhor or Excelentíssima Senhora, followed by the office and a comma",
+            "The salutation for heads of branches of government omits the final comma, which is used only in salutations addressed to private individuals",
+            "The salutation Digníssimo Senhor is appropriate for heads of branches of government, and Ilustríssimo Senhor for other high-ranking authorities",
+            "Authorities addressed as Vossa Excelência, such as Ministers of State, receive the salutation Excelentíssimo Senhor or Excelentíssima Senhora"
+          ],
+          "explanation": "Item 4.4 of the Manual requires that communications to heads of branches of government use Excelentíssimo Senhor or Excelentíssima Senhora followed by the office and a comma, and that the salutation always be followed by a comma. Other authorities, even those addressed as Vossa Excelência, such as Ministers of State, receive only Senhor or Senhora with the office, so extending Excelentíssimo to them is incorrect. The Manual also declares the use of Digníssimo (DD) and Ilustríssimo (Ilmo.) abolished in official communications, and a comma is required in every salutation, not only those addressed to private individuals."
+        },
+        {
+          "locale": "es",
+          "prompt": "En los oficios dirigidos a autoridades, el redactor debe elegir el vocativo adecuado en portugués. Según el Manual de Redação da Presidência da República de Brasil, ¿qué afirmación sobre el vocativo es correcta?",
+          "options": [
+            "Los jefes de los poderes del Estado reciben el vocativo Excelentíssimo Senhor o Excelentíssima Senhora, seguido del cargo y de una coma",
+            "El vocativo de los jefes de los poderes del Estado prescinde de la coma final, que solo se utiliza en los vocativos dirigidos a particulares",
+            "El vocativo Digníssimo Senhor es adecuado para los jefes de los poderes del Estado, e Ilustríssimo Senhor para las demás autoridades de alta jerarquía",
+            "Las autoridades tratadas como Vossa Excelência, como los ministros de Estado, reciben el vocativo Excelentíssimo Senhor o Excelentíssima Senhora"
+          ],
+          "explanation": "El apartado 4.4 del Manual determina que en las comunicaciones a los jefes de los poderes del Estado se utilice Excelentíssimo Senhor o Excelentíssima Senhora seguido del cargo y de una coma, y que el vocativo vaya siempre seguido de una coma. Las demás autoridades, incluso las tratadas como Vossa Excelência, como los ministros de Estado, reciben únicamente Senhor o Senhora con el cargo, de modo que extender Excelentíssimo a ellas es incorrecto. El Manual también declara abolido el uso de Digníssimo (DD) e Ilustríssimo (Ilmo.) en las comunicaciones oficiales, y exige la coma en todo vocativo, no solo en los dirigidos a particulares."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "language_object_preserved": true
+      }
+    }
+  ]
+}

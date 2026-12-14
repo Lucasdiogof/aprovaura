@@ -1,0 +1,926 @@
+{
+  "batch_id": "chatgpt-est-recover-035",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translation of remaining statistics, excluding batches 002, 010 and 034. Source editorial and independent linguistic review pending.",
+  "count": 19,
+  "translations_count": 38,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "76d7a24e-a2e2-a52a-2c4a-74a86b868db5",
+      "source_hash": "e6da1345b0f456dce27decba07d45c9a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma escola tem 500 alunos no Ensino Fundamental, 300 no Ensino Médio e 200 no Ensino Superior. Em uma amostra estratificada proporcional de 200 alunos, quantos devem ser do Ensino Médio?",
+        "options": [
+          "30 alunos",
+          "140 alunos",
+          "60 alunos",
+          "66,67 alunos"
+        ],
+        "explanation": "Resolução: 200·300/1000 = 60 alunos. O valor correto é 60 alunos. Os demais valores vêm de erros comuns de raciocínio: 66,67 alunos resulta de quem dividiu a amostra igualmente entre os três estratos; 30 alunos resulta de quem tomou 10% do estrato sem relação com o tamanho da amostra; 140 alunos resulta de quem informou a quantidade dos demais estratos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school has 500 students in primary and lower secondary education, 300 in upper secondary education and 200 in higher education. In a proportionally stratified sample of 200 students, how many should be from upper secondary education?",
+          "options": [
+            "30 students",
+            "140 students",
+            "60 students",
+            "66.67 students"
+          ],
+          "explanation": "Solution: 200·300/1000 = 60 students. The correct value is 60 students. The other values arise from common reasoning errors: 66.67 students results from dividing the sample equally among the three strata; 30 students results from taking 10% of the stratum irrespective of sample size; 140 students results from reporting the number from the other strata. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela tiene 500 alumnos de enseñanza fundamental, 300 de enseñanza media y 200 de enseñanza superior. En una muestra estratificada proporcional de 200 alumnos, ¿cuántos deben ser de enseñanza media?",
+          "options": [
+            "30 alumnos",
+            "140 alumnos",
+            "60 alumnos",
+            "66,67 alumnos"
+          ],
+          "explanation": "Resolución: 200·300/1000 = 60 alumnos. El valor correcto es 60 alumnos. Los demás valores proceden de errores comunes de razonamiento: 66,67 alumnos resulta de dividir la muestra por igual entre los tres estratos; 30 alumnos resulta de tomar el 10% del estrato sin relación con el tamaño de la muestra; 140 alumnos resulta de indicar la cantidad de los demás estratos. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distrator fracionário em contagem de pessoas; revisar formulação de escola com ensino superior.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7be9829c-257f-63f6-9d55-53c961486d67",
+      "source_hash": "6d628677dcb4e6f118e009cde441fe57",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma regressão linear estimou o gasto mensal y com lazer (em R$ mil) em função da renda mensal x (em R$ mil) de uma família: ŷ = 8 + 0,7x. Para qual renda o gasto previsto é 43?",
+        "options": [
+          "35",
+          "72,86",
+          "61,43",
+          "50"
+        ],
+        "explanation": "Resolução: 8 + 0,7x = 43 → x = (43 − 8)/0,7 = 50. O valor correto é 50. Os demais valores vêm de erros comuns de raciocínio: 61,43 resulta de quem dividiu o gasto pelo coeficiente sem descontar o intercepto; 35 resulta de quem descontou o intercepto mas não dividiu pelo coeficiente; 72,86 resulta de quem somou o intercepto em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A linear regression estimated a family's monthly leisure expenditure y (in thousands of BRL) as a function of monthly income x (in thousands of BRL): ŷ = 8 + 0.7x. At what income is the predicted expenditure 43?",
+          "options": [
+            "35",
+            "72.86",
+            "61.43",
+            "50"
+          ],
+          "explanation": "Solution: 8 + 0.7x = 43 → x = (43 − 8)/0.7 = 50. The correct value is 50. The other values arise from common reasoning errors: 61.43 results from dividing expenditure by the coefficient without subtracting the intercept; 35 results from subtracting the intercept without dividing by the coefficient; 72.86 results from adding the intercept instead of subtracting it. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una regresión lineal estimó el gasto mensual y en ocio (en miles de R$) en función de la renta mensual x (en miles de R$) de una familia: ŷ = 8 + 0,7x. ¿Para qué renta es 43 el gasto previsto?",
+          "options": [
+            "35",
+            "72,86",
+            "61,43",
+            "50"
+          ],
+          "explanation": "Resolución: 8 + 0,7x = 43 → x = (43 − 8)/0,7 = 50. El valor correcto es 50. Los demás valores proceden de errores comunes de razonamiento: 61,43 resulta de dividir el gasto por el coeficiente sin descontar la ordenada en el origen; 35 resulta de descontarla sin dividir por el coeficiente; 72,86 resulta de sumarla en lugar de restarla. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7c391f35-4eb6-d20b-5b06-7f839908c610",
+      "source_hash": "f6e5b8cf52f925214182c0d1e3314fa8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma urna é escolhida ao acaso, com probabilidade 1/3 para a urna I e 2/3 para a urna II. A urna I tem 4 bolas vermelhas e 6 brancas; a urna II tem 3 vermelhas e 2 brancas. Uma bola é retirada da urna escolhida e é vermelha. A probabilidade de que tenha saído da urna I é:",
+        "options": [
+          "33,3%, pois foi mantida a probabilidade inicial de escolher a urna I, sem usar a cor observada",
+          "40%, pois foi usada a probabilidade de vermelha dentro da urna I, sem ponderar pela escolha da urna",
+          "25%, pois (1/3 × 0,4) = 0,1333 é dividido pela probabilidade total de vermelha, 0,5333",
+          "13,3%, pois foi usada somente a probabilidade conjunta, sem dividir pela probabilidade total de vermelha"
+        ],
+        "explanation": "Pela probabilidade total, P(vermelha) = (1/3)(0,4) + (2/3)(0,6) = 0,1333 + 0,4 = 0,5333. Por Bayes, P(I | vermelha) = 0,1333/0,5333 = 0,25. O valor 40% é P(vermelha | I), condição trocada. O valor 33,3% é a probabilidade a priori da urna I: a informação da cor foi ignorada. O valor 13,3% é a probabilidade conjunta (urna I e vermelha), que ainda precisa ser normalizada pelo total de vermelhas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn is selected at random, with probability 1/3 for urn I and 2/3 for urn II. Urn I contains 4 red and 6 white balls; urn II contains 3 red and 2 white balls. A ball drawn from the selected urn is red. The probability that it came from urn I is:",
+          "options": [
+            "33.3%, because the initial probability of selecting urn I was retained without using the observed color",
+            "40%, because the probability of red within urn I was used without weighting by the urn selection",
+            "25%, because (1/3 × 0.4) = 0.1333 is divided by the total probability of red, 0.5333",
+            "13.3%, because only the joint probability was used, without dividing by the total probability of red"
+          ],
+          "explanation": "By total probability, P(red) = (1/3)(0.4) + (2/3)(0.6) = 0.1333 + 0.4 = 0.5333. By Bayes' theorem, P(I | red) = 0.1333/0.5333 = 0.25. The value 40% is P(red | I), reversing the condition. The value 33.3% is the prior probability of urn I, ignoring the color information. The value 13.3% is the joint probability (urn I and red), which still needs to be normalized by the total probability of red."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se elige una urna al azar, con probabilidad 1/3 para la urna I y 2/3 para la urna II. La urna I contiene 4 bolas rojas y 6 blancas; la urna II contiene 3 rojas y 2 blancas. Se extrae una bola de la urna elegida y es roja. La probabilidad de que proceda de la urna I es:",
+          "options": [
+            "33,3%, pues se mantuvo la probabilidad inicial de elegir la urna I sin utilizar el color observado",
+            "40%, pues se utilizó la probabilidad de roja dentro de la urna I sin ponderar por la elección de urna",
+            "25%, pues (1/3 × 0,4) = 0,1333 se divide por la probabilidad total de roja, 0,5333",
+            "13,3%, pues se utilizó únicamente la probabilidad conjunta, sin dividir por la probabilidad total de roja"
+          ],
+          "explanation": "Por la probabilidad total, P(roja) = (1/3)(0,4) + (2/3)(0,6) = 0,1333 + 0,4 = 0,5333. Por Bayes, P(I | roja) = 0,1333/0,5333 = 0,25. El 40% es P(roja | I), con la condición invertida. El 33,3% es la probabilidad a priori de la urna I: se ignoró la información del color. El 13,3% es la probabilidad conjunta (urna I y roja), que aún debe normalizarse por la probabilidad total de roja."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "913f337c-c450-ca73-294e-49742a418832",
+      "source_hash": "30bac9e350f0a56ecad46eb05d49b47b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes, todas iguais ao tato. Retirando uma bola ao acaso, qual é a probabilidade de ela não ser vermelha?",
+        "options": [
+          "1/2",
+          "7/10",
+          "7/3",
+          "3/10"
+        ],
+        "explanation": "Há 7 bolas não vermelhas em 10: P = 7/10. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 3/10 é a probabilidade de sair vermelha; 1/2 compara só azuis com as demais, ignorando as verdes; 7/3 é uma razão entre 7 e 3, e não uma probabilidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 5 blue, 3 red and 2 green balls, all identical to the touch. If one ball is drawn at random, what is the probability that it is not red?",
+          "options": [
+            "1/2",
+            "7/10",
+            "7/3",
+            "3/10"
+          ],
+          "explanation": "There are 7 non-red balls out of 10: P = 7/10. Always check the unit and interpretation before choosing. Why the others are wrong: 3/10 is the probability of drawing red; 1/2 compares only blue balls with the others, ignoring green as a favorable outcome; 7/3 is a ratio between 7 and 3, not a probability."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 5 bolas azules, 3 rojas y 2 verdes, todas iguales al tacto. Si se extrae una bola al azar, ¿cuál es la probabilidad de que no sea roja?",
+          "options": [
+            "1/2",
+            "7/10",
+            "7/3",
+            "3/10"
+          ],
+          "explanation": "Hay 7 bolas no rojas de un total de 10: P = 7/10. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 3/10 es la probabilidad de extraer roja; 1/2 compara solo las azules con las demás, ignorando las verdes como favorables; 7/3 es una razón entre 7 y 3, no una probabilidad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "92ebfeda-bb3f-62ae-a246-7d446a5f4f1b",
+      "source_hash": "8120f8a1ea498074216b1db188b34c90",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma amostra de 20.000 baterias, as durações seguem aproximadamente uma distribuição normal de média 20 h e desvio padrão 2 h. Usando a regra empírica (68% a 1 desvio, 95% a 2 desvios e 99,7% a 3 desvios), quantas baterias têm valores acima de 26 h?",
+        "options": [
+          "60",
+          "30",
+          "19.970",
+          "9.970"
+        ],
+        "explanation": "Resolução: Fora de μ ± 3σ ficam 0,3%, divididos entre duas caudas simétricas: (0,3%/2) de 20.000 = 30. O valor correto é 30. Os demais valores vêm de erros comuns de raciocínio: 60 resulta de quem informou os elementos fora do intervalo central, sem dividir entre as duas caudas; 9.970 resulta de quem considerou apenas metade do intervalo central (de μ até μ + kσ); 19.970 resulta de quem informou os elementos abaixo do limite superior (incluindo toda a cauda esquerda). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a sample of 20,000 batteries, lifetimes follow an approximately normal distribution with mean 20 h and standard deviation 2 h. Using the empirical rule (68% within 1 standard deviation, 95% within 2 and 99.7% within 3), how many batteries have lifetimes above 26 h?",
+          "options": [
+            "60",
+            "30",
+            "19,970",
+            "9,970"
+          ],
+          "explanation": "Solution: Outside μ ± 3σ are 0.3%, split between two symmetric tails: (0.3%/2) of 20,000 = 30. The correct value is 30. The other values arise from common reasoning errors: 60 results from reporting all observations outside the central interval without dividing between the two tails; 9,970 results from considering only half the central interval (from μ to μ + kσ); 19,970 results from reporting observations below the upper limit (including the entire left tail). Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una muestra de 20.000 baterías, las duraciones siguen aproximadamente una distribución normal de media 20 h y desviación estándar 2 h. Utilizando la regla empírica (68% a 1 desviación, 95% a 2 y 99,7% a 3), ¿cuántas baterías tienen duraciones superiores a 26 h?",
+          "options": [
+            "60",
+            "30",
+            "19.970",
+            "9.970"
+          ],
+          "explanation": "Resolución: Fuera de μ ± 3σ queda el 0,3%, dividido entre dos colas simétricas: (0,3%/2) de 20.000 = 30. El valor correcto es 30. Los demás valores proceden de errores comunes de razonamiento: 60 resulta de indicar los elementos fuera del intervalo central sin repartirlos entre las dos colas; 9.970 resulta de considerar solo la mitad del intervalo central (de μ a μ + kσ); 19.970 resulta de indicar los elementos por debajo del límite superior (incluida toda la cola izquierda). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a879b3a8-0121-5ee7-924d-09cbd053a334",
+      "source_hash": "6e29025ceeff3a8fa0b265317cb2d853",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um curso calcula a nota final como média ponderada de três avaliações, com pesos 2, 3 e 5, nessa ordem. Um aluno obteve 6, 8 e 9, nessa ordem. Sua nota final é:",
+        "options": [
+          "7,2, obtida aplicando os pesos na ordem inversa, 5, 3 e 2, às notas 6, 8 e 9",
+          "8,1, soma dos produtos nota × peso, 81, dividida pela soma dos pesos, 10",
+          "7,7, obtida pela média aritmética simples das três notas, sem considerar os pesos",
+          "7,9, obtida aplicando os pesos 3, 2 e 5 às notas, com os dois primeiros trocados"
+        ],
+        "explanation": "Na média ponderada, cada valor é multiplicado pelo seu peso e a soma dos produtos é dividida pela soma dos pesos: (6·2 + 8·3 + 9·5)/10 = (12 + 24 + 45)/10 = 8,1. A média simples (7,7) trata todas as provas como igualmente importantes, o que contraria o enunciado. Os resultados 7,2 e 7,9 vêm de associar pesos às notas erradas (ordem invertida e troca dos dois primeiros), o que desloca a média para baixo porque a maior nota tem o maior peso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A course calculates the final grade as the weighted mean of three assessments, with weights 2, 3 and 5, respectively. A student scored 6, 8 and 9, respectively. The student's final grade is:",
+          "options": [
+            "7.2, obtained by applying the weights in reverse order, 5, 3 and 2, to grades 6, 8 and 9",
+            "8.1, the sum of grade × weight products, 81, divided by the sum of the weights, 10",
+            "7.7, obtained from the simple arithmetic mean of the three grades, ignoring the weights",
+            "7.9, obtained by applying weights 3, 2 and 5 to the grades, with the first two swapped"
+          ],
+          "explanation": "In a weighted mean, each value is multiplied by its weight and the sum of the products is divided by the sum of the weights: (6·2 + 8·3 + 9·5)/10 = (12 + 24 + 45)/10 = 8.1. The simple mean (7.7) treats all assessments as equally important, contrary to the question. The results 7.2 and 7.9 arise from assigning weights to the wrong grades (reversing their order or swapping the first two), lowering the mean because the highest grade has the greatest weight."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un curso calcula la nota final como media ponderada de tres evaluaciones, con pesos 2, 3 y 5, en ese orden. Un alumno obtuvo 6, 8 y 9, en ese orden. Su nota final es:",
+          "options": [
+            "7,2, obtenida aplicando los pesos en orden inverso, 5, 3 y 2, a las notas 6, 8 y 9",
+            "8,1, suma de los productos nota × peso, 81, dividida por la suma de los pesos, 10",
+            "7,7, obtenida mediante la media aritmética simple de las tres notas, sin considerar los pesos",
+            "7,9, obtenida aplicando los pesos 3, 2 y 5 a las notas, intercambiando los dos primeros"
+          ],
+          "explanation": "En la media ponderada, cada valor se multiplica por su peso y la suma de los productos se divide por la suma de los pesos: (6·2 + 8·3 + 9·5)/10 = (12 + 24 + 45)/10 = 8,1. La media simple (7,7) trata todas las evaluaciones como igualmente importantes, en contra del enunciado. Los resultados 7,2 y 7,9 provienen de asociar los pesos a las notas equivocadas (orden inverso e intercambio de los dos primeros), lo que reduce la media porque la nota más alta tiene el mayor peso."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a87c010e-64f7-fa7d-a29d-75078aa93404",
+      "source_hash": "b0357308d6753e3b1d456b248eeb55c4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um estudo, P(A) = 0,40, P(B) = 0,50 e P(A ∩ B) = 0,20. Qual é o valor de P(A | B), a probabilidade de A dado B?",
+        "options": [
+          "0,50",
+          "0,20",
+          "0,40",
+          "0,70"
+        ],
+        "explanation": "P(A|B) = P(A∩B)/P(B) = 0,20/0,50 = 0,40. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 0,50 é P(B|A), com o denominador trocado; 0,20 é P(A∩B), sem dividir por P(B); 0,70 é P(A∪B), outra grandeza."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a study, P(A) = 0.40, P(B) = 0.50 and P(A ∩ B) = 0.20. What is P(A | B), the probability of A given B?",
+          "options": [
+            "0.50",
+            "0.20",
+            "0.40",
+            "0.70"
+          ],
+          "explanation": "P(A|B) = P(A∩B)/P(B) = 0.20/0.50 = 0.40. Always check the unit and interpretation before choosing. Why the others are wrong: 0.50 is P(B|A), with the denominator reversed; 0.20 is P(A∩B), without dividing by P(B); 0.70 is P(A∪B), a different quantity."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un estudio, P(A) = 0,40, P(B) = 0,50 y P(A ∩ B) = 0,20. ¿Cuál es el valor de P(A | B), la probabilidad de A dado B?",
+          "options": [
+            "0,50",
+            "0,20",
+            "0,40",
+            "0,70"
+          ],
+          "explanation": "P(A|B) = P(A∩B)/P(B) = 0,20/0,50 = 0,40. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 0,50 es P(B|A), con el denominador intercambiado; 0,20 es P(A∩B), sin dividir por P(B); 0,70 es P(A∪B), otra magnitud."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "bc700289-73c5-ea19-e756-79524c910f2a",
+      "source_hash": "c290cd30f7528e32be4a3851edfc56d0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma prefeitura quer estimar a proporção dos moradores de uma cidade de 200 mil habitantes que apoia a construção de uma ponte. Qual dos planos de coleta produz, em princípio, a amostra mais representativa da população?",
+        "options": [
+          "Entrevistar 1.500 moradores escolhidos entre os vizinhos da obra, por serem os mais afetados por ela",
+          "Sortear 1.500 endereços ao acaso no cadastro de imóveis do município e entrevistar um morador de cada",
+          "Entrevistar 1.500 pessoas que passam, num sábado à tarde, pela entrada do maior shopping da cidade",
+          "Divulgar um link de enquete em redes sociais e usar as 1.500 primeiras respostas voluntárias recebidas"
+        ],
+        "explanation": "A representatividade vem do sorteio: se todos os moradores têm chance conhecida de entrar, o acaso evita o viés de seleção, e o cadastro de imóveis cobre a cidade toda. A coleta no shopping atinge só quem frequenta aquele local e horário. Já a enquete voluntária reúne quem tem acesso e interesse em responder (autosseleção). Por fim, entrevistar apenas vizinhos da obra reflete a opinião de um grupo específico e não da cidade inteira, mesmo com 1.500 respostas: tamanho grande não corrige viés."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipal government wants to estimate the proportion of residents of a city of 200,000 inhabitants who support building a bridge. Which data collection plan would in principle produce the most representative sample?",
+          "options": [
+            "Interview 1,500 residents selected from neighbors of the construction site, as they are most affected",
+            "Randomly select 1,500 addresses from the municipal property register and interview one resident at each",
+            "Interview 1,500 people passing the entrance to the city's largest shopping mall on a Saturday afternoon",
+            "Share a survey link on social media and use the first 1,500 voluntary responses received"
+          ],
+          "explanation": "Representativeness comes from random selection: if all residents have a known chance of inclusion, random selection avoids selection bias, and the property register covers the entire city. Collection at the mall reaches only people who visit that place at that time. A voluntary survey gathers those with access and an interest in responding (self-selection). Finally, interviewing only neighbors of the construction site reflects the views of a particular group, not the entire city, even with 1,500 responses: a large sample does not correct bias."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un ayuntamiento quiere estimar la proporción de habitantes de una ciudad de 200 mil habitantes que apoya la construcción de un puente. ¿Cuál de los planes de recogida de datos produce, en principio, la muestra más representativa de la población?",
+          "options": [
+            "Entrevistar a 1.500 residentes elegidos entre los vecinos de la obra, por ser los más afectados",
+            "Sortear 1.500 direcciones al azar en el registro de inmuebles del municipio y entrevistar a un residente de cada una",
+            "Entrevistar a 1.500 personas que pasan, un sábado por la tarde, por la entrada del mayor centro comercial de la ciudad",
+            "Difundir un enlace de encuesta en redes sociales y utilizar las primeras 1.500 respuestas voluntarias recibidas"
+          ],
+          "explanation": "La representatividad proviene del sorteo: si todos los residentes tienen una probabilidad conocida de inclusión, el azar evita el sesgo de selección y el registro de inmuebles abarca toda la ciudad. La recogida en el centro comercial solo alcanza a quienes frecuentan ese lugar a esa hora. La encuesta voluntaria reúne a quienes tienen acceso e interés en responder (autoselección). Por último, entrevistar solo a vecinos de la obra refleja la opinión de un grupo específico y no de toda la ciudad, aun con 1.500 respuestas: un tamaño grande no corrige el sesgo."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Amostragem por endereço exige seleção aleatória do morador e eventual ponderação pelo tamanho do domicílio; sorteio não elimina todo viés.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "bf9f9f79-3171-c734-5549-799f0866283d",
+      "source_hash": "dac867cc2f35f2862e9578e879f42181",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma tabela de frequências de idades de 100 pessoas mostra: 0 a 10 anos: 12 pessoas; 10 a 20 anos: 28 pessoas; 20 a 30 anos: 40 pessoas; 30 a 40 anos: 20 pessoas (cada classe inclui o limite inferior e exclui o superior). Qual é a porcentagem de pessoas com menos de 30 anos?",
+        "options": [
+          "20%",
+          "68%",
+          "80%",
+          "40%"
+        ],
+        "explanation": "Menos de 30 anos: 12+28+40 = 80 pessoas em 100, ou seja, 80%. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 40% considera só a classe 20 a 30; 20% é a porcentagem da última classe (30 a 40); 68% soma apenas as duas classes centrais (28+40)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A frequency table of the ages of 100 people shows: 0 to 10 years: 12 people; 10 to 20: 28; 20 to 30: 40; 30 to 40: 20 (each class includes its lower limit and excludes its upper limit). What percentage of people are under 30?",
+          "options": [
+            "20%",
+            "68%",
+            "80%",
+            "40%"
+          ],
+          "explanation": "Under 30: 12+28+40 = 80 people out of 100, or 80%. Always check the unit and interpretation before choosing. Why the others are wrong: 40% considers only the 20 to 30 class; 20% is the percentage in the last class (30 to 40); 68% adds only the two middle classes (28+40)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tabla de frecuencias de edades de 100 personas muestra: 0 a 10 años: 12 personas; 10 a 20: 28; 20 a 30: 40; 30 a 40: 20 (cada clase incluye el límite inferior y excluye el superior). ¿Qué porcentaje de personas tiene menos de 30 años?",
+          "options": [
+            "20%",
+            "68%",
+            "80%",
+            "40%"
+          ],
+          "explanation": "Menores de 30 años: 12+28+40 = 80 personas de 100, es decir, 80%. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 40% considera solo la clase de 20 a 30; 20% es el porcentaje de la última clase (30 a 40); 68% suma únicamente las dos clases centrales (28+40)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c246e500-1336-1126-2ea6-2893a6be0d1b",
+      "source_hash": "1717941106ac4f00719e11df8d9e9319",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma amostra de 18.000 pacotes, as massas seguem aproximadamente uma distribuição normal de média 500 g e desvio padrão 5 g. Usando a regra empírica (68% a 1 desvio, 95% a 2 desvios e 99,7% a 3 desvios), quantos pacotes têm valores entre 495 g e 505 g?",
+        "options": [
+          "6.120",
+          "17.100",
+          "5.760",
+          "12.240"
+        ],
+        "explanation": "Resolução: O intervalo vai de μ − 1σ a μ + 1σ: 68% de 18.000 = 12.240. O valor correto é 12.240. Os demais valores vêm de erros comuns de raciocínio: 5.760 resulta de quem informou os elementos fora do intervalo central (complementar); 6.120 resulta de quem considerou apenas metade do intervalo central; 17.100 resulta de quem usou a porcentagem de outro número de desvios padrão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a sample of 18,000 packages, masses follow an approximately normal distribution with mean 500 g and standard deviation 5 g. Using the empirical rule (68% within 1 standard deviation, 95% within 2 and 99.7% within 3), how many packages have masses between 495 g and 505 g?",
+          "options": [
+            "6,120",
+            "17,100",
+            "5,760",
+            "12,240"
+          ],
+          "explanation": "Solution: The interval extends from μ − 1σ to μ + 1σ: 68% of 18,000 = 12,240. The correct value is 12,240. The other values arise from common reasoning errors: 5,760 results from reporting observations outside the central interval (the complement); 6,120 results from considering only half the central interval; 17,100 results from using the percentage for a different number of standard deviations. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una muestra de 18.000 paquetes, las masas siguen aproximadamente una distribución normal de media 500 g y desviación estándar 5 g. Utilizando la regla empírica (68% a 1 desviación, 95% a 2 y 99,7% a 3), ¿cuántos paquetes tienen masas entre 495 g y 505 g?",
+          "options": [
+            "6.120",
+            "17.100",
+            "5.760",
+            "12.240"
+          ],
+          "explanation": "Resolución: El intervalo va de μ − 1σ a μ + 1σ: 68% de 18.000 = 12.240. El valor correcto es 12.240. Los demás valores proceden de errores comunes de razonamiento: 5.760 resulta de indicar los elementos fuera del intervalo central (complementario); 6.120 resulta de considerar solo la mitad del intervalo central; 17.100 resulta de utilizar el porcentaje de otro número de desviaciones estándar. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c70ac68a-7526-6ef4-5939-50132ee8877b",
+      "source_hash": "e4c8b15dbea47231e87d4dceeb78e367",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma amostra de 2.000 adultos, as alturas seguem aproximadamente uma distribuição normal de média 170 cm e desvio padrão 10 cm. Usando a regra empírica (68% a 1 desvio, 95% a 2 desvios e 99,7% a 3 desvios), quantos adultos têm valores acima de 180 cm?",
+        "options": [
+          "1.680",
+          "640",
+          "680",
+          "320"
+        ],
+        "explanation": "Resolução: Fora de μ ± 1σ ficam 32,0%, divididos entre duas caudas simétricas: (32,0%/2) de 2.000 = 320. O valor correto é 320. Os demais valores vêm de erros comuns de raciocínio: 640 resulta de quem informou os elementos fora do intervalo central, sem dividir entre as duas caudas; 680 resulta de quem considerou apenas metade do intervalo central (de μ até μ + kσ); 1.680 resulta de quem informou os elementos abaixo do limite superior (incluindo toda a cauda esquerda). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a sample of 2,000 adults, heights follow an approximately normal distribution with mean 170 cm and standard deviation 10 cm. Using the empirical rule (68% within 1 standard deviation, 95% within 2 and 99.7% within 3), how many adults are taller than 180 cm?",
+          "options": [
+            "1,680",
+            "640",
+            "680",
+            "320"
+          ],
+          "explanation": "Solution: Outside μ ± 1σ are 32.0%, split between two symmetric tails: (32.0%/2) of 2,000 = 320. The correct value is 320. The other values arise from common reasoning errors: 640 results from reporting all observations outside the central interval without dividing between the two tails; 680 results from considering only half the central interval (from μ to μ + kσ); 1,680 results from reporting observations below the upper limit (including the entire left tail). Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una muestra de 2.000 adultos, las estaturas siguen aproximadamente una distribución normal de media 170 cm y desviación estándar 10 cm. Utilizando la regla empírica (68% a 1 desviación, 95% a 2 y 99,7% a 3), ¿cuántos adultos tienen estaturas superiores a 180 cm?",
+          "options": [
+            "1.680",
+            "640",
+            "680",
+            "320"
+          ],
+          "explanation": "Resolución: Fuera de μ ± 1σ queda el 32,0%, dividido entre dos colas simétricas: (32,0%/2) de 2.000 = 320. El valor correcto es 320. Los demás valores proceden de errores comunes de razonamiento: 640 resulta de indicar los elementos fuera del intervalo central sin repartirlos entre las dos colas; 680 resulta de considerar solo la mitad del intervalo central (de μ a μ + kσ); 1.680 resulta de indicar los elementos por debajo del límite superior (incluida toda la cola izquierda). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d7afc403-75dd-eb03-dd3f-13e2f702c374",
+      "source_hash": "62541d6876c891562ac4610e31da1eaa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "As notas de um exame seguem uma distribuição normal com média 500 e desvio padrão 100. Sabendo que a probabilidade acumulada Φ(1,5) = 0,9332, qual é a porcentagem aproximada de candidatos com nota acima de 650?",
+        "options": [
+          "13,36%, pois a cauda de 6,68% foi duplicada, como se a pergunta fosse bilateral",
+          "6,68%, pois z = (650 − 500)/100 = 1,5 e a cauda superior é 1 − 0,9332",
+          "1,5%, pois o valor padronizado z foi lido diretamente como porcentagem",
+          "93,32%, pois foi tomada a probabilidade acumulada abaixo de 650, e não a acima"
+        ],
+        "explanation": "Padronizando, z = (650 − 500)/100 = 1,5. A tabela dá P(Z ≤ 1,5) = 0,9332, e a probabilidade de superar 650 é a cauda superior: 1 − 0,9332 = 0,0668, ou 6,68%. Os 93,32% correspondem à nota abaixo de 650. Os 13,36% somariam as duas caudas (abaixo de 350 e acima de 650), mas a pergunta é unilateral. O 1,5 é o escore z, uma medida em desvios padrão, e não uma porcentagem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Exam scores follow a normal distribution with mean 500 and standard deviation 100. Given the cumulative probability Φ(1.5) = 0.9332, approximately what percentage of candidates score above 650?",
+          "options": [
+            "13.36%, because the 6.68% tail was doubled as if the question were two-sided",
+            "6.68%, because z = (650 − 500)/100 = 1.5 and the upper tail is 1 − 0.9332",
+            "1.5%, because the standardized value z was read directly as a percentage",
+            "93.32%, because the cumulative probability below 650 was used rather than that above it"
+          ],
+          "explanation": "Standardizing, z = (650 − 500)/100 = 1.5. The table gives P(Z ≤ 1.5) = 0.9332, and the probability of exceeding 650 is the upper tail: 1 − 0.9332 = 0.0668, or 6.68%. The 93.32% corresponds to scores below 650. The 13.36% would add both tails (below 350 and above 650), but the question is one-sided. The 1.5 is the z-score, a measure in standard deviations, not a percentage."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las notas de un examen siguen una distribución normal de media 500 y desviación estándar 100. Sabiendo que la probabilidad acumulada Φ(1,5) = 0,9332, ¿qué porcentaje aproximado de candidatos obtiene una nota superior a 650?",
+          "options": [
+            "13,36%, pues se duplicó la cola del 6,68%, como si la pregunta fuera bilateral",
+            "6,68%, pues z = (650 − 500)/100 = 1,5 y la cola superior es 1 − 0,9332",
+            "1,5%, pues se interpretó el valor tipificado z directamente como porcentaje",
+            "93,32%, pues se tomó la probabilidad acumulada por debajo de 650 y no la superior"
+          ],
+          "explanation": "Tipificando, z = (650 − 500)/100 = 1,5. La tabla da P(Z ≤ 1,5) = 0,9332, y la probabilidad de superar 650 es la cola superior: 1 − 0,9332 = 0,0668, o 6,68%. El 93,32% corresponde a notas inferiores a 650. El 13,36% sumaría ambas colas (por debajo de 350 y por encima de 650), pero la pregunta es unilateral. El 1,5 es la puntuación z, una medida en desviaciones estándar, no un porcentaje."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "db5c1254-92b7-02fc-dcb1-3d34a80dce96",
+      "source_hash": "bb62c2c588121feb2576bfd39581180c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um conjunto de dados tem média 20 e desvio padrão 4. Cada valor é multiplicado por 3 e, em seguida, aumentado de 10 unidades. O desvio padrão do novo conjunto é:",
+        "options": [
+          "36, pois o desvio padrão passa a ser multiplicado por 3 ao quadrado, ou seja, por 9",
+          "4, pois o desvio padrão é sempre preservado por qualquer transformação linear dos dados",
+          "22, pois a transformação 3x + 10 também se aplica ao desvio padrão, dando 3 × 4 + 10",
+          "12, pois o fator 3 multiplica o desvio padrão e a soma de 10 só desloca os valores"
+        ],
+        "explanation": "Para y = a·x + b, a média vira a·média + b, mas o desvio padrão vira |a|·desvio: a constante somada desloca todos os valores igualmente e não muda a distância entre eles. Logo, o novo desvio é 3 × 4 = 12. O valor 22 aplica também a soma de 10 ao desvio, o que é o erro de tratá-lo como média. O valor 4 ignora o fator multiplicativo, que estica a escala. O valor 36 confunde com a variância, que é multiplicada por a² (9), enquanto o desvio é multiplicado só por a."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A data set has mean 20 and standard deviation 4. Each value is multiplied by 3 and then increased by 10 units. The standard deviation of the new data set is:",
+          "options": [
+            "36, because the standard deviation is multiplied by 3 squared, i.e., by 9",
+            "4, because standard deviation is always preserved under any linear transformation",
+            "22, because the transformation 3x + 10 also applies to the standard deviation, giving 3 × 4 + 10",
+            "12, because the factor 3 multiplies the standard deviation and adding 10 merely shifts the values"
+          ],
+          "explanation": "For y = a·x + b, the mean becomes a·mean + b, but the standard deviation becomes |a|·standard deviation: the added constant shifts all values equally without changing the distances between them. Thus the new standard deviation is 3 × 4 = 12. The value 22 also adds 10 to the standard deviation, incorrectly treating it like the mean. The value 4 ignores the multiplicative factor that stretches the scale. The value 36 confuses standard deviation with variance, which is multiplied by a² (9), whereas the standard deviation is multiplied only by a."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un conjunto de datos tiene media 20 y desviación estándar 4. Cada valor se multiplica por 3 y después se aumenta en 10 unidades. La desviación estándar del nuevo conjunto es:",
+          "options": [
+            "36, pues la desviación estándar se multiplica por 3 al cuadrado, es decir, por 9",
+            "4, pues la desviación estándar siempre se conserva con cualquier transformación lineal de los datos",
+            "22, pues la transformación 3x + 10 también se aplica a la desviación estándar, dando 3 × 4 + 10",
+            "12, pues el factor 3 multiplica la desviación estándar y sumar 10 solo desplaza los valores"
+          ],
+          "explanation": "Para y = a·x + b, la media pasa a ser a·media + b, pero la desviación estándar pasa a ser |a|·desviación: la constante sumada desplaza todos los valores por igual y no cambia la distancia entre ellos. Por tanto, la nueva desviación es 3 × 4 = 12. El valor 22 aplica también la suma de 10 a la desviación, tratándola erróneamente como media. El valor 4 ignora el factor multiplicativo, que estira la escala. El valor 36 confunde con la varianza, que se multiplica por a² (9), mientras que la desviación se multiplica solo por a."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "de061aca-1cac-b941-576f-6b362fbd8339",
+      "source_hash": "f3767e0fac553d8e980116f4b1d41d5c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um grupo de 200 pessoas, há 120 mulheres e 80 homens. Entre as mulheres, 30 fumam; entre os homens, 20 fumam. Uma pessoa fumante é sorteada. Qual é a probabilidade de ser mulher?",
+        "options": [
+          "25%, pois 30 mulheres foram divididas pelas 120 mulheres, o que dá a probabilidade de fumar dado ser mulher",
+          "15%, pois as 30 mulheres fumantes foram divididas pelas 200 pessoas do grupo todo",
+          "40%, pois foi calculada a probabilidade de o fumante sorteado ser homem, 20 em 50",
+          "60%, pois há 30 mulheres entre os 50 fumantes do grupo"
+        ],
+        "explanation": "A condição \"é fumante\" restringe o espaço amostral aos 30 + 20 = 50 fumantes. Entre eles, 30 são mulheres, então P(mulher | fumante) = 30/50 = 60%. O valor 25% inverte a condição (fumar dado ser mulher). O valor 15% é a probabilidade conjunta (fumante e mulher) sobre o total, sem restringir ao grupo dos fumantes. O valor 40% é a probabilidade do evento complementar, ser homem entre os fumantes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A group of 200 people includes 120 women and 80 men. Among the women, 30 smoke; among the men, 20 smoke. A smoker is selected at random. What is the probability that this person is a woman?",
+          "options": [
+            "25%, because the 30 women were divided by the 120 women, giving the probability of smoking given that the person is a woman",
+            "15%, because the 30 women who smoke were divided by all 200 people in the group",
+            "40%, because the probability that the selected smoker is a man was calculated, 20 out of 50",
+            "60%, because there are 30 women among the group's 50 smokers"
+          ],
+          "explanation": "The condition \"is a smoker\" restricts the sample space to the 30 + 20 = 50 smokers. Among them, 30 are women, so P(woman | smoker) = 30/50 = 60%. The value 25% reverses the condition (smoking given that the person is a woman). The value 15% is the joint probability (smoker and woman) over the entire group, without restricting to smokers. The value 40% is the probability of the complementary event, being a man among smokers."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un grupo de 200 personas hay 120 mujeres y 80 hombres. Entre las mujeres, 30 fuman; entre los hombres, 20 fuman. Se elige al azar a una persona fumadora. ¿Cuál es la probabilidad de que sea mujer?",
+          "options": [
+            "25%, pues se dividieron las 30 mujeres entre las 120 mujeres, obteniendo la probabilidad de fumar dado que se es mujer",
+            "15%, pues se dividieron las 30 mujeres fumadoras entre las 200 personas del grupo",
+            "40%, pues se calculó la probabilidad de que la persona fumadora elegida fuera hombre, 20 de 50",
+            "60%, pues hay 30 mujeres entre las 50 personas fumadoras del grupo"
+          ],
+          "explanation": "La condición «es fumadora» restringe el espacio muestral a las 30 + 20 = 50 personas fumadoras. Entre ellas, 30 son mujeres, por lo que P(mujer | fumadora) = 30/50 = 60%. El 25% invierte la condición (fumar dado que se es mujer). El 15% es la probabilidad conjunta (fumadora y mujer) respecto del total, sin restringirse al grupo de fumadores. El 40% es la probabilidad del evento complementario, ser hombre entre los fumadores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e298ac24-df46-9c94-1c83-f488c193afaa",
+      "source_hash": "baa212921bee96e16f50b63d74c7a194",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um posto de atendimento, cinco clientes esperaram, em minutos: 10, 15, 9, 18 e 8. Qual foi o tempo médio de espera?",
+        "options": [
+          "10 minutos, que é o valor central dos tempos quando colocados em ordem crescente",
+          "60 minutos, que é a soma de todos os tempos sem dividir pelo número de clientes",
+          "13 minutos, que é o ponto médio entre o menor e o maior dos tempos observados",
+          "12 minutos, pois a soma dos tempos, 60, é dividida pelos 5 clientes"
+        ],
+        "explanation": "A média aritmética é a soma dos valores dividida pelo número de observações: (10 + 15 + 9 + 18 + 8)/5 = 60/5 = 12 minutos. O valor 10 minutos é a mediana (central na ordem 8, 9, 10, 15, 18), outra medida de posição, que não pede para somar. O valor 60 é só a soma, faltando dividir por 5. O valor 13 é o ponto médio entre extremos, (8 + 18)/2, que depende apenas de dois dados e ignora os demais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "At a service center, five customers waited for the following times in minutes: 10, 15, 9, 18 and 8. What was the average waiting time?",
+          "options": [
+            "10 minutes, the middle value when the times are arranged in ascending order",
+            "60 minutes, the sum of all times without dividing by the number of customers",
+            "13 minutes, the midpoint between the smallest and largest observed times",
+            "12 minutes, because the sum of the times, 60, is divided by the 5 customers"
+          ],
+          "explanation": "The arithmetic mean is the sum of the values divided by the number of observations: (10 + 15 + 9 + 18 + 8)/5 = 60/5 = 12 minutes. The value 10 minutes is the median (the middle of 8, 9, 10, 15, 18), another measure of location that does not require summation. The value 60 is only the sum, without dividing by 5. The value 13 is the midpoint between extremes, (8 + 18)/2, which depends on only two observations and ignores the others."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un centro de atención, cinco clientes esperaron, en minutos: 10, 15, 9, 18 y 8. ¿Cuál fue el tiempo medio de espera?",
+          "options": [
+            "10 minutos, valor central de los tiempos al ordenarlos de menor a mayor",
+            "60 minutos, suma de todos los tiempos sin dividir por el número de clientes",
+            "13 minutos, punto medio entre el menor y el mayor tiempo observado",
+            "12 minutos, pues la suma de los tiempos, 60, se divide por los 5 clientes"
+          ],
+          "explanation": "La media aritmética es la suma de los valores dividida por el número de observaciones: (10 + 15 + 9 + 18 + 8)/5 = 60/5 = 12 minutos. El valor 10 minutos es la mediana (central en el orden 8, 9, 10, 15, 18), otra medida de posición que no requiere sumar. El valor 60 es solo la suma, sin dividir por 5. El valor 13 es el punto medio entre extremos, (8 + 18)/2, que depende únicamente de dos datos e ignora los demás."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e631eda1-da56-7945-1b7f-7e8e1eeb16f4",
+      "source_hash": "45fa9c7ee2a51a0a2b379ca12003f585",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma pesquisa com amostra aleatória simples de 400 pessoas, metade responde \"sim\". Usando z = 1,96 e a fórmula z · √(p(1 − p)/n) para a proporção, a margem de erro, em pontos percentuais, é de aproximadamente:",
+        "options": [
+          "9,8, pois foi tomada a amplitude total do intervalo, de uma ponta à outra, em vez da margem",
+          "98, pois foi omitida a divisão por √400 = 20 e usado apenas 1,96 × 0,5",
+          "0,12, pois foi usado p(1 − p)/n sem extrair a raiz quadrada",
+          "4,9, pois 1,96 × √(0,25/400) = 1,96 × 0,025 = 0,049"
+        ],
+        "explanation": "Com p = 0,5 e n = 400, o erro padrão da proporção é √(0,25/400) = 0,025, e a margem é 1,96 × 0,025 = 0,049, ou 4,9 pontos percentuais. Omitir √n deixa 0,98, ou 98 pontos, impossível para uma pesquisa com 400 pessoas. Sem a raiz, 1,96 × 0,25/400 ≈ 0,0012 (0,12 ponto), subestimando muito a incerteza. O valor 9,8 é o dobro da margem, que é a largura do intervalo de confiança, e não a margem de erro (que é a metade da largura)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a survey with a simple random sample of 400 people, half answer \"yes\". Using z = 1.96 and the formula z · √(p(1 − p)/n) for the proportion, the margin of error in percentage points is approximately:",
+          "options": [
+            "9.8, because the full width of the interval was used rather than the margin",
+            "98, because division by √400 = 20 was omitted and only 1.96 × 0.5 was used",
+            "0.12, because p(1 − p)/n was used without taking the square root",
+            "4.9, because 1.96 × √(0.25/400) = 1.96 × 0.025 = 0.049"
+          ],
+          "explanation": "With p = 0.5 and n = 400, the standard error of the proportion is √(0.25/400) = 0.025, and the margin is 1.96 × 0.025 = 0.049, or 4.9 percentage points. Omitting √n leaves 0.98, or 98 points, impossible for a survey of 400 people. Without the square root, 1.96 × 0.25/400 ≈ 0.0012 (0.12 points), greatly understating uncertainty. The value 9.8 is twice the margin, the width of the confidence interval rather than the margin of error, which is half its width."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una encuesta con una muestra aleatoria simple de 400 personas, la mitad responde «sí». Utilizando z = 1,96 y la fórmula z · √(p(1 − p)/n) para la proporción, el margen de error, en puntos porcentuales, es aproximadamente:",
+          "options": [
+            "9,8, pues se tomó la amplitud total del intervalo, de un extremo al otro, en lugar del margen",
+            "98, pues se omitió la división por √400 = 20 y se utilizó solo 1,96 × 0,5",
+            "0,12, pues se utilizó p(1 − p)/n sin extraer la raíz cuadrada",
+            "4,9, pues 1,96 × √(0,25/400) = 1,96 × 0,025 = 0,049"
+          ],
+          "explanation": "Con p = 0,5 y n = 400, el error estándar de la proporción es √(0,25/400) = 0,025 y el margen es 1,96 × 0,025 = 0,049, o 4,9 puntos porcentuales. Omitir √n deja 0,98, o 98 puntos, imposible para una encuesta de 400 personas. Sin la raíz, 1,96 × 0,25/400 ≈ 0,0012 (0,12 puntos), subestimando mucho la incertidumbre. El valor 9,8 es el doble del margen, la anchura del intervalo de confianza, no el margen de error, que es la mitad de la anchura."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e74298b1-f33a-0900-4c3a-90525357561e",
+      "source_hash": "ccf2e2e32d0dbe473f8ccb1f909b7fbe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma doença atinge 2% de uma população. Um exame dá resultado positivo em 90% dos doentes e, por engano, também em 10% dos saudáveis. Uma pessoa sorteada ao acaso tem resultado positivo. A probabilidade aproximada de ela estar realmente doente é:",
+        "options": [
+          "15,5%, pois os positivos verdadeiros, 0,018, são divididos pelo total de positivos, 0,018 + 0,098 = 0,116",
+          "10%, pois foi tomada a taxa de falsos positivos entre os saudáveis como resposta final",
+          "1,8%, pois só foi calculada a probabilidade conjunta de doente e positivo, 0,02 × 0,9, sem dividir pelo total",
+          "90%, pois a sensibilidade do exame foi confundida com a probabilidade de doença dado o resultado positivo"
+        ],
+        "explanation": "Pelo teorema de Bayes, P(doente | positivo) = P(doente e positivo)/P(positivo). Doentes positivos: 0,02 × 0,90 = 0,018. Saudáveis positivos: 0,98 × 0,10 = 0,098. Total de positivos: 0,116. Logo, 0,018/0,116 ≈ 15,5%. Os 90% invertem a condição: são a probabilidade de positivo dado doente. Os 1,8% ficam no numerador, sem normalizar. Os 10% descrevem apenas o erro do exame nos saudáveis e não respondem à pergunta sobre os positivos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A disease affects 2% of a population. A test is positive in 90% of those with the disease and, incorrectly, in 10% of healthy people. A randomly selected person tests positive. The approximate probability that this person actually has the disease is:",
+          "options": [
+            "15.5%, because true positives, 0.018, are divided by total positives, 0.018 + 0.098 = 0.116",
+            "10%, because the false-positive rate among healthy people was taken as the final answer",
+            "1.8%, because only the joint probability of disease and a positive result, 0.02 × 0.9, was calculated without dividing by the total",
+            "90%, because the test sensitivity was confused with the probability of disease given a positive result"
+          ],
+          "explanation": "By Bayes' theorem, P(disease | positive) = P(disease and positive)/P(positive). True positives: 0.02 × 0.90 = 0.018. Healthy people testing positive: 0.98 × 0.10 = 0.098. Total positives: 0.116. Thus 0.018/0.116 ≈ 15.5%. The 90% reverses the condition: it is the probability of a positive result given disease. The 1.8% remains in the numerator without normalization. The 10% describes only the test error among healthy people, not the probability among positive results."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una enfermedad afecta al 2% de una población. Una prueba da positivo en el 90% de los enfermos y, erróneamente, también en el 10% de las personas sanas. Una persona elegida al azar da positivo. La probabilidad aproximada de que realmente esté enferma es:",
+          "options": [
+            "15,5%, pues los positivos verdaderos, 0,018, se dividen por el total de positivos, 0,018 + 0,098 = 0,116",
+            "10%, pues se tomó la tasa de falsos positivos entre las personas sanas como respuesta final",
+            "1,8%, pues solo se calculó la probabilidad conjunta de enfermedad y resultado positivo, 0,02 × 0,9, sin dividir por el total",
+            "90%, pues se confundió la sensibilidad de la prueba con la probabilidad de enfermedad dado el resultado positivo"
+          ],
+          "explanation": "Por el teorema de Bayes, P(enfermedad | positivo) = P(enfermedad y positivo)/P(positivo). Enfermos positivos: 0,02 × 0,90 = 0,018. Sanos positivos: 0,98 × 0,10 = 0,098. Total de positivos: 0,116. Por tanto, 0,018/0,116 ≈ 15,5%. El 90% invierte la condición: es la probabilidad de positivo dada la enfermedad. El 1,8% queda en el numerador sin normalizar. El 10% solo describe el error de la prueba entre las personas sanas y no responde a la pregunta sobre los positivos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ee474cc9-c001-85e1-51cb-3c5602e9a04b",
+      "source_hash": "5939e06a3dcdbfd8b18043abe716b504",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Para os pares (x, y) = (1,3), (2,5), (3,6), (4,9) e (5,12), a reta de mínimos quadrados é ŷ = 0,4 + 2,2x. Qual é a previsão de y para x = 6, segundo essa reta?",
+        "options": [
+          "13,6, pois 0,4 + 2,2 × 6 = 0,4 + 13,2",
+          "12,0, pois foi repetido o último valor observado de y, como se a tendência parasse em x = 5",
+          "13,2, pois foi calculado apenas 2,2 × 6, esquecendo o intercepto 0,4 da reta",
+          "20,2, pois foi somada a média de y, 7, ao produto 2,2 × 6, sem centralizar x"
+        ],
+        "explanation": "Basta substituir x = 6 na reta dada: ŷ = 0,4 + 2,2 × 6 = 0,4 + 13,2 = 13,6. A alternativa 13,2 calcula só 2,2 × 6 e esquece o intercepto 0,4. A alternativa 12,0 repete o último y observado, ignorando a inclinação positiva, que é a informação da regressão. A alternativa 20,2 soma a média de y (7) ao produto 2,2 × 6 sem centralizar x, misturando a forma centrada com a não centrada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For the pairs (x, y) = (1,3), (2,5), (3,6), (4,9) and (5,12), the least-squares line is ŷ = 0.4 + 2.2x. What is the predicted y for x = 6 according to this line?",
+          "options": [
+            "13.6, because 0.4 + 2.2 × 6 = 0.4 + 13.2",
+            "12.0, because the last observed y value was repeated as if the trend stopped at x = 5",
+            "13.2, because only 2.2 × 6 was calculated, forgetting the line's intercept of 0.4",
+            "20.2, because the mean of y, 7, was added to 2.2 × 6 without centering x"
+          ],
+          "explanation": "Simply substitute x = 6 into the given line: ŷ = 0.4 + 2.2 × 6 = 0.4 + 13.2 = 13.6. The option 13.2 calculates only 2.2 × 6 and omits the intercept 0.4. The option 12.0 repeats the last observed y, ignoring the positive slope, which is the information supplied by the regression. The option 20.2 adds the mean of y (7) to 2.2 × 6 without centering x, mixing the centered and uncentered forms."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para los pares (x, y) = (1,3), (2,5), (3,6), (4,9) y (5,12), la recta de mínimos cuadrados es ŷ = 0,4 + 2,2x. ¿Cuál es la predicción de y para x = 6 según esa recta?",
+          "options": [
+            "13,6, pues 0,4 + 2,2 × 6 = 0,4 + 13,2",
+            "12,0, pues se repitió el último valor observado de y, como si la tendencia se detuviera en x = 5",
+            "13,2, pues solo se calculó 2,2 × 6, olvidando la ordenada en el origen 0,4",
+            "20,2, pues se sumó la media de y, 7, al producto 2,2 × 6 sin centrar x"
+          ],
+          "explanation": "Basta sustituir x = 6 en la recta dada: ŷ = 0,4 + 2,2 × 6 = 0,4 + 13,2 = 13,6. La alternativa 13,2 calcula solo 2,2 × 6 y olvida la ordenada en el origen 0,4. La alternativa 12,0 repite el último y observado, ignorando la pendiente positiva, que es la información de la regresión. La alternativa 20,2 suma la media de y (7) al producto 2,2 × 6 sin centrar x, mezclando la forma centrada con la no centrada."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f799e176-66b4-5549-73b0-aab1d149726d",
+      "source_hash": "c05b971618fbaf1e739ba34e659fd1c4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Dois dados comuns e honestos são lançados e somam-se os valores das faces superiores. Qual é a probabilidade de a soma ser 8?",
+        "options": [
+          "1/6, pois foram contados 6 pares favoráveis, por incluir o par (4,4) duas vezes",
+          "5/36, pois há 5 pares favoráveis entre os 36 resultados igualmente prováveis",
+          "1/9, pois foram contados 4 pares favoráveis, por desconsiderar o par (4,4)",
+          "1/8, pois a soma 8 foi vista como um dentre oito valores possíveis para a soma"
+        ],
+        "explanation": "O espaço amostral tem 6 × 6 = 36 pares equiprováveis. Os pares com soma 8 são (2,6), (3,5), (4,4), (5,3) e (6,2): 5 casos, logo 5/36. Tratar as somas possíveis (2 a 12) como equiprováveis não funciona, pois umas ocorrem de mais maneiras do que outras. O valor 1/6 é 6/36, resultado de contar (4,4) duas vezes, e o (4,4) é um único par. O valor 1/9 é 4/36, que ocorre ao esquecer o par de faces iguais (4,4)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two ordinary fair dice are rolled and the values of their upper faces are added. What is the probability that the sum is 8?",
+          "options": [
+            "1/6, because 6 favorable pairs were counted by including (4,4) twice",
+            "5/36, because there are 5 favorable pairs among the 36 equally likely outcomes",
+            "1/9, because 4 favorable pairs were counted by excluding (4,4)",
+            "1/8, because the sum 8 was viewed as one of eight possible sums"
+          ],
+          "explanation": "The sample space has 6 × 6 = 36 equally likely pairs. The pairs summing to 8 are (2,6), (3,5), (4,4), (5,3) and (6,2): 5 outcomes, hence 5/36. Treating the possible sums (2 to 12) as equally likely does not work, because some occur in more ways than others. The value 1/6 is 6/36, obtained by counting (4,4) twice, although (4,4) is a single pair. The value 1/9 is 4/36, obtained by omitting the pair with equal faces (4,4)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se lanzan dos dados comunes y equilibrados y se suman los valores de las caras superiores. ¿Cuál es la probabilidad de que la suma sea 8?",
+          "options": [
+            "1/6, pues se contaron 6 pares favorables al incluir dos veces el par (4,4)",
+            "5/36, pues hay 5 pares favorables entre los 36 resultados equiprobables",
+            "1/9, pues se contaron 4 pares favorables al excluir el par (4,4)",
+            "1/8, pues se consideró la suma 8 como uno de ocho valores posibles de la suma"
+          ],
+          "explanation": "El espacio muestral tiene 6 × 6 = 36 pares equiprobables. Los pares cuya suma es 8 son (2,6), (3,5), (4,4), (5,3) y (6,2): 5 casos, por tanto 5/36. Considerar equiprobables las sumas posibles (2 a 12) no funciona, pues unas ocurren de más maneras que otras. El valor 1/6 es 6/36, resultado de contar dos veces (4,4), aunque (4,4) es un único par. El valor 1/9 es 4/36, resultado de olvidar el par de caras iguales (4,4)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

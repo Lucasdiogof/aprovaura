@@ -1,0 +1,463 @@
+{
+  "batch_id": "chatgpt-work-marketing-006",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 11,
+  "translations_count": 22,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "5c1ec2f4-4f49-1b8b-fc63-2222b23d0260",
+      "source_hash": "457d2af5813f104aebb7171249d6b927",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma rede de restaurantes faz pesquisas apenas com gerentes e conclui que os clientes valorizam a rapidez acima de tudo. Em entrevistas com clientes, descobre-se que eles prezam sobretudo o ambiente tranquilo e um atendimento sem pressa. Segundo o modelo das lacunas da qualidade em serviços, a falha ocorre entre",
+        "options": [
+          "as expectativas dos clientes e a percepção que a gerência tem delas",
+          "as especificações de qualidade e o serviço efetivamente entregue ao cliente",
+          "a percepção da gerência e as especificações de qualidade definidas para o serviço",
+          "o serviço entregue e o que é comunicado ao cliente por meio da propaganda"
+        ],
+        "explanation": "A primeira lacuna do modelo é entre o que o cliente espera e o que a gerência acredita que ele espera, causada por falta de pesquisa com o cliente real. As demais lacunas ocorrem depois: entre a percepção da gerência e as normas definidas, entre as normas e a entrega, e entre a entrega e a comunicação externa. No caso, a gerência erra no diagnóstico inicial do que o cliente quer."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A restaurant chain surveys only its managers and concludes that speed is what customers value most. Interviews with customers reveal that they care most about a quiet atmosphere and unhurried service. In the service quality gaps model, where does this gap occur?",
+          "options": [
+            "between customer expectations and management's perception of them",
+            "between the quality specifications and the service actually delivered to customers",
+            "between management's perception and the quality specifications set for the service",
+            "between the service delivered and what advertising communicates to customers"
+          ],
+          "explanation": "The first gap is between what customers expect and what management thinks they expect. It arises from a lack of research with actual customers. The other gaps occur later: between management's perception and the standards it sets, between the standards and delivery, and between delivery and external communication. Here management misjudges what the customer wants at the outset."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de restaurantes encuesta únicamente a los gerentes y concluye que los clientes valoran la rapidez por encima de todo. Al entrevistar a los clientes, descubre que valoran principalmente un ambiente tranquilo y una atención sin prisas. Según el modelo de brechas de la calidad del servicio, ¿entre qué elementos se produce la falla?",
+          "options": [
+            "entre las expectativas de los clientes y la percepción que la gerencia tiene de ellas",
+            "entre las especificaciones de calidad y el servicio que realmente se entrega al cliente",
+            "entre la percepción de la gerencia y las especificaciones de calidad definidas para el servicio",
+            "entre el servicio prestado y lo que se comunica al cliente mediante la publicidad"
+          ],
+          "explanation": "La primera brecha del modelo se produce entre lo que espera el cliente y lo que la gerencia cree que espera, por falta de investigación con clientes reales. Las demás brechas aparecen después: entre la percepción de la gerencia y las normas que establece, entre las normas y la prestación, y entre la prestación y la comunicación externa. Aquí la gerencia se equivoca en el diagnóstico inicial de lo que quiere el cliente."
+        }
+      ]
+    },
+    {
+      "question_id": "69942601-0612-222c-3af3-2932069420bf",
+      "source_hash": "42f4db24ef536365fd51e874f0257173",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Sobre os conceitos de necessidade, desejo e demanda, considere a seguinte situação: um estudante com sede quer especificamente água de coco gelada, mas o valor que lhe resta no cartão só permite comprar uma garrafa de água mineral. Ele compra a garrafa de água. Essa sequência mostra, respectivamente,",
+        "options": [
+          "desejo (sede), necessidade (água de coco) e demanda (vontade de comprar qualquer bebida disponível)",
+          "necessidade (água de coco), demanda (sede) e desejo (compra da garrafa de água mineral)",
+          "necessidade (sede), desejo (água de coco) e demanda (compra que o poder de compra permite)",
+          "demanda (sede), desejo (garrafa de água) e necessidade (água de coco que não pôde ser adquirida)"
+        ],
+        "explanation": "Necessidade é a privação básica sentida (sede). Desejo é a forma específica que a necessidade assume, moldada por cultura e gosto (água de coco). Demanda é o desejo apoiado em poder de compra: o que de fato pode ser adquirido, aqui a água mineral. As outras ordens trocam os conceitos: tratar a sede como desejo, ou a vontade de beber como demanda, ignora que demanda exige capacidade de pagar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the concepts of need, want, and demand. A thirsty student specifically wants chilled coconut water, but the balance on the student's card will only cover a bottle of mineral water. The student buys the bottle of water. What does this sequence show, respectively?",
+          "options": [
+            "want (thirst), need (coconut water), and demand (wanting to buy any beverage available)",
+            "need (coconut water), demand (thirst), and want (buying the bottle of mineral water)",
+            "need (thirst), want (coconut water), and demand (the purchase that the student's purchasing power allows)",
+            "demand (thirst), want (a bottle of water), and need (the coconut water the student could not buy)"
+          ],
+          "explanation": "A need is an experience of basic deprivation (thirst). A want is the specific form the need takes, shaped by culture and taste (coconut water). Demand is a want backed by purchasing power, meaning what can actually be bought, here the mineral water. The other sequences mix up the concepts. Treating thirst as a want or the urge to drink as demand ignores that demand requires the ability to pay."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considere los conceptos de necesidad, deseo y demanda. Un estudiante con sed quiere específicamente agua de coco fría, pero el saldo de su tarjeta solo le permite comprar una botella de agua mineral. Compra la botella de agua. ¿Qué muestra esta secuencia, respectivamente?",
+          "options": [
+            "deseo (sed), necesidad (agua de coco) y demanda (deseo de comprar cualquier bebida disponible)",
+            "necesidad (agua de coco), demanda (sed) y deseo (compra de la botella de agua mineral)",
+            "necesidad (sed), deseo (agua de coco) y demanda (compra que permite su poder adquisitivo)",
+            "demanda (sed), deseo (botella de agua) y necesidad (agua de coco que no pudo comprar)"
+          ],
+          "explanation": "La necesidad es la carencia básica que se siente (sed). El deseo es la forma específica que adquiere esa necesidad, moldeada por la cultura y el gusto (agua de coco). La demanda es el deseo respaldado por poder adquisitivo: lo que en la práctica se puede adquirir, en este caso el agua mineral. Las otras secuencias confunden los conceptos. Tratar la sed como deseo o las ganas de beber como demanda pasa por alto que la demanda requiere capacidad de pago."
+        }
+      ]
+    },
+    {
+      "question_id": "f1d4ab62-0245-622e-9b10-cf41aa1d62a7",
+      "source_hash": "b566037ebc6450c16e2c8a1165c8827e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma secretaria municipal de saúde cria uma campanha para ampliar a vacinação infantil. Usa pesquisa com pais, segmenta por bairros com baixa cobertura, simplifica o acesso aos postos e comunica benefícios da vacina. Esse esforço, que aplica ferramentas de marketing para mudar comportamentos em benefício da sociedade, é chamado de",
+        "options": [
+          "marketing de permissão, que envia mensagens somente a quem autorizou previamente o contato",
+          "marketing social, que busca mudar ideias, atitudes ou comportamentos para o bem-estar coletivo",
+          "marketing de guerrilha, que usa ações pouco convencionais de baixo custo para chamar atenção",
+          "marketing de causa, que vincula vendas de uma empresa a uma causa social específica"
+        ],
+        "explanation": "O marketing social aplica técnicas de marketing a causas sociais para influenciar comportamentos que beneficiam o público ou a sociedade, como vacinação. O marketing de causa é uma ação empresarial que associa vendas a uma causa. O de guerrilha tem como foco a criatividade de baixo custo, e o de permissão se baseia na autorização do receptor; nenhum é o objetivo da campanha municipal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipal health department runs a campaign to increase childhood vaccination. It surveys parents, targets neighborhoods with low vaccination coverage, makes it easier to access vaccination sites, and communicates the benefits of vaccination. What is this use of marketing tools to change behavior for society's benefit called?",
+          "options": [
+            "permission marketing, which sends messages only to people who have already agreed to be contacted",
+            "social marketing, which seeks to change ideas, attitudes, or behaviors for the common good",
+            "guerrilla marketing, which uses unconventional low-cost activities to draw attention",
+            "cause-related marketing, which links a company's sales to a specific social cause"
+          ],
+          "explanation": "Social marketing applies marketing techniques to social causes and seeks to influence behavior that benefits the public or society, such as vaccination. Cause-related marketing is a business activity that links sales to a cause. Guerrilla marketing focuses on low-cost creativity, and permission marketing depends on consent from the recipient. None of those other approaches is the purpose of the municipal campaign."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una secretaría municipal de salud crea una campaña para ampliar la vacunación infantil. Investiga con madres y padres, segmenta por barrios con baja cobertura, facilita el acceso a los centros de vacunación y comunica los beneficios de la vacuna. ¿Cómo se llama este uso de herramientas de marketing para cambiar conductas en beneficio de la sociedad?",
+          "options": [
+            "marketing de permiso, que envía mensajes solo a quienes autorizaron previamente el contacto",
+            "marketing social, que busca cambiar ideas, actitudes o conductas para el bienestar colectivo",
+            "marketing de guerrilla, que utiliza acciones poco convencionales y de bajo costo para llamar la atención",
+            "marketing vinculado a una causa, que conecta las ventas de una empresa con una causa social específica"
+          ],
+          "explanation": "El marketing social aplica técnicas de marketing a causas sociales para influir en conductas que benefician al público o a la sociedad, como la vacunación. El marketing vinculado a una causa es una acción empresarial que asocia las ventas con una causa. El de guerrilla se centra en la creatividad de bajo costo, y el de permiso se basa en la autorización del destinatario. Ninguno de esos otros enfoques es el objetivo de la campaña municipal."
+        }
+      ]
+    },
+    {
+      "question_id": "7cf31815-85c8-5868-e464-defda09f6086",
+      "source_hash": "7d1b88e13c2369d50c85982f855d9dea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Pesquisa de qualidade (escala de 1 a 7, com a média de expectativa e de percepção por dimensão) de um serviço de manutenção: Tangíveis: expectativa 5,0, percepção 5,5; Confiabilidade: 6,8, 5,2; Responsividade: 6,0, 5,4; Empatia: 5,5, 5,3. Considerando que a qualidade percebida é a diferença entre percepção e expectativa, a dimensão que deve ser priorizada é",
+        "options": [
+          "tangíveis, com a maior diferença absoluta, ainda que positiva, de 0,5",
+          "empatia, com a menor expectativa e lacuna negativa de 0,2 ponto",
+          "confiabilidade, com a maior lacuna negativa, de 1,6 ponto",
+          "responsividade, com a segunda maior lacuna negativa, de 0,6 ponto"
+        ],
+        "explanation": "A lacuna é percepção menos expectativa: tangíveis +0,5, confiabilidade -1,6, responsividade -0,6 e empatia -0,2. A maior defasagem negativa está na confiabilidade, onde a expectativa é a mais alta e o serviço fica mais aquém. Responsividade e empatia têm lacunas menores. Tangíveis têm lacuna positiva, ou seja, o serviço superou a expectativa e não exige correção prioritária."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A maintenance service conducts a quality survey on a scale from 1 to 7. Average expectation and perception scores by dimension are: tangibles, expectation 5.0, perception 5.5; reliability, 6.8 and 5.2; responsiveness, 6.0 and 5.4; empathy, 5.5 and 5.3. Given that perceived quality is perception minus expectation, which dimension should be prioritized?",
+          "options": [
+            "tangibles, with the largest absolute difference, even though it is positive, at 0.5",
+            "empathy, with the lowest expectation score and a negative gap of 0.2 points",
+            "reliability, with the largest negative gap, at 1.6 points",
+            "responsiveness, with the second largest negative gap, at 0.6 points"
+          ],
+          "explanation": "The gap is perception minus expectation: tangibles +0.5, reliability -1.6, responsiveness -0.6, and empathy -0.2. Reliability has the largest negative gap, with the highest expectation score and the greatest shortfall. Responsiveness and empathy have smaller gaps. Tangibles have a positive gap, meaning the service exceeded expectations and does not need immediate correction."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servicio de mantenimiento realiza una encuesta de calidad en una escala del 1 al 7. Los promedios de expectativa y percepción por dimensión son: elementos tangibles, expectativa 5,0 y percepción 5,5; fiabilidad, 6,8 y 5,2; capacidad de respuesta, 6,0 y 5,4; empatía, 5,5 y 5,3. Dado que la calidad percibida es la diferencia entre percepción y expectativa, ¿qué dimensión debe priorizarse?",
+          "options": [
+            "elementos tangibles, con la mayor diferencia absoluta, aunque positiva, de 0,5",
+            "empatía, con la menor expectativa y una brecha negativa de 0,2 puntos",
+            "fiabilidad, con la mayor brecha negativa, de 1,6 puntos",
+            "capacidad de respuesta, con la segunda mayor brecha negativa, de 0,6 puntos"
+          ],
+          "explanation": "La brecha es la percepción menos la expectativa: elementos tangibles +0,5, fiabilidad -1,6, capacidad de respuesta -0,6 y empatía -0,2. La mayor brecha negativa se da en la fiabilidad, donde la expectativa es la más alta y el servicio queda más lejos de alcanzarla. La capacidad de respuesta y la empatía tienen brechas menores. La brecha de los elementos tangibles es positiva: el servicio superó la expectativa y no requiere una corrección prioritaria."
+        }
+      ]
+    },
+    {
+      "question_id": "20f1c8c9-8597-c1b9-4ef0-3f3b39d94cee",
+      "source_hash": "e47ab573f06ad2a373a7681987ef1d24",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma clínica odontológica nota que, nas manhãs de terça, mais de metade das cadeiras fica vazia, enquanto aos sábados há lista de espera. Como a cadeira ociosa não gera receita, o horário vago não pode ser vendido depois. A característica dos serviços que explica o problema e uma resposta adequada são",
+        "options": [
+          "a variabilidade, e manuais de padronização para que cada dentista atenda da mesma forma",
+          "a intangibilidade, e provas visuais, como depoimentos, para reduzir a incerteza do paciente",
+          "a perecibilidade, e preços ou benefícios por horário para deslocar a demanda aos períodos ociosos",
+          "a inseparabilidade, e a contratação de profissionais para aumentar a capacidade nos picos"
+        ],
+        "explanation": "Serviços não podem ser estocados: capacidade ociosa de hoje se perde, o que caracteriza a perecibilidade. Estratégias de preço e benefício por horário ajudam a nivelar a demanda. Intangibilidade e variabilidade tratam de incerteza do cliente e de padrão do atendimento, que não são o problema descrito. A inseparabilidade diz respeito à produção e consumo simultâneos, e o reforço de pessoal nos picos não atinge a ociosidade das terças."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A dental clinic notices that more than half its dental chairs are empty on Tuesday mornings, while there is a waiting list on Saturdays. An idle chair generates no revenue, and an unused appointment slot cannot be sold later. Which service characteristic explains the problem, and what is an appropriate response?",
+          "options": [
+            "variability, with standard procedures so every dentist serves patients in the same way",
+            "intangibility, with visible evidence, such as testimonials, to reduce patient uncertainty",
+            "perishability, with prices or benefits that vary by time slot to shift demand to quieter periods",
+            "inseparability, with additional staff to increase capacity at peak times"
+          ],
+          "explanation": "Services cannot be stored. Idle capacity today is lost, which is the defining feature of perishability. Varying prices or benefits by time slot helps level demand. Intangibility and variability concern customer uncertainty and consistent service, which are not the problems described here. Inseparability refers to simultaneous production and consumption. Adding staff at peak times does not address idle capacity on Tuesdays."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una clínica dental nota que más de la mitad de los sillones quedan vacíos los martes por la mañana, mientras que los sábados hay lista de espera. Como un sillón desocupado no genera ingresos, una cita vacante no puede venderse más adelante. ¿Qué característica de los servicios explica el problema y qué respuesta sería adecuada?",
+          "options": [
+            "la variabilidad y los manuales de estandarización para que cada dentista atienda de la misma manera",
+            "la intangibilidad y las pruebas visibles, como testimonios, para reducir la incertidumbre del paciente",
+            "la perecibilidad y los precios o beneficios según la hora para desplazar la demanda a los períodos ociosos",
+            "la inseparabilidad y la contratación de personal para aumentar la capacidad en las horas pico"
+          ],
+          "explanation": "Los servicios no pueden almacenarse. La capacidad ociosa de hoy se pierde, lo que caracteriza a la perecibilidad. Los precios y beneficios según la hora ayudan a nivelar la demanda. La intangibilidad y la variabilidad se refieren a la incertidumbre del cliente y a la uniformidad de la atención, que no son el problema descrito. La inseparabilidad se refiere a la producción y el consumo simultáneos, y reforzar el personal en horas pico no resuelve la capacidad ociosa de los martes."
+        }
+      ]
+    },
+    {
+      "question_id": "723c73fa-2f19-c1cc-36a7-7cd59ff3ba9c",
+      "source_hash": "d800addc5829c15cd7498f12a55a09c0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma marca de embalagens descartáveis percebe que seu copo de plástico fino agrada pela conveniência e pelo preço, mas gera resíduos que prejudicam a cidade onde opera. Decide desenvolver um copo compostável, mesmo com margem menor, para atender o cliente sem agravar o impacto ambiental. Esse movimento ilustra o conceito de",
+        "options": [
+          "marketing societal, que considera desejos do cliente, lucro e bem-estar de longo prazo da sociedade",
+          "orientação para vendas, que estimula a compra por meio de incentivos temporários ao consumidor",
+          "marketing de relacionamento, que busca reter clientes com programas de benefícios contínuos",
+          "endomarketing, que trata os colaboradores como clientes internos para melhorar o atendimento"
+        ],
+        "explanation": "A mudança equilibra três interesses: desejo do consumidor (conveniência), resultado da empresa e bem-estar da sociedade no longo prazo, o que define o marketing societal. Marketing de relacionamento trata de vínculo duradouro com o cliente, tema ausente no caso. Orientação para vendas empurra a oferta existente sem rever o produto. Endomarketing é voltado ao público interno, e nada no texto envolve funcionários."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A disposable packaging brand finds that customers like its thin plastic cup for its convenience and price, but the waste it generates harms the city where the business operates. It decides to develop a compostable cup, even at a lower margin, to serve customers without worsening the environmental impact. Which concept does this illustrate?",
+          "options": [
+            "societal marketing, which considers customer wants, profit, and the long-term well-being of society",
+            "the selling orientation, which encourages purchases through temporary consumer incentives",
+            "relationship marketing, which seeks to retain customers through ongoing benefits programs",
+            "internal marketing, which treats employees as internal customers to improve service"
+          ],
+          "explanation": "The change balances three interests: the consumer's want for convenience, the company's financial outcome, and society's long-term well-being. This defines societal marketing. Relationship marketing concerns lasting customer relationships, which are not part of this case. The selling orientation pushes the existing offering without revising the product. Internal marketing targets employees, and nothing here involves them."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca de envases desechables observa que su vaso de plástico fino agrada por su comodidad y precio, pero produce residuos que perjudican a la ciudad donde opera. Decide desarrollar un vaso compostable, incluso con un margen menor, para atender al cliente sin agravar el impacto ambiental. ¿Qué concepto ilustra este cambio?",
+          "options": [
+            "marketing societal, que considera los deseos del cliente, la ganancia y el bienestar de la sociedad a largo plazo",
+            "orientación a las ventas, que estimula la compra mediante incentivos temporales al consumidor",
+            "marketing relacional, que busca retener clientes mediante programas de beneficios continuos",
+            "endomarketing, que trata a los colaboradores como clientes internos para mejorar la atención"
+          ],
+          "explanation": "El cambio equilibra tres intereses: el deseo del consumidor (comodidad), el resultado para la empresa y el bienestar de la sociedad a largo plazo. Eso define el marketing societal. El marketing relacional aborda el vínculo duradero con el cliente, un tema ajeno a este caso. La orientación a las ventas impulsa la oferta existente sin revisar el producto. El endomarketing se dirige al público interno, y el caso no se refiere a empleados."
+        }
+      ]
+    },
+    {
+      "question_id": "1ae75b2e-c310-c950-90d7-5b48215b57f5",
+      "source_hash": "b12a0f3de048c80107ff6aefb7412451",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma rede de academias passou a registrar sistematicamente as preferências e o histórico de cada aluno, oferecendo planos e contatos personalizados para que ele permaneça por anos, em vez de focar apenas em captar novas matrículas por campanhas de verão. Em relação ao marketing transacional, essa mudança significa",
+        "options": [
+          "retornar à orientação para a produção, concentrando recursos em ampliar a capacidade das unidades",
+          "migrar o foco da venda isolada para a construção de vínculos duradouros e rentáveis com cada cliente",
+          "abandonar o planejamento do mix de marketing, já que o relacionamento substitui preço, produto e praça",
+          "adotar o marketing societal, com a prioridade passando a ser o bem-estar geral e não o resultado da rede"
+        ],
+        "explanation": "Marketing de relacionamento procura manter clientes e aumentar seu valor ao longo do tempo, ao contrário do enfoque transacional, em que cada venda é um evento isolado. Isso não elimina o mix, que continua organizando as decisões. Também não se confunde com orientação para a produção, pois nada indica foco em capacidade. E o marketing societal envolveria o bem-estar coletivo, ausente do caso, no qual o objetivo é reter alunos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A gym chain starts systematically recording each member's preferences and history and offering tailored plans and communications so members stay for years. Previously it focused only on recruiting new members through summer campaigns. What change does this represent relative to transactional marketing?",
+          "options": [
+            "a return to a production orientation, with resources focused on increasing gym capacity",
+            "a shift from one-off sales to building lasting, profitable relationships with each customer",
+            "an abandonment of marketing mix planning, because relationships replace price, product, and place",
+            "the adoption of societal marketing, with overall well-being taking precedence over the chain's business results"
+          ],
+          "explanation": "Relationship marketing seeks to retain customers and increase their value over time, unlike the transactional approach, which treats each sale as an isolated event. This does not eliminate the marketing mix, which continues to structure decisions. It is also distinct from a production orientation, since there is no focus on capacity. Societal marketing would involve the well-being of society, which is absent here, since the goal is to retain gym members."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de gimnasios empieza a registrar sistemáticamente las preferencias y el historial de cada usuario y a ofrecerle planes y contactos personalizados para que permanezca durante años. Antes se centraba solo en captar nuevas inscripciones mediante campañas de verano. Con respecto al marketing transaccional, ¿qué significa este cambio?",
+          "options": [
+            "volver a la orientación a la producción y concentrar los recursos en ampliar la capacidad de los gimnasios",
+            "desplazar el foco de la venta aislada a la construcción de vínculos duraderos y rentables con cada cliente",
+            "abandonar la planificación de la mezcla de marketing, porque la relación sustituye al precio, el producto y la distribución",
+            "adoptar el marketing societal, dando prioridad al bienestar general sobre los resultados de la cadena"
+          ],
+          "explanation": "El marketing relacional busca retener clientes y aumentar su valor a lo largo del tiempo, a diferencia del enfoque transaccional, que considera cada venta un hecho aislado. Esto no elimina la mezcla de marketing, que sigue organizando las decisiones. Tampoco equivale a una orientación a la producción, pues nada señala un interés por ampliar la capacidad. El marketing societal atendería al bienestar colectivo, que no es el objeto de este caso, cuyo objetivo es retener a los usuarios del gimnasio."
+        }
+      ]
+    },
+    {
+      "question_id": "fce3647a-fdfc-1bdc-1e1a-c49f2c2d019e",
+      "source_hash": "c353f9dd8c350571f7c8e0393dbb2ff9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma fabricante de pneus vende a montadoras. O diretor comercial nota que, quando a demanda por carros novos cai 10%, as encomendas de pneus caem proporcionalmente mais e as compras passam por um comitê com engenheiros, jurídico e financeiro. Em relação ao mercado de consumo, essas características indicam, respectivamente,",
+        "options": [
+          "demanda inelástica, que independe do mercado final, e compra por impulso com análise mínima",
+          "demanda elástica, que reage ao preço, e decisão individual centralizada em um único comprador",
+          "demanda latente, ainda não ativada, e decisão de compra habitual repetida sem avaliação",
+          "demanda derivada, que depende da demanda final, e compra organizacional com vários participantes"
+        ],
+        "explanation": "No mercado organizacional, a demanda é derivada da demanda dos consumidores finais (daí o efeito amplificado), e a compra costuma envolver centro de compras com várias áreas. Demanda elástica se refere à sensibilidade ao preço, e a decisão aqui não é individual. Demanda inelástica independe do preço, não do mercado final. Demanda latente é a que ainda não encontrou oferta, o que não ocorre com pneus, e comitês não decidem por hábito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A tire manufacturer sells to automakers. The sales director notices that when demand for new cars falls by 10%, tire orders fall by a greater proportion and purchases go through a committee with engineering, legal, and finance staff. Compared with the consumer market, what do these characteristics indicate, respectively?",
+          "options": [
+            "inelastic demand, independent of the end market, and impulse buying with little analysis",
+            "elastic demand, which responds to price, and an individual decision centered on a single buyer",
+            "latent demand, which has yet to become active, and repeated habitual purchases without evaluation",
+            "derived demand, which depends on end demand, and organizational buying with several participants"
+          ],
+          "explanation": "In organizational markets, demand derives from end consumer demand, which explains the amplified effect. Buying usually involves a buying center with people from several departments. Elastic demand refers to price sensitivity, and the decision here is not individual. Inelastic demand is insensitive to price rather than to the end market. Latent demand has not yet found an offering to meet it, which is not the case for tires. Committee decisions are not habitual purchases."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de neumáticos vende a fabricantes de automóviles. El director comercial observa que, cuando la demanda de automóviles nuevos cae un 10%, los pedidos de neumáticos caen en una proporción mayor y las compras pasan por un comité con personal de ingeniería, asuntos jurídicos y finanzas. En comparación con el mercado de consumo, ¿qué indican, respectivamente, estas características?",
+          "options": [
+            "demanda inelástica, independiente del mercado final, y compra impulsiva con un análisis mínimo",
+            "demanda elástica, que reacciona al precio, y decisión individual concentrada en un solo comprador",
+            "demanda latente, que aún no se activa, y decisión de compra habitual repetida sin evaluación",
+            "demanda derivada, que depende de la demanda final, y compra organizacional con varios participantes"
+          ],
+          "explanation": "En el mercado organizacional, la demanda deriva de la de los consumidores finales, de ahí el efecto amplificado, y la compra suele involucrar a un centro de compras con varias áreas. La demanda elástica se refiere a la sensibilidad al precio, y aquí la decisión no es individual. La demanda inelástica es insensible al precio, no al mercado final. La demanda latente es la que aún no ha encontrado una oferta que la satisfaga, lo que no ocurre con los neumáticos. Un comité no decide por hábito."
+        }
+      ]
+    },
+    {
+      "question_id": "33259a6d-e70d-3f36-b7ff-87d2b40b202a",
+      "source_hash": "d9fe2ed5f214033e1040aa7e6ccddb9e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Dois clientes escolhem entre duas transportadoras que cobram igual pelo frete. A primeira entrega em até três dias e rastreia o pacote; a segunda leva sete dias e não informa o trajeto. Ambos escolhem a primeira. Na lógica do valor para o cliente, a escolha se explica porque o valor percebido é a diferença entre",
+        "options": [
+          "o preço de venda da transportadora e o preço médio cobrado pelos concorrentes do mesmo mercado",
+          "a necessidade do cliente e o desejo que a propaganda desperta nele ao conhecer a marca anunciada",
+          "o preço de venda praticado e o custo total que a empresa tem para produzir o serviço entregue",
+          "os benefícios percebidos pelo cliente e os custos percebidos, incluindo tempo e incerteza"
+        ],
+        "explanation": "Valor percebido é a comparação, feita pelo cliente, entre o conjunto de benefícios que recebe e o conjunto de custos que assume, que inclui dinheiro, tempo, esforço e risco. Com preços iguais, prazo e rastreio mudam esse balanço. A diferença entre preço e custo de produção é margem da empresa, não valor para o cliente. Comparar com o preço dos concorrentes é referência de preço, não valor. E a distinção entre necessidade e desejo descreve outra ideia, a da origem da demanda."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two customers choose between two carriers that charge the same shipping fee. The first delivers within three days and tracks the parcel. The second takes seven days and provides no tracking information. Both choose the first. In terms of customer value, this choice is explained by perceived value being the difference between",
+          "options": [
+            "the carrier's selling price and the average price other carriers in the market charge",
+            "the customer's need and the want that advertising creates after the customer learns about the advertised brand",
+            "the selling price and the company's total cost of providing the service",
+            "the benefits customers perceive and their perceived costs, including time and uncertainty"
+          ],
+          "explanation": "Perceived value is the customer's comparison of all the benefits they receive with all the costs they incur, including money, time, effort, and risk. With equal prices, delivery time and tracking change that balance. The difference between price and production cost is the company's margin rather than customer value. Comparing competitor prices creates a price reference rather than value. The distinction between need and want describes a different concept, the origin of demand."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos clientes eligen entre dos empresas de transporte que cobran lo mismo por el envío. La primera entrega en un máximo de tres días y ofrece seguimiento del paquete. La segunda tarda siete días y no informa sobre su recorrido. Ambos eligen la primera. Desde la perspectiva del valor para el cliente, ¿entre qué elementos se calcula la diferencia que explica el valor percibido?",
+          "options": [
+            "el precio de venta de la empresa de transporte y el precio promedio de los competidores del mismo mercado",
+            "la necesidad del cliente y el deseo que la publicidad despierta al conocer la marca anunciada",
+            "el precio de venta y el costo total en que incurre la empresa para prestar el servicio",
+            "los beneficios percibidos por el cliente y los costos percibidos, incluidos el tiempo y la incertidumbre"
+          ],
+          "explanation": "El valor percibido es la comparación que hace el cliente entre el conjunto de beneficios que recibe y el conjunto de costos que asume, incluidos el dinero, el tiempo, el esfuerzo y el riesgo. Con precios iguales, el plazo y el seguimiento cambian ese balance. La diferencia entre precio y costo de producción es el margen de la empresa, no el valor para el cliente. Comparar los precios de los competidores da una referencia de precio, no de valor. Y la diferencia entre necesidad y deseo describe otra idea: el origen de la demanda."
+        }
+      ]
+    },
+    {
+      "question_id": "9a1fb52d-836a-f791-11f7-952bbe88cdc8",
+      "source_hash": "d391f969467faa73aff86faa188aca67",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma loja de moda classifica clientes por recência (dias desde a última compra), frequência (compras no ano) e valor monetário (gasto no ano): Cliente 1: 5 dias, 12 compras, R$ 3.200; Cliente 2: 210 dias, 9 compras, R$ 2.800; Cliente 3: 8 dias, 1 compra, R$ 90; Cliente 4: 300 dias, 1 compra, R$ 70. O cliente com maior prioridade para um programa de retenção, por ser de alto valor e em risco de abandono, é o",
+        "options": [
+          "cliente 1, que mantém recência baixa, alta frequência e alto gasto, já engajado",
+          "cliente 2, que comprou muito e gastou bem, mas está há 210 dias sem retornar",
+          "cliente 3, que comprou há poucos dias, mas apenas uma vez e com baixo valor",
+          "cliente 4, que não compra há muito tempo, mas teve pouca frequência e baixo gasto"
+        ],
+        "explanation": "A análise RFM combina recência, frequência e valor. O cliente 2 tem frequência e valor altos, mas a recência (210 dias) sinaliza risco de perda: justifica ação de retenção. O cliente 1 já está engajado e pode ser tratado com reconhecimento. O cliente 3 é novo e pode ser estimulado a repetir a compra, mas tem baixo valor histórico. O cliente 4 é de baixo valor e já praticamente inativo, com retorno menor para o esforço de retenção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A fashion store classifies customers by recency (days since the last purchase), frequency (purchases in the year), and monetary value (annual spending): Customer 1: 5 days, 12 purchases, R$ 3,200; Customer 2: 210 days, 9 purchases, R$ 2,800; Customer 3: 8 days, 1 purchase, R$ 90; Customer 4: 300 days, 1 purchase, R$ 70. Which customer is the highest priority for a retention program because of both high value and churn risk?",
+          "options": [
+            "customer 1, whose low recency, high frequency, and high spend show they are already engaged",
+            "customer 2, who made many purchases and spent a lot but has not returned for 210 days",
+            "customer 3, who bought a few days ago but made only one low-value purchase",
+            "customer 4, who has not purchased in a long time and had low purchase frequency and spending"
+          ],
+          "explanation": "RFM analysis combines recency, frequency, and monetary value. Customer 2 has high frequency and value, but the recency figure (210 days) signals a risk of losing the customer and justifies a retention effort. Customer 1 is already engaged and can be recognized for it. Customer 3 is new and could be encouraged to buy again, but has low historical value. Customer 4 has low value and is already nearly inactive, which means a lower return on the retention effort."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tienda de moda clasifica a sus clientes por recencia (días desde la última compra), frecuencia (compras en el año) y valor monetario (gasto en el año): cliente 1: 5 días, 12 compras, R$ 3.200; cliente 2: 210 días, 9 compras, R$ 2.800; cliente 3: 8 días, 1 compra, R$ 90; cliente 4: 300 días, 1 compra, R$ 70. ¿Qué cliente tiene la mayor prioridad en un programa de retención por su alto valor y su riesgo de abandono?",
+          "options": [
+            "cliente 1, que tiene una recencia baja, frecuencia alta y gasto alto, y sigue comprometido con la tienda",
+            "cliente 2, que compró con frecuencia y gastó bastante, pero lleva 210 días sin regresar",
+            "cliente 3, que compró hace pocos días, pero solo una vez y por un valor bajo",
+            "cliente 4, que no compra desde hace mucho, pero tuvo poca frecuencia y un gasto bajo"
+          ],
+          "explanation": "El análisis RFM combina recencia, frecuencia y valor monetario. El cliente 2 tiene una frecuencia y un valor altos, pero la recencia (210 días) indica riesgo de perderlo y justifica una acción de retención. El cliente 1 ya está comprometido y se puede reconocer su fidelidad. El cliente 3 es nuevo y se puede incentivar una nueva compra, pero tiene un valor histórico bajo. El cliente 4 tiene un valor bajo y está prácticamente inactivo, por lo que el esfuerzo de retención ofrecería un retorno menor."
+        }
+      ]
+    },
+    {
+      "question_id": "47abb2ec-7182-e788-e7f0-aab2883437c7",
+      "source_hash": "84d42b19ef4e7d1bec3b31d2f1a92453",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma distribuidora de bebidas acumula estoque parado. Sem consultar o mercado, a diretoria aumenta a comissão dos vendedores, lança promoções do tipo leve três e pague dois e amplia a visita a bares. As vendas sobem um trimestre, mas crescem as devoluções e as reclamações por produtos que o cliente não queria. A melhor interpretação é que a empresa",
+        "options": [
+          "agiu com orientação para a produção, pois o problema decorre de excesso de oferta e custo unitário alto",
+          "agiu com orientação para vendas, e o ganho de curto prazo mascarou o desajuste do portfólio às necessidades",
+          "agiu com orientação para marketing, pois ouviu o cliente por meio das reclamações antes de promover",
+          "aplicou marketing de relacionamento, porque aumentou a frequência de contato com os clientes antigos"
+        ],
+        "explanation": "O esforço de empurrar o estoque existente com incentivos e comissão, sem partir das necessidades do mercado, é típico da orientação para vendas. A alta temporária das vendas esconde o desajuste, que reaparece como devoluções e reclamações. As reclamações surgem depois, como consequência, não como insumo da decisão, o que descarta a orientação para marketing. A orientação para a produção buscaria escala e custo, não promoção. E contato frequente sem personalização ou vínculo não configura marketing de relacionamento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A beverage distributor accumulates unsold inventory. Without consulting the market, management increases sales commissions, launches “buy three, pay for two” promotions, and steps up visits to bars. Sales rise for one quarter, but returns and complaints increase because customers received products they did not want. What is the best interpretation of the company's actions?",
+          "options": [
+            "It adopted a production orientation because the problem arises from excess supply and high unit cost.",
+            "It adopted a selling orientation, and the short-term gain masked a mismatch between the product portfolio and customer needs.",
+            "It adopted a marketing orientation because it listened to customers' complaints before launching promotions.",
+            "It applied relationship marketing by contacting existing customers more frequently."
+          ],
+          "explanation": "Pushing existing inventory with incentives and commissions without starting from market needs is typical of a selling orientation. The temporary rise in sales masks the mismatch, which reappears in returns and complaints. Complaints arose afterward as a consequence rather than informing the decision, which rules out a marketing orientation. A production orientation would seek scale and lower costs rather than promotion. Frequent contact without personalization or a relationship is not relationship marketing."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una distribuidora de bebidas acumula inventario sin vender. Sin consultar al mercado, la dirección aumenta la comisión de los vendedores, lanza promociones del tipo «lleva tres y paga dos» e intensifica las visitas a bares. Las ventas suben durante un trimestre, pero aumentan las devoluciones y las quejas por productos que el cliente no quería. ¿Cuál es la mejor interpretación?",
+          "options": [
+            "La empresa actuó con una orientación a la producción, pues el problema se debe a una oferta excesiva y a un alto costo unitario.",
+            "La empresa actuó con una orientación a las ventas, y la ganancia a corto plazo ocultó el desajuste entre la cartera de productos y las necesidades de los clientes.",
+            "La empresa actuó con una orientación al marketing, pues escuchó al cliente mediante las quejas antes de hacer promociones.",
+            "La empresa aplicó marketing relacional porque aumentó la frecuencia de contacto con los clientes antiguos."
+          ],
+          "explanation": "El esfuerzo de colocar el inventario existente con incentivos y comisiones, sin partir de las necesidades del mercado, es típico de una orientación a las ventas. El aumento temporal de las ventas oculta el desajuste que reaparece en las devoluciones y las quejas. Las quejas llegan después, como consecuencia y no como insumo de la decisión, lo que descarta la orientación al marketing. La orientación a la producción buscaría escala y menores costos, no promociones. El contacto frecuente sin personalización ni vínculo tampoco constituye marketing relacional."
+        }
+      ]
+    }
+  ]
+}

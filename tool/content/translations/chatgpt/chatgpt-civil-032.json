@@ -1,0 +1,495 @@
+{
+  "batch_id": "chatgpt-civil-032",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translation of remaining civil law questions; excludes batch 031. Brazilian legal terms preserved. No current-law audit; independent linguistic review and global duplicate audit pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "c2438415-190d-9725-0973-f3e08dd20956",
+      "source_hash": "dec51d70e81ccb6d2256ca2b5bd57316",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Durante muitos anos, Jorge permitiu que o vizinho Lauro passasse por uma faixa de seu terreno para encurtar caminho. Mais tarde, Lauro alegou ser possuidor da faixa. Segundo o art. 1.208 do Código Civil:",
+        "options": [
+          "A permissão do proprietário induz posse em favor de quem usa o bem, pois o possuidor é todo aquele que exerce de fato algum dos poderes inerentes à propriedade.",
+          "Os atos de mera permissão ou tolerância não induzem posse, razão pela qual a passagem tolerada por Jorge não faz de Lauro possuidor da faixa.",
+          "Lauro é possuidor, mas sua posse é precária e só pode ser convertida em propriedade por usucapião após o prazo mínimo de dez anos de uso contínuo.",
+          "O uso reiterado e prolongado da faixa por muitos anos transforma automaticamente o vizinho em possuidor, independentemente de a passagem ter sido apenas tolerada."
+        ],
+        "explanation": "O art. 1.208 do CC estabelece que não induzem posse os atos de mera permissão ou tolerância. Sem posse, não há como o vizinho invocar proteção possessória sobre a faixa nem iniciar usucapião com base nessa passagem consentida. O tempo de uso, por si só, não altera a natureza do ato de tolerância, que não induz posse. O conceito de possuidor do art. 1.196 não alcança quem apenas exerce atos de permissão ou tolerância do dono, segundo o art. 1.208. Quem pratica atos de mera tolerância não é possuidor, de modo que também não há posse que possa servir de base à usucapião."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For many years, Jorge allowed his neighbor Lauro to cross a strip of his land as a shortcut. Lauro later claimed to possess the strip. Under Article 1,208 of the Brazilian Civil Code:",
+          "options": [
+            "Permission from the owner gives rise to possession in favor of the person using the property, since a possessor is anyone who actually exercises any of the powers inherent in ownership.",
+            "Acts of mere permission or tolerance do not give rise to possession, so Jorge's tolerance of the crossing does not make Lauro the possessor of the strip.",
+            "Lauro is a possessor, but his possession is precarious and can be converted into ownership by acquisitive prescription only after at least ten years of continuous use.",
+            "Repeated and prolonged use of the strip over many years automatically makes the neighbor its possessor, regardless of whether the crossing was merely tolerated."
+          ],
+          "explanation": "Article 1,208 of the Civil Code establishes that acts of mere permission or tolerance do not give rise to possession. Without possession, the neighbor cannot invoke possessory protection over the strip or pursue acquisitive prescription based on this permitted crossing. The duration of use alone does not change the nature of an act of tolerance, which does not give rise to possession. Under Article 1,208, the definition of a possessor in Article 1,196 does not extend to someone who merely acts with the owner's permission or tolerance. A person whose acts are merely tolerated is not a possessor, so there is no possession that can serve as a basis for acquisitive prescription."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante muchos años, Jorge permitió que su vecino Lauro pasara por una franja de su terreno para acortar el camino. Más tarde, Lauro afirmó ser poseedor de la franja. Según el art. 1.208 del Código Civil brasileño:",
+          "options": [
+            "El permiso del propietario da lugar a la posesión a favor de quien utiliza el bien, pues es poseedor todo aquel que ejerce de hecho alguno de los poderes inherentes a la propiedad.",
+            "Los actos de mero permiso o tolerancia no dan lugar a la posesión, por lo que el paso tolerado por Jorge no convierte a Lauro en poseedor de la franja.",
+            "Lauro es poseedor, pero su posesión es precaria y solo puede convertirse en propiedad por usucapión tras un plazo mínimo de diez años de uso continuo.",
+            "El uso reiterado y prolongado de la franja durante muchos años convierte automáticamente al vecino en poseedor, con independencia de que el paso haya sido meramente tolerado."
+          ],
+          "explanation": "El art. 1.208 del Código Civil establece que los actos de mero permiso o tolerancia no dan lugar a la posesión. Sin posesión, el vecino no puede invocar la protección posesoria sobre la franja ni iniciar una usucapión basada en ese paso consentido. El tiempo de uso, por sí solo, no altera la naturaleza del acto de tolerancia, que no da lugar a la posesión. El concepto de poseedor del art. 1.196 no abarca a quien únicamente realiza actos permitidos o tolerados por el dueño, según el art. 1.208. Quien realiza actos de mera tolerancia no es poseedor, por lo que tampoco existe una posesión que pueda servir de base para la usucapión."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar eventual alteração do caráter da posse e distinção entre mera tolerância e servidão aparente; manter contexto específico do enunciado.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d5951352-c586-2a3c-c897-c28fa3760bd6",
+      "source_hash": "3cee799e222bad94d95443b90ce6c6ec",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em demanda judicial, discute-se a ocorrência de decadência. Segundo os arts. 210 e 211 do Código Civil, quanto ao conhecimento judicial desse fenômeno:",
+        "options": [
+          "O juiz conhece de ofício a decadência legal, mas não pode suprir a alegação da convencional, que a parte beneficiada alega em qualquer grau.",
+          "O juiz conhece de ofício a decadência convencional, mas não a legal, que só a parte beneficiada pode alegar em qualquer grau de jurisdição.",
+          "Toda decadência, legal ou convencional, só pode ser alegada na contestação, sob pena de preclusão, e o juiz nunca a examina de ofício.",
+          "O juiz só conhece da decadência se a parte alegar, seja legal ou convencional, e não pode agir de ofício em nenhuma hipótese."
+        ],
+        "explanation": "O art. 210 manda o juiz conhecer de ofício da decadência estabelecida em lei; o art. 211 permite à parte beneficiada alegar a decadência convencional em qualquer grau de jurisdição, mas veda ao juiz suprir a alegação. Por isso é errado dizer que o juiz nunca age sem alegação: na decadência legal ele deve agir de ofício. Também é errado inverter a regra, pois o ofício vale para a legal e a convencional depende da parte. Por fim, não há limitação à contestação nem preclusão: a convencional pode ser alegada em qualquer grau."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a lawsuit, the expiration of a right by forfeiture (decadência) is disputed. Under Articles 210 and 211 of the Brazilian Civil Code, regarding judicial consideration of this phenomenon:",
+          "options": [
+            "The judge considers statutory forfeiture on the court's own initiative but cannot raise contractual forfeiture in place of the beneficiary, who may invoke it at any level of jurisdiction.",
+            "The judge considers contractual forfeiture on the court's own initiative but not statutory forfeiture, which only the beneficiary may invoke at any level of jurisdiction.",
+            "All forfeiture, whether statutory or contractual, may be invoked only in the statement of defense, subject to procedural preclusion, and the judge never examines it on the court's own initiative.",
+            "The judge considers forfeiture only if a party invokes it, whether statutory or contractual, and cannot act on the court's own initiative in any situation."
+          ],
+          "explanation": "Article 210 requires the judge to consider forfeiture established by law on the court's own initiative. Article 211 permits the beneficiary to invoke contractual forfeiture at any level of jurisdiction but prohibits the judge from supplying that argument. It is therefore wrong to say that the judge never acts without a party's argument: in statutory forfeiture the judge must act on the court's own initiative. Reversing the rule is also wrong, since consideration on the court's own initiative applies to statutory forfeiture, while contractual forfeiture depends on the party. Finally, there is no restriction to the statement of defense or resulting preclusion: contractual forfeiture may be invoked at any level of jurisdiction."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una demanda judicial se discute la existencia de caducidad. Según los arts. 210 y 211 del Código Civil brasileño, en cuanto a la apreciación judicial de este fenómeno:",
+          "options": [
+            "El juez aprecia de oficio la caducidad legal, pero no puede suplir la alegación de la convencional, que la parte beneficiada puede alegar en cualquier grado de jurisdicción.",
+            "El juez aprecia de oficio la caducidad convencional, pero no la legal, que solo la parte beneficiada puede alegar en cualquier grado de jurisdicción.",
+            "Toda caducidad, legal o convencional, solo puede alegarse en la contestación, bajo pena de preclusión, y el juez nunca la examina de oficio.",
+            "El juez solo aprecia la caducidad si la parte la alega, sea legal o convencional, y no puede actuar de oficio en ningún supuesto."
+          ],
+          "explanation": "El art. 210 ordena al juez apreciar de oficio la caducidad establecida por ley; el art. 211 permite a la parte beneficiada alegar la caducidad convencional en cualquier grado de jurisdicción, pero prohíbe al juez suplir la alegación. Por ello es incorrecto afirmar que el juez nunca actúa sin alegación: en la caducidad legal debe actuar de oficio. También es incorrecto invertir la regla, pues la actuación de oficio se aplica a la legal y la convencional depende de la parte. Por último, no existe limitación a la contestación ni preclusión por ese motivo: la convencional puede alegarse en cualquier grado de jurisdicción."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d80becb1-2b10-fc7c-6b98-61a20b562af8",
+      "source_hash": "08ffcbf9e78c11d97242114bc23f0b71",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma associação de moradores, titular do direito de manter portaria, passou a barrar por motivo fútil o acesso de um morador à sua própria casa, apenas para constrangê-lo, causando-lhe dano moral, embora o regimento permitisse a verificação de identidade. Não houve violação literal de qualquer regra do regimento. Segundo o Código Civil, a conduta:",
+        "options": [
+          "não é ilícita, pois o exercício de direito previsto em regimento afasta a responsabilidade, mesmo com intenção de constranger.",
+          "é infração apenas interna, resolvida pelas sanções do regimento, e a indenização exigiria prejuízo patrimonial provado.",
+          "é ato ilícito por abuso de direito, pois excedeu manifestamente os limites da boa-fé, e gera dever de reparar o dano.",
+          "não é ilícita, pois a ilicitude exige violação literal de norma do regimento e o abuso de direito não é fonte autônoma de ilicitude."
+        ],
+        "explanation": "O art. 187 do CC considera ato ilícito o exercício de um direito que excede manifestamente os limites do seu fim econômico ou social, da boa-fé ou dos bons costumes. Combinado com o art. 927, caput, quem causa dano por ato ilícito deve repará-lo. Logo, mesmo sem infração literal do regimento, há ilicitude pelo exercício abusivo. As demais alternativas negam o abuso de direito, exigem violação literal ou restringem a reparação a dano patrimonial, o que a lei não faz (o art. 186 admite dano exclusivamente moral)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A residents' association entitled to maintain an entrance checkpoint began preventing a resident from entering his own home for a trivial reason, solely to embarrass him, causing him nonpecuniary damage, although the rules permitted identity checks. There was no literal violation of any rule in the regulations. Under the Brazilian Civil Code, the conduct:",
+          "options": [
+            "is not unlawful because exercising a right provided for in the regulations excludes liability, even with the intent to embarrass.",
+            "is merely an internal violation, resolved through the sanctions in the regulations, and compensation would require proof of financial loss.",
+            "is an unlawful act through abuse of a right, because it manifestly exceeded the limits of good faith, and gives rise to a duty to compensate for the damage.",
+            "is not unlawful because unlawfulness requires literal violation of a rule in the regulations and abuse of a right is not an independent source of unlawfulness."
+          ],
+          "explanation": "Article 187 of the Civil Code treats the exercise of a right as unlawful when it manifestly exceeds the limits of its economic or social purpose, good faith or good morals. Read together with the opening paragraph of Article 927, anyone who causes damage through an unlawful act must compensate for it. Thus, even without a literal breach of the regulations, the abusive exercise of a right is unlawful. The other options deny abuse of rights, require literal violation or restrict compensation to financial damage, which the law does not do (Article 186 permits exclusively nonpecuniary damage)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una asociación de vecinos, titular del derecho a mantener un control de acceso, comenzó a impedir por un motivo trivial el acceso de un vecino a su propia casa, únicamente para humillarlo, causándole un daño moral, aunque el reglamento permitía comprobar la identidad. No hubo infracción literal de ninguna norma del reglamento. Según el Código Civil brasileño, la conducta:",
+          "options": [
+            "no es ilícita, pues el ejercicio de un derecho previsto en el reglamento excluye la responsabilidad, incluso con intención de humillar.",
+            "es una infracción meramente interna, resuelta mediante las sanciones del reglamento, y la indemnización exigiría acreditar un perjuicio patrimonial.",
+            "es un acto ilícito por abuso de derecho, pues excedió manifiestamente los límites de la buena fe, y genera el deber de reparar el daño.",
+            "no es ilícita, pues la ilicitud exige una infracción literal de una norma del reglamento y el abuso de derecho no es una fuente autónoma de ilicitud."
+          ],
+          "explanation": "El art. 187 del Código Civil considera acto ilícito el ejercicio de un derecho que excede manifiestamente los límites de su finalidad económica o social, de la buena fe o de las buenas costumbres. En combinación con el encabezamiento del art. 927, quien causa daño mediante un acto ilícito debe repararlo. Por tanto, incluso sin infracción literal del reglamento, existe ilicitud por el ejercicio abusivo. Las demás alternativas niegan el abuso de derecho, exigen una infracción literal o restringen la reparación al daño patrimonial, lo que la ley no hace (el art. 186 admite el daño exclusivamente moral)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ddbb9c4b-16bb-4bbf-e770-324f984650c1",
+      "source_hash": "0a08581df4187f81b18c35cdc412aae8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Dante, de quinze anos, que vive com os pais e está sob sua autoridade e companhia, quebrou a vitrine de uma loja ao brincar com uma bola. Segundo os arts. 932, I, e 933 do Código Civil, quanto à responsabilidade dos pais:",
+        "options": [
+          "Os pais respondem apenas se o lojista provar culpa in vigilando, isto é, que deixaram de vigiar o filho com a diligência devida, pois a responsabilidade é subjetiva.",
+          "Os pais respondem pelos danos causados pelo filho menor sob sua autoridade e em sua companhia, ainda que não haja culpa de sua parte.",
+          "A responsabilidade é exclusiva do menor, que responde com patrimônio próprio, ficando vedado atingir os bens dos pais.",
+          "Os pais respondem somente se o filho tiver menos de doze anos de idade, pois a partir dessa idade a responsabilidade por atos ilícitos é pessoal do adolescente."
+        ],
+        "explanation": "O art. 932, I, do CC torna os pais responsáveis pelos filhos menores que estiverem sob sua autoridade e em sua companhia, e o art. 933 determina que respondem ainda que não haja culpa de sua parte, isto é, de modo objetivo (a responsabilidade do menor é subsidiária, nos termos do art. 928). O art. 933 afasta a exigência de culpa dos pais, que respondem objetivamente. A responsabilidade do incapaz é subsidiária, e os pais respondem pelos filhos menores sob sua autoridade e companhia. O Código não vincula a responsabilidade dos pais a um limite de idade de doze anos, bastando a minoridade e a autoridade e companhia."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Dante, aged fifteen, lives with his parents and is under their authority and in their company. While playing with a ball, he broke a shop window. Under Articles 932(I) and 933 of the Brazilian Civil Code, regarding the parents' liability:",
+          "options": [
+            "The parents are liable only if the shopkeeper proves culpa in vigilando, meaning that they failed to supervise their child with due care, because liability is fault-based.",
+            "The parents are liable for damage caused by their minor child under their authority and in their company, even if they are not at fault.",
+            "Liability rests exclusively with the minor, who is liable with his own assets, and the parents' assets cannot be reached.",
+            "The parents are liable only if the child is under twelve, because from that age liability for unlawful acts is personal to the adolescent."
+          ],
+          "explanation": "Article 932(I) of the Civil Code makes parents liable for their minor children under their authority and in their company, and Article 933 provides that they are liable even without fault, that is, on a strict liability basis (the minor's liability is subsidiary under Article 928). Article 933 removes the requirement of parental fault; parents are strictly liable. The incapacitated person's liability is subsidiary, and parents are liable for minor children under their authority and in their company. The Code does not tie parental liability to an age limit of twelve; minority and the conditions of authority and company suffice."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dante, de quince años, vive con sus padres y está bajo su autoridad y en su compañía. Rompió el escaparate de una tienda al jugar con una pelota. Según los arts. 932, I, y 933 del Código Civil brasileño, en cuanto a la responsabilidad de los padres:",
+          "options": [
+            "Los padres responden únicamente si el comerciante prueba culpa in vigilando, es decir, que dejaron de vigilar al hijo con la diligencia debida, pues la responsabilidad es subjetiva.",
+            "Los padres responden por los daños causados por el hijo menor bajo su autoridad y en su compañía, aunque no exista culpa por su parte.",
+            "La responsabilidad es exclusiva del menor, que responde con su propio patrimonio, sin que puedan afectarse los bienes de los padres.",
+            "Los padres responden solamente si el hijo tiene menos de doce años, pues a partir de esa edad la responsabilidad por actos ilícitos es personal del adolescente."
+          ],
+          "explanation": "El art. 932, I, del Código Civil hace responsables a los padres por sus hijos menores que estén bajo su autoridad y en su compañía, y el art. 933 determina que responden aunque no exista culpa por su parte, es decir, de modo objetivo (la responsabilidad del menor es subsidiaria, según el art. 928). El art. 933 excluye la exigencia de culpa de los padres, que responden objetivamente. La responsabilidad de la persona incapaz es subsidiaria y los padres responden por sus hijos menores bajo su autoridad y en su compañía. El Código no vincula la responsabilidad de los padres a un límite de doce años, bastando la minoría de edad y las condiciones de autoridad y compañía."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "df40712a-27e9-ba51-846d-540c6ab6afa0",
+      "source_hash": "ee380a8019dd7d8661d02a82094a4ff3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em contrato de compra e venda, as partes nada ajustaram sobre quem arcaria com as despesas de escritura e registro e com as de tradição. Segundo o art. 490 do Código Civil, salvo cláusula em contrário:",
+        "options": [
+          "Todas as despesas, de escritura, registro e tradição, ficam a cargo do vendedor, que transfere o domínio.",
+          "As despesas de escritura e registro ficam a cargo do comprador, e as da tradição, a cargo do vendedor.",
+          "Todas as despesas ficam divididas em partes iguais entre comprador e vendedor, por equidade contratual.",
+          "As despesas de escritura e registro ficam a cargo do vendedor, e as da tradição, a cargo do comprador."
+        ],
+        "explanation": "O art. 490 do CC estabelece que, salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do comprador, e a cargo do vendedor as da tradição. A regra supletiva cede à vontade das partes. A inversão proposta contraria o texto, que atribui escritura e registro ao comprador. O vendedor arca apenas com as despesas da tradição, e não com todas. A lei não manda ratear as despesas em partes iguais, pois define o encargo de cada parte."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a sale and purchase agreement, the parties made no arrangement as to who would bear the costs of the deed and registration and those of delivery. Under Article 490 of the Brazilian Civil Code, unless otherwise agreed:",
+          "options": [
+            "All costs, including the deed, registration and delivery, are borne by the seller, who transfers ownership.",
+            "The costs of the deed and registration are borne by the buyer, and the delivery costs by the seller.",
+            "All costs are divided equally between buyer and seller on grounds of contractual fairness.",
+            "The costs of the deed and registration are borne by the seller, and the delivery costs by the buyer."
+          ],
+          "explanation": "Article 490 of the Civil Code establishes that, unless otherwise agreed, the costs of the deed and registration are borne by the buyer and delivery costs by the seller. This default rule yields to the parties' agreement. The proposed reversal contradicts the text, which assigns deed and registration costs to the buyer. The seller bears only delivery costs, not all costs. The law does not require equal sharing of expenses, since it determines each party's responsibility."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un contrato de compraventa, las partes no acordaron quién asumiría los gastos de escritura y registro y los de entrega. Según el art. 490 del Código Civil brasileño, salvo cláusula en contrario:",
+          "options": [
+            "Todos los gastos, de escritura, registro y entrega, quedan a cargo del vendedor, que transmite el dominio.",
+            "Los gastos de escritura y registro quedan a cargo del comprador y los de entrega, a cargo del vendedor.",
+            "Todos los gastos se dividen a partes iguales entre comprador y vendedor, por equidad contractual.",
+            "Los gastos de escritura y registro quedan a cargo del vendedor y los de entrega, a cargo del comprador."
+          ],
+          "explanation": "El art. 490 del Código Civil establece que, salvo cláusula en contrario, los gastos de escritura y registro quedan a cargo del comprador y los de entrega, a cargo del vendedor. La regla supletoria cede ante la voluntad de las partes. La inversión propuesta contradice el texto, que atribuye la escritura y el registro al comprador. El vendedor asume únicamente los gastos de entrega, no todos. La ley no ordena repartir los gastos a partes iguales, pues determina la carga de cada parte."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e0dd90b3-0871-7afd-671c-56ae475877d1",
+      "source_hash": "d91a02cf21d681c16479a34a1c056c50",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Dois irmãos assinaram, como devedores, um contrato de mútuo em dinheiro com um credor. O contrato não menciona solidariedade, e nenhuma lei a impõe a essa espécie de obrigação. Segundo os arts. 257 e 265 do Código Civil, a obrigação entre os devedores é:",
+        "options": [
+          "Solidária, em razão do costume, pois a lei admite que a solidariedade decorra de uso entre pessoas da mesma família, ainda que não prevista em contrato.",
+          "Solidária, porque a forma escrita do contrato configura a solidariedade passiva, que só exigiria cláusula expressa se o contrato fosse verbal.",
+          "Não solidária, pois a solidariedade não se presume, resultando da lei ou da vontade das partes, e a dívida divisível se reparte em obrigações iguais e distintas entre os devedores.",
+          "Solidária, pois havendo mais de um devedor na mesma obrigação presume-se a solidariedade, podendo o credor exigir a dívida inteira de qualquer deles."
+        ],
+        "explanation": "O art. 265 do CC dispõe que a solidariedade não se presume, resultando da lei ou da vontade das partes. Sem solidariedade e sendo divisível a prestação, aplica-se o art. 257: havendo mais de um devedor, a obrigação presume-se dividida em tantas obrigações, iguais e distintas, quantos os devedores. A pluralidade de devedores não gera solidariedade presumida; o texto legal diz o contrário. O Código Civil não reconhece o costume entre parentes como fonte de solidariedade, que decorre da lei ou da vontade. A forma escrita do contrato não cria solidariedade, que exige previsão legal ou convencional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two brothers signed a monetary loan agreement with a creditor as debtors. The agreement does not mention joint and several liability, and no law imposes it on this type of obligation. Under Articles 257 and 265 of the Brazilian Civil Code, the obligation between the debtors is:",
+          "options": [
+            "Joint and several by custom, because the law allows joint and several liability to arise from practices among family members even when not provided for in the agreement.",
+            "Joint and several because the written form of the agreement establishes passive joint and several liability, which would require an express clause only if the agreement were oral.",
+            "Not joint and several, because joint and several liability is not presumed but results from law or the parties' intention, and the divisible debt is split into equal and distinct obligations among the debtors.",
+            "Joint and several because when there is more than one debtor in the same obligation, joint and several liability is presumed, allowing the creditor to demand the entire debt from any of them."
+          ],
+          "explanation": "Article 265 of the Civil Code provides that joint and several liability is not presumed but results from law or the parties' intention. Without joint and several liability, and where performance is divisible, Article 257 applies: where there is more than one debtor, the obligation is presumed divided into as many equal and distinct obligations as there are debtors. Multiple debtors do not create presumed joint and several liability; the legal text says the opposite. The Civil Code does not recognize custom among relatives as a source of joint and several liability, which arises from law or intention. The written form of the agreement does not create joint and several liability, which requires a statutory or contractual basis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos hermanos firmaron, como deudores, un contrato de mutuo en dinero con un acreedor. El contrato no menciona la solidaridad y ninguna ley la impone a esa clase de obligación. Según los arts. 257 y 265 del Código Civil brasileño, la obligación entre los deudores es:",
+          "options": [
+            "Solidaria, por razón de la costumbre, pues la ley admite que la solidaridad derive del uso entre personas de una misma familia, aunque no esté prevista en el contrato.",
+            "Solidaria, porque la forma escrita del contrato configura la solidaridad pasiva, que solo exigiría una cláusula expresa si el contrato fuera verbal.",
+            "No solidaria, pues la solidaridad no se presume, sino que resulta de la ley o de la voluntad de las partes, y la deuda divisible se reparte en obligaciones iguales y distintas entre los deudores.",
+            "Solidaria, pues cuando hay más de un deudor en la misma obligación se presume la solidaridad y el acreedor puede exigir la deuda íntegra a cualquiera de ellos."
+          ],
+          "explanation": "El art. 265 del Código Civil dispone que la solidaridad no se presume, sino que resulta de la ley o de la voluntad de las partes. Sin solidaridad y siendo divisible la prestación, se aplica el art. 257: cuando hay más de un deudor, la obligación se presume dividida en tantas obligaciones iguales y distintas como deudores existan. La pluralidad de deudores no genera solidaridad presunta; el texto legal dice lo contrario. El Código Civil no reconoce la costumbre entre familiares como fuente de solidaridad, que deriva de la ley o de la voluntad. La forma escrita del contrato no crea solidaridad, que exige una previsión legal o convencional."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e6da94eb-ee89-96f9-a751-4910cedf3077",
+      "source_hash": "bf50930c495f051a1e9d12f7cb5acd51",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Pedro tem dezesseis anos completos. Seus pais, de comum acordo, concederam-lhe emancipação por instrumento público, sem qualquer homologação judicial. Em seguida, Pedro celebrou sozinho um contrato de compra e venda de uma motocicleta. Segundo o Código Civil, a situação de Pedro é a seguinte:",
+        "options": [
+          "Pedro tem capacidade plena apenas para atos patrimoniais de pequeno valor e continua incapaz nos demais negócios.",
+          "A incapacidade cessou com a concessão dos pais por instrumento público, e Pedro pode contratar sozinho.",
+          "Pedro segue relativamente incapaz até os dezoito anos completos e só poderia contratar assistido por um dos pais.",
+          "A emancipação pelos pais só vale com sentença homologatória, e por isso o contrato é anulável por incapacidade."
+        ],
+        "explanation": "O art. 5º, parágrafo único, I, do CC prevê que a incapacidade do menor cessa pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, se ele tiver dezesseis anos completos. Pedro preenche os requisitos, logo pode contratar sozinho. A alternativa que exige dezoito anos ignora a emancipação; a que exige sentença só vale para emancipação judicial (menor sob tutela); a que limita a atos de pequeno valor não tem previsão legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Pedro is sixteen years old. His parents, by mutual agreement, granted him emancipation through a public instrument without any judicial approval. Pedro then entered into a motorcycle sale and purchase agreement on his own. Under the Brazilian Civil Code, Pedro's situation is as follows:",
+          "options": [
+            "Pedro has full capacity only for low-value transactions involving property and remains legally incapacitated for other transactions.",
+            "His incapacity ended when his parents granted emancipation through a public instrument, and Pedro may contract on his own.",
+            "Pedro remains relatively incapacitated until he turns eighteen and could contract only with the assistance of one of his parents.",
+            "Emancipation by parents is valid only upon judicial approval, so the agreement is voidable on grounds of incapacity."
+          ],
+          "explanation": "Article 5, sole paragraph, I, of the Civil Code provides that a minor's incapacity ends through emancipation granted by both parents, or by one in the absence of the other, by public instrument without judicial approval, if the minor is at least sixteen years old. Pedro meets these requirements and may therefore contract on his own. The option requiring eighteen years ignores emancipation; the option requiring a judgment applies only to judicial emancipation (a minor under guardianship); and the restriction to low-value acts has no statutory basis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Pedro tiene dieciséis años cumplidos. Sus padres, de común acuerdo, le concedieron la emancipación mediante instrumento público, sin homologación judicial alguna. A continuación, Pedro celebró por sí solo un contrato de compraventa de una motocicleta. Según el Código Civil brasileño, la situación de Pedro es la siguiente:",
+          "options": [
+            "Pedro tiene plena capacidad únicamente para actos patrimoniales de escaso valor y sigue siendo incapaz para los demás negocios jurídicos.",
+            "La incapacidad cesó con la concesión de sus padres mediante instrumento público y Pedro puede contratar por sí solo.",
+            "Pedro sigue siendo relativamente incapaz hasta los dieciocho años cumplidos y solo podría contratar asistido por uno de sus padres.",
+            "La emancipación por los padres solo es válida mediante sentencia de homologación, por lo que el contrato es anulable por incapacidad."
+          ],
+          "explanation": "El art. 5, párrafo único, I, del Código Civil prevé que la incapacidad del menor cesa por la concesión de los padres, o de uno de ellos en ausencia del otro, mediante instrumento público, independientemente de homologación judicial, si tiene dieciséis años cumplidos. Pedro reúne los requisitos, por lo que puede contratar por sí solo. La alternativa que exige dieciocho años ignora la emancipación; la que exige sentencia solo se aplica a la emancipación judicial (menor bajo tutela); y la que limita la capacidad a actos de escaso valor carece de previsión legal."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Conferir necessidade de registro da emancipação e seus efeitos perante terceiros; enunciado menciona apenas instrumento público.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ef853b15-2e16-e026-fdad-8f209d9aab06",
+      "source_hash": "cdd88b000703101dfb5ad20bea1836c7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma empresa transporta explosivos e, sem qualquer culpa comprovada de sua parte, um acidente com a carga causa danos a terceiros. Segundo o parágrafo único do art. 927 do Código Civil, a obrigação de reparar o dano:",
+        "options": [
+          "Existe independentemente de culpa quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.",
+          "Só é objetiva nas relações de consumo, de modo que, fora delas, a atividade de risco não dispensa a prova de dolo ou de culpa do agente.",
+          "Só existe sem culpa se houver previsão expressa em lei, pois a natureza arriscada da atividade, por si só, não basta para afastar a necessidade de culpa.",
+          "Depende sempre da prova de culpa, pois a regra do caput do art. 927 não admite exceções em nenhuma hipótese de responsabilidade civil extracontratual."
+        ],
+        "explanation": "O parágrafo único do art. 927 do CC prevê a obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem. O transporte de explosivos é atividade de risco. O próprio parágrafo único cria a exceção à exigência de culpa do caput, de modo que a regra subjetiva não é absoluta. A responsabilidade objetiva do parágrafo único não se limita às relações de consumo e alcança a atividade de risco em geral. O parágrafo único tem duas hipóteses alternativas, e a atividade de risco independe de lei especial que a preveja."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company transports explosives and, without any proven fault on its part, an accident involving the cargo causes damage to third parties. Under the sole paragraph of Article 927 of the Brazilian Civil Code, the obligation to compensate for the damage:",
+          "options": [
+            "Exists regardless of fault when the activity ordinarily carried out by the person causing the damage inherently poses a risk to the rights of others.",
+            "Is strict only in consumer relationships, so outside them a hazardous activity does not dispense with proof of intent or fault on the part of the agent.",
+            "Exists without fault only if expressly provided for by law, because the hazardous nature of the activity alone is insufficient to remove the requirement of fault.",
+            "Always depends on proof of fault, because the rule in the opening paragraph of Article 927 allows no exceptions in any case of noncontractual civil liability."
+          ],
+          "explanation": "The sole paragraph of Article 927 of the Civil Code provides for an obligation to compensate for damage regardless of fault in cases specified by law or when the activity ordinarily carried out by the person causing the damage inherently poses a risk to the rights of others. Transporting explosives is a hazardous activity. The sole paragraph itself creates an exception to the fault requirement of the opening paragraph, so the fault-based rule is not absolute. Strict liability under the sole paragraph is not limited to consumer relationships and extends to hazardous activities generally. The sole paragraph contains two alternative grounds, and hazardous activity does not require a special law expressly providing for it."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa transporta explosivos y, sin que exista culpa acreditada por su parte, un accidente con la carga causa daños a terceros. Según el párrafo único del art. 927 del Código Civil brasileño, la obligación de reparar el daño:",
+          "options": [
+            "Existe independientemente de la culpa cuando la actividad normalmente desarrollada por el autor del daño implique, por su naturaleza, un riesgo para los derechos de terceros.",
+            "Solo es objetiva en las relaciones de consumo, de modo que, fuera de ellas, la actividad de riesgo no dispensa de probar el dolo o la culpa del agente.",
+            "Solo existe sin culpa si hay una previsión expresa en la ley, pues la naturaleza arriesgada de la actividad, por sí sola, no basta para excluir la exigencia de culpa.",
+            "Depende siempre de la prueba de culpa, pues la regla del encabezamiento del art. 927 no admite excepciones en ningún supuesto de responsabilidad civil extracontractual."
+          ],
+          "explanation": "El párrafo único del art. 927 del Código Civil prevé la obligación de reparar el daño independientemente de la culpa en los casos especificados por ley o cuando la actividad normalmente desarrollada por el autor del daño implique, por su naturaleza, un riesgo para los derechos de terceros. El transporte de explosivos es una actividad de riesgo. El propio párrafo único crea la excepción a la exigencia de culpa del encabezamiento, por lo que la regla subjetiva no es absoluta. La responsabilidad objetiva del párrafo único no se limita a las relaciones de consumo y alcanza las actividades de riesgo en general. El párrafo único contiene dos supuestos alternativos y la actividad de riesgo no depende de una ley especial que la prevea."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "efdbbab6-af08-694b-c85e-43cca0ed645f",
+      "source_hash": "ba31c7820d6aabd4baa4353159cf378a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Pedro vendeu a Quitéria sua fazenda, bem principal, por contrato silente quanto às máquinas agrícolas que a serviam de modo duradouro, sem que a lei, a vontade das partes ou as circunstâncias indicassem o contrário. Quanto às máquinas, que são pertenças, o art. 94 do Código Civil determina que a venda:",
+        "options": [
+          "Abrange as máquinas, pois o acessório segue sempre o principal em qualquer situação, regra absoluta que alcança também as pertenças, sem exceções legais ou contratuais.",
+          "Não as abrange, pois os negócios que dizem respeito ao bem principal não alcançam as pertenças, salvo se o contrário resultar da lei, da manifestação de vontade ou das circunstâncias do caso.",
+          "Abrange as máquinas somente se o comprador pagar valor separado por elas, pois as pertenças dependem de contrato autônomo e registro próprio para serem transmitidas.",
+          "Abrange as máquinas, porque as pertenças são partes integrantes do bem principal, de modo que não podem ser separadas dele em nenhum negócio jurídico."
+        ],
+        "explanation": "O art. 94 do CC dispõe que os negócios jurídicos que dizem respeito ao bem principal não abrangem as pertenças, salvo se o contrário resultar da lei, da manifestação de vontade ou das circunstâncias do caso. As pertenças são bens que, sem serem partes integrantes, se destinam de modo duradouro ao uso, serviço ou aformoseamento de outro. O princípio de que o acessório segue o principal tem exceção expressa quanto às pertenças. Pertenças, por definição, não são partes integrantes do bem principal, e podem ser objeto de relações jurídicas próprias. O art. 94 não exige pagamento separado ou registro próprio para a transmissão das pertenças, apenas exclui sua inclusão automática."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Pedro sold his farm, the principal property, to Quitéria under an agreement silent about the agricultural machinery that served it on a lasting basis, with nothing in the law, the parties' intention or the circumstances indicating otherwise. Regarding the machinery, which constitutes appurtenances (pertenças), Article 94 of the Brazilian Civil Code provides that the sale:",
+          "options": [
+            "Includes the machinery, because accessories always follow the principal property in every situation, an absolute rule that also covers appurtenances without statutory or contractual exceptions.",
+            "Does not include the machinery, because transactions concerning the principal property do not encompass appurtenances unless the contrary follows from law, an expression of intention or the circumstances of the case.",
+            "Includes the machinery only if the buyer pays a separate price for it, because appurtenances require an independent agreement and their own registration to be transferred.",
+            "Includes the machinery because appurtenances are integral parts of the principal property and therefore cannot be separated from it in any legal transaction."
+          ],
+          "explanation": "Article 94 of the Civil Code provides that legal transactions concerning the principal property do not encompass appurtenances unless the contrary follows from law, an expression of intention or the circumstances of the case. Appurtenances are things that, without being integral parts, are intended on a lasting basis for the use, service or embellishment of another thing. The principle that accessories follow the principal property has an express exception for appurtenances. Appurtenances, by definition, are not integral parts of the principal property and may be the subject of separate legal relationships. Article 94 does not require separate payment or separate registration to transfer appurtenances; it merely excludes their automatic inclusion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Pedro vendió a Quitéria su finca, bien principal, mediante un contrato que guardaba silencio sobre las máquinas agrícolas que le prestaban servicio de modo duradero, sin que la ley, la voluntad de las partes o las circunstancias indicaran lo contrario. En cuanto a las máquinas, que son pertenencias, el art. 94 del Código Civil brasileño determina que la venta:",
+          "options": [
+            "Abarca las máquinas, pues lo accesorio sigue siempre a lo principal en cualquier situación, regla absoluta que alcanza también a las pertenencias, sin excepciones legales o contractuales.",
+            "No las abarca, pues los negocios que se refieren al bien principal no alcanzan a las pertenencias, salvo que lo contrario resulte de la ley, de la manifestación de voluntad o de las circunstancias del caso.",
+            "Abarca las máquinas únicamente si el comprador paga un valor separado por ellas, pues las pertenencias requieren un contrato autónomo y un registro propio para transmitirse.",
+            "Abarca las máquinas porque las pertenencias son partes integrantes del bien principal, de modo que no pueden separarse de él en ningún negocio jurídico."
+          ],
+          "explanation": "El art. 94 del Código Civil dispone que los negocios jurídicos relativos al bien principal no abarcan las pertenencias, salvo que lo contrario resulte de la ley, de la manifestación de voluntad o de las circunstancias del caso. Las pertenencias son bienes que, sin ser partes integrantes, se destinan de manera duradera al uso, servicio o embellecimiento de otro bien. El principio de que lo accesorio sigue a lo principal tiene una excepción expresa respecto de las pertenencias. Las pertenencias, por definición, no son partes integrantes del bien principal y pueden ser objeto de relaciones jurídicas propias. El art. 94 no exige un pago separado ni un registro propio para transmitir las pertenencias, sino que únicamente excluye su inclusión automática."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f8e86371-fd04-739e-0216-34c4cdb7a1c0",
+      "source_hash": "c5f3e37b956c482a2144cee1942d5dc5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Quanto ao início da personalidade civil da pessoa natural, o Código Civil estabelece que:",
+        "options": [
+          "A personalidade civil começa com a concepção, sendo o nascituro pessoa natural plenamente capaz de adquirir e exercer direitos e obrigações.",
+          "A personalidade civil começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro.",
+          "A personalidade civil começa quando a pessoa completa dezoito anos, momento em que adquire capacidade para a prática de todos os atos da vida civil.",
+          "A personalidade civil começa com o registro do nascimento em cartório, sem o qual a pessoa não é sujeito de direitos, ainda que tenha nascido com vida."
+        ],
+        "explanation": "O art. 2º do CC estabelece que a personalidade civil da pessoa começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro. Há distinção entre personalidade (aptidão para ser titular de direitos) e capacidade de exercício. A concepção não confere personalidade plena, apenas protege os direitos do nascituro, que dependem do nascimento com vida. Aos dezoito anos adquire-se a capacidade plena, e não a personalidade, que já existe desde o nascimento com vida. O registro em cartório é prova do nascimento, e não condição para o início da personalidade civil."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the beginning of the civil legal personality of a natural person, the Brazilian Civil Code establishes that:",
+          "options": [
+            "Civil legal personality begins at conception, and the unborn child is a natural person with full capacity to acquire and exercise rights and obligations.",
+            "Civil legal personality begins at live birth, but the law safeguards the rights of the unborn child from conception.",
+            "Civil legal personality begins when the person turns eighteen, when they acquire capacity to perform all acts of civil life.",
+            "Civil legal personality begins upon registration of the birth with the civil registry, without which the person is not a subject of rights, even if born alive."
+          ],
+          "explanation": "Article 2 of the Civil Code establishes that a person's civil legal personality begins at live birth, but the law safeguards the rights of the unborn child from conception. There is a distinction between legal personality (the aptitude to hold rights) and capacity to exercise rights. Conception does not confer full legal personality; it only protects the rights of the unborn child, which depend on live birth. At eighteen, full capacity is acquired, not legal personality, which has existed since live birth. Registration with the civil registry is evidence of birth, not a condition for the beginning of civil legal personality."
+        },
+        {
+          "locale": "es",
+          "prompt": "En cuanto al inicio de la personalidad civil de la persona física, el Código Civil brasileño establece que:",
+          "options": [
+            "La personalidad civil comienza con la concepción, siendo el nasciturus una persona física plenamente capaz de adquirir y ejercer derechos y obligaciones.",
+            "La personalidad civil comienza con el nacimiento con vida, pero la ley pone a salvo, desde la concepción, los derechos del nasciturus.",
+            "La personalidad civil comienza cuando la persona cumple dieciocho años, momento en que adquiere capacidad para realizar todos los actos de la vida civil.",
+            "La personalidad civil comienza con la inscripción del nacimiento en el Registro Civil, sin la cual la persona no es sujeto de derechos, aunque haya nacido con vida."
+          ],
+          "explanation": "El art. 2 del Código Civil establece que la personalidad civil de la persona comienza con el nacimiento con vida, pero la ley pone a salvo, desde la concepción, los derechos del nasciturus. Existe una distinción entre personalidad (aptitud para ser titular de derechos) y capacidad de ejercicio. La concepción no confiere personalidad plena, sino que únicamente protege los derechos del nasciturus, que dependen del nacimiento con vida. A los dieciocho años se adquiere la plena capacidad, no la personalidad, que ya existe desde el nacimiento con vida. La inscripción en el Registro Civil prueba el nacimiento y no es una condición para el inicio de la personalidad civil."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar afirmação geral de que todos os direitos do nascituro dependem do nascimento com vida; distinção doutrinária e jurisprudencial entre direitos existenciais e patrimoniais.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

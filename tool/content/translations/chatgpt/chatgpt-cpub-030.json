@@ -1,0 +1,642 @@
+{
+  "batch_id": "chatgpt-cpub-030",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual translation of remaining public accounting questions, excluding batch 027. Brazilian budgetary accounting terminology preserved; no current-law audit. Independent review and global duplicate audit pending.",
+  "count": 13,
+  "translations_count": 26,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "a380dcd3-6337-c1fb-668e-9f609cd7d2af",
+      "source_hash": "746177d63ba831e44899dc01817243d0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "De acordo com a estrutura do Balanço Patrimonial prevista na Lei nº 4.320/1964, o Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários. Um exemplo de item que integra o Ativo Financeiro é:",
+        "options": [
+          "a dívida fundada contratada com instituição financeira para obras de longo prazo.",
+          "o saldo patrimonial apurado pela diferença entre ativo e passivo, no fim do exercício.",
+          "o saldo em conta bancária de livre movimentação, valor numerário da entidade.",
+          "o edifício-sede da repartição, bem imóvel de uso permanente do órgão público."
+        ],
+        "explanation": "Valores numerários, como saldos em caixa e em conta bancária, são o exemplo clássico de Ativo Financeiro, pois independem de autorização orçamentária para serem utilizados. O edifício-sede é bem de uso permanente e integra o Ativo Permanente. A dívida fundada é obrigação, logo pertence ao passivo, e não a um ativo. O saldo patrimonial é um resultado da comparação entre ativo e passivo, não um elemento do ativo financeiro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to the balance sheet structure established by Brazilian Law No. 4,320/1964, financial assets include receivables and values realizable independently of budget authorization and cash holdings. An example of an item included in financial assets is:",
+          "options": [
+            "funded debt contracted with a financial institution for long-term works.",
+            "net assets calculated as the difference between assets and liabilities at the end of the fiscal year.",
+            "the balance in an unrestricted bank account, representing the entity's cash holdings.",
+            "the agency's headquarters building, a property permanently used by the public body."
+          ],
+          "explanation": "Cash holdings, such as cash on hand and bank account balances, are classic examples of financial assets because their use does not depend on budget authorization. The headquarters building is a permanently used asset and is included in permanent assets. Funded debt is an obligation and therefore belongs to liabilities, not assets. Net assets are the result of comparing assets and liabilities, not an element of financial assets."
+        },
+        {
+          "locale": "es",
+          "prompt": "De acuerdo con la estructura del balance patrimonial prevista en la Ley brasileña n.º 4.320/1964, el activo financiero comprende los créditos y valores realizables independientemente de la autorización presupuestaria y las disponibilidades monetarias. Un ejemplo de partida que integra el activo financiero es:",
+          "options": [
+            "la deuda consolidada contraída con una institución financiera para obras a largo plazo.",
+            "el saldo patrimonial obtenido por la diferencia entre activo y pasivo al cierre del ejercicio.",
+            "el saldo de una cuenta bancaria de libre disposición, disponibilidad monetaria de la entidad.",
+            "el edificio sede de la oficina pública, inmueble de uso permanente del organismo."
+          ],
+          "explanation": "Las disponibilidades monetarias, como los saldos de caja y de cuentas bancarias, son el ejemplo clásico de activo financiero, pues su utilización no depende de autorización presupuestaria. El edificio sede es un bien de uso permanente e integra el activo permanente. La deuda consolidada es una obligación, por lo que pertenece al pasivo, no al activo. El saldo patrimonial es el resultado de comparar activo y pasivo, no un elemento del activo financiero."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2f77e2e3-10ef-9234-7841-e83593531558",
+      "source_hash": "32443800330bc25e7a4d6bf1f22a47c1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em 31 de dezembro, um ente tinha despesas empenhadas de R$ 900.000,00, das quais R$ 700.000,00 já estavam liquidadas. Ao longo do ano pagou R$ 550.000,00, todos referentes a despesas já liquidadas. Qual valor será inscrito como restos a pagar processados?",
+        "options": [
+          "R$ 550.000,00",
+          "R$ 200.000,00",
+          "R$ 350.000,00",
+          "R$ 150.000,00"
+        ],
+        "explanation": "Pelo art. 36 da Lei 4.320/1964, restos a pagar são as despesas empenhadas e não pagas até 31 de dezembro, distinguindo-se as processadas (já liquidadas) das não processadas (ainda não liquidadas). Aqui, as processadas são as liquidadas e não pagas: 700.000 − 550.000 = 150.000, resposta correta. R$ 200.000,00 é a parcela empenhada e ainda não liquidada (900.000 − 700.000), ou seja, os restos a pagar não processados. R$ 350.000,00 é o total de restos a pagar, somando processados e não processados (900.000 − 550.000). R$ 550.000,00 é o valor já pago, que não vira restos a pagar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On December 31, a public entity had committed expenditures of R$ 900,000.00, of which R$ 700,000.00 had already been verified for payment. During the year it paid R$ 550,000.00, all relating to expenditures already verified. What amount will be recorded as processed unpaid commitments (restos a pagar processados)?",
+          "options": [
+            "R$ 550,000.00",
+            "R$ 200,000.00",
+            "R$ 350,000.00",
+            "R$ 150,000.00"
+          ],
+          "explanation": "Under Article 36 of Law 4,320/1964, unpaid commitments (restos a pagar) are expenditures committed but not paid by December 31, distinguishing processed commitments (already verified) from unprocessed commitments (not yet verified). Here, processed commitments are those verified but unpaid: 700,000 − 550,000 = 150,000, the correct answer. R$ 200,000.00 is the committed amount not yet verified (900,000 − 700,000), i.e., unprocessed unpaid commitments. R$ 350,000.00 is the total unpaid commitments, processed and unprocessed (900,000 − 550,000). R$ 550,000.00 is the amount already paid, which does not become an unpaid commitment."
+        },
+        {
+          "locale": "es",
+          "prompt": "El 31 de diciembre, una entidad tenía gastos comprometidos por R$ 900.000,00, de los cuales R$ 700.000,00 ya estaban liquidados. Durante el año pagó R$ 550.000,00, todos correspondientes a gastos ya liquidados. ¿Qué importe se inscribirá como obligaciones pendientes de pago procesadas (restos a pagar processados)?",
+          "options": [
+            "R$ 550.000,00",
+            "R$ 200.000,00",
+            "R$ 350.000,00",
+            "R$ 150.000,00"
+          ],
+          "explanation": "Según el art. 36 de la Ley 4.320/1964, las obligaciones pendientes de pago (restos a pagar) son los gastos comprometidos y no pagados hasta el 31 de diciembre, distinguiéndose los procesados (ya liquidados) de los no procesados (aún no liquidados). Aquí, los procesados son los liquidados y no pagados: 700.000 − 550.000 = 150.000, respuesta correcta. R$ 200.000,00 es la parte comprometida y aún no liquidada (900.000 − 700.000), es decir, las obligaciones pendientes de pago no procesadas. R$ 350.000,00 es el total de obligaciones pendientes de pago, sumando procesadas y no procesadas (900.000 − 550.000). R$ 550.000,00 es el importe ya pagado, que no pasa a obligaciones pendientes de pago."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true
+      }
+    },
+    {
+      "question_id": "4fe60aeb-1e0b-eb49-9e12-a5b118370473",
+      "source_hash": "93618b4d1d28375fcce105c4fc89c67a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em 31/12, um ente apurou Ativo Financeiro de R$ 520.000,00, Ativo Permanente de R$ 700.000,00, Passivo Financeiro de R$ 380.000,00 e Passivo Permanente de R$ 200.000,00. Desconsiderando saldos de créditos adicionais transferidos e operações de crédito vinculadas, qual é o superávit financeiro apurado no balanço patrimonial, nos termos da Lei nº 4.320/1964?",
+        "options": [
+          "R$ 140.000,00",
+          "R$ 320.000,00",
+          "R$ 500.000,00",
+          "R$ 640.000,00"
+        ],
+        "explanation": "O art. 43, § 2º, da Lei 4.320/1964 define superávit financeiro como a diferença positiva entre o ativo financeiro e o passivo financeiro: 520.000 menos 380.000, igual a 140.000. R$ 640.000,00 é o saldo patrimonial (1.220.000 de ativo total menos 580.000 de passivo total); R$ 500.000,00 é a diferença entre os grupos permanentes (700.000 menos 200.000); R$ 320.000,00 mistura ativo permanente com passivo financeiro. Nenhum desses compara os grupos financeiros."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On December 31, a public entity reported financial assets of R$ 520,000.00, permanent assets of R$ 700,000.00, financial liabilities of R$ 380,000.00 and permanent liabilities of R$ 200,000.00. Disregarding transferred additional appropriation balances and linked credit operations, what is the financial surplus determined in the balance sheet under Law No. 4,320/1964?",
+          "options": [
+            "R$ 140,000.00",
+            "R$ 320,000.00",
+            "R$ 500,000.00",
+            "R$ 640,000.00"
+          ],
+          "explanation": "Article 43, paragraph 2, of Law 4,320/1964 defines the financial surplus as the positive difference between financial assets and financial liabilities: 520,000 minus 380,000, equal to 140,000. R$ 640,000.00 is net assets (1,220,000 in total assets minus 580,000 in total liabilities); R$ 500,000.00 is the difference between the permanent groups (700,000 minus 200,000); R$ 320,000.00 mixes permanent assets with financial liabilities. None of these compares the financial groups."
+        },
+        {
+          "locale": "es",
+          "prompt": "El 31 de diciembre, una entidad determinó un activo financiero de R$ 520.000,00, un activo permanente de R$ 700.000,00, un pasivo financiero de R$ 380.000,00 y un pasivo permanente de R$ 200.000,00. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero determinado en el balance patrimonial según la Ley n.º 4.320/1964?",
+          "options": [
+            "R$ 140.000,00",
+            "R$ 320.000,00",
+            "R$ 500.000,00",
+            "R$ 640.000,00"
+          ],
+          "explanation": "El art. 43, § 2, de la Ley 4.320/1964 define el superávit financiero como la diferencia positiva entre el activo financiero y el pasivo financiero: 520.000 menos 380.000, igual a 140.000. R$ 640.000,00 es el saldo patrimonial (1.220.000 de activo total menos 580.000 de pasivo total); R$ 500.000,00 es la diferencia entre los grupos permanentes (700.000 menos 200.000); R$ 320.000,00 mezcla el activo permanente con el pasivo financiero. Ninguno de estos compara los grupos financieros."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true
+      }
+    },
+    {
+      "question_id": "77e2c8c1-6354-cde3-0a18-7fa395eba3d5",
+      "source_hash": "3353a0de4e453b532e5d5a49fc546776",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Entre as receitas abaixo, é classificada como receita orçamentária de capital:",
+        "options": [
+          "o aluguel recebido pela cessão onerosa de um imóvel público a terceiros",
+          "o produto da alienação de um imóvel pertencente ao ente público",
+          "a arrecadação do imposto sobre a propriedade predial e territorial urbana",
+          "o valor arrecadado com taxa de licença de funcionamento de estabelecimentos"
+        ],
+        "explanation": "Segundo o art. 11, § 2º, da Lei 4.320/1964, são receitas de capital, entre outras, as provenientes da conversão em espécie de bens e direitos, caso da alienação de imóvel. A taxa de licença e o IPTU são receitas tributárias, portanto correntes. O aluguel recebido é receita patrimonial, também corrente, pois deriva da exploração do bem sem alterar o patrimônio permanente do ente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following revenues is classified as budgetary capital revenue?",
+          "options": [
+            "rent received for granting third parties use of public property for payment",
+            "proceeds from the disposal of a property belonging to the public entity",
+            "collection of the tax on urban real estate ownership",
+            "the amount collected from business operating license fees"
+          ],
+          "explanation": "According to Article 11, paragraph 2, of Law 4,320/1964, capital revenues include those derived from converting assets and rights into cash, as in the disposal of real estate. License fees and the urban property tax (IPTU) are tax revenues and therefore current revenues. Rent received is property income, also current revenue, because it derives from exploitation of the asset without changing the entity's permanent assets."
+        },
+        {
+          "locale": "es",
+          "prompt": "Entre los ingresos siguientes, ¿cuál se clasifica como ingreso presupuestario de capital?",
+          "options": [
+            "el alquiler recibido por la cesión onerosa de un inmueble público a terceros",
+            "el producto de la enajenación de un inmueble perteneciente a la entidad pública",
+            "la recaudación del impuesto sobre la propiedad de bienes inmuebles urbanos",
+            "el importe recaudado por tasas de licencia de funcionamiento de establecimientos"
+          ],
+          "explanation": "Según el art. 11, § 2, de la Ley 4.320/1964, son ingresos de capital, entre otros, los procedentes de la conversión en efectivo de bienes y derechos, como la enajenación de un inmueble. La tasa de licencia y el IPTU son ingresos tributarios, por tanto corrientes. El alquiler recibido es un ingreso patrimonial, también corriente, pues procede de la explotación del bien sin alterar el patrimonio permanente de la entidad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "1f21b9c9-569d-30f0-77f4-97ef96236f39",
+      "source_hash": "336f77a50713cc90c6e74dbad254a76d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na execução da despesa pública, o estágio da liquidação consiste:",
+        "options": [
+          "na verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do respectivo crédito",
+          "na inscrição do valor devido em restos a pagar não processados ao término do exercício financeiro",
+          "na reserva de dotação orçamentária para o credor, mediante ato de autoridade competente que cria obrigação de pagamento",
+          "na entrega do recurso ao credor, mediante ordem bancária, transferência eletrônica ou outro meio de pagamento"
+        ],
+        "explanation": "O art. 63 define a liquidação como a verificação do direito adquirido pelo credor, com base nos documentos comprobatórios, apurando origem, objeto e valor. A reserva de dotação com criação de obrigação é o empenho. A entrega do recurso ao credor é o pagamento, que só ocorre após a regular liquidação. A inscrição em restos a pagar é consequência de despesa empenhada e não paga em 31 de dezembro, não um estágio da execução."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In public expenditure execution, the verification stage (liquidação) consists of:",
+          "options": [
+            "verifying the right acquired by the creditor, based on the instruments and documents substantiating the respective claim",
+            "recording the amount due as unprocessed unpaid commitments at the end of the fiscal year",
+            "reserving a budget appropriation for the creditor through an act of the competent authority that creates a payment obligation",
+            "delivering funds to the creditor by bank order, electronic transfer or another payment method"
+          ],
+          "explanation": "Article 63 defines verification as checking the right acquired by the creditor based on supporting documents, determining its origin, object and amount. Reserving a budget appropriation and creating an obligation is the commitment stage (empenho). Delivering funds to the creditor is payment, which occurs only after proper verification. Recording unpaid commitments is a consequence of expenditure committed but not paid on December 31, not a stage of execution."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la ejecución del gasto público, la fase de liquidación consiste en:",
+          "options": [
+            "verificar el derecho adquirido por el acreedor, con base en los títulos y documentos acreditativos del crédito correspondiente",
+            "inscribir el importe adeudado como obligaciones pendientes de pago no procesadas al cierre del ejercicio financiero",
+            "reservar una partida presupuestaria para el acreedor mediante un acto de la autoridad competente que crea una obligación de pago",
+            "entregar los recursos al acreedor mediante orden bancaria, transferencia electrónica u otro medio de pago"
+          ],
+          "explanation": "El art. 63 define la liquidación como la verificación del derecho adquirido por el acreedor con base en los documentos acreditativos, determinando su origen, objeto e importe. La reserva de una partida presupuestaria con creación de una obligación es el compromiso (empenho). La entrega de recursos al acreedor es el pago, que solo se produce tras la liquidación regular. La inscripción en obligaciones pendientes de pago es consecuencia de un gasto comprometido y no pagado el 31 de diciembre, no una fase de ejecución."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2b06616a-87d7-1484-8ed9-50f9dc9086d8",
+      "source_hash": "b32d313db939b464059a1a7c52fdceb9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual demonstração evidencia as receitas previstas em confronto com as realizadas e as despesas fixadas em confronto com as executadas?",
+        "options": [
+          "Demonstração das Variações Patrimoniais",
+          "Balanço Financeiro",
+          "Balanço Patrimonial",
+          "Balanço Orçamentário"
+        ],
+        "explanation": "Conforme o art. 102 da Lei 4.320/1964, o Balanço Orçamentário demonstra as receitas e despesas previstas (fixadas) em confronto com as realizadas (executadas). Por isso a resposta é o Balanço Orçamentário. O Balanço Financeiro mostra receitas e despesas orçamentárias, os movimentos extraorçamentários e os saldos em espécie. O Balanço Patrimonial apresenta ativos, passivos e saldo patrimonial. A Demonstração das Variações Patrimoniais evidencia as alterações do patrimônio e o resultado patrimonial."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement shows projected revenues compared with actual revenues and authorized expenditures compared with executed expenditures?",
+          "options": [
+            "Statement of changes in net assets (Demonstração das Variações Patrimoniais)",
+            "Financial statement (Balanço Financeiro)",
+            "Balance sheet (Balanço Patrimonial)",
+            "Budget statement (Balanço Orçamentário)"
+          ],
+          "explanation": "Under Article 102 of Law 4,320/1964, the budget statement shows projected (authorized) revenues and expenditures compared with actual (executed) amounts. Therefore the answer is the budget statement. The financial statement shows budgetary revenues and expenditures, extrabudgetary transactions and cash balances. The balance sheet presents assets, liabilities and net assets. The statement of changes in net assets shows changes in the entity's financial position and the net asset result."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué estado muestra los ingresos previstos frente a los realizados y los gastos fijados frente a los ejecutados?",
+          "options": [
+            "Estado de Variaciones Patrimoniales (Demonstração das Variações Patrimoniais)",
+            "Balance Financiero (Balanço Financeiro)",
+            "Balance Patrimonial (Balanço Patrimonial)",
+            "Balance Presupuestario (Balanço Orçamentário)"
+          ],
+          "explanation": "Conforme al art. 102 de la Ley 4.320/1964, el Balance Presupuestario muestra los ingresos y gastos previstos (fijados) frente a los realizados (ejecutados). Por ello la respuesta es el Balance Presupuestario. El Balance Financiero muestra los ingresos y gastos presupuestarios, los movimientos extrapresupuestarios y los saldos en efectivo. El Balance Patrimonial presenta activos, pasivos y saldo patrimonial. El Estado de Variaciones Patrimoniales muestra las alteraciones del patrimonio y el resultado patrimonial."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4c5e9938-659a-3937-fe80-ad13c64afec9",
+      "source_hash": "dc850854be9738062215e0a8dce8b8f4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quanto ao regime adotado pela Lei 4.320/1964 para fins orçamentários, pertencem ao exercício financeiro:",
+        "options": [
+          "as receitas nele previstas e as despesas nele já liquidadas",
+          "as receitas nele arrecadadas e as despesas nele efetivamente pagas",
+          "as receitas nele lançadas e as despesas nele efetivamente pagas",
+          "as receitas nele arrecadadas e as despesas nele legalmente empenhadas"
+        ],
+        "explanation": "O art. 35 estabelece que pertencem ao exercício as receitas nele arrecadadas e as despesas nele legalmente empenhadas: receita pelo ingresso (caixa) e despesa pelo empenho. Lançamento não basta para a receita, e pagamento não é o critério da despesa, que gera restos a pagar quando empenhada e não paga. A alternativa com receitas previstas e despesas liquidadas troca a previsão e a liquidação pelos critérios legais. A de receitas arrecadadas e despesas pagas descreve um caixa puro, que a lei não adota."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the basis adopted by Law 4,320/1964 for budgetary purposes, the fiscal year includes:",
+          "options": [
+            "revenues projected for it and expenditures already verified for payment in it",
+            "revenues collected in it and expenditures actually paid in it",
+            "revenues formally assessed in it and expenditures actually paid in it",
+            "revenues collected in it and expenditures legally committed in it"
+          ],
+          "explanation": "Article 35 establishes that the fiscal year includes revenues collected in it and expenditures legally committed in it: revenue upon receipt (cash basis) and expenditure upon commitment. Formal assessment is insufficient for revenue, and payment is not the criterion for expenditure, which generates unpaid commitments when committed but not paid. The option with projected revenues and verified expenditures substitutes projection and verification for the statutory criteria. The one with collected revenues and paid expenditures describes a pure cash basis, which the law does not adopt."
+        },
+        {
+          "locale": "es",
+          "prompt": "En cuanto al régimen adoptado por la Ley 4.320/1964 a efectos presupuestarios, pertenecen al ejercicio financiero:",
+          "options": [
+            "los ingresos previstos en él y los gastos ya liquidados en él",
+            "los ingresos recaudados en él y los gastos efectivamente pagados en él",
+            "los ingresos liquidados mediante el lanzamiento tributario en él y los gastos efectivamente pagados en él",
+            "los ingresos recaudados en él y los gastos legalmente comprometidos en él"
+          ],
+          "explanation": "El art. 35 establece que pertenecen al ejercicio los ingresos recaudados en él y los gastos legalmente comprometidos en él: ingreso por la entrada de fondos (caja) y gasto por el compromiso. La determinación formal del crédito tributario (lançamento) no basta para el ingreso, y el pago no es el criterio del gasto, que genera obligaciones pendientes de pago cuando se compromete y no se paga. La alternativa de ingresos previstos y gastos liquidados sustituye los criterios legales por la previsión y la liquidación. La de ingresos recaudados y gastos pagados describe un régimen de caja puro, que la ley no adopta."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "45c8a992-4d0c-88a7-5027-30bf59861db6",
+      "source_hash": "2a22be30009fec5db3200599d2d8e7ad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a Lei 4.320/1964, a contabilidade pública deve evidenciar os fatos ligados à administração:",
+        "options": [
+          "financeira e comercial, apenas das autarquias e fundações públicas",
+          "exclusivamente orçamentária e financeira, deixando o patrimônio ao controle externo",
+          "orçamentária, financeira, patrimonial e industrial",
+          "orçamentária e tributária, restrita ao âmbito da administração direta da União"
+        ],
+        "explanation": "O art. 89 da Lei 4.320/1964 determina que a contabilidade evidenciará os fatos ligados à administração orçamentária, financeira, patrimonial e industrial, o que abre o campo para o patrimônio, e não só para o orçamento. A alternativa que limita a orçamento e finanças exclui o patrimônio, contrariando o texto. A que fala em administração tributária restrita à União estreita indevidamente o alcance. A que menciona fatos comerciais de autarquias e fundações inventa um recorte inexistente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Law 4,320/1964, public accounting must show events connected with:",
+          "options": [
+            "financial and commercial administration, only of autonomous agencies and public foundations",
+            "exclusively budgetary and financial administration, leaving assets and liabilities to external oversight",
+            "budgetary, financial, patrimonial and industrial administration",
+            "budgetary and tax administration, limited to the federal government's direct administration"
+          ],
+          "explanation": "Article 89 of Law 4,320/1964 requires accounting to show events connected with budgetary, financial, patrimonial and industrial administration, extending its scope to assets and liabilities rather than just the budget. The option limiting it to budget and finance excludes assets and liabilities, contrary to the text. The option referring to tax administration limited to the federal government unduly narrows its scope. The one mentioning commercial events of autonomous agencies and foundations invents a restriction that does not exist."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la Ley 4.320/1964, la contabilidad pública debe poner de manifiesto los hechos vinculados a la administración:",
+          "options": [
+            "financiera y comercial, únicamente de las entidades autónomas y fundaciones públicas",
+            "exclusivamente presupuestaria y financiera, dejando el patrimonio al control externo",
+            "presupuestaria, financiera, patrimonial e industrial",
+            "presupuestaria y tributaria, restringida al ámbito de la administración directa de la Unión"
+          ],
+          "explanation": "El art. 89 de la Ley 4.320/1964 determina que la contabilidad mostrará los hechos vinculados a la administración presupuestaria, financiera, patrimonial e industrial, lo que amplía el ámbito al patrimonio y no solo al presupuesto. La alternativa que lo limita al presupuesto y las finanzas excluye el patrimonio, contradiciendo el texto. La que habla de administración tributaria restringida a la Unión reduce indebidamente el alcance. La que menciona hechos comerciales de entidades autónomas y fundaciones inventa una limitación inexistente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "fd1579e0-0ebb-ce49-49f8-4b9cd2a1e76a",
+      "source_hash": "e81e96687aa7c2a619546154fb287cb3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a Lei 4.320/1964, a Demonstração das Variações Patrimoniais:",
+        "options": [
+          "demonstra os recebimentos e pagamentos extraorçamentários e os saldos de caixa que se transferem ao exercício seguinte",
+          "confronta a receita prevista com a arrecadada e informa o excesso de arrecadação verificado no exercício",
+          "evidencia as alterações verificadas no patrimônio, resultantes ou independentes da execução orçamentária, e indica o resultado patrimonial do exercício",
+          "evidencia somente os fatos oriundos da execução orçamentária e apura o resultado orçamentário do exercício financeiro"
+        ],
+        "explanation": "O art. 104 diz que a DVP evidencia as alterações no patrimônio, resultantes ou independentes da execução orçamentária, e indica o resultado patrimonial. A alternativa que limita à execução orçamentária ignora fatos como depreciação e perdas. A dos recebimentos e pagamentos extraorçamentários descreve o Balanço Financeiro. A do confronto entre receita prevista e arrecadada descreve o Balanço Orçamentário."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Law 4,320/1964, the statement of changes in net assets (DVP):",
+          "options": [
+            "shows extrabudgetary receipts and payments and cash balances carried forward to the next fiscal year",
+            "compares projected revenue with collected revenue and reports excess collections during the fiscal year",
+            "shows changes in the entity's assets and liabilities resulting from or independent of budget execution and indicates the fiscal year's net asset result",
+            "shows only events arising from budget execution and calculates the budgetary result of the fiscal year"
+          ],
+          "explanation": "Article 104 states that the DVP shows changes in the entity's financial position resulting from or independent of budget execution and indicates the net asset result. The option limiting it to budget execution ignores events such as depreciation and losses. The option about extrabudgetary receipts and payments describes the financial statement. The comparison of projected and collected revenue describes the budget statement."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la Ley 4.320/1964, el Estado de Variaciones Patrimoniales (DVP):",
+          "options": [
+            "muestra los cobros y pagos extrapresupuestarios y los saldos de caja que se trasladan al ejercicio siguiente",
+            "compara los ingresos previstos con los recaudados e informa del exceso de recaudación verificado en el ejercicio",
+            "muestra las alteraciones verificadas en el patrimonio, resultantes o independientes de la ejecución presupuestaria, e indica el resultado patrimonial del ejercicio",
+            "muestra únicamente los hechos derivados de la ejecución presupuestaria y determina el resultado presupuestario del ejercicio financiero"
+          ],
+          "explanation": "El art. 104 dice que el DVP muestra las alteraciones del patrimonio, resultantes o independientes de la ejecución presupuestaria, e indica el resultado patrimonial. La alternativa que lo limita a la ejecución presupuestaria ignora hechos como la depreciación y las pérdidas. La de cobros y pagos extrapresupuestarios describe el Balance Financiero. La comparación entre ingresos previstos y recaudados describe el Balance Presupuestario."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ef158658-158d-ad1b-752f-a2d0629a6312",
+      "source_hash": "0800a5e1fac0079f791d2bd3098cd872",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a Lei 4.320/1964, a dívida flutuante compreende, entre outros itens:",
+        "options": [
+          "o empréstimo contratado para obras, com amortização prevista em dez anos",
+          "os títulos da dívida mobiliária emitidos com vencimento em oito anos",
+          "os restos a pagar, excluídos os serviços da dívida, de exigibilidade em curto prazo",
+          "o financiamento externo para infraestrutura, com carência e prazo total de vinte anos"
+        ],
+        "explanation": "O art. 92 da Lei 4.320/1964 enumera a dívida flutuante: restos a pagar (excluídos os serviços da dívida), serviços da dívida a pagar, depósitos e débitos de tesouraria, que formam o passivo de curto prazo. As demais alternativas descrevem dívida fundada, que o art. 98 define como os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou ao financiamento de obras e serviços públicos: o empréstimo amortizável em dez anos, os títulos com vencimento em oito anos e o financiamento externo de vinte anos. Por isso nenhuma delas integra a dívida flutuante."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Law 4,320/1964, floating debt includes, among other items:",
+          "options": [
+            "a loan contracted for works, with repayment scheduled over ten years",
+            "debt securities issued with a maturity of eight years",
+            "unpaid commitments (restos a pagar), excluding debt service, due in the short term",
+            "external financing for infrastructure with a grace period and a total term of twenty years"
+          ],
+          "explanation": "Article 92 of Law 4,320/1964 lists floating debt: unpaid commitments (excluding debt service), debt service payable, deposits and treasury debts, which make up short-term liabilities. The other options describe funded debt, which Article 98 defines as commitments payable over more than twelve months, contracted to address budgetary imbalances or finance public works and services: the loan repayable over ten years, the securities maturing in eight years and the twenty-year external financing. Therefore none of them is part of floating debt."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la Ley 4.320/1964, la deuda flotante comprende, entre otras partidas:",
+          "options": [
+            "el préstamo contratado para obras, con amortización prevista en diez años",
+            "los títulos de deuda mobiliaria emitidos con vencimiento en ocho años",
+            "las obligaciones pendientes de pago (restos a pagar), excluidos los servicios de la deuda, exigibles a corto plazo",
+            "la financiación externa para infraestructuras, con período de carencia y plazo total de veinte años"
+          ],
+          "explanation": "El art. 92 de la Ley 4.320/1964 enumera la deuda flotante: obligaciones pendientes de pago (excluidos los servicios de la deuda), servicios de la deuda por pagar, depósitos y débitos de tesorería, que forman el pasivo a corto plazo. Las demás alternativas describen deuda consolidada, que el art. 98 define como compromisos de exigibilidad superior a doce meses, contraídos para atender desequilibrios presupuestarios o financiar obras y servicios públicos: el préstamo amortizable en diez años, los títulos con vencimiento en ocho años y la financiación externa de veinte años. Por ello ninguno integra la deuda flotante."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização de dívida flutuante como todo passivo de curto prazo e definição de dívida fundada em legislação complementar.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a4768dae-4f99-4c81-1dd9-c924f46ddae2",
+      "source_hash": "2092e97a336afbe39287b5a198162acd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo a Lei nº 4.320/1964, o regime adotado para delimitar o exercício financeiro, para fins de execução orçamentária, considera pertencentes a cada exercício:",
+        "options": [
+          "as receitas nele lançadas e as despesas nele efetivamente pagas, em regime de caixa puro.",
+          "as receitas nele previstas e as despesas nele liquidadas, em regime de competência puro.",
+          "as receitas nele arrecadadas e as despesas nele efetivamente pagas, em regime de caixa.",
+          "as receitas nele arrecadadas e as despesas nele legalmente empenhadas, em regime misto."
+        ],
+        "explanation": "O art. 35 estabelece que pertencem ao exercício financeiro as receitas nele arrecadadas (critério de caixa) e as despesas nele legalmente empenhadas (critério de competência), daí o chamado regime misto. Lançamento e pagamento não definem o exercício: a despesa já pertence ao exercício pelo empenho, mesmo que paga depois. A receita é reconhecida na arrecadação, não na mera previsão, e a despesa não depende de liquidação para pertencer ao exercício. Por isso nenhuma das outras opções traduz o texto legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Law No. 4,320/1964, the basis adopted to delimit the fiscal year for budget execution considers the following as belonging to each fiscal year:",
+          "options": [
+            "revenues formally assessed in it and expenditures actually paid in it, on a pure cash basis.",
+            "revenues projected in it and expenditures verified for payment in it, on a pure accrual basis.",
+            "revenues collected in it and expenditures actually paid in it, on a cash basis.",
+            "revenues collected in it and expenditures legally committed in it, on a mixed basis."
+          ],
+          "explanation": "Article 35 establishes that the fiscal year includes revenues collected in it (cash criterion) and expenditures legally committed in it (accrual criterion), hence the so-called mixed basis. Formal assessment and payment do not define the fiscal year: expenditure already belongs to the year upon commitment even if paid later. Revenue is recognized upon collection, not mere projection, and expenditure does not depend on verification to belong to the year. Therefore none of the other options reflects the statutory text."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la Ley n.º 4.320/1964, el régimen adoptado para delimitar el ejercicio financiero a efectos de ejecución presupuestaria considera pertenecientes a cada ejercicio:",
+          "options": [
+            "los ingresos determinados formalmente mediante el lanzamiento tributario en él y los gastos efectivamente pagados en él, en régimen de caja puro.",
+            "los ingresos previstos en él y los gastos liquidados en él, en régimen de devengo puro.",
+            "los ingresos recaudados en él y los gastos efectivamente pagados en él, en régimen de caja.",
+            "los ingresos recaudados en él y los gastos legalmente comprometidos en él, en régimen mixto."
+          ],
+          "explanation": "El art. 35 establece que pertenecen al ejercicio financiero los ingresos recaudados en él (criterio de caja) y los gastos legalmente comprometidos en él (criterio de devengo), de ahí el llamado régimen mixto. La determinación formal del crédito tributario (lançamento) y el pago no definen el ejercicio: el gasto ya pertenece al ejercicio por el compromiso, aunque se pague después. El ingreso se reconoce al recaudarse, no por la mera previsión, y el gasto no depende de la liquidación para pertenecer al ejercicio. Por ello ninguna de las demás opciones reproduce el texto legal."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distinguir compromisso orçamentário de reconhecimento patrimonial por competência; expressão regime misto preservada conforme fonte.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "342706c5-8b25-affe-c42b-e648b36fecb4",
+      "source_hash": "26895bb1aab2672b6cd90c0447ffd4cc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um município recebeu em doação, sem qualquer desembolso e sem pagamento de contrapartida, um veículo avaliado em R$ 90.000,00. Considerando que a Demonstração das Variações Patrimoniais evidencia alterações no patrimônio resultantes ou independentes da execução orçamentária, esse fato:",
+        "options": [
+          "gera receita orçamentária de capital de R$ 90.000,00, pois todo ingresso patrimonial passa pelo orçamento.",
+          "gera variação patrimonial aumentativa, independente da execução orçamentária, sem registro de receita orçamentária.",
+          "gera variação patrimonial diminutiva, pois o recebimento do bem cria obrigação de manutenção futura.",
+          "não gera efeito patrimonial, pois a ausência de desembolso impede o reconhecimento do ativo recebido."
+        ],
+        "explanation": "A doação aumenta o ativo e o patrimônio líquido sem passar pelo orçamento: é uma variação patrimonial aumentativa independente da execução orçamentária, exatamente o tipo de alteração que o art. 104 manda evidenciar na DVP. Não há receita orçamentária porque não houve ingresso de recursos pela arrecadação. A falta de desembolso não impede o reconhecimento do bem, que passa a ser controlado pelo ente. Obrigações futuras de manutenção são fatos posteriores e não tornam a variação diminutiva."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipality receives a donated vehicle valued at R$ 90,000.00, without any disbursement or consideration paid in return. Given that the statement of changes in net assets shows changes resulting from or independent of budget execution, this event:",
+          "options": [
+            "generates budgetary capital revenue of R$ 90,000.00, because every increase in assets passes through the budget.",
+            "generates an increase in net assets independent of budget execution, without recording budgetary revenue.",
+            "generates a decrease in net assets because receipt of the asset creates a future maintenance obligation.",
+            "has no effect on net assets because the absence of disbursement prevents recognition of the asset received."
+          ],
+          "explanation": "The donation increases assets and net assets without passing through the budget: it is an increase in net assets independent of budget execution, precisely the type of change Article 104 requires to be shown in the DVP. There is no budgetary revenue because no funds were received through collection. The absence of disbursement does not prevent recognition of the asset, which comes under the entity's control. Future maintenance obligations are subsequent events and do not make the change a decrease in net assets."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un municipio recibe en donación, sin desembolso alguno ni pago de contraprestación, un vehículo valorado en R$ 90.000,00. Considerando que el Estado de Variaciones Patrimoniales muestra las alteraciones del patrimonio resultantes o independientes de la ejecución presupuestaria, este hecho:",
+          "options": [
+            "genera un ingreso presupuestario de capital de R$ 90.000,00, pues toda incorporación patrimonial pasa por el presupuesto.",
+            "genera una variación patrimonial aumentativa, independiente de la ejecución presupuestaria, sin registro de ingreso presupuestario.",
+            "genera una variación patrimonial disminutiva, pues la recepción del bien crea una obligación futura de mantenimiento.",
+            "no genera efecto patrimonial, pues la ausencia de desembolso impide reconocer el activo recibido."
+          ],
+          "explanation": "La donación aumenta el activo y el patrimonio neto sin pasar por el presupuesto: es una variación patrimonial aumentativa independiente de la ejecución presupuestaria, exactamente el tipo de alteración que el art. 104 ordena mostrar en el DVP. No hay ingreso presupuestario porque no hubo entrada de recursos mediante recaudación. La falta de desembolso no impide reconocer el bien, que pasa a estar controlado por la entidad. Las obligaciones futuras de mantenimiento son hechos posteriores y no convierten la variación en disminutiva."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a5224621-b7ac-28c8-0441-64705ff22d07",
+      "source_hash": "c2ca89e70e8c67eff98ebc04e396ea2b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "contabilidade_publica",
+      "family": "contabilidade_publica_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um órgão público contratou, em caráter urgente, a execução de um pequeno reparo predial e autorizou o início dos serviços sem emitir nota de empenho, prometendo regularizar o documento depois da liquidação. À luz da Lei nº 4.320/1964, essa conduta:",
+        "options": [
+          "contraria a vedação de realizar despesa sem prévio empenho, que antecede a assunção do compromisso.",
+          "é admitida quando houver urgência, desde que a nota de empenho seja emitida até o pagamento da despesa.",
+          "é admitida para despesas de pequeno valor, pois o prévio empenho só vale para obras de grande porte.",
+          "é regular, pois o empenho só é exigido na fase de liquidação, quando o serviço é atestado e recebido."
+        ],
+        "explanation": "O art. 60 veda a realização de despesa sem prévio empenho, e o art. 58 define empenho como o ato da autoridade competente que cria para o Estado a obrigação de pagamento. Como o empenho é a primeira fase da despesa, não pode ser posterior ao compromisso: regularizar depois do pagamento ou da liquidação não cura o vício. A lei não condiciona a exigência ao porte da obra nem prevê dispensa genérica por urgência de reparo; situações excepcionais têm regramento próprio, que não foi o descrito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public agency urgently contracts a minor building repair and authorizes work to begin without issuing an expenditure commitment notice, promising to regularize the document after verification of the expenditure. In light of Law No. 4,320/1964, this conduct:",
+          "options": [
+            "contravenes the prohibition on expenditure without a prior commitment, which precedes assumption of the obligation.",
+            "is permitted in urgent cases, provided that the commitment notice is issued by the time the expenditure is paid.",
+            "is permitted for low-value expenditure, since the prior commitment requirement applies only to large-scale works.",
+            "is lawful, because commitment is required only at the verification stage, when the service is certified and received."
+          ],
+          "explanation": "Article 60 prohibits expenditure without prior commitment, and Article 58 defines commitment (empenho) as the act of the competent authority that creates the State's payment obligation. Since commitment is the first stage of expenditure, it cannot follow assumption of the obligation: regularizing it after payment or verification does not cure the defect. The law does not make the requirement dependent on the size of the work or provide a general exemption for urgent repairs; exceptional situations have their own rules, which are not the situation described."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un organismo público contrata con carácter urgente una pequeña reparación de un edificio y autoriza el inicio de los servicios sin emitir una nota de compromiso presupuestario, prometiendo regularizar el documento después de la liquidación. A la luz de la Ley n.º 4.320/1964, esta conducta:",
+          "options": [
+            "contraviene la prohibición de realizar gastos sin compromiso previo, que antecede a la asunción de la obligación.",
+            "se admite cuando hay urgencia, siempre que la nota de compromiso se emita antes del pago del gasto.",
+            "se admite para gastos de pequeño importe, pues el compromiso previo solo se exige para obras de gran envergadura.",
+            "es regular, pues el compromiso solo se exige en la fase de liquidación, cuando el servicio se certifica y recibe."
+          ],
+          "explanation": "El art. 60 prohíbe realizar gastos sin compromiso previo, y el art. 58 define el compromiso (empenho) como el acto de la autoridad competente que crea para el Estado la obligación de pago. Como el compromiso es la primera fase del gasto, no puede ser posterior a la asunción de la obligación: regularizarlo después del pago o la liquidación no subsana el vicio. La ley no condiciona la exigencia al tamaño de la obra ni prevé una dispensa genérica por urgencia de una reparación; las situaciones excepcionales tienen regulación propia, que no es la descrita."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "batch_id": "work-recovered-l018",
+  "database": "cesuqfgrtcitatxvokez",
+  "original_insert_returned_rows": 2,
+  "verification_at": "2026-12-02T11:59:10.493Z",
+  "verified_rows": 2,
+  "note": "Manifesto reconstituído a partir dos resultados de INSERT registrados na sessão e verificação pós-importação, com igualdade exata contra os arquivos versionados.",
+  "rollback_match": "question_id, locale and md5(jsonb_build_array(prompt,options,explanation)::text)",
+  "inserted": [
+    {
+      "question_id": "66df7cd5-a5cf-90a3-9e1c-8c655894d20f",
+      "locale": "en",
+      "source_ok": true,
+      "persisted": true,
+      "content_hash": "b22c3b96ef0e8ab2be2321c0284ed275"
+    },
+    {
+      "question_id": "66df7cd5-a5cf-90a3-9e1c-8c655894d20f",
+      "locale": "es",
+      "source_ok": true,
+      "persisted": true,
+      "content_hash": "6864bc551b33ca7034697d0ed14946ff"
+    }
+  ]
+}
