@@ -1,0 +1,873 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "F-sistemas_operacionais-01",
+ "frente": "flashcards-sistemas-operacionais",
+ "produced_by": "claude",
+ "produced_at": "2026-12-14T12:00:00-03:00",
+ "records": [
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-b48b7e28-0001",
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é um processo?",
+   "back_md": "Um programa em execução, com seu espaço de memória, registradores e estado.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "processo"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-b48b7e28-0002",
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Quais são os estados básicos de um processo?",
+   "back_md": "Pronto, em execução e bloqueado (ou em espera).",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "estados"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-b48b7e28-0003",
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é uma thread?",
+   "back_md": "Unidade de execução dentro de um processo, que compartilha com as demais threads o espaço de endereçamento.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "thread"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-b48b7e28-0004",
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "kind": "comparacao",
+   "front_md": "Qual a diferença entre processo e thread?",
+   "back_md": "Processos têm espaços de memória separados. Threads de um mesmo processo compartilham memória e recursos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "diferenca"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-b48b7e28-0005",
+   "catalog_node_id": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é troca de contexto?",
+   "back_md": "Salvar o estado do processo atual e restaurar o de outro, para que a CPU passe a executá-lo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "contexto"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0001",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que faz o escalonador de processos?",
+   "back_md": "Decide qual processo pronto recebe a CPU e por quanto tempo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "escalonador"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0002",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Como funciona o escalonamento FCFS?",
+   "back_md": "Atende os processos na ordem de chegada, sem preempção.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "fcfs"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0003",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Como funciona o escalonamento SJF?",
+   "back_md": "Executa primeiro o processo com menor tempo de execução previsto.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "sjf"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0004",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Como funciona o escalonamento Round Robin?",
+   "back_md": "Cada processo recebe a CPU por uma fatia de tempo (quantum), em rodízio.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "round-robin"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0005",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é escalonamento preemptivo?",
+   "back_md": "Aquele em que o sistema pode retirar a CPU de um processo antes de ele terminar.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "preemptivo"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0006",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é starvation (inanição)?",
+   "back_md": "Situação em que um processo espera indefinidamente por um recurso ou pela CPU.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "starvation"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0007",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é deadlock?",
+   "back_md": "Impasse em que processos esperam uns pelos outros por recursos, sem que nenhum avance.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "deadlock"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0008",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Quais são as condições necessárias para o deadlock?",
+   "back_md": "Exclusão mútua, posse e espera, não preempção e espera circular.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "condicoes"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0009",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é memória virtual?",
+   "back_md": "Técnica que permite a processos usar mais memória do que a física, com apoio do disco.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "virtual"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0010",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é paginação?",
+   "back_md": "Divisão da memória em blocos de tamanho fixo, as páginas e os quadros.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "paginacao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0011",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é uma falta de página (page fault)?",
+   "back_md": "Acesso a uma página que não está na memória física, o que exige carregá-la do disco.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "page-fault"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0012",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é a TLB?",
+   "back_md": "Cache de traduções de endereços virtuais em físicos, que acelera o acesso à memória.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "tlb"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0013",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é fragmentação externa?",
+   "back_md": "Espaços livres dispersos em pedaços pequenos demais para atender novas alocações.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "fragmentacao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-0072431f-0014",
+   "catalog_node_id": "0072431f-8b42-eda8-9191-b4e615aee975",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Qual o objetivo do algoritmo de substituição de páginas LRU?",
+   "back_md": "Substituir a página menos recentemente usada.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "lru"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-37928166-0001",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é um sistema de arquivos?",
+   "back_md": "Estrutura que organiza como os dados são armazenados, nomeados e recuperados no disco.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "sistema-arquivos"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-37928166-0002",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é um inode?",
+   "back_md": "Estrutura de sistemas Unix que guarda metadados de um arquivo, como dono, permissões e blocos de dados.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "inode"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-37928166-0003",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Quais sistemas de arquivos são comuns no Linux e no Windows?",
+   "back_md": "No Linux, ext4. No Windows, NTFS.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "exemplos"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-37928166-0004",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é um diretório?",
+   "back_md": "Estrutura que organiza arquivos e outros diretórios em hierarquia.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "diretorio"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-37928166-0005",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que é journaling?",
+   "back_md": "Registro prévio das operações em um diário, para recuperar a consistência após falhas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "journaling"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-1e0469f4-0001",
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Qual comando lista arquivos de um diretório no Linux?",
+   "back_md": "ls.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "comando-ls"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-1e0469f4-0002",
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Qual comando muda as permissões de um arquivo no Linux?",
+   "back_md": "chmod.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "chmod"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-1e0469f4-0003",
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "O que significa a permissão 755 em um arquivo?",
+   "back_md": "O dono lê, escreve e executa. Grupo e outros leem e executam.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "permissao-755"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-1e0469f4-0004",
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Quais são as três classes de permissão no Linux?",
+   "back_md": "Dono (user), grupo (group) e outros (others).",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "classes"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-sistemas_operacionais-1e0469f4-0005",
+   "catalog_node_id": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+   "subject": "sistemas_operacionais",
+   "kind": "conceito",
+   "front_md": "Qual comando altera o dono de um arquivo?",
+   "back_md": "chown.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "chown"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  }
+ ]
+}
