@@ -27,18 +27,18 @@ class FlashcardHubPage extends StatelessWidget {
       backgroundColor: context.colors.background,
       body: Column(
         children: [
-          ModernAppBar(title: t.hub, showBackButton: true),
           BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
-            builder: (context, s) => s.loading
-                ? const SizedBox.shrink()
-                : Align(
-                    alignment: Alignment.centerRight,
-                    child: IconButton(
+            builder: (context, s) => ModernAppBar(
+              title: t.hub,
+              showBackButton: true,
+              trailing: s.loading
+                  ? null
+                  : IconButton(
                       tooltip: t.settings,
                       icon: const Icon(Icons.tune),
                       onPressed: () => _editPrefs(context, cubit, t, s.prefs),
                     ),
-                  ),
+            ),
           ),
           Expanded(
             child: BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
