@@ -1,0 +1,511 @@
+{
+ "batch_id": "T-informatica-01",
+ "planejadas": 20,
+ "produzidas": 20,
+ "itens": [
+  {
+   "source_id": "TIN01-informatica-0001",
+   "slug": "informatica-hardware-software",
+   "title": "Hardware e software",
+   "subject": "informatica",
+   "catalog_node_id": "b950200b-34af-5ac0-0f4b-59634f90809b",
+   "no": "Hardware e software",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 358,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: GNU Project — What is Free Software?"
+   ]
+  },
+  {
+   "source_id": "TIN01-informatica-0002",
+   "slug": "informatica-sistemas-operacionais-arquivos",
+   "title": "Sistemas operacionais e gerenciamento de arquivos",
+   "subject": "informatica",
+   "catalog_node_id": "dec85a61-08fd-e29b-8e79-5b05fc69c494",
+   "no": "Sistemas operacionais e gerenciamento de arquivos",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 400,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Microsoft Learn — File System Functionality Comparison"
+   ]
+  },
+  {
+   "source_id": "TIN01-informatica-0003",
+   "slug": "informatica-editores-de-texto",
+   "title": "Editores de texto",
+   "subject": "informatica",
+   "catalog_node_id": "72877570-14e8-3006-03eb-b1186af23d53",
+   "no": "Editores de texto",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 372,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: LibreOffice Writer Guide 26.2 — Formatting Text"
+   ]
+  },
+  {
+   "source_id": "TIN01-informatica-0004",
+   "slug": "informatica-internet-navegadores-email",
+   "title": "Internet, navegadores e e-mail",
+   "subject": "informatica",
+   "catalog_node_id": "82c0d954-3711-2da0-0ffe-da5649a9599d",
+   "no": "Internet, navegadores e e-mail",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 362,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: RFC 9110 — HTTP Semantics (IETF, 2022)",
+    "referencia parcial: RFC 5321 — Simple Mail Transfer Protocol (2008)",
+    "referencia parcial: RFC 9051 — IMAP versão 4rev2 (2021)",
+    "referencia parcial: CERT.br — Cartilha de Segurança para Internet (livro)"
+   ]
+  },
+  {
+   "source_id": "TIN01-informatica-0005",
+   "slug": "informatica-nuvem-colaboracao",
+   "title": "Armazenamento em nuvem e colaboração",
+   "subject": "informatica",
+   "catalog_node_id": "ce872b72-2c7a-f3c7-0538-79ac2e6367db",
+   "no": "Armazenamento em nuvem e colaboração",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 342,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: NIST SP 800-145 — The NIST Definition of Cloud Computing (2011)"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0006",
+   "slug": "logica-variaveis-tipos-operadores",
+   "title": "Variáveis, tipos e operadores",
+   "subject": "logica_programacao",
+   "catalog_node_id": "ac617710-96e1-f490-0166-40660884e045",
+   "no": "Variáveis, tipos e operadores",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 332,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: The Python Tutorial (docs.python.org)"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0007",
+   "slug": "logica-estruturas-de-controle",
+   "title": "Estruturas de controle",
+   "subject": "logica_programacao",
+   "catalog_node_id": "788912c8-933a-9169-fb64-824c647a8447",
+   "no": "Estruturas de controle",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 374,
+   "read_minutes": 3,
+   "referencias": 2,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Python 3 documentation — Mais ferramentas de controle de fluxo (tradução indonésia)",
+    "referencia parcial: The Python Tutorial (docs.python.org)"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0008",
+   "slug": "logica-funcoes-recursao",
+   "title": "Funções e recursão",
+   "subject": "logica_programacao",
+   "catalog_node_id": "ab104b33-be73-46cd-ba04-a6f289bcc940",
+   "no": "Funções e recursão",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 350,
+   "read_minutes": 3,
+   "referencias": 2,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: The Python Tutorial (docs.python.org)",
+    "referencia parcial: Python 3.11 documentation — Classes"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0009",
+   "slug": "logica-listas-pilhas-filas",
+   "title": "Listas, pilhas e filas",
+   "subject": "logica_programacao",
+   "catalog_node_id": "aa8c55f6-2d09-63c8-be49-c5e7826f8db3",
+   "no": "Estruturas de dados (listas, pilhas, filas, árvores)",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 340,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Python 3.1 documentation — Data Structures"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0010",
+   "slug": "logica-arvores",
+   "title": "Árvores",
+   "subject": "logica_programacao",
+   "catalog_node_id": "aa8c55f6-2d09-63c8-be49-c5e7826f8db3",
+   "no": "Estruturas de dados (listas, pilhas, filas, árvores)",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 375,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: The Python Tutorial (docs.python.org)"
+   ]
+  },
+  {
+   "source_id": "TIN01-logica_programacao-0011",
+   "slug": "logica-orientacao-a-objetos",
+   "title": "Orientação a objetos",
+   "subject": "logica_programacao",
+   "catalog_node_id": "b6906232-2423-fdf6-0814-e9a42807a812",
+   "no": "Orientação a objetos",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 353,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Python 3.11 documentation — Classes"
+   ]
+  },
+  {
+   "source_id": "TIN01-redes-0012",
+   "slug": "redes-modelos-osi-tcpip",
+   "title": "Modelos OSI e TCP/IP",
+   "subject": "redes",
+   "catalog_node_id": "f53bb85b-48d9-08a8-0ef3-f690aa92c582",
+   "no": "Modelos OSI e TCP/IP",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 377,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: ISO/IEC 7498-1:1994 — Modelo de referência OSI",
+    "referencia parcial: RFC 791 — Internet Protocol (1981)",
+    "referencia parcial: RFC 9293 — Transmission Control Protocol (2022)"
+   ]
+  },
+  {
+   "source_id": "TIN01-redes-0013",
+   "slug": "redes-protocolos-aplicacao",
+   "title": "Protocolos de aplicação: HTTP, DNS e SMTP",
+   "subject": "redes",
+   "catalog_node_id": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+   "no": "Protocolos de aplicação (HTTP, DNS, SMTP)",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 402,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: RFC 9110 — HTTP Semantics (IETF, 2022)",
+    "referencia parcial: RFC 1034 — Domain Names: Concepts and Facilities (1987)",
+    "referencia parcial: RFC 5321 — Simple Mail Transfer Protocol (2008)",
+    "referencia parcial: RFC 9051 — IMAP versão 4rev2 (2021)"
+   ]
+  },
+  {
+   "source_id": "TIN01-redes-0014",
+   "slug": "redes-enderecamento-ip-sub-redes",
+   "title": "Endereçamento IP e sub-redes",
+   "subject": "redes",
+   "catalog_node_id": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+   "no": "Roteamento e comutação",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 384,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: RFC 791 — Internet Protocol (1981)"
+   ]
+  },
+  {
+   "source_id": "TIN01-redes-0015",
+   "slug": "redes-roteamento-comutacao",
+   "title": "Roteamento e comutação",
+   "subject": "redes",
+   "catalog_node_id": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+   "no": "Roteamento e comutação",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 482,
+   "read_minutes": 4,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: RFC 2328 — OSPF Version 2 (1998)"
+   ]
+  },
+  {
+   "source_id": "TIN01-redes-0016",
+   "slug": "redes-sem-fio-seguranca",
+   "title": "Redes sem fio e segurança de rede",
+   "subject": "redes",
+   "catalog_node_id": "fce0d92f-6ff5-454e-840b-aa4226f5ea68",
+   "no": "Redes sem fio e segurança de rede",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 355,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Wi-Fi Alliance — Wi-Fi CERTIFIED WPA3 (comunicado de 25/6/2018)",
+    "referencia parcial: Wi-Fi Alliance — Security",
+    "referencia parcial: IEEE Spectrum — Everything You Need to Know About WPA3",
+    "referencia parcial: CERT.br — Cartilha de Segurança para Internet (livro)"
+   ]
+  },
+  {
+   "source_id": "TIN01-seguranca_informacao-0017",
+   "slug": "seguranca-cid",
+   "title": "Confidencialidade, integridade e disponibilidade",
+   "subject": "seguranca_informacao",
+   "catalog_node_id": "3f24c0a0-8987-96ea-db78-2472b9077dca",
+   "no": "Confidencialidade, integridade e disponibilidade",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 311,
+   "read_minutes": 2,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: ISO — ISO/IEC 27001, segurança da informação"
+   ]
+  },
+  {
+   "source_id": "TIN01-seguranca_informacao-0018",
+   "slug": "seguranca-ameacas-ataques-malware",
+   "title": "Ameaças, ataques e malware",
+   "subject": "seguranca_informacao",
+   "catalog_node_id": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+   "no": "Ameaças, ataques e malware",
+   "status": "produzida",
+   "level": "fundamental",
+   "palavras_espaco": 381,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: CERT.br — Cartilha de Segurança para Internet (livro)",
+    "referencia parcial: CERT.br — Fascículo Códigos Maliciosos (versão egc)",
+    "referencia parcial: TRF3 — Códigos maliciosos: o que são"
+   ]
+  },
+  {
+   "source_id": "TIN01-seguranca_informacao-0019",
+   "slug": "seguranca-controles-acesso-autenticacao",
+   "title": "Controles de acesso e autenticação",
+   "subject": "seguranca_informacao",
+   "catalog_node_id": "3af42109-8db5-bade-140e-e7624eafc4f3",
+   "no": "Controles de acesso e autenticação",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 321,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: NIST SP 800-63B-4 — Digital Identity Guidelines: Authentication and Authenticator Management (2025)"
+   ]
+  },
+  {
+   "source_id": "TIN01-seguranca_informacao-0020",
+   "slug": "seguranca-gestao-riscos-incidentes",
+   "title": "Gestão de riscos e incidentes",
+   "subject": "seguranca_informacao",
+   "catalog_node_id": "fab6e878-a24f-98e0-a8d1-f46ff17ff31c",
+   "no": "Gestão de riscos e incidentes",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 379,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: NIST SP 800-30 Rev. 1 — Guide for Conducting Risk Assessments (2012)",
+    "referencia parcial: NIST SP 800-61 Rev. 3 — Incident Response Recommendations (2025)",
+    "referencia parcial: ISO — ISO/IEC 27001, segurança da informação"
+   ]
+  }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 20,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-informatica-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "informatica": 20
+ },
+ "conferencia_numerica": {
+  "observacao": "Lote de Informática 01 (nós de informatica, logica_programacao, redes e seguranca_informacao). Todo código Python dos textos foi executado em ambiente isolado e as saídas citadas conferem. Cálculos de sub-redes foram feitos com o módulo ipaddress; prefixo mais longo, Dijkstra, árvore binária de busca, chaves de senha e potências de 2 foram conferidos por programa. As referências foram vistas apenas em trechos de busca, nenhuma está marcada como verificada.",
+  "palavras_total": 7350,
+  "referencias": 37,
+  "urls_distintas": 26
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0.0156,
+  "intra_lote_par": [
+   "TIN01-logica_programacao-0006",
+   "TIN01-logica_programacao-0007"
+  ],
+  "contra_250_originais_max": 0.024,
+  "contra_250_originais_par": [
+   "TIN01-informatica-0005",
+   "L1-teo-005"
+  ],
+  "contra_outros_lotes_max": 0.0062,
+  "contra_outros_lotes_par": [
+   "TIN01-informatica-0004",
+   "TSO01-sociologia-0014"
+  ],
+  "outros_lotes_registros": 518,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Escopo: 20 fichas para os 18 nós do lote congelado T-informatica-01; os nós de estruturas de dados e de roteamento e comutação têm duas fichas cada.",
+  "Os topic_keys começam com o subject de cada nó (informatica, logica_programacao, redes, seguranca_informacao).",
+  "Exemplos de código em Python, sem uso de sinais de maior e menor fora de blocos de código.",
+  "Dados voláteis (WPA3, NIST SP 800-63B revisão 4, SP 800-61 revisão 3) aparecem com ano de publicação."
+ ],
+ "referencias_nota": [
+  "37 citacoes em 26 enderecos distintos; 0 verificadas e 37 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "BGP: não há referência para a RFC 4271; o conteúdo vem de conhecimento geral e deve ser conferido.",
+  "Números de porta (SMTP 25 e 587, IMAP 143 e 993, DNS 53, HTTP 80 e HTTPS 443): conferir na lista da IANA.",
+  "Documentação Python: duas das URLs são de versões antigas (3.1) ou traduzidas (indonésio); substituir por versão atual em inglês.",
+  "Tipos de registro DNS, métodos e códigos HTTP, STP, VLAN, funções das camadas OSI e taxonomia de malware: conferidos apenas parcialmente nas fontes citadas.",
+  "Sistemas de arquivos: limites de tamanho não foram afirmados; conferir na documentação da Microsoft.",
+  "ISO/IEC 27001 e ISO/IEC 7498-1 são normas pagas; só a página de catálogo foi vista."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Conferir BGP com a RFC 4271.",
+  "Abrir e ler integralmente as RFCs, as publicações do NIST e a Cartilha do CERT.br para marcar as referências como verificadas.",
+  "Substituir as referências da documentação Python por versões atuais em inglês.",
+  "Revisão humana por especialista em computação antes de qualquer publicação."
+ ],
+ "validacao_conjunta": {}
+}

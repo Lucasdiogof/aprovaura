@@ -1,0 +1,990 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-informatica-01",
+ "frente": "teoria-informatica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-13T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-informatica-0001",
+   "slug": "informatica-hardware-software",
+   "subject": "informatica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Hardware e software",
+   "body_md": "## Hardware e software\n\n**Hardware** é a parte física do computador: componentes que se pode tocar. **Software** é o conjunto de instruções e dados que o hardware executa. Os dois dependem um do outro: sem programa, a máquina não faz nada útil; sem equipamento, o programa não roda.\n\n## Componentes principais do hardware\n\n- **Processador (CPU):** executa instruções. Desempenho depende de núcleos, frequência e arquitetura.\n- **Memória principal (RAM):** volátil e rápida, guarda dados e programas em uso. Ao desligar, o conteúdo se perde.\n- **Memória cache:** pequena e muito rápida, fica perto do processador e reduz esperas pela RAM.\n- **Armazenamento secundário:** HD (disco magnético) e SSD (memória flash) guardam dados de forma persistente.\n- **Placa-mãe:** interliga os componentes por barramentos e conectores.\n- **Periféricos de entrada** (teclado, mouse, scanner), **de saída** (monitor, impressora) e **de entrada e saída** (tela sensível ao toque, pen drive).\n\n## Classificação do software\n\n1. **Software de sistema:** sistema operacional, drivers e utilitários.\n2. **Software aplicativo:** editores de texto, planilhas, navegadores.\n3. **Software de programação:** compiladores, interpretadores e ambientes de desenvolvimento.\n4. **Firmware:** programa gravado em memória do próprio equipamento, como a BIOS ou UEFI da placa-mãe.\n\n## Licenciamento\n\n- **Software proprietário:** uso conforme a licença do fabricante.\n- **Software livre:** garante liberdades de executar, estudar, modificar e distribuir.\n- **Freeware, shareware e código aberto** são categorias diferentes entre si; software gratuito não é necessariamente livre.\n\n## Unidades de medida\n\nA informação é medida em bits e bytes. Um byte tem 8 bits. Na notação decimal, 1 KB equivale a 1000 bytes; na binária, 1 KiB equivale a 1024 bytes. Provas costumam explorar essa diferença.\n\n## Exemplo original\n\nUm usuário reclama de lentidão ao abrir muitos programas ao mesmo tempo. A memória RAM está quase toda ocupada, e o sistema passa a usar o disco como memória virtual, que é bem mais lenta. Aumentar a RAM costuma ajudar mais do que trocar o monitor.\n\n## Erros comuns\n\n1. Confundir memória RAM com armazenamento em disco.\n2. Dizer que a BIOS é um aplicativo comum.\n3. Achar que software gratuito é sempre software livre.\n4. Considerar o pen drive apenas dispositivo de saída.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "GNU Project — What is Free Software?",
+     "citation": "Definição de software livre: quatro liberdades essenciais.",
+     "url": "https://www.gnu.org/p/free-sw",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b950200b-34af-5ac0-0f4b-59634f90809b",
+   "topic_key": "informatica.hardware_software",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-informatica-0002",
+   "slug": "informatica-sistemas-operacionais-arquivos",
+   "subject": "informatica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Sistemas operacionais e gerenciamento de arquivos",
+   "body_md": "## Sistemas operacionais e gerenciamento de arquivos\n\nO **sistema operacional** (SO) faz a ponte entre o hardware e os programas. Suas funções principais são gerenciar o processador, a memória, os dispositivos e os arquivos, além de oferecer uma interface ao usuário.\n\n## Funções do sistema operacional\n\n- **Gerência de processos:** decide qual programa usa o processador e por quanto tempo.\n- **Gerência de memória:** reserva e libera memória para cada processo.\n- **Gerência de dispositivos:** usa drivers para falar com impressoras, discos e outros equipamentos.\n- **Gerência de arquivos:** organiza dados em arquivos e pastas.\n- **Segurança:** contas de usuário, permissões e isolamento entre processos.\n\n## Sistemas de arquivos\n\nUm **sistema de arquivos** define como os dados são gravados e localizados em um volume. Nos sistemas Windows, a documentação da Microsoft compara quatro principais: NTFS, exFAT, UDF e FAT32. O NTFS oferece recursos como registro de alterações em metadados (journaling) e pontos de montagem; o FAT32 e o exFAT são mais simples e comuns em mídias removíveis. Limites de tamanho devem ser consultados na documentação oficial, pois variam por versão.\n\n## Organização de arquivos e pastas\n\n- Um **arquivo** tem nome, extensão, tamanho, datas e atributos.\n- Uma **pasta** (diretório) agrupa arquivos e outras pastas em forma de árvore.\n- **Caminho absoluto** parte da raiz; **caminho relativo** parte da pasta atual.\n- Em sistemas Windows, a barra invertida separa pastas; em Linux e macOS, usa-se a barra normal e a raiz é única, representada por uma barra.\n\n## Operações comuns\n\n1. **Copiar** cria um duplicado e mantém o original.\n2. **Mover** troca o arquivo de lugar.\n3. **Excluir** costuma enviar o item à lixeira, de onde ainda pode ser restaurado, até que a lixeira seja esvaziada.\n4. **Compactar** reduz o tamanho; formatos comuns são ZIP e 7z.\n5. **Backup** é uma cópia de segurança em local diferente do original.\n\n## Exemplo original\n\nUma pasta chamada Relatorios contém uma subpasta 2026 com a planilha mensal de vendas. O caminho relativo a partir de Relatorios é 2026 e depois o nome do arquivo. Um caminho absoluto começaria na raiz do disco.\n\n## Erros comuns\n\n1. Achar que mover um arquivo para outro disco apenas troca seu nome, sem copiar dados.\n2. Confundir extensão do arquivo com o tipo real de seu conteúdo.\n3. Considerar a lixeira um backup.\n4. Dizer que um sistema de arquivos é o mesmo que um sistema operacional.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Microsoft Learn — File System Functionality Comparison",
+     "citation": "Comparação de NTFS, exFAT, UDF e FAT32 (recursos e limites).",
+     "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "dec85a61-08fd-e29b-8e79-5b05fc69c494",
+   "topic_key": "informatica.sistemas_operacionais_arquivos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-informatica-0003",
+   "slug": "informatica-editores-de-texto",
+   "subject": "informatica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Editores de texto",
+   "body_md": "## Editores de texto\n\n**Editores de texto** permitem criar e formatar documentos. Em provas de informática, aparecem os processadores de texto de escritório, como o Word e o Writer do LibreOffice, e a ideia de **estilos**, que é central para documentos longos.\n\n## Recursos fundamentais\n\n- **Formatação de caracteres:** fonte, tamanho, negrito, itálico, sublinhado, cor.\n- **Formatação de parágrafos:** alinhamento, recuos, espaçamento entre linhas, listas.\n- **Formatação de página:** margens, orientação, tamanho de papel, colunas, cabeçalho e rodapé.\n- **Tabelas, imagens e formas.**\n- **Revisão:** correção ortográfica, comentários e controle de alterações.\n- **Impressão e exportação**, inclusive para PDF.\n\n## Estilos\n\nUm **estilo** reúne um conjunto de formatações sob um nome. O guia do Writer explica que usar estilos é recomendado, porque eles aplicam grupos inteiros de formatos de uma vez e permitem mudar o aspecto do documento inteiro com pouco esforço. Os estilos de título também servem de base para gerar o sumário automático. A formatação manual (direta) tem prioridade sobre o estilo e pode ser removida com o comando de limpar formatação direta.\n\n## Boas práticas para documentos longos\n\n1. Use estilos de título em vez de aumentar a fonte manualmente.\n2. Gere o **sumário** automático a partir dos títulos e atualize-o antes de entregar.\n3. Use **quebras de página** e **seções** em vez de linhas em branco.\n4. Numere as páginas com campo automático.\n5. Salve versões e use o **controle de alterações** em trabalho colaborativo.\n\n## Formatos de arquivo\n\nDocumentos do Word costumam usar a extensão docx; o Writer, odt. O PDF preserva o layout e é apropriado para distribuição. O formato odt é aberto e pode ser lido por vários programas.\n\n## Exemplo original\n\nEm um relatório de trinta páginas, o autor decide que todos os títulos de capítulo devem passar de azul para preto. Se usou o estilo Título 1, basta alterar o estilo uma vez. Se formatou manualmente, terá de mudar um por um e talvez esqueça algum.\n\n## Erros comuns\n\n1. Atribuir os atalhos de um programa a outro sem conferir o fornecedor.\n2. Achar que o sumário se atualiza sozinho em qualquer circunstância.\n3. Usar a tecla de espaço ou Enter repetidamente para alinhar texto.\n4. Confundir revisão ortográfica com revisão de conteúdo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "LibreOffice Writer Guide 26.2 — Formatting Text",
+     "citation": "Uso de estilos e formatação direta no Writer.",
+     "url": "https://books.libreoffice.org/en/WG262/WG26204-FormattingText.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "72877570-14e8-3006-03eb-b1186af23d53",
+   "topic_key": "informatica.editores_texto",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-informatica-0004",
+   "slug": "informatica-internet-navegadores-email",
+   "subject": "informatica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Internet, navegadores e e-mail",
+   "body_md": "## Internet, navegadores e e-mail\n\nA **internet** é uma rede mundial de redes que usa a família de protocolos TCP/IP. A **web** é um serviço que roda sobre a internet, baseado em páginas acessadas por **navegadores** (browsers) e servidores web. O **e-mail** é outro serviço distinto.\n\n## Web e navegadores\n\n- **URL:** endereço de um recurso, com esquema, domínio e caminho.\n- **HTTP** é o protocolo de aplicação da web, descrito na especificação RFC 9110 como um protocolo sem estado, de camada de aplicação. **HTTPS** é o HTTP protegido por criptografia (TLS).\n- **Cookies** guardam informações no navegador, como sessão de login.\n- **Cache** guarda cópias para acelerar acessos.\n- **Modo anônimo** não grava histórico local, mas não torna o usuário invisível na rede.\n- **Buscadores** indexam páginas e aceitam operadores, como aspas para frase exata.\n\n## Correio eletrônico\n\n- **SMTP** transporta e envia mensagens entre servidores, conforme a RFC 5321.\n- **IMAP** permite acessar e manipular mensagens no servidor, conforme a RFC 9051; as mensagens permanecem no servidor e sincronizam entre dispositivos.\n- **POP3** baixa mensagens para o computador; é mais simples e pode ou não manter cópia no servidor, conforme a configuração.\n- Campos comuns: **Para, Cc** (cópia) e **Cco** (cópia oculta). Quem está em Cco não é visto pelos outros destinatários.\n\n## Segurança no uso\n\n1. Desconfie de links e anexos inesperados; o CERT.br orienta cautela com links recebidos em mensagens.\n2. Confira o endereço real do remetente.\n3. Use autenticação em duas etapas.\n4. Mantenha navegador e sistema atualizados.\n\n## Exemplo original\n\nUma mensagem pede para o usuário clicar em um botão e digitar a senha para evitar o bloqueio da conta. O texto tem urgência e erros de escrita, e o endereço do remetente não corresponde à instituição. Os sinais indicam tentativa de golpe, e o certo é acessar o site digitando o endereço, sem usar o link da mensagem.\n\n## Erros comuns\n\n1. Dizer que internet e web são a mesma coisa.\n2. Achar que o cadeado do navegador garante que o site é confiável; ele indica conexão cifrada.\n3. Confundir IMAP com SMTP: um acessa, o outro envia.\n4. Achar que Cco aparece para todos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "RFC 9110 — HTTP Semantics (IETF, 2022)",
+     "citation": "Semântica do HTTP: protocolo de camada de aplicação sem estado.",
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 5321 — Simple Mail Transfer Protocol (2008)",
+     "citation": "Especificação do transporte de correio eletrônico.",
+     "url": "https://rfc-editor.org/info/rfc5321",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 9051 — IMAP versão 4rev2 (2021)",
+     "citation": "Acesso e manipulação de mensagens em servidor.",
+     "url": "https://rfc-editor.org/info/rfc9051",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CERT.br — Cartilha de Segurança para Internet (livro)",
+     "citation": "Conteúdo da Cartilha, inclusive códigos maliciosos.",
+     "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "82c0d954-3711-2da0-0ffe-da5649a9599d",
+   "topic_key": "informatica.internet_navegadores_email",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-informatica-0005",
+   "slug": "informatica-nuvem-colaboracao",
+   "subject": "informatica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Armazenamento em nuvem e colaboração",
+   "body_md": "## Armazenamento em nuvem e colaboração\n\n**Computação em nuvem** é, segundo a definição do NIST (Special Publication 800-145, de 2011), um modelo para acesso por rede, sob demanda, a um conjunto compartilhado de recursos configuráveis, como redes, servidores, armazenamento, aplicações e serviços, que podem ser provisionados e liberados com pouco esforço de gerenciamento.\n\n## Características essenciais\n\nA definição do NIST lista cinco características: autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos, elasticidade rápida e serviço medido.\n\n## Modelos de serviço\n\n- **SaaS (software como serviço):** o usuário usa a aplicação pronta, como e-mail e editores online.\n- **PaaS (plataforma como serviço):** o cliente implanta suas aplicações sobre uma plataforma gerenciada.\n- **IaaS (infraestrutura como serviço):** o cliente aloca processamento, armazenamento e rede.\n\n## Modelos de implantação\n\nOs quatro modelos de implantação são nuvem **privada, comunitária, pública e híbrida**.\n\n## Armazenamento e sincronização\n\nServiços de armazenamento mantêm arquivos em servidores remotos e sincronizam cópias entre dispositivos. Vantagens: acesso de qualquer lugar, compartilhamento por link ou convite, histórico de versões. Cuidados: depender da conexão, definir quem pode ver e editar, e não tratar a nuvem como único backup.\n\n## Colaboração\n\n1. **Edição simultânea** por vários usuários no mesmo documento.\n2. **Comentários e sugestões** para revisão.\n3. **Permissões:** leitor, comentarista e editor.\n4. **Histórico de versões** para desfazer mudanças.\n5. **Videoconferência e chat** integrados.\n\n## Privacidade e segurança\n\nDados pessoais na nuvem seguem a legislação de proteção de dados. Boas práticas: autenticação em duas etapas, revisar links públicos, criptografar arquivos sensíveis e saber onde o provedor guarda os dados.\n\n## Exemplo original\n\nUma equipe compartilha uma planilha com permissão de editor para todos. Um colega apaga uma coluna por engano. O histórico de versões permite restaurar a versão anterior, e a revisão das permissões evita que mais pessoas alterem dados sensíveis.\n\n## Erros comuns\n\n1. Considerar SaaS e IaaS equivalentes.\n2. Achar que sincronizar é o mesmo que fazer backup: a exclusão sincronizada também apaga a cópia.\n3. Compartilhar link público sem restrição.\n4. Confundir nuvem privada com qualquer serviço protegido por senha.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "NIST SP 800-145 — The NIST Definition of Cloud Computing (2011)",
+     "citation": "Cinco características, três modelos de serviço e quatro modelos de implantação.",
+     "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "ce872b72-2c7a-f3c7-0538-79ac2e6367db",
+   "topic_key": "informatica.nuvem_colaboracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0006",
+   "slug": "logica-variaveis-tipos-operadores",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Variáveis, tipos e operadores",
+   "body_md": "## Variáveis, tipos e operadores\n\nUma **variável** é um nome associado a um valor guardado na memória. O **tipo de dado** define quais valores a variável aceita e quais operações são permitidas. Os exemplos usam Python e foram executados, e as saídas indicadas foram confirmadas.\n\n## Tipos básicos\n\n- **Inteiro:** números sem parte fracionária.\n- **Real (ponto flutuante):** números com parte fracionária.\n- **Texto (cadeia de caracteres).**\n- **Lógico (booleano):** verdadeiro ou falso.\n\n## Operadores aritméticos\n\nEm Python, a divisão com barra única devolve número real, e a barra dupla faz divisão inteira. O resto da divisão usa o símbolo de porcentagem, e a potência usa dois asteriscos.\n\n```\nprint(7 // 2)\nprint(7 % 2)\nprint(2 ** 10)\nprint(10 / 4)\nprint(10 // 4)\nprint(-7 // 2)\n```\n\nA saída é 3, 1, 1024, 2.5, 2 e -4. O último resultado surpreende: a divisão inteira arredonda para baixo, e não em direção a zero.\n\n## Operadores de comparação e lógicos\n\nComparam valores e devolvem verdadeiro ou falso. Os operadores **and**, **or** e **not** combinam condições. A avaliação é em curto-circuito: se o primeiro operando já define o resultado, o segundo não é avaliado.\n\n## Precisão de números reais\n\nNúmeros reais são armazenados em binário e nem todo decimal é representável com exatidão.\n\n```\nprint(0.1 + 0.2 == 0.3)\nprint(round(0.1 + 0.2, 2))\n```\n\nA primeira linha imprime False, e a segunda, 0.3. Para comparar reais, use tolerância ou arredondamento.\n\n## Conversão de tipos\n\n```\nprint(int(\"42\") + 1)\n```\n\nImprime 43. Somar texto com número sem converter gera erro.\n\n## Boas práticas\n\n1. Dê nomes claros às variáveis.\n2. Inicialize antes de usar.\n3. Evite repetir valores fixos; guarde-os em constantes nomeadas.\n4. Fique atento à precedência: potência, depois multiplicação e divisão, depois soma e subtração.\n\n## Erros comuns\n\n1. Confundir atribuição com comparação de igualdade.\n2. Achar que a divisão inteira trunca para zero com números negativos.\n3. Comparar reais com igualdade exata.\n4. Confundir o texto \"0\" com o número zero.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "The Python Tutorial (docs.python.org)",
+     "citation": "Tutorial oficial da linguagem Python.",
+     "url": "https://docs.python.org/3/tutorial/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "ac617710-96e1-f490-0166-40660884e045",
+   "topic_key": "logica_programacao.variaveis_tipos_operadores",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0007",
+   "slug": "logica-estruturas-de-controle",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Estruturas de controle",
+   "body_md": "## Estruturas de controle\n\nEstruturas de controle definem a ordem de execução do programa. Há três famílias: **sequência**, **seleção** (decisão) e **repetição** (laços). Os exemplos usam Python e foram executados, e as saídas indicadas foram confirmadas.\n\n## Seleção\n\nA estrutura if executa um bloco quando a condição é verdadeira; elif acrescenta condições; else cobre o restante. A documentação da linguagem apresenta a sequência if, elif como substituta do switch ou case de outras linguagens.\n\n## Repetição\n\n- **for:** percorre os elementos de uma sequência, em ordem.\n- **while:** repete enquanto a condição for verdadeira.\n- **break** encerra o laço mais interno; **continue** passa à próxima iteração.\n- O laço pode ter uma cláusula **else**, executada quando o laço termina sem break.\n\n## Exemplo: soma dos pares\n\n```\ntotal = 0\nfor n in range(1, 11):\n    if n % 2 == 0:\n        total += n\nprint(total)\n```\n\nImprime 30, que é 2 + 4 + 6 + 8 + 10. O intervalo gerado por range exclui o limite superior.\n\n## Exemplo: sequência de Collatz\n\n```\nn = 6\npassos = 0\nwhile n != 1:\n    if n % 2 == 0:\n        n = n // 2\n    else:\n        n = 3 * n + 1\n    passos += 1\nprint(passos)\n```\n\nPara n igual a 6, a sequência é 6, 3, 10, 5, 16, 8, 4, 2, 1, com 8 passos. Um laço while pode nunca terminar se a condição não se aproximar do fim; verifique sempre se a variável de controle muda.\n\n## Exemplo: números primos com else no laço\n\n```\nfor n in range(2, 10):\n    for x in range(2, n):\n        if n % x == 0:\n            break\n    else:\n        print(n)\n```\n\nImprime 2, 3, 5 e 7. O else pertence ao for interno, e não ao if.\n\n## Estratégias\n\n1. Escreva a condição de parada antes do corpo do laço.\n2. Teste os casos extremos: lista vazia, um elemento, valor limite.\n3. Simule o programa à mão com uma tabela de valores das variáveis.\n\n## Erros comuns\n\n1. Esquecer de atualizar a variável de controle do while.\n2. Errar o limite do range.\n3. Trocar a indentação, mudando o bloco ao qual o comando pertence.\n4. Achar que o else do laço executa quando há break.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Python 3 documentation — Mais ferramentas de controle de fluxo (tradução indonésia)",
+     "citation": "Capítulo de fluxo de controle: if, for, break, else em laços.",
+     "url": "https://docs.python.org/id/3/tutorial/controlflow.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; versão em indonésio da documentação oficial, substituir pela versão em inglês"
+     }
+    },
+    {
+     "source": "The Python Tutorial (docs.python.org)",
+     "citation": "Tutorial oficial da linguagem Python.",
+     "url": "https://docs.python.org/3/tutorial/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "788912c8-933a-9169-fb64-824c647a8447",
+   "topic_key": "logica_programacao.estruturas_controle",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0008",
+   "slug": "logica-funcoes-recursao",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Funções e recursão",
+   "body_md": "## Funções e recursão\n\nUma **função** é um bloco de código nomeado que recebe **parâmetros**, executa uma tarefa e pode devolver um **valor**. Funções evitam repetição, organizam o programa e facilitam testes. Em Python, uma função sem comando return devolve o valor None.\n\n## Parâmetros e escopo\n\n- **Parâmetros** são os nomes na definição; **argumentos** são os valores passados na chamada.\n- Variáveis criadas dentro da função têm **escopo local**.\n- Parâmetros podem ter **valor padrão**.\n\n## Armadilha do valor padrão mutável\n\nO valor padrão é criado uma única vez, quando a função é definida. Se for uma lista, ela é compartilhada entre chamadas.\n\n```\ndef ruim(x, lista=[]):\n    lista.append(x)\n    return lista\n\nprint(ruim(1))\nprint(ruim(2))\n```\n\nA saída é [1] e depois [1, 2]. A documentação oficial mostra a correção: usar None como padrão e criar a lista dentro da função.\n\n```\ndef bom(x, lista=None):\n    if lista is None:\n        lista = []\n    lista.append(x)\n    return lista\n```\n\nAgora cada chamada sem lista devolve uma lista nova: [1] e depois [2].\n\n## Recursão\n\n**Recursão** é quando a função chama a si mesma. Toda função recursiva precisa de **caso base**, que encerra a chamada, e de **passo recursivo**, que se aproxima do caso base.\n\n```\ndef fat(n):\n    if n == 0:\n        return 1\n    return n * fat(n - 1)\n\ndef mdc(a, b):\n    if b == 0:\n        return a\n    return mdc(b, a % b)\n```\n\nfat(5) vale 120 e mdc(48, 18) vale 6, pelo algoritmo de Euclides.\n\n## Custo da recursão\n\nA versão recursiva ingênua de Fibonacci recalcula valores repetidos e cresce de forma exponencial; fib(10) vale 55. Cada chamada ocupa espaço na pilha de chamadas, e o limite de profundidade do Python é, por padrão, 1000 chamadas.\n\n## Estratégias\n\n1. Defina primeiro o caso base.\n2. Confirme que o argumento se aproxima dele a cada chamada.\n3. Compare com a versão iterativa quando a profundidade puder ser grande.\n\n## Erros comuns\n\n1. Esquecer o caso base e causar estouro de pilha.\n2. Usar lista ou dicionário como valor padrão.\n3. Confundir parâmetro com argumento.\n4. Achar que uma variável local é visível fora da função.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "The Python Tutorial (docs.python.org)",
+     "citation": "Tutorial oficial da linguagem Python.",
+     "url": "https://docs.python.org/3/tutorial/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Python 3.11 documentation — Classes",
+     "citation": "Classes, escopos e herança.",
+     "url": "https://docs.python.org/3.11/tutorial/classes.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "ab104b33-be73-46cd-ba04-a6f289bcc940",
+   "topic_key": "logica_programacao.funcoes_recursao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0009",
+   "slug": "logica-listas-pilhas-filas",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Listas, pilhas e filas",
+   "body_md": "## Listas, pilhas e filas\n\nUma **estrutura de dados** organiza valores para facilitar operações como inserir, remover e buscar. Esta leitura trata das estruturas lineares; as árvores têm leitura própria. Os exemplos usam Python e foram executados.\n\n## Lista\n\nEm Python, a lista é uma sequência mutável com acesso por posição. Acessar um elemento pela posição é rápido; inserir ou remover no começo exige deslocar os demais elementos, e por isso o custo cresce com o tamanho da lista, ou seja, é linear.\n\n## Pilha (LIFO)\n\nNa **pilha**, o último a entrar é o primeiro a sair (last in, first out). As operações básicas são **empilhar** (push) e **desempilhar** (pop). Usos: desfazer ações, histórico de navegação, avaliação de expressões, chamadas de função.\n\n```\npilha = []\npilha.append(1)\npilha.append(2)\npilha.append(3)\nprint(pilha.pop())\nprint(pilha)\n```\n\nImprime 3 e depois [1, 2]. A documentação oficial mostra que a lista funciona bem como pilha.\n\n## Fila (FIFO)\n\nNa **fila**, o primeiro a entrar é o primeiro a sair (first in, first out). As operações são **enfileirar** e **desenfileirar**. Usos: atendimento por ordem de chegada, impressão e escalonamento.\n\nA documentação oficial informa que usar lista como fila não é eficiente e indica o tipo deque, do módulo collections.\n\n```\nfrom collections import deque\n\nfila = deque([\"Ana\", \"Bia\"])\nfila.append(\"Caio\")\nprint(fila.popleft())\nprint(list(fila))\n```\n\nImprime Ana e depois ['Bia', 'Caio'].\n\n## Lista encadeada\n\nCada **nó** guarda um valor e uma referência ao próximo. Inserir ou remover no início é rápido, mas o acesso por posição exige percorrer a cadeia. Existem versões duplamente encadeadas e circulares.\n\n## Comparação\n\n1. **Lista (vetor):** acesso por índice rápido; inserção no meio é cara.\n2. **Lista encadeada:** inserção local rápida; acesso por índice lento.\n3. **Pilha:** só o topo é acessível.\n4. **Fila:** remove na frente e insere no fim.\n\n## Erros comuns\n\n1. Trocar LIFO por FIFO.\n2. Remover de uma pilha ou fila vazia sem testar antes.\n3. Usar lista como fila em grandes volumes.\n4. Achar que pilha e fila são tipos primitivos em todas as linguagens; muitas oferecem apenas bibliotecas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Python 3.1 documentation — Data Structures",
+     "citation": "Listas como pilhas e filas; deque.",
+     "url": "https://docs.python.org/3.1/tutorial/datastructures.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; versão antiga da documentação, substituir pela versão atual"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "aa8c55f6-2d09-63c8-be49-c5e7826f8db3",
+   "topic_key": "logica_programacao.listas_pilhas_filas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0010",
+   "slug": "logica-arvores",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Árvores",
+   "body_md": "## Árvores\n\nUma **árvore** é uma estrutura hierárquica de **nós** ligados por arestas. O nó inicial é a **raiz**; nós sem filhos são **folhas**. Nesta leitura, a **altura** conta os níveis de nós no caminho mais longo a partir da raiz. Em outras fontes, a altura conta arestas, e a diferença é um erro comum de prova.\n\n## Árvore binária\n\nCada nó tem no máximo dois filhos: esquerdo e direito. Uma **árvore binária de busca** (ABB) mantém a regra: valores menores à esquerda e maiores à direita de cada nó, sem repetição.\n\n## Percursos\n\n- **Em ordem:** esquerda, nó, direita. Em uma ABB, devolve os valores em ordem crescente.\n- **Pré-ordem:** nó, esquerda, direita.\n- **Pós-ordem:** esquerda, direita, nó.\n\n## Exemplo verificado\n\nInserindo os valores 5, 3, 8, 1, 4, 7 e 9, nessa ordem, em uma ABB vazia:\n\n```\nclass No:\n    def __init__(self, v):\n        self.v = v\n        self.e = None\n        self.d = None\n\ndef inserir(r, v):\n    if r is None:\n        return No(v)\n    if v == r.v:\n        return r\n    if v < r.v:\n        r.e = inserir(r.e, v)\n    else:\n        r.d = inserir(r.d, v)\n    return r\n\ndef em_ordem(r):\n    if r is None:\n        return []\n    return em_ordem(r.e) + [r.v] + em_ordem(r.d)\n```\n\nExecutando o código, os percursos resultam em: em ordem, 1, 3, 4, 5, 7, 8, 9; pré-ordem, 5, 3, 1, 4, 8, 7, 9; pós-ordem, 1, 4, 3, 7, 9, 8, 5. A altura é de 3 níveis.\n\n## Busca\n\nBuscar o valor 4 passa por 5, 3 e 4, ou seja, três comparações. Buscar 6 chega a um ponto vazio e conclui que o valor não existe, sem percorrer a árvore inteira. Em uma árvore razoavelmente equilibrada, o custo da busca cresce de forma logarítmica; em uma árvore degenerada, que lembra uma lista, o custo é linear.\n\n## Árvores balanceadas e outras\n\nAs árvores **AVL** e **rubro-negras** mantêm o equilíbrio automaticamente. **Heaps** apoiam filas de prioridade. **Árvores B** são usadas em bancos de dados e sistemas de arquivos.\n\n## Erros comuns\n\n1. Confundir os percursos em ordem e pré-ordem.\n2. Achar que toda árvore binária é de busca.\n3. Esquecer que inserir valores já ordenados degenera a árvore.\n4. Contar altura em arestas em uma questão e em níveis em outra sem ler o enunciado.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "The Python Tutorial (docs.python.org)",
+     "citation": "Tutorial oficial da linguagem Python.",
+     "url": "https://docs.python.org/3/tutorial/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "aa8c55f6-2d09-63c8-be49-c5e7826f8db3",
+   "topic_key": "logica_programacao.arvores",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-logica_programacao-0011",
+   "slug": "logica-orientacao-a-objetos",
+   "subject": "logica_programacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Orientação a objetos",
+   "body_md": "## Orientação a objetos\n\nA **programação orientada a objetos** (POO) organiza o programa em **objetos**, que combinam dados (atributos) e comportamentos (métodos). A **classe** é o molde; o **objeto** é uma instância da classe. A documentação do Python afirma que classes juntam dados e funcionalidade e que criar uma classe cria um novo tipo de objeto.\n\n## Pilares\n\n- **Encapsulamento:** proteger o estado interno e expor operações controladas.\n- **Herança:** uma classe derivada reaproveita e especializa outra.\n- **Polimorfismo:** objetos diferentes respondem à mesma mensagem de formas próprias.\n- **Abstração:** modelar apenas o que importa para o problema.\n\n## Exemplo verificado\n\n```\nclass Conta:\n    def __init__(self, titular, saldo=0):\n        self.titular = titular\n        self._saldo = saldo\n\n    def depositar(self, valor):\n        if valor <= 0:\n            raise ValueError(\"valor invalido\")\n        self._saldo += valor\n\n    def sacar(self, valor):\n        if valor > self._saldo:\n            raise ValueError(\"saldo insuficiente\")\n        self._saldo -= valor\n\n    @property\n    def saldo(self):\n        return self._saldo\n\n    def descricao(self):\n        return f\"{self.titular}: {self._saldo}\"\n\nclass Poupanca(Conta):\n    def __init__(self, titular, saldo=0, taxa=0.01):\n        super().__init__(titular, saldo)\n        self.taxa = taxa\n\n    def render(self):\n        self._saldo = round(self._saldo * (1 + self.taxa), 2)\n\n    def descricao(self):\n        return \"Poupanca \" + super().descricao()\n```\n\nCom Conta(\"Ana\", 100), depositar 50 e sacar 30, o saldo passa a ser 120 e a descrição é Ana: 120. Um saque de 500 levanta o erro saldo insuficiente. Com Poupanca(\"Bia\", 200) e taxa de 1%, render leva o saldo a 202.0.\n\n## Herança e polimorfismo\n\nA classe Poupanca herda de Conta, acrescenta a taxa e redefine descricao, chamando a versão da classe base com super. Percorrendo uma lista com uma Conta e uma Poupanca e chamando descricao em cada uma, cada objeto responde conforme sua classe: isso é polimorfismo. A função isinstance confirma que a Poupanca também é uma Conta.\n\n## Convenções\n\nEm Python, um nome com sublinhado inicial sinaliza uso interno por convenção; a linguagem não impede o acesso. Em Java e C#, modificadores como private fazem a restrição.\n\n## Erros comuns\n\n1. Confundir classe com objeto.\n2. Usar herança quando a relação é de composição (tem um), e não de especialização (é um).\n3. Dizer que encapsulamento é esconder código-fonte.\n4. Achar que polimorfismo exige herança em todas as linguagens.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Python 3.11 documentation — Classes",
+     "citation": "Classes, escopos e herança.",
+     "url": "https://docs.python.org/3.11/tutorial/classes.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b6906232-2423-fdf6-0814-e9a42807a812",
+   "topic_key": "logica_programacao.orientacao_objetos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-redes-0012",
+   "slug": "redes-modelos-osi-tcpip",
+   "subject": "redes",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Modelos OSI e TCP/IP",
+   "body_md": "## Modelos OSI e TCP/IP\n\nUm **modelo de camadas** divide a comunicação em partes com responsabilidades distintas, e cada camada usa os serviços da inferior. O modelo **OSI** (Open Systems Interconnection) foi publicado como norma ISO/IEC 7498-1, em 1994, e funciona como referência conceitual; a própria norma diz que ele identifica áreas para desenvolver padrões, e não que seja uma especificação de implementação. O modelo **TCP/IP** descreve a pilha usada na internet.\n\n## As sete camadas do OSI\n\n1. **Física:** transmissão de bits no meio (cabos, ondas, sinais).\n2. **Enlace:** quadros entre dispositivos vizinhos, endereços físicos (MAC), detecção de erros.\n3. **Rede:** endereçamento lógico e roteamento entre redes (IP).\n4. **Transporte:** comunicação entre processos (TCP e UDP), portas.\n5. **Sessão:** controle de diálogo entre aplicações.\n6. **Apresentação:** formato, compressão e criptografia dos dados.\n7. **Aplicação:** serviços usados pelos programas (HTTP, DNS, SMTP).\n\n## O modelo TCP/IP\n\nCostuma ser descrito em quatro camadas: **acesso à rede (ou enlace e física)**, **internet (IP)**, **transporte (TCP, UDP)** e **aplicação**. Algumas fontes usam cinco camadas, separando física e enlace. Confira sempre quantas camadas a questão adota.\n\n## Protocolos de internet e transporte\n\n- **IP**, definido na RFC 791, é o protocolo da camada de rede, que leva datagramas entre origem e destino.\n- **TCP**, atualizado na RFC 9293, oferece fluxo de bytes confiável e ordenado; usa conexão, confirmação e controle de congestionamento.\n- **UDP** é sem conexão, mais leve, sem garantia de entrega; serve a voz, vídeo e consultas rápidas.\n\n## Encapsulamento\n\nAo descer as camadas, cada uma acrescenta seu cabeçalho: dados da aplicação, segmento (transporte), pacote ou datagrama (rede), quadro (enlace) e bits (física). No destino, o processo se inverte.\n\n## Equipamentos por camada\n\n- **Hub e repetidor:** física.\n- **Switch:** enlace.\n- **Roteador:** rede.\n\n## Exemplo original\n\nAo abrir uma página, o navegador (aplicação) pede uma conexão TCP (transporte) a um endereço IP (rede). O quadro segue pelo Wi-Fi ou cabo (enlace e física) até o roteador, que decide o próximo salto.\n\n## Erros comuns\n\n1. Confundir o número de camadas de OSI e TCP/IP.\n2. Dizer que o switch trabalha na camada de rede.\n3. Achar que TCP é mais rápido que UDP em qualquer situação.\n4. Afirmar que o OSI é a pilha realmente usada na internet.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "ISO/IEC 7498-1:1994 — Modelo de referência OSI",
+     "citation": "Modelo básico de referência para Interconexão de Sistemas Abertos.",
+     "url": "https://www.iso.org/standard/20269.html",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 791 — Internet Protocol (1981)",
+     "citation": "Especificação do IP.",
+     "url": "https://www.rfc-editor.org/info/rfc791",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 9293 — Transmission Control Protocol (2022)",
+     "citation": "Especificação do TCP, que substitui a RFC 793.",
+     "url": "https://www.rfc-editor.org/rfc/rfc9293",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "f53bb85b-48d9-08a8-0ef3-f690aa92c582",
+   "topic_key": "redes.modelos_osi_tcpip",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-redes-0013",
+   "slug": "redes-protocolos-aplicacao",
+   "subject": "redes",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Protocolos de aplicação: HTTP, DNS e SMTP",
+   "body_md": "## Protocolos de aplicação: HTTP, DNS e SMTP\n\nOs **protocolos de aplicação** definem como programas conversam pela rede. Esta leitura trata de três deles, cobrados com frequência: HTTP, DNS e SMTP.\n\n## HTTP\n\nO **HTTP** (Hypertext Transfer Protocol) é, segundo a RFC 9110, um protocolo de camada de aplicação sem estado, para sistemas de informação distribuídos. Funciona em modelo cliente-servidor com **requisição** e **resposta**.\n\n- **Métodos** comuns: GET (obter um recurso), POST (enviar dados), PUT (substituir), DELETE (remover).\n- **Códigos de status** por faixa: 2xx sucesso, 3xx redirecionamento, 4xx erro do cliente, 5xx erro do servidor. Exemplos: 200 OK, 404 Not Found, 500 Internal Server Error.\n- **Sem estado** significa que cada requisição é independente; sessões são mantidas com artifícios como cookies.\n- **HTTPS** é o HTTP sobre TLS, que protege confidencialidade e integridade do tráfego.\n\n## DNS\n\nO **DNS** (Domain Name System) traduz nomes de domínio em endereços e outras informações. A RFC 1034 o descreve como um sistema com espaço de nomes hierárquico, usando o ponto para separar níveis, e com banco de dados distribuído.\n\n- **Registros** comuns: A (endereço IPv4), AAAA (IPv6), CNAME (apelido), MX (servidor de e-mail), NS (servidor de nomes), TXT (texto).\n- **Resolução:** o cliente consulta um resolvedor, que pode perguntar aos servidores raiz, de domínio de topo e autoritativos. Respostas ficam em **cache** por um tempo.\n- A porta padrão é a 53.\n\n## SMTP\n\nO **SMTP** (Simple Mail Transfer Protocol) transfere mensagens de e-mail. A RFC 5321 o descreve como a especificação básica do transporte de correio eletrônico na internet, que visa transferir mensagens de forma confiável e eficiente. O recebimento por parte do usuário usa IMAP ou POP3.\n\n## Portas conhecidas\n\nHTTP usa a 80, HTTPS a 443, DNS a 53 e SMTP a 25; o envio autenticado por usuários costuma usar a 587. As portas do IMAP são 143 e, com TLS, 993. Confirme na lista oficial da IANA antes de usar em projeto.\n\n## Exemplo original\n\nAo digitar um endereço no navegador, o computador consulta o DNS para obter o IP, abre conexão com o servidor e envia uma requisição GET. A resposta 404 indica que o servidor foi alcançado, mas o recurso não foi encontrado.\n\n## Erros comuns\n\n1. Dizer que 404 é erro do servidor.\n2. Confundir DNS com DHCP.\n3. Achar que HTTP guarda o estado entre requisições por si só.\n4. Misturar SMTP (envio) com IMAP (acesso).",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "RFC 9110 — HTTP Semantics (IETF, 2022)",
+     "citation": "Semântica do HTTP: protocolo de camada de aplicação sem estado.",
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 1034 — Domain Names: Concepts and Facilities (1987)",
+     "citation": "Conceitos do Sistema de Nomes de Domínio.",
+     "url": "https://www.rfc-editor.org/info/rfc1034",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 5321 — Simple Mail Transfer Protocol (2008)",
+     "citation": "Especificação do transporte de correio eletrônico.",
+     "url": "https://rfc-editor.org/info/rfc5321",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "RFC 9051 — IMAP versão 4rev2 (2021)",
+     "citation": "Acesso e manipulação de mensagens em servidor.",
+     "url": "https://rfc-editor.org/info/rfc9051",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+   "topic_key": "redes.protocolos_aplicacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-redes-0014",
+   "slug": "redes-enderecamento-ip-sub-redes",
+   "subject": "redes",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Endereçamento IP e sub-redes",
+   "body_md": "## Endereçamento IP e sub-redes\n\nO **endereço IPv4** tem 32 bits, escritos em quatro números de 0 a 255, e identifica uma interface na rede. O **IPv6** tem 128 bits. A **máscara**, ou prefixo, indica quantos bits formam a parte de rede. Os cálculos abaixo foram conferidos por programa.\n\n## Quantidade de endereços\n\nUm prefixo /n em IPv4 deixa 32 menos n bits para hosts. O total de endereços do bloco é 2 elevado a esse número, e dois deles têm função especial: o primeiro identifica a rede e o último é o de difusão (broadcast). Por isso, os utilizáveis são o total menos 2.\n\n## Exemplo verificado: 192.168.10.0/26\n\n- máscara 255.255.255.192;\n- 2 elevado a 6 gera 64 endereços;\n- 62 são utilizáveis por equipamentos;\n- primeiro host 192.168.10.1, último 192.168.10.62 e broadcast 192.168.10.63.\n\n## Dividindo em sub-redes\n\nDividir 192.168.10.0/24 em quatro sub-redes iguais exige emprestar 2 bits da parte de host. Resultam quatro blocos /26 que começam em 192.168.10.0, 192.168.10.64, 192.168.10.128 e 192.168.10.192. Cada um tem 62 hosts utilizáveis.\n\n```\nimport ipaddress\nrede = ipaddress.ip_network(\"192.168.10.0/24\")\nfor s in rede.subnets(prefixlen_diff=2):\n    print(s)\n```\n\n## Endereços privados e públicos\n\nFaixas reservadas para redes internas não são roteadas na internet; uma delas é a 192.168.0.0/16. O endereço 192.168.1.5 é privado, e 8.8.8.8 é público. O **NAT** permite que muitos equipamentos privados saiam à internet compartilhando um endereço público.\n\n## Protocolos de apoio\n\n- **DHCP:** entrega endereço, máscara, gateway e DNS aos clientes de forma automática.\n- **ARP:** descobre o endereço MAC associado a um IP na rede local.\n- **ICMP:** mensagens de controle e diagnóstico, como o ping.\n\n## IPv4 e IPv6\n\nO IPv4 oferece 2 elevado a 32 endereços, ou 4.294.967.296, número insuficiente para todos os dispositivos. O IPv6 oferece 2 elevado a 128, ou cerca de 3,4 vezes 10 elevado a 38 endereços. A transição ocorre há anos, com uso simultâneo dos dois.\n\n## Estratégias\n\n1. Converta o prefixo em quantidade de bits de host.\n2. Calcule 2 elevado a esse número e subtraia 2 para hosts.\n3. Descubra o tamanho do bloco para localizar o endereço de rede.\n\n## Erros comuns\n\n1. Esquecer de subtrair os 2 endereços reservados.\n2. Confundir máscara de sub-rede com endereço de gateway.\n3. Achar que endereço privado é acessível diretamente da internet.\n4. Confundir DHCP com DNS.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "RFC 791 — Internet Protocol (1981)",
+     "citation": "Especificação do IP.",
+     "url": "https://www.rfc-editor.org/info/rfc791",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+   "topic_key": "redes.enderecamento_ip",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-redes-0015",
+   "slug": "redes-roteamento-comutacao",
+   "subject": "redes",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Roteamento e comutação",
+   "body_md": "## Roteamento e comutação\n\nO **roteador** liga redes diferentes e decide o caminho dos pacotes pela camada de rede. O **switch** liga equipamentos dentro de uma mesma rede local e decide pela camada de enlace. Os exemplos foram conferidos por programa.\n\n## Tabela de rotas e prefixo mais longo\n\nO roteador consulta a **tabela de rotas** e escolhe a rota de **prefixo mais longo** (longest prefix match), isto é, a mais específica. Com as rotas 10.0.0.0/8, 10.1.0.0/16, 10.1.2.0/24 e a rota padrão 0.0.0.0/0:\n\n- um pacote para 10.1.2.77 usa a rota /24;\n- um pacote para 10.1.9.1 usa a rota /16;\n- um pacote para 200.10.0.1 usa a rota padrão.\n\n## Roteamento estático e dinâmico\n\n- **Estático:** rotas configuradas à mão; simples, mas não se adaptam a falhas.\n- **Dinâmico:** protocolos trocam informações e atualizam rotas. O **OSPF** é de estado de enlace e, segundo a RFC 2328, cada roteador mantém um banco de dados idêntico da topologia do sistema autônomo e, a partir dele, calcula as rotas com uma árvore de caminhos mais curtos. O **BGP** é usado entre sistemas autônomos distintos, na internet em geral.\n\n## Menor caminho\n\nEm um grafo com custos A-B 1, A-C 4, B-C 2, B-D 5 e C-D 1, o menor custo de A até D é 4, pelo caminho A, B, C, D, que soma 1, 2 e 1. A rota direta por A e C custaria 5. Foi o algoritmo de Dijkstra que confirmou o resultado, e esse cálculo é o que protocolos de estado de enlace fazem.\n\n```\nimport heapq\ng = {\"A\": {\"B\": 1, \"C\": 4}, \"B\": {\"A\": 1, \"C\": 2, \"D\": 5},\n     \"C\": {\"A\": 4, \"B\": 2, \"D\": 1}, \"D\": {\"B\": 5, \"C\": 1}}\nd = {k: float(\"inf\") for k in g}\nd[\"A\"] = 0\nh = [(0, \"A\")]\nwhile h:\n    custo, u = heapq.heappop(h)\n    if custo > d[u]:\n        continue\n    for v, w in g[u].items():\n        if d[u] + w < d[v]:\n            d[v] = d[u] + w\n            heapq.heappush(h, (d[v], v))\nprint(d)\n```\n\nA saída é A 0, B 1, C 3 e D 4.\n\n## Comutação\n\n- O **switch** aprende os endereços MAC dos quadros que recebe e os associa às portas; encaminha apenas pela porta do destino quando conhece o endereço, e inunda quando não conhece.\n- **VLANs** separam domínios de difusão em um mesmo equipamento.\n- O **STP** evita laços na topologia.\n- O roteador separa domínios de difusão; o switch comum não.\n\n## Exemplo original\n\nDois computadores no mesmo switch trocam quadros sem passar pelo roteador. Para falar com um servidor em outra rede, o quadro vai ao gateway, que é o roteador, e este consulta a tabela de rotas para escolher o próximo salto.\n\n## Erros comuns\n\n1. Escolher a rota de menor prefixo.\n2. Achar que o switch decide por endereço IP.\n3. Confundir NAT com roteamento puro.\n4. Dizer que roteamento estático se atualiza sozinho.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "RFC 2328 — OSPF Version 2 (1998)",
+     "citation": "Protocolo de roteamento de estado de enlace.",
+     "url": "https://www.rfc-editor.org/info/rfc2328",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+   "topic_key": "redes.roteamento_comutacao",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-redes-0016",
+   "slug": "redes-sem-fio-seguranca",
+   "subject": "redes",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Redes sem fio e segurança de rede",
+   "body_md": "## Redes sem fio e segurança de rede\n\nRedes sem fio Wi-Fi seguem a família de normas IEEE 802.11, e a certificação de segurança é feita pela Wi-Fi Alliance. Esta leitura apresenta conceitos de segurança com ressalva de dezembro de 2026; novos protocolos e vulnerabilidades surgem com frequência.\n\n## Conceitos do Wi-Fi\n\n- **SSID:** nome da rede.\n- **Ponto de acesso (AP):** equipamento que conecta clientes à rede cabeada.\n- **Bandas:** 2,4 GHz tem maior alcance e mais interferência; 5 GHz e 6 GHz oferecem mais velocidade com menor alcance.\n- **Canal:** faixa de frequência usada; canais sobrepostos reduzem desempenho.\n\n## Evolução da proteção\n\n1. **WEP:** protocolo antigo, considerado inseguro.\n2. **WPA2:** em uso desde 2004, segundo a análise da IEEE Spectrum; segue interoperando com os dispositivos mais novos.\n3. **WPA3:** apresentado pela Wi-Fi Alliance em junho de 2018, traz autenticação mais robusta e maior força criptográfica. Segundo a própria entidade, o WPA3 passa a ser exigido para dispositivos certificados Wi-Fi.\n\n## Boas práticas na rede doméstica\n\n- Usar WPA3 ou, se não houver suporte, WPA2 com senha longa.\n- Trocar a senha padrão do roteador e da administração.\n- Manter o firmware atualizado.\n- Desativar recursos que não usa, como administração remota.\n- Criar rede separada para visitantes e dispositivos de internet das coisas.\n\n## Segurança de rede em geral\n\n- **Firewall:** filtra tráfego por regras de origem, destino, porta e protocolo.\n- **VPN:** cria túnel cifrado por uma rede pública.\n- **IDS e IPS:** detectam e, no caso do IPS, bloqueiam atividade suspeita.\n- **Segmentação:** separar redes limita o estrago de uma invasão.\n- **Redes públicas:** evite operações sensíveis sem VPN e prefira sites com HTTPS.\n\n## Exemplo original\n\nUma loja oferece Wi-Fi aos clientes na mesma rede dos computadores do caixa. Um cliente mal-intencionado poderia tentar alcançar o sistema de vendas. A solução é criar uma rede de visitantes isolada e aplicar regras no firewall.\n\n## Erros comuns\n\n1. Achar que esconder o SSID é segurança suficiente.\n2. Dizer que WPA3 elimina todo ataque.\n3. Confundir firewall com antivírus.\n4. Achar que a VPN torna o usuário anônimo e imune a golpes.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Wi-Fi Alliance — Wi-Fi CERTIFIED WPA3 (comunicado de 25/6/2018)",
+     "citation": "Apresentação do WPA3 e relação com o WPA2.",
+     "url": "https://www.wi-fi.org/node/35501",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Wi-Fi Alliance — Security",
+     "citation": "Família Wi-Fi Protected Access para redes pessoais e corporativas.",
+     "url": "https://www.wi-fi.org/node/7323",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IEEE Spectrum — Everything You Need to Know About WPA3",
+     "citation": "WPA2 introduzido em 2004 e foco do WPA3.",
+     "url": "https://spectrum.ieee.org/everything-you-need-to-know-about-wpa3",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CERT.br — Cartilha de Segurança para Internet (livro)",
+     "citation": "Conteúdo da Cartilha, inclusive códigos maliciosos.",
+     "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "fce0d92f-6ff5-454e-840b-aa4226f5ea68",
+   "topic_key": "redes.sem_fio_seguranca",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-seguranca_informacao-0017",
+   "slug": "seguranca-cid",
+   "subject": "seguranca_informacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Confidencialidade, integridade e disponibilidade",
+   "body_md": "## Confidencialidade, integridade e disponibilidade\n\nA tríade **CID** (em inglês, CIA) é a base da segurança da informação. A ISO/IEC 27001, norma de sistemas de gestão de segurança da informação, afirma que o sistema que a atende preserva a confidencialidade, a integridade e a disponibilidade da informação aplicando um processo de gestão de riscos.\n\n## Os três pilares\n\n- **Confidencialidade:** só quem está autorizado acessa a informação. Medidas: criptografia, controle de acesso, classificação.\n- **Integridade:** a informação é exata, completa e não foi alterada de modo indevido. Medidas: hash, assinatura digital, controle de versão, logs.\n- **Disponibilidade:** a informação está acessível quando necessária. Medidas: redundância, backup, plano de continuidade, proteção contra negação de serviço.\n\n## Princípios complementares\n\n- **Autenticidade:** garantia da origem e identidade.\n- **Irretratabilidade (não repúdio):** o autor não pode negar a autoria; apoiada por assinatura digital.\n- **Legalidade e conformidade.**\n\n## Criptografia e hash\n\n- **Criptografia simétrica** usa a mesma chave para cifrar e decifrar; é rápida.\n- **Criptografia assimétrica** usa par de chaves, pública e privada.\n- **Hash** gera um resumo de tamanho fixo; mudar um bit do dado altera o resumo. Serve para verificar integridade, e não para recuperar o dado original.\n- **Assinatura digital** combina hash e chave privada, e dá integridade, autenticidade e irretratabilidade.\n\n## Como identificar o pilar atingido\n\n1. Vazamento de dados: confidencialidade.\n2. Alteração de nota ou saldo sem autorização: integridade.\n3. Site fora do ar por ataque: disponibilidade.\n\n## Exemplo original\n\nUm hospital perde acesso ao sistema de prontuários porque os servidores foram criptografados por um sequestrador de dados. O sigilo pode até permanecer, mas a disponibilidade foi atingida. Se o criminoso também copiar os dados, a confidencialidade é afetada.\n\n## Erros comuns\n\n1. Achar que criptografia garante disponibilidade.\n2. Confundir hash com criptografia reversível.\n3. Dizer que o backup protege a confidencialidade.\n4. Tratar autenticidade como sinônimo de integridade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "ISO — ISO/IEC 27001, segurança da informação",
+     "citation": "Sistema de gestão que preserva confidencialidade, integridade e disponibilidade.",
+     "url": "https://iso.org/iso/iso27001",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 2,
+   "catalog_node_id": "3f24c0a0-8987-96ea-db78-2472b9077dca",
+   "topic_key": "seguranca_informacao.cid",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-seguranca_informacao-0018",
+   "slug": "seguranca-ameacas-ataques-malware",
+   "subject": "seguranca_informacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Ameaças, ataques e malware",
+   "body_md": "## Ameaças, ataques e malware\n\nUma **ameaça** é um evento ou agente que pode causar dano; uma **vulnerabilidade** é uma fraqueza que pode ser explorada; um **ataque** é a ação que explora a vulnerabilidade. O **risco** combina a probabilidade e o impacto.\n\n## Códigos maliciosos\n\nA Cartilha de Segurança para Internet, do CERT.br, define códigos maliciosos (malware) como programas desenvolvidos para executar ações danosas e atividades maliciosas em equipamentos, como computadores, modems, switches, roteadores e dispositivos móveis. Eles podem apagar, capturar ou criptografar dados, conectar-se à internet, enviar mensagens e instalar outros códigos maliciosos.\n\n- **Vírus:** depende de execução de um arquivo hospedeiro para se propagar.\n- **Worm:** se propaga sozinho pela rede, explorando falhas.\n- **Cavalo de troia:** parece útil, mas executa ações ocultas.\n- **Spyware:** monitora atividades do usuário.\n- **Backdoor:** deixa acesso remoto para o atacante.\n- **Bot e botnet:** equipamento controlado remotamente, em rede de máquinas comprometidas.\n- **Rootkit:** esconde a presença do invasor e mantém o acesso. A Cartilha ressalta que o nome não indica obtenção de privilégio, mas sua manutenção.\n- **Ransomware:** criptografa ou bloqueia dados e exige pagamento.\n\n## Ataques comuns\n\n- **Engenharia social e phishing:** enganam a pessoa para obter dados ou levá-la a executar algo.\n- **Força bruta:** tentativas repetidas de senhas.\n- **Negação de serviço (DoS e DDoS):** sobrecarregam o serviço.\n- **Interceptação (man in the middle).**\n- **Injeção de código**, como SQL, em aplicações web.\n- **Exploração de falhas sem correção.**\n\n## Prevenção\n\n1. Manter sistema e programas atualizados.\n2. Usar apenas programas de fontes confiáveis.\n3. Fazer backups periódicos e testar a restauração.\n4. Usar autenticação forte.\n5. Cuidado com links e anexos.\n6. Usar antivírus e firewall.\n\nO CERT.br destaca que a melhor prevenção é impedir a infecção, pois nem sempre é possível recuperar totalmente os dados.\n\n## Exemplo original\n\nUm funcionário abre um anexo de um e-mail que parecia uma fatura. O arquivo instala um programa que cifra a pasta compartilhada e exibe um pedido de resgate. Trata-se de um ataque de ransomware iniciado por engenharia social. A recuperação depende de backups isolados.\n\n## Erros comuns\n\n1. Confundir vírus com worm.\n2. Dizer que o rootkit sempre dá o primeiro acesso.\n3. Achar que apenas computadores com Windows são alvo.\n4. Considerar o antivírus uma proteção completa.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CERT.br — Cartilha de Segurança para Internet (livro)",
+     "citation": "Conteúdo da Cartilha, inclusive códigos maliciosos.",
+     "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CERT.br — Fascículo Códigos Maliciosos (versão egc)",
+     "citation": "Prevenção contra códigos maliciosos.",
+     "url": "https://cartilha.cert.br/guardiao/fasciculo-codigos-maliciosos-egc.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "TRF3 — Códigos maliciosos: o que são",
+     "citation": "Resumo da Cartilha CERT.br, inclusive sobre rootkit.",
+     "url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/dicas-da-seguranca-da-informacao/destaques-da-seguranca-da-informacao/codigos-maliciosos-o-que-sao",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+   "topic_key": "seguranca_informacao.ameacas_malware",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-seguranca_informacao-0019",
+   "slug": "seguranca-controles-acesso-autenticacao",
+   "subject": "seguranca_informacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Controles de acesso e autenticação",
+   "body_md": "## Controles de acesso e autenticação\n\nO **controle de acesso** decide quem pode fazer o quê em um recurso. Ele se apoia em três ideias: **identificação** (quem diz ser), **autenticação** (prova de que é quem diz) e **autorização** (o que pode fazer). A **auditoria** registra o que foi feito.\n\n## Fatores de autenticação\n\n1. **Algo que você sabe:** senha, PIN.\n2. **Algo que você tem:** token, cartão, celular.\n3. **Algo que você é:** biometria.\n\nA **autenticação multifator** (MFA) combina fatores de categorias diferentes. Duas senhas não formam dois fatores. As diretrizes do NIST (SP 800-63B) tratam dos requisitos de autenticação por níveis de garantia e foram atualizadas na revisão 4, de julho de 2025, que substitui a versão anterior.\n\n## Senhas\n\n- Senhas longas são mais fortes que senhas curtas e complicadas. Para oito caracteres, um alfabeto de 26 letras minúsculas dá 208.827.064.576 combinações, enquanto um conjunto de 62 símbolos dá 218.340.105.584.896 combinações. Cada símbolo extra multiplica o espaço pelo tamanho do conjunto.\n- Não reutilize senhas.\n- Use gerenciador de senhas.\n- Armazene senhas de usuários apenas como hash com sal, e nunca em texto aberto.\n\n## Modelos de controle\n\n- **DAC (discricionário):** o dono do recurso define permissões.\n- **MAC (obrigatório):** a política central, por rótulos de classificação, decide.\n- **RBAC (por papéis):** permissões associadas a papéis, e usuários recebem papéis.\n\n## Princípios\n\n- **Menor privilégio:** conceder só o necessário.\n- **Segregação de funções:** separar tarefas críticas entre pessoas.\n- **Necessidade de saber.**\n\n## Exemplo original\n\nEm uma prefeitura, o servidor do financeiro cria pagamentos, mas só o gestor aprova. Em um modelo RBAC, os papéis operador e aprovador têm permissões diferentes, e ninguém acumula os dois. Isso aplica segregação de funções e reduz fraude.\n\n## Erros comuns\n\n1. Confundir autenticação com autorização.\n2. Chamar de multifator o uso de senha mais pergunta secreta.\n3. Achar que o login único dispensa autorização.\n4. Dar privilégio de administrador por conveniência.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "NIST SP 800-63B-4 — Digital Identity Guidelines: Authentication and Authenticator Management (2025)",
+     "citation": "Requisitos de autenticação e níveis de garantia.",
+     "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "3af42109-8db5-bade-140e-e7624eafc4f3",
+   "topic_key": "seguranca_informacao.controles_acesso",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TIN01-seguranca_informacao-0020",
+   "slug": "seguranca-gestao-riscos-incidentes",
+   "subject": "seguranca_informacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gestão de riscos e incidentes",
+   "body_md": "## Gestão de riscos e incidentes\n\n**Gestão de riscos** é o processo de identificar, analisar, avaliar e tratar riscos. O NIST publicou, em 2012, o guia SP 800-30 Revisão 1 para conduzir avaliações de risco, que trata a avaliação como uma etapa do processo mais amplo de gestão de risco de segurança da informação.\n\n## Conceitos\n\n- **Ativo:** o que tem valor para a organização.\n- **Ameaça**, **vulnerabilidade**, **impacto** e **probabilidade**.\n- **Risco inerente e residual:** o residual é o que permanece após os controles.\n\n## Cálculo simples\n\nEm uma análise quantitativa, o risco pode ser estimado como probabilidade vezes impacto. Se um evento tem probabilidade anual de 20% e causa prejuízo de 50.000 reais, a perda anual esperada é de 10.000 reais. Com três eventos independentes, cada um com probabilidade de 10% e prejuízo de 20.000, a soma das perdas esperadas é de 6.000. Estimativas são aproximadas; a escolha dos números exige justificativa.\n\n## Tratamento do risco\n\n1. **Mitigar:** reduzir probabilidade ou impacto com controles.\n2. **Transferir:** seguro ou terceirização.\n3. **Evitar:** deixar a atividade que gera o risco.\n4. **Aceitar:** assumir de forma consciente, com registro e aprovação.\n\n## Gestão de incidentes\n\nUm **incidente** é um evento que compromete a segurança. O NIST SP 800-61 é o guia de tratamento de incidentes; a revisão 3, de abril de 2025, o reformulou em torno do Cybersecurity Framework 2.0. Em modelos clássicos, o ciclo tem as fases:\n\n1. **Preparação:** políticas, equipe, ferramentas.\n2. **Detecção e análise:** identificar e classificar.\n3. **Contenção, erradicação e recuperação.**\n4. **Atividades pós-incidente:** lições aprendidas.\n\nNo Brasil, o CERT.br é grupo de resposta a incidentes de responsabilidade nacional de último recurso.\n\n## Continuidade\n\nO **plano de continuidade de negócios** define como manter funções críticas. O **plano de recuperação de desastres** trata da restauração da tecnologia. Backups e testes periódicos são essenciais.\n\n## Exemplo original\n\nUma empresa descobre que um servidor foi invadido. Primeiro isola o equipamento da rede (contenção), depois identifica a falha explorada, remove o acesso do invasor (erradicação), restaura os dados a partir de backup limpo (recuperação) e revisa os controles (lições aprendidas).\n\n## Erros comuns\n\n1. Achar que é possível eliminar todo risco.\n2. Confundir ameaça com vulnerabilidade.\n3. Pular a contenção para restaurar mais rápido.\n4. Aceitar riscos sem registro formal.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "NIST SP 800-30 Rev. 1 — Guide for Conducting Risk Assessments (2012)",
+     "citation": "Guia para avaliação de riscos de segurança da informação.",
+     "url": "https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "NIST SP 800-61 Rev. 3 — Incident Response Recommendations (2025)",
+     "citation": "Resposta a incidentes alinhada ao CSF 2.0.",
+     "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "ISO — ISO/IEC 27001, segurança da informação",
+     "citation": "Sistema de gestão que preserva confidencialidade, integridade e disponibilidade.",
+     "url": "https://iso.org/iso/iso27001",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "fab6e878-a24f-98e0-a8d1-f46ff17ff31c",
+   "topic_key": "seguranca_informacao.riscos_incidentes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
