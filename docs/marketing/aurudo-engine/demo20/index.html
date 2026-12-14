@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/aurudo-engine/rig/rig-data.js"></script>
+    <script src="assets/aurudo-engine/aurudo.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#f4f2fb; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; background:linear-gradient(#f7f6fc, #efecf8); }
+      #floor { position:absolute; left:0; right:0; top:1500px; bottom:0; background:linear-gradient(#e9e5f6, #e1dcf2); border-top:2px solid #ddd6fe; }
+      #step { position:absolute; left:70px; top:90px; font-family:"Poppins",sans-serif; font-weight:600; font-size:34px; color:#6d28d9; }
+      #stage { position:absolute; inset:0; }
+      #bulb { position:absolute; left:0; top:0; width:110px; height:110px; margin:-55px 0 0 -55px; opacity:0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1080" data-height="1920">
+      <div id="floor"></div>
+      <div id="step">repouso</div>
+      <div id="stage"></div>
+      <svg id="bulb" viewBox="-8 -10 80 80"><circle cx="32" cy="26" r="20" fill="#fde68a"/><circle cx="32" cy="26" r="13" fill="#fef3c7"/><rect x="24" y="44" width="16" height="10" rx="3" fill="#a78bfa"/><g stroke="#facc15" stroke-width="4" stroke-linecap="round"><path d="M32 -2v-6"/><path d="M8 8l-5-4"/><path d="M56 8l5-4"/></g></svg>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NR = { immediateRender: false };
+      const au = new Aurudo(document.getElementById("stage"), { x: 360, y: 1560, scale: 0.6, facing: 1, seed: 5 });
+      const T = {};
+
+      // 0–3 s: repouso (respira, pisca, olha em volta)
+      au.emotion("neutral", { at: 0, duration: 0 }).lookAt("left", { at: 1.2, duration: 0.3 }).lookAt("camera", { at: 2.1, duration: 0.3 });
+      // 3–7 s: começa a andar e percorre uma distância moderada
+      au.emotion("happy", { at: 2.7 }).lookAt("forward", { at: 2.85 });
+      T.walk = 3.0;
+      au.at(3.0).walkTo(760);
+      T.stop = au.cursor;
+      // 7–9 s: assenta, respira, olha para a câmera
+      au.wait(0.55).lookAt("camera", { duration: 0.4 }).wait(0.35).emotion("happy", { duration: 0.5 }).wait(0.6);
+      // 9–11 s: sorri e acena
+      T.wave = Math.max(au.cursor, 8.9);
+      au.at(T.wave).wave({ duration: 2.2 }).wait(0.25);
+      // 11–14 s: olha para cima e pensa
+      T.think = au.cursor;
+      au.lookAt({ x: 980, y: 900 }, { duration: 0.45 }).think({ duration: 1.8 });
+      // 14–16 s: tem uma ideia e aponta
+      T.idea = au.cursor;
+      au.emotion("idea", { duration: 0.18 }).lookAt("up", { duration: 0.2 }).wait(0.55)
+        .emotion("confident", { duration: 0.35 }).lookAt({ x: 1000, y: 820 }, { duration: 0.3 })
+        .pointAt({ x: 1000, y: 820 }, { duration: 1.4 });
+      // 16–18 s: comemora
+      T.cel = au.cursor;
+      au.celebrate({ duration: 2.3 });
+      // 18–20 s: volta ao repouso
+      T.rest = au.cursor;
+      au.emotion("satisfied", { duration: 0.6 }).lookAt("camera", { duration: 0.5 });
+      au.attach(tl, 0, 20);
+      window.au = au;
+
+      // lâmpada da ideia
+      au.render(T.idea);
+      const [hx, hy] = au.worldPoint("head");
+      tl.fromTo("#bulb", { x: hx, y: hy - 220, opacity: 0, scale: 0.4 }, { y: hy - 270, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", ...NR }, T.idea)
+        .to("#bulb", { opacity: 0, y: hy - 300, duration: 0.35 }, T.idea + 1.1);
+      au.render(0);
+
+      const steps = [[0, "repouso"], [T.walk, "começa a andar"], [T.stop, "para e olha para a câmera"], [T.wave, "sorri e acena"],
+        [T.think, "pensa"], [T.idea, "ideia e aponta"], [T.cel, "comemora"], [T.rest, "volta ao repouso"]];
+      const stepEl = document.getElementById("step");
+      tl.fromTo({ i: 0 }, { i: 0 }, { i: 1, duration: 20, ease: "none", onUpdate() { const t = tl.time(); let s = steps[0][1]; for (const [st, txt] of steps) if (t >= st) s = txt; stepEl.textContent = t.toFixed(2) + " s · " + s; } }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

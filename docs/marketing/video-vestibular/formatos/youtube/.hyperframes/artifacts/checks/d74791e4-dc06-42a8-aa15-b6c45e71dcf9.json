@@ -1,0 +1,564 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s1\"> is a timeline element that contains nested <h1 id=\"s1h\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s2\"> is a timeline element that contains nested <h2 id=\"s2h\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s3\"> is a timeline element that contains nested <h2 id=\"s3h\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s4\"> is a timeline element that contains nested <h2 id=\"s4h\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s5\"> is a timeline element that contains nested <h2 id=\"s5h\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\lucas\\AndroidStudioProjects\\aura\\docs\\marketing\\video-vestibular\\formatos\\youtube\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 7,
+    "findings": [
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 4,
+        "selector": "#s1h > span:nth-of-type(10) > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 402.13,
+          "top": 543.83,
+          "right": 895.11,
+          "bottom": 622.27,
+          "width": 492.98,
+          "height": 78.44
+        },
+        "containerSelector": "#s1h > span:nth-of-type(10)",
+        "text": "vestibular?",
+        "fixHint": "Text is 493px x 78px inside 480px x 123px and overflows by up to 20px; widen the container to at least ~501px or shrink font-size from 96px to ~94px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 394.45,
+          "top": 531.98,
+          "right": 874.88,
+          "bottom": 654.83,
+          "width": 480.42,
+          "height": 122.84
+        },
+        "overflow": {
+          "right": 20.23
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 402.13,
+          "y": 543.83,
+          "width": 492.98,
+          "height": 78.44
+        },
+        "firstSeen": 4,
+        "lastSeen": 4,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 6.667,
+        "selector": "#s2c > div:nth-of-type(6)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 621.82,
+          "top": 520.19,
+          "right": 790.85,
+          "bottom": 568,
+          "width": 169.04,
+          "height": 47.8
+        },
+        "containerSelector": "#ar-o1",
+        "text": "Geografia",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.04,
+        "lifetime": {
+          "start": 5.6,
+          "end": 10.399999999999999
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 621.82,
+          "y": 520.19,
+          "width": 169.04,
+          "height": 47.8
+        },
+        "firstSeen": 6.667,
+        "lastSeen": 6.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.667
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#s5h > span:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 470.02,
+          "top": 216.97,
+          "right": 908.9,
+          "bottom": 306.39,
+          "width": 438.88,
+          "height": 89.42
+        },
+        "containerSelector": "#s5h > span:nth-of-type(3)",
+        "text": "3 dias grátis",
+        "fixHint": "Text is 439px x 89px inside 451px x 108px and overflows by up to 12px; increase the container height to at least ~120px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 464.09,
+          "top": 186.64,
+          "right": 914.8,
+          "bottom": 294.14,
+          "width": 450.7,
+          "height": 107.5
+        },
+        "overflow": {
+          "bottom": 12.25
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 470.02,
+          "y": 216.97,
+          "width": 438.88,
+          "height": 89.42
+        },
+        "firstSeen": 20,
+        "lastSeen": 20,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#s5h > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 470.17,
+          "top": 207.74,
+          "right": 908.72,
+          "bottom": 300.25,
+          "width": 438.55,
+          "height": 92.52
+        },
+        "containerSelector": "#s5h > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 464.09,
+          "top": 186.64,
+          "right": 914.8,
+          "bottom": 294.14,
+          "width": 450.7,
+          "height": 107.5
+        },
+        "overflow": {
+          "bottom": 6.11
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 470.17,
+          "y": 207.74,
+          "width": 438.55,
+          "height": 92.52
+        },
+        "firstSeen": 20,
+        "lastSeen": 20,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 22.667,
+        "selector": "#s5c",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 1047.53,
+          "top": 607.73,
+          "right": 1812.47,
+          "bottom": 747.27,
+          "width": 764.94,
+          "height": 139.55
+        },
+        "text": "Comece grátis agora",
+        "fixHint": "Text is 765px x 140px inside 765px x 140px and overflows by up to 503px; widen the text box to at least ~1268px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "right": 503
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1047.53,
+          "y": 607.73,
+          "width": 764.94,
+          "height": 139.55
+        },
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 22.667,
+        "selector": "#s5cs",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 2102.87,
+          "top": 607.73,
+          "right": 2332.35,
+          "bottom": 747.27,
+          "width": 229.48,
+          "height": 139.55
+        },
+        "containerSelector": "#s5c",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1047.53,
+          "top": 607.73,
+          "right": 1812.47,
+          "bottom": 747.27,
+          "width": 764.94,
+          "height": 139.55
+        },
+        "overflow": {
+          "right": 519.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2102.87,
+          "y": 607.73,
+          "width": 229.48,
+          "height": 139.55
+        },
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 22.667,
+        "selector": "#s5cs",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 2102.87,
+          "top": 607.73,
+          "right": 2332.35,
+          "bottom": 747.27,
+          "width": 229.48,
+          "height": 139.55
+        },
+        "containerSelector": "#s5c",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1047.53,
+          "top": 607.73,
+          "right": 1812.47,
+          "bottom": 747.27,
+          "width": 764.94,
+          "height": 139.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2102.87,
+          "y": 607.73,
+          "width": 229.48,
+          "height": 139.55
+        },
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      }
+    ],
+    "duration": 24,
+    "samples": [
+      1.333,
+      4,
+      6.667,
+      9.333,
+      12,
+      14.667,
+      17.333,
+      20,
+      22.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 7,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.88:1; WCAG AA requires 3:1.",
+        "text": "1",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(89,154,238)",
+        "ratio": 2.88,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(75,75,75)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 340,
+          "width": 70,
+          "height": 70
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.94:1; WCAG AA requires 3:1.",
+        "text": "2",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(89,152,238)",
+        "ratio": 2.94,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(74,74,74)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 444,
+          "width": 70,
+          "height": 70
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.93:1; WCAG AA requires 3:1.",
+        "text": "3",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(90,152,238)",
+        "ratio": 2.93,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(74,74,74)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 559,
+          "width": 70,
+          "height": 70
+        },
+        "time": 22.667,
+        "times": [
+          22.667
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.333,
+      6.667,
+      12,
+      17.333,
+      22.667
+    ],
+    "checked": 49,
+    "passed": 46
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 192
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

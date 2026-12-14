@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#eceaf6;font-family:Poppins,sans-serif}
+  #row{position:absolute;inset:0;display:flex;flex-wrap:wrap;align-content:flex-start}
+  .cell{position:relative;width:var(--w);height:var(--h);overflow:hidden;border-right:1px dashed #cfc8ea;border-bottom:1px dashed #cfc8ea;background:linear-gradient(#f7f6fd 0 80%,#e4def5 80%)}
+  .lbl{position:absolute;left:6px;top:4px;font-size:16px;color:#6d28d9;z-index:50}
+  .ground{position:absolute;left:0;right:0;height:1px;background:#a78bfa;z-index:40}
+</style>
+<script src="assets/aurudo-engine/rig/rig-data.js"></script><script src="assets/aurudo-engine/aurudo.js"></script><script src="lab-config.js"></script></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1920" data-height="1080"><div id="row"></div></div>
+<script>
+const q = new Map(Object.entries(window.LAB || {}));
+q.get = q.get.bind(q);
+const S = {
+  walk: (a) => a.place(0, 600).at(0.2).walkTo(1400, { speed: 300 }),
+  run: (a) => a.place(0, 600).at(0.2).runTo(2400),
+  step: (a) => a.place(0, 600).at(0.2).stepTo(200),
+  turn: (a) => a.place(0, 600).at(0.2).turnTo('left'),
+  jump: (a) => a.place(0, 600).at(0.2).jump({ height: 140 }),
+  wave: (a) => a.place(0, 600).at(0.2).wave(),
+  point: (a) => a.place(0, 600).at(0.2).pointAt('up', { duration: 1 }).pointAt('forward', { duration: 1 }).pointAt('down', { duration: 1 }),
+  fist: (a) => a.place(0, 600).at(0.2).fistPump(),
+  cross: (a) => a.place(0, 600).at(0.2).crossArms(),
+  dance: (a) => a.place(0, 600).at(0.2).dance({ duration: 3 }),
+  collect: (a) => a.place(0, 600).at(0.2).collect(),
+  talk: (a) => a.place(0, 600).at(0.2).talk({ duration: 2 }),
+  arm: (a) => { a.autoBlink = false; a._gesture('arm', { at: 0, fin: 1e-3, fout: 1e-3 }, 100, (p, t) => { p.armL.e = 60 + t * 4; p.armL.wr = 0; }); },
+  think2: (a) => a.place(0, 600).at(0.2).think({ duration: 1.0 }),
+  cel2: (a) => a.place(0, 600).at(0.2).celebrate(),
+  wave2: (a) => a.place(0, 600).at(0.2).wave(),
+  turn2: (a) => a.place(0, 600).at(0.2).turnTo('left'),
+  rest: (a) => { a.autoBlink = false; },
+  point2: (a) => a.place(0, 600).at(0.2).pointAt({ x: 520, y: 160 }),
+  think3: (a) => a.place(0, 600).at(0.2).think({ duration: 1.2 }),
+  thinkA: (a) => a.place(0, 600).at(0.2).think({ duration: 1.2, wr: -40 }),
+  thinkB: (a) => a.place(0, 600).at(0.2).think({ duration: 1.2, wr: 40 }),
+  cel3: (a) => a.place(0, 600).at(0.2).celebrate(),
+  farm: (a) => a.place(0, 600).at(0.2).farm({ beats: 3 }),
+  walk3: (a) => a.place(0, 600).at(0.2).walkTo(1200),
+  emotions: null,
+};
+const script = q.get('s') || 'walk';
+const n = +(q.get('n') || 10), t0 = +(q.get('from') || 0), t1 = +(q.get('to') || 2), sc = +(q.get('scale') || 0.32);
+const W = Math.round(1080 * sc), H = Math.round(1350 * sc);
+document.documentElement.style.setProperty('--w', W + 'px');
+document.documentElement.style.setProperty('--h', H + 'px');
+const row = document.getElementById('row');
+const groundY = Math.round(1290 * sc);
+const emo = Object.keys(Aurudo.EMOTIONS);
+const count = script === 'emotions' ? emo.length : n;
+for (let i = 0; i < count; i++) {
+  const cell = document.createElement('div'); cell.className = 'cell'; row.appendChild(cell);
+  const g = document.createElement('div'); g.className = 'ground'; g.style.top = groundY + 'px'; cell.appendChild(g);
+  const a = new Aurudo(cell, { assets: 'assets/aurudo-engine/rig/', x: 0, y: groundY, scale: sc, autoBlink: false, debugRing: (q.get('dbg') || '').includes('ring'), hide: (q.get('dbg') || '').split(',') });
+  let t = t0 + (count > 1 ? (i * (t1 - t0)) / (count - 1) : 0);
+  if (script === 'emotions') { a.emotion(emo[i], { at: 0, duration: 0 }); t = 1; }
+  else S[script](a);
+  const p = a.evaluate(t);
+  p.x = W / 2; p.y = groundY;
+  a.rig.draw(p);
+  const l = document.createElement('div'); l.className = 'lbl'; l.textContent = script === 'emotions' ? emo[i] : t.toFixed(2) + 's'; cell.appendChild(l);
+}
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = gsap.timeline({ paused: true }).to({}, { duration: 1 });
+</script></body></html>

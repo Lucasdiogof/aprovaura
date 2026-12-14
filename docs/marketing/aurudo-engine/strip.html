@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Aurudo — tira de quadros</title>
+<style>
+  body{margin:0;background:#eceaf6;font-family:Poppins,sans-serif}
+  .cell{position:relative;display:inline-block;width:var(--w);height:var(--h);overflow:hidden;border-right:1px dashed #cfc8ea;background:linear-gradient(#f7f6fd 0 80%,#e4def5 80%)}
+  .lbl{position:absolute;left:6px;top:4px;font-size:13px;color:#6d28d9;z-index:50}
+  .ground{position:absolute;left:0;right:0;height:1px;background:#a78bfa;z-index:40}
+</style>
+<script src="rig/rig-data.js"></script><script src="aurudo.js"></script></head>
+<body><div id="row"></div>
+<script>
+// ?s=walk&from=0.3&to=2&n=12&scale=0.32  — tira de quadros (onion skin) de um roteiro de teste
+const q = new URLSearchParams(location.search);
+const S = {
+  walk: (a) => a.place(0, 600).at(0.2).walkTo(1400, { speed: 300 }),
+  run: (a) => a.place(0, 600).at(0.2).runTo(2400),
+  step: (a) => a.place(0, 600).at(0.2).stepTo(200),
+  turn: (a) => a.place(0, 600).at(0.2).turnTo('left'),
+  jump: (a) => a.place(0, 600).at(0.2).jump({ height: 140 }),
+  wave: (a) => a.place(0, 600).at(0.2).wave(),
+  point: (a) => a.place(0, 600).at(0.2).pointAt('up', { duration: 1 }).pointAt('forward', { duration: 1 }).pointAt('down', { duration: 1 }),
+  fist: (a) => a.place(0, 600).at(0.2).fistPump(),
+  cross: (a) => a.place(0, 600).at(0.2).crossArms(),
+  dance: (a) => a.place(0, 600).at(0.2).dance({ duration: 3 }),
+  collect: (a) => a.place(0, 600).at(0.2).collect(),
+  talk: (a) => a.place(0, 600).at(0.2).talk({ duration: 2 }),
+  emotions: null,
+};
+const script = q.get('s') || 'walk';
+const n = +(q.get('n') || 10), t0 = +(q.get('from') || 0), t1 = +(q.get('to') || 2), sc = +(q.get('scale') || 0.32);
+const W = Math.round(1080 * sc), H = Math.round(1350 * sc);
+document.documentElement.style.setProperty('--w', W + 'px');
+document.documentElement.style.setProperty('--h', H + 'px');
+const row = document.getElementById('row');
+const groundY = Math.round(1290 * sc);
+const emo = Object.keys(Aurudo.EMOTIONS);
+const count = script === 'emotions' ? emo.length : n;
+for (let i = 0; i < count; i++) {
+  const cell = document.createElement('div'); cell.className = 'cell'; row.appendChild(cell);
+  const g = document.createElement('div'); g.className = 'ground'; g.style.top = groundY + 'px'; cell.appendChild(g);
+  const a = new Aurudo(cell, { assets: 'rig/', x: 0, y: groundY, scale: sc, autoBlink: false });
+  let t = t0 + (count > 1 ? (i * (t1 - t0)) / (count - 1) : 0);
+  if (script === 'emotions') { a.emotion(emo[i], { at: 0, duration: 0 }); t = 1; }
+  else S[script](a);
+  const p = a.evaluate(t);
+  p.x = W / 2; p.y = groundY;
+  a.rig.draw(p);
+  const l = document.createElement('div'); l.className = 'lbl'; l.textContent = script === 'emotions' ? emo[i] : t.toFixed(2) + 's'; cell.appendChild(l);
+}
+</script></body></html>

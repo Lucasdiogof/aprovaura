@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurudo Playground</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--v:#7c3aed;--c:#22d3ee;--ink:#1e1b3a;--mut:#6b6788;--line:#e4e0f5;--bg:#f6f4ff}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:400 14px/1.4 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2{font-family:Outfit,Poppins,sans-serif;margin:0}
+header{padding:14px 20px;background:linear-gradient(90deg,var(--v),var(--c));color:#fff;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header h1{font-size:22px}header span{opacity:.9;font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;padding:16px;max-width:1700px;margin:auto}
+@media(max-width:1000px){main{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.card h2{font-size:15px;margin-bottom:8px;color:var(--v)}
+#stages{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.pane{flex:1 1 300px;min-width:0}
+.pane h2{font-size:13px;margin:0 0 6px}
+.fit{position:relative;width:100%;aspect-ratio:1;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.stage{position:absolute;left:0;top:0;width:900px;height:900px;transform-origin:0 0;overflow:hidden}
+.stage .ground{position:absolute;left:0;right:0;top:720px;height:0;border-top:2px dashed rgba(124,58,237,.45)}
+.stage .groundlabel{position:absolute;left:10px;top:726px;font-size:13px;color:rgba(124,58,237,.7)}
+.bg-light{background:#f4f2fb}.bg-dark{background:#14122a}
+.bg-brand{background:linear-gradient(135deg,#7c3aed,#22d3ee)}
+.bg-check{background:conic-gradient(#d9d6e8 25%,#fff 0 50%,#d9d6e8 0 75%,#fff 0) 0 0/40px 40px}
+.bg-dark .groundlabel{color:#a99bf0}.bg-brand .ground{border-color:#fff8}.bg-brand .groundlabel{color:#fff}
+#ov{position:absolute;left:0;top:0;width:900px;height:900px;pointer-events:none}
+#old{position:absolute;left:0;top:0;width:900px;height:900px}
+#old .st{position:absolute;left:0;top:0;transform-origin:50% 100%}
+#old img{position:absolute;left:0;top:0;width:100%;height:100%}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:10px}
+.bar label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}
+button{font:500 13px Poppins,sans-serif;border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 11px;border-radius:9px;cursor:pointer}
+button:hover{border-color:var(--v);color:var(--v)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+button.p{background:var(--v);color:#fff;border-color:var(--v)}
+button.on{background:#ede9fe;border-color:var(--v);color:var(--v)}
+#scrub{flex:1 1 240px;accent-color:var(--v)}
+#clock{font-variant-numeric:tabular-nums;min-width:110px}
+.grp{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+#queue{display:flex;flex-wrap:wrap;gap:6px;min-height:34px;padding:6px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px}
+#queue span{background:#ede9fe;color:var(--v);border-radius:20px;padding:2px 4px 2px 10px;font-size:12px;display:inline-flex;gap:4px;align-items:center}
+#queue span i{all:unset;cursor:pointer;padding:0 6px;font-style:normal;font-weight:600}
+#queue em{color:var(--mut);font-size:12px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;font-size:13px;color:var(--mut)}
+#err{color:#c0262d;font-size:12px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="rig/rig-data.js"></script>
+<script src="aurudo.js"></script>
+</head>
+<body>
+<header><h1>Aurudo Playground</h1><span>Motor determinístico: <code>au.render(t)</code> desenha qualquer instante</span></header>
+<main>
+  <section class="card">
+    <div id="stages">
+      <div class="pane"><h2>Novo: rig articulado</h2>
+        <div class="fit" id="fitN"><div class="stage bg-light" id="stN"><div class="ground"></div><div class="groundlabel">chão</div><div id="chr" style="position:absolute;inset:0"></div><svg id="ov" viewBox="0 0 900 900"></svg></div></div></div>
+      <div class="pane" id="paneO" hidden><h2>Antigo: imagem estática que quica</h2>
+        <div class="fit" id="fitO"><div class="stage bg-light" id="stO"><div class="ground"></div><div class="groundlabel">chão</div><div id="old"><div class="st" id="oldst"></div></div></div></div></div>
+    </div>
+    <div class="bar">
+      <button class="p" id="play">Pausar</button><button id="restart">Reiniciar</button>
+      <input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Tempo">
+      <span id="clock">0.00 s / 0.00 s</span>
+    </div>
+    <div class="bar">
+      <label>Velocidade <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option></select>x</label>
+      <label><input type="checkbox" id="loop" checked> Loop</label>
+      <label>Direção inicial <select id="dir"><option value="1">Direita</option><option value="-1">Esquerda</option></select></label>
+      <label>Fundo <select id="bg"><option value="light">Claro</option><option value="dark">Escuro</option><option value="brand">Gradiente da marca</option><option value="check">Xadrez (transparência)</option></select></label>
+      <label><input type="checkbox" id="joints"> Juntas e pivôs</label>
+      <label><input type="checkbox" id="cmp"> Comparar com método antigo</label>
+      <label><input type="checkbox" id="mouse"> Olhar seguindo o mouse</label>
+    </div>
+    <div id="err"></div>
+  </section>
+  <aside class="card">
+    <div class="row"><b>Clique:</b>
+      <button id="mDirect" class="on">Testar direto</button><button id="mQueue">Montar sequência</button></div>
+    <h2>Fila</h2>
+    <div id="queue"></div>
+    <div class="grp"><button id="demo">Demo 12 passos</button><button id="clear">Limpar fila</button></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="btns"></div>
+    <div class="row" id="emoRow" hidden>Intensidade <input id="inten" type="range" min="0" max="1" step="0.05" value="1"><b id="intenV">1.00</b></div>
+  </aside>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const STAGE = 900, GROUND = 720, SC = 0.5, TAIL = 0.6;
+  const inten = () => +$('inten').value;
+  const clampX = (x) => Math.max(110, Math.min(790, x));
+
+  // ---------- catálogo de ações: fn(au) agenda no cursor atual
+  const A = {};
+  const add = (cat, key, label, fn) => { A[key] = { cat, label, fn }; };
+  const go = (dx, o) => (au) => au.walkTo(clampX(au.end.x + dx), o);
+  add('Locomoção', 'wR', 'Andar →', go(260)); add('Locomoção', 'wL', '← Andar', go(-260));
+  add('Locomoção', 'toward', 'Aproximar', (au) => { const d = Math.min(90, 820 - au.end.y); d > 5 ? au.walkToward(d) : au.wait(0.3); });
+  add('Locomoção', 'away', 'Afastar', (au) => { const d = Math.min(90, au.end.y - 560); d > 5 ? au.walkAway(d) : au.wait(0.3); });
+  add('Locomoção', 'rR', 'Correr →', (au) => au.runTo(clampX(au.end.x + 400))); add('Locomoção', 'rL', '← Correr', (au) => au.runTo(clampX(au.end.x - 400)));
+  add('Locomoção', 'sR', 'Passinhos →', (au) => au.stepTo(clampX(au.end.x + 140))); add('Locomoção', 'sL', '← Passinhos', (au) => au.stepTo(clampX(au.end.x - 140)));
+  add('Locomoção', 'turn', 'Virar', (au) => { au.turnTo(au.end.facing > 0 ? 'left' : 'right'); au.wait(0.15); });
+  add('Locomoção', 'jump', 'Pular', (au) => au.jump({ height: 70 }));
+  add('Locomoção', 'enL', 'Entrar pela esq.', (au) => au.enter('left', 450, { width: STAGE })); add('Locomoção', 'enR', 'Entrar pela dir.', (au) => au.enter('right', 450, { width: STAGE }));
+  add('Locomoção', 'exL', 'Sair pela esq.', (au) => au.exit('left', { width: STAGE })); add('Locomoção', 'exR', 'Sair pela dir.', (au) => au.exit('right', { width: STAGE }));
+  add('Locomoção', 'exRun', 'Sair correndo →', (au) => au.exit('right', { width: STAGE, run: true }));
+  const G = [['wave', 'Acenar', (a) => a.wave()], ['pUp', 'Apontar cima', (a) => a.pointAt('up')], ['pDn', 'Apontar baixo', (a) => a.pointAt('down')], ['pFw', 'Apontar frente', (a) => a.pointAt('forward')],
+    ['present', 'Apresentar', (a) => a.present()], ['thumbs', 'Positivo', (a) => a.thumbsUp()], ['cross', 'Cruzar braços', (a) => a.crossArms()], ['attn', 'Chamar atenção', (a) => a.callAttention()],
+    ['talk', 'Falar', (a) => a.talk({ duration: 2 })], ['nod', 'Sim', (a) => a.nod()], ['no', 'Não', (a) => a.shakeHead()], ['tilt', 'Inclinar cabeça', (a) => a.tiltHead(8)],
+    ['dance', 'Dançar', (a) => a.dance()], ['pick', 'Pegar', (a) => a.pickUp()], ['collect', 'Coletar', (a) => a.collect()]];
+  for (const [k, l, f] of G) add('Gestos', k, l, f);
+  for (const [k, l, f] of [['think', 'Pensar', (a) => a.think()], ['study', 'Estudar / sentar', (a) => a.study()], ['farm', 'Farmar Aura', (a) => a.farmAura()], ['frus', 'Frustrado', (a) => a.frustrated()], ['cel', 'Comemorar', (a) => a.celebrate()]]) add('Poses', k, l, f);
+  for (const n of Object.keys(Aurudo.EMOTIONS)) add('Emoções', 'e_' + n, n, (a) => {
+    a.emotion(n, { duration: 0.3, intensity: inten() }).wait(2.4).emotion('happy', { duration: 0.4 }).wait(0.4);
+  });
+  for (const [k, l, t] of [['camera', 'Câmera', 'camera'], ['left', 'Esquerda', 'left'], ['right', 'Direita', 'right'], ['up', 'Cima', 'up'], ['down', 'Baixo', 'down']])
+    add('Olhar', 'l_' + k, l, (a) => a.lookAt(t, { duration: 0.3 }).wait(1.4).lookAt('camera', { duration: 0.3 }).wait(0.3));
+
+  // preset: entra andando → câmera → acena → anda → observa → pensa → ideia → aponta → comemora → coleta → tchau → sai correndo
+  const DEMO = (au) => {
+    au.enter('left', 330, { width: STAGE, speed: 330 });
+    au.lookAt('camera', { duration: 0.3 }).emotion('happy').wait(0.35);
+    au.wave({ duration: 1.5 }).wait(0.15);
+    au.lookAt({ x: 560, y: 420 }, { duration: 0.3 }).wait(0.2).stepTo(450, { speed: 120 });
+    au.emotion('curious', { duration: 0.3 }).lookAt({ x: 700, y: 400 }, { duration: 0.4 }).wait(0.9);
+    au.think({ duration: 2.1 });
+    au.emotion('idea', { duration: 0.15 }).lookAt('up', { duration: 0.15 }).jump({ height: 40, duration: 0.7, arms: false });
+    au.emotion('confident', { duration: 0.3 }).lookAt({ x: 700, y: 400 }, { duration: 0.2 }).pointAt({ x: 700, y: 400 }, { duration: 1.5 });
+    au.celebrate({ duration: 2.0 }).wait(0.1);
+    au.lookAt({ x: 700, y: 400 }, { duration: 0.2 }).emotion('excited', { duration: 0.2 }).collect({ duration: 1.3 }).emotion('satisfied', { duration: 0.3 }).wait(0.2);
+    au.lookAt('camera', { duration: 0.25 }).emotion('happy').wave({ duration: 1.2, cycles: 2 });
+    au.exit('left', { run: true, width: STAGE });
+  };
+
+  // ---------- estado
+  let queue = [], mode = 'direct', au = null, t = 0, playing = true, dur = 1, demoOn = false;
+  const mouse = { x: 450, y: 300 };
+  const stage = $('chr'), ov = $('ov');
+
+  function build() {
+    stage.innerHTML = '';
+    try {
+      au = new Aurudo(stage, { assets: 'rig/', x: 450, y: GROUND, scale: SC, facing: +$('dir').value, seed: 7 });
+      if ($('mouse').checked) au.lookAt(() => mouse, { at: 0, duration: 0.05 });
+      au.at(0.35);
+      if (demoOn) DEMO(au); else for (const k of queue) A[k.key].fn.call(null, au, k);
+      dur = Math.max(au.duration, au.cursor) + TAIL;
+      $('err').textContent = '';
+    } catch (e) { $('err').textContent = 'Erro: ' + e.message; console.error(e); au = null; return; }
+    $('scrub').max = dur.toFixed(2);
+    t = 0; draw();
+  }
+
+  // ---------- desenho
+  const SOLE = (R, n) => { const b = R.parts[n]; return [b.x + b.w / 2, R.ground]; };
+  function overlay(p) {
+    ov.innerHTML = '';
+    if (!$('joints').checked) return;
+    const rg = au.rig, R = rg.R, J = R.joints, m = rg.mats, Mx = Aurudo.M, upL = p.armL.e >= 76;
+    const foot = (f, boot) => { const s = SOLE(R, boot); return Mx.mul(Mx.T(f.dx, f.dy), Mx.R(f.rot, s[0], s[1])); };
+    const rawLd = Mx.mul(m.armLd, [-1, 0, 0, 1, J.shoulder_r[0] + J.shoulder_l_down[0], 0]); // MIR é involutiva
+    const pts = [['quadril E', m.P, J.hip_l], ['quadril D', m.P, J.hip_r], ['cintura', m.P, J.waist],
+      ['joelho E', foot(p.footA, 'boot_l'), J.knee_l], ['joelho D', foot(p.footB, 'boot_r'), J.knee_r],
+      ['pescoço', m.T, J.neck], ['ombro D', m.T, J.shoulder_r], ['punho D', m.armR, J.wrist_r],
+      upL ? ['ombro E', m.T, J.shoulder_l] : ['ombro E', m.T, J.shoulder_l_down],
+      upL ? ['punho E', m.armLu, J.wrist_l] : ['punho E', rawLd, J.wrist_l_down]];
+    let s = '';
+    for (const [n, mat, pt] of pts) {
+      const w = Mx.ap(m.stage, Mx.ap(mat, pt));
+      s += `<circle cx="${w[0].toFixed(1)}" cy="${w[1].toFixed(1)}" r="6" fill="#f43f5e" stroke="#fff" stroke-width="2"/>` +
+        `<text x="${(w[0] + 9 - (n === 'cintura' ? 30 : 0)).toFixed(1)}" y="${(w[1] - 7 + (n === 'cintura' ? 34 : 0)).toFixed(1)}" font-size="15" font-family="Poppins,sans-serif" font-weight="600" fill="#f43f5e" stroke="#fff" stroke-width="3" paint-order="stroke">${n}</text>`;
+    }
+    ov.innerHTML = s;
+  }
+  // método antigo: mesma trajetória x do novo, mas só sobe/desce, inclina e amassa
+  const OLD = '../video-enem/assets/aurudo/neutral_wave/aurudo_neutral_wave_';
+  $('oldst').innerHTML = ['base', 'forearm', 'hand', 'cuff', 'strap'].map((n) => `<img src="${OLD}${n}.webp" alt="">`).join('');
+  function drawOld(p) {
+    const w = 560, h = w * 800 / 822, el = $('oldst'), x0 = au.pose_ ? p.x : 450;
+    const dx = (au.pose_ ? 0 : 0);
+    const pr = au.evaluate(Math.max(0, t - 0.06)), v = Math.abs(p.x - pr.x) / 0.06;
+    const ph = t * 2 * Math.PI * (v > 40 ? 2.4 : 0.9), amp = v > 40 ? 1 : 0.3;
+    const b = Math.abs(Math.sin(ph)), sq = 1 - 0.05 * amp * (1 - b) + 0.03 * amp * b;
+    el.style.width = w + 'px'; el.style.height = h + 'px';
+    el.style.transform = `translate(${x0 - w / 2 + dx}px,${GROUND + 20 - h - 26 * amp * b}px) rotate(${4 * amp * Math.sin(ph)}deg) scale(${p.facing > 0 ? 1 : -1},${sq}) scaleX(${1 + 0.05 * amp * (1 - sq)})`;
+  }
+  function draw() {
+    if (!au) return;
+    const p = au.render(t);
+    overlay(p);
+    if (!$('paneO').hidden) drawOld(p);
+    $('scrub').value = t;
+    $('clock').textContent = t.toFixed(2) + ' s / ' + dur.toFixed(2) + ' s';
+  }
+
+  // ---------- relógio
+  let last = performance.now();
+  (function tick(now) {
+    const d = Math.min(0.1, (now - last) / 1000); last = now;
+    if (playing && au) {
+      t += d * +$('speed').value;
+      if (t >= dur) { if ($('loop').checked) t = 0; else { t = dur; playing = false; sync(); } }
+      draw();
+    }
+    requestAnimationFrame(tick);
+  })(last);
+  const sync = () => { $('play').textContent = playing ? 'Pausar' : 'Reproduzir'; };
+  $('play').onclick = () => { if (!playing && t >= dur) t = 0; playing = !playing; sync(); };
+  $('restart').onclick = () => { t = 0; playing = true; sync(); draw(); };
+  $('scrub').oninput = (e) => { playing = false; sync(); t = +e.target.value; draw(); };
+  $('dir').onchange = $('mouse').onchange = () => { build(); };
+  $('joints').onchange = draw;
+
+  // ---------- fila / UI
+  function renderQueue() {
+    const q = $('queue');
+    if (demoOn) { q.innerHTML = '<em>Demo 12 passos (preset)</em>'; return; }
+    q.innerHTML = queue.length ? '' : '<em>Fila vazia: clique nas ações.</em>';
+    queue.forEach((k, i) => {
+      const s = document.createElement('span'); s.textContent = A[k.key].label;
+      const x = document.createElement('i'); x.textContent = '×'; x.setAttribute('role', 'button'); x.tabIndex = 0; x.setAttribute('aria-label', 'Remover');
+      x.onclick = () => { queue.splice(i, 1); renderQueue(); build(); playing = true; sync(); };
+      s.appendChild(x); q.appendChild(s);
+    });
+  }
+  function run() { renderQueue(); build(); playing = true; sync(); }
+  function pick(key) {
+    demoOn = false;
+    if (mode === 'direct') queue = [{ key }]; else queue.push({ key });
+    run();
+  }
+  const cats = [...new Set(Object.values(A).map((a) => a.cat))]; let cat = cats[0];
+  function renderBtns() {
+    $('tabs').innerHTML = ''; $('btns').innerHTML = '';
+    for (const c of cats) { const b = document.createElement('button'); b.textContent = c; b.className = c === cat ? 'on' : ''; b.onclick = () => { cat = c; renderBtns(); }; $('tabs').appendChild(b); }
+    $('emoRow').hidden = cat !== 'Emoções';
+    const g = document.createElement('div'); g.className = 'grp';
+    for (const [k, a] of Object.entries(A)) if (a.cat === cat) { const b = document.createElement('button'); b.textContent = a.label; b.onclick = () => pick(k); g.appendChild(b); }
+    $('btns').appendChild(g);
+  }
+  $('inten').oninput = () => { $('intenV').textContent = inten().toFixed(2); };
+  $('mDirect').onclick = () => { mode = 'direct'; $('mDirect').className = 'on'; $('mQueue').className = ''; };
+  $('mQueue').onclick = () => { mode = 'queue'; $('mQueue').className = 'on'; $('mDirect').className = ''; if (demoOn) { demoOn = false; queue = []; run(); } };
+  $('clear').onclick = () => { demoOn = false; queue = []; run(); };
+  $('demo').onclick = () => { demoOn = true; queue = []; run(); };
+
+  // ---------- fundo, comparação e escala
+  $('bg').onchange = () => { for (const s of document.querySelectorAll('.stage')) s.className = 'stage bg-' + $('bg').value; };
+  $('cmp').onchange = () => { $('paneO').hidden = !$('cmp').checked; fit(); draw(); };
+  function fit() { for (const f of document.querySelectorAll('.fit')) f.firstElementChild.style.transform = `scale(${f.clientWidth / STAGE})`; }
+  addEventListener('resize', fit);
+  $('fitN').addEventListener('pointermove', (e) => {
+    const r = $('fitN').getBoundingClientRect(), k = STAGE / r.width;
+    mouse.x = (e.clientX - r.left) * k; mouse.y = (e.clientY - r.top) * k;
+    if (!playing && $('mouse').checked) draw();
+  });
+
+  renderBtns(); fit(); demoOn = true; run();
+})();
+</script>
+</body>
+</html>

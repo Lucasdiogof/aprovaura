@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/aurudo-engine/rig/rig-data.js"></script>
+    <script src="assets/aurudo-engine/aurudo.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1920px; height:1080px; overflow:hidden; background:#f4f2fb; }
+      #root { position:relative; width:1920px; height:1080px; overflow:hidden; background:linear-gradient(#f7f6fc, #efecf8); font-family:"Poppins",sans-serif; }
+      #floor { position:absolute; left:0; right:0; top:930px; bottom:0; background:linear-gradient(#e9e5f6, #e1dcf2); border-top:2px solid #ddd6fe; }
+      .sep { position:absolute; top:40px; bottom:40px; width:2px; background:#e4defa; }
+      .lab { position:absolute; top:46px; width:480px; text-align:center; }
+      .lab b { display:block; font-family:"Outfit",sans-serif; font-weight:800; font-size:54px; color:#6d28d9; line-height:1; }
+      .lab span { display:block; margin-top:8px; font-weight:600; font-size:28px; color:#4b4566; }
+      .stage { position:absolute; inset:0; }
+      .orb { position:absolute; left:0; top:0; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%; opacity:0;
+        background:radial-gradient(circle at 35% 35%, #fff 0, #c4b5fd 30%, #7c3aed 65%, rgba(124,58,237,0) 72%); box-shadow:0 0 24px rgba(124,58,237,.7); z-index:50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="5" data-width="1920" data-height="1080">
+      <div id="floor"></div>
+      <div class="sep" style="left:479px"></div><div class="sep" style="left:959px"></div><div class="sep" style="left:1439px"></div>
+      <div class="lab" style="left:0"><b>A</b><span>Bombear (atual)</span></div>
+      <div class="lab" style="left:480px"><b>B</b><span>Braços alternados</span></div>
+      <div class="lab" style="left:960px"><b>C</b><span>Com pulinhos</span></div>
+      <div class="lab" style="left:1440px"><b>D</b><span>Carregando energia</span></div>
+      <div class="stage" id="st0"></div><div class="stage" id="st1"></div><div class="stage" id="st2"></div><div class="stage" id="st3"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NR = { immediateRender: false };
+      const root = document.getElementById("root");
+      const styles = ["pump", "alt", "hop", "charge"];
+      styles.forEach((style, i) => {
+        const cx = 240 + 480 * i;
+        const au = new Aurudo(document.getElementById("st" + i), { x: cx, y: 965, scale: 0.37, facing: 1, seed: 5 + i });
+        au.emotion("happy", { at: 0, duration: 0 });
+        const F = { at: 0.6, beats: 4, period: 0.8, style };
+        au.farm(F);
+        au.emotion("proud", { at: 4.2, duration: 0.4 });
+        au.attach(tl, 0, 5);
+        // Aura vindo de cima/lados até o punho no instante de cada chegada
+        au.farmHits(F).forEach((h, k) => {
+          const o = document.createElement("div");
+          o.className = "orb";
+          root.appendChild(o);
+          au.render(h.t);
+          const [hx, hy] = au.worldPoint(h.hand);
+          const ang = (k * 137.5 + i * 40) * Math.PI / 180;
+          const sx = cx + Math.cos(ang) * 170, sy = 260 + Math.abs(Math.sin(ang)) * 110;
+          tl.fromTo(o, { x: sx, y: sy, opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.15, ...NR }, h.t - 0.6)
+            .fromTo(o, { x: sx, y: sy }, { x: hx, y: hy, duration: 0.5, ease: "power2.in", ...NR }, h.t - 0.5)
+            .to(o, { opacity: 0, scale: 2.2, duration: 0.18, ease: "power1.out" }, h.t);
+        });
+        au.render(0);
+      });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

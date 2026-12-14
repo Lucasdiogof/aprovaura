@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#f7f6fd; }
+    #root .bg-blob { position:absolute; width:1100px; height:1100px; border-radius:50%; }
+    #bg-b1 { left:-380px; top:-211px; background:radial-gradient(closest-side, rgba(167,139,250,.55), rgba(167,139,250,0)); }
+    #bg-b2 { left:420px; top:183px; background:radial-gradient(closest-side, rgba(34,211,238,.35), rgba(34,211,238,0)); }
+    #bg-b3 { left:-300px; top:809px; background:radial-gradient(closest-side, rgba(244,114,182,.28), rgba(244,114,182,0)); }
+    #bg-b4 { left:380px; top:879px; background:radial-gradient(closest-side, rgba(124,58,237,.30), rgba(124,58,237,0)); }
+    #root .bg-tex { position:absolute; inset:0; opacity:0;
+      -webkit-mask-image:radial-gradient(120% 80% at 50% 45%, transparent 30%, #000 85%); mask-image:radial-gradient(120% 80% at 50% 45%, transparent 30%, #000 85%); }
+    #bg-dots { background-image:radial-gradient(rgba(91,33,182,.22) 2.2px, transparent 2.6px); background-size:38px 38px; }
+    #bg-lines { background-image:repeating-linear-gradient(0deg, rgba(91,33,182,.13) 0 2px, transparent 2px 64px); }
+    #bg-grid { background-image:linear-gradient(rgba(91,33,182,.10) 2px, transparent 2px), linear-gradient(90deg, rgba(91,33,182,.10) 2px, transparent 2px); background-size:72px 72px; }
+    #bg-rays { -webkit-mask-image:none; mask-image:none; background:repeating-conic-gradient(from 0deg at 50% 62%, rgba(124,58,237,.07) 0deg 6deg, transparent 6deg 18deg); }
+    #bg-noise { position:absolute; inset:0; opacity:.5; mix-blend-mode:multiply;
+      background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .6 0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+    #root .bg-g { position:absolute; font-family:"Outfit",sans-serif; font-weight:700; color:rgba(124,58,237,.10); white-space:nowrap; }
+  </style>
+  <div id="root" data-composition-id="bg" data-width="1080" data-height="1350" data-layout-allow-overflow data-layout-ignore>
+    <div class="bg-blob" id="bg-b1"></div>
+    <div class="bg-blob" id="bg-b2"></div>
+    <div class="bg-blob" id="bg-b3"></div>
+    <div class="bg-blob" id="bg-b4"></div>
+    <div class="bg-tex" id="bg-dots"></div>
+    <div class="bg-tex" id="bg-lines"></div>
+    <div class="bg-tex" id="bg-grid"></div>
+    <div class="bg-tex" id="bg-rays"></div>
+    <div id="bg-noise"></div>
+    <div class="bg-g" id="bg-g1" style="left:80px;top:998px;font-size:120px">π</div>
+    <div class="bg-g" id="bg-g2" style="left:820px;top:267px;font-size:96px">√x</div>
+    <div class="bg-g" id="bg-g3" style="left:760px;top:1097px;font-size:84px">E=mc²</div>
+    <div class="bg-g" id="bg-g4" style="left:60px;top:211px;font-size:90px">Σ</div>
+    <div class="bg-g" id="bg-g5" style="left:880px;top:689px;font-size:110px">✓</div>
+    <div class="bg-g" id="bg-g6" style="left:120px;top:619px;font-size:80px">A+</div>
+    <div class="bg-g" id="bg-g7" style="left:520px;top:1238px;font-size:90px">?</div>
+    <div class="bg-g" id="bg-g8" style="left:640px;top:127px;font-size:70px">x²</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // manchas de cor derivando devagar
+    tl.fromTo("#bg-b1", { x: 0, y: 0 }, { x: 260, y: 180, duration: 24, ease: "sine.inOut" }, 0)
+      .fromTo("#bg-b2", { x: 0, y: 0 }, { x: -320, y: 240, duration: 24, ease: "sine.inOut" }, 0)
+      .fromTo("#bg-b3", { x: 0, y: 0 }, { x: 300, y: -220, duration: 24, ease: "sine.inOut" }, 0)
+      .fromTo("#bg-b4", { x: 0, y: 0, scale: 1 }, { x: -260, y: -160, scale: 1.25, duration: 24, ease: "sine.inOut" }, 0);
+    // símbolos de estudo flutuando
+    ["#bg-g1", "#bg-g2", "#bg-g3", "#bg-g4", "#bg-g5", "#bg-g6", "#bg-g7", "#bg-g8"].forEach((id, i) => {
+      tl.fromTo(id, { y: 0, rotation: i % 2 ? -8 : 8 }, { y: -140 - 30 * (i % 3), rotation: i % 2 ? 10 : -10, duration: 24, ease: "none" }, 0);
+    });
+    // textura muda a cada cena: pontos, cadernos, quadriculado, pontos, raios
+    const tex = [["#bg-dots", 0, 5.6], ["#bg-lines", 5.6, 10.4], ["#bg-grid", 10.4, 14.8], ["#bg-dots", 14.8, 19.6], ["#bg-rays", 19.6, 24]];
+    tex.forEach(([id, a, b], i) => {
+      tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out", immediateRender: i === 0 }, a);
+      if (b < 24) tl.to(id, { opacity: 0, duration: 0.4, ease: "power1.in" }, b - 0.2);
+    });
+    tl.fromTo("#bg-dots", { backgroundPosition: "0px 0px" }, { backgroundPosition: "0px -190px", duration: 5.6, ease: "none" }, 0)
+      .fromTo("#bg-lines", { backgroundPosition: "0px 0px" }, { backgroundPosition: "0px -256px", duration: 4.8, ease: "none" }, 5.6)
+      .fromTo("#bg-grid", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-144px -144px", duration: 4.4, ease: "none" }, 10.4)
+      .fromTo("#bg-rays", { rotation: 0, scale: 1.6 }, { rotation: 24, scale: 1.6, duration: 4.4, ease: "none" }, 19.6);
+    window.__timelines["bg"] = tl;
+  </script>
+</template>

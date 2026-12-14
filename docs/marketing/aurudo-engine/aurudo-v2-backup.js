@@ -1,0 +1,1180 @@
+/*!
+ * Aurudo Animation Engine — personagem articulado do AprovAura para vídeos em HTML/GSAP.
+ *
+ * Arquitetura: rig 2D híbrido.
+ *  - Corpo: recortes da arte oficial (rig/*.webp) montados numa hierarquia de articulações
+ *    (pélvis > tronco > cabeça/braços; pélvis > coxas; botas no chão).
+ *  - Rosto: vetorial (SVG) sobre o visor — olhos, pálpebras, sobrancelhas e boca paramétricos.
+ *  - Poses especiais (pensar, comemorar, estudar, farmar, frustrar): "cartões" com os kits
+ *    oficiais inteiros, trocados no meio do movimento.
+ *
+ * Determinismo: tudo é função pura do tempo. `render(t)` calcula a pose a partir do roteiro
+ * (clipes agendados) sem estado acumulado, então qualquer instante pode ser buscado em
+ * qualquer ordem e duas renderizações produzem os mesmos quadros. Sem timers, sem Math.random.
+ */
+(function (global) {
+  'use strict';
+
+  const D2R = Math.PI / 180;
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const sat = (t) => clamp(t, 0, 1);
+  const smooth = (t) => { t = sat(t); return t * t * (3 - 2 * t); };
+  const smoother = (t) => { t = sat(t); return t * t * t * (t * (t * 6 - 15) + 10); };
+  const outBack = (t, s = 1.70158) => { t = sat(t) - 1; return 1 + (s + 1) * t * t * t + s * t * t; };
+  const outCubic = (t) => 1 - Math.pow(1 - sat(t), 3);
+  const inCubic = (t) => Math.pow(sat(t), 3);
+  const bell = (t) => (t <= 0 || t >= 1 ? 0 : Math.sin(Math.PI * t));
+  const EASES = { linear: sat, smooth, smoother, outBack, outCubic, inCubic };
+
+  // gerador pseudoaleatório com semente (mulberry32): mesma semente, mesma sequência
+  function rng(seed) {
+    let a = seed >>> 0;
+    return () => {
+      a = (a + 0x6d2b79f5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  // ruído suave 1D determinístico
+  function noise1(x, seed = 1) {
+    const h = (i) => { const r = rng((i * 374761393 + seed * 668265263) >>> 0); return r() * 2 - 1; };
+    const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f);
+    return lerp(h(i), h(i + 1), u);
+  }
+
+  // ------------------------------------------------------------------ matrizes afins 2D
+  // [a,b,c,d,e,f]: x' = a x + c y + e ; y' = b x + d y + f  (igual a CSS matrix())
+  const M = {
+    I: () => [1, 0, 0, 1, 0, 0],
+    mul(m, n) {
+      return [m[0] * n[0] + m[2] * n[1], m[1] * n[0] + m[3] * n[1], m[0] * n[2] + m[2] * n[3],
+        m[1] * n[2] + m[3] * n[3], m[0] * n[4] + m[2] * n[5] + m[4], m[1] * n[4] + m[3] * n[5] + m[5]];
+    },
+    T: (x, y) => [1, 0, 0, 1, x, y],
+    R(deg, px = 0, py = 0) {
+      const r = deg * D2R, c = Math.cos(r), s = Math.sin(r);
+      return [c, s, -s, c, px - c * px + s * py, py - s * px - c * py];
+    },
+    S: (sx, sy, px = 0, py = 0) => [sx, 0, 0, sy, px - sx * px, py - sy * py],
+    ap: (m, p) => [m[0] * p[0] + m[2] * p[1] + m[4], m[1] * p[0] + m[3] * p[1] + m[5]],
+    css: (m) => 'matrix(' + m.map((v) => Math.round(v * 1e5) / 1e5).join(',') + ')',
+  };
+  const chain = (...ms) => ms.reduce((acc, m) => M.mul(acc, m), M.I());
+
+  // ------------------------------------------------------------------ expressões
+  // olho: open (abertura), happy (0 oval -> 1 arco feliz), size, tilt (+ baixa o canto interno:
+  // bravo; - levanta: preocupado), squint; boca: smile (-1 triste .. 1 sorriso), mouthOpen,
+  // mouthW, mouthRound (boca em "o"); brow: opacidade da sobrancelha, browTilt, browY.
+  const FACE_KEYS = ['open', 'happy', 'size', 'tilt', 'squint', 'smile', 'mouthOpen', 'mouthW', 'mouthRound',
+    'brow', 'browTilt', 'browY', 'asym', 'sparkle'];
+  const BASE_FACE = { open: 1, happy: 1, size: 1, tilt: 0, squint: 0, smile: 0.8, mouthOpen: 0, mouthW: 1,
+    mouthRound: 0, brow: 0, browTilt: 0, browY: 0, asym: 0, sparkle: 0 };
+  const EMOTIONS = {
+    happy: { face: {}, body: {} },
+    neutral: { face: { happy: 0, open: 0.85, smile: 0.35 }, body: {} },
+    curious: { face: { happy: 0, open: 1.05, size: 1.05, smile: 0.25, mouthRound: 0.35, mouthOpen: 0.18, brow: 0.8, browTilt: -0.6, asym: 0.35 }, body: { headRot: 7 } },
+    thinking: { face: { happy: 0, open: 0.9, smile: 0.05, mouthW: 0.7, brow: 0.6, browTilt: -0.3, asym: 0.25 }, body: { headRot: -5 } },
+    focused: { face: { happy: 0, open: 0.55, tilt: 0.35, smile: 0.1, mouthW: 0.75, brow: 0.7, browTilt: 0.5 }, body: { lean: 2 } },
+    confident: { face: { happy: 0.55, open: 0.75, tilt: 0.15, smile: 1, mouthW: 1.05, brow: 0.5, browTilt: 0.3 }, body: { headRot: -3, headDy: -4 } },
+    surprised: { face: { happy: 0, open: 1.25, size: 1.12, smile: 0, mouthOpen: 0.75, mouthRound: 1, mouthW: 0.7, brow: 1, browY: -16 }, body: { headDy: -8, lean: -3 } },
+    excited: { face: { happy: 1, smile: 1, mouthOpen: 0.55, mouthW: 1.12, sparkle: 1 }, body: { headDy: -6 } },
+    confused: { face: { happy: 0, open: 1, smile: -0.15, mouthW: 0.8, brow: 0.9, browTilt: -0.8, asym: 1 }, body: { headRot: 9 } },
+    worried: { face: { happy: 0, open: 0.9, tilt: -0.55, smile: -0.45, mouthW: 0.8, brow: 1, browTilt: -0.9 }, body: { headRot: 3, headDy: 4 } },
+    sad: { face: { happy: 0, open: 0.62, tilt: -0.75, smile: -0.85, mouthW: 0.85, brow: 0.9, browTilt: -1 }, body: { headRot: 4, headDy: 10, lean: 3 } },
+    angry: { face: { happy: 0, open: 0.65, tilt: 0.9, smile: -0.6, mouthW: 0.8, brow: 1, browTilt: 1 }, body: { headDy: 4 } },
+    motivated: { face: { happy: 0.25, open: 0.8, tilt: 0.35, smile: 0.9, mouthW: 1.05, brow: 0.8, browTilt: 0.55 }, body: { headDy: -4 } },
+    proud: { face: { happy: 1, open: 0.8, smile: 1, mouthW: 1.08 }, body: { headRot: -5, headDy: -8, lean: -3 } },
+    satisfied: { face: { happy: 1, open: 0.9, smile: 0.85, mouthW: 0.95 }, body: { headRot: 3 } },
+    laughing: { face: { happy: 1, smile: 1, mouthOpen: 0.9, mouthW: 1.15 }, body: { headDy: -4 } },
+    celebrating: { face: { happy: 1, smile: 1, mouthOpen: 0.8, mouthW: 1.15, sparkle: 1 }, body: {} },
+    idea: { face: { happy: 0, open: 1.2, size: 1.1, smile: 0.7, mouthOpen: 0.45, mouthW: 0.9, brow: 0.9, browY: -12, sparkle: 1 }, body: { headDy: -8 } },
+  };
+
+  // ------------------------------------------------------------------ rig (DOM)
+  let UID = 0;
+  class Rig {
+    constructor(parent, opts) {
+      const R = (this.R = opts.rig || global.AURUDO_RIG);
+      if (!R) throw new Error('Aurudo: rig-data.js não carregado');
+      this.base = (opts.assets || 'assets/aurudo-engine/rig/').replace(/\/?$/, '/');
+      this.uid = ++UID;
+      const el = (this.el = document.createElement('div'));
+      el.className = 'aurudo';
+      el.style.cssText = 'position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;';
+      const sh = (this.shadow = document.createElement('div'));
+      sh.style.cssText = 'position:absolute;left:0;top:0;width:400px;height:64px;border-radius:50%;transform-origin:0 0;' +
+        'background:radial-gradient(closest-side,rgba(60,20,120,.34),rgba(60,20,120,0));';
+      el.appendChild(sh);
+      const st = (this.stage = document.createElement('div'));
+      st.style.cssText = 'position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;';
+      el.appendChild(st);
+      this.parts = {};
+      const mk = (name, info, extra) => {
+        const im = document.createElement('img');
+        im.src = this.base + info.src;
+        im.alt = '';
+        im.draggable = false;
+        im.style.cssText = `position:absolute;left:0;top:0;width:${info.w}px;height:${info.h}px;transform-origin:0 0;` + (extra || '');
+        st.appendChild(im);
+        return im;
+      };
+      for (const [name, info] of Object.entries(R.parts)) this.parts[name] = mk(name, info);
+      // braço esquerdo pendurado: espelho do direito (a arte só tem um braço baixo)
+      this.parts.sleeve_l = mk('sleeve_l', R.parts.sleeve_r);
+      this.parts.glove_l = mk('glove_l', R.parts.glove_r);
+      // rosto vetorial
+      const ns = 'http://www.w3.org/2000/svg';
+      const svg = (this.face = document.createElementNS(ns, 'svg'));
+      svg.setAttribute('viewBox', '0 0 1254 1254');
+      svg.setAttribute('width', '1254');
+      svg.setAttribute('height', '1254');
+      svg.style.cssText = 'position:absolute;left:0;top:0;overflow:visible;transform-origin:0 0;';
+      const u = this.uid;
+      svg.innerHTML =
+        `<defs><clipPath id="au-visor-${u}"><path d="${R.visor}"/></clipPath>` +
+        `<filter id="au-glow-${u}" x="-60%" y="-60%" width="220%" height="220%">` +
+        `<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>` +
+        `<feFlood flood-color="#8b5cf6" flood-opacity="1"/><feComposite in2="b" operator="in" result="g"/>` +
+        `<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b2"/>` +
+        `<feFlood flood-color="#c4b5fd" flood-opacity="1"/><feComposite in2="b2" operator="in" result="g2"/>` +
+        `<feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="g2"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>` +
+        `<g clip-path="url(#au-visor-${u})"><g filter="url(#au-glow-${u})" fill="#f6f2ff" stroke="#f6f2ff" stroke-linejoin="round" stroke-linecap="round">` +
+        `<path class="au-eye-a"/><path class="au-eye-b"/><path class="au-brow-a" fill="none"/><path class="au-brow-b" fill="none"/>` +
+        `<path class="au-mouth"/><g class="au-spark" stroke="none"><path class="au-spark-a"/><path class="au-spark-b"/></g></g></g>`;
+      st.appendChild(svg);
+      this.f = {
+        eyeA: svg.querySelector('.au-eye-a'), eyeB: svg.querySelector('.au-eye-b'),
+        browA: svg.querySelector('.au-brow-a'), browB: svg.querySelector('.au-brow-b'),
+        mouth: svg.querySelector('.au-mouth'), spark: svg.querySelector('.au-spark'),
+        sparkA: svg.querySelector('.au-spark-a'), sparkB: svg.querySelector('.au-spark-b'),
+      };
+      // cartões de pose
+      this.cards = {};
+      for (const [cname, c] of Object.entries(R.cards || {})) {
+        const box = document.createElement('div');
+        box.style.cssText = 'position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;opacity:0;';
+        const layers = {};
+        for (const L of c.layers) {
+          const im = document.createElement('img');
+          im.src = this.base + L.src;
+          im.alt = '';
+          im.style.cssText = `position:absolute;left:0;top:0;width:${L.w}px;height:${L.h}px;transform-origin:0 0;`;
+          box.appendChild(im);
+          layers[L.name] = { el: im, info: L };
+        }
+        el.appendChild(box);
+        this.cards[cname] = { box, layers, info: c };
+      }
+      this.props = [];
+      parent.appendChild(el);
+    }
+
+    placePart(name, m, info, z) {
+      const el = this.parts[name];
+      info = info || this.R.parts[name];
+      el.style.transform = M.css(M.mul(m, M.T(info.x, info.y)));
+      el.style.zIndex = z;
+    }
+
+    draw(p) {
+      const R = this.R, J = R.joints, C = R.center, G = R.ground;
+      const s = p.scale, fv = p.fvis;
+      // palco: canvas 1254 -> mundo (espelhado pela direção)
+      const stageM = [s * fv, 0, 0, s, p.x - s * fv * C, p.y - s * G - p.lift * s];
+      this.stage.style.transform = M.css(stageM);
+      this.stage.style.opacity = p.rigAlpha;
+      const sw = 400 * s * p.shadowW, shh = 64 * s * p.shadowW;
+      this.shadow.style.transform = `translate(${p.x - sw / 2 + p.shadowDx * s * Math.sign(fv || 1)}px,${p.y - shh / 2}px)`;
+      this.shadow.style.width = sw + 'px';
+      this.shadow.style.height = shh + 'px';
+      this.shadow.style.opacity = p.shadowA * p.visible;
+      this.el.style.opacity = p.visible;
+
+      // hierarquia
+      const W = J.waist, N = J.neck;
+      const P = chain(M.T(p.pelvis.dx, p.pelvis.dy), M.R(p.pelvis.rot, W[0], W[1]));
+      const T = chain(P, M.R(p.torso.rot, W[0], W[1]), M.S(p.torso.sx, p.torso.sy, W[0], W[1]));
+      const Hd = chain(T, M.T(p.head.dx, p.head.dy), M.R(p.head.rot, N[0], N[1]));
+      const flip = fv < 0;
+      const logoC = R.parts.logo.pivot;
+      // braços: elevação -> rotação no ombro
+      const armR = chain(T, M.R(p.armR.e, J.shoulder_r[0], J.shoulder_r[1]));
+      const gloveR = chain(armR, M.R(p.armR.wr, J.wrist_r[0], J.wrist_r[1]));
+      const MIR = [-1, 0, 0, 1, J.shoulder_r[0] + J.shoulder_l_down[0], 0];
+      const SWAP = 76; // elevação em que o braço baixo coincide com a arte do braço erguido
+      const upL = p.armL.e >= SWAP;
+      // perto da troca, os dois braços são puxados um para o outro, para a passagem não dar salto
+      const eDown = p.armL.e + 12 * smooth((p.armL.e - 50) / (SWAP - 50));
+      const eUp = (p.armL.e - SWAP) - 24 * (1 - smooth((p.armL.e - SWAP) / 26));
+      const armLd = chain(T, M.R(-eDown, J.shoulder_l_down[0], J.shoulder_l_down[1]));
+      const gloveL = chain(armLd, M.R(-p.armL.wr, J.wrist_l_down[0], J.wrist_l_down[1]), MIR);
+      const armLu = chain(T, M.R(-eUp, J.shoulder_l[0], J.shoulder_l[1]));
+      const handLu = chain(armLu, M.R(p.armL.wr, J.wrist_l[0], J.wrist_l[1]));
+      this.mats = { P, T, Hd, armR, gloveR, armLd: M.mul(armLd, MIR), gloveL, armLu, handLu, stage: stageM };
+
+      // pernas: botas no chão (pé = sola), coxas ligam o quadril ao topo da bota
+      const legs = [['a', 'boot_l', 'thigh_l', J.hip_l, J.knee_l, p.footA], ['b', 'boot_r', 'thigh_r', J.hip_r, J.knee_r, p.footB]];
+      const z = { thigh_r: 1, thigh_l: 2, boot_r: 3, boot_l: 4, sleeve_l: 5, glove_l: 6, torso: 8, logo: 9,
+        wave_fore: 10, wave_hand: 11, wave_cuff: 12, strap: 13, sleeve_r: 14, glove_r: 15, head: 20, face: 21 };
+      if (p.armRFront) { z.sleeve_r = 22; z.glove_r = 23; }
+      // braço erguido passa na frente do capacete (senão a mão some atrás do halo)
+      if (p.armL.e > SWAP + 4) { z.wave_fore = 24; z.wave_hand = 25; z.wave_cuff = 26; }
+      for (const [, boot, thigh, hip, knee, f] of legs) {
+        const bi = R.parts[boot];
+        const sole = [bi.x + bi.w / 2, G];
+        const B = chain(M.T(f.dx, f.dy), M.R(f.rot, sole[0], sole[1]));
+        this.placePart(boot, B, null, z[boot]);
+        const K = M.ap(B, knee);
+        const Hw = M.ap(P, hip);
+        const v0 = [knee[0] - hip[0], knee[1] - hip[1]];
+        const v1 = [K[0] - Hw[0], K[1] - Hw[1]];
+        const ang = (Math.atan2(v1[0], v1[1]) - Math.atan2(v0[0], v0[1])) / D2R;
+        const len = clamp(Math.hypot(v1[0], v1[1]) / Math.hypot(v0[0], v0[1]), 0.75, 1.3);
+        const Th = chain(M.T(Hw[0] - hip[0], Hw[1] - hip[1]), M.R(-ang, hip[0], hip[1]), M.S(1, len, hip[0], hip[1]));
+        this.placePart(thigh, Th, null, z[thigh]);
+      }
+      this.placePart('torso', T, null, z.torso);
+      this.placePart('logo', flip ? M.mul(T, M.S(-1, 1, logoC[0], logoC[1])) : T, null, z.logo);
+      this.placePart('sleeve_r', armR, null, z.sleeve_r);
+      this.placePart('glove_r', gloveR, null, z.glove_r);
+      this.placePart('head', Hd, null, z.head);
+      const show = (n, on) => { this.parts[n].style.visibility = on ? 'visible' : 'hidden'; };
+      show('sleeve_l', !upL); show('glove_l', !upL);
+      show('wave_fore', upL); show('wave_hand', upL); show('wave_cuff', upL);
+      this.placePart('sleeve_l', M.mul(armLd, MIR), R.parts.sleeve_r, z.sleeve_l);
+      this.placePart('glove_l', gloveL, R.parts.glove_r, z.glove_l);
+      this.placePart('wave_fore', armLu, null, z.wave_fore);
+      this.placePart('wave_hand', handLu, null, z.wave_hand);
+      this.placePart('wave_cuff', armLu, null, z.wave_cuff);
+      this.placePart('strap', T, null, z.strap);
+      this.face.style.transform = M.css(Hd);
+      this.face.style.zIndex = z.face;
+      this.drawFace(p.face, p.blink, flip);
+      this.drawCards(p, stageM);
+      for (const pr of this.props) this.drawProp(pr, p);
+    }
+
+    drawFace(f, blink, flip) {
+      const F = this.R.face;
+      // olhar: em espelho, o "para a direita" da tela vira esquerda no canvas
+      const lx = clamp(f.lookX, -1, 1) * (flip ? -1 : 1), ly = clamp(f.lookY, -1, 1);
+      const ox = lx * 42, oy = ly * 26;
+      const open = Math.max(0, f.open * (1 - blink));
+      const eye = (c, w, h, inner, asymK) => {
+        const cx = c[0] + ox, cy = c[1] + oy;
+        const sz = f.size * (1 + asymK);
+        const W2 = (w * sz) / 2;
+        const happy = sat(f.happy);
+        const hh = h * sz;
+        // topo: arco para cima; base: para baixo (oval) ou para cima (arco feliz)
+        const a = hh * lerp(open, 1.15, happy * 0) * (1 - 0.35 * f.squint);
+        const top = a * (happy > 0 ? lerp(1, 1.25, happy) : 1);
+        const th = hh * 0.62; // espessura do arco feliz
+        const bOval = hh * open * (1 - 0.35 * f.squint);
+        const bHappy = -(top - th);
+        const b = lerp(bOval, bHappy, happy);
+        const legY = cy + happy * hh * 0.55;
+        const ti = f.tilt * hh * 0.9; // + baixa o canto interno
+        const Lx = cx - W2, Rx = cx + W2;
+        const tiltL = inner === 'right' ? 0 : ti, tiltR = inner === 'right' ? ti : 0;
+        const k = 4 / 3;
+        const blinkSquash = happy * blink;
+        const yy = (y) => lerp(y, legY + (top - th) * -0.2, blinkSquash);
+        return `M${Lx},${yy(legY)} C${Lx},${yy(legY - top * k + tiltL)} ${Rx},${yy(legY - top * k + tiltR)} ${Rx},${yy(legY)}` +
+          ` C${Rx},${yy(legY + b * k)} ${Lx},${yy(legY + b * k)} ${Lx},${yy(legY)} Z`;
+      };
+      const asym = f.asym * 0.12;
+      this.f.eyeA.setAttribute('d', eye(F.eye_l, 150, 58, 'right', asym));
+      this.f.eyeB.setAttribute('d', eye(F.eye_r, 126, 54, 'left', -asym));
+      const sw = 6 + 4 * sat(f.happy);
+      this.f.eyeA.setAttribute('stroke-width', sw);
+      this.f.eyeB.setAttribute('stroke-width', sw);
+      // sobrancelhas: traços luminosos acima dos olhos
+      const brow = (c, w, inner) => {
+        const cx = c[0] + ox, cy = c[1] + oy - 92 * f.size + f.browY;
+        const t = f.browTilt * 16 * (inner === 'right' ? 1 : -1);
+        return `M${cx - w / 2},${cy - t} Q${cx},${cy - 12} ${cx + w / 2},${cy + t}`;
+      };
+      this.f.browA.setAttribute('d', brow(F.eye_l, 92, 'right'));
+      this.f.browB.setAttribute('d', brow(F.eye_r, 78, 'left'));
+      for (const b of [this.f.browA, this.f.browB]) {
+        b.setAttribute('stroke-width', 13);
+        b.style.opacity = sat(f.brow);
+      }
+      // boca
+      const mc = [F.mouth[0] + ox * 0.9, F.mouth[1] + oy * 0.8];
+      const mw = 42 * f.mouthW * (1 - 0.45 * f.mouthRound);
+      const sm = f.smile * 16;
+      const mo = f.mouthOpen * 44;
+      let d;
+      if (mo < 2) {
+        d = `M${mc[0] - mw},${mc[1] - sm * 0.4} Q${mc[0]},${mc[1] + sm} ${mc[0] + mw},${mc[1] - sm * 0.4}`;
+        this.f.mouth.setAttribute('fill', 'none');
+        this.f.mouth.setAttribute('stroke-width', 9);
+      } else {
+        const r = f.mouthRound;
+        const topY = mc[1] - sm * 0.35 * (1 - r) - mo * 0.25 * r;
+        const botY = mc[1] + sm * 0.5 * (1 - r) + mo;
+        d = `M${mc[0] - mw},${topY} Q${mc[0]},${topY + (1 - r) * sm * 0.4 - r * mo * 0.4} ${mc[0] + mw},${topY}` +
+          ` C${mc[0] + mw},${botY + mo * 0.2} ${mc[0] - mw},${botY + mo * 0.2} ${mc[0] - mw},${topY} Z`;
+        this.f.mouth.setAttribute('fill', '#f6f2ff');
+        this.f.mouth.setAttribute('stroke-width', 6);
+      }
+      this.f.mouth.setAttribute('d', d);
+      // brilhos nos olhos (empolgado / ideia)
+      const sp = sat(f.sparkle);
+      this.f.spark.style.opacity = sp;
+      const star = (c, r) => {
+        const [x, y] = c;
+        return `M${x},${y - r} Q${x + r * 0.18},${y - r * 0.18} ${x + r},${y} Q${x + r * 0.18},${y + r * 0.18} ${x},${y + r} Q${x - r * 0.18},${y + r * 0.18} ${x - r},${y} Q${x - r * 0.18},${y - r * 0.18} ${x},${y - r} Z`;
+      };
+      this.f.sparkA.setAttribute('d', star([F.eye_l[0] + 80 + ox, F.eye_l[1] - 60 + oy], 20 * sp));
+      this.f.sparkB.setAttribute('d', star([F.eye_r[0] + 70 + ox, F.eye_r[1] - 64 + oy], 15 * sp));
+    }
+
+    drawCards(p, stageM) {
+      const R = this.R;
+      for (const [cname, c] of Object.entries(this.cards)) {
+        const st = p.cards[cname];
+        if (!st || st.alpha <= 0) { c.box.style.opacity = 0; c.box.style.visibility = 'hidden'; continue; }
+        const I = c.info;
+        const k = I.k * (st.k || 1);
+        // cartão -> canvas do rig: escala k ao redor da âncora (pés), levada a (centro, chão)
+        const toRig = chain(M.T(R.center + (st.dx || 0), R.ground + (st.dy || 0)), M.S(k, k), M.T(-I.anchor[0], -I.anchor[1]));
+        const fv = p.fvis;
+        const s = p.scale;
+        // cartões não espelham a camiseta: invertidos só quando virado para a esquerda
+        const W = [s * fv, 0, 0, s, p.x - s * fv * R.center, p.y - s * R.ground - p.lift * s];
+        const base = M.mul(W, toRig);
+        c.box.style.visibility = 'visible';
+        c.box.style.opacity = st.alpha * p.visible;
+        c.box.style.transform = 'none';
+        for (const [lname, L] of Object.entries(c.layers)) {
+          const tr = st.parts && st.parts[lname];
+          let m = base;
+          if (tr) {
+            const pv = L.info.pivot || [0, 0];
+            m = chain(base, M.T(tr.dx || 0, tr.dy || 0), M.R(tr.rot || 0, pv[0], pv[1]), M.S(tr.s || 1, tr.s || 1, pv[0], pv[1]));
+          }
+          L.el.style.transform = M.css(M.mul(m, M.T(L.info.x, L.info.y)));
+          L.el.style.opacity = tr && tr.alpha != null ? tr.alpha : 1;
+        }
+      }
+    }
+
+    // pontos do corpo no canvas (para prender objetos)
+    point(name) {
+      const m = this.mats;
+      const pts = {
+        handL: [m.handLu, [1062, 585]], palmL: [m.handLu, [1040, 610]], fistL: [m.gloveL, [372, 905]],
+        fistR: [m.gloveR, [372, 905]], head: [m.Hd, [660, 300]], chest: [m.T, [660, 790]],
+      };
+      const [mm, pt] = pts[name];
+      return M.ap(mm, pt);
+    }
+
+    worldPoint(name) {
+      return M.ap(this.mats.stage, this.point(name));
+    }
+
+    drawProp(pr, p) {
+      const vis = pr.visible(p.t);
+      pr.el.style.visibility = vis > 0 ? 'visible' : 'hidden';
+      if (vis <= 0) return;
+      pr.el.style.opacity = vis;
+      const at = pr.attach(p.t);
+      let m;
+      if (at && this.mats) {
+        const pt = this.point(at);
+        m = chain(this.mats.stage, M.T(pt[0], pt[1]), M.R(pr.rot || 0), M.S(p.fvis < 0 ? -1 : 1, 1), M.S(pr.scale || 1, pr.scale || 1),
+          M.T(-pr.anchor[0], -pr.anchor[1]));
+        pr.el.style.transform = M.css(m);
+        pr.el.style.zIndex = pr.z || 30;
+      }
+    }
+  }
+
+  // ------------------------------------------------------------------ ator (roteiro + avaliação)
+  class Aurudo {
+    constructor(parent, opts = {}) {
+      this.opts = Object.assign({ x: 540, y: 1800, scale: 0.45, facing: 1, seed: 7 }, opts);
+      this.rig = new Rig(parent, opts);
+      this.el = this.rig.el;
+      this.cursor = 0;
+      this.moves = []; // segmentos de locomoção, em ordem
+      this.clips = []; // gestos e ajustes transitórios
+      this.emotions = [{ t: -1, name: opts.emotion || 'happy', dur: 0, k: 1 }];
+      this.looks = [{ t: -1, x: 0, y: 0, dur: 0 }];
+      this.blinks = [];
+      this.extraBlinks = [];
+      this.end = { x: this.opts.x, y: this.opts.y, scale: this.opts.scale, facing: this.opts.facing };
+      this.props = [];
+      this.autoBlink = opts.autoBlink !== false;
+      this.duration = 0;
+    }
+
+    // -------------------------------------------------- utilidades de agenda
+    at(t) { this.cursor = t; return this; }
+    wait(d) { this.cursor += d; return this; }
+    _t(o) { return o && o.at != null ? o.at : this.cursor; }
+    _push(c) { this.clips.push(c); this.duration = Math.max(this.duration, c.t1 + (c.fout || 0)); return c; }
+    _advance(o, t1) { if (!o || o.wait !== false) this.cursor = Math.max(this.cursor, t1); this.duration = Math.max(this.duration, t1); }
+
+    place(x, y, o = {}) {
+      this.end = { x, y: y != null ? y : this.end.y, scale: o.scale || this.end.scale, facing: o.facing || this.end.facing };
+      this.moves.push({ type: 'place', t0: this._t(o), t1: this._t(o), to: { ...this.end } });
+      return this;
+    }
+
+    // -------------------------------------------------- locomoção
+    /** Anda até (x, y). opções: speed (px/s), duration, stride, gait ('walk'|'run'|'sneak'), scaleTo, at. */
+    walkTo(x, y, o = {}) {
+      if (typeof y === 'object' && y !== null) { o = y; y = undefined; }
+      const gait = o.gait || 'walk';
+      const G = Aurudo.GAITS[gait];
+      const from = { ...this.end };
+      const to = { x, y: y != null ? y : from.y, scale: o.scaleTo || from.scale, facing: from.facing };
+      const dx = to.x - from.x;
+      let t0 = this._t(o);
+      // vira antes, se for preciso
+      const dir = Math.abs(dx) > 1 ? Math.sign(dx) : from.facing;
+      if (dir !== from.facing && o.turn !== false) {
+        this.turnTo(dir > 0 ? 'right' : 'left', { at: t0 });
+        t0 = this.cursor;
+        from.facing = dir;
+      }
+      to.facing = dir;
+      const sAvg = (from.scale + to.scale) / 2;
+      const dist = Math.hypot(dx, (to.y - from.y) * 1.6);
+      if (dist < 2) { this.end = { ...to }; return this; }
+      // L = quanto o corpo avança por passo (px de mundo); T = duração de um passo.
+      // O primeiro e o último passo valem meio passo (arrancada e freada), então n passos cobrem (n-1)*L.
+      const L = (o.stride || G.step) * sAvg;
+      let T = G.stepT;
+      if (o.speed) T = clamp(L / o.speed, G.stepT * 0.75, G.stepT * 1.4);
+      let n = Math.max(2, Math.round(dist / L) + 1);
+      if (o.duration) {
+        // tempo imposto pela cena: escolhe o nº de passos que deixa cadência e passada mais naturais
+        let best = n, cost = Infinity;
+        for (let k = 2; k <= 80; k++) {
+          const c = Math.abs(Math.log(o.duration / k / G.stepT)) + Math.abs(Math.log(dist / (k - 1) / L));
+          if (c < cost) { cost = c; best = k; }
+        }
+        n = best; T = o.duration / n;
+      }
+      const dur = n * T;
+      const seg = { type: 'walk', gait, G, t0, t1: t0 + dur, from, to, n, T, accel: o.accel !== false, decel: o.decel !== false, dir };
+      seg.steps = this._planSteps(seg);
+      this.moves.push(seg);
+      this.end = { ...to };
+      this._advance(o, seg.t1);
+      return this;
+    }
+    runTo(x, y, o = {}) { if (typeof y === 'object' && y !== null) { o = y; y = undefined; } return this.walkTo(x, y, { ...o, gait: 'run' }); }
+    stepTo(x, y, o = {}) { if (typeof y === 'object' && y !== null) { o = y; y = undefined; } return this.walkTo(x, y, { ...o, gait: 'step' }); }
+    walkToward(dy, o = {}) { return this.walkTo(this.end.x, this.end.y + dy, { scaleTo: this.end.scale * (1 + dy / 900), ...o }); }
+    walkAway(dy, o = {}) { return this.walkTo(this.end.x, this.end.y - dy, { scaleTo: this.end.scale * (1 - dy / 900), ...o }); }
+    enter(side, x, o = {}) {
+      const W = o.width || 1080;
+      const sx = side === 'left' ? -260 : W + 260;
+      this.place(sx, o.y != null ? o.y : this.end.y, { at: this._t(o), facing: side === 'left' ? 1 : -1, scale: o.scale });
+      return this.walkTo(x, { ...o, turn: false });
+    }
+    exit(side, o = {}) {
+      const W = o.width || 1080;
+      const x = side === 'left' ? -300 : W + 300;
+      return (o.run ? this.runTo(x, { ...o, decel: false }) : this.walkTo(x, { ...o, decel: false }));
+    }
+
+    _bodyAt(seg, t) {
+      const u = sat((t - seg.t0) / (seg.t1 - seg.t0));
+      const s = Aurudo.profile(u, seg.accel, seg.decel, 1 / seg.n);
+      return { x: lerp(seg.from.x, seg.to.x, s), y: lerp(seg.from.y, seg.to.y, s), scale: lerp(seg.from.scale, seg.to.scale, s), s, u };
+    }
+
+    _restFoot(body, foot, facing) {
+      const R = this.rig.R, P = R.parts[foot === 'a' ? 'boot_l' : 'boot_r'];
+      const cx = P.x + P.w / 2;
+      return [body.x + body.scale * facing * (cx - R.center), body.y + body.scale * (foot === 'a' ? 0 : -6)];
+    }
+
+    _planSteps(seg) {
+      const { n, t0, t1, T } = seg;
+      const f = seg.to.facing;
+      const b0 = this._bodyAt(seg, t0);
+      let plant = { a: this._restFoot(b0, 'a', f), b: this._restFoot(b0, 'b', f) };
+      seg.plant0 = { ...plant };
+      const steps = [];
+      // o pé 'a' é sempre o de trás em relação à direção (a arte é espelhada com o corpo)
+      let foot = 'a';
+      for (let k = 0; k < n; k++) {
+        const s0 = t0 + k * T, s1 = s0 + T;
+        // o pé pousa onde ficaria em repouso no meio da sua fase de apoio; nos dois últimos passos,
+        // na posição final (freada), para os pés terminarem juntos sem ajuste depois
+        const tm = !seg.decel || k < n - 2 ? Math.min(t1, s1 + T * 0.5) : t1;
+        const to = this._restFoot(this._bodyAt(seg, tm), foot, f);
+        steps.push({ t0: s0, t1: s1, foot, from: plant[foot], to });
+        plant = { ...plant, [foot]: to };
+        foot = foot === 'a' ? 'b' : 'a';
+      }
+      seg.finalPlant = plant;
+      return steps;
+    }
+
+    /** Vira o corpo: 'left' | 'right' | 'front' (front = 3/4 original, olhando para a câmera). */
+    turnTo(dir, o = {}) {
+      const to = dir === 'left' ? -1 : 1;
+      const t0 = this._t(o);
+      if (to === this.end.facing) { if (dir === 'front') this.lookAt('camera', { at: t0 }); return this; }
+      const d = o.duration || 0.5;
+      this.moves.push({ type: 'turn', t0, t1: t0 + d, from: { ...this.end }, to: { ...this.end, facing: to } });
+      this.end.facing = to;
+      this._advance(o, t0 + d);
+      return this;
+    }
+
+    /** Pulo intencional com antecipação e aterrissagem. opções: height (px), x (destino), duration. */
+    jump(o = {}) {
+      const t0 = this._t(o);
+      const d = o.duration || 0.95;
+      const from = { ...this.end };
+      const to = { ...from, x: o.x != null ? o.x : from.x, y: o.y != null ? o.y : from.y };
+      this.moves.push({ type: 'jump', t0, t1: t0 + d, from, to, height: o.height || 120, arms: o.arms !== false });
+      this.end = { ...to };
+      this._advance(o, t0 + d);
+      return this;
+    }
+
+    // -------------------------------------------------- gestos
+    _gesture(name, o, dur, apply, extra = {}) {
+      const t0 = this._t(o);
+      const c = this._push({ name, t0, t1: t0 + dur, fin: o.fin != null ? o.fin : 0.25, fout: o.fout != null ? o.fout : 0.3, apply, k: o.intensity != null ? o.intensity : 1, ...extra });
+      this._advance(o, t0 + dur);
+      return c;
+    }
+
+    /** Acena: olha, ergue o braço aos poucos, acena com o punho solto, abaixa e relaxa. */
+    wave(o = {}) {
+      const dur = o.duration || 2.4;
+      const cycles = o.cycles || 2;
+      this._gesture('wave', o, dur, (p, t, w, c) => {
+        const lt = t - c.t0;
+        const up = Math.min(0.5, dur * 0.24), down = Math.min(0.55, dur * 0.24);
+        const raise = smoother(lt / up) * (1 - smoother((lt - (dur - down)) / down));
+        const wu = sat((lt - up * 0.75) / (dur - up * 0.75 - down * 0.9));
+        const amp = smooth(wu / 0.14) * smooth((1 - wu) / 0.14) * c.k;
+        const osc = Math.sin(2 * Math.PI * cycles * wu);
+        p.armL.e = lerp(p.armL.e, lerp(p.armL.e, 93 + 3 * osc * amp, raise), w);
+        p.armL.wr = lerp(p.armL.wr, 13 * osc * amp, w);
+        p.head.rot += 2.5 * raise * w;
+        p.torso.rot += -1.2 * raise * w;
+        p.pelvis.dx += -3 * raise * w;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+
+    /** Aponta para um alvo {x,y} (mundo) ou direção: 'up' | 'down' | 'forward' | 'back'. */
+    pointAt(target, o = {}) {
+      const dur = o.duration || 1.8;
+      const J = this.rig.R.joints, C = this.rig.R.center, G = this.rig.R.ground;
+      this._gesture('point', o, dur, (p, t, w, c) => {
+        const lt = t - c.t0;
+        let elev = 100;
+        if (typeof target === 'string') {
+          elev = { up: 112, down: 40, forward: 96, back: 96 }[target] || 96;
+        } else if (target) {
+          // ombro calculado pela pose atual (não pelo último quadro desenhado: o seek precisa ser puro)
+          const sh = [p.x + p.scale * (p.fvis || 1) * (J.shoulder_l[0] - C), p.y - p.scale * (G - J.shoulder_l[1])];
+          const dx = (target.x - sh[0]) * Math.sign(p.fvis || 1), dy = target.y - sh[1];
+          elev = clamp(Math.atan2(dx, dy) / D2R - 18, 40, 112); // acima de ~112 a mão cobre o visor
+        }
+        const up = Math.min(0.45, dur * 0.3), down = Math.min(0.5, dur * 0.3);
+        const r = outBack(lt / up, 0.9) * (1 - smoother((lt - (dur - down)) / down));
+        const tap = bell(sat((lt - up - 0.1) / 0.32)) * r; // ênfase: um toque no ar
+        p.armL.e = lerp(p.armL.e, lerp(p.armL.e, elev + 4 * tap, r), w);
+        p.armL.wr = lerp(p.armL.wr, -6 * r, w);
+        p.torso.rot += 2 * r * w;
+        p.head.rot += 1.5 * r * w;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+
+    /** Apresenta algo ao lado (palma aberta). */
+    present(target, o = {}) {
+      const dur = o.duration || 1.6;
+      this._gesture('present', o, dur, (p, t, w, c) => {
+        const u = (t - c.t0) / dur;
+        const r = outBack(u / 0.25, 1.2) * (1 - smooth((u - 0.85) / 0.15));
+        p.armL.e = lerp(p.armL.e, lerp(p.armL.e, 92, r), w);
+        p.armL.wr = lerp(p.armL.wr, 14 * r, w);
+        p.torso.rot += 3 * r * w;
+        p.head.rot += 4 * r * w;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+
+    /** Punho para cima (sinal de positivo/comemoração com a mão direita). */
+    fistPump(o = {}) {
+      const dur = o.duration || 1.2;
+      const reps = o.reps || 2;
+      this._gesture('fist', o, dur, (p, t, w, c) => {
+        const u = (t - c.t0) / dur;
+        const r = smooth(u / 0.18) * (1 - smooth((u - 0.82) / 0.18));
+        const pump = Math.abs(Math.sin(Math.PI * reps * sat((u - 0.12) / 0.7)));
+        p.armR.e = lerp(p.armR.e, (120 + 22 * pump) * r, w);
+        p.armR.wr = lerp(p.armR.wr, -40 * r, w);
+        p.armRFront = p.armRFront || r > 0.6;
+        p.pelvis.dy += -6 * pump * r * w;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+    thumbsUp(o = {}) { return this.fistPump({ reps: 1, duration: 1.1, ...o }); }
+
+    /** Cruza os braços na frente do peito. */
+    crossArms(o = {}) {
+      const dur = o.duration || 1.6;
+      this._gesture('cross', o, dur, (p, t, w, c) => {
+        const u = (t - c.t0) / dur;
+        const r = smooth(u / 0.2) * (1 - smooth((u - 0.85) / 0.15));
+        p.armR.e = lerp(p.armR.e, -58 * r, w);
+        p.armR.wr = lerp(p.armR.wr, -30 * r, w);
+        p.armL.e = lerp(p.armL.e, -50 * r, w);
+        p.armL.wr = lerp(p.armL.wr, -30 * r, w);
+        p.head.rot += -3 * r * w;
+        p.armRFront = true;
+      });
+      return this;
+    }
+
+    /** Fala: boca sincronizada por sílabas pseudoaleatórias + gestos leves. */
+    talk(o = {}) {
+      const dur = o.duration || 2;
+      const seed = (o.seed || 3) + Math.round(this._t(o) * 10);
+      this._gesture('talk', o, dur, (p, t, w, c) => {
+        const lt = t - c.t0;
+        const syl = Math.max(0, noise1(lt * 7.5, seed)) * 1.4;
+        const env = smooth(lt / 0.1) * smooth((dur - lt) / 0.1);
+        p.face.mouthOpen = Math.max(p.face.mouthOpen, clamp(syl, 0, 0.75) * env * w);
+        p.head.rot += 2.2 * noise1(lt * 1.6, seed + 9) * w;
+        p.head.dy += 3 * Math.abs(noise1(lt * 3.1, seed + 4)) * w;
+        if (o.gesture !== false) p.armL.e = lerp(p.armL.e, Math.max(p.armL.e, 20 + 18 * (noise1(lt * 1.2, seed + 2) + 1)), w * 0.7);
+      });
+      return this;
+    }
+
+    nod(o = {}) {
+      const dur = o.duration || 0.7;
+      this._gesture('nod', o, dur, (p, t, w, c) => { const u = (t - c.t0) / dur; p.head.dy += 9 * Math.sin(2 * Math.PI * 2 * u) * bell(u) * w; p.head.rot += -2 * bell(u) * w; });
+      return this;
+    }
+    shakeHead(o = {}) {
+      const dur = o.duration || 0.8;
+      this._gesture('shake', o, dur, (p, t, w, c) => { const u = (t - c.t0) / dur; p.head.rot += 7 * Math.sin(2 * Math.PI * 2.5 * u) * bell(u) * w; p.face.lookX += 0.5 * Math.sin(2 * Math.PI * 2.5 * u) * bell(u) * w; });
+      return this;
+    }
+    tiltHead(deg = 8, o = {}) {
+      const dur = o.duration || 1.2;
+      this._gesture('tilt', o, dur, (p, t, w) => { p.head.rot += deg * w; }, { fin: 0.25, fout: 0.3 });
+      return this;
+    }
+    /** Ajusta a postura: estica, ombros sobem e descem. */
+    adjust(o = {}) {
+      const dur = o.duration || 0.9;
+      this._gesture('adjust', o, dur, (p, t, w, c) => {
+        const u = (t - c.t0) / dur;
+        const b = bell(u);
+        p.torso.sy *= 1 + 0.03 * b * w; p.torso.sx *= 1 - 0.01 * b * w;
+        p.armR.e += 8 * b * w; p.armL.e += 8 * b * w; p.head.dy -= 6 * b * w;
+      });
+      return this;
+    }
+    /** Chama atenção: mão para o alto, pulinho no lugar. */
+    callAttention(o = {}) {
+      const t0 = this._t(o);
+      this.pointAt('up', { at: t0, duration: o.duration || 1.3, wait: false });
+      this.emotion('excited', { at: t0, duration: 0.2 });
+      return this.wave({ at: t0 + 0.1, duration: (o.duration || 1.3) - 0.1, cycles: 3 });
+    }
+    /** Dança: passos de lado, braços alternados, cabeça no ritmo. bpm opcional. */
+    dance(o = {}) {
+      const dur = o.duration || 3;
+      const bpm = o.bpm || 112;
+      this.emotion('laughing', { at: this._t(o), duration: 0.2 });
+      this._gesture('dance', o, dur, (p, t, w, c) => {
+        const beat = ((t - c.t0) * bpm) / 60;
+        const s = Math.sin(Math.PI * beat);
+        const env = smooth((t - c.t0) / 0.3) * smooth((c.t1 - t) / 0.3) * w;
+        p.pelvis.dx += 26 * Math.sin(Math.PI * beat * 0.5) * env;
+        p.pelvis.dy += -14 * Math.abs(s) * env;
+        p.pelvis.rot += 4 * Math.sin(Math.PI * beat * 0.5) * env;
+        p.torso.rot += -3 * Math.sin(Math.PI * beat * 0.5) * env;
+        p.head.rot += 6 * Math.sin(Math.PI * beat * 0.5 + 0.6) * env;
+        const alt = Math.sin(Math.PI * beat * 0.5) > 0;
+        p.armR.e = lerp(p.armR.e, alt ? 130 : 20, env);
+        p.armL.e = lerp(p.armL.e, alt ? 20 : 120, env);
+        p.armRFront = p.armRFront || alt;
+        const lift = Math.max(0, Math.sin(Math.PI * beat));
+        if (Math.floor(beat) % 2) p.footA.dy -= 26 * lift * env; else p.footB.dy -= 26 * lift * env;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+
+    /** Pega um objeto: abaixa, alcança com a mão esquerda e traz para perto. */
+    pickUp(o = {}) {
+      const dur = o.duration || 1.2;
+      this._gesture('pick', o, dur, (p, t, w, c) => {
+        const u = (t - c.t0) / dur;
+        const reach = smooth(u / 0.35) * (1 - smooth((u - 0.45) / 0.3));
+        const hold = smooth((u - 0.45) / 0.3) * (1 - smooth((u - 0.9) / 0.1));
+        p.pelvis.dy += 26 * reach * w;
+        p.torso.rot += 6 * reach * w;
+        p.head.rot += 6 * reach * w;
+        p.armL.e = lerp(p.armL.e, 58 * reach + 92 * hold, w);
+        p.face.lookY += 0.6 * reach * w;
+      });
+      return this;
+    }
+
+    /** Estende a mão para coletar uma Aura: alcança, pega (por volta de t0+0.45), traz para perto e relaxa. */
+    collect(o = {}) {
+      const dur = o.duration || 1.6;
+      this._gesture('collect', o, dur, (p, t, w, c) => {
+        const lt = t - c.t0;
+        const reach = smoother(lt / 0.38) * (1 - smoother((lt - (dur - 0.45)) / 0.45));
+        const e = lerp(104, 82, smoother((lt - 0.55) / 0.4));
+        p.armL.e = lerp(p.armL.e, lerp(p.armL.e, e, reach), w);
+        p.armL.wr = lerp(p.armL.wr, -10 * reach, w);
+        const grab = bell(sat((lt - 0.4) / 0.35));
+        p.pelvis.dy += -5 * grab * w;
+        p.head.rot += 2 * grab * w;
+      }, { fin: 0.01, fout: 0.01 });
+      return this;
+    }
+
+    // -------------------------------------------------- poses especiais (cartões)
+    /** Troca o corpo por uma pose oficial durante `duration`. name: think | celebrate | study | farm | frustrated */
+    pose(name, o = {}) {
+      const dur = o.duration || 2;
+      const t0 = this._t(o);
+      const fade = o.fade != null ? o.fade : 0.05;
+      this._push({ name: 'card:' + name, card: name, t0, t1: t0 + dur, fade, opts: o, k: 1, fin: 0, fout: 0 });
+      this._advance(o, t0 + dur);
+      return this;
+    }
+    /**
+     * Pensa: inclina a cabeça e leva a mão ao queixo com o rig; no fim do gesto troca para a pose
+     * oficial (corte de 2 quadros, silhuetas parecidas); na volta, a mão desce do queixo.
+     * duration = tempo segurando a pose; total = 0.45 + duration + 0.5.
+     */
+    think(o = {}) {
+      const t0 = this._t(o), hold = o.duration || 2.4, pre = 0.45, post = 0.5, CHIN = -128;
+      this.emotion('thinking', { at: t0, duration: 0.45 });
+      this._gesture('think-in', { at: t0, fin: 1e-3, fout: 1e-3, wait: false }, pre + 0.08, (p, t, w, c) => {
+        const r = smoother((t - c.t0) / pre);
+        p.armR.e = lerp(p.armR.e, CHIN * r, w); p.armR.wr = lerp(p.armR.wr, -25 * r, w);
+        p.armRFront = p.armRFront || r > 0.25; p.head.rot += -4 * r * w;
+      });
+      this.pose('think', { fade: 0.017, dx: -28, dy: -1, k: 1.05, ...o, at: t0 + pre, duration: hold, wait: false });
+      this._gesture('think-out', { at: t0 + pre + hold - 0.04, fin: 1e-3, fout: 1e-3, wait: false }, post + 0.04, (p, t, w, c) => {
+        const r = 1 - smoother((t - c.t0) / (post + 0.04));
+        p.armR.e = lerp(p.armR.e, CHIN * r, w); p.armR.wr = lerp(p.armR.wr, -25 * r, w);
+        p.armRFront = p.armRFront || r > 0.25; p.head.rot += -4 * r * w;
+      });
+      this._advance(o, t0 + pre + hold + post);
+      return this;
+    }
+    study(o = {}) { return this.pose('study', { duration: 3, ...o }); }
+    sit(o = {}) { return this.pose('study', { duration: 3, ...o }); }
+    farmAura(o = {}) { return this.pose('farm', { duration: 2.4, ...o }); }
+    frustrated(o = {}) { return this.pose('frustrated', { duration: 2.2, ...o }); }
+    /**
+     * Comemora: antecipação (agacha e puxa os braços), impulso -> pose oficial no ar (corte no
+     * movimento), um pulo, balanço que vai acalmando; na volta o punho desce e o corpo assenta.
+     */
+    celebrate(o = {}) {
+      const t0 = this._t(o), dur = o.duration || 2.6, pre = 0.34, post = 0.55, FIST = -150;
+      this.emotion('celebrating', { at: t0, duration: 0.3 });
+      this._gesture('celebrate-pre', { at: t0, fin: 1e-3, fout: 1e-3, wait: false }, pre + 0.06, (p, t, w, c) => {
+        const cr = smooth((t - c.t0) / pre);
+        p.pelvis.dy += 24 * cr * w; p.torso.sy *= 1 - 0.035 * cr * w; p.head.dy += 4 * cr * w;
+        p.armR.e = lerp(p.armR.e, 14 * cr, w); p.armL.e = lerp(p.armL.e, -10 * cr, w);
+      });
+      this.pose('celebrate', { fade: 0.017, k: 1.15, ...o, at: t0 + pre, duration: dur - pre - post, wait: false, jump: true });
+      this._gesture('celebrate-post', { at: t0 + dur - post - 0.04, fin: 1e-3, fout: 1e-3, wait: false }, post + 0.04, (p, t, w, c) => {
+        const u = (t - c.t0) / (post + 0.04), r = 1 - smoother(u);
+        p.armR.e = lerp(p.armR.e, FIST * r, w); p.armR.wr = lerp(p.armR.wr, -30 * r, w);
+        p.armRFront = p.armRFront || r > 0.2; p.pelvis.dy += 8 * bell(u) * w;
+      });
+      this._advance(o, t0 + dur);
+      return this;
+    }
+
+    // -------------------------------------------------- rosto e olhar
+    emotion(name, o = {}) {
+      if (!EMOTIONS[name]) throw new Error('Aurudo: emoção desconhecida ' + name);
+      const t = this._t(o);
+      this.emotions.push({ t, name, dur: o.duration != null ? o.duration : 0.4, k: o.intensity != null ? o.intensity : 1 });
+      this.emotions.sort((a, b) => a.t - b.t);
+      if (o.hold) this._advance(o, t + o.hold);
+      return this;
+    }
+    showEmotion(name, o) { return this.emotion(name, o); }
+
+    /** Olhar: alvo {x,y} no mundo, ou 'camera' | 'left' | 'right' | 'up' | 'down' | 'forward'. follow: função t->{x,y}. */
+    lookAt(target, o = {}) {
+      const t = this._t(o);
+      this.looks.push({ t, target, dur: o.duration != null ? o.duration : 0.35, head: o.head !== false });
+      this.looks.sort((a, b) => a.t - b.t);
+      if (o.hold) this._advance(o, t + o.hold);
+      return this;
+    }
+
+    blink(o = {}) { this.extraBlinks.push(this._t(o)); return this; }
+
+    // -------------------------------------------------- objetos
+    /** Prende um elemento (dentro do mesmo container) a um ponto do corpo. */
+    hold(el, o = {}) {
+      const t0 = this._t(o);
+      const t1 = o.until != null ? o.until : Infinity;
+      el.style.position = 'absolute';
+      el.style.left = '0';
+      el.style.top = '0';
+      el.style.transformOrigin = '0 0';
+      if (el.parentNode !== this.rig.stage.parentNode) this.rig.el.appendChild(el);
+      const pr = {
+        el, anchor: o.anchor || [0, 0], scale: o.scale || 1, rot: o.rot || 0, z: o.z || 30,
+        attach: () => o.to || 'handL',
+        visible: (t) => (t >= t0 && t < t1 ? 1 : 0),
+      };
+      this.rig.props.push(pr);
+      return this;
+    }
+
+    // -------------------------------------------------- avaliação
+    static profile(u, accel, decel, ramp = 0.3) {
+      // posição normalizada com aceleração/desaceleração (velocidade contínua)
+      const r1 = accel ? ramp : 0, r2 = decel ? ramp : 0;
+      const vmax = 1 / (1 - r1 / 2 - r2 / 2);
+      if (u <= 0) return 0;
+      if (u >= 1) return 1;
+      if (u < r1) return (vmax * u * u) / (2 * r1);
+      if (u > 1 - r2) { const q = 1 - u; return 1 - (vmax * q * q) / (2 * r2); }
+      return vmax * (u - r1 / 2);
+    }
+
+    _rest() {
+      return {
+        t: 0, x: this.opts.x, y: this.opts.y, scale: this.opts.scale, facing: this.opts.facing, fvis: this.opts.facing,
+        lift: 0, visible: 1, rigAlpha: 1, shadowW: 1, shadowA: 1, shadowDx: 0,
+        pelvis: { dx: 0, dy: 0, rot: 0 }, torso: { rot: 0, sx: 1, sy: 1 }, head: { rot: 0, dx: 0, dy: 0 },
+        armR: { e: 0, wr: 0 }, armL: { e: 0, wr: 0 }, armRFront: false,
+        footA: { dx: 0, dy: 0, rot: 0 }, footB: { dx: 0, dy: 0, rot: 0 },
+        face: { ...BASE_FACE, lookX: 0, lookY: 0 }, blink: 0, cards: {}, moving: 0,
+      };
+    }
+
+    _locomotion(p, t) {
+      // último estado conhecido antes de t
+      let state = { ...this.opts };
+      let active = null;
+      for (const m of this.moves) {
+        if (m.t0 > t) break;
+        if (t < m.t1) { active = m; break; }
+        state = { ...state, ...m.to };
+      }
+      p.x = state.x; p.y = state.y; p.scale = state.scale; p.facing = state.facing; p.fvis = state.facing;
+      // atividade contínua (0..1): desliga respiração/idle suavemente durante deslocamentos
+      p.moving = 0;
+      let lastWalk = null;
+      for (const mv of this.moves) {
+        if (mv.type === 'place') continue;
+        if (mv.t0 > t + 0.4) break;
+        p.moving = Math.max(p.moving, smooth((t - mv.t0 + 0.15) / 0.4) * smooth((mv.t1 + 0.5 - t) / 0.55));
+        if (mv.type === 'walk' && mv.t1 <= t) lastWalk = mv;
+      }
+      // assentamento depois de parar: o corpo recebe o peso, compensa e relaxa
+      if (lastWalk && lastWalk.decel && t - lastWalk.t1 < 0.7 && (!active || active.type === 'place')) {
+        const G = lastWalk.G, u = (t - lastWalk.t1) / 0.7;
+        p.pelvis.dy += G.bob * 0.9 * bell(sat(u / 0.55));
+        p.torso.rot += -G.lean * 0.7 * bell(u);
+        p.head.rot += G.lean * 0.5 * bell(sat((u - 0.12) / 0.88));
+        p.head.dy += G.bob * 0.4 * bell(sat((u - 0.1) / 0.6));
+      }
+      if (!active || active.type === 'place') return;
+      const m = active;
+      const f = m.to.facing;
+      const toLocal = (wx, wy, body, foot) => {
+        const R = this.rig.R, P = R.parts[foot === 'a' ? 'boot_l' : 'boot_r'];
+        const restX = P.x + P.w / 2;
+        const cx = R.center + (wx - body.x) / (body.scale * f);
+        const cy = R.ground + (wy - body.y) / body.scale;
+        return [cx - restX, cy - (foot === 'a' ? R.ground : R.ground - 6)];
+      };
+      if (m.type === 'walk') {
+        const b = this._bodyAt(m, t);
+        p.x = b.x; p.y = b.y; p.scale = b.scale; p.facing = f; p.fvis = f;
+        const G = m.G, T = m.T;
+        const ph = (t - m.t0) / T; // fase contínua, em passos
+        const k = Math.min(m.n - 1, Math.floor(ph));
+        const st = m.steps[k];
+        const u = ph - k;
+        // o pé fica no ar só entre a saída e o contato; antes e depois, apoio duplo
+        const su = sat((u - 0.06) / G.swing);
+        const e = smoother(su);
+        const plant = { ...m.plant0 };
+        for (let i = 0; i <= k; i++) plant[m.steps[i].foot] = i < k ? m.steps[i].to : m.steps[i].from;
+        for (const foot of ['a', 'b']) {
+          const fp = foot === 'a' ? p.footA : p.footB;
+          let wpos, lift = 0, rot = 0;
+          if (foot === st.foot) {
+            wpos = [lerp(st.from[0], st.to[0], e), lerp(st.from[1], st.to[1], e)];
+            const dist = Math.hypot(st.to[0] - st.from[0], st.to[1] - st.from[1]) / b.scale;
+            const amp = clamp(dist / (2 * G.step), 0.35, 1);
+            lift = G.lift * Math.pow(bell(su), 0.9) * amp;
+            // calcanhar sai primeiro (bico para baixo), bico sobe antes do contato
+            rot = G.toe * amp * (0.8 * Math.sin(Math.PI * sat(su / 0.5)) * (su < 0.5 ? 1 : 0) - 0.6 * bell(sat((su - 0.45) / 0.55)));
+          } else {
+            wpos = plant[foot] || this._restFoot(b, foot, f);
+            if (G.flight && u > 1 - G.flight) { const q = sat((u - (1 - G.flight)) / G.flight); lift = G.lift * 0.3 * bell(q); rot = G.toe * 0.5 * bell(q); }
+          }
+          const loc = toLocal(wpos[0], wpos[1], b, foot);
+          fp.dx = loc[0]; fp.dy = loc[1] - lift; fp.rot = rot;
+        }
+        // amplitude do corpo cresce na arrancada e some na freada (sem saltos entre passos)
+        const env = smooth((t - m.t0) / (0.8 * T)) * (m.decel ? smooth((m.t1 - t) / (0.8 * T)) : 1);
+        const up = (1 + Math.cos(2 * Math.PI * (ph - 0.42))) / 2; // 1 na passagem, 0 logo após o contato
+        const side = Math.sin(Math.PI * ph); // + apoio no pé b, - apoio no pé a
+        p.pelvis.dy += -G.bob * up * env;
+        p.pelvis.dx += G.sway * side * env;
+        p.pelvis.rot += G.hipRot * side * env;
+        p.torso.rot += G.lean * env - G.hipRot * 0.5 * side * env;
+        // cabeça estável: absorve parte do sobe-desce e balança com atraso
+        p.head.dy += G.bob * 0.35 * up * env;
+        p.head.rot += G.hipRot * 0.25 * Math.sin(Math.PI * (ph - 0.2)) * env;
+        // braços em oposição às pernas (pé 'a' à frente -> braço esquerdo à frente)
+        const arm = G.arm * Math.sin(Math.PI * (ph - 0.08)) * env;
+        p.armL.e += arm;
+        p.armR.e += arm;
+        p.armR.wr += Math.abs(arm) * 0.25;
+        p.shadowW = 1 + 0.04 * up * env;
+      } else if (m.type === 'turn') {
+        const u = sat((t - m.t0) / (m.t1 - m.t0));
+        const e = smoother(u);
+        const v = Math.cos(Math.PI * e) * m.from.facing;
+        p.fvis = Math.sign(v || m.to.facing) * Math.max(0.04, Math.abs(v));
+        p.facing = u < 0.5 ? m.from.facing : m.to.facing;
+        p.pelvis.dy += 6 * bell(u);
+        p.footA.dy -= 10 * bell(sat(u / 0.55));
+        p.footB.dy -= 10 * bell(sat((u - 0.45) / 0.55));
+        p.blinkForce = bell(sat((u - 0.32) / 0.36)); // pisca no meio da virada
+
+      } else if (m.type === 'jump') {
+        const u = sat((t - m.t0) / (m.t1 - m.t0));
+        const A = 0.28, L = 0.78;
+        const crouch = u < A ? smooth(u / A) : u > L ? bell(sat((u - L) / (1 - L))) * 0.8 : 0;
+        const airU = sat((u - A) / (L - A));
+        const air = u > A && u < L ? 4 * airU * (1 - airU) : 0;
+        p.x = lerp(m.from.x, m.to.x, smooth(airU));
+        p.y = lerp(m.from.y, m.to.y, smooth(airU));
+        p.lift += m.height / p.scale * air;
+        p.pelvis.dy += 34 * crouch;
+        p.torso.sy *= 1 - 0.06 * crouch + 0.05 * (u > A && u < A + 0.12 ? bell((u - A) / 0.12) : 0);
+        p.head.dy += 6 * crouch;
+        const tuck = bell(airU) * (u > A && u < L ? 1 : 0);
+        p.footA.dy -= 30 * tuck; p.footB.dy -= 24 * tuck;
+        p.footA.rot += -8 * tuck; p.footB.rot += 6 * tuck;
+        if (m.arms) {
+          p.armR.e += -18 * crouch + 110 * tuck;
+          p.armL.e += -14 * crouch + 100 * tuck;
+          p.armRFront = p.armRFront || tuck > 0.4;
+        }
+        p.shadowW = 1 - 0.45 * air;
+        p.shadowA = 1 - 0.6 * air;
+      }
+    }
+
+    _idle(p, t) {
+      // repouso: respiração lenta e discreta, peso trocando devagar, olhadinhas ocasionais
+      const k = 1 - p.moving;
+      const seed = this.opts.seed;
+      const br = Math.sin((2 * Math.PI * t) / 3.8);
+      p.torso.sy *= 1 + 0.007 * br * k;
+      p.torso.sx *= 1 - 0.003 * br * k;
+      p.head.dy += -1.6 * br * k;
+      p.armR.e += (1.2 * br + 0.8 * noise1(t * 0.25, seed)) * k;
+      p.armL.e += (1.2 * br + 0.8 * noise1(t * 0.25, seed + 5)) * k;
+      const ws = noise1(t * 0.12, seed + 11);
+      p.pelvis.dx += 3 * ws * k;
+      p.pelvis.rot += 0.45 * ws * k;
+      p.torso.rot += -0.3 * ws * k;
+      p.head.rot += 0.9 * noise1(t * 0.17, seed + 21) * k;
+      // sacadas: o olhar fica parado e muda rápido de tempos em tempos
+      const sac = (P, s) => {
+        const x = t / P, i = Math.floor(x);
+        const h = (j) => rng((j * 7919 + s * 104729) >>> 0)() * 2 - 1;
+        return lerp(h(i - 1), h(i), smooth(((x - i) * P) / 0.16));
+      };
+      p.face.lookX += 0.1 * sac(2.9, seed + 31) * k;
+      p.face.lookY += 0.05 * sac(3.7, seed + 41) * k;
+    }
+
+    // trilha de chaves com transição: uma nova chave parte do valor atual (mesmo no meio de outra)
+    static _track(list, t, vec) {
+      let to = vec(list[0]), from = to, t0 = -1e9, dur = 0;
+      for (let i = 1; i < list.length; i++) {
+        const e = list[i];
+        if (e.t > t) break;
+        const w0 = dur > 0 ? smooth((e.t - t0) / dur) : 1;
+        from = from.map((v, j) => lerp(v, to[j], w0));
+        to = vec(e); t0 = e.t; dur = e.dur;
+      }
+      const w = dur > 0 ? smooth((t - t0) / dur) : 1;
+      return from.map((v, j) => lerp(v, to[j], w));
+    }
+
+    _face(p, t) {
+      const NF = FACE_KEYS.length;
+      const vecE = (e) => {
+        const P = EMOTIONS[e.name], b = P.body;
+        const v = FACE_KEYS.map((key) => (P.face[key] != null ? lerp(BASE_FACE[key], P.face[key], e.k) : BASE_FACE[key]));
+        v.push((b.headRot || 0) * e.k, (b.headDy || 0) * e.k, (b.lean || 0) * e.k);
+        return v;
+      };
+      const ev = Aurudo._track(this.emotions, t, vecE);
+      for (let i = 0; i < NF; i++) p.face[FACE_KEYS[i]] = ev[i];
+      p.head.rot += ev[NF];
+      p.head.dy += ev[NF + 1];
+      p.torso.rot += ev[NF + 2];
+      // olhar
+      const vecL = (l) => {
+        const tg = typeof l.target === 'function' ? l.target(t) : l.target;
+        if (tg == null) return [0, 0];
+        if (typeof tg === 'string') {
+          const f = p.facing;
+          return { camera: [0.15 * f, 0.05], forward: [0.8 * f, 0], left: [-0.9, 0], right: [0.9, 0], up: [0.15 * f, -1], down: [0.1 * f, 0.9], center: [0, 0] }[tg] || [0, 0];
+        }
+        const hx = p.x, hy = p.y - 820 * p.scale;
+        return [clamp((tg.x - hx) / 320, -1, 1), clamp((tg.y - hy) / 360, -1, 1)];
+      };
+      const [lx, ly] = Aurudo._track(this.looks, t, vecL);
+      let lc = this.looks[0];
+      for (const l of this.looks) if (l.t <= t) lc = l;
+      p.face.lookX += lx; p.face.lookY += ly;
+      if (lc.head !== false) { p.head.rot += ly * -4 * p.facing + lx * 3; p.head.dx += lx * 6 * p.facing; }
+      // piscadas automáticas (sementes fixas)
+      let bl = p.blinkForce || 0;
+      const times = this._blinkTimes();
+      for (const bt of times) { const d = t - bt; if (d >= 0 && d < 0.2) bl = Math.max(bl, bell(d / 0.2)); }
+      p.blink = clamp(bl, 0, 1);
+    }
+
+
+    _blinkTimes() {
+      if (this._bt && this._btN === this.extraBlinks.length) return this._bt;
+      const r = rng(this.opts.seed * 97 + 13);
+      const out = [];
+      if (this.autoBlink) { let t = 0.6 + r() * 1.5; while (t < 600) { out.push(t); if (r() < 0.18) out.push(t + 0.28); t += 2.2 + r() * 3.2; } }
+      this._bt = out.concat(this.extraBlinks);
+      this._btN = this.extraBlinks.length;
+      return this._bt;
+    }
+
+    _cards(p, t) {
+      for (const c of this.clips) {
+        if (!c.card || t < c.t0 - c.fade || t >= c.t1 + c.fade) continue;
+        // fade <= 0.02: corte seco (troca de desenho, como na animação 2D), sem quadro com fantasma
+        const a = c.fade <= 0.02 ? (t >= c.t0 && t < c.t1 ? 1 : 0)
+          : smooth((t - (c.t0 - c.fade)) / (2 * c.fade)) * (1 - smooth((t - (c.t1 - c.fade)) / (2 * c.fade)));
+        const lt = t - c.t0, dur = c.t1 - c.t0;
+        const st = { alpha: a, parts: {} };
+        const cn = c.card;
+        if (cn === 'think') {
+          // dois toques lentos no queixo e depois quieto, só respirando
+          const taps = lt > 0.5 && lt < 2.1 ? Math.max(0, Math.sin(2 * Math.PI * 0.9 * (lt - 0.5))) : 0;
+          st.parts.hand = { rot: 6 * taps };
+          st.parts.particles = { dy: -4 * Math.sin(lt * 1.6), alpha: smooth(lt / 0.5) };
+          st.dy = -1.5 * Math.sin(lt * 1.65);
+        } else if (cn === 'celebrate') {
+          // um pulo (0-0.62s), pouso amortecido e balanço que acalma
+          const J = 0.62, air = lt < J ? 4 * (lt / J) * (1 - lt / J) : 0;
+          const land = bell(sat((lt - J) / 0.3));
+          const calm = Math.exp(-Math.max(0, lt - J) * 1.6);
+          p.lift = Math.max(p.lift, 95 * air);
+          st.dy = 10 * land + 3 * Math.sin((lt - J) * 4.2) * calm * (lt > J ? 1 : 0);
+          st.parts.arm = { rot: 6 * Math.sin(2 * Math.PI * 1.3 * lt) * calm, dy: -4 * air };
+          st.parts.particles = { s: 1 + 0.05 * Math.sin(lt * 2.6), rot: 2 * Math.sin(lt * 1.4) };
+          p.shadowW = 1 - 0.4 * air; p.shadowA = 1 - 0.5 * air;
+        } else if (cn === 'study') {
+          const tap = Math.max(0, Math.sin(2 * Math.PI * 3.2 * lt)) * (Math.sin(lt * 1.3) > -0.4 ? 1 : 0);
+          st.parts.hand = { rot: 10 * tap, dy: 4 * tap };
+          st.dy = -2 * Math.sin(lt * 2);
+        } else if (cn === 'farm') {
+          st.parts.arm = { rot: -3 * Math.sin(lt * 3) };
+          st.parts.orb = { rot: -3 * Math.sin(lt * 3), s: 1 + 0.06 * Math.sin(lt * 6) };
+        } else if (cn === 'frustrated') {
+          st.parts.scribble = { rot: lt * 220, s: 1 + 0.06 * Math.sin(lt * 8) };
+          st.parts.sparks = { alpha: 0.5 + 0.5 * Math.abs(Math.sin(lt * 5)) };
+          st.dx = 3 * Math.sin(lt * 30) * Math.max(0, 1 - lt);
+        }
+        if (c.opts.dx) st.dx = (st.dx || 0) + c.opts.dx;
+        if (c.opts.dy) st.dy = (st.dy || 0) + c.opts.dy;
+        if (c.opts.k) st.k = c.opts.k;
+        p.cards[cn] = st;
+        p.rigAlpha = Math.min(p.rigAlpha, 1 - a);
+      }
+    }
+
+    evaluate(t) {
+      const p = this._rest();
+      p.t = t;
+      this._locomotion(p, t);
+      this._idle(p, t);
+      this._face(p, t);
+      for (const c of this.clips) {
+        if (c.card || !c.apply) continue;
+        if (t < c.t0 - (c.fin || 0) * 0 || t >= c.t1) continue;
+        const w = smooth((t - c.t0) / (c.fin || 1e-3)) * smooth((c.t1 - t) / (c.fout || 1e-3));
+        if (w > 0) c.apply(p, t, w, c);
+      }
+      this._cards(p, t);
+      return p;
+    }
+
+    render(t) {
+      const p = this.evaluate(t);
+      this.rig.draw(p);
+      this.pose_ = p;
+      return p;
+    }
+
+    /** Liga o ator a uma timeline GSAP: render(t) a cada quadro, inclusive em seek. */
+    attach(tl, offset = 0, duration) {
+      const D = duration || Math.max(this.duration, 0.1);
+      const proxy = { t: 0 };
+      tl.fromTo(proxy, { t: 0 }, { t: D, duration: D, ease: 'none', immediateRender: false, onUpdate: () => this.render(proxy.t) }, offset);
+      this.render(0);
+      return this;
+    }
+
+    worldPoint(name) { return this.rig.worldPoint(name); }
+  }
+
+  Aurudo.GAITS = {
+    // stepT: duração de um passo (s); step: avanço do corpo por passo (px do canvas do rig, escala 1);
+    // lift/bob/sway em px do canvas; hipRot/lean/arm/toe em graus; swing: fração do passo com o pé no ar
+    walk: { stepT: 0.62, step: 190, lift: 24, bob: 6, sway: 4, hipRot: 1.2, lean: 2, arm: 10, toe: 6, swing: 0.8, flight: 0 },
+    step: { stepT: 0.5, step: 90, lift: 14, bob: 3, sway: 3, hipRot: 0.8, lean: 0.5, arm: 4, toe: 4, swing: 0.8, flight: 0 },
+    run: { stepT: 0.33, step: 320, lift: 46, bob: 13, sway: 3, hipRot: 2, lean: 8, arm: 28, toe: 11, swing: 0.74, flight: 0.25 },
+    sneak: { stepT: 0.85, step: 110, lift: 20, bob: 3, sway: 6, hipRot: 1, lean: 5, arm: 4, toe: 5, swing: 0.82, flight: 0 },
+  };
+
+  Aurudo.EMOTIONS = EMOTIONS;
+  Aurudo.M = M;
+  Aurudo.rng = rng;
+  Aurudo.noise1 = noise1;
+  Aurudo.EASES = EASES;
+  global.Aurudo = Aurudo;
+})(typeof window !== 'undefined' ? window : globalThis);

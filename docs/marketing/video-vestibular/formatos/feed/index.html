@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/aurudo-engine/rig/rig-data.js"></script>
+    <script src="assets/aurudo-engine/aurudo.js"></script>
+    <style>
+      :root { --ink:#120b24; --violet:#7c3aed; --cyan:#22d3ee; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1350px; overflow:hidden; background:#f7f6fd; }
+      #root { position:relative; width:1080px; height:1350px; font-family:"Outfit",sans-serif; color:var(--ink); }
+      .layer { position:absolute; inset:0; }
+      .scene { position:absolute; inset:0; padding:200px 108px; }
+      .h { font-weight:800; font-size:92px; line-height:1.02; letter-spacing:-0.035em; }
+      .w { display:inline-block; overflow:hidden; vertical-align:top; padding:.04em .08em .22em; margin:-.04em -.08em -.22em; }
+      .wi { display:inline-block; }
+      .g { display:inline-block; will-change:transform; background:linear-gradient(90deg,var(--violet),var(--cyan)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+      .sub { font-family:"Poppins",sans-serif; font-weight:500; font-size:42px; line-height:1.3; color:#4b4566; margin-top:28px; }
+      .phone { position:absolute; width:420px; border-radius:46px; box-shadow:0 40px 90px rgba(76,29,149,.30), 0 0 0 10px #fff; }
+      .chips { position:absolute; left:100px; right:100px; top:610px; display:flex; flex-wrap:wrap; gap:20px; }
+      .pill { padding:18px 34px; border-radius:60px; background:rgba(255,255,255,.92); font-weight:600; font-size:44px; color:#4c1d95; box-shadow:0 12px 30px rgba(124,58,237,.16); border:2px solid #ede9fe; }
+      .pill:nth-child(3n+2) { background:#f5f3ff; }
+      .pill:nth-child(4n+1) { border-color:#c4b5fd; }
+      .badge { position:absolute; padding:18px 36px 18px 30px; border-radius:50px; background:#16a34a; color:#fff; font-weight:700; font-size:40px; box-shadow:0 16px 40px rgba(22,163,74,.4); display:flex; align-items:center; gap:14px; }
+      .plans { position:absolute; left:100px; right:100px; top:960px; display:flex; gap:24px; }
+      .plan { position:relative; flex:1; background:#fff; border-radius:44px; padding:48px 32px 40px; box-shadow:0 24px 70px rgba(76,29,149,.18); border:3px solid #ede9fe; text-align:center; }
+      .plan b { display:block; font-size:38px; font-weight:600; color:#6b6385; }
+      .plan span { display:block; font-size:76px; font-weight:800; letter-spacing:-0.04em; margin:10px 0 4px; }
+      .plan i { font-style:normal; font-size:34px; color:#6b6385; font-family:"Poppins",sans-serif; }
+      .plan.best { border-color:var(--violet); }
+      .tag { position:absolute; left:50%; top:-26px; transform:translateX(-50%); padding:8px 24px; border-radius:30px; background:linear-gradient(90deg,var(--violet),var(--cyan)); color:#fff; font-weight:700; font-size:28px; letter-spacing:.08em; white-space:nowrap; }
+      .cta { position:absolute; left:100px; right:100px; bottom:350px; padding:46px; border-radius:80px; text-align:center; font-weight:800; font-size:54px; letter-spacing:-0.01em; color:#fff; background:linear-gradient(90deg,var(--violet),#5b21b6); box-shadow:0 24px 60px rgba(124,58,237,.4); overflow:hidden; }
+      .cta-shine { position:absolute; top:0; bottom:0; left:-30%; width:30%; background:linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); }
+      .steps { position:absolute; left:108px; right:100px; top:420px; display:flex; flex-direction:column; gap:40px; }
+      .step { display:flex; align-items:center; gap:24px; font-family:"Poppins",sans-serif; font-weight:600; font-size:42px; line-height:1.15; color:#2a2145; }
+      .step em { font-style:normal; color:var(--violet); font-weight:700; }
+      .num { flex:none; width:74px; height:74px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:"Outfit",sans-serif; font-weight:800; font-size:40px; color:#fff; background:linear-gradient(135deg,var(--violet),var(--cyan)); box-shadow:0 10px 26px rgba(124,58,237,.35); }
+      .plabel { position:absolute; left:108px; right:100px; top:875px; font-family:"Poppins",sans-serif; font-weight:500; font-size:36px; color:#4b4566; }
+      .plat { position:absolute; left:100px; right:100px; bottom:285px; text-align:center; font-family:"Poppins",sans-serif; font-weight:600; font-size:34px; letter-spacing:.02em; color:#5b4f7d; }
+
+      .scene { padding:170px 80px 0 !important; }
+      .h { font-size:78px !important; }
+      #s1h { margin-top:40px !important; font-size:84px !important; }
+      #s2h, #s3h, #s4h, #s5h { margin-top:0 !important; }
+      #s3h { font-size:68px !important; } #s4h { font-size:62px !important; }
+      .chips { left:80px !important; right:80px !important; top:360px !important; }
+      #s3p { left:580px !important; top:420px !important; width:360px !important; }
+      #s4a { left:60px !important; top:390px !important; width:350px !important; }
+      #s4b { left:560px !important; top:420px !important; width:350px !important; }
+      #s4g { left:70px !important; top:1000px !important; }
+      .steps { left:80px !important; right:80px !important; top:290px !important; gap:24px !important; }
+      .step { font-size:36px !important; } .num { width:60px !important; height:60px !important; font-size:32px !important; }
+      .plabel { left:80px !important; right:80px !important; top:580px !important; font-size:30px !important; }
+      .plans { left:80px !important; right:80px !important; top:630px !important; }
+      .plan { padding:30px 24px 24px !important; } .plan b { font-size:30px !important; } .plan span { font-size:60px !important; } .plan i { font-size:28px !important; }
+      .cta { left:80px !important; right:80px !important; bottom:auto !important; top:880px !important; padding:32px !important; font-size:48px !important; }
+      .plat { left:80px !important; right:80px !important; bottom:auto !important; top:1010px !important; font-size:30px !important; }
+      .pill { padding:14px 27px !important; font-size:35px !important; }
+      .chips { gap:14px !important; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="24" data-width="1080" data-height="1350">
+
+      <div id="bg" class="layer clip" data-composition-id="bg" data-composition-src="compositions/bg.html" data-start="0" data-duration="24" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1350" style="z-index:0"></div>
+
+      <div id="s1" class="scene clip" data-start="2.4" data-duration="3.2" data-track-index="1" style="z-index:2">
+        <h1 class="h" id="s1h" style="margin-top:120px"><span class="w"><span class="wi">Procurando</span></span> <span class="w"><span class="wi">um</span></span> <span class="w"><span class="wi">site</span></span> <span class="w"><span class="wi">ou</span></span> <span class="w"><span class="wi">aplicativo</span></span> <span class="w"><span class="wi">para</span></span> <span class="w"><span class="wi">estudar</span></span> <span class="w"><span class="wi">para</span></span> <span class="w"><span class="wi">o</span></span> <span class="w"><span class="wi"><span class="g">vestibular?</span></span></span></h1>
+      </div>
+
+      <div id="s2" class="scene clip" data-start="5.6" data-duration="4.8" data-track-index="2" style="z-index:2">
+        <h2 class="h" id="s2h" style="margin-top:60px"><span class="w"><span class="wi">Responda</span></span> <span class="w"><span class="wi">questões</span></span> <span class="w"><span class="wi">e</span></span> <span class="w"><span class="wi">farme</span></span> <span class="w"><span class="wi"><span class="g">Aura</span></span></span></h2>
+        <div class="chips" id="s2c">
+          <div class="pill">Matemática</div><div class="pill">Português</div><div class="pill">Redação</div><div class="pill">Literatura</div>
+          <div class="pill">História</div><div class="pill">Geografia</div><div class="pill">Biologia</div><div class="pill">Física</div>
+          <div class="pill">Química</div><div class="pill">Filosofia</div><div class="pill">Sociologia</div><div class="pill">Inglês</div>
+          <div class="pill">Espanhol</div><div class="pill">Artes</div><div class="pill">Educação Física</div><div class="pill">Atualidades</div>
+        </div>
+      </div>
+
+      <div id="s3" class="scene clip" data-start="10.4" data-duration="4.4" data-track-index="3" style="z-index:2">
+        <h2 class="h" id="s3h" style="margin-top:60px;font-size:84px"><span class="w"><span class="wi">Um</span></span> <span class="w"><span class="wi">aplicativo</span></span> <span class="w"><span class="wi">completo,</span></span> <span class="w"><span class="wi">intuitivo</span></span> <span class="w"><span class="wi">e</span></span> <span class="w"><span class="wi">com</span></span> <span class="w"><span class="wi">mais</span></span> <span class="w"><span class="wi">de</span></span> <span class="w"><span class="wi"><span class="g">15 mil</span></span></span> <span class="w"><span class="wi">questões</span></span></h2>
+        <img class="phone" id="s3p" src="assets/home.webp" style="left:560px;top:790px" alt="" />
+      </div>
+
+      <div id="s4" class="scene clip" data-start="14.8" data-duration="4.8" data-track-index="4" style="z-index:2">
+        <h2 class="h" id="s4h" style="margin-top:60px;font-size:76px"><span class="w"><span class="wi">Monte</span></span> <span class="w"><span class="wi">simulados,</span></span> <span class="w"><span class="wi">teste</span></span> <span class="w"><span class="wi">seus</span></span> <span class="w"><span class="wi">conhecimentos</span></span> <span class="w"><span class="wi">e</span></span> <span class="w"><span class="wi">farme</span></span> <span class="w"><span class="wi"><span class="g">Aura!</span></span></span></h2>
+        <img class="phone" id="s4a" src="assets/q-correta.png" style="left:70px;top:720px" alt="" />
+        <img class="phone" id="s4b" src="assets/q-resolucao.png" style="left:590px;top:770px" alt="" />
+        <div class="badge" id="s4g" style="left:90px;top:1560px"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M6.5 12.5l3.5 3.5 7.5-8" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Resposta correta</div>
+      </div>
+
+      <div id="s5" class="scene clip" data-start="19.6" data-duration="4.4" data-track-index="5" style="z-index:2">
+        <h2 class="h" id="s5h" style="margin-top:60px"><span class="w"><span class="wi">Teste</span></span> <span class="w"><span class="wi">por</span></span> <span class="w"><span class="wi"><span class="g">3 dias grátis</span></span></span></h2>
+        <div class="steps" id="s5s">
+          <div class="step"><div class="num">1</div><div>Baixe o app ou acesse <em>pelo site</em></div></div>
+          <div class="step"><div class="num">2</div><div>Use <em>grátis por 3 dias</em>, sem cartão</div></div>
+          <div class="step"><div class="num">3</div><div>Gostou? Assine e siga rumo à <em>sua aprovação</em></div></div>
+        </div>
+        <p class="plabel" id="s5l">Depois do teste, escolha seu plano:</p>
+        <div class="plans" id="s5p">
+          <div class="plan"><b>Mensal</b><span>R$ 19,90</span><i>por mês</i></div>
+          <div class="plan best"><div class="tag">MAIS VANTAJOSO</div><b>Anual</b><span>R$ 189,90</span><i>por ano</i></div>
+        </div>
+        <div class="cta" id="s5c"><div class="cta-shine" id="s5cs"></div>Comece grátis agora</div>
+        <p class="plat" id="s5f">Android · iOS · Web</p>
+      </div>
+
+      <div id="wipe" class="layer clip" data-composition-id="wipe" data-composition-src="compositions/wipe.html" data-start="0" data-duration="24" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1350" style="z-index:20"></div>
+      <div id="aurudo" class="layer clip" data-composition-id="aurudo" data-composition-src="compositions/aurudo.html" data-start="0" data-duration="24" data-track-index="7" data-track-kind="graphics" data-width="1080" data-height="1350" style="z-index:15"></div>
+      <audio id="bgm" class="clip" data-timeline-role="music" src="assets/bgm/bgm-enem.wav" data-start="0" data-duration="24" data-media-start="7" data-volume="0.9" data-fade-in="0.3" data-fade-out="0.8" data-track-index="9"></audio>
+      <div id="logo" class="layer clip" data-composition-id="logo" data-composition-src="compositions/logo.html" data-start="0" data-duration="24" data-track-index="8" data-track-kind="graphics" data-width="1080" data-height="1350" style="z-index:40"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // palavras sobem de dentro de uma máscara, uma a uma
+      const words = (sel, t, st = 0.06) => tl.fromTo(sel + " .wi", { yPercent: 110, rotation: 4 }, { yPercent: 0, rotation: 0, duration: 0.6, ease: "expo.out", stagger: st }, t);
+      const PH = { opacity: 0, y: 160, rotation: 4, scale: 0.94 }, PHO = { opacity: 1, y: 0, rotation: 0, scale: 1, duration: 0.8, ease: "expo.out" };
+
+      // cena 1
+      words("#s1h", 2.55);
+      tl.to("#s1h .g", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut", transformOrigin: "0% 80%" }, 3.6);
+
+      // cena 2: matérias
+      words("#s2h", 5.75);
+      tl.fromTo("#s2c .pill", { opacity: 0, y: 50, scale: 0.6, rotation: (i) => (i % 2 ? 6 : -6) }, { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2)", stagger: 0.07 }, 6.2)
+        .to("#s2c .pill", { y: -10, duration: 0.8, yoyo: true, repeat: 1, ease: "sine.inOut", stagger: 0.04 }, 8.4);
+
+      // cena 3
+      words("#s3h", 10.55, 0.05);
+      tl.fromTo("#s3p", PH, PHO, 11.0).to("#s3p", { y: -36, rotation: -1.5, duration: 3, ease: "sine.inOut" }, 11.8);
+
+      // cena 4
+      words("#s4h", 14.95, 0.05);
+      tl.fromTo("#s4a", { ...PH, rotation: -6 }, { ...PHO, rotation: -3 }, 15.4).fromTo("#s4b", { ...PH, rotation: 8 }, { ...PHO, rotation: 3 }, 15.7)
+        .fromTo("#s4g", { opacity: 0, scale: 0.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(2.6)" }, 16.4)
+        .to("#s4a", { y: -20, duration: 1.4, yoyo: true, repeat: 1, ease: "sine.inOut" }, 16.9)
+        .to("#s4b", { y: -20, duration: 1.4, yoyo: true, repeat: 1, ease: "sine.inOut" }, 17.1);
+
+      // cena 5
+      words("#s5h", 19.75);
+      tl.fromTo("#s5s .step", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out", stagger: 0.22 }, 20.05)
+        .fromTo("#s5s .num", { scale: 0.3 }, { scale: 1, duration: 0.45, ease: "back.out(2.6)", stagger: 0.22 }, 20.05)
+        .fromTo("#s5l", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 20.75)
+        .fromTo("#s5p .plan", { opacity: 0, y: 80, rotationX: -40 }, { opacity: 1, y: 0, rotationX: 0, duration: 0.7, ease: "expo.out", stagger: 0.18, transformPerspective: 900 }, 20.85)
+        .fromTo("#s5c", { opacity: 0, y: 80, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.8)" }, 21.4)
+        .fromTo("#s5f", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 21.7)
+        .to("#s5c", { scale: 1.04, duration: 0.45, yoyo: true, repeat: 3, ease: "sine.inOut" }, 22.1)
+        .fromTo("#s5cs", { x: 0 }, { x: 1300, duration: 0.9, ease: "power1.inOut" }, 21.9)
+        .fromTo("#s5cs", { x: 0 }, { x: 1300, duration: 0.9, ease: "power1.inOut", immediateRender: false }, 22.9);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

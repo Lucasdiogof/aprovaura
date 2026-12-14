@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/aurudo-engine/rig/rig-data.js"></script>
+    <script src="assets/aurudo-engine/aurudo.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#f4f2fb; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; background:linear-gradient(#f7f6fc, #efecf8); }
+      #floor { position:absolute; left:0; right:0; top:1500px; bottom:0; background:linear-gradient(#e9e5f6, #e1dcf2); border-top:2px solid #ddd6fe; }
+      #step { position:absolute; left:70px; top:90px; font-family:"Poppins",sans-serif; font-weight:600; font-size:34px; color:#6d28d9; }
+      #stage { position:absolute; inset:0; }
+      #bulb { position:absolute; left:0; top:0; width:110px; height:110px; margin:-55px 0 0 -55px; opacity:0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+      <div id="floor"></div>
+      <div id="step">repouso</div>
+      <div id="stage"></div>
+      <svg id="bulb" viewBox="-8 -10 80 80"><circle cx="32" cy="26" r="20" fill="#fde68a"/><circle cx="32" cy="26" r="13" fill="#fef3c7"/><rect x="24" y="44" width="16" height="10" rx="3" fill="#a78bfa"/><g stroke="#facc15" stroke-width="4" stroke-linecap="round"><path d="M32 -2v-6"/><path d="M8 8l-5-4"/><path d="M56 8l5-4"/></g></svg>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NR = { immediateRender: false };
+      const au = new Aurudo(document.getElementById("stage"), { x: 345, y: 1560, scale: 0.58, facing: 1, seed: 5 });
+      const T = { walk: 5.0, stop: 9.9, wave: 12.0, think: 15.1, idea: 19.0, cel: 22.0, rest: 25.7 };
+
+      // 0–3 s: repouso (respira, pisca, um olhar para o lado e volta)
+      au.emotion("neutral", { at: 0, duration: 0 }).lookAt("left", { at: 1.3, duration: 0.35 }).lookAt("camera", { at: 2.2, duration: 0.35 });
+      // 3–5 s: percebe algo à direita: os olhos primeiro, depois a cabeça, depois o corpo
+      au.lookAt({ look: [0.9, -0.05] }, { at: 3.0, duration: 0.22 });
+      au.emotion("curious", { at: 3.15, duration: 0.35 });
+      au.orient(0.55, { at: 3.7, duration: 0.7 });
+      au.emotion("neutral", { at: 4.6, duration: 0.5 });
+      // 5–10 s: caminhada calma (orienta o corpo para a direção, termina o passo e se volta para a câmera)
+      au.at(T.walk).walkTo(735, { duration: T.stop - T.walk });
+      au.lookAt("camera", { at: 7.0, duration: 0.35 }).emotion("happy", { at: 7.05, duration: 0.4 });
+      au.lookAt({ look: [0.8, 0] }, { at: 7.9, duration: 0.35 }).emotion("curious", { at: 8.0, duration: 0.5 });
+      // 10–12 s: para, assenta e olha para a câmera
+      au.lookAt("camera", { at: 9.75, duration: 0.4 }).emotion("neutral", { at: 9.9, duration: 0.5 });
+      au.emotion("surprised", { at: 10.7, duration: 0.18 }).emotion("happy", { at: 11.2, duration: 0.5 });
+      // 12–15 s: sorri e acena (ri durante o aceno)
+      au.emotion("laughing", { at: 12.5, duration: 0.4 }).emotion("happy", { at: 14.4, duration: 0.4 });
+      au.at(T.wave).wave({ duration: 2.8 });
+      // 15–19 s: pensa
+      au.at(T.think).think({ duration: 2.4 });
+      // 19–22 s: tem uma ideia e aponta
+      au.emotion("idea", { at: T.idea, duration: 0.15 }).lookAt("up", { at: T.idea, duration: 0.2 });
+      au.emotion("confident", { at: T.idea + 0.6, duration: 0.35 });
+      au.at(T.idea + 0.6).pointAt({ x: 1180, y: 1240 }, { duration: 2.2 });
+      // 22–26 s: comemora com salto completo e aterrissagem
+      au.at(T.cel).celebrate({ duration: 3.6 });
+      // 26–30 s: recupera, sorri e descansa
+      au.emotion("satisfied", { at: T.rest + 0.3, duration: 0.6 }).lookAt("camera", { at: T.rest, duration: 0.4 });
+      au.lookAt("left", { at: 27.6, duration: 0.4 }).lookAt("camera", { at: 28.4, duration: 0.4 });
+      au.emotion("happy", { at: 28.6, duration: 0.6 });
+      au.attach(tl, 0, 30);
+      window.au = au;
+
+      // lâmpada da ideia (efeito à parte, preso à cabeça no instante da ideia)
+      au.render(T.idea);
+      const [hx, hy] = au.worldPoint("head");
+      tl.fromTo("#bulb", { x: hx, y: hy - 220, opacity: 0, scale: 0.4 }, { y: hy - 270, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", ...NR }, T.idea)
+        .to("#bulb", { opacity: 0, y: hy - 300, duration: 0.35 }, T.idea + 1.1);
+      au.render(0);
+
+      const steps = [[0, "repouso"], [3.0, "percebe algo e se vira"], [T.walk, "caminha"], [T.stop, "para e olha para a câmera"],
+        [T.wave, "sorri e acena"], [T.think, "pensa"], [T.idea, "ideia e aponta"], [T.cel, "comemora"], [T.rest, "recupera e descansa"]];
+      const stepEl = document.getElementById("step");
+      tl.fromTo({ i: 0 }, { i: 0 }, { i: 1, duration: 30, ease: "none", onUpdate() { const t = tl.time(); let s = steps[0][1]; for (const [st, txt] of steps) if (t >= st) s = txt; stepEl.textContent = t.toFixed(2) + " s · " + s; } }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Outfit; src: url(fonts/Outfit.ttf); font-weight: 100 900; }
+  @font-face { font-family: Poppins; src: url(fonts/Poppins-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: Poppins; src: url(fonts/Poppins-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: Poppins; src: url(fonts/Poppins-SemiBold.ttf); font-weight: 600; }
+  @font-face { font-family: Poppins; src: url(fonts/Poppins-Bold.ttf); font-weight: 700; }
+  :root { --violet:#7c3aed; --violet2:#a78bfa; --cyan:#22d3ee; --yellow:#facc15; --soft:#c4b8ea; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; overflow: hidden; background: #0d0820; }
+  #art {
+    position: relative; width: 1080px; height: 1350px; overflow: hidden; color: #fff;
+    font-family: Poppins, sans-serif;
+    background:
+      radial-gradient(760px 560px at 100% -4%, rgba(124,58,237,.55), transparent 70%),
+      radial-gradient(620px 520px at -10% 104%, rgba(34,211,238,.18), transparent 70%),
+      radial-gradient(900px 700px at 50% 60%, rgba(91,33,182,.22), transparent 75%),
+      linear-gradient(180deg, #120a2c 0%, #0d0820 100%);
+  }
+  .reels #art { height: 1920px; }
+  /* grade sutil */
+  #art::before { content:""; position:absolute; inset:0; opacity:.07;
+    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+    background-size: 72px 72px;
+    -webkit-mask-image: radial-gradient(800px 600px at 80% 10%, #000, transparent 75%); mask-image: radial-gradient(800px 600px at 80% 10%, #000, transparent 75%); }
+
+  /* coluna de conteúdo distribuída na altura útil */
+  .col { position:absolute; left:80px; right:80px; top:76px; bottom:68px; display:flex; flex-direction:column; justify-content:space-between; }
+  .reels .col { top:250px; bottom:auto; height:1090px; }
+
+  .head { display:flex; align-items:center; justify-content:space-between; }
+  .head img { height: 64px; display:block; }
+  .site { display:flex; align-items:center; gap:12px; font-weight:500; font-size:26px; color:#e9e3ff;
+    padding: 12px 24px; border-radius: 40px; background: rgba(255,255,255,.07); border: 1.5px solid rgba(255,255,255,.16); }
+  .site svg { width:26px; height:26px; color: var(--cyan); }
+
+  h1 { font-family: Outfit; font-weight: 800; font-size: 82px; line-height: 1.02; letter-spacing: -0.02em; }
+  .g { background: linear-gradient(90deg, var(--violet2), var(--cyan)); -webkit-background-clip:text; background-clip:text; color: transparent; }
+  .sub { margin-top: 22px; font-size: 32px; line-height: 1.45; color: var(--soft); }
+  .sub b { color:#fff; font-weight:600; }
+
+  .lbl { display:flex; align-items:center; gap:16px; font-family: Outfit; font-weight: 700; font-size: 24px; letter-spacing: .2em; color: var(--violet2); margin-bottom: 20px; }
+  .lbl::after { content:""; flex:1; height:2px; background: linear-gradient(90deg, rgba(167,139,250,.5), transparent); }
+  .pills { display:flex; flex-wrap:wrap; gap: 14px 12px; }
+  .pill { --c: 167,139,250; display:flex; align-items:center; gap:12px; font-weight: 500; font-size: 26px; line-height:1;
+    flex-grow: 1; justify-content: center;
+    padding: 15px 22px; border-radius: 40px;
+    background: rgba(var(--c), .13); border: 1.5px solid rgba(var(--c), .45); }
+
+  .offer { position:relative; padding: 32px 34px 34px; border-radius: 36px;
+    background: linear-gradient(160deg, rgba(255,255,255,.10), rgba(255,255,255,.04));
+    border: 1.5px solid rgba(255,255,255,.16); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+  .offer h2 { font-family: Outfit; font-weight: 700; font-size: 40px; letter-spacing: -0.01em; }
+  .offer h2 em { font-style: normal; color: var(--yellow); }
+  .offer p { margin-top: 6px; font-size: 26px; color: var(--soft); }
+  .plans { margin-top: 24px; display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .plan { display:flex; align-items:center; justify-content:space-between; height: 92px; padding: 0 28px; border-radius: 24px;
+    background: rgba(255,255,255,.06); border: 1.5px solid rgba(255,255,255,.14); }
+  .plan b { font-family: Outfit; font-weight: 700; font-size: 30px; }
+  .plan b, .plan strong { line-height: 1; }
+  .plan strong { font-family: Outfit; font-weight: 800; font-size: 40px; }
+  .plan.best { background: linear-gradient(120deg, #7c3aed, #4f46e5 60%, #0e7490); border-color: rgba(34,211,238,.6);
+    box-shadow: 0 14px 40px rgba(124,58,237,.45); }
+
+  .stores { display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .store { display:flex; align-items:center; justify-content:center; gap:18px; height: 96px; border-radius: 22px;
+    background:#000; border: 1.5px solid rgba(255,255,255,.28); }
+  .store svg { width:44px; height:44px; flex:none; }
+  .store small { display:block; font-size:18px; font-weight:500; letter-spacing:.04em; color:#d4d4d8; line-height:1.1; }
+  .store strong { display:block; font-family: Outfit; font-size:36px; font-weight:600; letter-spacing:-0.01em; line-height:1.05; }
+
+  /* reels: celular decorativo na faixa coberta pela interface */
+  .phone { display:none; }
+  .reels .phone { display:block; position:absolute; left:50%; top:1430px; width:560px; transform: translateX(-50%) rotate(-4deg);
+    border-radius: 64px; padding: 12px; background: linear-gradient(160deg, #3b2d6e, #1a1238);
+    box-shadow: 0 -20px 90px rgba(124,58,237,.45), 0 0 0 1.5px rgba(255,255,255,.14) inset; }
+  .reels .phone img { display:block; width:100%; border-radius: 52px; }
+  .reels .phone::after { content:""; position:absolute; inset:0; border-radius:64px;
+    background: linear-gradient(180deg, transparent 35%, #0d0820 92%); }
+  .reels .stores { margin-top: -6px; }
+  .reels .pill { font-size:23px; padding:14px 20px; }
+  .reels .pills { gap: 10px 10px; }
+</style>
+</head>
+<body>
+<div id="art">
+  <div class="col">
+    <div class="head">
+      <img src="aprovaura_wordmark_dark.png" alt="AprovAura">
+      <div class="site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/></svg>aprovaura.lucksrei.com</div>
+    </div>
+
+    <div>
+      <h1>Estude para o <span class="g">ENEM</span><br>pelo celular</h1>
+      <p class="sub">Questões comentadas e correção<br>de redação em um só app.</p>
+    </div>
+
+    <div>
+      <div class="lbl">TODAS AS MATÉRIAS</div>
+      <div class="pills">
+        <span class="pill">Matemática</span>
+        <span class="pill">Português</span>
+        <span class="pill">Redação</span>
+        <span class="pill">Biologia</span>
+        <span class="pill only-feed">Física</span>
+        <span class="pill only-feed">Química</span>
+        <span class="pill only-feed">História</span>
+        <span class="pill only-feed">Geografia</span>
+        <span class="pill only-feed">Filosofia</span>
+        <span class="pill only-feed">Literatura</span>
+        <span class="pill only-feed">Artes</span>
+        <span class="pill only-feed">Atualidades</span>
+      </div>
+    </div>
+
+    <div class="offer">
+      <h2>Comece grátis por <em>3 dias</em>, sem cartão</h2>
+      <p>Depois, escolha seu plano:</p>
+      <div class="plans">
+        <div class="plan"><b>Mensal</b><strong>R$ 19,90</strong></div>
+        <div class="plan best"><b>Anual</b><strong>R$ 189,90</strong></div>
+      </div>
+    </div>
+
+    <div class="stores">
+      <div class="store"><svg viewBox="0 0 24 24"><path fill="#00d7fe" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#00f076" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#ffc900" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#ff3a44" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><div><small>DISPONÍVEL NO</small><strong>Google Play</strong></div></div>
+      <div class="store"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><div><small>Baixar na</small><strong>App Store</strong></div></div>
+    </div>
+  </div>
+</div>
+<script>if (location.hash === '#reels') document.body.classList.add('reels');</script>
+</body>
+</html>

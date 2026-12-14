@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; }
+    #ar-stage { position:absolute; inset:0; }
+    #root .ar-orb { position:absolute; left:0; top:0; width:44px; height:44px; margin:-22px 0 0 -22px; border-radius:50%; opacity:0;
+      background:radial-gradient(circle at 35% 35%, #fff 0, #c4b5fd 30%, #7c3aed 65%, rgba(124,58,237,0) 72%); box-shadow:0 0 30px rgba(124,58,237,.7); }
+    #root .ar-plus { position:absolute; left:0; top:0; font-family:"Outfit",sans-serif; font-weight:800; font-size:54px; opacity:0; white-space:nowrap; }
+    #root .ar-plus span { display:inline-block; will-change:transform;
+      background:linear-gradient(90deg,#7c3aed,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    #root .ar-cf { position:absolute; left:0; top:0; width:18px; height:30px; border-radius:4px; opacity:0; }
+    #ar-bulb { position:absolute; left:0; top:0; width:96px; height:96px; margin:-48px 0 0 -48px; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="aurudo" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div class="ar-cf" id="ar-c1" style="background:#7c3aed"></div><div class="ar-cf" id="ar-c2" style="background:#22d3ee"></div>
+    <div class="ar-cf" id="ar-c3" style="background:#f472b6"></div><div class="ar-cf" id="ar-c4" style="background:#facc15"></div>
+    <div class="ar-cf" id="ar-c5" style="background:#a78bfa"></div><div class="ar-cf" id="ar-c6" style="background:#16a34a"></div>
+    <div class="ar-cf" id="ar-c7" style="background:#7c3aed"></div><div class="ar-cf" id="ar-c8" style="background:#22d3ee"></div>
+    <div class="ar-cf" id="ar-c9" style="background:#f472b6"></div><div class="ar-cf" id="ar-c10" style="background:#facc15"></div>
+    <div class="ar-cf" id="ar-c11" style="background:#a78bfa"></div><div class="ar-cf" id="ar-c12" style="background:#7c3aed"></div>
+    <div class="ar-cf" id="ar-c13" style="background:#22d3ee"></div><div class="ar-cf" id="ar-c14" style="background:#f472b6"></div>
+    <div id="ar-stage"></div>
+    <div class="ar-orb" id="ar-o1"></div><div class="ar-orb" id="ar-o2"></div><div class="ar-orb" id="ar-o3"></div>
+    <div class="ar-orb" id="ar-o4"></div><div class="ar-orb" id="ar-o5"></div><div class="ar-orb" id="ar-o6"></div>
+    <div class="ar-plus" id="ar-p1"><span>+10 Aura</span></div>
+    <div class="ar-plus" id="ar-p2"><span>+10 Aura</span></div>
+    <div class="ar-plus" id="ar-p3"><span>+10 Aura</span></div>
+    <svg id="ar-bulb" viewBox="-8 -10 80 80"><circle cx="32" cy="26" r="20" fill="#fde68a"/><circle cx="32" cy="26" r="13" fill="#fef3c7"/><rect x="24" y="44" width="16" height="10" rx="3" fill="#a78bfa"/><g stroke="#facc15" stroke-width="4" stroke-linecap="round"><path d="M32 -2v-6"/><path d="M8 8l-5-4"/><path d="M56 8l5-4"/></g></svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const NR = { immediateRender: false };
+    const au = new Aurudo(document.getElementById("ar-stage"), { x: 1250, y: 1800, scale: 0.48, facing: -1, seed: 11 });
+    const PHONE3 = { x: 760, y: 1250 };   // celular da cena 3
+    const BADGE = { x: 300, y: 1600 };    // selo "Resposta correta" da cena 4
+    // As trocas de lugar entre cenas acontecem atrás da faixa de transição (wipe), que cobre a tela
+    // inteira nos cortes 5.6 / 10.4 / 14.8 / 19.6 s; dentro de cada cena ele só anda distâncias curtas.
+
+    // cena 1: entra calmamente pela direita, para, olha para a câmera, sorri e dá oi
+    au.at(1.0).walkTo(820, { duration: 2.9 });
+    au.lookAt("camera", { at: 4.05, duration: 0.4 }).emotion("happy", { at: 4.1, duration: 0.45 })
+      .wave({ at: 4.2, duration: 1.3, cycles: 1.5 });
+
+    // cena 2: no canto, farma Aura (palmas para cima, mãos alternando); a Aura das matérias pousa na mão que sobe
+    au.place(840, 1860, { at: 5.6, scale: 0.36, facing: -1 });
+    const FARM = { at: 6.0, duration: 4.3, enterDuration: 0.6, exitDuration: 0.6 };
+    const peaks = au.farmAuraPeaks(FARM);
+    au.farmAura(FARM);
+    au.emotion("proud", { at: 9.9, duration: 0.4 });
+
+    // cena 3: ao lado do celular, observa, pensa, tem uma ideia e aponta
+    au.place(250, 1820, { at: 10.4, scale: 0.345, facing: 1 });
+    au.lookAt(PHONE3, { at: 10.65, duration: 0.45 }).emotion("curious", { at: 10.7, duration: 0.45 });
+    au.think({ at: 11.0, duration: 1.2 });
+    au.emotion("idea", { at: 13.5, duration: 0.2 }).lookAt("up", { at: 13.5, duration: 0.2 })
+      .emotion("confident", { at: 13.85, duration: 0.3 }).lookAt(PHONE3, { at: 13.85, duration: 0.3 })
+      .pointAt(PHONE3, { at: 13.8, duration: 0.95 });
+
+    // cena 4: embaixo dos prints, olha o selo, aponta a resposta certa e comemora
+    au.place(820, 1895, { at: 14.8, scale: 0.29, facing: -1 });
+    au.lookAt({ x: 330, y: 1200 }, { at: 15.2, duration: 0.45 }).emotion("focused", { at: 15.2, duration: 0.45 });
+    au.lookAt(BADGE, { at: 16.3, duration: 0.3 }).emotion("happy", { at: 16.35, duration: 0.35 })
+      .pointAt(BADGE, { at: 16.4, duration: 1.0 });
+    const tCel = 17.4;
+    au.celebrate({ at: tCel, duration: 2.2, burst: false });
+    au.place(-700, 1895, { at: 19.6 });
+    au.attach(tl, 0, 24);
+
+    // Aura vindo das matérias até a palma da mão que está no alto (duas por subida)
+    const handAt = (t, hand) => { au.render(t); const [x, y] = au.worldPoint(hand); return [x, y - 26]; };
+    const src = [[300, 640], [720, 640], [280, 840], [660, 960], [420, 1150], [260, 1360]];
+    src.forEach(([x, y], i) => {
+      const { t: tc0, hand } = peaks[i >> 1];
+      const tc = tc0 - (i & 1 ? 0 : 0.12);
+      const [hx, hy] = handAt(tc, hand);
+      tl.fromTo("#ar-o" + (i + 1), { x, y, opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.15, ...NR }, tc - 0.72)
+        .fromTo("#ar-o" + (i + 1), { x, y }, { x: hx, y: hy, duration: 0.62, ease: "power2.in", ...NR }, tc - 0.62)
+        .to("#ar-o" + (i + 1), { opacity: 0, scale: 0.3, duration: 0.12 }, tc);
+    });
+    ["#ar-p1", "#ar-p2", "#ar-p3"].forEach((id, i) => {
+      const t = peaks[i].t + 0.02;
+      au.render(t);
+      const [hx, hy] = au.worldPoint("head");
+      tl.fromTo(id, { x: Math.min(hx - 110, 800), y: hy - 150, opacity: 0, scale: 0.7 }, { y: hy - 190, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)", ...NR }, t)
+        .to(id, { opacity: 0, y: hy - 280, duration: 0.5, ease: "power1.in" }, t + 0.5);
+    });
+
+    // lâmpada da ideia sobre a cabeça
+    au.render(13.5);
+    const [bx, by] = au.worldPoint("head");
+    tl.fromTo("#ar-bulb", { x: bx, y: by - 150, opacity: 0, scale: 0.3 }, { y: by - 200, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)", ...NR }, 13.5)
+      .to("#ar-bulb", { opacity: 0, y: by - 240, duration: 0.3 }, 14.4);
+
+    // confete da comemoração
+    const cf = [[-380, -520, 240], [-260, -640, -300], [-120, -700, 420], [40, -720, -200], [180, -660, 360], [320, -560, -420], [420, -420, 300],
+                [-420, -360, -260], [-200, -480, 200], [100, -540, -380], [260, -460, 260], [380, -300, -300], [-320, -240, 340], [0, -380, -240]];
+    cf.forEach(([dx, dy, r], i) => {
+      tl.fromTo("#ar-c" + (i + 1), { x: 820, y: 1640, opacity: 1, rotation: 0, scale: 0.6 }, { x: 820 + dx, y: 1640 + dy, rotation: r, scale: 1, duration: 0.7, ease: "power3.out", ...NR }, tCel + 0.75)
+        .to("#ar-c" + (i + 1), { y: 1640 + dy + 260, rotation: r * 1.6, opacity: 0, duration: 0.9, ease: "power1.in" }, tCel + 1.45);
+    });
+    au.render(0);
+    window.__timelines["aurudo"] = tl;
+  </script>
+</template>

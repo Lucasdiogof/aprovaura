@@ -1,0 +1,863 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 24,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(13)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 83.965,
+          "y": 669.5,
+          "width": 95.25,
+          "height": 107.22
+        },
+        "rect": {
+          "left": 83.965,
+          "top": 669.5,
+          "right": 179.215,
+          "bottom": 776.72,
+          "width": 95.25,
+          "height": 107.22
+        },
+        "message": "Rotating element's bounding-box center drifts 47px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(15)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56.964999999999996,
+          "y": 692.575,
+          "width": 111.33,
+          "height": 86.25
+        },
+        "rect": {
+          "left": 56.964999999999996,
+          "top": 692.575,
+          "right": 168.295,
+          "bottom": 778.825,
+          "width": 111.33,
+          "height": 86.25
+        },
+        "message": "Rotating element's bounding-box center drifts 80px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(18)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 54.269999999999996,
+          "y": 750.7249999999999,
+          "width": 108.68,
+          "height": 82.13
+        },
+        "rect": {
+          "left": 54.269999999999996,
+          "top": 750.7249999999999,
+          "right": 162.95,
+          "bottom": 832.855,
+          "width": 108.68,
+          "height": 82.13
+        },
+        "message": "Rotating element's bounding-box center drifts 143px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(21)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 291.47999999999996,
+          "y": 662.9100000000001,
+          "width": 98.58,
+          "height": 104.56
+        },
+        "rect": {
+          "left": 291.47999999999996,
+          "top": 662.9100000000001,
+          "right": 390.06,
+          "bottom": 767.47,
+          "width": 98.58,
+          "height": 104.56
+        },
+        "message": "Rotating element's bounding-box center drifts 49px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(22)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 303.71,
+          "y": 677.2800000000001,
+          "width": 114.26,
+          "height": 90.34
+        },
+        "rect": {
+          "left": 303.71,
+          "top": 677.2800000000001,
+          "right": 417.96999999999997,
+          "bottom": 767.62,
+          "width": 114.26,
+          "height": 90.34
+        },
+        "message": "Rotating element's bounding-box center drifts 79px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st0 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(23)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 315.69,
+          "y": 734.6099999999999,
+          "width": 111.46,
+          "height": 86.12
+        },
+        "rect": {
+          "left": 315.69,
+          "top": 734.6099999999999,
+          "right": 427.15000000000003,
+          "bottom": 820.73,
+          "width": 111.46,
+          "height": 86.12
+        },
+        "message": "Rotating element's bounding-box center drifts 140px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(13)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 562.44,
+          "y": 669.545,
+          "width": 95.78,
+          "height": 107.69
+        },
+        "rect": {
+          "left": 562.44,
+          "top": 669.545,
+          "right": 658.22,
+          "bottom": 777.235,
+          "width": 95.78,
+          "height": 107.69
+        },
+        "message": "Rotating element's bounding-box center drifts 37px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(15)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 535.56,
+          "y": 692.6750000000001,
+          "width": 111.74,
+          "height": 86.81
+        },
+        "rect": {
+          "left": 535.56,
+          "top": 692.6750000000001,
+          "right": 647.3,
+          "bottom": 779.485,
+          "width": 111.74,
+          "height": 86.81
+        },
+        "message": "Rotating element's bounding-box center drifts 67px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(18)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 533.1750000000001,
+          "y": 750.85,
+          "width": 109.07,
+          "height": 82.68
+        },
+        "rect": {
+          "left": 533.1750000000001,
+          "top": 750.85,
+          "right": 642.245,
+          "bottom": 833.5300000000001,
+          "width": 109.07,
+          "height": 82.68
+        },
+        "message": "Rotating element's bounding-box center drifts 132px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(21)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 770.155,
+          "y": 662.99,
+          "width": 98.23,
+          "height": 104.22
+        },
+        "rect": {
+          "left": 770.155,
+          "top": 662.99,
+          "right": 868.385,
+          "bottom": 767.21,
+          "width": 98.23,
+          "height": 104.22
+        },
+        "message": "Rotating element's bounding-box center drifts 38px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(22)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 782.3249999999999,
+          "y": 677.48,
+          "width": 113.97,
+          "height": 89.92
+        },
+        "rect": {
+          "left": 782.3249999999999,
+          "top": 677.48,
+          "right": 896.295,
+          "bottom": 767.4000000000001,
+          "width": 113.97,
+          "height": 89.92
+        },
+        "message": "Rotating element's bounding-box center drifts 63px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st1 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(23)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 794.0849999999999,
+          "y": 734.85,
+          "width": 111.19,
+          "height": 85.72
+        },
+        "rect": {
+          "left": 794.0849999999999,
+          "top": 734.85,
+          "right": 905.275,
+          "bottom": 820.57,
+          "width": 111.19,
+          "height": 85.72
+        },
+        "message": "Rotating element's bounding-box center drifts 127px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(13)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1044.0049999999999,
+          "y": 669.68,
+          "width": 94.65,
+          "height": 106.68
+        },
+        "rect": {
+          "left": 1044.0049999999999,
+          "top": 669.68,
+          "right": 1138.655,
+          "bottom": 776.36,
+          "width": 94.65,
+          "height": 106.68
+        },
+        "message": "Rotating element's bounding-box center drifts 62px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(15)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1016.87,
+          "y": 692.69,
+          "width": 110.86,
+          "height": 85.6
+        },
+        "rect": {
+          "left": 1016.87,
+          "top": 692.69,
+          "right": 1127.73,
+          "bottom": 778.29,
+          "width": 110.86,
+          "height": 85.6
+        },
+        "message": "Rotating element's bounding-box center drifts 94px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(18)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1013.82,
+          "y": 750.8,
+          "width": 108.24,
+          "height": 81.5
+        },
+        "rect": {
+          "left": 1013.82,
+          "top": 750.8,
+          "right": 1122.06,
+          "bottom": 832.3,
+          "width": 108.24,
+          "height": 81.5
+        },
+        "message": "Rotating element's bounding-box center drifts 157px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(21)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1251.5900000000001,
+          "y": 663.585,
+          "width": 97.6,
+          "height": 103.63
+        },
+        "rect": {
+          "left": 1251.5900000000001,
+          "top": 663.585,
+          "right": 1349.19,
+          "bottom": 767.2149999999999,
+          "width": 97.6,
+          "height": 103.63
+        },
+        "message": "Rotating element's bounding-box center drifts 64px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(22)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1263.65,
+          "y": 678.265,
+          "width": 113.46,
+          "height": 89.21
+        },
+        "rect": {
+          "left": 1263.65,
+          "top": 678.265,
+          "right": 1377.1100000000001,
+          "bottom": 767.475,
+          "width": 113.46,
+          "height": 89.21
+        },
+        "message": "Rotating element's bounding-box center drifts 93px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st2 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(23)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1275.01,
+          "y": 735.7,
+          "width": 110.7,
+          "height": 85.02
+        },
+        "rect": {
+          "left": 1275.01,
+          "top": 735.7,
+          "right": 1385.7099999999998,
+          "bottom": 820.72,
+          "width": 110.7,
+          "height": 85.02
+        },
+        "message": "Rotating element's bounding-box center drifts 155px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(13)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1522.465,
+          "y": 670.02,
+          "width": 94.23,
+          "height": 106.3
+        },
+        "rect": {
+          "left": 1522.465,
+          "top": 670.02,
+          "right": 1616.695,
+          "bottom": 776.3199999999999,
+          "width": 94.23,
+          "height": 106.3
+        },
+        "message": "Rotating element's bounding-box center drifts 42px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(15)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1495.23,
+          "y": 692.9849999999999,
+          "width": 110.54,
+          "height": 85.15
+        },
+        "rect": {
+          "left": 1495.23,
+          "top": 692.9849999999999,
+          "right": 1605.77,
+          "bottom": 778.135,
+          "width": 110.54,
+          "height": 85.15
+        },
+        "message": "Rotating element's bounding-box center drifts 75px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(18)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1491.9450000000002,
+          "y": 751.075,
+          "width": 107.93,
+          "height": 81.05
+        },
+        "rect": {
+          "left": 1491.9450000000002,
+          "top": 751.075,
+          "right": 1599.875,
+          "bottom": 832.125,
+          "width": 107.93,
+          "height": 81.05
+        },
+        "message": "Rotating element's bounding-box center drifts 138px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(21)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1729.5200000000002,
+          "y": 662.23,
+          "width": 99.24,
+          "height": 105.18
+        },
+        "rect": {
+          "left": 1729.5200000000002,
+          "top": 662.23,
+          "right": 1828.76,
+          "bottom": 767.4100000000001,
+          "width": 99.24,
+          "height": 105.18
+        },
+        "message": "Rotating element's bounding-box center drifts 34px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(22)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1741.87,
+          "y": 676.385,
+          "width": 114.8,
+          "height": 91.09
+        },
+        "rect": {
+          "left": 1741.87,
+          "top": 676.385,
+          "right": 1856.67,
+          "bottom": 767.4749999999999,
+          "width": 114.8,
+          "height": 91.09
+        },
+        "message": "Rotating element's bounding-box center drifts 60px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 4.722,
+        "selector": "#st3 > div:nth-of-type(1) > div:nth-of-type(2) > img:nth-of-type(23)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1754.275,
+          "y": 733.6400000000001,
+          "width": 111.97,
+          "height": 86.86
+        },
+        "rect": {
+          "left": 1754.275,
+          "top": 733.6400000000001,
+          "right": 1866.245,
+          "bottom": 820.5,
+          "width": 111.97,
+          "height": 86.86
+        },
+        "message": "Rotating element's bounding-box center drifts 125px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 4.722,
+        "lastSeen": 4.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.722
+        ]
+      }
+    ],
+    "duration": 5,
+    "samples": [
+      0.278,
+      0.833,
+      1.389,
+      1.944,
+      2.5,
+      3.056,
+      3.611,
+      4.167,
+      4.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 24,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.278,
+      1.389,
+      2.5,
+      3.611,
+      4.722
+    ],
+    "checked": 40,
+    "passed": 40
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 40
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

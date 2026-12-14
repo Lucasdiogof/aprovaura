@@ -1,0 +1,794 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 11,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5,
+        "selector": "#phone > div:nth-of-type(8) > i:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 663.39,
+          "top": 1255.5,
+          "right": 680.61,
+          "bottom": 1288.5,
+          "width": 17.22,
+          "height": 33
+        },
+        "containerSelector": "div.aurudo > div:nth-of-type(2) > img:nth-of-type(13)",
+        "text": "D",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 18
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 663.39,
+          "y": 1255.5,
+          "width": 17.22,
+          "height": 33
+        },
+        "firstSeen": 5,
+        "lastSeen": 13,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          5,
+          9,
+          11,
+          13
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 17,
+        "selector": "div.aurudo > div:nth-of-type(2) > img:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -402.645,
+          "y": 1629.09,
+          "width": 110.05,
+          "height": 80.26
+        },
+        "rect": {
+          "left": -402.645,
+          "top": 1629.09,
+          "right": -292.595,
+          "bottom": 1709.3500000000001,
+          "width": 110.05,
+          "height": 80.26
+        },
+        "message": "Rotating element's bounding-box center drifts 789px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 17,
+        "lastSeen": 17,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 17,
+        "selector": "div.aurudo > div:nth-of-type(2) > img:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -369.84,
+          "y": 1546.86,
+          "width": 100.64,
+          "height": 77.34
+        },
+        "rect": {
+          "left": -369.84,
+          "top": 1546.86,
+          "right": -269.2,
+          "bottom": 1624.2,
+          "width": 100.64,
+          "height": 77.34
+        },
+        "message": "Rotating element's bounding-box center drifts 742px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 17,
+        "lastSeen": 17,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 17,
+        "selector": "div.aurudo > div:nth-of-type(2) > img:nth-of-type(14)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -474.84499999999997,
+          "y": 1534.7199999999998,
+          "width": 122.17,
+          "height": 101.28
+        },
+        "rect": {
+          "left": -474.84499999999997,
+          "top": 1534.7199999999998,
+          "right": -352.675,
+          "bottom": 1636,
+          "width": 122.17,
+          "height": 101.28
+        },
+        "message": "Rotating element's bounding-box center drifts 924px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 17,
+        "lastSeen": 17,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17
+        ]
+      },
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 17,
+        "selector": "div.aurudo > div:nth-of-type(2) > img:nth-of-type(15)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -481.325,
+          "y": 1608.555,
+          "width": 108.11,
+          "height": 80.41
+        },
+        "rect": {
+          "left": -481.325,
+          "top": 1608.555,
+          "right": -373.215,
+          "bottom": 1688.965,
+          "width": 108.11,
+          "height": 80.41
+        },
+        "message": "Rotating element's bounding-box center drifts 949px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 17,
+        "lastSeen": 17,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17
+        ]
+      },
+      {
+        "selector": "#title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 80,
+          "y": 120,
+          "width": 729.94,
+          "height": 81
+        },
+        "time": 1,
+        "rect": {
+          "left": 80,
+          "top": 120,
+          "right": 809.94,
+          "bottom": 201,
+          "width": 729.94,
+          "height": 81
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Aurudo Animation Engine",
+        "message": "<div> \"Aurudo Animation Engine\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "#step",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 80,
+          "y": 211,
+          "width": 354.59,
+          "height": 48
+        },
+        "time": 1,
+        "rect": {
+          "left": 80,
+          "top": 211,
+          "right": 434.59,
+          "bottom": 259,
+          "width": 354.59,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1. entra caminhando",
+        "message": "<div> \"1. entra caminhando\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "div.qh",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 628,
+          "y": 723,
+          "width": 328.47,
+          "height": 31
+        },
+        "time": 1,
+        "rect": {
+          "left": 628,
+          "top": 723,
+          "right": 956.47,
+          "bottom": 754,
+          "width": 328.47,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Questão 3 de 10 · Matemática",
+        "message": "<div> \"Questão 3 de 10 · Matemática\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "div.q",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 628,
+          "y": 764,
+          "width": 327.48,
+          "height": 43
+        },
+        "time": 1,
+        "rect": {
+          "left": 628,
+          "top": 764,
+          "right": 955.48,
+          "bottom": 807,
+          "width": 327.48,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Quanto é 15% de 200?",
+        "message": "<div> \"Quanto é 15% de 200?\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "#phone > div:nth-of-type(8)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 713,
+          "y": 1250,
+          "width": 39.22,
+          "height": 43
+        },
+        "time": 1,
+        "rect": {
+          "left": 713,
+          "top": 1250,
+          "right": 752.22,
+          "bottom": 1293,
+          "width": 39.22,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "40",
+        "message": "<div> \"40\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "#phone > div:nth-of-type(8) > i:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 663.39,
+          "y": 1255.5,
+          "width": 17.22,
+          "height": 33
+        },
+        "time": 1,
+        "rect": {
+          "left": 663.39,
+          "top": 1255.5,
+          "right": 680.61,
+          "bottom": 1288.5,
+          "width": 17.22,
+          "height": 33
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "D",
+        "message": "<i> \"D\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 17,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17
+        ]
+      },
+      {
+        "selector": "#plus",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 162.94,
+          "y": 1264.15,
+          "width": 235.77,
+          "height": 73.1
+        },
+        "time": 13,
+        "rect": {
+          "left": 162.94,
+          "top": 1264.15,
+          "right": 398.71,
+          "bottom": 1337.25,
+          "width": 235.77,
+          "height": 73.1
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "+10 Aura",
+        "message": "<div> \"+10 Aura\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13,
+        "lastSeen": 13,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11,
+        "selector": "#phone > div:nth-of-type(7)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 713,
+          "top": 1150,
+          "right": 750.3,
+          "bottom": 1193,
+          "width": 37.3,
+          "height": 43
+        },
+        "containerSelector": "div.aurudo > div:nth-of-type(4) > img:nth-of-type(1)",
+        "text": "35",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.89,
+        "lifetime": {
+          "start": 0,
+          "end": 18
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 713,
+          "y": 1150,
+          "width": 37.3,
+          "height": 43
+        },
+        "firstSeen": 11,
+        "lastSeen": 11,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11,
+        "selector": "#phone > div:nth-of-type(7) > i:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 662.78,
+          "top": 1155.5,
+          "right": 681.22,
+          "bottom": 1188.5,
+          "width": 18.44,
+          "height": 33
+        },
+        "containerSelector": "div.aurudo > div:nth-of-type(4) > img:nth-of-type(1)",
+        "text": "C",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 18
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 662.78,
+          "y": 1155.5,
+          "width": 18.44,
+          "height": 33
+        },
+        "firstSeen": 11,
+        "lastSeen": 11,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11,
+        "selector": "#phone > div:nth-of-type(8)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 713,
+          "top": 1250,
+          "right": 752.22,
+          "bottom": 1293,
+          "width": 39.22,
+          "height": 43
+        },
+        "containerSelector": "div.aurudo > div:nth-of-type(4) > img:nth-of-type(1)",
+        "text": "40",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 18
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 713,
+          "y": 1250,
+          "width": 39.22,
+          "height": 43
+        },
+        "firstSeen": 11,
+        "lastSeen": 13,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          11,
+          13
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 11,
+        "selector": "#c7",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -27.55,
+          "top": 885.14,
+          "right": 9.57,
+          "bottom": 911.1,
+          "width": 37.12,
+          "height": 25.96
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 27.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -27.55,
+          "y": 885.14,
+          "width": 37.12,
+          "height": 25.96
+        },
+        "firstSeen": 11,
+        "lastSeen": 11,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11
+        ]
+      }
+    ],
+    "duration": 18,
+    "samples": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 16,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1,
+      5,
+      9,
+      13,
+      17
+    ],
+    "checked": 60,
+    "passed": 60
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Questão 3 de 10 · Matemática\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Questão 3 de 10 · Matemática",
+        "selector": "div.qh",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 628,
+          "y": 723,
+          "width": 328.47,
+          "height": 31
+        },
+        "time": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 18,
+        "elements": [
+          {
+            "selector": "div.qh",
+            "text": "Questão 3 de 10 · Matemática",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 18
+          },
+          {
+            "selector": "#phone > div:nth-of-type(5) > i:nth-of-type(1)",
+            "text": "A",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 18
+          },
+          {
+            "selector": "#phone > div:nth-of-type(6) > i:nth-of-type(1)",
+            "text": "B",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 18
+          },
+          {
+            "selector": "#phone > div:nth-of-type(7) > i:nth-of-type(1)",
+            "text": "C",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 18
+          },
+          {
+            "selector": "#phone > div:nth-of-type(8) > i:nth-of-type(1)",
+            "text": "D",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 18
+          }
+        ]
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 18 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 144
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

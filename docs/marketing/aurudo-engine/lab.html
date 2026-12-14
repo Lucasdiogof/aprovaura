@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Aurudo lab</title>
+<style>body{margin:0;background:#eef0f6;font-family:sans-serif}#w{position:relative;width:1600px;height:900px;overflow:hidden}
+#ref{position:absolute;left:0;top:0;width:700px;opacity:0}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="rig/rig-data.js"></script><script src="aurudo.js"></script></head>
+<body><div id="w"><img id="ref" src="tools/ref_neutral.webp"></div>
+<script>
+const q=new URLSearchParams(location.search);
+const W=document.getElementById('w');
+window.au=new Aurudo(W,{assets:'rig/',x:645*700/1254,y:1182*700/1254,scale:700/1254,autoBlink:false});
+au.render(+(q.get('t')||0));
+if(q.get('ref')){const r=document.getElementById('ref');r.style.opacity=q.get('ref');}
+</script></body></html>

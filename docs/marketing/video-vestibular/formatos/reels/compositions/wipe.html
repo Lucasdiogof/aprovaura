@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+    #root .wp-band { position:absolute; top:-200px; left:0; width:1800px; height:2320px; }
+    #root .wp-skew { position:absolute; inset:0; transform:skewX(-14deg); }
+    #wp-a .wp-skew { background:linear-gradient(100deg,#5b21b6,#7c3aed 45%,#8b5cf6); }
+    #wp-b .wp-skew { background:linear-gradient(100deg,#22d3ee,#67e8f9); width:260px; left:auto; right:-180px; }
+    #wp-mark { position:absolute; left:50%; top:50%; width:220px; height:220px; margin:-110px 0 0 -110px; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="wipe" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-ignore>
+    <div class="wp-band" id="wp-a"><div class="wp-skew"></div></div>
+    <div class="wp-band" id="wp-b"><div class="wp-skew"></div></div>
+    <svg id="wp-mark" viewBox="0 0 24 24"><path fill="#fff" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // faixa roxa com borda ciano atravessa a tela; o corte de cena acontece com a tela coberta
+    tl.set(["#wp-a", "#wp-b"], { x: -2300 }, 0);
+    [5.6, 10.4, 14.8, 19.6].forEach((c) => {
+      tl.fromTo("#wp-b", { x: -2300 }, { x: -260, duration: 0.32, ease: "power3.in", immediateRender: false }, c - 0.34)
+        .fromTo("#wp-a", { x: -2300 }, { x: -360, duration: 0.3, ease: "power3.in", immediateRender: false }, c - 0.3)
+        .fromTo("#wp-mark", { opacity: 0, scale: 0.2, rotation: -90 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.2, ease: "back.out(2)", immediateRender: false }, c - 0.12)
+        .to("#wp-mark", { opacity: 0, scale: 1.6, duration: 0.2, ease: "power1.in" }, c + 0.08)
+        .to("#wp-a", { x: 1400, duration: 0.34, ease: "power3.out" }, c + 0.02)
+        .to("#wp-b", { x: 1500, duration: 0.38, ease: "power3.out" }, c + 0.04);
+    });
+    window.__timelines["wipe"] = tl;
+  </script>
+</template>
