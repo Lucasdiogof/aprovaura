@@ -1,0 +1,305 @@
+{
+ "batch_id": "T-arquitetura_computadores-01",
+ "planejadas": 10,
+ "produzidas": 10,
+ "itens": [
+  {
+   "source_id": "TAR01-banco_dados-0001",
+   "slug": "bd-modelo-entidade-relacionamento",
+   "title": "Modelo entidade-relacionamento",
+   "subject": "banco_dados",
+   "catalog_node_id": "8eb4a08e-9a96-fd62-88bc-223fab478733",
+   "no": "Modelo entidade-relacionamento",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 397,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Chen, P. — The Entity-Relationship Model: Toward a Unified View of Data (ACM TODS, 1976)",
+    "referencia parcial: Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+    "referencia parcial: Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0002",
+   "slug": "bd-sql-fundamentos-consultas",
+   "title": "SQL: fundamentos e consultas",
+   "subject": "banco_dados",
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "no": "SQL: consultas e junções",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 316,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: IBM — História do banco de dados relacional",
+    "referencia parcial: Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+    "referencia parcial: Date, C. J. Introdução a sistemas de bancos de dados",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0003",
+   "slug": "bd-sql-juncoes",
+   "title": "SQL: junções (joins)",
+   "subject": "banco_dados",
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "no": "SQL: consultas e junções",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 365,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: PostgreSQL — Documentação: junções (tutorial)",
+    "referencia parcial: PostgreSQL — Documentação: expressões de tabela (versão antiga 7.3)",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0004",
+   "slug": "bd-sql-agregacao-subconsultas",
+   "title": "SQL: agregação, agrupamento e subconsultas",
+   "subject": "banco_dados",
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "no": "SQL: consultas e junções",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 367,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: PostgreSQL — Documentação: junções (tutorial)",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+    "referencia parcial: Date, C. J. Introdução a sistemas de bancos de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0005",
+   "slug": "bd-normalizacao-formas-normais",
+   "title": "Normalização: dependências e formas normais",
+   "subject": "banco_dados",
+   "catalog_node_id": "e787ae05-1302-8519-6bb9-3286c5f50def",
+   "no": "Normalização",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 366,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+    "referencia parcial: Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+    "referencia parcial: Date, C. J. Introdução a sistemas de bancos de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0006",
+   "slug": "bd-normalizacao-bcnf-desnormalizacao",
+   "title": "Normalização: BCNF, formas superiores e desnormalização",
+   "subject": "banco_dados",
+   "catalog_node_id": "e787ae05-1302-8519-6bb9-3286c5f50def",
+   "no": "Normalização",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 337,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+    "referencia parcial: Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0007",
+   "slug": "bd-indices-desempenho",
+   "title": "Índices e desempenho",
+   "subject": "banco_dados",
+   "catalog_node_id": "e98aab8d-11ad-a423-3336-6fb8dbf7dbe6",
+   "no": "Índices e desempenho",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 402,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: SQLite — EXPLAIN QUERY PLAN",
+    "referencia parcial: SQLite — O planejador de consultas",
+    "referencia parcial: Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-banco_dados-0008",
+   "slug": "bd-nosql-data-warehouse",
+   "title": "NoSQL e data warehouse",
+   "subject": "banco_dados",
+   "catalog_node_id": "d7c317ca-03db-2caa-3d31-71864826d370",
+   "no": "NoSQL e data warehouse",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 396,
+   "read_minutes": 3,
+   "referencias": 3,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Kimball, R.; Ross, M. The Data Warehouse Toolkit",
+    "referencia parcial: Inmon, W. H. Building the Data Warehouse",
+    "referencia parcial: Elmasri, R.; Navathe, S. Sistemas de banco de dados"
+   ]
+  },
+  {
+   "source_id": "TAR01-engenharia_software-0009",
+   "slug": "es-processos-ciclo-vida",
+   "title": "Processos e ciclo de vida de software",
+   "subject": "engenharia_software",
+   "catalog_node_id": "f9ecc1ca-41cd-b01e-78da-a3774dbc8659",
+   "no": "Processos e ciclo de vida",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 391,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Scrum Guides — The Scrum Guide (2020)",
+    "referencia parcial: Scrum Guides — Revisões do Scrum Guide",
+    "referencia parcial: Sommerville, I. Engenharia de software",
+    "referencia parcial: Pressman, R. Engenharia de software: uma abordagem profissional"
+   ]
+  },
+  {
+   "source_id": "TAR01-engenharia_software-0010",
+   "slug": "es-uml-padroes-projeto",
+   "title": "UML e padrões de projeto",
+   "subject": "engenharia_software",
+   "catalog_node_id": "612981d2-cb8e-8527-f57b-61669e272f91",
+   "no": "UML e padrões de projeto",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 400,
+   "read_minutes": 3,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: OMG — Sobre a UML",
+    "referencia parcial: IEEE Technology Navigator — Unified Modeling Language",
+    "referencia parcial: Gamma, E.; Helm, R.; Johnson, R.; Vlissides, J. Padrões de projeto (Design Patterns)",
+    "referencia parcial: Pressman, R. Engenharia de software: uma abordagem profissional"
+   ]
+  }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 10,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-arquitetura_computadores-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "banco_dados": 10
+ },
+ "conferencia_numerica": {
+  "observacao": "Lote de Banco de Dados (7 textos em 5 nós) e Engenharia de Software (2 nós). Todo o SQL e os resultados citados foram executados no SQLite 3.53 (junções, agregações, NOT IN com nulo, normalização por decomposição, planos SCAN, SEARCH e COVERING INDEX, esquema estrela). Exemplos em Python do Strategy, Observer e Singleton foram executados. Páginas de PostgreSQL, SQLite, Scrum Guide, OMG e IEEE vistas por trechos de busca. Nenhuma referência está marcada como verificada.",
+  "palavras_total": 3737,
+  "referencias": 34,
+  "urls_distintas": 12
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0.0219,
+  "intra_lote_par": [
+   "TAR01-banco_dados-0003",
+   "TAR01-banco_dados-0004"
+  ],
+  "contra_250_originais_max": 0.0074,
+  "contra_250_originais_par": [
+   "TAR01-engenharia_software-0009",
+   "L5-0005-engenharia_software-teoria-T01"
+  ],
+  "contra_outros_lotes_max": 0.0059,
+  "contra_outros_lotes_par": [
+   "TAR01-engenharia_software-0009",
+   "TSO01-sociologia-0002"
+  ],
+  "outros_lotes_registros": 601,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Escopo: 3 textos para SQL (fundamentos, junções, agregação e subconsultas) e 2 para normalização (1FN a 3FN; BCNF e superiores), conforme o alvo congelado.",
+  "Contagem de padrões GoF e de diagramas UML apresentada como conhecimento geral e flagrada nas pendências do texto.",
+  "Obras de Elmasri, Silberschatz, Date, Kimball, Inmon, Sommerville, Pressman e GoF citadas sem páginas."
+ ],
+ "referencias_nota": [
+  "34 citacoes em 12 enderecos distintos; 0 verificadas e 34 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "Scrum Guide: lido por trechos; limites de tempo dos eventos não conferidos.",
+  "CAP, ACID e BASE, Kimball e Inmon descritos sem fonte primária.",
+  "ISO/IEC 9075 (SQL) e ISO/IEC/IEEE 12207 não consultadas (acesso pago)."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Conferir limites de tempo dos eventos do Scrum Guide 2020.",
+  "Conferir exemplo de BCNF em manual da área.",
+  "Conferir contagem e grupos dos 23 padrões GoF no livro.",
+  "Obras clássicas não consultadas.",
+  "Revisão humana especializada ainda não realizada."
+ ],
+ "validacao_conjunta": {}
+}
