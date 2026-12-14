@@ -18,20 +18,20 @@ class AuthHeader extends StatelessWidget {
     return Column(
       children: [
         SizedBox(height: layout.markTop),
-        const AppLogo.mark(size: AuthLayout.markWidth),
-        SizedBox(height: layout.markToWordmark),
         const AppLogo.text(width: AuthLayout.wordmarkWidth),
-        SizedBox(height: layout.wordmarkToSubtitle),
-        Text(
-          subtitle,
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            fontSize: AuthLayout.subtitleSize,
-            height: 1.3,
-            fontWeight: FontWeight.w400,
-            color: palette.subtitle,
+        if (subtitle.isNotEmpty) ...[
+          SizedBox(height: layout.wordmarkToSubtitle),
+          Text(
+            subtitle,
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: AuthLayout.subtitleSize,
+              height: 1.3,
+              fontWeight: FontWeight.w400,
+              color: palette.subtitle,
+            ),
           ),
-        ),
+        ],
         SizedBox(height: layout.subtitleToCard),
       ],
     );

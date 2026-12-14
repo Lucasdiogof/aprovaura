@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/shared/widgets/app_back_button.dart';
 
 class ModernAppBar extends StatelessWidget {
   const ModernAppBar({
@@ -23,7 +24,7 @@ class ModernAppBar extends StatelessWidget {
     return SafeArea(
       bottom: false,
       child: Container(
-        padding: const EdgeInsets.fromLTRB(16, 14, 20, 14),
+        padding: EdgeInsets.fromLTRB(showBackButton ? 16 : 24, 14, 24, 14),
         decoration: BoxDecoration(
           color: context.colors.background,
           boxShadow: [
@@ -43,21 +44,7 @@ class ModernAppBar extends StatelessWidget {
               : CrossAxisAlignment.start,
           children: [
             if (showBackButton) ...[
-              // A proper round IconButton, standard Material style -- not
-              // the old bare Icon wrapped in an InkWell, which had a
-              // smaller, one-off tap area. Compact density keeps its
-              // footprint close to a single line of title text, so it
-              // doesn't grow the header even when there's no subtitle.
-              IconButton(
-                visualDensity: VisualDensity.compact,
-                padding: EdgeInsets.zero,
-                constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-                onPressed: onBack ?? () => Navigator.of(context).maybePop(),
-                icon: Icon(
-                  Icons.arrow_back_rounded,
-                  color: context.colors.primary,
-                ),
-              ),
+              AppBackButton(onPressed: onBack),
               const SizedBox(width: 12),
             ],
             Expanded(

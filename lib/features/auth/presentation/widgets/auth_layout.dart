@@ -72,28 +72,28 @@ class AuthLayout {
   static const forgotSize = 11.5;
   static const forgotTapPadding = 6.0;
   static const fieldToForgot = 7.5;
-  static const forgotToButton = 17.5;
+  static const forgotToButton = 24.0;
 
   static const regular = AuthLayout._(
-    markTop: 22,
+    markTop: 97,
     markToWordmark: 3,
-    wordmarkToSubtitle: 3.9,
-    subtitleToCard: 27.5,
-    cardPaddingTop: 30,
-    cardPaddingBottom: 26,
+    wordmarkToSubtitle: 12,
+    subtitleToCard: 44,
+    cardPaddingTop: 34,
+    cardPaddingBottom: 30,
     labelSize: 13.5,
-    labelToField: 7.9,
-    fieldHeight: 46,
+    labelToField: 9,
+    fieldHeight: 48,
     fieldTextSize: 13,
-    fieldToNextLabel: 19.7,
+    fieldToNextLabel: 26,
     lastFieldToButton: 0,
-    buttonHeight: 49,
+    buttonHeight: 52,
     buttonTextSize: 16,
-    cardToPrompt: 15.3,
+    cardToPrompt: 30,
   );
 
   static const compact = AuthLayout._(
-    markTop: 5,
+    markTop: 16,
     markToWordmark: 0.3,
     wordmarkToSubtitle: 0,
     subtitleToCard: 14.4,

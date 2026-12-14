@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:aura/shared/widgets/app_back_button.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/services.dart';
@@ -232,11 +233,7 @@ class _TopBar extends StatelessWidget {
               maintainSize: true,
               maintainAnimation: true,
               maintainState: true,
-              child: IconButton(
-                tooltip: t.back,
-                onPressed: onBack,
-                icon: const Icon(Icons.arrow_back_ios_new_rounded, size: 18),
-              ),
+              child: AppBackButton(onPressed: onBack),
             ),
             const Spacer(),
             PopupMenuButton<AppLanguage>(

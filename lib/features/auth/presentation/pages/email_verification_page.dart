@@ -122,6 +122,9 @@ class _ViewState extends State<_View> {
       builder: (context, s) {
         final cubit = context.read<EmailVerificationCubit>();
         return AuthScaffold(
+          showBackButton: true,
+          onBack: _backToLogin,
+          backAtTop: true,
           children: [
             AuthHeader(layout: AuthLayout.regular, subtitle: v.subtitle),
             AuthCard(
@@ -206,12 +209,6 @@ class _ViewState extends State<_View> {
                             ),
                           ),
                   ),
-                  if (s.resend == EmailResendStatus.sent)
-                    Text(
-                      t.forgotPasswordResent,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 12, color: palette.subtitle),
-                    ),
                   if (s.resend == EmailResendStatus.failed)
                     Text(
                       t.forgotPasswordResendFailed,
@@ -221,20 +218,10 @@ class _ViewState extends State<_View> {
                         color: Theme.of(context).colorScheme.error,
                       ),
                     ),
-                  const SizedBox(height: 4),
-                  Text(
-                    v.spamHint,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 12, color: palette.subtitle),
-                  ),
                   const SizedBox(height: 8),
                   TextButton(
                     onPressed: () => _fixEmail(v, t),
                     child: Text(v.fixEmail),
-                  ),
-                  TextButton(
-                    onPressed: _backToLogin,
-                    child: Text(v.backToSignIn),
                   ),
                 ],
               ),

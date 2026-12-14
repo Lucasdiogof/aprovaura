@@ -193,17 +193,11 @@ void main() {
   });
 
   group('login', () {
-    testWidgets('the front door has no back button; its row keeps the '
-        'layout in place', (tester) async {
+    testWidgets('the front door has no back button', (tester) async {
       useSize(tester, const Size(390, 844));
       await pump(tester, _Screen.login);
       expect(find.byIcon(AuthScaffold.backIcon), findsNothing);
-      // The header starts under the (empty) back-button row, like on
-      // sign-up.
-      expect(
-        tester.getTopLeft(find.byType(AuthHeader)).dy,
-        greaterThanOrEqualTo(AuthLayout.backButtonSize),
-      );
+      expect(find.byType(AuthHeader), findsOneWidget);
     });
 
     testWidgets('the eye shows and hides the password', (tester) async {

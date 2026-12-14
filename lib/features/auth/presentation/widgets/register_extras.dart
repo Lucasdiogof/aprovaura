@@ -20,7 +20,7 @@ class RegisterExtras extends StatelessWidget {
     required this.showLegalError,
     this.legalFailed = false,
     this.onRetryLegal,
-    this.alwaysShowReferral = false,
+    this.legalLoading = false,
     super.key,
   });
 
@@ -33,8 +33,8 @@ class RegisterExtras extends StatelessWidget {
   final bool legalFailed;
   final VoidCallback? onRetryLegal;
 
-  /// Mostra o campo de professor mesmo sem professor ativo (aviso em vez de lista).
-  final bool alwaysShowReferral;
+  /// Documentos ainda sendo buscados: a linha dos termos já aparece, sem links.
+  final bool legalLoading;
 
   Future<void> _open(String url) =>
       launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
@@ -42,106 +42,72 @@ class RegisterExtras extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final palette = AuthPalette.of(context);
+    final kinds = legalLoading
+        ? const ['terms', 'privacy']
+        : [for (final d in legalDocs) d.kind];
     return BlocBuilder<PartnerPickerCubit, PartnerPickerState>(
       bloc: picker,
       builder: (context, s) {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            if (alwaysShowReferral && s.anyPartner != true) ...[
-              Text(
-                strings.referralLabel,
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                  color: palette.label,
-                ),
+            Text(
+              strings.referralLabel,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: palette.label,
               ),
-              const SizedBox(height: 6),
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 14,
-                  vertical: 14,
-                ),
-                decoration: BoxDecoration(
-                  border: Border.all(color: palette.cardBorder),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      s.anyPartner == false
-                          ? strings.referralNoneAvailable
-                          : (s.failed ? strings.referralLoadFailed : '…'),
-                      style: TextStyle(color: palette.subtitle),
-                    ),
-                    // Erro de conexão NÃO é "lista vazia": oferece tentar de novo.
-                    if (s.anyPartner == null && s.failed)
-                      TextButton(
-                        onPressed: picker.load,
-                        child: Text(strings.retry),
-                      ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 14),
-            ],
-            if (s.anyPartner == true) ...[
-              Text(
-                strings.referralLabel,
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                  color: palette.label,
-                ),
-              ),
-              const SizedBox(height: 6),
-              Semantics(
-                button: true,
-                label: strings.referralLabel,
-                child: InkWell(
-                  borderRadius: BorderRadius.circular(12),
-                  onTap: () async {
-                    final result = await showPartnerPickerSheet(
-                      context,
-                      cubit: picker,
-                      strings: strings,
-                      allowNone: true,
-                    );
-                    if (result != null) picker.select(result.partner);
-                  },
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
-                      vertical: 14,
-                    ),
-                    decoration: BoxDecoration(
-                      border: Border.all(color: palette.cardBorder),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            s.selected?.displayName ?? strings.referralNone,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(color: palette.label),
-                          ),
+            ),
+            const SizedBox(height: 6),
+            // Campo fixo: enquanto carrega, se a consulta falhar ou não houver
+            // professor ativo, só existe a opção "não fui indicado".
+            Semantics(
+              button: s.anyPartner == true,
+              label: strings.referralLabel,
+              child: InkWell(
+                borderRadius: BorderRadius.circular(12),
+                onTap: s.anyPartner == true
+                    ? () async {
+                        final result = await showPartnerPickerSheet(
+                          context,
+                          cubit: picker,
+                          strings: strings,
+                          allowNone: true,
+                        );
+                        if (result != null) picker.select(result.partner);
+                      }
+                    : null,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 14,
+                    vertical: 14,
+                  ),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: palette.cardBorder),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Text(
+                          s.selected?.displayName ?? strings.referralNone,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: palette.label),
                         ),
+                      ),
+                      if (s.anyPartner == true)
                         Icon(
                           Icons.unfold_more_rounded,
                           color: palette.subtitle,
                         ),
-                      ],
-                    ),
+                    ],
                   ),
                 ),
               ),
-              const SizedBox(height: 14),
-            ],
+            ),
+            const SizedBox(height: 14),
             if (legalFailed) ...[
               Text(
                 strings.legalLoadFailed,
@@ -152,7 +118,7 @@ class RegisterExtras extends StatelessWidget {
               ),
               TextButton(onPressed: onRetryLegal, child: Text(strings.retry)),
             ],
-            if (legalDocs.isNotEmpty) ...[
+            if (legalLoading || legalDocs.isNotEmpty) ...[
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -167,7 +133,7 @@ class RegisterExtras extends StatelessWidget {
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
                           Text(
-                            legalDocs.length > 1
+                            kinds.length > 1
                                 ? strings.legalPrefixPlural
                                 : strings.legalPrefix,
                             style: TextStyle(
@@ -175,7 +141,7 @@ class RegisterExtras extends StatelessWidget {
                               color: palette.subtitle,
                             ),
                           ),
-                          for (var i = 0; i < legalDocs.length; i++) ...[
+                          for (var i = 0; i < kinds.length; i++) ...[
                             if (i > 0)
                               Text(
                                 strings.legalAnd,
@@ -185,9 +151,11 @@ class RegisterExtras extends StatelessWidget {
                                 ),
                               ),
                             InkWell(
-                              onTap: () => _open(legalDocs[i].url),
+                              onTap: legalLoading
+                                  ? null
+                                  : () => _open(legalDocs[i].url),
                               child: Text(
-                                strings.legalName(legalDocs[i].kind),
+                                strings.legalName(kinds[i]),
                                 style: TextStyle(
                                   fontSize: 13,
                                   fontWeight: FontWeight.w600,

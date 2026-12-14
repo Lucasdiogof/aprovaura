@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:aura/core/di/injection_container.dart';
@@ -331,7 +332,8 @@ void main() {
     // Chip row (70) + section margin (6) + padding (12) + outline (1) + a
     // line's own top: the title sits just under the chips, no gap.
     final title = tester.getTopLeft(find.text('Tecnologia da informação').last);
-    expect(title.dy, inInclusiveRange(85, 95));
+    final header = tester.getBottomLeft(find.byType(ModernAppBar)).dy;
+    expect(title.dy - header, inInclusiveRange(85, 95));
   });
 
   testWidgets('always opens on Todas at the top; the last used filter is the '

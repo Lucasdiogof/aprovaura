@@ -42,7 +42,7 @@ class AppLogo extends StatelessWidget {
   // the image is decoded: without it, the first frame lays out at height 0
   // and everything under the logo jumps (or an AnimatedSize around it
   // grows) once the image arrives.
-  static const _markAspect = 512 / 398;
+  static const _markAspect = 1.1636;
   static const _textAspect = 1400 / 301;
 
   /// Upper bound for the wordmark's width; null for [AppLogo.mark].

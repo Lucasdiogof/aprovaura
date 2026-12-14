@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:aura/shared/widgets/app_back_button.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
@@ -92,12 +93,8 @@ class _OnboardingView extends StatelessWidget {
                   Row(
                     children: [
                       if (state.step > 0)
-                        IconButton(
+                        AppBackButton(
                           onPressed: context.read<OnboardingCubit>().back,
-                          icon: Icon(
-                            Icons.arrow_back,
-                            color: context.colors.primary,
-                          ),
                         ),
                       Expanded(
                         child: Text(

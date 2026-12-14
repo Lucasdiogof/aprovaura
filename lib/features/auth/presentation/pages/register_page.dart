@@ -250,11 +250,9 @@ class _RegisterPageState extends State<RegisterPage> {
                 BlocBuilder<UsernameCheckCubit, UsernameCheckState>(
                   builder: (context, usernameState) => AuthScaffold(
                     showBackButton: true,
+                    layout: RegisterForm.layout,
                     children: [
-                      AuthHeader(
-                        layout: RegisterForm.layout,
-                        subtitle: t.registerSubtitle,
-                      ),
+                      AuthHeader(layout: RegisterForm.layout, subtitle: ''),
                       AuthCard(
                         layout: RegisterForm.layout,
                         child: RegisterForm(
@@ -298,6 +296,7 @@ class _RegisterPageState extends State<RegisterPage> {
                                 setState(() => _legalAccepted = v),
                             showLegalError: formState.submitted,
                             legalFailed: _legalFailed,
+                            legalLoading: _legalLoading,
                             onRetryLegal: _loadLegal,
                           ),
                         ),

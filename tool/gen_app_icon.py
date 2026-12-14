@@ -1,116 +1,98 @@
-"""Gera SOMENTE os fontes do ícone de instalação (launcher) do Aprovaura.
-
-Símbolo = o "A" oficial (aprovaura-brand/01-icone-simbolo-A.webp), sem
-alteração de cor/forma; só escala e posição mudam. Fundo = degradê sutil em
-tons escuros da identidade (violeta -> azul-noite -> petróleo).
-
-Saídas (lib/assets/branding):
-  aprovaura_app_icon_1024.png         iOS/legado: opaco, sem cantos (o SO mascara)
-  aprovaura_adaptive_foreground.png   Android: só o A, transparente, na safe zone
-  aprovaura_adaptive_background.png   Android: degradê
-Depois: dart run flutter_launcher_icons
-
-Uso: python tool/gen_app_icon.py [caminho/01-icone-simbolo-A.webp]
-"""
+"""Gera os ícones do Aprovaura a partir do ícone oficial (tool/assets/app_icon_source.webp: quadrado arredondado
+com contorno branco ao redor). Remove o contorno branco e produz:
+  lib/assets/branding/aprovaura_app_icon_1024.png         iOS/legado: opaco, quadrado cheio (o SO aplica a máscara)
+  lib/assets/branding/aprovaura_adaptive_foreground.png   Android adaptive: ícone na safe zone, borda esmaecida
+  lib/assets/branding/aprovaura_adaptive_background.png   Android adaptive: o mesmo ícone ampliado
+  lib/assets/branding/aprovaura_mark.png                  monograma in-app (quadrado arredondado, cantos transparentes)
+  lib/assets/branding/aprovaura_logo_{dark,light}.png     símbolo + wordmark (1400x384)
+  web/favicon.png, web/icons/Icon-*.png
+Depois: dart run flutter_launcher_icons   (mipmaps Android e AppIcon iOS)
+Uso: python tool/gen_app_icon.py [caminho/icone.webp]"""
 import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
+from scipy import ndimage as ndi
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'lib' / 'assets' / 'branding'
-SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'aprovaura-brand' / '01-icone-simbolo-A.webp'
+B = ROOT / 'lib' / 'assets' / 'branding'
+SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'tool' / 'assets' / 'app_icon_source.webp'
 N = 1024
-SAFE_R = 33 / 108 * N  # círculo seguro adaptive: 66dp de 108dp = 313px
-FG_R = 330             # raio máx. do A (só pontas da estrela/anel passam de 313); máscara circular visível = 72dp (raio 341)
-IOS_W = 0.80           # largura do A no ícone iOS (antes 0.70)
 
+im = Image.open(SRC).convert('RGB')
+a = np.array(im).astype(int)
+white = a.min(axis=2) >= 235
+lab, _ = ndi.label(white)
+edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+mask = ndi.binary_fill_holes(~np.isin(lab, list(edge)))
+solid = ndi.binary_erosion(mask, iterations=4)  # sem o halo claro da borda
+ys, xs = np.nonzero(solid)
+x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
 
-def load_symbol():
-    arr = np.array(Image.open(SRC).convert('RGBA'))
-    arr[arr[..., 3] <= 4] = 0
-    ys, xs = np.nonzero(arr[..., 3] > 4)
-    return arr[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+# quadrado cheio: pixels fora do ícone recebem o vizinho válido mais próximo (só aparece nos cantos)
+idx = ndi.distance_transform_edt(~solid, return_distances=False, return_indices=True)
+filled = np.array(im)[idx[0], idx[1]]
+full = Image.fromarray(filled.astype('uint8'))
+inset = 0.035
+w = full.width
+full_sq = full.crop((int(w * inset), int(w * inset), int(w * (1 - inset)), int(w * (1 - inset)))).resize((N, N), Image.LANCZOS)
+full_sq.save(B / 'aprovaura_app_icon_1024.png')
 
+# adaptive: fundo = degradê liso com as cores das bordas do ícone; frente = ícone a 66% fundido no fundo
+arr = np.array(full_sq).astype(float)
+c = lambda y, x: arr[y:y + 40, x:x + 40].reshape(-1, 3).mean(0)
+tl, tr, bl, br = c(0, 0), c(0, N - 40), c(N - 40, 0), c(N - 40, N - 40)
+u = np.linspace(0, 1, N)[None, :, None]; v = np.linspace(0, 1, N)[:, None, None]
+grad = (tl * (1 - u) + tr * u) * (1 - v) + (bl * (1 - u) + br * u) * v
+Image.fromarray(grad.astype('uint8')).save(B / 'aprovaura_adaptive_background.png')
+s = int(N * 0.66)
+fg = Image.new('RGBA', (N, N), (0, 0, 0, 0))
+tile = full_sq.resize((s, s), Image.LANCZOS).convert('RGBA')
+feather = int(s * 0.10)
+m = Image.new('L', (s, s), 0)
+m.paste(255, (feather, feather, s - feather, s - feather))
+tile.putalpha(m.filter(ImageFilter.GaussianBlur(feather / 2)))
+fg.alpha_composite(tile, ((N - s) // 2, (N - s) // 2))
+fg.save(B / 'aprovaura_adaptive_foreground.png')
 
-def hull(pts):
-    pts = sorted(set(map(tuple, pts)))
-    def half(p):
-        h = []
-        for q in p:
-            while len(h) >= 2 and (h[-1][0]-h[-2][0])*(q[1]-h[-2][1]) - (h[-1][1]-h[-2][1])*(q[0]-h[-2][0]) <= 0:
-                h.pop()
-            h.append(q)
-        return h[:-1]
-    return np.array(half(pts) + half(pts[::-1]), float)
+# monograma: só o A + anel, sem o fundo (transparente), mantendo a proporção
+import sys as _s; _s.path.insert(0, str(ROOT / 'tool'))
+from app_icon_matte import matte
+mark = matte(SRC)
+mw = 512; mark512 = mark.resize((mw, round(mark.height * mw / mark.width)), Image.LANCZOS)
+mark512.save(B / 'aprovaura_mark.png')
+print('mark aspect', mark.width / mark.height)
 
+# splash nativa: o A centralizado em tela quadrada
+def square(img, size, fill=0.78):
+    w = int(size * fill); h = round(img.height * w / img.width)
+    if h > size * fill: h = int(size * fill); w = round(img.width * h / img.height)
+    c = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+    c.alpha_composite(img.resize((w, h), Image.LANCZOS), ((size - w) // 2, (size - h) // 2))
+    return c
+for d, sz in (('mdpi', 96), ('hdpi', 144), ('xhdpi', 192), ('xxhdpi', 288), ('xxxhdpi', 384)):
+    square(mark, sz, 1.0).save(ROOT / 'android/app/src/main/res' / f'drawable-{d}' / 'launch_logo.png')
+for n, sz in (('LaunchImage', 96), ('LaunchImage@2x', 192), ('LaunchImage@3x', 288)):
+    square(mark, sz, 1.0).save(ROOT / 'ios/Runner/Assets.xcassets/LaunchImage.imageset' / f'{n}.png')
 
-def centers(sym):
-    """Centro óptico (bbox+centróide) e centro do menor círculo envolvente."""
-    a = sym[..., 3].astype(float)
-    ys, xs = np.nonzero(a > 32)
-    bbox_c = np.array([(xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2])
-    w = a.sum()
-    cen = np.array([(a.sum(0) * np.arange(a.shape[1])).sum() / w,
-                    (a.sum(1) * np.arange(a.shape[0])).sum() / w])
-    optical = (bbox_c + cen) / 2
-    # casco convexo de pontos amostrados + descida para o círculo mínimo
-    sel = [(int(xs[ys == y].min()), int(y)) for y in np.unique(ys)] + [(int(xs[ys == y].max()), int(y)) for y in np.unique(ys)]  # extremos por linha: casco exato
-    h = hull(sel)
-    c = bbox_c.copy()
-    for i in range(4000):
-        d = np.hypot(*(h - c).T)
-        c += (h[d.argmax()] - c) * 0.5 * (1 - i / 4000)
-    return optical, c, h
+# lockup: símbolo + wordmark
+for tone in ('dark', 'light'):
+    wm = Image.open(B / f'aprovaura_wordmark_{tone}.png').convert('RGBA')
+    H = 384; icon = mark.resize((round(mark.width * H / mark.height), H), Image.LANCZOS)
+    gap = 44; tw = 1400 - icon.width - gap
+    wm = wm.resize((tw, round(wm.height * tw / wm.width)), Image.LANCZOS)
+    canvas = Image.new('RGBA', (1400, H), (0, 0, 0, 0))
+    canvas.alpha_composite(icon, (0, 0)); canvas.alpha_composite(wm, (icon.width + gap, (H - wm.height) // 2))
+    canvas.save(B / f'aprovaura_logo_{tone}.png')
 
-
-def place(sym, scale, center):
-    im = Image.fromarray(sym)
-    sized = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
-    off = (np.array([N / 2, N / 2]) - np.array(center) * scale).round().astype(int)
-    layer = Image.new('RGBA', (N, N), (0, 0, 0, 0))
-    layer.alpha_composite(sized, dest=(int(off[0]), int(off[1])))
-    return layer
-
-
-def gradient():
-    y, x = np.mgrid[0:N, 0:N] / (N - 1)
-    t = (x + y) / 2  # diagonal
-    stops = [(0.0, (0x24, 0x15, 0x4F)), (0.5, (0x10, 0x14, 0x33)), (1.0, (0x07, 0x1F, 0x30))]
-    img = np.zeros((N, N, 3))
-    for (t0, c0), (t1, c1) in zip(stops, stops[1:]):
-        m = (t >= t0) & (t <= t1)
-        k = ((t - t0) / (t1 - t0))[m][:, None]
-        img[m] = np.array(c0) * (1 - k) + np.array(c1) * k
-    glow = np.exp(-(((x - .5) ** 2 + (y - .52) ** 2) / 0.09))[..., None]  # halo suave atrás do A
-    img = img + glow * np.array([22, 14, 44])
-    return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), 'RGB')
-
-
-def main():
-    sym = load_symbol()
-    optical, mec, h = centers(sym)
-    bg = gradient()
-
-    # Android: centro = meio-termo óptico/círculo mínimo (equilíbrio visual sem desperdiçar safe zone)
-    c = (optical + mec) / 2
-    r = np.hypot(*(h - c).T).max()
-    scale = FG_R / r
-    fg = place(sym, scale, c)
-    fg.save(OUT / 'aprovaura_adaptive_foreground.png', optimize=True)
-    bg.save(OUT / 'aprovaura_adaptive_background.png', optimize=True)
-    print('android: A %.0fpx de %d (%.1f%%), raio máx %.0f / seguro %.0f' % (
-        sym.shape[1] * scale, N, sym.shape[1] * scale / N * 100, FG_R, SAFE_R))
-
-    # iOS: A maior, centro óptico, opaco
-    s = N * IOS_W / sym.shape[1]
-    layer = place(sym, s, optical)
-    master = bg.convert('RGBA')
-    master.alpha_composite(layer)
-    master.convert('RGB').save(OUT / 'aprovaura_app_icon_1024.png', optimize=True)
-    print('ios: A %.0fpx (%.0f%%)' % (sym.shape[1] * s, IOS_W * 100))
-
-
-if __name__ == '__main__':
-    main()
+# web
+(ROOT / 'web' / 'icons').mkdir(exist_ok=True)
+square(mark, 32, 1.0).save(ROOT / 'web' / 'favicon.png')
+for size in (192, 512):
+    full_sq.resize((size, size), Image.LANCZOS).save(ROOT / 'web' / 'icons' / f'Icon-{size}.png')
+    pad = Image.new('RGB', (size, size), tuple(int(v) for v in np.array(full_sq)[8, 8]))  # maskable: ícone a 80% na safe zone
+    t = full_sq.resize((int(size * 0.8), int(size * 0.8)), Image.LANCZOS)
+    pad.paste(t, ((size - t.width) // 2, (size - t.height) // 2))
+    pad.save(ROOT / 'web' / 'icons' / f'Icon-maskable-{size}.png')
+print('ok')

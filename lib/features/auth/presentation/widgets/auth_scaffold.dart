@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_backdrop.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_layout.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_palette.dart';
+import 'package:aura/shared/widgets/app_back_button.dart';
 
 /// Shared shell for the auth screens: the painted backdrop, safe area,
 /// scroll, and a single column capped at a comfortable width so the form
@@ -14,6 +15,9 @@ class AuthScaffold extends StatelessWidget {
   const AuthScaffold({
     required this.children,
     this.showBackButton = false,
+    this.layout = AuthLayout.regular,
+    this.onBack,
+    this.backAtTop = false,
     super.key,
   });
 
@@ -25,6 +29,21 @@ class AuthScaffold extends StatelessWidget {
   /// when there is really something to go back to -- it is normally the
   /// app's front door.
   final bool showBackButton;
+
+  /// Replaces the default pop (e.g. to leave a flow reached by `go`).
+  final VoidCallback? onBack;
+
+  /// Puts the back button at the top of the page instead of beside the wordmark.
+  final bool backAtTop;
+
+  /// Decides where the back button sits: centred on the wordmark.
+  final AuthLayout layout;
+
+  double get _backTop => backAtTop
+      ? 24
+      : layout.markTop +
+            AuthLayout.wordmarkWidth * 301 / 1400 / 2 -
+            AuthLayout.backButtonSize / 2;
 
   static const backIcon = Icons.arrow_back_ios_new_rounded;
 
@@ -62,20 +81,26 @@ class AuthScaffold extends StatelessWidget {
                       constraints: const BoxConstraints(
                         maxWidth: AuthLayout.maxContentWidth,
                       ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                      child: Stack(
                         children: [
-                          SizedBox(
-                            height: AuthLayout.backButtonSize,
-                            child: Align(
-                              alignment: Alignment.centerLeft,
-                              child: showBackButton
-                                  ? const _BackButton()
-                                  : null,
+                          ConstrainedBox(
+                            // The back button must stay inside the Stack's
+                            // bounds to be tappable.
+                            constraints: BoxConstraints(
+                              minHeight: _backTop + AuthLayout.backButtonSize,
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: children,
                             ),
                           ),
-                          ...children,
+                          if (showBackButton)
+                            Positioned(
+                              left: 0,
+                              top: _backTop,
+                              child: _BackButton(onBack),
+                            ),
                         ],
                       ),
                     ),
@@ -92,31 +117,11 @@ class AuthScaffold extends StatelessWidget {
 
 /// A small round button with a chevron, as in the reference.
 class _BackButton extends StatelessWidget {
-  const _BackButton();
+  const _BackButton(this.onBack);
+
+  final VoidCallback? onBack;
 
   @override
-  Widget build(BuildContext context) {
-    final palette = AuthPalette.of(context);
-    final label = MaterialLocalizations.of(context).backButtonTooltip;
-    return Semantics(
-      button: true,
-      label: label,
-      child: Material(
-        color: palette.backFill,
-        shape: CircleBorder(side: BorderSide(color: palette.backBorder)),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: () => Navigator.of(context).maybePop(),
-          child: SizedBox.square(
-            dimension: AuthLayout.backButtonSize,
-            child: Icon(
-              AuthScaffold.backIcon,
-              size: 15,
-              color: palette.backIcon,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) =>
+      AppBackButton(onPressed: onBack, size: AuthLayout.backButtonSize);
 }

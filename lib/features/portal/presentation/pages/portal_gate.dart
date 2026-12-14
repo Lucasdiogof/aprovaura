@@ -16,7 +16,6 @@ import 'package:aura/features/portal/data/portal_api.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/features/portal/presentation/widgets/account_menu.dart';
 import 'package:aura/features/portal/presentation/widgets/portal_widgets.dart';
-import 'package:aura/shared/widgets/app_logo.dart';
 
 enum PortalRole { loading, admin, partner, denied, error }
 
@@ -573,8 +572,6 @@ class PortalShell extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(24, 20, 20, 8),
               child: Row(
                 children: [
-                  const AppLogo.mark(size: 30),
-                  const SizedBox(width: 10),
                   Expanded(
                     child: Text(
                       'AprovAura',
