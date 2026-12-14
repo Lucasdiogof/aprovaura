@@ -1,0 +1,4289 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "F-auditoria-01",
+ "frente": "flashcards-auditoria",
+ "produced_by": "claude",
+ "produced_at": "2026-12-14T12:00:00-03:00",
+ "records": [
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c19a977-0001",
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é auditoria?",
+   "back_md": "Exame independente de informações para emitir opinião ou avaliação.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c19a977-0002",
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é auditoria interna?",
+   "back_md": "Atividade realizada por área da própria organização para avaliar e melhorar controles.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "interna"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c19a977-0003",
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é auditoria externa?",
+   "back_md": "Exame feito por auditor independente da entidade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "externa"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c19a977-0004",
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é auditoria de conformidade?",
+   "back_md": "Verifica o cumprimento de leis e normas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "conformidade"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c19a977-0005",
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é auditoria operacional?",
+   "back_md": "Avalia economicidade, eficiência, eficácia e efetividade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "operacional"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-0b3f60c1-0001",
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é materialidade?",
+   "back_md": "Valor ou natureza que, se omitido, pode influenciar decisões dos usuários.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "materialidade"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-0b3f60c1-0002",
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é risco de auditoria?",
+   "back_md": "Possibilidade de emitir opinião inadequada.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "risco"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-0b3f60c1-0003",
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "Quais os componentes do risco de auditoria?",
+   "back_md": "Risco inerente, de controle e de detecção.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "componentes"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-0b3f60c1-0004",
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é o planejamento de auditoria?",
+   "back_md": "Definição da estratégia, do escopo e dos procedimentos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "planejamento"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-0b3f60c1-0005",
+   "catalog_node_id": "0b3f60c1-ac72-8952-ec0a-d44726fe199d",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é risco inerente?",
+   "back_md": "Suscetibilidade a distorção antes dos controles.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "inerente"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-59854817-0001",
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é evidência de auditoria?",
+   "back_md": "Informação que sustenta as conclusões do auditor.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "evidencia"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-59854817-0002",
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "Quais características tem a boa evidência?",
+   "back_md": "Suficiência e adequação.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "caracteristicas"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-59854817-0003",
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que são papéis de trabalho?",
+   "back_md": "Registros dos procedimentos, evidências e conclusões.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "papeis"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-59854817-0004",
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é a inspeção?",
+   "back_md": "Exame de documentos, registros ou ativos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "inspecao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-59854817-0005",
+   "catalog_node_id": "59854817-0ec3-eeef-1ce7-4c737ca3e3f5",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é a confirmação externa?",
+   "back_md": "Resposta de terceiros sobre saldos ou transações.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "confirmacao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c94d7ed-0001",
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é o relatório de auditoria?",
+   "back_md": "Documento que comunica o resultado e a opinião do auditor.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "relatorio"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c94d7ed-0002",
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é uma opinião não modificada?",
+   "back_md": "Conclusão de que as demonstrações estão apropriadas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "nao-modificada"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c94d7ed-0003",
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é uma opinião com ressalva?",
+   "back_md": "Distorção relevante, mas não generalizada.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "ressalva"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c94d7ed-0004",
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é uma opinião adversa?",
+   "back_md": "Distorção relevante e generalizada.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "adversa"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-1c94d7ed-0005",
+   "catalog_node_id": "1c94d7ed-c0e9-b0e1-372f-39d92814ae01",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é a abstenção de opinião?",
+   "back_md": "Impossibilidade de obter evidência suficiente.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "abstencao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-a2dbd7a7-0001",
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é controle interno?",
+   "back_md": "Processo para dar segurança razoável quanto aos objetivos da organização.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-a2dbd7a7-0002",
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é o COSO?",
+   "back_md": "Estrutura de referência para controles internos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "coso"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-a2dbd7a7-0003",
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é segregação de funções?",
+   "back_md": "Separação de responsabilidades para reduzir fraude e erro.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "segregacao"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-a2dbd7a7-0004",
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é um controle preventivo?",
+   "back_md": "Atua antes da ocorrência do problema.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "preventivo"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-auditoria-a2dbd7a7-0005",
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "subject": "auditoria",
+   "kind": "conceito",
+   "front_md": "O que é um controle detectivo?",
+   "back_md": "Identifica problemas após sua ocorrência.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "detectivo"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-521c2c55-0001",
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o Sistema Financeiro Nacional?",
+   "back_md": "Conjunto de instituições e instrumentos que intermedeiam recursos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-521c2c55-0002",
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "Quem é o órgão normativo máximo do SFN?",
+   "back_md": "O Conselho Monetário Nacional.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cmn"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-521c2c55-0003",
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "Qual a função do Banco Central?",
+   "back_md": "Executar a política monetária e supervisionar o sistema.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "bacen"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-521c2c55-0004",
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que faz a CVM?",
+   "back_md": "Regula e fiscaliza o mercado de valores mobiliários.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cvm"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-521c2c55-0005",
+   "catalog_node_id": "521c2c55-6d59-65f4-6012-720ddd98e8c8",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que são instituições financeiras?",
+   "back_md": "Entidades que captam e aplicam recursos, como os bancos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "instituicoes"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-552db5a7-0001",
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é uma conta corrente?",
+   "back_md": "Conta de depósito à vista, para movimentação.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "corrente"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-552db5a7-0002",
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o CDB?",
+   "back_md": "Certificado de depósito bancário, título de renda fixa emitido por bancos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cdb"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-552db5a7-0003",
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é a poupança?",
+   "back_md": "Aplicação com rendimento regulado.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "poupanca"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-552db5a7-0004",
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o Pix?",
+   "back_md": "Sistema de pagamentos instantâneos do Banco Central.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "pix"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-552db5a7-0005",
+   "catalog_node_id": "552db5a7-3581-b963-438f-c014ea4df64c",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é um cartão de crédito?",
+   "back_md": "Meio de pagamento com limite e fatura.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cartao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-2858ba7e-0001",
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o mercado de capitais?",
+   "back_md": "Mercado de títulos de longo prazo, como ações.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "capitais"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-2858ba7e-0002",
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é uma ação?",
+   "back_md": "Fração do capital de uma sociedade anônima.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "acao"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-2858ba7e-0003",
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é uma debênture?",
+   "back_md": "Título de dívida emitido por empresas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "debenture"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-2858ba7e-0004",
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o mercado de câmbio?",
+   "back_md": "Ambiente de compra e venda de moedas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cambio"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-2858ba7e-0005",
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é a B3?",
+   "back_md": "A bolsa de valores brasileira.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "b3"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-faaf1fdd-0001",
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é lavagem de dinheiro?",
+   "back_md": "Processo para dar aparência lícita a recursos de origem ilícita.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-faaf1fdd-0002",
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "Quais as etapas da lavagem?",
+   "back_md": "Colocação, ocultação e integração.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "etapas"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-faaf1fdd-0003",
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o COAF?",
+   "back_md": "Órgão que recebe e analisa comunicações sobre atividades suspeitas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "coaf"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-faaf1fdd-0004",
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é o KYC?",
+   "back_md": "Conheça seu cliente: identificação e conhecimento do perfil do cliente.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "kyc"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-conhecimentos_bancarios-faaf1fdd-0005",
+   "catalog_node_id": "faaf1fdd-f1ac-e674-30f4-0edd2e6ba598",
+   "subject": "conhecimentos_bancarios",
+   "kind": "conceito",
+   "front_md": "O que é compliance?",
+   "back_md": "Conformidade com normas e políticas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "compliance"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8b4ead86-0001",
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é custo?",
+   "back_md": "Gasto relacionado à produção de bens ou serviços.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "custo"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8b4ead86-0002",
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é despesa?",
+   "back_md": "Gasto necessário à obtenção de receitas, fora da produção.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "despesa"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8b4ead86-0003",
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é custo direto?",
+   "back_md": "Custo apropriado diretamente ao produto.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "direto"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8b4ead86-0004",
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é custo indireto?",
+   "back_md": "Custo que exige rateio.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "indireto"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8b4ead86-0005",
+   "catalog_node_id": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é custo fixo?",
+   "back_md": "Custo que não varia com o volume.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "fixo"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-5d397edc-0001",
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o custeio por absorção?",
+   "back_md": "Aloca todos os custos de produção aos produtos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "absorcao"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-5d397edc-0002",
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o custeio variável?",
+   "back_md": "Aloca apenas custos variáveis aos produtos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "variavel"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-5d397edc-0003",
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O custeio por absorção é aceito para fins fiscais e societários?",
+   "back_md": "Sim, é o método utilizado.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "aceito"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-5d397edc-0004",
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é a margem de contribuição?",
+   "back_md": "Receita menos custos e despesas variáveis.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "margem"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-5d397edc-0005",
+   "catalog_node_id": "5d397edc-26fa-e9d4-7a5a-fbfa7fcf14d7",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que diferencia os dois métodos?",
+   "back_md": "O tratamento dos custos fixos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "diferenca"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8f364ac3-0001",
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o ponto de equilíbrio?",
+   "back_md": "Volume em que receita e custos totais se igualam.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "pe"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8f364ac3-0002",
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "Como se calcula o ponto de equilíbrio contábil?",
+   "back_md": "Custos fixos divididos pela margem de contribuição unitária.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "calculo"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8f364ac3-0003",
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é margem de contribuição unitária?",
+   "back_md": "Preço unitário menos custos e despesas variáveis unitários.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "mcu"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8f364ac3-0004",
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é a margem de segurança?",
+   "back_md": "Diferença entre a venda atual e o ponto de equilíbrio.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "seguranca"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-8f364ac3-0005",
+   "catalog_node_id": "8f364ac3-6ea5-3e84-7fd5-cf9e4565bd61",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o ponto de equilíbrio econômico?",
+   "back_md": "Inclui o lucro desejado.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "economico"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-c0bd84d6-0001",
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o custeio ABC?",
+   "back_md": "Aloca custos às atividades e depois aos produtos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "abc"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-c0bd84d6-0002",
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é um direcionador de custos?",
+   "back_md": "Fator que causa o custo de uma atividade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "direcionador"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-c0bd84d6-0003",
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o custo-padrão?",
+   "back_md": "Custo predeterminado, usado como referência.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "padrao"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-c0bd84d6-0004",
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é a variação de custo-padrão?",
+   "back_md": "Diferença entre custo real e padrão.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "variacao"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_custos-c0bd84d6-0005",
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "subject": "contabilidade_custos",
+   "kind": "conceito",
+   "front_md": "O que é o custeio por atividades?",
+   "back_md": "Outra denominação do custeio ABC.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "atividades"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-3a284858-0001",
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é patrimônio?",
+   "back_md": "Conjunto de bens, direitos e obrigações.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "patrimonio"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-3a284858-0002",
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "Qual a equação fundamental?",
+   "back_md": "Ativo = passivo + patrimônio líquido.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "equacao"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-3a284858-0003",
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o ativo?",
+   "back_md": "Recursos controlados com expectativa de benefícios futuros.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "ativo"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-3a284858-0004",
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o passivo?",
+   "back_md": "Obrigações presentes decorrentes de eventos passados.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "passivo"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-3a284858-0005",
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o patrimônio líquido?",
+   "back_md": "Resíduo do ativo após deduzir o passivo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "pl"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-91a6a5a8-0001",
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o método das partidas dobradas?",
+   "back_md": "Todo débito tem crédito de igual valor.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "partidas"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-91a6a5a8-0002",
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o razão?",
+   "back_md": "Livro que reúne os lançamentos por conta.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "razao"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-91a6a5a8-0003",
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o livro diário?",
+   "back_md": "Registra cronologicamente os fatos contábeis.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "diario"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-91a6a5a8-0004",
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é um débito?",
+   "back_md": "Lançamento no lado esquerdo da conta.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "debito"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-91a6a5a8-0005",
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o plano de contas?",
+   "back_md": "Lista de contas utilizadas pela entidade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "plano"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-344c34d9-0001",
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o estoque?",
+   "back_md": "Bens destinados à venda ou à produção.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "estoque"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-344c34d9-0002",
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "Qual a fórmula do CMV?",
+   "back_md": "Estoque inicial mais compras menos estoque final.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "cmv"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-344c34d9-0003",
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o PEPS?",
+   "back_md": "Primeiro a entrar, primeiro a sair.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "peps"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-344c34d9-0004",
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o custo médio ponderado?",
+   "back_md": "Média dos custos dos itens em estoque.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "medio"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-344c34d9-0005",
+   "catalog_node_id": "344c34d9-28f6-f111-6a87-9127faf10923",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o inventário permanente?",
+   "back_md": "Controle contínuo das entradas e saídas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "permanente"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-8eb3fe6e-0001",
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "Quais as principais demonstrações contábeis?",
+   "back_md": "Balanço patrimonial, DRE, DFC e DMPL.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "principais"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-8eb3fe6e-0002",
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o balanço patrimonial?",
+   "back_md": "Posição do patrimônio em determinada data.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "bp"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-8eb3fe6e-0003",
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a DRE?",
+   "back_md": "Demonstração do resultado do exercício.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "dre"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-8eb3fe6e-0004",
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a DFC?",
+   "back_md": "Demonstração dos fluxos de caixa.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "dfc"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-8eb3fe6e-0005",
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a DMPL?",
+   "back_md": "Demonstração das mutações do patrimônio líquido.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "dmpl"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0001",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é depreciação?",
+   "back_md": "Redução do valor de um ativo pelo uso ou obsolescência.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "depreciacao"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0002",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o ativo imobilizado?",
+   "back_md": "Bens tangíveis de uso duradouro na atividade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "imobilizado"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0003",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a vida útil?",
+   "back_md": "Período esperado de uso do ativo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "vida-util"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0004",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o valor residual?",
+   "back_md": "Valor estimado ao fim da vida útil.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "residual"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0005",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o método linear?",
+   "back_md": "Distribui a depreciação de forma igual em cada período.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "linear"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0006",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a exaustão?",
+   "back_md": "Redução do valor de recursos naturais.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "exaustao"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-ef1c0788-0007",
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a amortização?",
+   "back_md": "Redução do valor de ativos intangíveis.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "amortizacao"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-17cf44dd-0001",
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a análise por índices?",
+   "back_md": "Uso de razões entre contas para avaliar a entidade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-17cf44dd-0002",
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a liquidez corrente?",
+   "back_md": "Ativo circulante dividido pelo passivo circulante.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "liquidez"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-17cf44dd-0003",
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é o endividamento?",
+   "back_md": "Relação entre capitais de terceiros e o total.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "endividamento"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-17cf44dd-0004",
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a rentabilidade?",
+   "back_md": "Retorno obtido sobre investimento ou vendas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "rentabilidade"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_geral-17cf44dd-0005",
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "subject": "contabilidade_geral",
+   "kind": "conceito",
+   "front_md": "O que é a análise vertical?",
+   "back_md": "Participação de cada conta em uma base.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "vertical"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-b069411c-0001",
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a contabilidade pública?",
+   "back_md": "Contabilidade aplicada ao setor público.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-b069411c-0002",
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "A que se aplica a contabilidade pública?",
+   "back_md": "Aos entes e entidades do setor público.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "campo"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-b069411c-0003",
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a NBC TSP?",
+   "back_md": "Normas brasileiras de contabilidade aplicadas ao setor público.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "nbc"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-b069411c-0004",
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o regime de competência no setor público?",
+   "back_md": "Reconhecimento de fatos no momento em que ocorrem.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "competencia"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-b069411c-0005",
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o princípio da oportunidade?",
+   "back_md": "Registro tempestivo dos fatos.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "oportunidade"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-20346976-0001",
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a receita orçamentária?",
+   "back_md": "Receita prevista no orçamento.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-20346976-0002",
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a despesa orçamentária?",
+   "back_md": "Despesa fixada no orçamento.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "despesa"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-20346976-0003",
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "Quais estágios tem a despesa?",
+   "back_md": "Empenho, liquidação e pagamento.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "estagios"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-20346976-0004",
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que são restos a pagar?",
+   "back_md": "Despesas empenhadas e não pagas até o fim do exercício.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "restos"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-20346976-0005",
+   "catalog_node_id": "20346976-299c-a635-721e-117de8dc5e3b",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o superávit orçamentário?",
+   "back_md": "Receitas maiores que despesas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "superavit"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-385ad0cf-0001",
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que são variações patrimoniais?",
+   "back_md": "Alterações no patrimônio da entidade.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-385ad0cf-0002",
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a variação patrimonial aumentativa?",
+   "back_md": "Aumenta o patrimônio líquido.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "aumentativa"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-385ad0cf-0003",
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a variação patrimonial diminutiva?",
+   "back_md": "Diminui o patrimônio líquido.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "diminutiva"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-385ad0cf-0004",
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o resultado patrimonial?",
+   "back_md": "Diferença entre variações aumentativas e diminutivas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "resultado"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-385ad0cf-0005",
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é uma variação quantitativa?",
+   "back_md": "Altera o patrimônio líquido.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "quantitativa"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-1649b605-0001",
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "Quais demonstrações aplicam-se ao setor público?",
+   "back_md": "Balanço orçamentário, financeiro, patrimonial e DVP, entre outras.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "lista"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-1649b605-0002",
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o balanço orçamentário?",
+   "back_md": "Compara receita e despesa previstas e realizadas.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "orcamentario"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-1649b605-0003",
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o balanço financeiro?",
+   "back_md": "Mostra ingressos e dispêndios e saldos de caixa.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "financeiro"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-1649b605-0004",
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a DVP?",
+   "back_md": "Demonstração das variações patrimoniais.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "dvp"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-1649b605-0005",
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é o balanço patrimonial público?",
+   "back_md": "Mostra ativos, passivos e patrimônio líquido do ente.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "patrimonial"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-40e1d145-0001",
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a dívida pública?",
+   "back_md": "Obrigações financeiras do governo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "def"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-40e1d145-0002",
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a dívida ativa?",
+   "back_md": "Créditos do ente público, de natureza tributária ou não.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "ativa"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-40e1d145-0003",
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a dívida consolidada?",
+   "back_md": "Obrigações de longo prazo, conforme definições legais.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "consolidada"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-40e1d145-0004",
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que é a dívida flutuante?",
+   "back_md": "Obrigações de curto prazo.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "flutuante"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-contabilidade_publica-40e1d145-0005",
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "subject": "contabilidade_publica",
+   "kind": "conceito",
+   "front_md": "O que são bens públicos?",
+   "back_md": "Bens pertencentes ao poder público.",
+   "level": "intermediario",
+   "categories": [
+    "concurso"
+   ],
+   "tags": [
+    "bens"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  }
+ ]
+}
