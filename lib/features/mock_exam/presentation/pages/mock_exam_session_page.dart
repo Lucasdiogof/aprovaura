@@ -6,6 +6,7 @@ import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/core/loading/app_blocking_loading_cubit.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/app_language.dart';
+import 'package:aura/shared/widgets/speak_question_button.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
@@ -347,10 +348,23 @@ class _QuestionView extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              QuizProgress(
-                strings: MultipleChoiceStrings(language),
-                currentIndex: state.currentIndex,
-                totalCount: state.totalCount,
+              Row(
+                children: [
+                  Expanded(
+                    child: QuizProgress(
+                      strings: MultipleChoiceStrings(language),
+                      currentIndex: state.currentIndex,
+                      totalCount: state.totalCount,
+                    ),
+                  ),
+                  SpeakQuestionButton(
+                    questionId: item.questionId,
+                    answered: item.selectedIndex != null,
+                    prompt: item.prompt,
+                    options: item.options,
+                    language: language,
+                  ),
+                ],
               ),
               const SizedBox(height: AppSpacing.sm),
               Text(

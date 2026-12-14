@@ -33,6 +33,7 @@ import 'package:aura/features/questions/presentation/widgets/quiz_feedback.dart'
 import 'package:aura/features/questions/presentation/widgets/quiz_progress.dart';
 import 'package:aura/features/xp/domain/entities/user_xp.dart';
 import 'package:aura/shared/widgets/app_button.dart';
+import 'package:aura/shared/widgets/speak_question_button.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:aura/shared/l10n/aura_strings.dart';
 import 'package:aura/shared/widgets/aura/aura_glyph.dart';
@@ -260,6 +261,13 @@ class _QuestionView extends StatelessWidget {
                       currentIndex: state.currentIndex,
                       totalCount: state.total,
                     ),
+                  ),
+                  SpeakQuestionButton(
+                    questionId: question.id,
+                    prompt: question.prompt,
+                    options: question.options,
+                    language: strings.language,
+                    answered: state.hasAnswered,
                   ),
                   IconButton(
                     onPressed: () => _confirmReport(context),
