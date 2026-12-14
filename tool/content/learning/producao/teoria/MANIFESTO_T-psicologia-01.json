@@ -1,0 +1,122 @@
+{
+ "batch_id": "T-psicologia-01",
+ "planejadas": 2,
+ "produzidas": 2,
+ "itens": [
+  {
+   "source_id": "TPS01-psicologia-0001",
+   "slug": "psi-transtornos-criterios-classificacao",
+   "title": "Transtornos psicológicos: critérios e classificação",
+   "subject": "psicologia",
+   "catalog_node_id": "af99b8b0-a890-2f08-418b-34fa5287c10f",
+   "no": "Transtornos psicológicos: critérios e classificação",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 651,
+   "read_minutes": 5,
+   "referencias": 6,
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: APA — Lançamento do DSM-5-TR (março de 2022)",
+    "referencia parcial: World Psychiatry — DSM-5-TR: visão geral do que mudou (2022)",
+    "referencia parcial: World Psychiatry — Inovações e mudanças na classificação de transtornos mentais da CID-11 (2019)",
+    "referencia parcial: OMS — Novo manual de diagnóstico da CID-11 (8 de março de 2024)",
+    "referencia parcial: American Psychiatric Association. DSM-5-TR: Manual diagnóstico e estatístico de transtornos mentais",
+    "referencia parcial: Dalgalarrondo, P. Psicopatologia e semiologia dos transtornos mentais"
+   ]
+  },
+  {
+   "source_id": "TPS01-psicologia-0002",
+   "slug": "psi-terapias-tratamentos",
+   "title": "Terapias e tratamentos psicológicos",
+   "subject": "psicologia",
+   "catalog_node_id": "b8d4d55f-945d-850a-ee34-ab445400e794",
+   "no": "Terapias e tratamentos psicológicos",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 597,
+   "read_minutes": 4,
+   "referencias": 6,
+   "categories": [
+    "concurso",
+    "vestibular"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Medicina (Ribeirão Preto) — Psicoterapia: técnicas e abordagens (USP)",
+    "referencia parcial: Knapp, P.; Beck, A. T. — Fundamentos, modelos conceituais, aplicações e pesquisa da terapia cognitiva (Rev. Bras. Psiquiatria)",
+    "referencia parcial: Beck, J. — Introdução à terapia cognitivo-comportamental (capítulo, edisciplinas USP)",
+    "referencia parcial: Psicologia em Pesquisa (UFJF) — Terapia cognitivo-comportamental e ondas da terapia",
+    "referencia parcial: Cordioli, A. V.; Grevet, E. H. Psicoterapias: abordagens atuais",
+    "referencia parcial: Beck, J. Terapia cognitivo-comportamental: teoria e prática"
+   ]
+  }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 2,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-psicologia-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "psicologia": 2
+ },
+ "conferencia_numerica": {
+  "observacao": "Dois textos educativos: classificação de transtornos (DSM-5-TR e CID-11) e abordagens psicoterápicas. DSM, CID e artigos vistos por trechos de busca; critérios de cada transtorno não foram lidos nem reproduzidos. Texto com ressalva de que não substitui avaliação profissional. Nenhuma referência está marcada como verificada.",
+  "palavras_total": 1248,
+  "referencias": 12,
+  "urls_distintas": 9
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0.0041,
+  "intra_lote_par": [
+   "TPS01-psicologia-0001",
+   "TPS01-psicologia-0002"
+  ],
+  "contra_250_originais_max": 0.0027,
+  "contra_250_originais_par": [
+   "TPS01-psicologia-0002",
+   "L6-T-sociologia-compl-02"
+  ],
+  "contra_outros_lotes_max": 0.0054,
+  "contra_outros_lotes_par": [
+   "TPS01-psicologia-0002",
+   "TCR01-criminologia-0001"
+  ],
+  "outros_lotes_registros": 613,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Sem listas de critérios diagnósticos nem orientações de tratamento individual.",
+  "Texto de terapias descreve as abordagens e não compara eficácia."
+ ],
+ "referencias_nota": [
+  "12 citacoes em 9 enderecos distintos; 0 verificadas e 12 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "Descrições de Rogers, Skinner, Gestalt, psicodrama e sistêmica sem fonte lida.",
+  "Adoção da CID-11 no Brasil não verificada."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Conferir adoção da CID-11 no Brasil.",
+  "Conferir competências profissionais (prescrição) na regulamentação do CFP.",
+  "Obras clássicas não consultadas.",
+  "Revisão humana especializada ainda não realizada."
+ ],
+ "validacao_conjunta": {}
+}
