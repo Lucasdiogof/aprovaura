@@ -1,0 +1,84 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-sistemas_operacionais-01",
+ "frente": "teoria-sistemas-operacionais",
+ "produced_by": "claude",
+ "produced_at": "2026-12-13T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TSY01-sistemas_operacionais-0001",
+   "slug": "so-sistemas-arquivos",
+   "subject": "sistemas_operacionais",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Sistemas de arquivos",
+   "body_md": "## Sistemas de arquivos\n\nUm **sistema de arquivos** organiza, nomeia e armazena os dados em um dispositivo, e oferece ao usuário a abstração de **arquivos** e **diretórios**. Além dos dados, mantém **metadados**: tamanho, permissões, datas, localização dos blocos.\n\n## O VFS do Linux\n\nA documentação do kernel descreve o **Virtual File System (VFS)** como a camada que implementa as chamadas open, stat, read, write e chmod e permite que diferentes sistemas de arquivos coexistam. Seus objetos principais:\n\n- **Superblock:** representa um sistema de arquivos montado.\n- **Inode:** objeto do sistema de arquivos (arquivo regular, diretório, FIFO e outros), que guarda metadados e a localização dos dados.\n- **Dentry (entrada de diretório):** liga um **nome** a um inode e é guardada em cache. Um mesmo inode pode ser apontado por várias dentries, como acontece nos links físicos.\n- **File:** representa um arquivo aberto por um processo.\n\n## Alocação dos blocos\n\n- **Contígua:** blocos consecutivos; leitura rápida, mas sofre fragmentação externa.\n- **Encadeada:** cada bloco aponta para o próximo; a FAT guarda os encadeamentos em uma tabela.\n- **Indexada:** um índice lista os blocos; é a ideia do inode, com ponteiros diretos e indiretos.\n\nUm arquivo de 4097 bytes em blocos de 4096 bytes ocupa 2 blocos, com 4095 bytes de desperdício (fragmentação interna). Um de 10000 bytes ocupa 3 blocos, com 2288 bytes de sobra.\n\n## Exemplo verificado: ponteiros do inode\n\nCom blocos de 4 KiB e ponteiros de 4 bytes, um bloco de indireção guarda 1024 ponteiros. Com 12 ponteiros diretos e 1 indireto simples, o arquivo máximo é (12 + 1024) x 4096 = 4.243.456 bytes, cerca de 4,05 MiB. Acrescentando o indireto duplo, somam-se 1024 x 1024 blocos, e o máximo vai a 4.299.210.752 bytes, cerca de 4 GiB. Essa estrutura é ilustrativa, e sistemas modernos, como ext4, usam outras técnicas.\n\n## Links\n\n- **Link físico (hard link):** outro nome para o mesmo inode. O arquivo só é liberado quando o contador de links chega a zero.\n- **Link simbólico:** um arquivo especial, com inode próprio, que contém um caminho. Se o alvo some, o link fica quebrado.\n\nEm teste no Linux, após criar um link físico b para o arquivo a, ambos tinham o mesmo inode e contador de links igual a 2. Removido a, o conteúdo ainda era lido por b (contador 1). O link simbólico para a, em contrapartida, deixou de funcionar, e o acesso gerou FileNotFoundError.\n\n## Permissões e journaling\n\nNas permissões do Unix, **leitura (r)**, **escrita (w)** e **execução (x)** valem 4, 2 e 1, para dono, grupo e outros. O modo 640 corresponde a rw-r----- (dono lê e escreve; grupo lê; outros nada), o que foi conferido por execução. O **journaling** registra operações em um diário antes de aplicá-las, para recuperar a consistência após falhas. O ext4, por exemplo, usa essa técnica.\n\n## Pendências\n\nA documentação do VFS foi vista em trechos; a estrutura do inode do ext4 e a descrição do journaling seguem conhecimento geral, sem leitura da documentação específica. Sistemas como NTFS, FAT e ext4 diferem em muitos detalhes.\n\n## Erros comuns\n\n1. Dizer que o nome do arquivo está no inode.\n2. Confundir link físico com simbólico, ou achar que o físico quebra quando o original é removido.\n3. Esquecer a fragmentação interna em blocos parcialmente usados.\n4. Somar permissões r, w e x como 1, 2 e 3.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Linux Kernel — Overview of the Linux Virtual File System",
+     "citation": "VFS: superblock, inode, dentry; hard links como várias dentries para um inode.",
+     "url": "https://docs.kernel.org/filesystems/vfs.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Linux Kernel — Filesystems index",
+     "citation": "Lista de sistemas de arquivos documentados, incluindo ext4.",
+     "url": "https://docs.kernel.org/6.5/filesystems/index.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+     "citation": "Sistemas de arquivos, alocação e inodes.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais",
+     "citation": "Interface e implementação de sistemas de arquivos.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "topic_key": "sistemas_operacionais.sistemas_arquivos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
