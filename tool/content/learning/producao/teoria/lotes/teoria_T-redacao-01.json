@@ -1,0 +1,569 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-redacao-01",
+ "frente": "teoria-redacao",
+ "produced_by": "claude",
+ "produced_at": "2026-12-13T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0001",
+   "slug": "redacao-para-concursos",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Redação em concursos públicos",
+   "body_md": "## Redação em concursos públicos\n\nMuitos concursos incluem uma **prova discursiva** com produção de texto, em geral para cargos de nível superior ou em fases finais. Cada banca organiza a prova à sua maneira, e o **edital** é o documento que manda: ele define o gênero pedido, o tamanho do texto, os critérios de correção e a nota mínima.\n\n## O que costuma variar entre editais\n\n- **Gênero:** dissertação argumentativa, texto de opinião, relatório, parecer, resumo, ofício ou outro texto do cotidiano profissional.\n- **Extensão:** número mínimo e máximo de linhas, com penalidade para texto fora do limite.\n- **Critérios:** costumam combinar **conteúdo** (tema, argumentação, informações), **estrutura textual** (organização, coesão, coerência) e **expressão** (norma culta, clareza, adequação ao registro).\n- **Efeito eliminatório:** em vários concursos, nota abaixo do mínimo elimina o candidato mesmo com bom desempenho nas demais provas.\n- **Identificação:** é comum a proibição de qualquer sinal que identifique o candidato no texto.\n\n## Diferenças em relação à redação do ENEM\n\nA redação do ENEM exige um texto dissertativo-argumentativo com proposta de intervenção, avaliado por cinco competências. Em concursos, o modelo é mais variado e depende do cargo: um texto técnico pode pedir objetividade e impessoalidade, e não a tese pessoal do aluno.\n\n## Estratégias gerais\n\n1. **Leia o comando duas vezes:** gênero, tema, público e limite de linhas.\n2. **Planeje antes de escrever:** liste ideias, ordene e defina a tese ou a mensagem central.\n3. **Mantenha o registro formal:** evite gírias, marcas de oralidade e abreviações informais.\n4. **Seja claro e direto:** frases longas demais aumentam o risco de erros de pontuação e concordância.\n5. **Reserve tempo para revisar:** ortografia, acentuação, concordância e repetições.\n6. **Respeite o limite de linhas:** conte as linhas durante a escrita, e não só no fim.\n7. **Escreva com letra legível**, se a prova for manuscrita.\n\n## Relação com a atividade profissional\n\nTextos de concurso muitas vezes simulam situações do serviço público. Por isso, vale conhecer a redação oficial (ofício, memorando, e-mail, atos normativos), tratada em temas próprios.\n\n## Exemplo original\n\nEm uma prova que pede um texto de 20 a 30 linhas sobre a transparência na administração pública, o candidato que apresenta uma tese clara, dois argumentos desenvolvidos e uma conclusão objetiva tende a se sair melhor que quem lista muitas ideias sem aprofundar nenhuma.\n\n## Erros comuns\n\n1. Escrever o gênero errado por não ler o comando.\n2. Ultrapassar ou ficar muito abaixo do limite de linhas.\n3. Copiar trechos dos textos de apoio, quando o edital proíbe cópia.\n4. Usar tom pessoal ou opinativo em gêneros que pedem impessoalidade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem"
+   ],
+   "references": [
+    {
+     "source": "Guia ENEM e concursos (acesso aberto, Educapes)",
+     "citation": "Orientações de redação: gêneros, coesão, coerência e provas de vestibulares paulistas.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/917959/4/GUIA%20ENEM_CONCURSOS%20%281%29.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    },
+    {
+     "source": "Atividades de produção de texto para os vestibulares (Educapes)",
+     "citation": "Propostas de redação e critérios de avaliação em vestibulares.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/1000231/1/ATIVIDADES%20DE%20PRODU%C3%87%C3%83O%20DE%20TEXTO%20PARA%20OS%20VESTIBULARES.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "151d7bb8-4192-7ad5-bd21-dc48d7d725b1",
+   "topic_key": "redacao.concursos.geral",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0002",
+   "slug": "redacao-coesao-coerencia",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Coesão e coerência",
+   "body_md": "## Coesão e coerência\n\n**Coesão** e **coerência** são duas propriedades que fazem um conjunto de frases funcionar como texto. Aparecem como critério em provas de vestibular e concursos, e o ENEM as avalia, de modo geral, na competência que trata de mecanismos linguísticos usados na argumentação.\n\n## Coesão: as ligações do texto\n\nCoesão é a **conexão formal** entre palavras, frases e parágrafos. Os principais mecanismos são:\n\n- **Referenciação:** retomar elementos por pronomes, sinônimos, termos genéricos ou nomes ligados ao assunto. Exemplo original: \"A prefeitura abriu a consulta. **O órgão** recebeu mil sugestões.\"\n- **Conectivos:** conjunções e locuções que indicam relação lógica: adição (*além disso*), oposição (*contudo*, *entretanto*), causa (*porque*, *visto que*), consequência (*portanto*, *assim*), conclusão, tempo e finalidade.\n- **Elipse:** omissão de um termo recuperável pelo contexto.\n- **Substituição por proformas:** como *isso*, *aquele*, *tal*, *aí*.\n- **Paralelismo e organização verbal:** manter coerência de tempos e modos.\n\n## Coerência: o sentido do texto\n\nCoerência é a **unidade de sentido**: as ideias se articulam sem contradição, com progressão lógica e relação com o tema. Depende de fatores como:\n\n- **Não contradição:** não afirmar e negar a mesma coisa.\n- **Progressão:** cada parágrafo traz informação nova.\n- **Relevância:** o que se diz tem relação com o tema e a tese.\n- **Adequação ao contexto:** linguagem, informações e argumentos compatíveis com o gênero e o público.\n\n## Coesão sem coerência, e o contrário\n\nUm texto pode ter muitos conectivos e ainda assim ser incoerente: \"Chove, portanto o sol brilha\". E pode ser coerente com pouca marca formal de ligação, desde que o leitor reconstrua o sentido. Na prática de redação, a boa coesão ajuda o leitor a perceber a coerência.\n\n## Cuidado com o uso dos conectivos\n\n- Escolha o conectivo pelo **sentido**, e não pela variedade.\n- \"Mas\" e \"porém\" indicam oposição, não adição.\n- Evite repetir o mesmo conectivo no início de todos os parágrafos.\n- Cuidado com o pronome sem referente claro: \"Ele disse que isso é grave\" deixa dúvida sobre quem e o quê.\n\n## Exemplo original\n\nTrecho com falhas: \"O trânsito é caótico. Porém, há poucos ônibus. Portanto, as pessoas perdem horas.\" O \"porém\" não marca oposição verdadeira. Versão ajustada: \"O trânsito é caótico e há poucos ônibus; por isso, as pessoas perdem horas.\"\n\n## Erros comuns\n\n1. Empilhar conectivos sem verificar a relação lógica.\n2. Repetir a mesma palavra em vez de usar retomadas adequadas.\n3. Confundir coesão (forma) com coerência (sentido).\n4. Introduzir informação sem relação com a tese.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Guia ENEM e concursos (acesso aberto, Educapes)",
+     "citation": "Orientações de redação: gêneros, coesão, coerência e provas de vestibulares paulistas.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/917959/4/GUIA%20ENEM_CONCURSOS%20%281%29.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    },
+    {
+     "source": "Jornal da USP — O que faz um candidato tirar nota máxima na redação da Fuvest",
+     "citation": "Critérios da Fuvest: tema, estrutura dissertativa, coesão, coerência e progressão argumentativa.",
+     "url": "https://jornal.usp.br/?p=979719",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Revista DLCV (UFPB) — A cartilha do participante da redação do ENEM",
+     "citation": "Análise da cartilha e da matriz de cinco competências.",
+     "url": "https://periodicos.ufpb.br/index.php/dclv/article/download/42497/22066/106989",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "074534cb-0704-cc79-4d8d-0abfd517326e",
+   "topic_key": "redacao.texto.coesao_coerencia",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0003",
+   "slug": "redacao-tipos-generos-textuais",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Tipos e gêneros textuais",
+   "body_md": "## Tipos e gêneros textuais\n\n**Tipos textuais** (ou sequências) são formas de organizar o texto segundo a finalidade predominante: narrar, descrever, expor, argumentar, instruir. **Gêneros textuais** são os textos concretos que circulam na sociedade, com função social, estrutura e linguagem relativamente estáveis: carta, notícia, artigo de opinião, receita, e-mail, ofício.\n\n## Tipos mais citados\n\n- **Narrativo:** conta fatos no tempo, com personagens, ações e cenário.\n- **Descritivo:** apresenta características de seres, objetos e ambientes.\n- **Expositivo:** explica e informa um assunto, sem defender um ponto de vista.\n- **Argumentativo (dissertativo-argumentativo):** defende uma tese com argumentos.\n- **Injuntivo (instrucional):** orienta ações, como em manuais e receitas.\n\nUm mesmo gênero costuma misturar tipos: uma notícia combina narração e exposição, e um artigo de opinião pode incluir trechos narrativos para sustentar um argumento.\n\n## Gêneros frequentes em provas\n\n- **Dissertação argumentativa:** cobrada no ENEM e em vários vestibulares.\n- **Artigo de opinião, editorial, carta argumentativa e carta aberta.**\n- **Crônica, conto e outros gêneros literários** em alguns vestibulares.\n- **Relatório, parecer, resumo, ofício, requerimento e e-mail** em concursos.\n\nEm vestibulares que cobram gêneros variados, a prova pode pedir, por exemplo, uma carta ou uma crônica em vez de dissertação. O ENEM exige exclusivamente o texto dissertativo-argumentativo. Em todos os casos, o comando de cada prova define o que vale.\n\n## Como identificar o gênero pedido\n\n1. Observe o **verbo do comando**: \"escreva uma carta\", \"redija um artigo\".\n2. Veja o **interlocutor**: a quem se dirige o texto?\n3. Veja o **suporte e o contexto**: jornal, órgão público, rede social.\n4. Reconheça a **estrutura típica** e o **nível de formalidade**.\n\n## Gênero e adequação\n\nCada gênero tem marcas próprias: carta tem vocativo e despedida; artigo de opinião tem título e posicionamento; ofício segue padrão de comunicação oficial. Ignorar essas marcas prejudica a adequação ao gênero.\n\n## Exemplo original\n\nPedido: \"escreva uma carta aberta ao prefeito sobre a falta de iluminação em ruas escuras\". A carta aberta deve ter vocativo, apresentar o problema, argumentar, propor medidas e se despedir, sempre com tom respeitoso e público definido.\n\n## Erros comuns\n\n1. Responder a um comando de carta com uma dissertação sem vocativo.\n2. Confundir tipo com gênero.\n3. Achar que o texto \"só tem um tipo\".\n4. Misturar registros: tom íntimo em gêneros formais.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Guia ENEM e concursos (acesso aberto, Educapes)",
+     "citation": "Orientações de redação: gêneros, coesão, coerência e provas de vestibulares paulistas.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/917959/4/GUIA%20ENEM_CONCURSOS%20%281%29.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    },
+    {
+     "source": "Atividades de produção de texto para os vestibulares (Educapes)",
+     "citation": "Propostas de redação e critérios de avaliação em vestibulares.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/1000231/1/ATIVIDADES%20DE%20PRODU%C3%87%C3%83O%20DE%20TEXTO%20PARA%20OS%20VESTIBULARES.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "d40848ba-9630-c760-5c17-383a291209e3",
+   "topic_key": "redacao.texto.tipos_generos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0004",
+   "slug": "redacao-estrutura-dissertativa",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Estrutura dissertativa",
+   "body_md": "## Estrutura dissertativa\n\nA **dissertação argumentativa** defende um ponto de vista por meio de argumentos organizados. É o texto exigido no ENEM e em muitos vestibulares. A estrutura clássica tem **introdução, desenvolvimento e conclusão**.\n\n## Introdução\n\nApresenta o tema, contextualiza e formula a **tese** (o ponto de vista que será defendido). Boas introduções são breves e diretas e despertam interesse sem rodeios. Formas comuns de abrir:\n\n- Contextualização histórica ou social.\n- Referência a um dado, a um fato ou a um conceito.\n- Definição do problema.\n- Alusão a uma obra ou a um pensamento, desde que relacionado ao tema.\n\n## Desenvolvimento\n\nReúne os **argumentos** que sustentam a tese, em geralmente dois parágrafos. Cada parágrafo traz:\n\n1. **Tópico frasal:** a ideia central do parágrafo.\n2. **Argumentação:** explicação, dados, exemplos, causas e consequências.\n3. **Fechamento:** retomada da ideia ligada à tese.\n\nTipos de argumento: causa e consequência, comparação, exemplificação, argumento de autoridade, dados e fatos, princípio ou valor. É importante **desenvolver** os argumentos, e não apenas enunciar.\n\n## Conclusão\n\nRetoma a tese e **fecha** o texto. No ENEM, inclui a **proposta de intervenção** para o problema, respeitando os direitos humanos, com elementos como **agente, ação, meio, finalidade e detalhamento**. Em outros vestibulares e concursos, a conclusão pode ser uma síntese ou um fecho reflexivo, conforme o comando.\n\n## Progressão argumentativa\n\nO texto deve avançar: cada parágrafo acrescenta algo. Repetir a mesma ideia com palavras diferentes mostra falta de progressão. Um bom esquema é partir de causas no primeiro parágrafo de desenvolvimento e de consequências ou soluções no segundo.\n\n## Cuidados\n\n- Mantenha **foco no tema** do começo ao fim.\n- Evite **generalizações** como \"todos sabem que\" sem apoio.\n- Evite **primeira pessoa** quando a prova pedir impessoalidade (no ENEM, a primeira pessoa não é proibida em si, mas o texto deve manter formalidade e argumentação consistente).\n- Evite **conclusão que traga assunto novo**.\n\n## Exemplo original\n\nTema: \"a importância da leitura na infância\". Introdução: dado e tese. Desenvolvimento 1: efeitos da leitura no vocabulário e na imaginação. Desenvolvimento 2: papel da escola e da família. Conclusão: proposta de que a escola, com bibliotecas ativas, promova leitura compartilhada para ampliar o acesso.\n\n## Erros comuns\n\n1. Deixar a tese ausente ou vaga.\n2. Fazer parágrafos de uma só frase.\n3. Concluir sem retomar a tese.\n4. Propor intervenção genérica, sem agente nem meio.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Jornal da USP — O que faz um candidato tirar nota máxima na redação da Fuvest",
+     "citation": "Critérios da Fuvest: tema, estrutura dissertativa, coesão, coerência e progressão argumentativa.",
+     "url": "https://jornal.usp.br/?p=979719",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Agência gov — Cartilha da redação do Enem 2026 está disponível",
+     "citation": "Cartilha do Participante: Matriz de Referência e cinco competências avaliadas.",
+     "url": "https://agenciagov.ebc.com.br/noticias/202609/enem-2026-cartilha-da-redacao-esta-disponivel-1",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; notícia do governo sobre a cartilha do Inep, não a cartilha em si"
+     }
+    },
+    {
+     "source": "Tabuleiro de Letras (UNEB) — A redação do ENEM e a competência V",
+     "citation": "Competência V: proposta de intervenção social.",
+     "url": "https://revistas.uneb.br/index.php/tabuleirodeletras/article/download/14198/10757/47442",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "0b3e5e6b-a3bb-cf76-75c7-fdfa597124e4",
+   "topic_key": "redacao.dissertacao.estrutura",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0005",
+   "slug": "redacao-norma-culta",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Norma culta na redação",
+   "body_md": "## Norma culta na redação\n\nA **norma culta** (ou norma-padrão) é a variedade da língua prestigiada em contextos formais e escritos. Provas de redação exigem o domínio da **modalidade escrita formal** da língua portuguesa. No ENEM, esse domínio é uma das cinco competências avaliadas. Em concursos, a expressão correta também pesa na nota.\n\n## Áreas que mais derrubam a nota\n\n- **Ortografia e acentuação:** seguem as regras do Acordo Ortográfico em vigor no Brasil. Atenção a hífen, trema (que não existe mais em palavras portuguesas), acentos em ditongos abertos de palavras paroxítonas, \"há\" e \"a\", \"mal\" e \"mau\", \"porque\", \"por que\", \"porquê\" e \"por quê\".\n- **Concordância verbal e nominal:** o verbo concorda com o sujeito (inclusive posposto) e os termos nominais concordam com o substantivo. Exemplo original: \"Existem soluções possíveis\" e \"Há soluções possíveis\".\n- **Regência:** relação entre verbo ou nome e seus complementos: \"assistir **ao** filme\", \"preferir uma coisa **a** outra\", \"obedecer **à** lei\".\n- **Crase:** fusão da preposição \"a\" com o artigo \"a\" ou com pronomes demonstrativos: \"ir **à** escola\", \"referir-se **à** proposta\". Não há crase diante de verbo nem de palavras masculinas, em regra.\n- **Pontuação:** vírgula para isolar adjunto deslocado, aposto, vocativo e orações intercaladas; não separar sujeito de verbo nem verbo de complemento.\n- **Colocação pronominal:** em textos formais, evitar iniciar a frase com pronome oblíquo átono.\n- **Paralelismo:** manter estrutura semelhante em enumerações.\n\n## Registro e vocabulário\n\n- Evite **gírias, marcas de oralidade** (\"tipo assim\", \"né\") e **abreviações** informais.\n- Evite **clichês** e frases de efeito sem sentido.\n- Prefira **precisão lexical**: palavras que expressam bem a ideia, sem rebuscamento.\n- Cuidado com **repetição** de palavras e com **pleonasmos** (\"subir para cima\").\n\n## Revisão\n\nReserve tempo para ler o texto no fim. Procure: erros de concordância, vírgulas indevidas, palavras repetidas, frases longas demais e trechos ambíguos. Se houver dúvida em uma construção, reescreva de forma mais simples e correta.\n\n## Exemplo original\n\nFrase com problemas: \"Haviam muitas pessoas na fila, que esperavam ansiosos a abertura.\" Versão corrigida: \"Havia muitas pessoas na fila, que esperavam ansiosas a abertura.\" O verbo \"haver\" no sentido de existir é impessoal, e o adjetivo concorda com \"pessoas\".\n\n## Erros comuns\n\n1. Usar \"haver\" no plural com sentido de existir.\n2. Colocar vírgula entre sujeito e verbo.\n3. Usar crase diante de verbo.\n4. Confundir \"porque\" com \"por que\".",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Agência gov — Cartilha da redação do Enem 2026 está disponível",
+     "citation": "Cartilha do Participante: Matriz de Referência e cinco competências avaliadas.",
+     "url": "https://agenciagov.ebc.com.br/noticias/202609/enem-2026-cartilha-da-redacao-esta-disponivel-1",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; notícia do governo sobre a cartilha do Inep, não a cartilha em si"
+     }
+    },
+    {
+     "source": "Folha de Pernambuco — Cartilha reúne orientações para a redação do Enem 2026",
+     "citation": "Cada redação corrigida por dois avaliadores, nota de 0 a 200 em cada competência.",
+     "url": "https://www.folhape.com.br/noticias/cartilha-reune-orientacoes-para-a-redacao-do-enem-2026/513554/",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; fonte jornalística"
+     }
+    },
+    {
+     "source": "Guia ENEM e concursos (acesso aberto, Educapes)",
+     "citation": "Orientações de redação: gêneros, coesão, coerência e provas de vestibulares paulistas.",
+     "url": "https://educapes.capes.gov.br/bitstream/capes/917959/4/GUIA%20ENEM_CONCURSOS%20%281%29.pdf",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; autoria e edição a identificar"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "69b1cf97-455e-5cd2-5505-200ed8241dad",
+   "topic_key": "redacao.texto.norma_culta",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0006",
+   "slug": "redacao-tema-fuga-ao-tema",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Tema e fuga ao tema",
+   "body_md": "## Tema e fuga ao tema\n\nO **tema** é o assunto central proposto pelo comando da prova, em geral um recorte específico de uma questão mais ampla. Um erro grave de redação é a **fuga ao tema**: escrever sobre outro assunto ou tratar o tema de forma tão geral que o recorte se perde.\n\n## Níveis de aderência\n\nOs critérios de correção costumam distinguir:\n\n- **Fuga total ao tema:** o texto não tem relação com o tema pedido, e a prova costuma receber nota zero.\n- **Tangenciamento:** o texto aborda o assunto mais amplo, mas não o recorte proposto. Em vários critérios, isso reduz a nota de forma significativa.\n- **Abordagem completa:** o texto desenvolve o tema com recorte e delimitação adequados.\n\nNo ENEM, um dos critérios (competência que trata de compreender a proposta e aplicar conceitos de várias áreas) avalia justamente se o participante compreendeu a proposta e desenvolveu o tema em texto dissertativo-argumentativo. Em outros vestibulares, como a Fuvest, o tema aparece com peso próprio na correção, segundo divulgação da universidade.\n\n## Como evitar a fuga\n\n1. **Leia o comando inteiro**, e não só o título.\n2. **Sublinhe as palavras-chave** do tema (por exemplo, \"desafios\", \"no Brasil\", \"na sociedade atual\").\n3. **Use os textos de apoio** para entender o recorte, mas não os copie.\n4. **Formule a tese** já com as palavras-chave do tema.\n5. **Retome o tema** em cada parágrafo, com um argumento relacionado.\n6. **Confira no fim**: o texto responde ao que foi pedido?\n\n## Delimitação\n\nUm tema como \"desafios para a valorização da cultura popular no Brasil\" pede que se mostrem **obstáculos** (por exemplo, falta de incentivo e desigualdade de acesso), e não um relato sobre a história da cultura popular. O recorte \"desafios\" orienta a seleção de ideias.\n\n## Textos motivadores\n\nServem para contextualizar. Podem trazer dados, trechos de leis, imagens e opiniões. É válido usá-los para **construir repertório**, mas não basta repetir o que eles dizem. Em muitos critérios, cópia sem elaboração não conta como desenvolvimento.\n\n## Exemplo original\n\nTema: \"Impactos da desinformação nas eleições\". Texto que discute apenas \"o uso de redes sociais pelos jovens\" tangencia o tema. Para aderir, é preciso ligar redes sociais, desinformação e processo eleitoral.\n\n## Erros comuns\n\n1. Tratar do assunto geral e ignorar o recorte.\n2. Decorar um texto pronto e encaixar no tema.\n3. Copiar os textos motivadores.\n4. Esquecer da palavra-chave na tese.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Jornal da USP — O que faz um candidato tirar nota máxima na redação da Fuvest",
+     "citation": "Critérios da Fuvest: tema, estrutura dissertativa, coesão, coerência e progressão argumentativa.",
+     "url": "https://jornal.usp.br/?p=979719",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Agência gov — Cartilha da redação do Enem 2026 está disponível",
+     "citation": "Cartilha do Participante: Matriz de Referência e cinco competências avaliadas.",
+     "url": "https://agenciagov.ebc.com.br/noticias/202609/enem-2026-cartilha-da-redacao-esta-disponivel-1",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; notícia do governo sobre a cartilha do Inep, não a cartilha em si"
+     }
+    },
+    {
+     "source": "Revista DLCV (UFPB) — A cartilha do participante da redação do ENEM",
+     "citation": "Análise da cartilha e da matriz de cinco competências.",
+     "url": "https://periodicos.ufpb.br/index.php/dclv/article/download/42497/22066/106989",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b0cb98cb-5268-461c-4552-3dc7bc0865da",
+   "topic_key": "redacao.dissertacao.tema",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao-0007",
+   "slug": "redacao-repertorio-sociocultural",
+   "subject": "redacao",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Repertório sociocultural",
+   "body_md": "## Repertório sociocultural\n\n**Repertório sociocultural** é o conjunto de conhecimentos que o autor mobiliza para sustentar seu argumento: fatos históricos, obras, conceitos, dados, leis, filmes, músicas, notícias e saberes de várias áreas. Em provas como o ENEM, o repertório precisa ser **pertinente ao tema**, **legitimado** (ter base real) e **usado de forma produtiva** no argumento.\n\n## Tipos de repertório\n\n- **Histórico:** fatos e processos que ajudam a explicar o problema.\n- **Filosófico e sociológico:** conceitos e autores, quando bem compreendidos.\n- **Literário e artístico:** obras que dialogam com o tema.\n- **Jurídico:** normas e direitos, como a Constituição e leis específicas.\n- **Científico e estatístico:** dados com fonte e referência temporal.\n- **Atualidades:** acontecimentos recentes, tratados com cuidado e precisão.\n\n## Uso produtivo\n\nMencionar uma referência não basta. O uso produtivo exige:\n\n1. **Pertinência:** a referência se liga de fato ao tema.\n2. **Explicação:** o texto mostra o que a referência quer dizer.\n3. **Relação com o argumento:** o repertório sustenta a ideia do parágrafo.\n4. **Precisão:** nada de datas, nomes ou dados inventados.\n\nCitar um autor ou um dado apenas como enfeite, sem ligação com a tese, é chamado de repertório decorativo. Autores e especialistas em redação também alertam para os chamados \"repertórios de bolso\": referências decoradas e repetidas, aplicadas a qualquer tema sem adaptação.\n\n## Como construir repertório\n\n- **Leia** livros, reportagens e artigos de qualidade.\n- **Estude** os eixos temáticos recorrentes: meio ambiente, tecnologia, cidadania, saúde, educação, desigualdade, cultura.\n- **Faça anotações de estudo** (anotações) com a ideia central, o contexto e a aplicação possível.\n- **Treine** associar a mesma referência a temas diferentes, sem forçar a conexão.\n- **Use as áreas de conhecimento** do currículo escolar: história, geografia, filosofia, sociologia, literatura e ciências.\n\n## Cuidados\n\n- Não invente citações nem atribua frases famosas a pessoas sem ter certeza da autoria.\n- Evite dados numéricos sem certeza; prefira afirmações qualitativas quando houver dúvida.\n- Respeite os **direitos humanos**: o repertório não pode justificar violência ou discriminação.\n\n## Exemplo original\n\nTema: \"Desafios da inclusão de pessoas com deficiência no mercado de trabalho\". Um repertório pertinente é a legislação de inclusão, explicando o que ela garante e por que sua aplicação ainda enfrenta barreiras. A referência sustenta o argumento sobre falta de fiscalização e de acessibilidade.\n\n## Erros comuns\n\n1. Citar um autor sem explicar a ideia.\n2. Usar a mesma referência em todos os temas.\n3. Trocar nomes, datas ou obras.\n4. Colocar a citação no fim do parágrafo, sem articulá-la ao argumento.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "Agência gov — Cartilha da redação do Enem 2026 está disponível",
+     "citation": "Cartilha do Participante: Matriz de Referência e cinco competências avaliadas.",
+     "url": "https://agenciagov.ebc.com.br/noticias/202609/enem-2026-cartilha-da-redacao-esta-disponivel-1",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; notícia do governo sobre a cartilha do Inep, não a cartilha em si"
+     }
+    },
+    {
+     "source": "Folha de Pernambuco — Cartilha reúne orientações para a redação do Enem 2026",
+     "citation": "Cada redação corrigida por dois avaliadores, nota de 0 a 200 em cada competência.",
+     "url": "https://www.folhape.com.br/noticias/cartilha-reune-orientacoes-para-a-redacao-do-enem-2026/513554/",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; fonte jornalística"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "fb039104-1235-bf1a-b22c-defc175c5da5",
+   "topic_key": "redacao.dissertacao.repertorio",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao_oficial-0008",
+   "slug": "redacao-correspondencia-eletronica",
+   "subject": "redacao_oficial",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Correspondência eletrônica oficial",
+   "body_md": "## Correspondência eletrônica oficial\n\nO **correio eletrônico** (e-mail) é hoje um dos meios mais usados de comunicação na administração pública e nas empresas. O **Manual de Redação da Presidência da República** (3ª edição, de 2018) trata do e-mail como documento de comunicação e mostra que seu uso se tornou comum, e não apenas na vida privada. Concursos de redação oficial costumam cobrar essas orientações.\n\n## Características do e-mail oficial\n\n- **Formalidade adequada ao contexto:** linguagem clara, respeitosa e sem excessos de informalidade.\n- **Impessoalidade:** o foco é o assunto, não a pessoa que escreve.\n- **Clareza e concisão:** mensagens diretas, com a ideia principal logo no início.\n- **Assunto específico:** o campo \"assunto\" deve indicar o conteúdo do e-mail, de modo que o destinatário saiba do que se trata antes de abrir.\n- **Formas de tratamento e fecho:** seguem o padrão do órgão e as orientações do manual. Regras sobre formas de tratamento em comunicações com agentes públicos federais constam também de decreto próprio (Decreto 9.758/2019).\n- **Identificação do remetente:** nome, cargo, órgão e meios de contato.\n- **Cuidado com anexos e cópias:** mencionar os anexos e usar com responsabilidade o envio com cópia.\n\n## Estrutura típica\n\n1. **Assunto** claro.\n2. **Destinatário** e vocativo conforme o padrão.\n3. **Corpo do texto:** contexto, solicitação ou informação, prazo e detalhes necessários.\n4. **Fecho** cordial e padronizado.\n5. **Assinatura** com identificação institucional.\n\n## Boas práticas\n\n- Revisar ortografia e concordância antes de enviar.\n- Evitar abreviações informais, emojis e gírias.\n- Separar um assunto por mensagem sempre que possível.\n- Lembrar que e-mails institucionais podem ser documentos de valor administrativo e de registro.\n- Considerar o **sigilo** e a proteção de dados em informações sensíveis.\n\n## E-mail e outros documentos\n\nO e-mail não substitui automaticamente ofício e memorando em todas as situações. A escolha depende do tipo de comunicação, do destinatário e das normas do órgão. Em certos casos, o e-mail serve de meio para enviar um documento anexo.\n\n## Exemplo original\n\nAssunto: \"Solicitação de informações sobre o processo de cadastro\". Corpo: apresenta o remetente, descreve em duas ou três frases o que se pede, indica o prazo desejado e agradece. O texto é formal e curto, e traz os dados de contato no fim.\n\n## Erros comuns\n\n1. Deixar o campo \"assunto\" vazio ou genérico.\n2. Usar linguagem de conversa de aplicativo de mensagens.\n3. Esquecer de identificar cargo e órgão.\n4. Tratar o e-mail como substituto automático de qualquer documento oficial.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "gov.br — Consultar o Manual de Redação da Presidência da República",
+     "citation": "Manual: comunicações oficiais e elaboração de atos normativos do Poder Executivo.",
+     "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Manual de Redação da Presidência da República, 3ª edição (2018), cópia da UFGD",
+     "citation": "3ª edição revista, atualizada e ampliada, Casa Civil, Brasília, 2018.",
+     "url": "https://files.ufgd.edu.br/arquivos/arquivos/78/PROTOCOLO/Normas%20Internas/Manual%20de%20Reda%C3%A7%C3%A3o%20da%20Presid%C3%AAncia%20da%20Rep%C3%BAblica%20-%203%C2%AA%20edi%C3%A7%C3%A3o%2C%20revista%2C%20atualizada%20e%20ampliada.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; cópia hospedada pela UFGD, não o site da Presidência"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "09839b30-b4d0-2ef5-6534-ccf5dbe0256b",
+   "topic_key": "redacao_oficial.correspondencia_eletronica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TRE01-redacao_oficial-0009",
+   "slug": "redacao-atos-normativos",
+   "subject": "redacao_oficial",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Atos normativos: elaboração e redação",
+   "body_md": "## Atos normativos: elaboração e redação\n\n**Atos normativos** são textos que criam, modificam ou extinguem regras gerais: leis, medidas provisórias, decretos e atos inferiores a decreto, como portarias e instruções normativas. Sua redação segue normas próprias, que concursos de redação oficial e de direito costumam cobrar.\n\n## Normas de referência\n\n- **Lei Complementar nº 95, de 26 de fevereiro de 1998:** dispõe sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da Constituição Federal. Suas disposições se aplicam também às medidas provisórias e demais atos normativos referidos no art. 59.\n- **Decreto nº 12.002, de 22 de abril de 2024:** estabelece normas para elaboração, redação, alteração e consolidação de atos normativos no âmbito do Poder Executivo federal. Ele revogou o Decreto nº 9.191/2017, com revogação em vigor a partir de 1º de junho de 2024, segundo as bases da Câmara dos Deputados e do Senado.\n- O **Manual de Redação da Presidência da República** (3ª edição, 2018) é a referência prática sobre comunicações oficiais e atos normativos do Poder Executivo.\n\n## Estrutura da lei\n\nA lei é estruturada em **três partes básicas**:\n\n1. **Parte preliminar:** epígrafe (tipo, número e data), ementa (resumo do conteúdo), preâmbulo (autoria, fundamento de validade e ordem de execução, conforme o caso) e enunciação do objeto e do âmbito de aplicação.\n2. **Parte normativa:** o texto das normas de conteúdo.\n3. **Parte final:** disposições sobre medidas necessárias à implementação, transitórias, cláusula de vigência e cláusula de revogação, quando houver.\n\n## Articulação\n\n- A unidade básica é o **artigo**, indicado por \"Art.\" seguido de numeração **ordinal até o nono** e **cardinal** a partir do décimo.\n- O artigo se desdobra em **parágrafos** (\"§ 1º\") ou em **parágrafo único**, além de **incisos** (algarismos romanos), **alíneas** (letras) e **itens** (algarismos arábicos).\n- As disposições devem tratar de um único objeto, e o texto deve usar linguagem clara, precisa e ordenada.\n\n## Cláusulas de vigência e revogação\n\n- A **cláusula de vigência** indica a data de início da vigência. Quando houver prazo de vacância, a lei deve usar a fórmula adequada.\n- A **cláusula de revogação** deve **enumerar expressamente** as leis ou disposições legais revogadas. Não se usa a fórmula genérica \"revogam-se as disposições em contrário\".\n- Quando um dispositivo sofre mudança de redação, indica-se ao final a sigla **NR** entre parênteses.\n\n## Numeração e espécies\n\nAs leis complementares, ordinárias e delegadas seguem numeração sequencial em continuidade às séries iniciadas em 1946. Decretos têm numeração própria. Os atos normativos inferiores a decreto são editados sob denominações definidas em norma, como portaria e instrução normativa.\n\n## Alteração\n\nA alteração de ato normativo é feita por **alteração do ato existente** ou por **edição de novo ato** que revogue o anterior, conforme as normas aplicáveis.\n\n## Exemplo original\n\nEm uma lei que cria um programa, o artigo 1º define o objeto; o art. 2º, as definições; o art. 3º, as condições de acesso; e o último artigo traz a vigência e a revogação expressa de uma lei anterior pelo número. Quando outra lei é alterada, a nova redação do dispositivo vem seguida de NR.\n\n## Erros comuns\n\n1. Usar numeração cardinal nos primeiros nove artigos.\n2. Usar cláusula de revogação genérica.\n3. Confundir portaria, decreto e lei quanto à hierarquia.\n4. Esquecer de que normas sobre redação de atos mudam e devem ser checadas na versão vigente.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Lei Complementar nº 95, de 26 de fevereiro de 1998 (Planalto, texto compilado)",
+     "citation": "Elaboração, redação, alteração e consolidação das leis.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp95compilado.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; texto integral não aberto"
+     }
+    },
+    {
+     "source": "Decreto nº 12.002, de 22 de abril de 2024 (Planalto)",
+     "citation": "Normas para elaboração, redação, alteração e consolidação de atos normativos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Decreto/D12002.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Visto apenas em trecho de busca; texto integral não aberto"
+     }
+    },
+    {
+     "source": "Câmara dos Deputados — Decreto nº 12.002/2024 (norma atualizada)",
+     "citation": "Texto do decreto na base Legislação Informatizada.",
+     "url": "https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12002-22-abril-2024-795527-normaatualizada-pe.html",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Câmara dos Deputados — Decreto nº 9.191/2017 (revogado pelo Decreto 12.002/2024)",
+     "citation": "Decreto anterior sobre elaboração de atos normativos, revogado em vigor em 1º/6/2024.",
+     "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9191-1-novembro-2017-785689-normaatualizada-pe.html",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "gov.br — Consultar o Manual de Redação da Presidência da República",
+     "citation": "Manual: comunicações oficiais e elaboração de atos normativos do Poder Executivo.",
+     "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "09839b30-b4d0-2ef5-6534-ccf5dbe0256b",
+   "topic_key": "redacao_oficial.atos_normativos",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
