@@ -328,5 +328,69 @@
     "referencia parcial: Revista do IEB-USP — A literatura de cordel como patrimônio cultural (Meneses, 2019)"
    ]
   }
- ]
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 14,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-literatura-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "literatura": 14
+ },
+ "conferencia_numerica": {
+  "observacao": "Lote de Literatura 01: sem calculos. Datas de obras (Memorias postumas 1880/1881, Os Lusiadas 1572, cordel registrado pelo Iphan em 2018, ABL 1897) vistas em trechos de busca de Brown University, Camara dos Deputados, Agencia Brasil, Iphan, Gale e UFSC; as paginas nao foram lidas integralmente, portanto nenhuma referencia esta marcada como verificada. Demais datas e atribuicoes (Romantismo, Realismo, Parnasianismo, Simbolismo, Pre-Modernismo, Geracoes de 30 e 45, literatura portuguesa) usam conhecimento geral e manuais; varios sites escolares consultados em trechos divergem em datas (Iracema 1865 ou 1875; Morte e vida severina 1955 ou 1965; marco do Trovadorismo 1189, 1198 ou 1418) e o texto usa a formulacao mais prudente.",
+  "palavras_total": 5046,
+  "referencias": 31,
+  "urls_distintas": 15
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0.0114,
+  "intra_lote_par": [
+   "TLI01-literatura-0011",
+   "TLI01-literatura-0012"
+  ],
+  "contra_250_originais_max": 0.0063,
+  "contra_250_originais_par": [
+   "TLI01-literatura-0004",
+   "L6-T-literatura-compl-04"
+  ],
+  "contra_outros_lotes_max": 0.011,
+  "contra_outros_lotes_par": [
+   "TLI01-literatura-0013",
+   "THI01-historia-0002"
+  ],
+  "outros_lotes_registros": 414,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Escopo: 14 fichas para os 14 nos do lote congelado T-literatura-01; nenhum no, categoria ou UUID criado.",
+  "Periodizacao tratada como convencao didatica, com aviso de que as datas variam entre manuais.",
+  "Sem trechos de obras protegidas e sem poemas reproduzidos; apenas titulos, autores e datas.",
+  "Obras primarias citadas como referencias do tipo livro, sem URL e sem marcacao de verificacao completa."
+ ],
+ "referencias_nota": [
+  "31 citacoes em 15 enderecos distintos; 0 verificadas e 31 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "Priorizadas fontes institucionais (Camara, Senado, Iphan, MEC, universidades); varios sites de ensino que apareceram nas buscas nao foram usados como referencia por serem de baixa autoridade.",
+  "Para Pre-Modernismo, Geracao de 30, Geracao de 45 e literatura contemporanea faltam fontes institucionais fortes encontradas: o texto se apoia em obras primarias e na Camara dos Deputados, e fica pendente buscar historias da literatura (ex.: Antonio Candido, Alfredo Bosi) ou portais de universidades."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Revisao humana de conteudo literario em todas as 14 fichas.",
+  "Abrir e conferir integralmente as fontes institucionais e marcar como verificadas.",
+  "Substituir ou complementar referencias de obras primarias por historias da literatura de autoria identificavel.",
+  "Conferir datas de publicacao de obras e autores citados em catalogo da Biblioteca Nacional ou ABL.",
+  "Conferir a lista de autores indigenas e afro-brasileiros e os titulos citados na ficha de vozes da literatura."
+ ],
+ "validacao_conjunta": {}
 }
