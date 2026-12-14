@@ -42,6 +42,7 @@ TrackStep _step(
   int answered = 0,
   int available = 20,
   bool theoryDone = false,
+  bool noSheets = false,
 }) => TrackStep(
   id: 's$pos',
   position: pos,
@@ -49,7 +50,7 @@ TrackStep _step(
   title: 'Etapa titulo $pos',
   state: state,
   nodeIds: const ['n1'],
-  sheetSlugs: const ['ficha-a', 'ficha-b'],
+  sheetSlugs: noSheets ? const [] : const ['ficha-a', 'ficha-b'],
   practiceTarget: target,
   practiceAnswered: answered,
   practiceAvailable: available,
@@ -415,12 +416,32 @@ void main() {
       expect(find.textContaining('Não foi possível salvar'), findsNothing);
     });
 
-    testWidgets('sem questoes: aviso claro e sem botao de praticar', (
+    testWidgets('sem questoes: oculta pratica e mostra so teoria', (
       tester,
     ) async {
       await pump(tester, _step(2, StepState.notStarted, available: 0));
-      expect(find.textContaining('Ainda não há questões'), findsOneWidget);
+      expect(find.textContaining('Ainda não há questões'), findsNothing);
+      expect(find.text('Prática'), findsNothing);
       expect(find.text('Praticar'), findsNothing);
+      expect(find.text('Teoria'), findsOneWidget);
+      expect(find.textContaining('Teoria e prática'), findsNothing);
+      expect(find.textContaining('Etapa 2 · Teoria'), findsOneWidget);
+    });
+
+    testWidgets('so pratica: sem secao de teoria vazia', (tester) async {
+      await pump(
+        tester,
+        _step(2, StepState.notStarted, kind: StepKind.practice, noSheets: true),
+      );
+      expect(find.text('Teoria'), findsNothing);
+      expect(find.text('Praticar'), findsOneWidget);
+    });
+
+    testWidgets('teoria e pratica juntas continuam completas', (tester) async {
+      await pump(tester, _step(2, StepState.notStarted));
+      expect(find.text('Teoria'), findsOneWidget);
+      expect(find.text('Praticar'), findsOneWidget);
+      expect(find.textContaining('Etapa 2 · Teoria e prática'), findsOneWidget);
     });
 
     testWidgets('meta cumprida oferece repetir', (tester) async {

@@ -140,11 +140,11 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
     final children = <Widget>[
       Row(
         children: [
-          Icon(stepKindIcon(s.kind), color: colors.primary),
+          Icon(stepKindIcon(s.shownKind), color: colors.primary),
           const SizedBox(width: AppSpacing.sm),
           Expanded(
             child: Text(
-              '${t.stepNumber(s.position)} · ${t.kindLabel(s.kind)}',
+              '${t.stepNumber(s.position)} · ${t.kindLabel(s.shownKind)}',
               style: TextStyle(color: colors.textSecondary),
             ),
           ),
@@ -154,16 +154,16 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
       Semantics(
         header: true,
         child: Text(
-          s.title,
+          _shownTitle(s),
           style: Theme.of(context).textTheme.titleLarge?.copyWith(
             fontWeight: FontWeight.w800,
             color: colors.textPrimary,
           ),
         ),
       ),
-      if (s.objective != null && s.objective!.isNotEmpty) ...[
+      if (_shownObjective(s) case final objective?) ...[
         const SizedBox(height: AppSpacing.xs),
-        Text(s.objective!, style: TextStyle(color: colors.textSecondary)),
+        Text(objective, style: TextStyle(color: colors.textSecondary)),
       ],
       if (locked) ...[
         const SizedBox(height: AppSpacing.lg),
@@ -234,20 +234,11 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
             ],
           ],
         ],
-        if (s.hasPractice) ...[
+        if (s.hasPractice && !s.practiceUnavailable) ...[
           const SizedBox(height: AppSpacing.xl),
           Semantics(header: true, child: Text(t.practiceSection, style: label)),
           const SizedBox(height: AppSpacing.sm),
-          if (s.practiceUnavailable)
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(Icons.info_outline, size: 20, color: colors.warning),
-                const SizedBox(width: AppSpacing.sm),
-                Expanded(child: Text(t.noQuestions)),
-              ],
-            )
-          else ...[
+          ...[
             Text(
               t.answered(
                 s.practiceAnswered,
@@ -299,6 +290,26 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
         children: children,
       ),
     );
+  }
+
+  // Etapa mista sem prática: tira "teoria e prática" do título e "e resolver
+  // questões" do objetivo (texto vem do banco; não é alterado lá).
+  static final _mixedTitle = RegExp(
+    r'\s*[:\-–—]\s*(teoria e prática|theory and practice|teoría y práctica)\s*$',
+    caseSensitive: false,
+  );
+  static final _mixedObjective = RegExp(
+    r'\s+(e|and|y)\s+(resolver questões|solve questions|resolver preguntas)[^.]*',
+    caseSensitive: false,
+  );
+
+  String _shownTitle(TrackStep s) =>
+      s.shownKind == s.kind ? s.title : s.title.replaceFirst(_mixedTitle, '');
+
+  String? _shownObjective(TrackStep s) {
+    final o = s.objective;
+    if (o == null || o.isEmpty) return null;
+    return s.shownKind == s.kind ? o : o.replaceFirst(_mixedObjective, '');
   }
 
   bool _practiceDone(TrackStep s) =>

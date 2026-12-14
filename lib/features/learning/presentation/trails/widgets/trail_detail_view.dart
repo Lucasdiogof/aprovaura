@@ -222,7 +222,7 @@ class _NextCard extends StatelessWidget {
       excludeSemantics: true,
       label:
           '${t.nextTitle}: ${t.stepNumber(step.position)}, ${step.title}, '
-          '${t.kindLabel(step.kind)}',
+          '${t.kindLabel(step.shownKind)}',
       onTap: onTap,
       child: LearningFocusRing(
         child: Material(
@@ -238,7 +238,7 @@ class _NextCard extends StatelessWidget {
               padding: const EdgeInsets.all(AppSpacing.lg),
               child: Row(
                 children: [
-                  Icon(stepKindIcon(step.kind), color: colors.primary),
+                  Icon(stepKindIcon(step.shownKind), color: colors.primary),
                   const SizedBox(width: AppSpacing.md),
                   Expanded(
                     child: Column(
@@ -252,7 +252,7 @@ class _NextCard extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          '${t.stepNumber(step.position)} · ${t.kindLabel(step.kind)}',
+                          '${t.stepNumber(step.position)} · ${t.kindLabel(step.shownKind)}',
                           style: TextStyle(color: colors.textSecondary),
                         ),
                       ],
@@ -311,7 +311,7 @@ class _StepRow extends StatelessWidget {
             ? Icons.check
             : locked
             ? Icons.lock_outline
-            : stepKindIcon(step.kind),
+            : stepKindIcon(step.shownKind),
         size: 18,
         // Branco sobre o verde do escuro dá 2.3:1; a superfície passa de 3:1
         // nos dois temas.
@@ -320,7 +320,7 @@ class _StepRow extends StatelessWidget {
     );
 
     final meta = <String>[
-      t.kindLabel(step.kind),
+      t.kindLabel(step.shownKind),
       if (step.estimatedMinutes != null && step.estimatedMinutes! > 0)
         t.minutes(step.estimatedMinutes!),
       if (step.hasPractice && !step.practiceUnavailable)

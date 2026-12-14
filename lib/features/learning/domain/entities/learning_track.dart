@@ -107,6 +107,16 @@ class TrackStep {
   bool get hasTheory => sheetSlugs.isNotEmpty;
   bool get hasPractice => practiceTarget > 0;
   bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
+
+  /// Tipo mostrado ao aluno: uma etapa mista sem questões (ou sem fichas) é
+  /// apresentada só pelo que existe. Não altera conclusão nem progresso.
+  StepKind get shownKind {
+    if (kind != StepKind.mixed) return kind;
+    final practice = hasPractice && !practiceUnavailable;
+    if (hasTheory && !practice) return StepKind.theory;
+    if (!hasTheory && practice) return StepKind.practice;
+    return kind;
+  }
 }
 
 class LearningTrackDetail {
