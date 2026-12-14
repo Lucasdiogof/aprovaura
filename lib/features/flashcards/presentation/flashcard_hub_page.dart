@@ -199,11 +199,6 @@ class FlashcardHubPage extends StatelessWidget {
                         ],
                       ],
                     ),
-                  if (s.failure == null && s.rows.isEmpty) ...[
-                    const SizedBox(height: 24),
-                    Text(t.noContent, textAlign: TextAlign.center),
-                    const SizedBox(height: 24),
-                  ],
                   if (s.rows.isNotEmpty) ...[
                     _Cols(
                       children: [
