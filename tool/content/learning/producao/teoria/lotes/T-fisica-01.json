@@ -1,0 +1,1199 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-fisica-01",
+ "frente": "teoria-fisica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0001",
+   "slug": "fisica-grandezas-unidades-si-e-vetores",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Grandezas físicas, unidades do SI, ordem de grandeza e vetores",
+   "body_md": "## Ideia central\n\nA Mecânica descreve movimentos com **grandezas físicas**: cada uma tem um valor numérico e uma **unidade**, e muitas também têm direção e sentido. Antes de aplicar qualquer lei, é preciso usar o **Sistema Internacional de Unidades (SI)**, converter unidades sem erro, estimar ordens de grandeza e saber operar com **vetores**. Esses cuidados evitam a maior parte dos erros em problemas de Física.\n\n## Explicação\n\n### Grandezas de base e unidades do SI\n\nO SI tem sete unidades de base. As três que aparecem em toda a Mecânica são:\n\n| Grandeza | Unidade | Símbolo |\n|---|---|---|\n| comprimento | metro | m |\n| massa | quilograma | kg |\n| tempo | segundo | s |\n\nAs demais unidades da Mecânica são **derivadas** delas: velocidade em $\\mathrm{m/s}$, aceleração em $\\mathrm{m/s^{2}}$, força em newton ($1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$), energia em joule ($1\\ \\mathrm{J} = 1\\ \\mathrm{N \\cdot m}$), potência em watt ($1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}$).\n\nRegras de escrita do SI que aparecem em provas: o símbolo não tem plural nem ponto (\"5 km\", e não \"5 kms.\" ou \"5 Km\"); o quilograma é escrito \"kg\" com k minúsculo; \"h\" é hora, \"min\" é minuto e \"s\" é segundo.\n\n### Prefixos\n\n| Prefixo | Símbolo | Fator |\n|---|---|---|\n| giga | G | $10^{9}$ |\n| mega | M | $10^{6}$ |\n| quilo | k | $10^{3}$ |\n| centi | c | $10^{-2}$ |\n| mili | m | $10^{-3}$ |\n| micro | μ | $10^{-6}$ |\n| nano | n | $10^{-9}$ |\n\nEm unidades elevadas a potências, o prefixo também é elevado: $1\\ \\mathrm{cm^{2}} = (10^{-2}\\ \\mathrm{m})^{2} = 10^{-4}\\ \\mathrm{m^{2}}$ e $1\\ \\mathrm{cm^{3}} = 10^{-6}\\ \\mathrm{m^{3}}$.\n\n### Conversão de km/h para m/s\n\nComo $1\\ \\mathrm{km} = 1000\\ \\mathrm{m}$ e $1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$:\n\n$$1\\ \\mathrm{km/h} = \\frac{1000}{3600}\\ \\mathrm{m/s} = \\frac{1}{3{,}6}\\ \\mathrm{m/s}$$\n\nPara passar de km/h para m/s, **divida por 3,6**; de m/s para km/h, **multiplique por 3,6**.\n\n### Notação científica e ordem de grandeza\n\nUm número em notação científica tem a forma $a \\times 10^{n}$, com $1 \\leq a < 10$. A **ordem de grandeza** é a potência de 10 mais próxima do valor. Uma convenção comum em provas brasileiras: se $a \\geq \\sqrt{10} \\approx 3{,}16$, a ordem de grandeza é $10^{n+1}$; se $a < 3{,}16$, é $10^{n}$. Essa é uma convenção de arredondamento em escala logarítmica, não uma lei física; outros livros usam o critério $a \\geq 5$, e o enunciado deve indicar qual adotar.\n\n### Algarismos significativos\n\nUma medida informa sua própria precisão: \"$2{,}50\\ \\mathrm{m}$\" tem três algarismos significativos e indica precisão de centímetros; \"$2{,}5\\ \\mathrm{m}$\" tem dois. Em multiplicações e divisões, o resultado não deve ter mais algarismos significativos que o fator menos preciso.\n\n### Análise dimensional\n\nOs dois lados de uma equação física precisam ter as **mesmas dimensões**. Isso permite conferir fórmulas: em $s = v\\,t$, $[\\mathrm{m/s}] \\cdot [\\mathrm{s}] = [\\mathrm{m}]$. Uma fórmula dimensionalmente correta pode ainda estar errada (por fator numérico, por exemplo), mas uma fórmula dimensionalmente incorreta certamente está errada.\n\n### Escalares e vetores\n\n- **Grandezas escalares** ficam definidas por valor e unidade: massa, tempo, temperatura, energia.\n- **Grandezas vetoriais** precisam também de **direção** e **sentido**: deslocamento, velocidade, aceleração, força.\n\nVetores se somam pela **regra do polígono** (encadeando um após o outro) ou do **paralelogramo**. Casos que bastam na maior parte dos problemas:\n\n- Mesmo sentido: módulos se somam.\n- Sentidos opostos: módulos se subtraem, e o resultado tem o sentido do maior.\n- Perpendiculares: $R = \\sqrt{a^{2} + b^{2}}$.\n- Ângulo qualquer $\\theta$ entre eles: $R^{2} = a^{2} + b^{2} + 2ab\\cos\\theta$.\n\nA resultante de dois vetores de módulos $a$ e $b$ fica sempre entre $|a - b|$ e $a + b$.\n\n### Decomposição\n\nUm vetor de módulo $V$ que forma ângulo $\\theta$ com o eixo $x$ tem componentes\n\n$$V_{x} = V\\cos\\theta \\qquad V_{y} = V\\sin\\theta$$\n\nDecompor e somar componentes eixo por eixo é o método mais seguro para somar vários vetores: $R_{x} = \\sum V_{x}$, $R_{y} = \\sum V_{y}$ e $R = \\sqrt{R_{x}^{2} + R_{y}^{2}}$. Atenção: seno e cosseno dependem de **qual ângulo** foi dado (com a horizontal ou com a vertical).\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Conversão de velocidade | km/h ÷ 3,6 = m/s |\n| Vetores perpendiculares | $R = \\sqrt{a^{2} + b^{2}}$ |\n| Lei dos cossenos para a soma | $R^{2} = a^{2} + b^{2} + 2ab\\cos\\theta$ |\n| Componentes | $V_{x} = V\\cos\\theta$, $V_{y} = V\\sin\\theta$ |\n| Limites da resultante | $\\lvert a - b\\rvert \\leq R \\leq a + b$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversões\n\n1. $108\\ \\mathrm{km/h} = \\dfrac{108}{3{,}6} = 30\\ \\mathrm{m/s}$.\n2. $25\\ \\mathrm{m/s} = 25 \\cdot 3{,}6 = 90\\ \\mathrm{km/h}$.\n3. $350\\ \\mathrm{cm^{2}} = 350 \\times 10^{-4}\\ \\mathrm{m^{2}} = 0{,}035\\ \\mathrm{m^{2}}$.\n4. $2{,}5\\ \\mathrm{L} = 2{,}5\\ \\mathrm{dm^{3}} = 2{,}5 \\times 10^{-3}\\ \\mathrm{m^{3}}$.\n\n### Exemplo 2: ordem de grandeza\n\nQuantos segundos tem um ano? $365 \\cdot 24 \\cdot 3600 \\approx 3{,}15 \\times 10^{7}\\ \\mathrm{s}$. Como $3{,}15 < 3{,}16$, pela convenção do limiar $\\sqrt{10}$ a ordem de grandeza é $10^{7}\\ \\mathrm{s}$; o valor está praticamente sobre o limiar, e por isso o critério precisa estar claro no enunciado.\n\n### Exemplo 3: deslocamento resultante\n\nUma pessoa anda $3\\ \\mathrm{km}$ para o leste e depois $4\\ \\mathrm{km}$ para o norte.\n\n1. Distância percorrida: $3 + 4 = 7\\ \\mathrm{km}$ (escalar).\n2. Deslocamento: $\\sqrt{3^{2} + 4^{2}} = 5\\ \\mathrm{km}$, apontando para nordeste, com $\\tan\\alpha = 4/3$ em relação ao leste ($\\alpha \\approx 53^\\circ$).\n\n### Exemplo 4: soma com ângulo\n\nDuas forças de $6\\ \\mathrm{N}$ e $8\\ \\mathrm{N}$ formam $60^\\circ$ entre si.\n\n$$R^{2} = 36 + 64 + 2 \\cdot 6 \\cdot 8 \\cdot 0{,}5 = 148 \\Rightarrow R \\approx 12{,}2\\ \\mathrm{N}$$\n\nO resultado está entre $2\\ \\mathrm{N}$ e $14\\ \\mathrm{N}$, como deveria.\n\n### Exemplo 5: decomposição\n\nUma força de $50\\ \\mathrm{N}$ puxa um carrinho formando $37^\\circ$ com a horizontal (use $\\sin 37^\\circ \\approx 0{,}6$ e $\\cos 37^\\circ \\approx 0{,}8$).\n\n1. Componente horizontal: $50 \\cdot 0{,}8 = 40\\ \\mathrm{N}$ (puxa o carrinho para a frente).\n2. Componente vertical: $50 \\cdot 0{,}6 = 30\\ \\mathrm{N}$ (alivia o apoio no chão).\n\n### Exemplo 6: conferindo uma fórmula\n\nUm aluno escreve $v = \\sqrt{2gh}$ para a velocidade de queda. Dimensões: $\\sqrt{(\\mathrm{m/s^{2}}) \\cdot \\mathrm{m}} = \\sqrt{\\mathrm{m^{2}/s^{2}}} = \\mathrm{m/s}$. A fórmula é dimensionalmente consistente.\n\n## Aplicações práticas\n\n- Placas de trânsito e velocímetros usam km/h; cálculos de frenagem e de física usam m/s.\n- Navegação e aviação somam vetores de velocidade (do avião e do vento).\n- Engenharia decompõe forças em cabos, rampas e estruturas.\n- Estimativas de ordem de grandeza ajudam a perceber resultados absurdos antes de entregar uma resposta.\n\n## Erros comuns\n\n- Esquecer de converter km/h para m/s antes de usar fórmulas com $g$ em $\\mathrm{m/s^{2}}$.\n- Converter $\\mathrm{cm^{2}}$ como se fosse $\\mathrm{cm}$ (fator $10^{-2}$ em vez de $10^{-4}$).\n- Somar módulos de vetores que não têm a mesma direção.\n- Confundir distância percorrida com deslocamento.\n- Trocar seno e cosseno sem olhar qual ângulo foi dado.\n- Tratar a regra de ordem de grandeza como lei física: é uma convenção, e o enunciado pode adotar outra.\n\n## Pontos importantes para provas\n\n- Fator 3,6 entre km/h e m/s aparece em quase toda questão de trânsito.\n- A resultante de dois vetores tem valor entre a diferença e a soma dos módulos.\n- Triângulos 3-4-5 e ângulos de 30°, 37°, 45°, 53° e 60° são recorrentes.\n- Análise dimensional resolve questões que pedem a unidade de uma constante.\n\n## Em resumo\n\n- SI na Mecânica: metro, quilograma e segundo; demais unidades são derivadas.\n- Prefixos elevam-se junto com a unidade ($\\mathrm{cm^{2}} = 10^{-4}\\ \\mathrm{m^{2}}$).\n- km/h ÷ 3,6 = m/s.\n- Grandezas vetoriais têm módulo, direção e sentido; somam-se por componentes ou pelas regras do polígono e do paralelogramo.\n- Ordem de grandeza segue uma convenção de arredondamento que o enunciado deve explicitar.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 1.2: Physical Quantities and Units.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/1-2-physical-quantities-and-units",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 3.3: Vector Addition and Subtraction: Analytical Methods.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/3-3-vector-addition-and-subtraction-analytical-methods",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "1008dfdf-4892-4aeb-aa6d-ab444c40080a",
+   "topic_key": "fisica.mecanica.grandezas_e_vetores",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0002",
+   "slug": "fisica-impulso-quantidade-de-movimento-e-colisoes",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Impulso, quantidade de movimento e colisões",
+   "body_md": "## Ideia central\n\nA **quantidade de movimento** (ou momento linear) $\\vec{Q} = m\\vec{v}$ mede \"quanto movimento\" um corpo carrega. Para mudá-la, é preciso aplicar uma força durante um intervalo de tempo: o **impulso**. Quando as forças externas sobre um sistema têm resultante nula, a quantidade de movimento total se **conserva**, o que permite analisar colisões, explosões e recuos sem conhecer os detalhes das forças internas.\n\n## Explicação\n\n### Quantidade de movimento\n\n$$\\vec{Q} = m \\cdot \\vec{v}$$\n\nÉ um **vetor** com a direção e o sentido da velocidade, medido em $\\mathrm{kg \\cdot m/s}$. Um caminhão lento e uma bala rápida podem ter a mesma quantidade de movimento.\n\n### Impulso\n\nO impulso de uma força constante $\\vec{F}$ que atua durante $\\Delta t$ é\n\n$$\\vec{I} = \\vec{F} \\cdot \\Delta t$$\n\ncom unidade $\\mathrm{N \\cdot s}$, equivalente a $\\mathrm{kg \\cdot m/s}$. Se a força varia, o impulso é a **área sob o gráfico** $F \\times t$, e pode-se usar a força média.\n\n### Teorema do impulso\n\nO impulso da força **resultante** é igual à variação da quantidade de movimento:\n\n$$\\vec{I}_{res} = \\Delta\\vec{Q} = m\\vec{v}_{final} - m\\vec{v}_{inicial}$$\n\nEssa é outra forma da segunda lei de Newton. A consequência prática mais importante: para uma mesma variação de quantidade de movimento, **aumentar o tempo de contato diminui a força média**. Airbags, para-choques deformáveis, capacetes, colchões de salto e o gesto de flexionar as pernas ao pular exploram isso.\n\nAtenção ao caráter vetorial: uma bola de $0{,}2\\ \\mathrm{kg}$ que bate a $10\\ \\mathrm{m/s}$ numa parede e volta a $10\\ \\mathrm{m/s}$ tem $|\\Delta\\vec{Q}| = 0{,}2 \\cdot (10 - (-10)) = 4\\ \\mathrm{kg \\cdot m/s}$, e não zero.\n\n### Conservação da quantidade de movimento\n\nEm um **sistema isolado** (resultante das forças externas nula), as forças internas aparecem em pares de ação e reação, com impulsos opostos. Por isso\n\n$$\\vec{Q}_{antes} = \\vec{Q}_{depois}$$\n\n### Condições de validade\n\n- A conservação exige resultante **externa** nula. Na prática, ela é usada também quando as forças externas são pequenas comparadas às forças internas e atuam por um tempo muito curto, como em colisões e explosões: a aproximação vale **imediatamente antes e depois** do choque, não ao longo de todo o movimento posterior (em que atrito e gravidade voltam a agir).\n- A conservação vale **por componente**: se só a direção horizontal está livre de forças externas, só a componente horizontal se conserva.\n- As velocidades devem ser medidas no **mesmo referencial inercial**.\n\n### Colisões\n\n| Tipo | Quantidade de movimento | Energia cinética | Exemplo |\n|---|---|---|---|\n| Elástica | conserva | conserva | aproximação para bolas de bilhar e choques de partículas |\n| Parcialmente inelástica | conserva | parte é dissipada | a maioria dos choques reais |\n| Perfeitamente inelástica | conserva | perda máxima compatível com a conservação de $Q$ | corpos que ficam grudados |\n\nEm uma colisão unidimensional, o **coeficiente de restituição** compara as velocidades relativas:\n\n$$e = \\frac{\\text{velocidade relativa de afastamento}}{\\text{velocidade relativa de aproximação}}$$\n\nVale $e = 1$ na elástica, $e = 0$ na perfeitamente inelástica e fica entre 0 e 1 nas demais. Colisões perfeitamente elásticas são uma idealização: em choques macroscópicos, sempre há alguma perda para calor, som e deformação.\n\n### Recuo e propulsão\n\nQuando um sistema inicialmente em repouso se separa (arma que dispara, patinadores que se empurram, foguete que expele gases), a quantidade de movimento total continua nula: as partes saem com quantidades de movimento de mesmo módulo e sentidos opostos. O foguete funciona no vácuo justamente por isso: não precisa \"empurrar o ar\".\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Quantidade de movimento | $\\vec{Q} = m\\vec{v}$ | $\\mathrm{kg \\cdot m/s}$ |\n| Impulso | $\\vec{I} = \\vec{F}\\,\\Delta t$ (força constante) | $\\mathrm{N \\cdot s}$ |\n| Teorema do impulso | $\\vec{I}_{res} = \\Delta\\vec{Q}$ | |\n| Conservação | $\\sum m\\vec{v}$ antes $= \\sum m\\vec{v}$ depois | |\n| Restituição | $e = v_{afast}/v_{aprox}$ | adimensional |\n\n## Exemplo resolvido\n\n### Exemplo 1: força média num chute\n\nUma bola de $0{,}4\\ \\mathrm{kg}$ parada é chutada e sai a $25\\ \\mathrm{m/s}$. O contato dura $0{,}01\\ \\mathrm{s}$.\n\n1. $\\Delta Q = 0{,}4 \\cdot 25 = 10\\ \\mathrm{kg \\cdot m/s}$.\n2. $F_{\\text{média}} = \\dfrac{\\Delta Q}{\\Delta t} = \\dfrac{10}{0{,}01} = 1000\\ \\mathrm{N}$.\n\n### Exemplo 2: o airbag\n\nUm ocupante de $70\\ \\mathrm{kg}$ a $15\\ \\mathrm{m/s}$ é parado em $0{,}02\\ \\mathrm{s}$ (contra o painel) ou em $0{,}2\\ \\mathrm{s}$ (com cinto e airbag).\n\n1. $\\Delta Q = 70 \\cdot 15 = 1050\\ \\mathrm{kg \\cdot m/s}$ nos dois casos.\n2. Força média: $52\\,500\\ \\mathrm{N}$ no primeiro caso e $5250\\ \\mathrm{N}$ no segundo. Dez vezes mais tempo, dez vezes menos força.\n\n### Exemplo 3: colisão perfeitamente inelástica\n\nUm carro de $1000\\ \\mathrm{kg}$ a $20\\ \\mathrm{m/s}$ bate na traseira de outro de $1500\\ \\mathrm{kg}$ a $10\\ \\mathrm{m/s}$, no mesmo sentido, e eles seguem juntos.\n\n1. Conservação: $1000 \\cdot 20 + 1500 \\cdot 10 = 2500\\,v$, logo $v = \\dfrac{35\\,000}{2500} = 14\\ \\mathrm{m/s}$.\n2. Energia cinética antes: $\\dfrac{1000 \\cdot 400}{2} + \\dfrac{1500 \\cdot 100}{2} = 275\\,000\\ \\mathrm{J}$.\n3. Depois: $\\dfrac{2500 \\cdot 196}{2} = 245\\,000\\ \\mathrm{J}$. Foram dissipados $30\\,000\\ \\mathrm{J}$ na deformação, no aquecimento e no som.\n\n### Exemplo 4: recuo\n\nUm fuzil de $4\\ \\mathrm{kg}$ dispara um projétil de $10\\ \\mathrm{g}$ a $800\\ \\mathrm{m/s}$. Desprezando a massa dos gases:\n\n$$0 = 0{,}01 \\cdot 800 + 4 \\cdot V \\Rightarrow V = -2\\ \\mathrm{m/s}$$\n\nO fuzil recua a $2\\ \\mathrm{m/s}$, em sentido oposto ao projétil.\n\n### Exemplo 5: colisão elástica com massas iguais\n\nUma bola de bilhar a $3\\ \\mathrm{m/s}$ atinge de frente outra idêntica, parada. Supondo choque elástico e frontal, as duas equações (conservação de $Q$ e de energia cinética) dão como solução: a primeira para e a segunda sai a $3\\ \\mathrm{m/s}$. Em mesas reais, um pouco de energia se perde e o efeito da rotação das bolas também interfere.\n\n## Aplicações práticas\n\n- **Segurança veicular**: zonas de deformação programada, airbags e cintos aumentam o tempo de frenagem do corpo.\n- **Esportes**: \"acompanhar\" a bola com a raquete ou o taco prolonga o contato; amortecer a recepção no vôlei reduz a força.\n- **Foguetes e propulsão a jato**.\n- **Perícia de acidentes**: a conservação da quantidade de movimento permite estimar velocidades antes do choque.\n\n## Erros comuns\n\n- Tratar quantidade de movimento como escalar e esquecer que a inversão de sentido dobra a variação.\n- Aplicar conservação com atrito ou outra força externa relevante agindo durante o intervalo analisado.\n- Supor que a energia cinética se conserva em toda colisão.\n- Achar que airbag \"reduz o impulso\". O impulso é o mesmo; o que diminui é a força média, porque o tempo aumenta.\n- Misturar velocidades medidas em referenciais diferentes.\n\n## Pontos importantes para provas\n\n- Teorema do impulso: $F_{\\text{média}} \\cdot \\Delta t = m\\,\\Delta v$.\n- Corpos que \"grudam\" após o choque: colisão perfeitamente inelástica; use uma só velocidade final.\n- Explosões e recuos partindo do repouso: soma das quantidades de movimento continua zero.\n- Área do gráfico força × tempo é o impulso.\n\n## Em resumo\n\n- $\\vec{Q} = m\\vec{v}$ é vetorial; impulso $\\vec{I} = \\vec{F}\\,\\Delta t$.\n- Impulso da resultante = variação da quantidade de movimento.\n- Sistema isolado (ou forças externas desprezíveis durante o choque): $\\vec{Q}$ se conserva.\n- Em toda colisão $Q$ se conserva; energia cinética só na elástica, que é uma idealização.\n- Mais tempo de contato, menor força média: princípio de airbags e amortecedores.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 8.2: Impulse.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/8-2-impulse",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 8.3: Conservation of Momentum.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/8-3-conservation-of-momentum",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 8.5: Inelastic Collisions in One Dimension.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/8-5-inelastic-collisions-in-one-dimension",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "1008dfdf-4892-4aeb-aa6d-ab444c40080a",
+   "topic_key": "fisica.mecanica.quantidade_de_movimento",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0003",
+   "slug": "fisica-cinematica-referencial-velocidade-media-e-graficos",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Cinemática: referencial, deslocamento, velocidade média, composição de movimentos e gráficos",
+   "body_md": "## Ideia central\n\nA **Cinemática** descreve movimentos sem perguntar suas causas: onde o corpo está, quanto se deslocou e com que rapidez. Tudo depende do **referencial** escolhido: um passageiro sentado está em repouso em relação ao ônibus e em movimento em relação à rua. Os conceitos de posição, deslocamento, velocidade média, composição de velocidades e leitura de gráficos servem de base para todos os tipos de movimento estudados depois.\n\n## Explicação\n\n### Referencial, repouso e movimento\n\nUm corpo está em **movimento** em relação a um referencial quando sua posição muda com o tempo nesse referencial; caso contrário, está em **repouso** em relação a ele. Não existe repouso ou movimento absoluto. A **trajetória** também depende do referencial: um objeto solto por alguém dentro de um trem em movimento retilíneo e uniforme cai em linha reta para quem está no trem e descreve um arco de parábola para quem está na plataforma.\n\n### Ponto material e corpo extenso\n\nQuando as dimensões do corpo são desprezíveis diante das distâncias envolvidas, ele é tratado como **ponto material** (um carro numa viagem entre cidades). Quando não são, o corpo é **extenso** (um trem atravessando uma ponte: o comprimento do trem importa).\n\n### Posição, deslocamento e distância\n\n- **Posição** (ou espaço) $s$: localização sobre a trajetória em relação a uma origem, com sinal.\n- **Deslocamento escalar**: $\\Delta s = s_{final} - s_{inicial}$; pode ser negativo ou nulo.\n- **Distância percorrida**: soma de todos os trechos percorridos, sempre positiva.\n\nQuem vai de casa à escola e volta tem deslocamento nulo, mas percorreu distância.\n\n### Velocidade média\n\n$$v_{m} = \\frac{\\Delta s}{\\Delta t}$$\n\nA velocidade média **não é** a média das velocidades. Ela é o deslocamento total dividido pelo tempo total. A média aritmética das velocidades só coincide com ela em casos particulares (por exemplo, trechos percorridos durante **tempos iguais**, ou movimento com aceleração constante).\n\nA velocidade média **vetorial** usa o vetor deslocamento: em uma volta completa numa pista, ela é zero, embora a velocidade média escalar (distância sobre tempo, como costuma ser usada no dia a dia) não seja.\n\n### Velocidade instantânea\n\nÉ a velocidade em um instante, obtida com intervalos de tempo cada vez menores. É o que o velocímetro indica. No gráfico posição × tempo, é a **inclinação da reta tangente** à curva naquele instante.\n\n### Classificação dos movimentos\n\n- **Progressivo**: a posição cresce ($v > 0$). **Retrógrado**: a posição diminui ($v < 0$).\n- **Uniforme**: módulo da velocidade constante. **Variado**: módulo da velocidade muda.\n- **Acelerado**: o módulo da velocidade aumenta. **Retardado**: diminui.\n\nO sinal da velocidade depende da orientação escolhida para a trajetória; trocar a orientação troca os sinais, mas não a física.\n\n### Composição de movimentos (velocidade relativa)\n\nEm velocidades muito menores que a da luz, a velocidade de um corpo em relação ao solo é a soma **vetorial** da sua velocidade em relação a um meio (água, ar, esteira) com a velocidade do meio em relação ao solo:\n\n$$\\vec{v}_{corpo/solo} = \\vec{v}_{corpo/meio} + \\vec{v}_{meio/solo}$$\n\n- Barco descendo o rio: velocidades se somam; subindo: se subtraem.\n- Barco atravessando perpendicularmente à correnteza: o tempo de travessia depende só da componente perpendicular; a correnteza apenas arrasta o barco rio abaixo.\n- Na mesma reta, dois carros se aproximam com velocidade relativa igual à soma dos módulos (sentidos opostos) ou à diferença (mesmo sentido).\n\nEssa soma simples (galileana) deixa de valer para velocidades comparáveis à da luz, em que a relatividade restrita é necessária.\n\n### Leitura geral de gráficos\n\n| Gráfico | Inclinação (coeficiente angular) | Área sob a curva |\n|---|---|---|\n| posição × tempo | velocidade | sem significado usual |\n| velocidade × tempo | aceleração | deslocamento |\n| aceleração × tempo | sem significado usual | variação de velocidade |\n\nÁreas abaixo do eixo do tempo contam como **negativas** (deslocamento no sentido oposto). Os formatos específicos (retas, parábolas) para cada tipo de movimento são estudados no movimento uniforme e no uniformemente variado.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade no SI |\n|---|---|---|\n| Deslocamento | $\\Delta s = s - s_{0}$ | m |\n| Velocidade média | $v_{m} = \\Delta s/\\Delta t$ | m/s |\n| Composição (galileana) | $\\vec{v}_{AC} = \\vec{v}_{AB} + \\vec{v}_{BC}$ | m/s |\n\n## Exemplo resolvido\n\n### Exemplo 1: velocidade média não é média das velocidades\n\nUm carro faz metade de um percurso de $120\\ \\mathrm{km}$ a $60\\ \\mathrm{km/h}$ e a outra metade a $120\\ \\mathrm{km/h}$.\n\n1. Tempo no primeiro trecho: $\\dfrac{60}{60} = 1\\ \\mathrm{h}$; no segundo: $\\dfrac{60}{120} = 0{,}5\\ \\mathrm{h}$.\n2. $v_{m} = \\dfrac{120}{1{,}5} = 80\\ \\mathrm{km/h}$, e não $90\\ \\mathrm{km/h}$.\n3. Para **distâncias iguais**, a velocidade média é a média harmônica: $\\dfrac{2 v_{1} v_{2}}{v_{1} + v_{2}} = \\dfrac{2 \\cdot 60 \\cdot 120}{180} = 80\\ \\mathrm{km/h}$.\n\n### Exemplo 2: tempos iguais\n\nSe o carro andasse $1\\ \\mathrm{h}$ a $60\\ \\mathrm{km/h}$ e $1\\ \\mathrm{h}$ a $120\\ \\mathrm{km/h}$, percorreria $180\\ \\mathrm{km}$ em $2\\ \\mathrm{h}$: $v_{m} = 90\\ \\mathrm{km/h}$. Aqui, sim, coincide com a média aritmética.\n\n### Exemplo 3: barco atravessando o rio\n\nUm barco tem $4\\ \\mathrm{m/s}$ em relação à água, apontado perpendicularmente às margens. A correnteza tem $3\\ \\mathrm{m/s}$ e o rio tem $80\\ \\mathrm{m}$ de largura.\n\n1. Tempo de travessia: $\\dfrac{80}{4} = 20\\ \\mathrm{s}$ (só a componente perpendicular importa).\n2. Arraste rio abaixo: $3 \\cdot 20 = 60\\ \\mathrm{m}$.\n3. Velocidade em relação às margens: $\\sqrt{4^{2} + 3^{2}} = 5\\ \\mathrm{m/s}$; distância percorrida: $5 \\cdot 20 = 100\\ \\mathrm{m}$.\n\n### Exemplo 4: deslocamento pelo gráfico\n\nA velocidade de um móvel é $10\\ \\mathrm{m/s}$ de $0$ a $4\\ \\mathrm{s}$ e $-5\\ \\mathrm{m/s}$ de $4$ a $8\\ \\mathrm{s}$.\n\n1. Deslocamento: $10 \\cdot 4 + (-5) \\cdot 4 = 40 - 20 = 20\\ \\mathrm{m}$.\n2. Distância percorrida: $40 + 20 = 60\\ \\mathrm{m}$.\n3. Velocidade média: $\\dfrac{20}{8} = 2{,}5\\ \\mathrm{m/s}$.\n\n## Aplicações práticas\n\n- Radares de velocidade média em rodovias medem o tempo entre dois pontos.\n- Aplicativos de navegação estimam tempo de viagem a partir de velocidades médias por trecho.\n- Pilotos e navegadores compensam vento e correnteza somando vetores.\n- Análise de vídeo em esportes usa gráficos de posição e velocidade.\n\n## Erros comuns\n\n- Calcular velocidade média como média aritmética das velocidades em trechos de mesma distância.\n- Confundir deslocamento com distância percorrida.\n- Dizer que um corpo \"está em movimento\" sem dizer em relação a quê.\n- Somar a velocidade da correnteza ao tempo de travessia de um barco que aponta perpendicularmente à margem.\n- Ler a área sob o gráfico posição × tempo como se tivesse significado físico.\n\n## Pontos importantes para provas\n\n- Questões contextualizadas (viagens, radares, maratonas) cobram velocidade média com pegadinha de trechos iguais em distância.\n- Movimento relativo aparece em trens, escadas rolantes, esteiras e barcos.\n- Inclinação e área dos gráficos são a base de quase todos os itens de interpretação.\n\n## Em resumo\n\n- Movimento, repouso e trajetória dependem do referencial.\n- Deslocamento pode ser nulo ou negativo; distância percorrida não.\n- $v_{m} = \\Delta s/\\Delta t$; não é a média das velocidades, exceto em casos particulares.\n- Velocidades se compõem vetorialmente (em velocidades muito menores que a da luz).\n- Gráfico $s \\times t$: inclinação é velocidade; gráfico $v \\times t$: inclinação é aceleração e área é deslocamento.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.3: Time, Velocity, and Speed.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 3.5: Addition of Velocities.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/3-5-addition-of-velocities",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.8: Graphical Analysis of One-Dimensional Motion.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "5c80bf20-516d-4821-8322-d2ccc3f1e195",
+   "topic_key": "fisica.mecanica.cinematica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0004",
+   "slug": "fisica-movimento-uniforme",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Movimento uniforme: função horária, gráficos, encontro e ultrapassagem",
+   "body_md": "## Ideia central\n\nNo **movimento uniforme (MU)**, a velocidade escalar é constante e diferente de zero: o corpo percorre distâncias iguais em intervalos de tempo iguais. A posição varia linearmente com o tempo, segundo a **função horária** $s = s_{0} + vt$. Com ela resolvem-se problemas de encontro, ultrapassagem e travessia de corpos extensos.\n\n## Explicação\n\n### Função horária\n\n$$s = s_{0} + v \\cdot t$$\n\n- $s_{0}$: posição no instante $t = 0$ (onde o relógio foi zerado, não necessariamente onde o movimento começou).\n- $v$: velocidade escalar, constante, com sinal (positiva no movimento progressivo, negativa no retrógrado).\n\nComo $v$ é constante, a velocidade média em qualquer intervalo é igual à velocidade instantânea, e a aceleração escalar é nula.\n\n### Movimento retilíneo uniforme e uniforme curvilíneo\n\nSe a trajetória é **reta**, trata-se de MRU, e a velocidade vetorial também é constante: a resultante das forças é nula. Se a trajetória é **curva** com rapidez constante (um carro numa rotatória a velocidade constante no velocímetro), o movimento é uniforme no sentido escalar, mas a direção da velocidade muda; há aceleração centrípeta e, portanto, força resultante. A função horária escalar continua valendo, medindo a posição ao longo da curva.\n\n### Gráficos do MU\n\n| Gráfico | Forma | O que se lê |\n|---|---|---|\n| $s \\times t$ | reta inclinada | a inclinação é $v$; corta o eixo $s$ em $s_{0}$ |\n| $v \\times t$ | reta horizontal | a área entre a reta e o eixo é o deslocamento |\n| $a \\times t$ | sobre o eixo ($a = 0$) | |\n\nReta $s \\times t$ subindo: movimento progressivo; descendo: retrógrado. Quanto mais inclinada, maior o módulo da velocidade.\n\n### Encontro de dois móveis\n\nEscreva a função horária de cada um **no mesmo referencial** (mesma origem e mesma orientação) e com o **mesmo zero de tempo**. O encontro acontece quando as posições são iguais:\n\n$$s_{A}(t) = s_{B}(t)$$\n\nUm atalho equivalente é a **velocidade relativa**: o tempo de encontro é a distância inicial entre os móveis dividida pela velocidade de aproximação (soma dos módulos se vêm em sentidos opostos; diferença se vão no mesmo sentido).\n\n### Corpos extensos: travessias e ultrapassagens\n\nPara um trem de comprimento $L_{trem}$ atravessar **completamente** uma ponte de comprimento $L_{ponte}$, a frente do trem precisa percorrer a ponte inteira e mais o comprimento do próprio trem:\n\n$$\\Delta s = L_{trem} + L_{ponte}$$\n\nEm uma ultrapassagem, o deslocamento **relativo** necessário é a soma dos comprimentos dos dois veículos (mais as distâncias de segurança, se o problema pedir).\n\n### Condições de validade\n\nO MU é um modelo: na prática, nenhum veículo mantém velocidade exatamente constante. Usamos o modelo quando as variações são pequenas no trecho analisado ou quando só interessa a velocidade média. Por isso muitos problemas \"de MU\" são, na verdade, problemas de velocidade média.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Função horária | $s = s_{0} + vt$ |\n| Encontro | $s_{A} = s_{B}$ |\n| Tempo pela velocidade relativa | $t = d/v_{rel}$ |\n| Travessia de corpo extenso | $\\Delta s = L_{corpo} + L_{\\text{obstáculo}}$ |\n\nPosições em m, tempo em s, velocidades em m/s (ou km, h e km/h, sem misturar).\n\n## Exemplo resolvido\n\n### Exemplo 1: lendo a função horária\n\nA posição de um ciclista é $s = 20 - 5t$ (SI).\n\n1. $s_{0} = 20\\ \\mathrm{m}$ e $v = -5\\ \\mathrm{m/s}$: movimento retrógrado.\n2. Passa pela origem quando $0 = 20 - 5t$, ou seja, em $t = 4\\ \\mathrm{s}$.\n3. Em $t = 6\\ \\mathrm{s}$, está em $s = -10\\ \\mathrm{m}$.\n\n### Exemplo 2: encontro em sentidos opostos\n\nDuas cidades, A e B, distam $300\\ \\mathrm{km}$. Um carro sai de A para B a $80\\ \\mathrm{km/h}$ e, no mesmo instante, um ônibus sai de B para A a $70\\ \\mathrm{km/h}$.\n\n1. Origem em A, orientação de A para B: $s_{carro} = 80t$ e $s_{\\text{ônibus}} = 300 - 70t$.\n2. Encontro: $80t = 300 - 70t$, logo $t = 2\\ \\mathrm{h}$.\n3. Posição do encontro: $s = 160\\ \\mathrm{km}$ de A.\n4. Conferência pela velocidade relativa: $\\dfrac{300}{80 + 70} = 2\\ \\mathrm{h}$.\n\n### Exemplo 3: alcance no mesmo sentido\n\nUm carro a $25\\ \\mathrm{m/s}$ está $200\\ \\mathrm{m}$ atrás de um caminhão a $15\\ \\mathrm{m/s}$, na mesma pista e sentido. A distância diminui a $25 - 15 = 10\\ \\mathrm{m/s}$; o carro alcança o caminhão em $\\dfrac{200}{10} = 20\\ \\mathrm{s}$, depois de percorrer $25 \\cdot 20 = 500\\ \\mathrm{m}$.\n\n### Exemplo 4: trem na ponte\n\nUm trem de $150\\ \\mathrm{m}$ a $72\\ \\mathrm{km/h}$ atravessa uma ponte de $250\\ \\mathrm{m}$.\n\n1. $v = \\dfrac{72}{3{,}6} = 20\\ \\mathrm{m/s}$.\n2. $\\Delta s = 150 + 250 = 400\\ \\mathrm{m}$.\n3. $t = \\dfrac{400}{20} = 20\\ \\mathrm{s}$.\n\n### Exemplo 5: velocidade a partir do gráfico\n\nNo gráfico $s \\times t$, a reta passa por $(0\\ \\mathrm{s};\\ 10\\ \\mathrm{m})$ e $(5\\ \\mathrm{s};\\ 60\\ \\mathrm{m})$. A inclinação é $v = \\dfrac{60 - 10}{5} = 10\\ \\mathrm{m/s}$, e a função horária é $s = 10 + 10t$.\n\n## Aplicações práticas\n\n- Tempo de chegada estimado em aplicativos de transporte.\n- Esteiras industriais e escadas rolantes funcionam em velocidade praticamente constante.\n- O som (a cerca de $340\\ \\mathrm{m/s}$ no ar) e a luz se propagam com velocidade constante em um meio homogêneo, o que permite estimar a distância de um raio contando o tempo entre o clarão e o trovão.\n- Planejamento de horários de trens e ônibus.\n\n## Erros comuns\n\n- Usar referenciais diferentes para os dois móveis num problema de encontro.\n- Esquecer o comprimento do próprio trem na travessia.\n- Achar que movimento uniforme implica trajetória reta.\n- Confundir o instante de encontro com a posição de encontro.\n- Misturar km/h com metros e segundos.\n\n## Pontos importantes para provas\n\n- Encontro e ultrapassagem: monte $s_{A} = s_{B}$ ou use velocidade relativa.\n- Gráfico $s \\times t$ do MU é reta; $v \\times t$ é horizontal.\n- Contextos frequentes: viagens, trens, maratonas, trovões, sinais de rádio.\n\n## Em resumo\n\n- MU: velocidade escalar constante e não nula; $s = s_{0} + vt$.\n- Gráfico $s \\times t$ retilíneo, com inclinação igual a $v$.\n- Encontro: posições iguais no mesmo referencial e com o mesmo zero de tempo.\n- Corpo extenso atravessando obstáculo: some os comprimentos.\n- MU em trajetória curva ainda tem aceleração centrípeta.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.3: Time, Velocity, and Speed.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.8: Graphical Analysis of One-Dimensional Motion.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "8298e55f-972f-4aef-9447-bff9347da0b7",
+   "topic_key": "fisica.mecanica.cinematica.mu",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0005",
+   "slug": "fisica-aceleracao-tangencial-e-centripeta",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Aceleração: escalar, tangencial e centrípeta",
+   "body_md": "## Ideia central\n\n**Aceleração** mede quão depressa a velocidade muda. Como a velocidade é um vetor, ela muda quando o **módulo** varia (o corpo acelera ou freia) e também quando a **direção** varia (o corpo faz uma curva). Por isso a aceleração tem duas partes: a **tangencial**, ligada à mudança de rapidez, e a **centrípeta**, ligada à mudança de direção.\n\n## Explicação\n\n### Aceleração escalar média\n\n$$a_{m} = \\frac{\\Delta v}{\\Delta t}$$\n\nA unidade no SI é $\\mathrm{m/s^{2}}$: uma aceleração de $2\\ \\mathrm{m/s^{2}}$ significa que a velocidade muda $2\\ \\mathrm{m/s}$ a cada segundo. A aceleração **instantânea** é o limite dessa razão para intervalos muito pequenos; no gráfico $v \\times t$, é a inclinação da reta tangente.\n\n### Acelerado ou retardado: compare os sinais\n\nO sinal da aceleração, sozinho, não diz se o corpo está ganhando ou perdendo rapidez. O que decide é a comparação com o sinal da velocidade:\n\n| Velocidade | Aceleração | Movimento |\n|---|---|---|\n| positiva | positiva | acelerado (rapidez aumenta) |\n| positiva | negativa | retardado (rapidez diminui) |\n| negativa | negativa | acelerado |\n| negativa | positiva | retardado |\n\nRegra: **mesmo sinal, acelerado; sinais opostos, retardado**. \"Aceleração negativa\" não significa necessariamente frear.\n\n### Aceleração vetorial: tangencial e centrípeta\n\n- **Aceleração tangencial**: tem a direção da velocidade (tangente à trajetória) e muda o **módulo** da velocidade. Seu valor é a aceleração escalar.\n- **Aceleração centrípeta**: aponta para o **centro da curva** e muda a **direção** da velocidade. Para uma trajetória de raio $R$ percorrida com rapidez $v$:\n\n$$a_{cp} = \\frac{v^{2}}{R}$$\n\nA aceleração total é a soma vetorial das duas. Casos típicos:\n\n| Movimento | Tangencial | Centrípeta |\n|---|---|---|\n| Retilíneo uniforme | nula | nula |\n| Retilíneo variado | não nula | nula |\n| Circular uniforme | nula | não nula |\n| Curvilíneo variado | não nula | não nula |\n\nNo **movimento circular uniforme**, a rapidez é constante, mas o corpo está acelerado o tempo todo, porque a direção da velocidade muda.\n\n### Movimento circular: relações úteis\n\nEm um movimento circular de raio $R$, período $T$ (tempo de uma volta) e frequência $f = 1/T$:\n\n$$v = \\frac{2\\pi R}{T} = 2\\pi R f \\qquad \\omega = \\frac{2\\pi}{T} \\qquad v = \\omega R \\qquad a_{cp} = \\omega^{2} R$$\n\nem que $\\omega$ é a velocidade angular, em $\\mathrm{rad/s}$. Polias ligadas por correia têm a mesma velocidade linear na borda; engrenagens no mesmo eixo têm a mesma velocidade angular.\n\n### Condições de validade\n\n- $a_{cp} = v^{2}/R$ vale em cada instante, com $R$ igual ao raio de curvatura da trajetória naquele ponto; em curvas que não são circulares, esse raio muda ao longo do caminho.\n- As relações $v = 2\\pi R/T$ e $a_{cp} = \\omega^{2}R$ com $T$ fixo pressupõem movimento circular **uniforme**.\n- A aceleração média $\\Delta v/\\Delta t$ descreve o intervalo como um todo; ela só coincide com a instantânea quando a aceleração é constante.\n\n### A aceleração da gravidade\n\nPerto da superfície da Terra, corpos em queda livre (sem resistência do ar relevante) têm aceleração de aproximadamente $9{,}8\\ \\mathrm{m/s^{2}}$; em muitas provas usa-se $10\\ \\mathrm{m/s^{2}}$. O valor varia um pouco com a latitude e a altitude. Acelerações em veículos e em brinquedos de parques são frequentemente comparadas com $g$ (\"o piloto sentiu 3 g\").\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Aceleração média | $a_{m} = \\Delta v/\\Delta t$ | $\\mathrm{m/s^{2}}$ |\n| Centrípeta | $a_{cp} = v^{2}/R = \\omega^{2}R$ | $\\mathrm{m/s^{2}}$ |\n| Velocidade no círculo | $v = 2\\pi R/T = \\omega R$ | m/s |\n| Velocidade angular | $\\omega = 2\\pi/T = 2\\pi f$ | rad/s |\n\n## Exemplo resolvido\n\n### Exemplo 1: de 0 a 100 km/h\n\nUm carro vai do repouso a $100\\ \\mathrm{km/h}$ em $10\\ \\mathrm{s}$.\n\n1. $100\\ \\mathrm{km/h} \\approx 27{,}8\\ \\mathrm{m/s}$.\n2. $a_{m} = \\dfrac{27{,}8}{10} \\approx 2{,}8\\ \\mathrm{m/s^{2}}$, cerca de $0{,}28\\,g$.\n\n### Exemplo 2: frenagem\n\nUm ônibus a $20\\ \\mathrm{m/s}$ para em $5\\ \\mathrm{s}$. Orientando a trajetória no sentido do movimento:\n\n$$a_{m} = \\frac{0 - 20}{5} = -4\\ \\mathrm{m/s^{2}}$$\n\nVelocidade positiva e aceleração negativa: movimento retardado.\n\n### Exemplo 3: sinal negativo sem frear\n\nCom o eixo orientado para a direita, um carro anda para a esquerda com $v = -10\\ \\mathrm{m/s}$ e, $2\\ \\mathrm{s}$ depois, com $v = -16\\ \\mathrm{m/s}$. Então $a = \\dfrac{-16 - (-10)}{2} = -3\\ \\mathrm{m/s^{2}}$: aceleração negativa e movimento **acelerado** (rapidez de 10 para 16 m/s).\n\n### Exemplo 4: curva\n\nUm carro faz uma curva de raio $50\\ \\mathrm{m}$ a $72\\ \\mathrm{km/h}$ constantes.\n\n1. $v = 20\\ \\mathrm{m/s}$.\n2. $a_{cp} = \\dfrac{20^{2}}{50} = 8\\ \\mathrm{m/s^{2}}$, apontando para o centro da curva, embora a velocidade escalar seja constante.\n3. Dobrando a velocidade, a aceleração centrípeta quadruplica: $32\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 5: roda-gigante\n\nUma roda-gigante de raio $20\\ \\mathrm{m}$ dá uma volta em $60\\ \\mathrm{s}$ com rapidez constante.\n\n1. $v = \\dfrac{2\\pi \\cdot 20}{60} \\approx 2{,}1\\ \\mathrm{m/s}$.\n2. $\\omega = \\dfrac{2\\pi}{60} \\approx 0{,}105\\ \\mathrm{rad/s}$.\n3. $a_{cp} = \\omega^{2} R \\approx 0{,}011 \\cdot 20 \\approx 0{,}22\\ \\mathrm{m/s^{2}}$.\n\n## Aplicações práticas\n\n- Fichas técnicas de carros informam o tempo de 0 a 100 km/h, uma medida de aceleração média.\n- Projetos de rodovias limitam velocidades em curvas de raio pequeno, porque $a_{cp}$ cresce com $v^{2}$.\n- Acelerômetros de celulares detectam a orientação da tela e contam passos.\n- Centrífugas de laboratório usam grandes acelerações centrípetas para separar componentes.\n\n## Erros comuns\n\n- Achar que aceleração negativa sempre significa frear.\n- Dizer que o movimento circular uniforme não tem aceleração.\n- Usar $a_{cp} = v^{2}/R$ com $v$ em km/h.\n- Confundir velocidade angular (rad/s) com frequência (Hz).\n- Usar uma aceleração média como se fosse a instantânea quando a aceleração varia.\n\n## Pontos importantes para provas\n\n- Compare os sinais de $v$ e $a$ para classificar o movimento.\n- Em curvas, a aceleração aponta para o centro; se a velocidade também varia, há componente tangencial.\n- $a_{cp}$ proporcional a $v^{2}$ explica por que excesso de velocidade em curvas é perigoso.\n- Engrenagens e polias: mesma velocidade linear (correia) ou mesma velocidade angular (mesmo eixo).\n\n## Em resumo\n\n- $a_{m} = \\Delta v/\\Delta t$, em $\\mathrm{m/s^{2}}$.\n- Mesmo sinal de $v$ e $a$: acelerado; sinais opostos: retardado.\n- Tangencial muda a rapidez; centrípeta ($v^{2}/R$) muda a direção.\n- Movimento circular uniforme tem aceleração centrípeta constante em módulo.\n- $g \\approx 9{,}8\\ \\mathrm{m/s^{2}}$ perto da superfície terrestre.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.4: Acceleration.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-4-acceleration",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.2: Centripetal Acceleration.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-2-centripetal-acceleration",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "67153ecb-1781-4067-8650-94cb1de96321",
+   "topic_key": "fisica.mecanica.cinematica.aceleracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0006",
+   "slug": "fisica-movimento-uniformemente-variado",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Movimento uniformemente variado: equações, Torricelli, gráficos e distância de parada",
+   "body_md": "## Ideia central\n\nNo **movimento uniformemente variado (MUV)**, a aceleração escalar é **constante** e não nula: a velocidade muda sempre do mesmo tanto a cada segundo. Três equações descrevem esse movimento: a da velocidade, a da posição e a de **Torricelli**, que dispensa o tempo. Com elas se calculam distâncias de frenagem, tempos de arrancada e tudo o que depende de uma aceleração fixa.\n\n## Explicação\n\n### Equações do MUV\n\nVelocidade em função do tempo:\n\n$$v = v_{0} + a\\,t$$\n\nPosição em função do tempo:\n\n$$s = s_{0} + v_{0}\\,t + \\frac{a\\,t^{2}}{2}$$\n\nEquação de Torricelli (relaciona velocidade e deslocamento, sem o tempo):\n\n$$v^{2} = v_{0}^{2} + 2\\,a\\,\\Delta s$$\n\nEscolha a equação pela grandeza que **não** aparece no problema: se o tempo não é dado nem pedido, Torricelli resolve em uma linha.\n\n### Velocidade média no MUV\n\nComo a velocidade varia linearmente com o tempo, a velocidade média em um intervalo é a média aritmética das velocidades inicial e final:\n\n$$v_{m} = \\frac{v_{0} + v}{2} \\qquad \\Delta s = \\frac{v_{0} + v}{2} \\cdot \\Delta t$$\n\nEssa propriedade é **exclusiva** de aceleração constante; em outros movimentos, a média das velocidades não dá a velocidade média.\n\n### Gráficos\n\n| Gráfico | Forma no MUV | Leitura |\n|---|---|---|\n| $a \\times t$ | reta horizontal | área = variação de velocidade |\n| $v \\times t$ | reta inclinada | inclinação = $a$; área = deslocamento |\n| $s \\times t$ | arco de parábola | concavidade para cima se $a > 0$, para baixo se $a < 0$; vértice onde $v = 0$ |\n\nNo vértice da parábola o móvel **inverte o sentido** do movimento (se a aceleração continuar agindo depois que a velocidade zera).\n\n### Distância de parada\n\nPara um veículo que freia com desaceleração constante de módulo $a$, a partir da velocidade $v_{0}$, Torricelli com $v = 0$ dá\n\n$$d_{frenagem} = \\frac{v_{0}^{2}}{2a}$$\n\nA distância cresce com o **quadrado** da velocidade: a $80\\ \\mathrm{km/h}$, o carro precisa de cerca de $1{,}8$ vez a distância de frenagem que precisaria a $60\\ \\mathrm{km/h}$ (pois $(80/60)^{2} \\approx 1{,}78$). Somando o percurso feito durante o **tempo de reação** do motorista (em MU, antes de pisar no freio), obtém-se a **distância total de parada**:\n\n$$d_{total} = v_{0}\\,t_{\\text{reação}} + \\frac{v_{0}^{2}}{2a}$$\n\n### Condições de validade\n\nAs equações valem **somente enquanto a aceleração for constante**. Se o movimento tem fases (arranca, anda em velocidade constante, freia), aplique as equações fase por fase, usando a velocidade final de uma fase como inicial da seguinte. Em frenagens reais, a desaceleração não é exatamente constante (depende de pneus, pista, ABS); o modelo fornece estimativas. Na equação de Torricelli, $\\Delta s$ é deslocamento, não distância percorrida: se o móvel inverte o sentido no meio do intervalo, trate cada sentido separadamente.\n\n## Fórmulas e unidades\n\n| Equação | Quando usar |\n|---|---|\n| $v = v_{0} + at$ | velocidade e tempo |\n| $s = s_{0} + v_{0}t + at^{2}/2$ | posição e tempo |\n| $v^{2} = v_{0}^{2} + 2a\\Delta s$ | sem tempo |\n| $\\Delta s = (v_{0} + v)\\,\\Delta t/2$ | sem aceleração |\n| $d = v_{0}^{2}/(2a)$ | frenagem até parar |\n\nDistâncias em m, tempos em s, velocidades em m/s, acelerações em $\\mathrm{m/s^{2}}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: arrancada\n\nUma moto parte do repouso com $a = 4\\ \\mathrm{m/s^{2}}$ constante.\n\n1. Após $5\\ \\mathrm{s}$: $v = 0 + 4 \\cdot 5 = 20\\ \\mathrm{m/s}$.\n2. Deslocamento: $\\Delta s = \\dfrac{4 \\cdot 5^{2}}{2} = 50\\ \\mathrm{m}$.\n3. Conferência pela velocidade média: $\\dfrac{0 + 20}{2} \\cdot 5 = 50\\ \\mathrm{m}$.\n\n### Exemplo 2: Torricelli na frenagem\n\nUm carro a $30\\ \\mathrm{m/s}$ ($108\\ \\mathrm{km/h}$) freia com desaceleração de $6\\ \\mathrm{m/s^{2}}$.\n\n$$0 = 30^{2} - 2 \\cdot 6 \\cdot d \\Rightarrow d = \\frac{900}{12} = 75\\ \\mathrm{m}$$\n\nTempo de frenagem: $t = \\dfrac{30}{6} = 5\\ \\mathrm{s}$.\n\n### Exemplo 3: distância total de parada\n\nO mesmo motorista leva $0{,}8\\ \\mathrm{s}$ para reagir.\n\n1. Durante a reação: $30 \\cdot 0{,}8 = 24\\ \\mathrm{m}$.\n2. Frenagem: $75\\ \\mathrm{m}$.\n3. Total: $99\\ \\mathrm{m}$. Se ele estivesse usando o celular e a reação levasse $2\\ \\mathrm{s}$, o total seria $60 + 75 = 135\\ \\mathrm{m}$.\n\n### Exemplo 4: duas fases\n\nUm carro parte do repouso e acelera a $2\\ \\mathrm{m/s^{2}}$ por $10\\ \\mathrm{s}$; depois freia a $4\\ \\mathrm{m/s^{2}}$ até parar.\n\n1. Fase 1: $v = 20\\ \\mathrm{m/s}$; $\\Delta s_{1} = \\dfrac{2 \\cdot 100}{2} = 100\\ \\mathrm{m}$.\n2. Fase 2: $\\Delta s_{2} = \\dfrac{20^{2}}{2 \\cdot 4} = 50\\ \\mathrm{m}$; $t_{2} = 5\\ \\mathrm{s}$.\n3. Total: $150\\ \\mathrm{m}$ em $15\\ \\mathrm{s}$; velocidade média $10\\ \\mathrm{m/s}$.\n\n### Exemplo 5: inversão de sentido\n\nUm bloco é lançado para cima numa rampa com $v_{0} = 6\\ \\mathrm{m/s}$ e aceleração constante de $-3\\ \\mathrm{m/s^{2}}$ (ao longo da rampa, sentido positivo para cima).\n\n1. Para quando $0 = 6 - 3t$: $t = 2\\ \\mathrm{s}$, após subir $\\dfrac{36}{6} = 6\\ \\mathrm{m}$.\n2. Em $t = 3\\ \\mathrm{s}$: $s = 6 \\cdot 3 - \\dfrac{3 \\cdot 9}{2} = 4{,}5\\ \\mathrm{m}$; o bloco já desceu $1{,}5\\ \\mathrm{m}$.\n3. Distância percorrida até $3\\ \\mathrm{s}$: $6 + 1{,}5 = 7{,}5\\ \\mathrm{m}$, enquanto o deslocamento é $4{,}5\\ \\mathrm{m}$.\n\n(O exemplo supõe a mesma aceleração na subida e na descida, o que só vale sem atrito; com atrito, as acelerações das duas fases são diferentes.)\n\n## Aplicações práticas\n\n- Campanhas de trânsito sobre distância de segurança e uso do celular ao volante.\n- Projetos de pistas de aeroportos, que dependem da aceleração de decolagem e da frenagem.\n- Sinais amarelos de semáforos são dimensionados considerando tempo de reação e frenagem.\n- Elevadores e trens metropolitanos operam com acelerações limitadas para conforto dos passageiros.\n\n## Erros comuns\n\n- Aplicar as equações do MUV em um movimento com várias fases como se a aceleração fosse uma só.\n- Esquecer o tempo de reação na distância de parada.\n- Usar $v_{m} = (v_{0} + v)/2$ fora do MUV.\n- Dividir por $2a$ com $a$ negativo e obter distância negativa: use o módulo da desaceleração na fórmula de frenagem ou mantenha os sinais em toda a equação.\n- Confundir deslocamento com distância percorrida quando há inversão de sentido.\n\n## Pontos importantes para provas\n\n- Distância de frenagem proporcional a $v_{0}^{2}$: dobrar a velocidade quadruplica a frenagem.\n- Área sob o gráfico $v \\times t$ (trapézio ou triângulo) dá o deslocamento.\n- Torricelli é a ferramenta quando o tempo não aparece.\n- O ENEM explora segurança no trânsito com esses cálculos.\n\n## Em resumo\n\n- MUV: aceleração constante; $v = v_{0} + at$ e $s = s_{0} + v_{0}t + at^{2}/2$.\n- Torricelli: $v^{2} = v_{0}^{2} + 2a\\Delta s$.\n- Velocidade média $= (v_{0} + v)/2$, só no MUV.\n- Gráfico $s \\times t$ é parábola; $v \\times t$ é reta.\n- Distância total de parada = trecho de reação (MU) + frenagem $v_{0}^{2}/(2a)$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.5: Motion Equations for Constant Acceleration in One Dimension.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-5-motion-equations-for-constant-acceleration-in-one-dimension",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.8: Graphical Analysis of One-Dimensional Motion.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "d8f64aef-8abc-45da-9e5d-501798c0d345",
+   "topic_key": "fisica.mecanica.cinematica.muv",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0007",
+   "slug": "fisica-queda-livre-e-lancamento-vertical",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Queda livre e lançamento vertical",
+   "body_md": "## Ideia central\n\n**Queda livre** é o movimento de um corpo sob a ação **apenas da gravidade**. Perto da superfície da Terra, todos os corpos em queda livre têm a mesma aceleração, $g \\approx 9{,}8\\ \\mathrm{m/s^{2}}$, **independentemente da massa**: uma pena e um martelo caem juntos no vácuo. O lançamento vertical para cima é o mesmo movimento, visto desde a subida.\n\n## Explicação\n\n### Por que a massa não importa\n\nAristóteles pensava que corpos mais pesados caem mais rápido. Galileu mostrou, com experimentos em planos inclinados e argumentos lógicos, que a diferença observada no dia a dia se deve à **resistência do ar**. Na ausência dela, a aceleração de queda é a mesma para todos os corpos no mesmo lugar. Um astronauta da missão Apollo 15 deixou cair um martelo e uma pena na Lua, sem atmosfera, e os dois chegaram juntos ao solo.\n\n### Equações (eixo vertical)\n\nQueda livre é um MUV com $a = g$. Orientando o eixo **para baixo** e partindo do repouso:\n\n$$v = g\\,t \\qquad h = \\frac{g\\,t^{2}}{2} \\qquad v^{2} = 2\\,g\\,h$$\n\nLogo, o tempo de queda de uma altura $h$ e a velocidade de chegada ao solo são\n\n$$t_{q} = \\sqrt{\\frac{2h}{g}} \\qquad v = \\sqrt{2gh}$$\n\n### Lançamento vertical para cima\n\nCom eixo orientado **para cima**, a aceleração é $-g$:\n\n$$v = v_{0} - g\\,t \\qquad y = v_{0}\\,t - \\frac{g\\,t^{2}}{2} \\qquad v^{2} = v_{0}^{2} - 2\\,g\\,\\Delta y$$\n\n- No ponto mais alto, $v = 0$ (mas a aceleração continua sendo $g$, para baixo).\n- Tempo de subida: $t_{s} = v_{0}/g$.\n- Altura máxima: $H = \\dfrac{v_{0}^{2}}{2g}$.\n- **Simetria**: sem resistência do ar, o tempo de descida até o ponto de lançamento é igual ao de subida, e o corpo volta a esse ponto com a mesma rapidez, em sentido oposto.\n\n### Distâncias em segundos consecutivos\n\nPartindo do repouso, as distâncias percorridas em cada segundo sucessivo estão na proporção dos números ímpares, $1 : 3 : 5 : 7 \\dots$. Com $g = 10\\ \\mathrm{m/s^{2}}$: $5\\ \\mathrm{m}$ no 1º segundo, $15\\ \\mathrm{m}$ no 2º, $25\\ \\mathrm{m}$ no 3º.\n\n### Condições de validade\n\n- **Resistência do ar desprezível**: boa aproximação para objetos densos e compactos em quedas curtas e lentas. Para paraquedistas, folhas, gotas de chuva ou qualquer queda longa, a resistência do ar cresce com a velocidade até equilibrar o peso; a partir daí o corpo cai com **velocidade terminal** constante e as equações acima deixam de valer.\n- **$g$ constante**: válido para alturas pequenas comparadas ao raio da Terra (cerca de $6400\\ \\mathrm{km}$). O valor de $g$ também varia um pouco com a latitude e a altitude; na Lua, é cerca de $1{,}6\\ \\mathrm{m/s^{2}}$.\n- **Referencial da Terra tratado como inercial**: os efeitos da rotação terrestre são pequenos e desprezados no ensino médio.\n- O uso de $g = 10\\ \\mathrm{m/s^{2}}$ é um arredondamento didático; o valor padrão adotado como referência é $9{,}80665\\ \\mathrm{m/s^{2}}$.\n\n## Fórmulas e unidades\n\n| Situação | Expressões |\n|---|---|\n| Queda a partir do repouso (eixo para baixo) | $v = gt$; $h = gt^{2}/2$; $v^{2} = 2gh$ |\n| Lançamento para cima (eixo para cima) | $v = v_{0} - gt$; $y = v_{0}t - gt^{2}/2$ |\n| Tempo de subida e altura máxima | $t_{s} = v_{0}/g$; $H = v_{0}^{2}/(2g)$ |\n| Tempo de queda | $t_{q} = \\sqrt{2h/g}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: pedra solta de um prédio\n\nUma pedra é solta do alto de um prédio de $45\\ \\mathrm{m}$ ($g = 10\\ \\mathrm{m/s^{2}}$, ar desprezível).\n\n1. Tempo: $t = \\sqrt{\\dfrac{2 \\cdot 45}{10}} = \\sqrt{9} = 3\\ \\mathrm{s}$.\n2. Velocidade ao chegar: $v = 10 \\cdot 3 = 30\\ \\mathrm{m/s}$ ($108\\ \\mathrm{km/h}$).\n3. Conferência: $v = \\sqrt{2 \\cdot 10 \\cdot 45} = 30\\ \\mathrm{m/s}$.\n\n### Exemplo 2: bola lançada para cima\n\nUma bola é lançada verticalmente para cima a $20\\ \\mathrm{m/s}$.\n\n1. Tempo de subida: $\\dfrac{20}{10} = 2\\ \\mathrm{s}$.\n2. Altura máxima: $\\dfrac{20^{2}}{2 \\cdot 10} = 20\\ \\mathrm{m}$.\n3. Tempo total até voltar à mão: $4\\ \\mathrm{s}$, chegando a $20\\ \\mathrm{m/s}$ para baixo.\n4. Em $t = 3\\ \\mathrm{s}$: $v = 20 - 30 = -10\\ \\mathrm{m/s}$ (já descendo) e $y = 60 - 45 = 15\\ \\mathrm{m}$.\n\n### Exemplo 3: medindo o tempo de reação\n\nUma régua é solta entre os dedos de um colega, que a segura após ela cair $20\\ \\mathrm{cm}$. O tempo de reação é\n\n$$t = \\sqrt{\\frac{2 \\cdot 0{,}2}{10}} = \\sqrt{0{,}04} = 0{,}2\\ \\mathrm{s}$$\n\n### Exemplo 4: o mesmo salto na Lua\n\nUm astronauta que salta com $v_{0} = 3\\ \\mathrm{m/s}$ atinge, na Terra, $H = \\dfrac{9}{20} = 0{,}45\\ \\mathrm{m}$; na Lua ($g \\approx 1{,}6\\ \\mathrm{m/s^{2}}$), $H = \\dfrac{9}{3{,}2} \\approx 2{,}8\\ \\mathrm{m}$. Mesma velocidade inicial, gravidade cerca de seis vezes menor, altura cerca de seis vezes maior.\n\n## Aplicações práticas\n\n- Medir alturas de poços e penhascos pelo tempo de queda de uma pedra (com cautela: em poços profundos, o tempo de retorno do som também conta).\n- Teste da régua para tempo de reação.\n- Torres de queda em parques de diversões e simuladores de gravidade reduzida em aviões que fazem trajetórias parabólicas.\n- Paraquedas aproveitam justamente o desvio da queda livre: aumentam a resistência do ar e reduzem a velocidade terminal.\n\n## Erros comuns\n\n- Achar que corpos mais pesados caem mais rápido no vácuo.\n- Dizer que no ponto mais alto a aceleração é zero. A velocidade é zero; a aceleração continua sendo $g$.\n- Aplicar as fórmulas de queda livre a paraquedistas ou objetos leves no ar.\n- Misturar orientações (para cima e para baixo) na mesma equação.\n- Usar $v = \\sqrt{2gh}$ quando o corpo foi lançado com velocidade inicial.\n\n## Pontos importantes para provas\n\n- Experimento de Galileu e martelo e pena na Lua aparecem em questões conceituais.\n- Altura proporcional ao quadrado do tempo: dobrar o tempo de queda significa altura quatro vezes maior.\n- Simetria do lançamento vertical: subida e descida levam o mesmo tempo, sem ar.\n- Proporção $1 : 3 : 5$ das distâncias em segundos consecutivos.\n\n## Em resumo\n\n- Queda livre: só a gravidade atua; aceleração $g$ igual para todos os corpos no mesmo lugar.\n- Do repouso: $v = gt$, $h = gt^{2}/2$, $v = \\sqrt{2gh}$.\n- Lançamento para cima: $t_{s} = v_{0}/g$, $H = v_{0}^{2}/(2g)$, trajetória simétrica.\n- No topo, velocidade nula e aceleração $g$.\n- Modelo válido com ar desprezível e alturas pequenas diante do raio da Terra.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 2.7: Falling Objects.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/2-7-falling-objects",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "95ca3ad3-5c40-4ccc-b0d0-0c54e2105207",
+   "topic_key": "fisica.mecanica.cinematica.queda_livre",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0008",
+   "slug": "fisica-lancamento-horizontal",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Lançamento horizontal: independência dos movimentos",
+   "body_md": "## Ideia central\n\nUm corpo lançado **horizontalmente** de uma altura descreve um arco de parábola, que é a combinação de dois movimentos **independentes**: um **uniforme na horizontal** (a velocidade de lançamento se mantém) e uma **queda livre na vertical**. Por isso o tempo até o chão depende **só da altura**, e não da velocidade de lançamento.\n\n## Explicação\n\n### Princípio da independência dos movimentos\n\nGalileu percebeu que o movimento horizontal e o vertical podem ser tratados separadamente. Sem resistência do ar:\n\n- **Horizontal (eixo $x$)**: nenhuma força atua; a velocidade $v_{0}$ permanece constante (MU).\n- **Vertical (eixo $y$, para baixo)**: só o peso atua; o corpo parte com velocidade vertical **nula** e acelera com $g$ (queda livre).\n\nUma consequência surpreendente: uma bala disparada horizontalmente e outra apenas solta da mesma altura, no mesmo instante, chegam ao chão juntas (desprezando o ar e a curvatura da Terra).\n\n### Equações\n\nCom origem no ponto de lançamento:\n\n$$x = v_{0}\\,t \\qquad y = \\frac{g\\,t^{2}}{2}$$\n\n$$v_{x} = v_{0} \\qquad v_{y} = g\\,t$$\n\n**Tempo de queda** de uma altura $h$:\n\n$$t_{q} = \\sqrt{\\frac{2h}{g}}$$\n\n**Alcance horizontal**:\n\n$$A = v_{0} \\cdot t_{q} = v_{0}\\sqrt{\\frac{2h}{g}}$$\n\n**Velocidade em qualquer instante**: soma vetorial das componentes,\n\n$$v = \\sqrt{v_{x}^{2} + v_{y}^{2}} \\qquad \\tan\\alpha = \\frac{v_{y}}{v_{x}}$$\n\nem que $\\alpha$ é o ângulo abaixo da horizontal.\n\n### Equação da trajetória\n\nEliminando o tempo ($t = x/v_{0}$):\n\n$$y = \\frac{g}{2v_{0}^{2}}\\,x^{2}$$\n\nÉ uma parábola com vértice no ponto de lançamento.\n\n### O que muda o quê\n\n| Se aumentar... | tempo de queda | alcance |\n|---|---|---|\n| a velocidade de lançamento $v_{0}$ | não muda | aumenta na mesma proporção |\n| a altura $h$ | aumenta com $\\sqrt{h}$ | aumenta com $\\sqrt{h}$ |\n| a massa do corpo | não muda | não muda |\n\n### Visto de um avião\n\nUm pacote solto de um avião que voa horizontalmente com velocidade constante continua, sem ar, exatamente **abaixo do avião** durante toda a queda, porque mantém a mesma velocidade horizontal. Para quem está no avião, o pacote cai em linha reta; para quem está no solo, descreve uma parábola.\n\n### Condições de validade\n\n- Resistência do ar desprezível. Na prática, o ar reduz a velocidade horizontal e o alcance real fica menor; para objetos leves ou rápidos, a diferença é grande.\n- Campo gravitacional uniforme e solo plano: válido para alturas e alcances pequenos diante do raio da Terra.\n- Lançamento exatamente horizontal: se houver componente vertical inicial, use o lançamento oblíquo.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão |\n|---|---|\n| Posições | $x = v_{0}t$; $y = gt^{2}/2$ |\n| Componentes da velocidade | $v_{x} = v_{0}$; $v_{y} = gt$ |\n| Tempo de queda | $t_{q} = \\sqrt{2h/g}$ |\n| Alcance | $A = v_{0}\\sqrt{2h/g}$ |\n| Velocidade de chegada | $v = \\sqrt{v_{0}^{2} + 2gh}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: bola rolando de uma mesa\n\nUma bola sai rolando de uma mesa de $0{,}8\\ \\mathrm{m}$ de altura com velocidade horizontal de $3\\ \\mathrm{m/s}$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Tempo de queda: $t = \\sqrt{\\dfrac{2 \\cdot 0{,}8}{10}} = \\sqrt{0{,}16} = 0{,}4\\ \\mathrm{s}$.\n2. Alcance: $A = 3 \\cdot 0{,}4 = 1{,}2\\ \\mathrm{m}$ do pé da mesa.\n3. Velocidade vertical ao chegar: $10 \\cdot 0{,}4 = 4\\ \\mathrm{m/s}$.\n4. Velocidade total: $\\sqrt{3^{2} + 4^{2}} = 5\\ \\mathrm{m/s}$, com $\\tan\\alpha = 4/3$ ($\\alpha \\approx 53^\\circ$ abaixo da horizontal).\n\n### Exemplo 2: dobrando a velocidade\n\nSe a bola saísse a $6\\ \\mathrm{m/s}$, o tempo continuaria $0{,}4\\ \\mathrm{s}$ e o alcance dobraria para $2{,}4\\ \\mathrm{m}$.\n\n### Exemplo 3: avião de socorro\n\nUm avião voa horizontalmente a $500\\ \\mathrm{m}$ de altura, a $360\\ \\mathrm{km/h}$, e deve lançar um pacote sobre um alvo (despreze o ar).\n\n1. $v_{0} = 100\\ \\mathrm{m/s}$.\n2. Tempo de queda: $\\sqrt{\\dfrac{2 \\cdot 500}{10}} = 10\\ \\mathrm{s}$.\n3. O pacote deve ser solto $100 \\cdot 10 = 1000\\ \\mathrm{m}$ **antes** do alvo, na horizontal.\n4. Na prática, a resistência do ar reduziria o alcance, e o piloto precisaria corrigir esse valor.\n\n### Exemplo 4: descobrindo a altura\n\nUma pedra lançada horizontalmente de um penhasco a $15\\ \\mathrm{m/s}$ cai a $45\\ \\mathrm{m}$ da base.\n\n1. Tempo: $t = \\dfrac{45}{15} = 3\\ \\mathrm{s}$.\n2. Altura: $h = \\dfrac{10 \\cdot 9}{2} = 45\\ \\mathrm{m}$.\n\n## Aplicações práticas\n\n- Lançamento de suprimentos por aviões e drones em regiões isoladas.\n- Água saindo horizontalmente de um furo na lateral de um recipiente ou de uma mangueira na horizontal.\n- Esportes: saque \"por cima\" no tênis próximo da horizontal, saltos de rampas horizontais em esqui.\n- Perícia: a distância a que um objeto caiu de uma janela permite estimar a velocidade com que saiu.\n\n## Erros comuns\n\n- Achar que um corpo lançado mais rápido demora mais (ou menos) para cair.\n- Colocar velocidade vertical inicial diferente de zero num lançamento horizontal.\n- Aplicar aceleração na direção horizontal.\n- Somar as componentes da velocidade como números, sem usar Pitágoras.\n- Esquecer que o ar, na prática, reduz o alcance.\n\n## Pontos importantes para provas\n\n- Tempo de queda depende só da altura: corpos soltos e lançados horizontalmente da mesma altura chegam juntos.\n- Alcance proporcional à velocidade de lançamento, para a mesma altura.\n- Questões com aviões: o pacote fica sempre abaixo do avião (sem ar).\n- Componentes da velocidade ao chegar formam triângulos retângulos 3-4-5 com frequência.\n\n## Em resumo\n\n- Lançamento horizontal = MU na horizontal + queda livre na vertical.\n- $t_{q} = \\sqrt{2h/g}$ não depende de $v_{0}$ nem da massa.\n- Alcance $A = v_{0}\\,t_{q}$.\n- Velocidade final pela soma vetorial de $v_{0}$ e $gt$.\n- Trajetória parabólica, válida sem resistência do ar.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 3.4: Projectile Motion.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "b6821cec-74b2-4da2-8026-8d821f82f15d",
+   "topic_key": "fisica.mecanica.cinematica.lancamento_horizontal",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0009",
+   "slug": "fisica-lancamento-obliquo",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Lançamento oblíquo: decomposição, alcance e altura máxima",
+   "body_md": "## Ideia central\n\nNo **lançamento oblíquo**, o corpo parte com velocidade $v_{0}$ inclinada de um ângulo $\\theta$ acima da horizontal. Decompondo a velocidade, o movimento vira dois: **uniforme na horizontal**, com $v_{0}\\cos\\theta$, e **lançamento vertical para cima**, com $v_{0}\\sin\\theta$. Sem resistência do ar e com chegada na mesma altura do lançamento, o alcance é máximo para $45^\\circ$, e ângulos complementares dão o mesmo alcance.\n\n## Explicação\n\n### Decomposição da velocidade inicial\n\n$$v_{0x} = v_{0}\\cos\\theta \\qquad v_{0y} = v_{0}\\sin\\theta$$\n\n- **Horizontal**: $x = v_{0x}\\,t$, e $v_{x} = v_{0x}$ o tempo todo.\n- **Vertical** (eixo para cima): $y = v_{0y}\\,t - \\dfrac{g\\,t^{2}}{2}$ e $v_{y} = v_{0y} - g\\,t$.\n\n### Ponto mais alto\n\nA componente vertical se anula, mas a horizontal **não**: no topo, a velocidade é $v_{0x}$, horizontal, e a aceleração continua sendo $g$, para baixo.\n\n$$t_{s} = \\frac{v_{0}\\sin\\theta}{g} \\qquad H = \\frac{v_{0}^{2}\\sin^{2}\\theta}{2g}$$\n\n### Tempo de voo e alcance (chegada na mesma altura)\n\nSe o corpo volta à altura de onde saiu:\n\n$$t_{voo} = 2t_{s} = \\frac{2v_{0}\\sin\\theta}{g}$$\n\n$$A = v_{0x} \\cdot t_{voo} = \\frac{v_{0}^{2}\\sin(2\\theta)}{g}$$\n\nConsequências dessa fórmula:\n\n- O alcance é máximo quando $\\sin(2\\theta) = 1$, isto é, $\\theta = 45^\\circ$: $A_{\\text{máx}} = v_{0}^{2}/g$.\n- Ângulos **complementares** ($30^\\circ$ e $60^\\circ$, $20^\\circ$ e $70^\\circ$) dão o **mesmo alcance**, com tempos de voo e alturas diferentes (o ângulo maior sobe mais e demora mais).\n- O alcance cresce com o **quadrado** da velocidade de lançamento.\n\n### Condições de validade\n\nAs fórmulas compactas de $t_{voo}$, $A$ e do \"ótimo em $45^\\circ$\" valem **somente** se:\n\n1. a resistência do ar for desprezível;\n2. o ponto de chegada estiver na **mesma altura** do ponto de lançamento;\n3. o campo gravitacional for uniforme (distâncias pequenas diante do raio da Terra).\n\nSe o projétil sai de uma altura acima do solo (arremesso de peso, chute de cima de um morro), o ângulo de alcance máximo é **menor** que $45^\\circ$, e o tempo de voo deve ser calculado pela equação do segundo grau de $y(t)$. Com resistência do ar, o alcance real é menor e o ângulo ótimo também costuma ser menor que $45^\\circ$. Nesses casos, volte às equações por componentes, que continuam valendo sem ar.\n\n### Equação da trajetória\n\nEliminando o tempo:\n\n$$y = x\\tan\\theta - \\frac{g}{2v_{0}^{2}\\cos^{2}\\theta}\\,x^{2}$$\n\nUma parábola com concavidade para baixo.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Condição |\n|---|---|---|\n| Componentes | $v_{0x} = v_{0}\\cos\\theta$; $v_{0y} = v_{0}\\sin\\theta$ | sempre |\n| Tempo de subida | $t_{s} = v_{0}\\sin\\theta/g$ | sem ar |\n| Altura máxima | $H = v_{0}^{2}\\sin^{2}\\theta/(2g)$ | sem ar |\n| Tempo de voo | $2v_{0}\\sin\\theta/g$ | sem ar, mesma altura |\n| Alcance | $v_{0}^{2}\\sin(2\\theta)/g$ | sem ar, mesma altura |\n\n## Exemplo resolvido\n\n### Exemplo 1: chute a 37°\n\nUma bola é chutada do chão a $25\\ \\mathrm{m/s}$, formando $37^\\circ$ com a horizontal ($\\sin 37^\\circ \\approx 0{,}6$; $\\cos 37^\\circ \\approx 0{,}8$; $g = 10\\ \\mathrm{m/s^{2}}$; ar desprezível; chega ao chão no mesmo nível).\n\n1. Componentes: $v_{0x} = 20\\ \\mathrm{m/s}$; $v_{0y} = 15\\ \\mathrm{m/s}$.\n2. Tempo de subida: $1{,}5\\ \\mathrm{s}$; altura máxima: $\\dfrac{15^{2}}{20} = 11{,}25\\ \\mathrm{m}$.\n3. Tempo de voo: $3\\ \\mathrm{s}$; alcance: $20 \\cdot 3 = 60\\ \\mathrm{m}$.\n4. Conferindo pela fórmula: $\\dfrac{625 \\cdot \\sin 74^\\circ}{10}$, com $\\sin 74^\\circ = 2 \\cdot 0{,}6 \\cdot 0{,}8 = 0{,}96$: $A = 60\\ \\mathrm{m}$.\n5. No topo, a velocidade é $20\\ \\mathrm{m/s}$, horizontal.\n\n### Exemplo 2: ângulo complementar\n\nCom o mesmo $v_{0}$ a $53^\\circ$ ($\\sin 53^\\circ \\approx 0{,}8$): $v_{0y} = 20\\ \\mathrm{m/s}$, $v_{0x} = 15\\ \\mathrm{m/s}$, tempo de voo $4\\ \\mathrm{s}$, alcance $15 \\cdot 4 = 60\\ \\mathrm{m}$ (o mesmo) e altura máxima $20\\ \\mathrm{m}$ (maior).\n\n### Exemplo 3: alcance máximo\n\nA $45^\\circ$ e $25\\ \\mathrm{m/s}$: $A_{\\text{máx}} = \\dfrac{625}{10} = 62{,}5\\ \\mathrm{m}$.\n\n### Exemplo 4: lançamento de cima de um muro\n\nUma pedra é lançada a $10\\ \\mathrm{m/s}$ e $30^\\circ$ acima da horizontal, do alto de um muro de $15\\ \\mathrm{m}$.\n\n1. $v_{0x} = 10 \\cdot \\cos 30^\\circ \\approx 8{,}66\\ \\mathrm{m/s}$; $v_{0y} = 5\\ \\mathrm{m/s}$.\n2. Chega ao chão quando $y = -15$: $-15 = 5t - 5t^{2}$, ou $t^{2} - t - 3 = 0$.\n3. $t = \\dfrac{1 + \\sqrt{13}}{2} \\approx 2{,}30\\ \\mathrm{s}$ (a raiz negativa não tem sentido físico).\n4. Alcance: $8{,}66 \\cdot 2{,}30 \\approx 19{,}9\\ \\mathrm{m}$. A fórmula $v_{0}^{2}\\sin(2\\theta)/g$ daria $8{,}7\\ \\mathrm{m}$, que é só a distância até a pedra voltar à altura do muro. Por isso as condições de validade importam.\n\n## Aplicações práticas\n\n- Esportes: chutes, arremessos de basquete, saques, lançamento de dardo e de peso (este último sai de cerca de 2 m de altura, o que reduz o ângulo ótimo).\n- Irrigação por aspersão e jatos de água de bombeiros.\n- Balística histórica e desenho de catapultas (em que o ar já não é desprezível).\n- Jogos digitais simulam trajetórias com essas equações.\n\n## Erros comuns\n\n- Dizer que a velocidade é nula no ponto mais alto. Só a componente vertical se anula.\n- Usar $A = v_{0}^{2}\\sin(2\\theta)/g$ quando a chegada é em altura diferente.\n- Trocar seno e cosseno nas componentes.\n- Afirmar que $45^\\circ$ é sempre o melhor ângulo, mesmo com ar ou com desnível.\n- Esquecer de descartar a raiz negativa do tempo.\n\n## Pontos importantes para provas\n\n- Ângulos complementares: mesmo alcance; o maior ângulo dá mais altura e mais tempo.\n- Alcance máximo a $45^\\circ$ (sem ar, mesma altura).\n- O tempo de voo é decidido pela componente vertical; o alcance, pela horizontal multiplicada por esse tempo.\n- Gráficos de $v_{x}$ (constante) e $v_{y}$ (reta decrescente) por tempo.\n\n## Em resumo\n\n- Decomponha: $v_{0x} = v_{0}\\cos\\theta$ (MU) e $v_{0y} = v_{0}\\sin\\theta$ (lançamento vertical).\n- No topo: $v_{y} = 0$, $v = v_{0x}$, aceleração $g$.\n- Sem ar e mesma altura: $t_{voo} = 2v_{0}\\sin\\theta/g$ e $A = v_{0}^{2}\\sin(2\\theta)/g$.\n- Máximo a $45^\\circ$; ângulos complementares, mesmo alcance.\n- Com desnível ou ar, use as equações por componentes.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 3.4: Projectile Motion.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 3.3: Vector Addition and Subtraction: Analytical Methods.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/3-3-vector-addition-and-subtraction-analytical-methods",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "92e52c60-4571-450a-99cc-e6e840caa2f8",
+   "topic_key": "fisica.mecanica.cinematica.lancamento_obliquo",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0010",
+   "slug": "fisica-dinamica-diagrama-de-corpo-livre-e-sistemas",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Dinâmica: forças, diagrama de corpo livre e sistemas de corpos ligados",
+   "body_md": "## Ideia central\n\nA **Dinâmica** explica **por que** os corpos se movem como se movem: relaciona forças e mudanças de movimento pelas três leis de Newton. Na prática, resolver um problema de Dinâmica é quase sempre seguir o mesmo roteiro: isolar cada corpo, desenhar **todas** as forças que atuam nele (o **diagrama de corpo livre**), escolher eixos e aplicar $\\vec{F}_{res} = m\\vec{a}$. Esse roteiro resolve desde um bloco sozinho até sistemas de blocos ligados por fios e polias.\n\n## Explicação\n\n### Força\n\nForça é uma interação entre dois corpos, capaz de alterar o estado de movimento ou deformar. É **vetorial** e medida em newtons (N). As forças mais comuns em Mecânica:\n\n| Força | Origem | Direção típica |\n|---|---|---|\n| Peso $\\vec{P}$ | atração gravitacional da Terra | vertical, para baixo |\n| Normal $\\vec{N}$ | contato com uma superfície | perpendicular à superfície |\n| Atrito $\\vec{f}$ | contato com uma superfície | paralela à superfície, contra o deslizamento (ou a tendência) |\n| Tração $\\vec{T}$ | fio ou cabo esticado | ao longo do fio, \"puxando\" |\n| Elástica | mola deformada | ao longo da mola, contra a deformação ($F = kx$) |\n\nPeso atua a distância; as demais exigem contato.\n\n### Diagrama de corpo livre\n\n1. **Isole** o corpo de interesse: desenhe-o sozinho.\n2. Desenhe **apenas** as forças que outros corpos exercem **sobre ele** (não as que ele exerce).\n3. Para cada força, pergunte \"quem exerce?\". Se não houver um agente, a força não existe (não há \"força do movimento\" nem \"força centrípeta\" como força extra).\n4. Escolha eixos convenientes: um deles no sentido da aceleração esperada.\n5. Escreva a segunda lei por eixo: $\\sum F_{x} = m a_{x}$ e $\\sum F_{y} = m a_{y}$.\n\n### Sistemas de corpos ligados\n\nPara blocos encostados ou ligados por fios que se movem juntos:\n\n- **Visão do sistema**: trate todos como um corpo só, de massa total. Forças internas (tração entre os blocos, força de contato entre eles) se cancelam aos pares e não aparecem: $F_{externa,res} = (m_{1} + m_{2} + \\dots)\\,a$.\n- **Visão de cada corpo**: para achar uma força interna, aplique a segunda lei a um só bloco.\n\nCombinar as duas visões costuma ser o caminho mais rápido: o sistema dá a aceleração, um bloco isolado dá a força interna.\n\n### Fios e polias ideais\n\nHipóteses usuais, que precisam ser lembradas como **condições de validade**:\n\n- **Fio ideal**: inextensível (os corpos ligados têm a mesma aceleração em módulo) e de massa desprezível (a tração é a mesma ao longo de todo o fio).\n- **Polia ideal**: sem massa e sem atrito no eixo; só muda a direção da tração, sem mudar seu valor.\n\nCom fio de massa relevante, polia pesada ou atrito no eixo, as trações dos dois lados ficam diferentes e é preciso considerar o momento de inércia da polia, assunto além do ensino médio.\n\n### Máquina de Atwood\n\nDois corpos de massas $m_{1} > m_{2}$ pendurados por um fio que passa por uma polia ideal:\n\n$$a = \\frac{(m_{1} - m_{2})\\,g}{m_{1} + m_{2}} \\qquad T = \\frac{2\\,m_{1} m_{2}\\,g}{m_{1} + m_{2}}$$\n\nA aceleração é sempre menor que $g$, e a tração fica entre os dois pesos.\n\n### Referenciais inerciais\n\nAs leis de Newton valem na forma simples em **referenciais inerciais** (em repouso ou em MRU em relação às estrelas distantes, aproximadamente). O solo é tratado como inercial em quase todos os problemas. Dentro de um ônibus que freia, por exemplo, surgem efeitos que só se explicam com \"forças fictícias\"; no ensino médio, o mais seguro é resolver sempre a partir do solo.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Segunda lei por eixo | $\\sum F_{x} = m a_{x}$; $\\sum F_{y} = m a_{y}$ |\n| Sistema de corpos | $F_{ext,res} = m_{total}\\,a$ |\n| Atwood | $a = (m_{1} - m_{2})g/(m_{1} + m_{2})$ |\n| Força elástica | $F = kx$ (regime elástico) |\n\n$1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$.\n\n## Exemplo resolvido\n\n### Exemplo 1: blocos empurrados\n\nUma força horizontal de $30\\ \\mathrm{N}$ empurra dois blocos encostados, A ($2\\ \\mathrm{kg}$) e B ($4\\ \\mathrm{kg}$), sobre piso sem atrito, com a força aplicada em A.\n\n1. Sistema: $a = \\dfrac{30}{6} = 5\\ \\mathrm{m/s^{2}}$.\n2. Bloco B isolado: a única força horizontal é a de contato de A sobre B: $F_{AB} = 4 \\cdot 5 = 20\\ \\mathrm{N}$.\n3. Conferência no bloco A: $30 - 20 = 2 \\cdot 5$. Correto.\n\n### Exemplo 2: blocos puxados por fio\n\nUm bloco de $3\\ \\mathrm{kg}$ sobre mesa lisa está ligado, por fio ideal que passa por uma polia ideal na borda, a um bloco pendurado de $2\\ \\mathrm{kg}$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Força externa que move o sistema: o peso do bloco pendurado, $20\\ \\mathrm{N}$.\n2. $a = \\dfrac{20}{3 + 2} = 4\\ \\mathrm{m/s^{2}}$.\n3. Tração (bloco da mesa): $T = 3 \\cdot 4 = 12\\ \\mathrm{N}$.\n4. Conferência no bloco pendurado: $20 - 12 = 2 \\cdot 4$. Correto. A tração é menor que o peso pendurado, porque esse bloco acelera para baixo.\n\n### Exemplo 3: máquina de Atwood\n\nMassas de $3\\ \\mathrm{kg}$ e $2\\ \\mathrm{kg}$:\n\n$$a = \\frac{(3 - 2) \\cdot 10}{5} = 2\\ \\mathrm{m/s^{2}} \\qquad T = \\frac{2 \\cdot 3 \\cdot 2 \\cdot 10}{5} = 24\\ \\mathrm{N}$$\n\nO bloco de $3\\ \\mathrm{kg}$ desce e o de $2\\ \\mathrm{kg}$ sobe; a tração está entre $20\\ \\mathrm{N}$ e $30\\ \\mathrm{N}$.\n\n### Exemplo 4: identificando forças\n\nUm livro em repouso sobre uma mesa. Forças **sobre o livro**: peso (Terra) e normal (mesa). A força que o livro faz na mesa não entra no diagrama do livro; ela pertence ao diagrama da mesa.\n\n## Aplicações práticas\n\n- Elevadores, guindastes e teleféricos são dimensionados com cálculos de tração.\n- Composições de trem e caminhões com reboque: a força nos engates depende da massa dos vagões puxados.\n- Equipamentos de academia com cabos e polias mudam a direção da força.\n- Sistemas de contrapeso em elevadores reduzem o esforço do motor, como numa máquina de Atwood.\n\n## Erros comuns\n\n- Incluir no diagrama forças que o corpo exerce em outros.\n- Inventar uma \"força do movimento\" para um corpo que se move por inércia.\n- Achar que a tração em um fio que sustenta um corpo acelerado é sempre igual ao peso.\n- Usar as forças internas na equação do sistema.\n- Esquecer as hipóteses de fio e polia ideais e aplicá-las a situações com polias pesadas.\n\n## Pontos importantes para provas\n\n- Sistema dá a aceleração; corpo isolado dá a força interna.\n- A força de contato entre blocos empurrados depende de qual bloco recebe a força externa.\n- Em fios ideais, a tração é a mesma em todo o fio, mesmo passando por polias ideais.\n- Desenhar o diagrama de corpo livre é o passo que mais evita erros.\n\n## Em resumo\n\n- Forças são interações vetoriais; cada uma tem um agente.\n- Diagrama de corpo livre: só as forças **sobre** o corpo.\n- $\\sum \\vec{F} = m\\vec{a}$ por eixo; sistemas ligados aceleram juntos.\n- Fio e polia ideais: mesma tração e mesma aceleração em módulo.\n- Leis de Newton na forma simples valem em referenciais inerciais.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.6: Problem-Solving Strategies.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-6-problem-solving-strategies",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "9bd07167-90b3-4b80-b58c-096e5c179ff0",
+   "topic_key": "fisica.mecanica.dinamica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0011",
+   "slug": "fisica-primeira-lei-de-newton-inercia",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Primeira Lei de Newton: inércia e referenciais inerciais",
+   "body_md": "## Ideia central\n\nA **Primeira Lei de Newton** (lei da inércia) afirma que, se a força resultante sobre um corpo é **nula**, ele mantém seu estado: continua em repouso ou em **movimento retilíneo uniforme**. Não é preciso força para manter um movimento; é preciso força para **mudá-lo**. Essa lei também define os **referenciais inerciais**, aqueles em que as leis de Newton valem na forma simples.\n\n## Explicação\n\n### Enunciado\n\n**Todo corpo permanece em repouso ou em movimento retilíneo uniforme, a menos que uma força resultante não nula atue sobre ele.**\n\nEquivalentemente:\n\n$$\\vec{F}_{res} = \\vec{0} \\iff \\vec{v} = \\text{constante}$$\n\nRepouso e MRU são, para a Física, a mesma situação: **equilíbrio**. O repouso é só o caso particular com velocidade nula.\n\n### Inércia\n\n**Inércia** é a tendência de um corpo resistir a mudanças em sua velocidade. A medida da inércia é a **massa**: quanto maior a massa, mais difícil acelerar, frear ou desviar o corpo. Um caminhão carregado é mais difícil de parar do que um carro, mesmo à mesma velocidade.\n\n### De Aristóteles a Galileu e Newton\n\nPor séculos se pensou que o \"natural\" era o repouso e que todo movimento exigia uma força contínua. Galileu, observando esferas em planos inclinados cada vez mais lisos, concluiu que, sem atrito, uma esfera continuaria rolando indefinidamente no plano horizontal. Os corpos param no dia a dia porque **há** forças (atrito, resistência do ar) atuando contra o movimento. Newton incorporou essa ideia como sua primeira lei.\n\n### Equilíbrio estático e dinâmico\n\n- **Estático**: repouso com resultante nula (um quadro pendurado, uma ponte).\n- **Dinâmico**: MRU com resultante nula (um paraquedista em velocidade terminal, um carro em velocidade constante numa reta, em que a força do motor transmitida pelas rodas equilibra atrito e resistência do ar).\n\nEm ambos, $\\vec{F}_{res} = \\vec{0}$, mas as forças individuais podem ser grandes.\n\n### Referenciais inerciais\n\nA primeira lei não vale em qualquer referencial. Dentro de um ônibus que freia, um passageiro parece ser \"lançado\" para a frente sem que nenhuma força o empurre: é a inércia dele, vista de um referencial **acelerado**. Os referenciais em que a primeira lei vale são chamados **inerciais**; qualquer referencial em MRU em relação a um inercial também é inercial. O solo terrestre é uma boa aproximação para a maioria dos problemas, embora a Terra gire e orbite o Sol (esses efeitos são pequenos nas situações do cotidiano).\n\n### Situações clássicas de inércia\n\n| Situação | Explicação |\n|---|---|\n| Passageiro \"jogado\" para a frente na freada | o corpo tende a manter a velocidade que tinha |\n| Passageiro \"jogado\" contra o banco na arrancada | o corpo tende a permanecer como estava |\n| Corpo \"jogado\" para fora numa curva | ele tende a seguir em linha reta, pela tangente |\n| Toalha puxada rapidamente sem derrubar a louça | o atrito age por pouco tempo e a louça quase não ganha velocidade |\n| Martelo encaixado batendo o cabo no chão | o cabo para; a cabeça continua descendo e se encaixa |\n\n### Condições de validade\n\n- Vale em referenciais inerciais; em referenciais acelerados, surgem efeitos aparentes.\n- Fala da força **resultante**: forças podem existir, desde que se anulem.\n- Pressupõe as velocidades do cotidiano: para velocidades próximas à da luz ou para escalas atômicas, a Mecânica de Newton precisa ser substituída pela relatividade ou pela Mecânica Quântica.\n\n## Fórmulas e unidades\n\n| Condição | Consequência |\n|---|---|\n| $\\vec{F}_{res} = \\vec{0}$ | $\\vec{v}$ constante (repouso ou MRU) |\n| $\\vec{v}$ constante | $\\vec{F}_{res} = \\vec{0}$ |\n| Equilíbrio por eixos | $\\sum F_{x} = 0$ e $\\sum F_{y} = 0$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: carro em velocidade constante\n\nUm carro anda em linha reta a $80\\ \\mathrm{km/h}$ constantes, e a resistência do ar mais o atrito de rolamento somam $600\\ \\mathrm{N}$. Qual a força propulsora transmitida pelo solo às rodas? Como a velocidade é constante, a resultante é nula: a força propulsora vale $600\\ \\mathrm{N}$, para a frente. Não é preciso \"força a mais\" para manter o movimento.\n\n### Exemplo 2: lâmpada pendurada\n\nUma luminária de $20\\ \\mathrm{N}$ pende em repouso de um fio vertical. Equilíbrio estático: $T - P = 0$, então $T = 20\\ \\mathrm{N}$.\n\n### Exemplo 3: equilíbrio com dois fios\n\nUm quadro de peso $40\\ \\mathrm{N}$ é sustentado por dois fios simétricos, cada um a $30^\\circ$ com a vertical.\n\n1. Horizontal: as componentes $T\\sin 30^\\circ$ se cancelam por simetria.\n2. Vertical: $2T\\cos 30^\\circ = 40$, logo $T = \\dfrac{40}{2 \\cdot 0{,}866} \\approx 23{,}1\\ \\mathrm{N}$.\n3. Cada fio suporta mais que metade do peso, porque parte da tração é \"gasta\" na direção horizontal. Quanto mais abertos os fios, maior a tração.\n\n### Exemplo 4: o que acontece sem atrito\n\nUm disco de hóquei desliza sobre gelo quase sem atrito a $5\\ \\mathrm{m/s}$. Se o atrito e a resistência do ar fossem nulos, ele continuaria a $5\\ \\mathrm{m/s}$, em linha reta, indefinidamente. Ele acaba parando porque essas forças são pequenas, mas não nulas.\n\n### Exemplo 5: paraquedista\n\nEm velocidade terminal, o paraquedista de $800\\ \\mathrm{N}$ (com equipamento) cai em MRU. A força de resistência do ar vale, então, $800\\ \\mathrm{N}$, para cima. Ele continua caindo, mas sem acelerar.\n\n## Aplicações práticas\n\n- **Cinto de segurança** e **encosto de cabeça**: aplicam ao corpo a força necessária para acompanhar a freada ou a batida traseira.\n- **Cargas soltas** em veículos se tornam projéteis numa freada brusca.\n- **Sondas espaciais** viajam longos trechos sem motor, por inércia.\n- Truques de inércia (cartão sob uma moeda, toalha puxada) em demonstrações de sala de aula.\n\n## Erros comuns\n\n- Achar que um corpo em movimento precisa de uma força no sentido do movimento para continuar.\n- Dizer que, em velocidade constante, não há forças atuando. Há, mas a resultante é nula.\n- Considerar que o passageiro é empurrado para a frente por uma força na freada (do ponto de vista do solo, é o corpo que continua andando).\n- Esquecer que a lei exige movimento **retilíneo**: em curva com velocidade constante, a resultante não é nula.\n- Tratar referenciais acelerados como inerciais.\n\n## Pontos importantes para provas\n\n- Situações de ônibus freando, curvas e cinto de segurança são as mais cobradas.\n- Velocidade constante em linha reta implica resultante nula, mesmo com várias forças.\n- Massa é a medida da inércia.\n- Equilíbrio de fios: decomponha e iguale as componentes.\n\n## Em resumo\n\n- Resultante nula: repouso ou MRU (equilíbrio).\n- Força muda o movimento; não é necessária para mantê-lo.\n- Inércia é a resistência à mudança de velocidade; medida pela massa.\n- A lei define os referenciais inerciais.\n- Movimento em curva exige resultante não nula.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.2: Newton's First Law of Motion: Inertia.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "a5777654-961e-4813-9fed-c5d835825966",
+   "topic_key": "fisica.mecanica.dinamica.primeira_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0012",
+   "slug": "fisica-segunda-lei-de-newton",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Segunda Lei de Newton: força resultante, massa e aceleração",
+   "body_md": "## Ideia central\n\nA **Segunda Lei de Newton** diz que a força resultante sobre um corpo produz uma aceleração **na mesma direção e sentido** da resultante, com módulo proporcional a ela e inversamente proporcional à massa: $\\vec{F}_{res} = m\\vec{a}$. Ela transforma o estudo das forças em previsão de movimento: conhecidas as forças, calcula-se a aceleração; conhecida a aceleração, deduz-se a resultante.\n\n## Explicação\n\n### Enunciado\n\n$$\\vec{F}_{res} = m \\cdot \\vec{a}$$\n\n- A aceleração tem sempre a direção e o sentido da **resultante**, não necessariamente o da velocidade.\n- Para a mesma força, massa maior significa aceleração menor (massa é a medida da inércia).\n- Para a mesma massa, força dobrada significa aceleração dobrada.\n\n### O newton\n\nA unidade de força no SI é definida a partir da própria lei: $1\\ \\mathrm{N}$ é a força resultante que dá a um corpo de $1\\ \\mathrm{kg}$ uma aceleração de $1\\ \\mathrm{m/s^{2}}$:\n\n$$1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$$\n\n### Uso por componentes\n\nComo é uma equação vetorial, aplica-se eixo a eixo:\n\n$$\\sum F_{x} = m\\,a_{x} \\qquad \\sum F_{y} = m\\,a_{y}$$\n\nSe o corpo não se move numa direção (um bloco sobre uma mesa não sai voando nem afunda), a aceleração nessa direção é zero e a soma das forças nela também. Isso permite calcular forças como a normal.\n\n### A força resultante não indica o sentido do movimento\n\nUm carro que freia continua andando para a frente, mas a resultante (atrito dos freios) aponta para trás; por isso ele desacelera. Uma bola jogada para cima sobe com a resultante (o peso) apontando para baixo. A resultante diz para onde a velocidade **está mudando**, não para onde o corpo vai.\n\n### Gráficos e proporcionalidades\n\n- Gráfico $F_{res} \\times a$ para um mesmo corpo: reta pela origem, com inclinação igual à massa.\n- Gráfico $a \\times m$ para uma mesma força: hipérbole ($a = F/m$).\n\n### Força média e variação de velocidade\n\nCombinando com $a = \\Delta v/\\Delta t$, a lei fica $F_{res}\\,\\Delta t = m\\,\\Delta v$: a forma que relaciona força, tempo e mudança de velocidade, base do conceito de impulso.\n\n### Condições de validade\n\n- **Referencial inercial**: medida a partir do solo (aproximadamente), e não de dentro de um veículo que acelera.\n- **Massa constante**: para sistemas que ganham ou perdem massa (foguetes queimando combustível, carrinho recebendo areia), a forma geral é \"força resultante igual à taxa de variação da quantidade de movimento\".\n- **Velocidades muito menores que a da luz**: perto de $c$, a relação deixa de valer nessa forma.\n- $\\vec{F}_{res}$ é a soma de **todas** as forças externas sobre o corpo; esquecer uma força invalida o resultado.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Unidade |\n|---|---|---|\n| Segunda lei | $\\vec{F}_{res} = m\\vec{a}$ | N |\n| Por componentes | $\\sum F_{x} = m a_{x}$ | N |\n| Força média | $F_{res} = m\\,\\Delta v/\\Delta t$ | N |\n\n## Exemplo resolvido\n\n### Exemplo 1: aceleração a partir das forças\n\nUm carrinho de $20\\ \\mathrm{kg}$ é puxado com $100\\ \\mathrm{N}$ para a direita, enquanto o atrito vale $40\\ \\mathrm{N}$ para a esquerda.\n\n1. Resultante: $100 - 40 = 60\\ \\mathrm{N}$, para a direita.\n2. $a = \\dfrac{60}{20} = 3\\ \\mathrm{m/s^{2}}$, para a direita.\n\n### Exemplo 2: força para frear\n\nUm carro de $1200\\ \\mathrm{kg}$ a $20\\ \\mathrm{m/s}$ para em $4\\ \\mathrm{s}$ com desaceleração constante.\n\n1. $a = \\dfrac{0 - 20}{4} = -5\\ \\mathrm{m/s^{2}}$.\n2. $F_{res} = 1200 \\cdot (-5) = -6000\\ \\mathrm{N}$: $6000\\ \\mathrm{N}$ no sentido oposto ao movimento.\n\n### Exemplo 3: mesma força, massas diferentes\n\nUm empurrão de $300\\ \\mathrm{N}$ (resultante) acelera um carrinho vazio de $30\\ \\mathrm{kg}$ a $10\\ \\mathrm{m/s^{2}}$. Com $70\\ \\mathrm{kg}$ de carga (massa total $100\\ \\mathrm{kg}$), a aceleração cai para $3\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 4: duas forças perpendiculares\n\nSobre um disco de $2\\ \\mathrm{kg}$ num plano horizontal sem atrito atuam $6\\ \\mathrm{N}$ para o leste e $8\\ \\mathrm{N}$ para o norte.\n\n1. Resultante: $\\sqrt{36 + 64} = 10\\ \\mathrm{N}$, a cerca de $53^\\circ$ do leste para o norte.\n2. $a = \\dfrac{10}{2} = 5\\ \\mathrm{m/s^{2}}$, na mesma direção da resultante.\n\n### Exemplo 5: descobrindo a massa pelo gráfico\n\nNum experimento, forças resultantes de $2$, $4$ e $6\\ \\mathrm{N}$ produzem acelerações de $0{,}5$, $1{,}0$ e $1{,}5\\ \\mathrm{m/s^{2}}$. A razão $F/a$ é constante e vale $4\\ \\mathrm{kg}$: essa é a massa do corpo.\n\n## Aplicações práticas\n\n- Projeto de freios, motores e pneus: a força máxima disponível limita a aceleração.\n- Carros esportivos têm alta relação potência/massa e carrocerias leves para acelerar mais.\n- Caminhões carregados precisam de distâncias de frenagem maiores.\n- Medida de massa em estações espaciais, onde balanças comuns não funcionam: aplica-se uma força conhecida e mede-se a aceleração.\n\n## Erros comuns\n\n- Usar uma única força no lugar da resultante.\n- Achar que a aceleração tem o sentido da velocidade.\n- Confundir massa (kg) com peso (N).\n- Aplicar a lei de dentro de um referencial acelerado sem cuidado.\n- Somar forças em direções diferentes como números.\n\n## Pontos importantes para provas\n\n- Primeiro a resultante, depois a aceleração: $a = F_{res}/m$.\n- Em problemas com fricção, a força aplicada não é a resultante.\n- Gráfico $F \\times a$: a inclinação é a massa.\n- Velocidade constante significa $F_{res} = 0$, mesmo com motor ligado.\n\n## Em resumo\n\n- $\\vec{F}_{res} = m\\vec{a}$; aceleração no sentido da resultante.\n- $1\\ \\mathrm{N} = 1\\ \\mathrm{kg \\cdot m/s^{2}}$.\n- Aplique por eixos; onde não há movimento, a resultante é nula.\n- A resultante indica como a velocidade muda, não para onde o corpo vai.\n- Vale em referenciais inerciais, com massa constante e velocidades muito menores que a da luz.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.3: Newton's Second Law of Motion: Concept of a System.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 1.2: Physical Quantities and Units.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/1-2-physical-quantities-and-units",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "9df1808d-9ac5-4809-8bdb-63e12480aa97",
+   "topic_key": "fisica.mecanica.dinamica.segunda_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0013",
+   "slug": "fisica-terceira-lei-de-newton-acao-e-reacao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Terceira Lei de Newton: ação e reação",
+   "body_md": "## Ideia central\n\nForças sempre aparecem **aos pares**: se um corpo A exerce uma força sobre B, então B exerce sobre A uma força de **mesmo módulo, mesma direção e sentido oposto**. É a **Terceira Lei de Newton**, de ação e reação. As duas forças do par atuam em **corpos diferentes**, por isso **nunca se anulam** entre si, e são da mesma natureza (ambas gravitacionais, ambas de contato, ambas elétricas).\n\n## Explicação\n\n### Enunciado\n\n$$\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$$\n\nCaracterísticas do par:\n\n1. Mesmo módulo e mesma direção, sentidos opostos.\n2. Atuam em corpos **diferentes**: uma em A, outra em B.\n3. São simultâneas: uma não \"causa\" a outra; os nomes ação e reação são intercambiáveis.\n4. São da **mesma natureza**: se uma é de contato, a outra também.\n\n### Por que não se anulam\n\nSó faz sentido somar forças que atuam **no mesmo corpo**. Como o par ação e reação atua em corpos distintos, cada força entra no diagrama de corpo livre de um corpo diferente. O efeito de cada uma depende da massa de quem a recebe (segunda lei): na colisão entre um caminhão e um mosquito, as forças têm o mesmo módulo, mas a aceleração do mosquito é enorme e a do caminhão é imperceptível.\n\n### Peso e normal não são par de ação e reação\n\nUm livro em repouso sobre a mesa recebe o peso (da Terra) e a normal (da mesa). Elas são iguais em módulo nesse caso, mas **não** formam um par de ação e reação:\n\n| Força sobre o livro | Agente | Reação correspondente | Onde atua a reação |\n|---|---|---|---|\n| Peso | Terra | livro puxa a Terra para cima | na Terra |\n| Normal | mesa | livro empurra a mesa para baixo | na mesa |\n\nPeso e normal atuam no mesmo corpo, têm naturezas diferentes (gravitacional e de contato) e podem ter valores diferentes (num elevador acelerado, por exemplo).\n\n### Como andamos, nadamos e voamos\n\n- **Andar**: o pé empurra o chão para trás (atrito); o chão empurra o pé para a frente. Em gelo liso, sem atrito, não há essa reação e não se consegue andar.\n- **Nadar e remar**: a mão ou o remo empurram a água para trás; a água empurra o nadador ou o barco para a frente.\n- **Foguete**: expele gases para trás; os gases empurram o foguete para a frente. Não precisa de ar para \"apoiar\".\n- **Hélices e asas**: empurram ar para trás ou para baixo; o ar empurra a aeronave para a frente ou para cima.\n\n### O paradoxo do cavalo e da carroça\n\n\"Se a carroça puxa o cavalo com a mesma força com que o cavalo puxa a carroça, como eles saem do lugar?\" A resposta está em olhar cada corpo separadamente. Sobre a **carroça** atuam a tração do cavalo (para a frente) e o atrito nas rodas (para trás); ela acelera se a tração for maior. Sobre o **cavalo** atuam a reação da carroça (para trás) e a força do chão nos cascos (para a frente); ele acelera se o chão o empurrar mais do que a carroça o segura. As forças de cada par nunca se somam no mesmo corpo.\n\n### Condições de validade\n\nA forma \"forças iguais e opostas ao longo da mesma reta\" vale para interações de contato e para forças gravitacionais e eletrostáticas entre corpos em repouso relativo, que são os casos do ensino médio. Em interações eletromagnéticas entre cargas em movimento rápido, a força é transmitida pelo campo com velocidade finita e o par pode não ser instantaneamente igual e oposto; nesses casos, o que se conserva é a quantidade de movimento total, incluindo a do campo.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Par de ação e reação | $\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$ |\n| Efeito em cada corpo | $a_{A} = F/m_{A}$; $a_{B} = F/m_{B}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: patinadores\n\nDois patinadores em repouso, de $60\\ \\mathrm{kg}$ e $40\\ \\mathrm{kg}$, empurram-se com força de $120\\ \\mathrm{N}$ por $0{,}5\\ \\mathrm{s}$ (atrito desprezível).\n\n1. Cada um recebe $120\\ \\mathrm{N}$, em sentidos opostos.\n2. Acelerações: $\\dfrac{120}{60} = 2\\ \\mathrm{m/s^{2}}$ e $\\dfrac{120}{40} = 3\\ \\mathrm{m/s^{2}}$.\n3. Velocidades finais: $1\\ \\mathrm{m/s}$ e $1{,}5\\ \\mathrm{m/s}$, em sentidos opostos. As quantidades de movimento ($60$ e $60\\ \\mathrm{kg \\cdot m/s}$) são iguais e opostas.\n\n### Exemplo 2: a Terra também é puxada\n\nUma maçã de $0{,}2\\ \\mathrm{kg}$ cai. A Terra puxa a maçã com $2\\ \\mathrm{N}$ (com $g = 10\\ \\mathrm{m/s^{2}}$), e a maçã puxa a Terra com $2\\ \\mathrm{N}$. A aceleração da Terra é $\\dfrac{2}{6 \\times 10^{24}} \\approx 3 \\times 10^{-25}\\ \\mathrm{m/s^{2}}$: real, mas imperceptível.\n\n### Exemplo 3: identificando o par correto\n\nUm ímã preso na porta da geladeira. Pares de ação e reação:\n\n- ímã atrai a porta / porta atrai o ímã (magnéticas);\n- porta empurra o ímã para fora / ímã empurra a porta para dentro (normais);\n- porta segura o ímã para cima por atrito / ímã puxa a porta para baixo por atrito;\n- Terra puxa o ímã / ímã puxa a Terra (gravitacionais).\n\nO peso do ímã e o atrito que o segura são iguais e opostos, mas atuam no mesmo corpo: equilíbrio, não ação e reação.\n\n### Exemplo 4: blocos empurrados\n\nUma pessoa empurra um bloco A, encostado num bloco B, com aceleração comum. A força que A faz em B e a força que B faz em A têm o mesmo módulo. Se A tem $2\\ \\mathrm{kg}$, B tem $4\\ \\mathrm{kg}$ e a aceleração é $5\\ \\mathrm{m/s^{2}}$ sem atrito, esse par vale $4 \\cdot 5 = 20\\ \\mathrm{N}$.\n\n## Aplicações práticas\n\n- Propulsão de foguetes, aviões a jato, barcos e drones.\n- Recuo de armas e de mangueiras de incêndio de alta pressão.\n- Calçados e pneus com boa aderência garantem a reação do chão.\n- Esportes de impulsão: saltos, largada no atletismo com bloco de partida.\n\n## Erros comuns\n\n- Dizer que peso e normal são ação e reação.\n- Achar que ação e reação se anulam e, por isso, nada se move.\n- Supor que o corpo de maior massa exerce força maior na interação.\n- Pensar que a reação surge \"depois\" da ação.\n- Colocar as duas forças do par no mesmo diagrama de corpo livre.\n\n## Pontos importantes para provas\n\n- Teste do par: corpos diferentes, mesma natureza, mesmo módulo, sentidos opostos.\n- Questões de colisões (carro e caminhão, bola e raquete): forças iguais, efeitos diferentes pelas massas.\n- Foguetes funcionam no vácuo por ação e reação com os gases expelidos.\n\n## Em resumo\n\n- Toda força tem um par: $\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A}$.\n- As forças do par atuam em corpos diferentes e não se anulam.\n- São simultâneas e de mesma natureza.\n- Peso e normal sobre um livro não são par.\n- Efeitos diferentes vêm das massas diferentes, não de forças diferentes.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.4: Newton's Third Law of Motion: Symmetry in Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "a1fea6a5-c59f-43d7-8ba9-0e6865d95221",
+   "topic_key": "fisica.mecanica.dinamica.terceira_lei",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0014",
+   "slug": "fisica-forca-peso-massa-e-gravidade",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força peso: massa, peso e aceleração da gravidade",
+   "body_md": "## Ideia central\n\n**Peso** é a força com que um planeta (ou outro astro) atrai um corpo; perto da superfície da Terra, vale $P = mg$ e aponta para o centro do planeta. **Massa** é outra coisa: é a quantidade de matéria e a medida da inércia, e não muda de lugar para lugar. Um astronauta tem a mesma massa na Terra e na Lua, mas pesa cerca de seis vezes menos na Lua.\n\n## Explicação\n\n### Massa e peso\n\n| | Massa | Peso |\n|---|---|---|\n| O que é | medida da inércia (e da quantidade de matéria) | força gravitacional sobre o corpo |\n| Tipo | escalar | vetor (vertical, para baixo) |\n| Unidade no SI | quilograma (kg) | newton (N) |\n| Depende do lugar? | não | sim, depende de $g$ |\n| Instrumento | balança de pratos (compara massas) | dinamômetro (mede força) |\n\nNo dia a dia, \"peso\" costuma ser usado no sentido de massa (\"pesei 60 kg\"). Em Física, a frase correta seria \"minha massa é 60 kg\" e \"meu peso é cerca de 600 N\".\n\n### Cálculo\n\n$$\\vec{P} = m \\cdot \\vec{g}$$\n\nCom $g \\approx 9{,}8\\ \\mathrm{m/s^{2}}$ (ou $10\\ \\mathrm{m/s^{2}}$ em muitas provas), um corpo de $1\\ \\mathrm{kg}$ pesa cerca de $9{,}8\\ \\mathrm{N}$. A unidade antiga **quilograma-força** (kgf) é o peso de $1\\ \\mathrm{kg}$ sob a gravidade padrão: $1\\ \\mathrm{kgf} = 9{,}80665\\ \\mathrm{N}$. Ela não pertence ao SI.\n\n### O valor de $g$ muda\n\nA aceleração da gravidade vem da lei da gravitação universal: para um planeta esférico de massa $M$ e raio $R$, na superfície,\n\n$$g = \\frac{G M}{R^{2}}$$\n\nPor isso:\n\n- $g$ é menor no alto de montanhas e em órbita baixa (mas longe de zero: a cerca de $400\\ \\mathrm{km}$ de altitude, ainda é cerca de 90% do valor na superfície).\n- $g$ é um pouco maior nos polos que no equador, por causa do achatamento e da rotação da Terra.\n- Na Lua, $g \\approx 1{,}6\\ \\mathrm{m/s^{2}}$; em Marte, cerca de $3{,}7\\ \\mathrm{m/s^{2}}$; em Júpiter (no topo das nuvens), cerca de $25\\ \\mathrm{m/s^{2}}$.\n\n### Centro de gravidade\n\nPara efeitos de translação e equilíbrio, o peso de um corpo extenso pode ser representado por uma única força aplicada no **centro de gravidade**. Em corpos homogêneos e simétricos, ele coincide com o centro geométrico. Um corpo apoiado fica em equilíbrio estável enquanto a vertical que passa pelo centro de gravidade cai **dentro da base de apoio**; caminhões altos carregados no teto tombam com mais facilidade porque o centro de gravidade sobe.\n\n### Balança de banheiro não mede peso diretamente\n\nUma balança de banheiro mede a força que a pessoa faz sobre ela (igual, em módulo, à normal) e converte o valor em \"quilogramas\" dividindo por um $g$ de referência. Em repouso, essa força é igual ao peso; num elevador acelerado, não. Por isso a leitura muda dentro de elevadores e a mesma balança, levada à Lua, indicaria uma \"massa\" errada.\n\n### Condições de validade\n\n- $P = mg$ com $g$ constante vale perto da superfície, para alturas pequenas em comparação com o raio do planeta. Para satélites e grandes altitudes, use $F = GMm/r^{2}$.\n- O \"peso\" medido na superfície da Terra (com dinamômetro ou balança) inclui um pequeno efeito da rotação terrestre; no ensino médio, ele é desprezado ou já está embutido no valor de $g$ adotado.\n\n## Fórmulas e unidades\n\n| Relação | Expressão | Unidade |\n|---|---|---|\n| Peso | $P = mg$ | N |\n| Gravidade na superfície | $g = GM/R^{2}$ | $\\mathrm{m/s^{2}}$ |\n| Quilograma-força | $1\\ \\mathrm{kgf} = 9{,}80665\\ \\mathrm{N}$ | fora do SI |\n\n## Exemplo resolvido\n\n### Exemplo 1: na Terra e na Lua\n\nUm astronauta com traje tem $120\\ \\mathrm{kg}$.\n\n1. Na Terra ($g = 9{,}8\\ \\mathrm{m/s^{2}}$): $P = 120 \\cdot 9{,}8 = 1176\\ \\mathrm{N}$.\n2. Na Lua ($g = 1{,}6\\ \\mathrm{m/s^{2}}$): $P = 120 \\cdot 1{,}6 = 192\\ \\mathrm{N}$.\n3. A massa continua $120\\ \\mathrm{kg}$; empurrá-lo horizontalmente para acelerá-lo exige a mesma força nos dois lugares.\n\n### Exemplo 2: dinamômetro\n\nUm dinamômetro indica $24{,}5\\ \\mathrm{N}$ para um pacote em repouso. A massa é $m = \\dfrac{24{,}5}{9{,}8} = 2{,}5\\ \\mathrm{kg}$.\n\n### Exemplo 3: gravidade em outro planeta\n\nUm planeta tem o dobro da massa da Terra e o dobro do raio. Sua gravidade superficial é\n\n$$g' = \\frac{G(2M)}{(2R)^{2}} = \\frac{2}{4}\\,g = \\frac{g}{2}$$\n\n### Exemplo 4: gravidade a 400 km de altitude\n\nCom $R_{Terra} \\approx 6400\\ \\mathrm{km}$:\n\n$$\\frac{g_{400}}{g_{0}} = \\left(\\frac{6400}{6800}\\right)^{2} \\approx 0{,}89$$\n\nAstronautas na estação espacial não flutuam por falta de gravidade; flutuam porque estão em queda livre contínua junto com a estação (assunto de satélites e órbitas).\n\n## Aplicações práticas\n\n- Balanças comerciais são calibradas para o $g$ local, já que medem força.\n- Engenheiros calculam cargas de estruturas em newtons (ou quilonewtons).\n- Projeto de veículos considera a altura do centro de gravidade para evitar capotamentos.\n- Treinamento de astronautas e projetos de missões lunares e marcianas consideram o peso reduzido.\n\n## Erros comuns\n\n- Dar o peso em quilogramas.\n- Dizer que a massa diminui na Lua.\n- Afirmar que em órbita a gravidade é zero.\n- Achar que a balança de banheiro mede massa em qualquer situação.\n- Confundir quilograma-força com quilograma.\n\n## Pontos importantes para provas\n\n- $P = mg$; massa invariável, peso depende do astro.\n- Dependência $g \\propto M/R^{2}$ aparece em questões comparando planetas.\n- Situações em elevadores: a balança mede a normal, não o peso.\n- Centro de gravidade e base de apoio explicam tombamentos.\n\n## Em resumo\n\n- Massa (kg) mede inércia e não depende do lugar.\n- Peso (N) é força gravitacional: $P = mg$.\n- $g = GM/R^{2}$ varia com o astro, a altitude e a latitude.\n- Peso de corpos extensos atua no centro de gravidade.\n- Balança de banheiro mede a força de apoio, convertida em kg.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "Inmetro — Quadro Geral de Unidades de Medida no Brasil",
+     "citation": "Unidades SI e regras de grafia (base: tradução luso-brasileira da 9ª edição do SI, BIPM 2019).",
+     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "88d296cd-2bea-41f5-ad96-3bf158827298",
+   "topic_key": "fisica.mecanica.dinamica.peso",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0015",
+   "slug": "fisica-forca-normal-e-peso-aparente",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força normal: contato, peso aparente e elevadores",
+   "body_md": "## Ideia central\n\nA **força normal** é a força de contato que uma superfície exerce sobre um corpo apoiado nela, sempre **perpendicular** à superfície. Ela se ajusta ao que for necessário para impedir que o corpo atravesse o apoio. Por isso **não é sempre igual ao peso**: depende da inclinação, de outras forças aplicadas e da aceleração vertical, como num elevador.\n\n## Explicação\n\n### Origem e características\n\nQuando um corpo se apoia numa superfície, as duas se deformam um pouco (mesmo uma mesa rígida); as forças elétricas entre os átomos das superfícies produzem uma reação perpendicular ao contato. Características:\n\n- **Direção**: perpendicular (normal) à superfície no ponto de contato.\n- **Sentido**: sempre \"empurrando\" o corpo para fora da superfície; a normal nunca puxa.\n- **Valor**: o necessário para que não haja aceleração **na direção perpendicular** à superfície (ou para produzir a aceleração que houver nessa direção).\n- Deixa de existir quando o contato termina: se o cálculo der $N < 0$, o corpo perdeu contato.\n\nPela terceira lei, o corpo exerce sobre a superfície uma força de mesmo módulo e sentido oposto. É essa força que uma balança registra.\n\n### Casos de cálculo\n\n| Situação | Normal |\n|---|---|\n| Corpo em repouso sobre piso horizontal, sem outras forças verticais | $N = P$ |\n| Força extra $F$ empurrando o corpo para baixo | $N = P + F$ |\n| Força $F$ puxando para cima (sem levantar o corpo) | $N = P - F$ |\n| Força $F$ inclinada de $\\theta$ acima da horizontal | $N = P - F\\sin\\theta$ |\n| Plano inclinado de ângulo $\\alpha$, sem outras forças perpendiculares | $N = P\\cos\\alpha$ |\n| Elevador com aceleração $a$ para cima | $N = m(g + a)$ |\n| Elevador com aceleração $a$ para baixo | $N = m(g - a)$ |\n| Queda livre ($a = g$ para baixo) | $N = 0$ |\n\n### Peso aparente\n\nA sensação de peso vem da força que o apoio faz sobre nós, isto é, da normal. Por isso a normal é chamada de **peso aparente**. Num elevador:\n\n- **acelerando para cima** (começando a subir ou freando na descida): nos sentimos mais pesados;\n- **acelerando para baixo** (começando a descer ou freando na subida): nos sentimos mais leves;\n- **em velocidade constante**, subindo ou descendo: a normal é igual ao peso, como em repouso;\n- **em queda livre** (cabo rompido): a normal é zero; é a \"imponderabilidade\".\n\nO que importa é o sentido da **aceleração**, e não o sentido do movimento.\n\n### Normal em curvas verticais\n\nNo ponto mais baixo de uma lombada côncava (uma depressão na pista) ou de um looping, a resultante centrípeta aponta para cima: $N - P = mv^{2}/R$, logo $N > P$. No alto de uma lombada convexa, a resultante aponta para baixo: $P - N = mv^{2}/R$, logo $N < P$; se $v^{2} = gR$, a normal se anula e o carro perde contato com a pista.\n\n### Condições de validade\n\n- Os valores da tabela supõem que o corpo permaneça em contato; se o resultado ficar negativo, o modelo de contato deixou de valer.\n- A normal calculada é a resultante distribuída sobre toda a área de contato; problemas de tombamento exigem também analisar torques, o que vai além desta discussão.\n- As expressões do elevador são escritas a partir do solo (referencial inercial).\n\n## Fórmulas e unidades\n\n| Situação | Expressão |\n|---|---|\n| Direção perpendicular sem aceleração | $\\sum F_{\\perp} = 0$ |\n| Elevador | $N = m(g \\pm a)$ |\n| Fundo de depressão | $N = P + mv^{2}/R$ |\n| Topo de lombada | $N = P - mv^{2}/R$ |\n\nForça em newtons (N).\n\n## Exemplo resolvido\n\n### Exemplo 1: livro empurrado contra a mesa\n\nUm livro de $2\\ \\mathrm{kg}$ sobre uma mesa é empurrado para baixo com $15\\ \\mathrm{N}$ ($g = 10\\ \\mathrm{m/s^{2}}$). Equilíbrio vertical: $N = 20 + 15 = 35\\ \\mathrm{N}$.\n\n### Exemplo 2: mala puxada em ângulo\n\nUma mala de $20\\ \\mathrm{kg}$ é puxada com $100\\ \\mathrm{N}$, a $37^\\circ$ acima da horizontal ($\\sin 37^\\circ \\approx 0{,}6$).\n\n1. Componente vertical da força: $100 \\cdot 0{,}6 = 60\\ \\mathrm{N}$, para cima.\n2. Normal: $N = 200 - 60 = 140\\ \\mathrm{N}$. A mala fica \"mais leve\" sobre o chão, o que também reduz o atrito.\n\n### Exemplo 3: elevador\n\nUma pessoa de $60\\ \\mathrm{kg}$ está sobre uma balança dentro de um elevador ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Subindo e acelerando a $2\\ \\mathrm{m/s^{2}}$: $N = 60 \\cdot 12 = 720\\ \\mathrm{N}$; a balança indica $72\\ \\mathrm{kg}$.\n2. Em velocidade constante: $N = 600\\ \\mathrm{N}$; indica $60\\ \\mathrm{kg}$.\n3. Subindo e freando a $2\\ \\mathrm{m/s^{2}}$ (aceleração para baixo): $N = 60 \\cdot 8 = 480\\ \\mathrm{N}$; indica $48\\ \\mathrm{kg}$.\n\n### Exemplo 4: carro no alto de uma lombada\n\nUm carro de $1000\\ \\mathrm{kg}$ passa a $10\\ \\mathrm{m/s}$ pelo alto de uma lombada de raio $40\\ \\mathrm{m}$.\n\n1. $N = 10\\,000 - \\dfrac{1000 \\cdot 100}{40} = 10\\,000 - 2500 = 7500\\ \\mathrm{N}$.\n2. Velocidade em que perderia contato: $v = \\sqrt{gR} = \\sqrt{400} = 20\\ \\mathrm{m/s}$ ($72\\ \\mathrm{km/h}$).\n\n## Aplicações práticas\n\n- Balanças de todo tipo medem a força normal.\n- Montanhas-russas e loopings: a sensação de \"peso\" muda conforme a curvatura e a velocidade.\n- Lombadas e valetas em ruas: em alta velocidade, o carro pode perder contato no topo.\n- Simuladores de gravidade zero em aviões que descrevem trajetórias de queda livre.\n\n## Erros comuns\n\n- Usar $N = P$ em toda situação.\n- Achar que a normal é a reação do peso.\n- Dizer que no elevador subindo a balança sempre marca mais; depende da aceleração, não do sentido do movimento.\n- Desenhar a normal vertical num plano inclinado.\n- Aceitar um valor negativo de normal como resposta.\n\n## Pontos importantes para provas\n\n- Peso aparente em elevadores é questão clássica: $N = m(g \\pm a)$.\n- Força inclinada aplicada ao corpo altera a normal e, com ela, o atrito.\n- Topo de lombada: $N = P - mv^{2}/R$; perda de contato quando $v^{2} = gR$.\n\n## Em resumo\n\n- Normal: força de contato perpendicular à superfície, sempre empurrando.\n- Seu valor é o que garante a aceleração perpendicular correta (zero, se não há movimento nessa direção).\n- Não é sempre igual ao peso e não é seu par de ação e reação.\n- Elevador: $N = m(g + a)$ acelerando para cima, $N = m(g - a)$ para baixo.\n- Balanças medem a normal (peso aparente).",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.4: Newton's Third Law of Motion: Symmetry in Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "ea8116d3-4182-4be6-a7b6-73f969adb43d",
+   "topic_key": "fisica.mecanica.dinamica.normal",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0016",
+   "slug": "fisica-forca-de-atrito-estatico-e-cinetico",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Força de atrito: estático e cinético",
+   "body_md": "## Ideia central\n\nO **atrito** é a força de contato, paralela às superfícies, que se opõe ao **deslizamento** (ou à tendência de deslizamento) entre elas. Enquanto não há deslizamento, o **atrito estático** se ajusta à força aplicada, até um valor máximo. Quando o corpo desliza, atua o **atrito cinético**, aproximadamente constante e um pouco menor que o máximo estático. As leis do atrito são **empíricas**: descrevem bem muitas situações, mas são aproximações.\n\n## Explicação\n\n### Origem\n\nMesmo superfícies que parecem lisas têm irregularidades microscópicas; o contato real ocorre só em pequenos pontos, onde forças entre os átomos das duas superfícies resistem ao deslizamento. Como a área de contato real cresce com a força que comprime as superfícies, o atrito cresce com a **normal**.\n\n### Atrito estático\n\nAtua quando as superfícies **não deslizam** uma em relação à outra. Seu valor é o necessário para impedir o deslizamento, até um limite:\n\n$$f_{e} \\leq \\mu_{e} \\cdot N$$\n\nem que $\\mu_{e}$ é o coeficiente de atrito estático (adimensional) e $N$ é a força normal. Atenção: $\\mu_{e}N$ é o **máximo**, não o valor sempre presente. Um armário parado, sem ninguém empurrando, tem atrito estático **zero**; empurrado com $50\\ \\mathrm{N}$ sem se mover, tem atrito estático de $50\\ \\mathrm{N}$.\n\n### Atrito cinético\n\nAtua quando há **deslizamento**:\n\n$$f_{c} = \\mu_{c} \\cdot N$$\n\nEm geral, $\\mu_{c} < \\mu_{e}$: é mais difícil tirar um móvel do lugar do que mantê-lo deslizando.\n\n### Gráfico atrito × força aplicada\n\nÀ medida que a força horizontal aplicada cresce a partir de zero:\n\n1. O atrito estático acompanha a força (reta inclinada a 45°, em escalas iguais), e o corpo continua parado.\n2. Ao atingir $\\mu_{e}N$, o corpo começa a deslizar (iminência de movimento).\n3. O atrito cai para $\\mu_{c}N$ e permanece aproximadamente constante.\n\n### O sentido do atrito\n\nO atrito se opõe ao movimento **relativo** entre as superfícies, não necessariamente ao movimento do corpo em relação ao solo. Ao caminhar, o pé tende a escorregar para trás; o atrito estático no pé aponta **para a frente** e é a força que nos impulsiona. Nas rodas de tração de um carro que acelera, o atrito do solo também aponta para a frente.\n\n### Rolamento e freios ABS\n\nUma roda que rola sem escorregar tem o ponto de contato momentaneamente parado em relação ao chão: o atrito ali é **estático**. Se as rodas travam e derrapam, passa a valer o atrito **cinético**, menor, e o motorista perde também o controle da direção. O sistema ABS evita o travamento, mantendo as rodas perto do máximo do atrito estático.\n\n### Condições de validade\n\nAs \"leis do atrito\" seco (Amontons-Coulomb) são observacionais:\n\n- $f$ proporcional a $N$ e praticamente independente da **área aparente** de contato: vale razoavelmente para superfícies secas e rígidas, mas não para pneus macios, borrachas, superfícies adesivas ou contatos muito pequenos e pressões muito altas.\n- $\\mu_{c}$ praticamente independente da velocidade: aproximação válida em velocidades moderadas.\n- Os coeficientes dependem do **par de materiais** e do estado das superfícies (umidade, sujeira, lubrificação, temperatura) e são conhecidos com poucos algarismos significativos.\n- Não se aplicam a fluidos: a resistência do ar e da água tem outro comportamento, dependendo da velocidade.\n\n### Valores típicos (aproximados)\n\n| Superfícies | $\\mu_{e}$ | $\\mu_{c}$ |\n|---|---|---|\n| Borracha em concreto seco | cerca de 1,0 | cerca de 0,7 |\n| Borracha em concreto molhado | cerca de 0,7 | cerca de 0,5 |\n| Madeira em madeira | cerca de 0,5 | cerca de 0,3 |\n| Aço em gelo | cerca de 0,04 | cerca de 0,02 |\n| Calçado em gelo | cerca de 0,1 | cerca de 0,05 |\n\nOs números variam bastante entre fontes e condições; servem para comparar, não como constantes exatas. Para pneus em asfalto, os valores ficam na mesma faixa dos de borracha em concreto e dependem muito do pneu e do estado da pista.\n\n## Fórmulas e unidades\n\n| Tipo | Expressão |\n|---|---|\n| Estático | $f_{e} \\leq \\mu_{e}N$ (igual na iminência) |\n| Cinético | $f_{c} = \\mu_{c}N$ |\n| Aceleração máxima sem deslizar (piso horizontal, só atrito) | $a_{\\text{máx}} = \\mu_{e}g$ |\n\nCoeficientes adimensionais; forças em N.\n\n## Exemplo resolvido\n\n### Exemplo 1: o armário\n\nUm armário de $50\\ \\mathrm{kg}$ está num piso horizontal com $\\mu_{e} = 0{,}4$ e $\\mu_{c} = 0{,}3$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Normal: $500\\ \\mathrm{N}$.\n2. Atrito estático máximo: $0{,}4 \\cdot 500 = 200\\ \\mathrm{N}$.\n3. Empurrando com $150\\ \\mathrm{N}$: o armário não se move e o atrito vale $150\\ \\mathrm{N}$.\n4. Empurrando com $210\\ \\mathrm{N}$: o armário começa a deslizar; o atrito passa a $0{,}3 \\cdot 500 = 150\\ \\mathrm{N}$ e a aceleração é $\\dfrac{210 - 150}{50} = 1{,}2\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 2: frenagem com rodas travadas\n\nUm carro a $20\\ \\mathrm{m/s}$ trava as rodas numa pista seca com $\\mu_{c} \\approx 0{,}7$.\n\n1. Única força horizontal: atrito cinético, $f = \\mu_{c}mg$; logo $a = \\mu_{c}g = 7\\ \\mathrm{m/s^{2}}$.\n2. Distância: $d = \\dfrac{20^{2}}{2 \\cdot 7} \\approx 28{,}6\\ \\mathrm{m}$.\n3. Em pista molhada ($\\mu_{c} \\approx 0{,}5$): $a = 5\\ \\mathrm{m/s^{2}}$ e $d = 40\\ \\mathrm{m}$.\n4. A massa do carro se cancela nesse modelo simples.\n\n### Exemplo 3: caixa na carroceria\n\nUma caixa está sobre a carroceria de uma caminhonete, com $\\mu_{e} = 0{,}3$. Qual a maior aceleração da caminhonete sem que a caixa escorregue? O atrito estático é a única força horizontal sobre a caixa: $\\mu_{e}mg = ma$, logo $a_{\\text{máx}} = 0{,}3 \\cdot 10 = 3\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 4: força inclinada\n\nUm trenó de $30\\ \\mathrm{kg}$ é puxado com $100\\ \\mathrm{N}$ a $37^\\circ$ acima da horizontal, deslizando com $\\mu_{c} = 0{,}2$ ($\\sin 37^\\circ \\approx 0{,}6$; $\\cos 37^\\circ \\approx 0{,}8$).\n\n1. Normal: $300 - 60 = 240\\ \\mathrm{N}$.\n2. Atrito: $0{,}2 \\cdot 240 = 48\\ \\mathrm{N}$.\n3. Resultante horizontal: $80 - 48 = 32\\ \\mathrm{N}$; $a = \\dfrac{32}{30} \\approx 1{,}07\\ \\mathrm{m/s^{2}}$.\n\n## Aplicações práticas\n\n- Pneus, calçados e pisos antiderrapantes aumentam o atrito; lubrificantes e rolamentos o reduzem.\n- Freios ABS e controle de tração mantêm as rodas no regime de atrito estático.\n- Em pistas molhadas, a redução do atrito aumenta muito a distância de frenagem; aquaplanagem praticamente elimina o contato.\n- Sem atrito não seria possível andar, segurar objetos, amarrar nós ou manter parafusos apertados.\n\n## Erros comuns\n\n- Usar $\\mu_{e}N$ como valor do atrito mesmo quando o corpo está parado com força pequena aplicada.\n- Achar que o atrito sempre se opõe ao movimento do corpo em relação ao solo (ao andar, ele está a favor).\n- Calcular o atrito com $N = P$ quando há força inclinada ou plano inclinado.\n- Tratar as leis do atrito como exatas ou independentes do estado das superfícies.\n- Afirmar que o atrito depende da área de contato aparente em superfícies rígidas e secas.\n\n## Pontos importantes para provas\n\n- Estático é variável até um máximo; cinético é constante no modelo.\n- Gráfico de atrito versus força aplicada: subida, pico e patamar mais baixo.\n- Frenagem e curvas: a massa se cancela em $a = \\mu g$.\n- O atrito é a força que permite caminhar e acelerar um carro.\n\n## Em resumo\n\n- Atrito: força paralela às superfícies, contra o deslizamento relativo.\n- Estático: $f_{e} \\leq \\mu_{e}N$, ajusta-se até o máximo.\n- Cinético: $f_{c} = \\mu_{c}N$, em geral com $\\mu_{c} < \\mu_{e}$.\n- Rodas que rolam sem escorregar usam atrito estático; travadas, cinético.\n- Leis empíricas: dependem dos materiais e das condições das superfícies.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 5.1: Friction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "fea10bb2-7f2f-40f8-baaf-e398343701aa",
+   "topic_key": "fisica.mecanica.dinamica.atrito",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0017",
+   "slug": "fisica-plano-inclinado",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Plano inclinado: decomposição do peso, com e sem atrito",
+   "body_md": "## Ideia central\n\nEm um **plano inclinado** de ângulo $\\alpha$, o peso do corpo é decomposto em duas partes: $P\\sin\\alpha$, **paralela** à rampa, que tende a fazê-lo descer, e $P\\cos\\alpha$, **perpendicular** à rampa, equilibrada pela normal. Sem atrito, o corpo desce com $a = g\\sin\\alpha$, independentemente da massa. Com atrito, o ângulo a partir do qual o corpo começa a escorregar satisfaz $\\tan\\alpha = \\mu_{e}$.\n\n## Explicação\n\n### Escolha dos eixos\n\nEm vez de eixos horizontal e vertical, use um eixo **paralelo** à rampa e outro **perpendicular** a ela. Assim, a normal e o atrito ficam cada um sobre um eixo, e só o peso precisa ser decomposto.\n\n### Decomposição do peso\n\nO ângulo entre o peso (vertical) e a reta perpendicular à rampa é igual ao ângulo $\\alpha$ da rampa com a horizontal. Então:\n\n$$P_{\\parallel} = P\\sin\\alpha = mg\\sin\\alpha \\qquad P_{\\perp} = P\\cos\\alpha = mg\\cos\\alpha$$\n\nConferência rápida: com $\\alpha = 0$, a componente paralela some e a perpendicular é o peso inteiro; com $\\alpha = 90^\\circ$ (parede vertical), o peso todo é paralelo.\n\n### Normal\n\nSem outras forças perpendiculares à rampa, e como o corpo não sai da superfície:\n\n$$N = mg\\cos\\alpha$$\n\nA normal é **menor que o peso** sempre que $\\alpha > 0$.\n\n### Sem atrito\n\nA única força ao longo da rampa é $P\\sin\\alpha$:\n\n$$a = g\\sin\\alpha$$\n\nA aceleração não depende da massa e vale tanto para corpos descendo quanto subindo (neste caso, a aceleração aponta para baixo e o corpo desacelera).\n\n### Com atrito\n\n**Corpo descendo** (atrito para cima da rampa):\n\n$$a = g(\\sin\\alpha - \\mu_{c}\\cos\\alpha)$$\n\n**Corpo subindo** por inércia (atrito para baixo da rampa, somando-se à componente do peso):\n\n$$a = -g(\\sin\\alpha + \\mu_{c}\\cos\\alpha)$$\n\n**Corpo em repouso**: o atrito estático equilibra $P\\sin\\alpha$, desde que $P\\sin\\alpha \\leq \\mu_{e}P\\cos\\alpha$, ou seja,\n\n$$\\tan\\alpha \\leq \\mu_{e}$$\n\nO **ângulo crítico** (de iminência de escorregamento) satisfaz $\\tan\\alpha_{c} = \\mu_{e}$. Esse método é usado para medir o coeficiente de atrito estático: inclina-se a rampa devagar até o corpo começar a deslizar.\n\nSe o corpo desce com **velocidade constante**, a resultante é nula e $\\mu_{c} = \\tan\\alpha$.\n\n### Força para empurrar rampa acima\n\nPara levar um corpo rampa acima com velocidade constante, a força paralela aplicada deve equilibrar a componente do peso e o atrito:\n\n$$F = mg\\sin\\alpha + \\mu_{c}mg\\cos\\alpha$$\n\nSem atrito, $F = mg\\sin\\alpha$, menor que o peso: é por isso que rampas facilitam subir cargas. A rampa diminui a força necessária, mas aumenta a distância percorrida; sem atrito, o trabalho total para elevar a carga a uma altura $h$ é o mesmo que levantá-la na vertical.\n\n### Condições de validade\n\n- Corpo tratado como ponto material que **desliza**; corpos que **rolam** (esferas, cilindros) descem com aceleração menor, porque parte da energia vai para a rotação.\n- Atrito seco segundo as leis empíricas (coeficientes aproximados).\n- Rampa plana, com ângulo constante; resistência do ar desprezível.\n- Forças extras aplicadas em outra direção mudam a normal e precisam ser decompostas também.\n\n## Fórmulas e unidades\n\n| Situação | Expressão |\n|---|---|\n| Componentes do peso | $mg\\sin\\alpha$ (paralela); $mg\\cos\\alpha$ (perpendicular) |\n| Normal | $N = mg\\cos\\alpha$ |\n| Sem atrito | $a = g\\sin\\alpha$ |\n| Descendo com atrito | $a = g(\\sin\\alpha - \\mu_{c}\\cos\\alpha)$ |\n| Subindo com atrito | $\\lvert a\\rvert = g(\\sin\\alpha + \\mu_{c}\\cos\\alpha)$ |\n| Ângulo crítico | $\\tan\\alpha_{c} = \\mu_{e}$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: rampa lisa\n\nUm bloco de $5\\ \\mathrm{kg}$ é solto numa rampa lisa de $30^\\circ$ ($g = 10\\ \\mathrm{m/s^{2}}$).\n\n1. Componente paralela: $50 \\cdot 0{,}5 = 25\\ \\mathrm{N}$.\n2. Normal: $50 \\cdot 0{,}866 \\approx 43{,}3\\ \\mathrm{N}$.\n3. Aceleração: $a = 10 \\cdot 0{,}5 = 5\\ \\mathrm{m/s^{2}}$.\n4. Após percorrer $10\\ \\mathrm{m}$ partindo do repouso: $v = \\sqrt{2 \\cdot 5 \\cdot 10} = 10\\ \\mathrm{m/s}$, o mesmo valor de uma queda livre da altura $10 \\cdot \\sin 30^\\circ = 5\\ \\mathrm{m}$.\n\n### Exemplo 2: com atrito\n\nMesmo bloco, agora com $\\mu_{e} = 0{,}4$ e $\\mu_{c} = 0{,}3$, numa rampa de $37^\\circ$ ($\\sin 37^\\circ \\approx 0{,}6$; $\\cos 37^\\circ \\approx 0{,}8$).\n\n1. Teste de repouso: $\\tan 37^\\circ \\approx 0{,}75 > 0{,}4$, então o bloco escorrega.\n2. Aceleração: $a = 10(0{,}6 - 0{,}3 \\cdot 0{,}8) = 10 \\cdot 0{,}36 = 3{,}6\\ \\mathrm{m/s^{2}}$.\n\n### Exemplo 3: ângulo crítico\n\nUma caixa sobre uma tábua começa a escorregar quando a tábua atinge $25^\\circ$. Então $\\mu_{e} = \\tan 25^\\circ \\approx 0{,}47$.\n\n### Exemplo 4: empurrando rampa acima\n\nQuer-se subir um carrinho de $80\\ \\mathrm{kg}$ numa rampa de $30^\\circ$, com velocidade constante e atrito de rolamento desprezível.\n\n1. $F = 800 \\cdot 0{,}5 = 400\\ \\mathrm{N}$, metade do peso.\n2. Para elevá-lo $1{,}5\\ \\mathrm{m}$, a rampa precisa ter $\\dfrac{1{,}5}{0{,}5} = 3\\ \\mathrm{m}$ de comprimento. Trabalho: $400 \\cdot 3 = 1200\\ \\mathrm{J}$, igual a $800 \\cdot 1{,}5$.\n\n### Exemplo 5: subindo por inércia\n\nUm bloco é lançado rampa acima a $6\\ \\mathrm{m/s}$, numa rampa de $37^\\circ$ com $\\mu_{c} = 0{,}25$.\n\n1. Desaceleração: $10(0{,}6 + 0{,}25 \\cdot 0{,}8) = 8\\ \\mathrm{m/s^{2}}$.\n2. Distância até parar: $\\dfrac{36}{2 \\cdot 8} = 2{,}25\\ \\mathrm{m}$.\n3. Depois de parar, ele volta a descer? $\\tan 37^\\circ \\approx 0{,}75$; se $\\mu_{e}$ for menor que $0{,}75$, sim, com aceleração $10(0{,}6 - 0{,}2) = 4\\ \\mathrm{m/s^{2}}$, diferente da subida.\n\n## Aplicações práticas\n\n- Rampas de acessibilidade: normas limitam a inclinação para que o esforço seja viável para cadeirantes.\n- Estradas de serra usam ziguezagues para reduzir a inclinação.\n- Escorregadores, rampas de carga e tobogãs.\n- Medida prática de coeficientes de atrito pelo ângulo de escorregamento.\n- Caminhões em descidas longas usam freio-motor para não depender só do atrito dos freios.\n\n## Erros comuns\n\n- Trocar seno e cosseno na decomposição.\n- Usar $N = mg$ na rampa.\n- Supor que a aceleração na subida e na descida é a mesma quando há atrito.\n- Achar que um corpo mais pesado desce mais rápido numa rampa lisa.\n- Aplicar $a = g\\sin\\alpha$ a uma bola que rola.\n\n## Pontos importantes para provas\n\n- Eixos paralelo e perpendicular à rampa simplificam tudo.\n- Ângulo crítico: $\\tan\\alpha = \\mu_{e}$; velocidade constante descendo: $\\tan\\alpha = \\mu_{c}$.\n- Na rampa lisa, a velocidade no pé depende só da altura, como na queda livre.\n- Rampa reduz força, não trabalho.\n\n## Em resumo\n\n- Decomponha o peso: $mg\\sin\\alpha$ ao longo da rampa e $mg\\cos\\alpha$ perpendicular.\n- $N = mg\\cos\\alpha$ (sem outras forças perpendiculares).\n- Sem atrito: $a = g\\sin\\alpha$, independente da massa.\n- Com atrito: subtraia (descida) ou some (subida) $\\mu_{c}g\\cos\\alpha$.\n- Escorrega se $\\tan\\alpha > \\mu_{e}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 4.5: Normal, Tension, and Other Examples of Forces.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 5.1: Friction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "7e0cc321-55aa-4635-b067-8ab32d376084",
+   "topic_key": "fisica.mecanica.dinamica.plano_inclinado",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0018",
+   "slug": "fisica-leis-de-kepler-e-gravitacao-universal",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Leis de Kepler e lei da gravitação universal",
+   "body_md": "## Ideia central\n\nJohannes Kepler descreveu, a partir de observações precisas, **como** os planetas se movem: em elipses, varrendo áreas iguais em tempos iguais, com períodos ligados ao tamanho das órbitas. Isaac Newton explicou **por que**: todos os corpos com massa se atraem com uma força proporcional ao produto das massas e inversamente proporcional ao quadrado da distância, a **lei da gravitação universal**. A mesma força que faz uma maçã cair mantém a Lua em órbita.\n\n## Explicação\n\n### Primeira lei de Kepler: órbitas elípticas\n\nCada planeta descreve uma **elipse**, com o Sol em um dos **focos**. O ponto mais próximo do Sol é o **periélio**; o mais distante, o **afélio**. As órbitas dos planetas do Sistema Solar são elipses pouco achatadas, quase circulares; a da Terra, por exemplo, varia apenas alguns por cento em distância. Por isso as **estações do ano não são causadas** pela variação da distância ao Sol, e sim pela inclinação do eixo terrestre.\n\n### Segunda lei de Kepler: lei das áreas\n\nA reta que liga o Sol ao planeta varre **áreas iguais em intervalos de tempo iguais**. Consequência: o planeta anda **mais rápido perto do periélio** e mais devagar perto do afélio.\n\n### Terceira lei de Kepler: lei dos períodos\n\nPara corpos que orbitam o **mesmo** astro central, o quadrado do período é proporcional ao cubo do semieixo maior $a$ da órbita (o raio, se a órbita for circular):\n\n$$\\frac{T^{2}}{a^{3}} = \\text{constante}$$\n\nA constante depende da massa do astro central; ela é a mesma para todos os planetas do Sol, mas diferente para as luas de Júpiter.\n\n### Lei da gravitação universal\n\nDuas massas $M$ e $m$, separadas pela distância $d$ entre seus centros, se atraem com força\n\n$$F = G \\cdot \\frac{M \\cdot m}{d^{2}}$$\n\ncom $G \\approx 6{,}67 \\times 10^{-11}\\ \\mathrm{N \\cdot m^{2}/kg^{2}}$, a **constante da gravitação universal**, medida pela primeira vez em laboratório por Henry Cavendish, no fim do século XVIII. Características:\n\n- É sempre **atrativa**.\n- Atua ao longo da reta que une os centros.\n- Forma um par de ação e reação: a Terra puxa a Lua com a mesma força com que a Lua puxa a Terra.\n- Por ser $G$ tão pequeno, a atração entre objetos comuns é imperceptível; ela só se torna importante quando pelo menos uma das massas é astronômica.\n\n### Campo gravitacional e altitude\n\nA aceleração da gravidade criada por um astro esférico de massa $M$ a uma distância $r$ do seu centro é\n\n$$g(r) = \\frac{GM}{r^{2}}$$\n\nNa superfície ($r = R$), $g_{0} = GM/R^{2}$. A uma altitude $h$:\n\n$$g = g_{0}\\left(\\frac{R}{R + h}\\right)^{2}$$\n\nDobrar a distância **ao centro** reduz $g$ a um quarto.\n\n### Kepler a partir de Newton\n\nPara uma órbita circular, a força gravitacional é a resultante centrípeta. Combinando $F = GMm/r^{2}$ com $v = 2\\pi r/T$, obtém-se\n\n$$\\frac{T^{2}}{r^{3}} = \\frac{4\\pi^{2}}{GM}$$\n\nque é a terceira lei de Kepler, agora com a constante calculada. Isso permite \"pesar\" o Sol ou um planeta a partir do período e do raio da órbita de um corpo ao seu redor.\n\n### Condições de validade\n\n- A fórmula $F = GMm/d^{2}$ vale exatamente para **massas puntiformes** e para corpos com **simetria esférica** (com $d$ medida entre os centros e o ponto de interesse fora do corpo). Para corpos irregulares próximos, ela é uma aproximação.\n- Dentro de um planeta, $g$ **não** segue $GM/r^{2}$ com a massa total; ele diminui em direção ao centro.\n- As leis de Kepler valem na aproximação em que o astro central tem massa muito maior que o corpo em órbita e a atração entre os planetas é desprezada; pequenas perturbações entre planetas existem e foram usadas, por exemplo, na descoberta de Netuno.\n- Em campos gravitacionais muito intensos (perto de buracos negros) ou em medições de altíssima precisão, a relatividade geral substitui a gravitação newtoniana.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Gravitação universal | $F = GMm/d^{2}$ |\n| Constante | $G \\approx 6{,}67 \\times 10^{-11}\\ \\mathrm{N \\cdot m^{2}/kg^{2}}$ |\n| Gravidade a uma distância $r$ | $g = GM/r^{2}$ |\n| Com altitude | $g = g_{0}\\,(R/(R+h))^{2}$ |\n| Terceira lei de Kepler | $T^{2}/a^{3}$ constante; circular: $T^{2}/r^{3} = 4\\pi^{2}/(GM)$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: atração Terra–Lua\n\nCom $M_{T} \\approx 6{,}0 \\times 10^{24}\\ \\mathrm{kg}$, $m_{L} \\approx 7{,}35 \\times 10^{22}\\ \\mathrm{kg}$ e $d \\approx 3{,}84 \\times 10^{8}\\ \\mathrm{m}$:\n\n$$F = \\frac{6{,}67 \\times 10^{-11} \\cdot 6{,}0 \\times 10^{24} \\cdot 7{,}35 \\times 10^{22}}{(3{,}84 \\times 10^{8})^{2}} \\approx 2{,}0 \\times 10^{20}\\ \\mathrm{N}$$\n\n### Exemplo 2: atração entre objetos comuns\n\nDuas massas de $1000\\ \\mathrm{kg}$ a $1\\ \\mathrm{m}$ uma da outra (centros):\n\n$$F = 6{,}67 \\times 10^{-11} \\cdot \\frac{10^{6}}{1} \\approx 6{,}7 \\times 10^{-5}\\ \\mathrm{N}$$\n\nMenos que o peso de um grão de areia pequeno.\n\n### Exemplo 3: proporcionalidades\n\nSe a distância entre duas massas triplica e uma das massas dobra, a força fica multiplicada por $\\dfrac{2}{9}$.\n\n### Exemplo 4: período de Marte\n\nO semieixo maior da órbita de Marte é cerca de $1{,}52$ vez o da Terra. Pela terceira lei:\n\n$$T_{M} = T_{T} \\cdot (1{,}52)^{3/2} \\approx 1 \\cdot 1{,}87 \\approx 1{,}9\\ \\text{ano}$$\n\n### Exemplo 5: onde $g$ vale um quarto\n\n$g = g_{0}/4$ exige $(R/(R+h))^{2} = 1/4$, ou seja, $R + h = 2R$: a uma altitude igual ao raio da Terra, cerca de $6400\\ \\mathrm{km}$.\n\n## Aplicações práticas\n\n- Cálculo de órbitas de satélites, sondas e da Estação Espacial.\n- Descoberta de exoplanetas e determinação de massas de estrelas e galáxias a partir de órbitas.\n- Previsão de eclipses e de retornos de cometas (como o Halley, com período próximo de 76 anos).\n- Medidas de variações de $g$ ajudam a mapear o interior da Terra (gravimetria).\n\n## Erros comuns\n\n- Achar que as estações do ano se devem ao periélio e ao afélio.\n- Usar a distância entre as superfícies, e não entre os centros.\n- Aplicar a terceira lei comparando corpos que orbitam astros diferentes.\n- Pensar que a gravidade \"acaba\" fora da atmosfera.\n- Esquecer que a força gravitacional é recíproca (par de ação e reação).\n\n## Pontos importantes para provas\n\n- Lei das áreas: mais rápido no periélio.\n- Inverso do quadrado: dobrar a distância divide a força por quatro.\n- Terceira lei: $T^{2} \\propto a^{3}$ para o mesmo astro central.\n- $g = GM/R^{2}$ compara gravidades de planetas.\n\n## Em resumo\n\n- Kepler: órbitas elípticas com o Sol num foco; áreas iguais em tempos iguais; $T^{2}/a^{3}$ constante.\n- Newton: $F = GMm/d^{2}$, sempre atrativa, com $G \\approx 6{,}67 \\times 10^{-11}$.\n- $g = GM/r^{2}$ diminui com a distância ao centro.\n- A lei de Newton explica as de Kepler e permite medir massas de astros.\n- Validade: corpos esféricos ou puntiformes, fora deles, e campos não extremos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.6: Satellites and Kepler's Laws: An Argument for Simplicity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
+   "topic_key": "fisica.mecanica.gravitacao.kepler_newton",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0019",
+   "slug": "fisica-satelites-orbitas-e-imponderabilidade",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Satélites e órbitas: velocidade orbital, período e imponderabilidade",
+   "body_md": "## Ideia central\n\nUm satélite em órbita está **caindo o tempo todo** em direção ao planeta, mas tem velocidade horizontal suficiente para que a superfície \"fuja\" na mesma medida em que ele cai. Em órbita circular, a força gravitacional é exatamente a **resultante centrípeta**. Daí saem a velocidade orbital, o período, a órbita geoestacionária e a explicação para a \"flutuação\" dos astronautas.\n\n## Explicação\n\n### A ideia do canhão de Newton\n\nImagine um canhão no alto de uma montanha disparando projéteis horizontalmente, cada vez mais rápido. Os projéteis caem cada vez mais longe. Com velocidade suficiente, a curvatura da Terra acompanha a queda: o projétil cai continuamente, mas nunca chega ao chão. Isso é uma órbita.\n\n### Órbita circular\n\nIgualando a força gravitacional à resultante centrípeta:\n\n$$\\frac{GMm}{r^{2}} = \\frac{mv^{2}}{r}$$\n\n$$v = \\sqrt{\\frac{GM}{r}} \\qquad T = \\frac{2\\pi r}{v} = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}$$\n\nem que $r$ é o raio da órbita, medido a partir do **centro** do planeta (raio do planeta mais a altitude). Observações:\n\n- A massa $m$ do satélite **se cancela**: uma estação espacial e um parafuso solto na mesma órbita andam juntos.\n- Órbitas mais altas têm velocidade **menor** e período **maior**.\n- Para a Terra, $GM \\approx 3{,}99 \\times 10^{14}\\ \\mathrm{m^{3}/s^{2}}$.\n\n### Órbita geoestacionária\n\nUm satélite que gira no plano do **equador**, no mesmo sentido da rotação da Terra e com período igual ao da rotação terrestre (um dia sideral, cerca de $23\\ \\mathrm{h}\\ 56\\ \\mathrm{min}$), fica parado em relação ao solo. Pela fórmula do período, isso só acontece a cerca de $42\\,200\\ \\mathrm{km}$ do centro da Terra, ou cerca de $35\\,800\\ \\mathrm{km}$ de altitude. São usados em telecomunicações e meteorologia, porque as antenas em terra podem ficar fixas.\n\n### Imponderabilidade\n\nAstronautas na Estação Espacial Internacional (a cerca de $400\\ \\mathrm{km}$ de altitude) estão submetidos a uma gravidade de quase 90% da sentida na superfície. Eles flutuam porque eles e a estação estão em **queda livre juntos**, com a mesma aceleração: o piso não precisa empurrá-los, e a normal é zero. O termo \"gravidade zero\" é popular, mas fisicamente incorreto; o correto é **imponderabilidade** ou microgravidade aparente.\n\n### Velocidade de escape\n\nÉ a velocidade mínima com que um corpo lançado da superfície (sem propulsão posterior e sem resistência do ar) consegue se afastar indefinidamente do planeta:\n\n$$v_{esc} = \\sqrt{\\frac{2GM}{R}}$$\n\nPara a Terra, cerca de $11{,}2\\ \\mathrm{km/s}$; vale $\\sqrt{2}$ vezes a velocidade de uma órbita rasante. Na Lua, cerca de $2{,}4\\ \\mathrm{km/s}$, o que ajuda a explicar por que ela praticamente não tem atmosfera.\n\n### Condições de validade\n\n- Fórmulas de órbita **circular**; órbitas elípticas têm velocidade variável (maior no ponto mais próximo).\n- Planeta esférico e massa do satélite desprezível diante da do planeta.\n- Sem resistência do ar: órbitas muito baixas sofrem arrasto da alta atmosfera e decaem com o tempo, exigindo correções periódicas (a Estação Espacial é reimpulsionada de tempos em tempos).\n- A velocidade de escape desconsidera a atmosfera, a rotação da Terra e a atração do Sol e de outros corpos.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão |\n|---|---|\n| Velocidade orbital | $v = \\sqrt{GM/r}$ |\n| Período | $T = 2\\pi\\sqrt{r^{3}/(GM)}$ |\n| Velocidade de escape | $v_{esc} = \\sqrt{2GM/R}$ |\n| Raio da órbita | $r = R + h$ |\n\n## Exemplo resolvido\n\n### Exemplo 1: Estação Espacial Internacional\n\nÓrbita a cerca de $400\\ \\mathrm{km}$ de altitude: $r \\approx 6370 + 400 = 6770\\ \\mathrm{km} = 6{,}77 \\times 10^{6}\\ \\mathrm{m}$.\n\n1. $v = \\sqrt{\\dfrac{3{,}99 \\times 10^{14}}{6{,}77 \\times 10^{6}}} \\approx 7{,}7 \\times 10^{3}\\ \\mathrm{m/s}$ (cerca de $27\\,700\\ \\mathrm{km/h}$).\n2. $T = \\dfrac{2\\pi \\cdot 6{,}77 \\times 10^{6}}{7{,}7 \\times 10^{3}} \\approx 5{,}5 \\times 10^{3}\\ \\mathrm{s}$, cerca de $92\\ \\mathrm{min}$: aproximadamente 15 voltas por dia.\n\n### Exemplo 2: raio da órbita geoestacionária\n\nCom $T \\approx 86\\,164\\ \\mathrm{s}$ (dia sideral):\n\n$$r = \\left(\\frac{GM\\,T^{2}}{4\\pi^{2}}\\right)^{1/3} = \\left(\\frac{3{,}99 \\times 10^{14} \\cdot (8{,}62 \\times 10^{4})^{2}}{39{,}5}\\right)^{1/3} \\approx 4{,}2 \\times 10^{7}\\ \\mathrm{m}$$\n\nAltitude: $42\\,200 - 6370 \\approx 35\\,800\\ \\mathrm{km}$.\n\n### Exemplo 3: comparando órbitas\n\nUm satélite A orbita com raio $r$ e outro B com raio $4r$, ao redor do mesmo planeta.\n\n- Velocidades: $v_{B} = v_{A}/\\sqrt{4} = v_{A}/2$.\n- Períodos: $T_{B} = T_{A} \\cdot 4^{3/2} = 8\\,T_{A}$.\n\n### Exemplo 4: período da Lua\n\nCom $r \\approx 3{,}84 \\times 10^{8}\\ \\mathrm{m}$:\n\n$$T = 2\\pi\\sqrt{\\frac{(3{,}84 \\times 10^{8})^{3}}{3{,}99 \\times 10^{14}}} \\approx 2{,}37 \\times 10^{6}\\ \\mathrm{s} \\approx 27{,}4\\ \\text{dias}$$\n\nMuito próximo do período sideral observado da Lua (cerca de 27,3 dias).\n\n## Aplicações práticas\n\n- **Satélites geoestacionários**: TV por assinatura, comunicações e meteorologia.\n- **Satélites de órbita baixa**: observação da Terra, internet por constelações de satélites, Estação Espacial.\n- **GPS** e sistemas semelhantes, em órbitas médias (cerca de $20\\,000\\ \\mathrm{km}$ de altitude).\n- **Lançamentos** perto do equador aproveitam a velocidade de rotação da Terra; por isso o Centro de Lançamento de Alcântara, no Maranhão, tem posição vantajosa.\n\n## Erros comuns\n\n- Dizer que não há gravidade na órbita da Estação Espacial.\n- Achar que satélites mais pesados precisam de mais velocidade para a mesma órbita.\n- Usar a altitude no lugar do raio da órbita.\n- Supor que satélites mais altos andam mais rápido.\n- Pensar que um geoestacionário pode ficar parado sobre qualquer ponto, inclusive fora do equador.\n\n## Pontos importantes para provas\n\n- Gravidade é a resultante centrípeta: $GM/r^{2} = v^{2}/r$.\n- Órbita mais alta: velocidade menor, período maior.\n- Imponderabilidade é queda livre, não ausência de gravidade.\n- Geoestacionário: plano do equador, período igual à rotação da Terra.\n\n## Em resumo\n\n- Satélite em órbita está em queda livre contínua.\n- $v = \\sqrt{GM/r}$ e $T = 2\\pi\\sqrt{r^{3}/(GM)}$, independentes da massa do satélite.\n- Geoestacionário a cerca de 35 800 km de altitude, sobre o equador.\n- Astronautas flutuam porque caem junto com a nave.\n- Velocidade de escape da Terra: cerca de 11,2 km/s.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.6: Satellites and Kepler's Laws: An Argument for Simplicity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.5: Newton's Universal Law of Gravitation.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 6.2: Centripetal Acceleration.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/6-2-centripetal-acceleration",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "e5d65d25-c4b5-40b9-8c2a-641f4c56e0bb",
+   "topic_key": "fisica.mecanica.gravitacao.satelites",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0020",
+   "slug": "fisica-termometria-dilatacao-calorimetria-e-propagacao",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Temperatura, dilatação, calorimetria, mudanças de estado e propagação do calor",
+   "body_md": "## Ideia central\n\n**Temperatura** mede o grau de agitação das partículas de um corpo; **calor** é a energia que passa de um corpo para outro **por causa** de uma diferença de temperatura. Ao receber ou perder calor, um corpo pode mudar de temperatura (calor **sensível**), mudar de estado físico (calor **latente**) e mudar de tamanho (**dilatação**). O calor se propaga por **condução**, **convecção** e **radiação**.\n\n## Explicação\n\n### Temperatura, calor e equilíbrio térmico\n\n- Calor flui espontaneamente do corpo de **maior** temperatura para o de **menor** temperatura, até o **equilíbrio térmico** (temperaturas iguais).\n- Um corpo não \"tem calor\": tem energia interna; calor é energia **em trânsito**.\n- **Lei zero da termodinâmica**: se A está em equilíbrio térmico com C, e B também, então A e B estão em equilíbrio entre si. É ela que permite usar termômetros.\n\n### Escalas termométricas\n\n| Ponto | Celsius | Fahrenheit | Kelvin |\n|---|---|---|---|\n| Fusão do gelo (1 atm) | 0 °C | 32 °F | 273 K |\n| Ebulição da água (1 atm) | 100 °C | 212 °F | 373 K |\n\nConversão entre leituras:\n\n$$\\frac{T_{C}}{5} = \\frac{T_{F} - 32}{9} = \\frac{T_{K} - 273}{5}$$\n\nPara **variações** de temperatura: $\\Delta T_{C} = \\Delta T_{K}$ e $\\Delta T_{F} = 1{,}8\\,\\Delta T_{C}$. O **zero absoluto** (0 K, cerca de $-273{,}15\\ ^\\circ\\mathrm{C}$) é o limite inferior de temperatura. A escala Kelvin é a do SI e não usa o símbolo de grau. (O valor exato da conversão é $T_{K} = T_{C} + 273{,}15$; o 273 é um arredondamento usual.)\n\n### Dilatação térmica\n\nNa maioria dos materiais, o aumento de temperatura afasta as partículas e o corpo se expande:\n\n$$\\Delta L = L_{0}\\,\\alpha\\,\\Delta T \\qquad \\Delta A = A_{0}\\,\\beta\\,\\Delta T \\qquad \\Delta V = V_{0}\\,\\gamma\\,\\Delta T$$\n\ncom $\\beta \\approx 2\\alpha$ e $\\gamma \\approx 3\\alpha$ para sólidos isotrópicos. Para ferro ou aço, $\\alpha \\approx 12 \\times 10^{-6}\\ ^\\circ\\mathrm{C}^{-1}$. Furos em placas **aumentam** com o aquecimento, como se fossem do próprio material.\n\nEm líquidos, o recipiente também dilata; o que se observa ao transbordar é a **dilatação aparente** (a do líquido menos a do recipiente).\n\n**Comportamento anômalo da água**: entre $0\\ ^\\circ\\mathrm{C}$ e $4\\ ^\\circ\\mathrm{C}$, a água **contrai** ao ser aquecida; sua densidade é máxima perto de $4\\ ^\\circ\\mathrm{C}$. Por isso lagos congelam de cima para baixo, e a água no fundo fica líquida, a cerca de $4\\ ^\\circ\\mathrm{C}$, permitindo a vida aquática.\n\n### Calor sensível\n\n$$Q = m\\,c\\,\\Delta T$$\n\n- $c$: **calor específico**, característico da substância (água: cerca de $1\\ \\mathrm{cal/(g \\cdot ^\\circ C)}$ ou $4186\\ \\mathrm{J/(kg \\cdot ^\\circ C)}$, um dos maiores entre substâncias comuns).\n- $C = mc$: **capacidade térmica** do corpo.\n- $1\\ \\mathrm{cal} \\approx 4{,}19\\ \\mathrm{J}$.\n\nO alto calor específico da água explica por que regiões litorâneas têm temperaturas mais amenas que regiões continentais.\n\n### Calor latente e mudanças de estado\n\nDurante uma mudança de estado, sob pressão constante, a temperatura **não varia**: toda a energia vai para a mudança.\n\n$$Q = m\\,L$$\n\nPara a água a 1 atm: fusão $L_{f} \\approx 334\\ \\mathrm{kJ/kg}$ (cerca de $80\\ \\mathrm{cal/g}$); vaporização $L_{v} \\approx 2256\\ \\mathrm{kJ/kg}$ (cerca de $540\\ \\mathrm{cal/g}$). $L$ é positivo para fusão e vaporização (absorve calor) e as mudanças inversas liberam a mesma quantidade.\n\nAs temperaturas de mudança dependem da **pressão**: na panela de pressão, a água ferve acima de $100\\ ^\\circ\\mathrm{C}$ e cozinha mais rápido; em altitudes elevadas, ferve abaixo de $100\\ ^\\circ\\mathrm{C}$.\n\n### Trocas de calor\n\nEm um sistema **isolado** (calorímetro ideal), a soma dos calores trocados é zero:\n\n$$\\sum Q = 0$$\n\ncom calor recebido positivo e cedido negativo.\n\n### Propagação do calor\n\n| Processo | Como ocorre | Exemplos |\n|---|---|---|\n| Condução | de partícula a partícula, sem transporte de matéria; predomina em sólidos | cabo de panela metálica esquenta; metal \"parece\" mais frio que madeira à mesma temperatura |\n| Convecção | movimento do próprio fluido (quente sobe, frio desce) | congelador no alto da geladeira; ar-condicionado no alto da parede; brisas marítima e terrestre |\n| Radiação | ondas eletromagnéticas (principalmente infravermelho); ocorre até no vácuo | calor do Sol; estufas; garrafa térmica com paredes espelhadas |\n\nA garrafa térmica combate os três: vácuo entre as paredes (condução e convecção) e superfícies espelhadas (radiação).\n\n### Condições de validade\n\n- $Q = mc\\Delta T$ supõe $c$ constante no intervalo de temperatura e **nenhuma** mudança de estado nesse intervalo; quando há mudança de estado, calcule por etapas.\n- As fórmulas de dilatação são lineares e valem para variações de temperatura moderadas; $\\beta \\approx 2\\alpha$ e $\\gamma \\approx 3\\alpha$ são aproximações para dilatações pequenas em materiais isotrópicos.\n- \"Sistema isolado\" é uma idealização: calorímetros reais trocam algum calor com o ambiente e também absorvem calor (têm capacidade térmica própria).\n- Os valores de $L$ citados valem a 1 atm.\n\n## Fórmulas e unidades\n\n| Grandeza | Expressão | Unidade |\n|---|---|---|\n| Conversão | $T_{C}/5 = (T_{F} - 32)/9 = (T_{K} - 273)/5$ | |\n| Dilatação linear | $\\Delta L = L_{0}\\alpha\\Delta T$ | m |\n| Calor sensível | $Q = mc\\Delta T$ | J ou cal |\n| Calor latente | $Q = mL$ | J ou cal |\n| Trocas em sistema isolado | $\\sum Q = 0$ | |\n\n## Exemplo resolvido\n\n### Exemplo 1: conversão\n\nUm termômetro marca $104\\ ^\\circ\\mathrm{F}$. Em Celsius: $\\dfrac{T_{C}}{5} = \\dfrac{104 - 32}{9} = 8$, logo $T_{C} = 40\\ ^\\circ\\mathrm{C}$ (febre alta). Em kelvin: $313\\ \\mathrm{K}$.\n\n### Exemplo 2: trilho de aço\n\nUm trilho de $30\\ \\mathrm{m}$ sofre aumento de temperatura de $40\\ ^\\circ\\mathrm{C}$ ($\\alpha = 12 \\times 10^{-6}\\ ^\\circ\\mathrm{C}^{-1}$):\n\n$$\\Delta L = 30 \\cdot 12 \\times 10^{-6} \\cdot 40 = 0{,}0144\\ \\mathrm{m} = 14{,}4\\ \\mathrm{mm}$$\n\nPor isso há folgas entre trilhos e juntas de dilatação em pontes.\n\n### Exemplo 3: aquecendo água\n\nQuanto calor para levar $2\\ \\mathrm{kg}$ de água de $20\\ ^\\circ\\mathrm{C}$ a $100\\ ^\\circ\\mathrm{C}$ (sem ferver)?\n\n$$Q = 2 \\cdot 4186 \\cdot 80 \\approx 6{,}7 \\times 10^{5}\\ \\mathrm{J}$$\n\nPara vaporizar toda essa água a $100\\ ^\\circ\\mathrm{C}$, seriam necessários mais $2 \\cdot 2256 = 4512\\ \\mathrm{kJ}$, quase sete vezes mais.\n\n### Exemplo 4: mistura de águas\n\nMisturam-se $200\\ \\mathrm{g}$ de água a $80\\ ^\\circ\\mathrm{C}$ com $300\\ \\mathrm{g}$ a $20\\ ^\\circ\\mathrm{C}$, num recipiente isolado de capacidade térmica desprezível.\n\n$$200 \\cdot 1 \\cdot (T - 80) + 300 \\cdot 1 \\cdot (T - 20) = 0 \\Rightarrow 500T = 22\\,000 \\Rightarrow T = 44\\ ^\\circ\\mathrm{C}$$\n\n### Exemplo 5: gelo derretendo\n\nPara derreter $100\\ \\mathrm{g}$ de gelo a $0\\ ^\\circ\\mathrm{C}$: $Q = 100 \\cdot 80 = 8000\\ \\mathrm{cal}$ (cerca de $33{,}4\\ \\mathrm{kJ}$). Se esse gelo for colocado em $200\\ \\mathrm{g}$ de água a $30\\ ^\\circ\\mathrm{C}$, a água pode ceder no máximo $200 \\cdot 30 = 6000\\ \\mathrm{cal}$ até chegar a $0\\ ^\\circ\\mathrm{C}$: não basta. O equilíbrio é $0\\ ^\\circ\\mathrm{C}$, com $\\dfrac{6000}{80} = 75\\ \\mathrm{g}$ de gelo derretidos e $25\\ \\mathrm{g}$ restantes.\n\n## Aplicações práticas\n\n- Juntas de dilatação em pontes, calçadas e trilhos; lâminas bimetálicas em termostatos e disjuntores.\n- Panelas de pressão; cozimento em altitudes elevadas.\n- Isolamento térmico de casas, garrafas térmicas e roupas de frio.\n- Brisas marítimas e terrestres, clima de regiões litorâneas.\n- Suor: a evaporação retira calor latente da pele.\n\n## Erros comuns\n\n- Confundir calor com temperatura.\n- Achar que a temperatura sobe durante a fusão ou a ebulição a pressão constante.\n- Dizer que um furo numa placa diminui com o aquecimento.\n- Converter variações de temperatura com a fórmula de leituras (somando 32 ou 273).\n- Supor que o metal \"está mais frio\" que a madeira no mesmo ambiente; ele só conduz calor mais rápido para fora da mão.\n- Resolver misturas com gelo sem verificar se há calor suficiente para derretê-lo todo.\n\n## Pontos importantes para provas\n\n- Alto calor específico da água: clima litorâneo, uso em radiadores e bolsas térmicas.\n- Anomalia da água: lagos congelam por cima; garrafas de vidro cheias estouram no congelador.\n- Processos de propagação em geladeiras, estufas, garrafas térmicas e brisas.\n- Trocas de calor: some os calores e iguale a zero; trate mudanças de estado por etapas.\n\n## Em resumo\n\n- Calor é energia em trânsito por diferença de temperatura; equilíbrio térmico iguala temperaturas.\n- $T_{C}/5 = (T_{F} - 32)/9 = (T_{K} - 273)/5$.\n- Dilatação: $\\Delta L = L_{0}\\alpha\\Delta T$; água é anômala entre 0 °C e 4 °C.\n- $Q = mc\\Delta T$ (sensível) e $Q = mL$ (latente); $\\sum Q = 0$ em sistema isolado.\n- Condução, convecção e radiação.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.1: Temperature.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-1-temperature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.2: Thermal Expansion of Solids and Liquids.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.2: Temperature Change and Heat Capacity.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.3: Phase Change and Latent Heat.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 14.5: Conduction.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/14-5-conduction",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 8,
+   "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+   "topic_key": "fisica.termologia.calor",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TF01-fisica-0021",
+   "slug": "fisica-gases-ideais-e-leis-da-termodinamica",
+   "subject": "fisica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gases ideais e leis da Termodinâmica: trabalho, energia interna e máquinas térmicas",
+   "body_md": "## Ideia central\n\nUm **gás ideal** é descrito por três variáveis de estado, pressão, volume e temperatura absoluta, ligadas pela equação de Clapeyron $pV = nRT$. A **Termodinâmica** estuda as trocas de energia desse gás: pela **primeira lei**, o calor recebido se divide entre aumento de energia interna e trabalho realizado ($\\Delta U = Q - W$); pela **segunda lei**, nenhuma máquina térmica transforma todo o calor recebido em trabalho, e o rendimento máximo possível é o da máquina de **Carnot**.\n\n## Explicação\n\n### Variáveis de estado e equação de Clapeyron\n\n$$p \\cdot V = n \\cdot R \\cdot T$$\n\n- $p$: pressão (Pa); $V$: volume ($\\mathrm{m^{3}}$); $n$: número de mols; $T$: temperatura **absoluta** (K).\n- $R \\approx 8{,}31\\ \\mathrm{J/(mol \\cdot K)}$ (ou $0{,}082\\ \\mathrm{atm \\cdot L/(mol \\cdot K)}$).\n\nPara uma quantidade fixa de gás:\n\n$$\\frac{p_{1}V_{1}}{T_{1}} = \\frac{p_{2}V_{2}}{T_{2}}$$\n\n### Transformações gasosas\n\n| Transformação | Constante | Relação | Gráfico $p \\times V$ |\n|---|---|---|---|\n| Isotérmica (Boyle) | $T$ | $pV$ = constante | hipérbole |\n| Isobárica (Charles e Gay-Lussac) | $p$ | $V/T$ = constante | segmento horizontal |\n| Isocórica ou isovolumétrica | $V$ | $p/T$ = constante | segmento vertical |\n| Adiabática | sem troca de calor | $p$, $V$ e $T$ variam | curva mais inclinada que a isotérmica |\n\n### Trabalho de um gás\n\nQuando o gás se expande, empurra as paredes e **realiza** trabalho. Na transformação isobárica:\n\n$$W = p \\cdot \\Delta V$$\n\nEm geral, o trabalho é a **área sob a curva** no diagrama $p \\times V$. Expansão: $W > 0$ (o gás realiza trabalho); compressão: $W < 0$ (o trabalho é realizado sobre o gás); volume constante: $W = 0$. Em um **ciclo**, o trabalho total é a área interna do ciclo.\n\n### Energia interna\n\nA energia interna de um gás ideal depende **só da temperatura**. Para gás ideal **monoatômico**:\n\n$$U = \\frac{3}{2}\\,n\\,R\\,T$$\n\nLogo, em uma transformação isotérmica, $\\Delta U = 0$.\n\n### Primeira lei da Termodinâmica\n\n$$\\Delta U = Q - W$$\n\ncom a convenção: $Q > 0$ quando o gás **recebe** calor; $W > 0$ quando o gás **realiza** trabalho. É a conservação da energia aplicada a sistemas térmicos. Casos particulares:\n\n| Transformação | Consequência |\n|---|---|\n| Isotérmica | $\\Delta U = 0 \\Rightarrow Q = W$ |\n| Isocórica | $W = 0 \\Rightarrow \\Delta U = Q$ |\n| Adiabática | $Q = 0 \\Rightarrow \\Delta U = -W$: expansão esfria, compressão aquece |\n| Ciclo completo | $\\Delta U = 0 \\Rightarrow Q_{total} = W_{total}$ |\n\nAlguns livros usam a convenção oposta para o trabalho ($W$ realizado **sobre** o gás), escrevendo $\\Delta U = Q + W$; o importante é manter uma só convenção em todo o problema.\n\n### Segunda lei e máquinas térmicas\n\n**Enunciado de Clausius**: o calor não passa espontaneamente de um corpo frio para um corpo quente; geladeiras e aparelhos de ar-condicionado precisam de trabalho externo para isso.\n\n**Enunciado de Kelvin-Planck**: nenhuma máquina operando em ciclos transforma integralmente calor em trabalho; parte do calor recebido da fonte quente precisa ser rejeitada para uma fonte fria.\n\nPara uma máquina térmica que recebe $Q_{q}$ da fonte quente e rejeita $Q_{f}$ para a fria (em módulo):\n\n$$W = Q_{q} - Q_{f} \\qquad \\eta = \\frac{W}{Q_{q}} = 1 - \\frac{Q_{f}}{Q_{q}}$$\n\n### Ciclo de Carnot\n\nÉ o ciclo ideal, reversível, formado por duas isotérmicas e duas adiabáticas. Seu rendimento é o **máximo possível** entre duas fontes de temperaturas $T_{q}$ e $T_{f}$ (em kelvin):\n\n$$\\eta_{Carnot} = 1 - \\frac{T_{f}}{T_{q}}$$\n\nNenhuma máquina real atinge esse valor (há atrito, perdas de calor e processos irreversíveis), e ele nunca chega a 100%, pois isso exigiria $T_{f} = 0\\ \\mathrm{K}$.\n\n### Condições de validade\n\n- **Gás ideal**: boa aproximação para gases reais em pressões baixas e temperaturas bem acima da liquefação; falha perto da condensação e em pressões muito altas.\n- **Temperatura sempre em kelvin** nas equações dos gases e no rendimento de Carnot.\n- $W = p\\Delta V$ só para pressão constante; nos demais casos, use a área do gráfico.\n- As fórmulas de transformação supõem processos lentos (quase estáticos), em que o gás passa por estados de equilíbrio.\n- $U = \\frac{3}{2}nRT$ é para gás monoatômico; para moléculas diatômicas, o fator é maior.\n\n## Fórmulas e unidades\n\n| Relação | Expressão |\n|---|---|\n| Clapeyron | $pV = nRT$, $R \\approx 8{,}31\\ \\mathrm{J/(mol \\cdot K)}$ |\n| Gás com quantidade fixa | $p_{1}V_{1}/T_{1} = p_{2}V_{2}/T_{2}$ |\n| Trabalho isobárico | $W = p\\Delta V$ |\n| Primeira lei | $\\Delta U = Q - W$ |\n| Rendimento | $\\eta = W/Q_{q} = 1 - Q_{f}/Q_{q}$ |\n| Carnot | $\\eta = 1 - T_{f}/T_{q}$ (kelvin) |\n\n## Exemplo resolvido\n\n### Exemplo 1: pneu aquecido\n\nUm pneu tem pressão **absoluta** de $3{,}0\\ \\mathrm{atm}$ a $27\\ ^\\circ\\mathrm{C}$ e, após rodar, chega a $57\\ ^\\circ\\mathrm{C}$, com volume praticamente constante.\n\n1. Temperaturas absolutas: $300\\ \\mathrm{K}$ e $330\\ \\mathrm{K}$.\n2. Isocórica: $\\dfrac{p_{2}}{330} = \\dfrac{3{,}0}{300}$, então $p_{2} = 3{,}3\\ \\mathrm{atm}$.\n3. Atenção: calibradores de posto medem a pressão **manométrica** (acima da atmosférica). Para usar as leis dos gases, some a pressão atmosférica antes de calcular.\n\n### Exemplo 2: volume de um mol\n\nUm mol de gás ideal a $273\\ \\mathrm{K}$ e $1\\ \\mathrm{atm}$:\n\n$$V = \\frac{nRT}{p} = \\frac{1 \\cdot 0{,}082 \\cdot 273}{1} \\approx 22{,}4\\ \\mathrm{L}$$\n\n### Exemplo 3: primeira lei\n\nUm gás recebe $1500\\ \\mathrm{J}$ de calor e se expande a pressão constante de $2 \\times 10^{5}\\ \\mathrm{Pa}$, aumentando o volume em $3 \\times 10^{-3}\\ \\mathrm{m^{3}}$.\n\n1. $W = 2 \\times 10^{5} \\cdot 3 \\times 10^{-3} = 600\\ \\mathrm{J}$.\n2. $\\Delta U = 1500 - 600 = 900\\ \\mathrm{J}$: a temperatura do gás aumentou.\n\n### Exemplo 4: compressão adiabática\n\nAo encher um pneu de bicicleta rapidamente, realiza-se $200\\ \\mathrm{J}$ de trabalho sobre o ar ($W = -200\\ \\mathrm{J}$) sem tempo para trocar calor ($Q = 0$). Então $\\Delta U = 0 - (-200) = +200\\ \\mathrm{J}$: o ar e a bomba esquentam.\n\n### Exemplo 5: rendimento de uma máquina\n\nUma máquina recebe $1000\\ \\mathrm{J}$ por ciclo e rejeita $700\\ \\mathrm{J}$.\n\n1. $W = 300\\ \\mathrm{J}$; $\\eta = 30\\%$.\n2. Se as fontes estão a $527\\ ^\\circ\\mathrm{C}$ ($800\\ \\mathrm{K}$) e $27\\ ^\\circ\\mathrm{C}$ ($300\\ \\mathrm{K}$), o limite de Carnot é $1 - \\dfrac{300}{800} = 62{,}5\\%$.\n3. Um inventor que afirme obter $70\\%$ entre essas fontes está propondo algo impossível.\n\n## Aplicações práticas\n\n- Motores de carro, usinas termelétricas e nucleares são máquinas térmicas limitadas pela segunda lei.\n- Geladeiras e ar-condicionado usam trabalho para retirar calor do ambiente frio.\n- Pneus e botijões: pressão sobe com a temperatura a volume constante.\n- Aerossóis esfriam ao serem usados (expansão rápida, aproximadamente adiabática).\n- Nuvens se formam quando o ar sobe, se expande e esfria.\n\n## Erros comuns\n\n- Usar temperatura em graus Celsius em $pV = nRT$ ou no rendimento de Carnot.\n- Achar que em uma isotérmica não há troca de calor (há; o que não muda é a energia interna).\n- Confundir adiabática (sem troca de calor) com isotérmica.\n- Misturar convenções de sinal do trabalho.\n- Pensar que uma máquina perfeita poderia ter rendimento de 100%.\n- Usar pressão manométrica nas leis dos gases.\n\n## Pontos importantes para provas\n\n- Diagramas $p \\times V$: área é trabalho; ciclo horário é motor.\n- Primeira lei em cada transformação típica (tabela acima).\n- Carnot: limite teórico, sempre menor que 1, com temperaturas em kelvin.\n- O ENEM explora rendimento de motores, usinas e geladeiras com contexto energético.\n\n## Em resumo\n\n- $pV = nRT$, com $T$ em kelvin; $p_{1}V_{1}/T_{1} = p_{2}V_{2}/T_{2}$.\n- Trabalho do gás: área sob a curva $p \\times V$; isobárica: $W = p\\Delta V$.\n- Energia interna do gás ideal depende só de $T$.\n- Primeira lei: $\\Delta U = Q - W$.\n- Segunda lei: calor não vai sozinho do frio para o quente; $\\eta \\leq 1 - T_{f}/T_{q}$.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 13.3: The Ideal Gas Law.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.1: The First Law of Thermodynamics.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.2: The First Law of Thermodynamics and Some Simple Processes.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "OpenStax — College Physics 2e (Urone, Hinrichs et al.), livro aberto",
+     "citation": "Seção 15.4: Carnot's Perfect Heat Engine: The Second Law of Thermodynamics Restated.",
+     "url": "https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "pagina aberta e titulo da secao conferido",
+      "situacao": "url ativa"
+     }
+    },
+    {
+     "source": "INEP — Matrizes de Referência do ENEM",
+     "citation": "Anexo: objetos de conhecimento associados às Matrizes de Referência, Ciências da Natureza (Física).",
+     "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "type": "curricular",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "documento localizado por busca; leitura direta do PDF bloqueada no acesso automatizado",
+      "situacao": "url localizada"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+   "topic_key": "fisica.termologia.termodinamica",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
