@@ -8,6 +8,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/features/legal/content_licenses.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/utils/external_link.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
@@ -147,6 +148,23 @@ class _PrivacyPageState extends State<PrivacyPage> {
                               ),
                             ),
                             onTap: () => openExternalLink(context, _privacyUrl),
+                          ),
+                          ListTile(
+                            leading: const Icon(Icons.copyright_outlined),
+                            title: Text(
+                              t(
+                                'Créditos e licenças',
+                                'Credits and licenses',
+                                'Créditos y licencias',
+                              ),
+                            ),
+                            onTap: () {
+                              registerContentLicenses();
+                              showLicensePage(
+                                context: context,
+                                applicationName: 'AprovAura',
+                              );
+                            },
                           ),
                           for (final d in _pending)
                             Card(

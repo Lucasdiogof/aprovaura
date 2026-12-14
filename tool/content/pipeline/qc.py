@@ -10,7 +10,10 @@ ESTADOS = ("rascunho", "aguardando_revisao", "em_revisao", "aprovada_validacao_a
            "revisao_especializada_pendente", "rejeitada", "desatualizada", "publicavel", "bloqueado_infra")
 CATEGORIAS = ("enem", "vestibular", "concurso")
 DIFICULDADES = ("facil", "medio", "dificil")
-ORIGENS = ("autoral", "autoral_baseada_em_referencias", "oficial_autorizada")
+ORIGENS = ("autoral", "autoral_baseada_em_referencias", "oficial_autorizada", "licenciada_aberta")
+FONTE_LICENCIADA_CAMPOS = ("source_id", "source_version", "source_locale", "source_item_id", "license", "attribution")
+ENUNCIADO_MIN = 40  # abaixo disto o enunciado só passa se a revisão confirmar que é completo (nunca enchimento artificial)
+ENUNCIADO_MIN_ABSOLUTO = 12
 # Matérias cujo conteúdo é normativo: exigem referência verificável (artigo/dispositivo) e data de referência.
 NORMATIVAS = {"dir_constitucional", "dir_administrativo", "dir_penal", "dir_proc_penal", "dir_civil", "dir_proc_civil",
               "dir_tributario", "dir_trabalho", "dir_proc_trabalho", "dir_eleitoral", "dir_ambiental", "dir_empresarial",
@@ -104,7 +107,14 @@ def estrutura(q, mats=None, fontes=None):
     else:
         if len({re.sub(r"\s+", " ", a.strip().lower()).rstrip(".;") for a in alts}) != 4: e.append("alternativas_duplicadas")
         if not isinstance(q["gabarito"], int) or isinstance(q["gabarito"], bool) or not 0 <= q["gabarito"] < 4: e.append("gabarito_fora_do_intervalo")
-    if len(q["enunciado"]) < 40: e.append("enunciado_curto")
+    if len(q["enunciado"]) < ENUNCIADO_MIN_ABSOLUTO: e.append("enunciado_curto")
+    elif len(q["enunciado"]) < ENUNCIADO_MIN: w.append("enunciado_curto:confirmar_completude_na_revisao")
+    if q["origem"] == "licenciada_aberta":
+        fl = q.get("fonte_licenciada") or {}
+        faltam = [k for k in FONTE_LICENCIADA_CAMPOS if not fl.get(k)]
+        if faltam: e.append("licenciada_sem_proveniencia:" + ",".join(faltam))
+        if fl.get("is_official_exam") is not False: e.append("licenciada_deve_declarar_nao_oficial")
+        if fl.get("source_locale") and fl.get("source_locale") != q.get("idioma", "pt-BR"): e.append("licenciada_idioma_divergente")
     if len(q["explicacao"]) < 200: e.append("explicacao_curta")
     texto = " ".join([q["enunciado"], q["explicacao"]] + [str(a) for a in alts if isinstance(a, str)])
     for p in PROIBIDOS:
