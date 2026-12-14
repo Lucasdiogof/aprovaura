@@ -143,68 +143,98 @@ class _Body extends StatelessWidget {
     final pending = loaded?.pendingErrorsCount;
     final focus = list._focus(pending, cards);
 
-    final String? cardStatus = switch (cards) {
-      FlashcardHomeLoaded(:final published, :final due) =>
-        published == 0
-            ? home.flashcardsSoon
-            : due > 0
-            ? home.flashcardsDue(due)
-            : home.flashcardsUpToDate,
-      _ => null,
+    VoidCallback go(PracticeOption o) =>
+        () => list._open(context, o, activeMockExam);
+
+    final hero = switch (focus) {
+      PracticeFocus.errors => PracticeHero(
+        icon: Icons.published_with_changes_rounded,
+        eyebrow: PracticeOption.reviewMistakes.title(language),
+        value: pending,
+        unit: home.errorsUnit(pending ?? 0),
+        body: home.errorsTagline,
+        cta: home.reviewNow,
+        onTap: go(PracticeOption.reviewMistakes),
+      ),
+      PracticeFocus.flashcards => PracticeHero(
+        icon: Icons.style_rounded,
+        eyebrow: PracticeOption.flashcards.title(language),
+        value: cards is FlashcardHomeLoaded ? cards.due : 0,
+        unit: home.flashcardsUnit(cards is FlashcardHomeLoaded ? cards.due : 0),
+        body: home.flashcardsTagline,
+        cta: home.reviewNow,
+        onTap: go(PracticeOption.flashcards),
+      ),
+      PracticeFocus.quick => PracticeHero(
+        icon: Icons.bolt_rounded,
+        eyebrow: PracticeOption.quickPractice.title(language),
+        title: home.quickTitle,
+        body: home.quickBody,
+        cta: home.quickCta,
+        onTap: go(PracticeOption.quickPractice),
+      ),
     };
 
-    final errors = ErrorsBanner(
-      title: PracticeOption.reviewMistakes.title(language),
-      tagline: home.errorsTagline,
-      count: pending,
-      unit: pending == null ? null : home.errorsUnit(pending),
-      allClearTitle: home.errorsAllClear,
-      allClearBody: home.errorsAllClearBody,
-      focused: focus == PracticeFocus.errors,
-      onTap: () =>
-          list._open(context, PracticeOption.reviewMistakes, activeMockExam),
-    );
-    final flashcards = FlashcardsBanner(
-      title: PracticeOption.flashcards.title(language),
-      tagline: home.flashcardsTagline,
-      loading: cards is FlashcardHomeLoading,
-      status: cardStatus,
-      highlight: cards is FlashcardHomeLoaded && cards.due > 0,
-      focused: focus == PracticeFocus.flashcards,
-      onTap: () =>
-          list._open(context, PracticeOption.flashcards, activeMockExam),
-    );
-    final wide = MediaQuery.sizeOf(context).width >= 720;
+    final tiles = <PracticeFocus, Widget>{
+      PracticeFocus.quick: PracticeTile(
+        icon: Icons.bolt_rounded,
+        title: PracticeOption.quickPractice.title(language),
+        subtitle: home.quickShort,
+        onTap: go(PracticeOption.quickPractice),
+      ),
+      PracticeFocus.errors: PracticeTile(
+        icon: Icons.published_with_changes_rounded,
+        title: PracticeOption.reviewMistakes.title(language),
+        subtitle: switch (pending) {
+          null => home.errorsTagline,
+          0 => home.errorsAllClear,
+          final n => home.errorsShort(n),
+        },
+        onTap: go(PracticeOption.reviewMistakes),
+      ),
+      PracticeFocus.flashcards: PracticeTile(
+        icon: Icons.style_rounded,
+        title: PracticeOption.flashcards.title(language),
+        subtitle: switch (cards) {
+          FlashcardHomeLoaded(published: > 0, :final due) =>
+            due > 0 ? home.flashcardsDueShort(due) : home.flashcardsUpToDate,
+          _ => home.flashcardsSpaced,
+        },
+        onTap: go(PracticeOption.flashcards),
+      ),
+    };
+    final secondary = [
+      for (final f in PracticeFocus.values)
+        if (f != focus && !(f == PracticeFocus.errors && pending == 0))
+          tiles[f]!,
+    ];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        PracticeHeroCard(
-          title: PracticeOption.quickPractice.title(language),
-          body: home.quickBody,
-          cta: home.quickCta,
-          onTap: () =>
-              list._open(context, PracticeOption.quickPractice, activeMockExam),
+        AnimatedSize(
+          duration: const Duration(milliseconds: 220),
+          alignment: Alignment.topCenter,
+          child: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 220),
+            child: KeyedSubtree(key: ValueKey(focus), child: hero),
+          ),
         ),
-        const SizedBox(height: 14),
-        if (wide)
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Expanded(child: errors),
-                const SizedBox(width: 14),
-                Expanded(child: flashcards),
+        const SizedBox(height: 12),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (var i = 0; i < secondary.length; i++) ...[
+                if (i > 0) const SizedBox(width: 12),
+                Expanded(child: secondary[i]),
               ],
-            ),
-          )
-        else ...[
-          errors,
-          const SizedBox(height: 14),
-          flashcards,
-        ],
-        const SizedBox(height: 14),
-        MockExamCard(
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+        PracticeRow(
+          icon: Icons.fact_check_outlined,
           title: activeMockExam != null
               ? mockExamStrings.continueTitle
               : PracticeOption.mockExam.title(language),
@@ -215,8 +245,7 @@ class _Body extends StatelessWidget {
             ),
             null => PracticeOption.mockExam.description(language),
           },
-          onTap: () =>
-              list._open(context, PracticeOption.mockExam, activeMockExam),
+          onTap: go(PracticeOption.mockExam),
         ),
         if (activeMockExam != null)
           Align(
@@ -228,14 +257,13 @@ class _Body extends StatelessWidget {
               label: Text(mockExamStrings.buildAnotherButton),
             ),
           ),
-        const SizedBox(height: 10),
-        FavoritesCard(
+        const SizedBox(height: 12),
+        FavoritesRow(
           title: home.favoritesTitle,
           subtitle: loaded?.favoritesCount == null
               ? home.favoritesBody
               : home.favoritesCount(loaded!.favoritesCount!),
-          onTap: () =>
-              list._open(context, PracticeOption.favorites, activeMockExam),
+          onTap: go(PracticeOption.favorites),
         ),
       ],
     );

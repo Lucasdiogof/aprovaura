@@ -35,9 +35,15 @@ class StreakCard extends StatelessWidget {
           Container(
             width: 40,
             height: 40,
+            clipBehavior: Clip.antiAlias,
             decoration: BoxDecoration(
               color: context.colors.surface,
               shape: BoxShape.circle,
+              border: streakDays > 0
+                  ? Border.all(
+                      color: const Color(0xFFE8763D).withValues(alpha: .45),
+                    )
+                  : null,
             ),
             alignment: Alignment.center,
             // A dead streak gets a still flame: nothing to celebrate yet.
@@ -58,7 +64,7 @@ class StreakCard extends StatelessWidget {
                 ),
                 Text(
                   activeToday
-                      ? strings.streakDoneTodaySubtitle
+                      ? strings.streakDoneTodaySubtitle(streakDays)
                       : strings.streakSubtitle,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,

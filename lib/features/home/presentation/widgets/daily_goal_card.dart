@@ -68,16 +68,25 @@ class DailyGoalCard extends StatelessWidget {
               ),
             ),
             const SizedBox(height: AppSpacing.sm),
-            // Always the real count against the target, even past it
-            // ("14 / 10"): nothing is capped but the bar.
+            // Pending: count against the target. Done: the real count of the
+            // day alone ("49 questões hoje"), the target as a quiet line.
             Text(
-              strings.dailyGoalProgress(goal.answered, goal.target),
+              done
+                  ? strings.dailyGoalDoneCount(goal.answered)
+                  : strings.dailyGoalProgress(goal.answered, goal.target),
               style: TextStyle(
                 fontWeight: FontWeight.w800,
                 fontSize: 20,
                 color: colors.textPrimary,
               ),
             ),
+            if (done) ...[
+              const SizedBox(height: 2),
+              Text(
+                strings.dailyGoalTargetLine(goal.target),
+                style: TextStyle(fontSize: 13, color: colors.textSecondary),
+              ),
+            ],
             if (goal.isExceeded) ...[
               const SizedBox(height: 2),
               Text(

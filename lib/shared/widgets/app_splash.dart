@@ -78,11 +78,11 @@ const _palette = [_violet, _cyan, _white];
 final _stars = () {
   final r = math.Random(7);
   return [
-    for (var i = 0; i < 44; i++)
+    for (var i = 0; i < 16; i++)
       _Star(
         r.nextDouble(),
         r.nextDouble(),
-        2.5 + r.nextDouble() * 5.5,
+        2.5 + r.nextDouble() * 3.5,
         r.nextDouble(),
         _palette[r.nextInt(3)],
       ),

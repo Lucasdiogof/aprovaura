@@ -22,7 +22,14 @@ class PracticeHomeStrings {
     'Mixed questions to train in just a few minutes.',
     'Preguntas variadas para entrenar en pocos minutos.',
   );
+  String get quickShort => _t(
+    'Questões variadas em minutos',
+    'Mixed questions in minutes',
+    'Preguntas variadas en minutos',
+  );
+  String get quickTitle => _t('Treine agora', 'Train now', 'Entrena ahora');
   String get quickCta => _t('Começar', 'Start', 'Empezar');
+  String get reviewNow => _t('Revisar agora', 'Review now', 'Repasar ahora');
 
   String get errorsTagline => _t(
     'Transforme seus erros em aprendizado.',
@@ -31,37 +38,33 @@ class PracticeHomeStrings {
   );
   String get errorsAllClear =>
       _t('Tudo em dia', 'All caught up', 'Todo al día');
-  String get errorsAllClearBody => _t(
-    'Nenhum erro pendente. Continue assim!',
-    'No mistakes pending. Keep it up!',
-    'Ningún error pendiente. ¡Sigue así!',
-  );
   String errorsUnit(int n) => _t(
     n == 1 ? 'questão para revisar' : 'questões para revisar',
     n == 1 ? 'question to review' : 'questions to review',
     n == 1 ? 'pregunta para revisar' : 'preguntas para revisar',
   );
+  String errorsShort(int n) =>
+      _t('$n para revisar', '$n to review', '$n para repasar');
 
   String get flashcardsTagline => _t(
     'Revisão espaçada: o app lembra você na hora certa.',
     'Spaced repetition: the app reminds you at the right time.',
     'Repaso espaciado: la app te avisa en el momento justo.',
   );
-  String flashcardsDue(int n) => _t(
-    n == 1 ? '1 cartão para revisar hoje' : '$n cartões para revisar hoje',
-    n == 1 ? '1 card to review today' : '$n cards to review today',
-    n == 1 ? '1 tarjeta para repasar hoy' : '$n tarjetas para repasar hoy',
+  String get flashcardsSpaced => _t(
+    'Memorize com revisão espaçada',
+    'Memorize with spaced repetition',
+    'Memoriza con repaso espaciado',
   );
-  String get flashcardsUpToDate => _t(
-    'Revisões de hoje em dia',
-    'Today’s reviews are done',
-    'Repasos de hoy al día',
+  String flashcardsUnit(int n) => _t(
+    n == 1 ? 'cartão para revisar hoje' : 'cartões para revisar hoje',
+    n == 1 ? 'card to review today' : 'cards to review today',
+    n == 1 ? 'tarjeta para repasar hoy' : 'tarjetas para repasar hoy',
   );
-  String get flashcardsSoon => _t(
-    'Novos cartões chegando em breve',
-    'New cards coming soon',
-    'Nuevas tarjetas muy pronto',
-  );
+  String flashcardsDueShort(int n) =>
+      _t('$n para revisar hoje', '$n to review today', '$n para repasar hoy');
+  String get flashcardsUpToDate =>
+      _t('Revisões em dia', 'Reviews up to date', 'Repasos al día');
 
   String get favoritesTitle => _t('Favoritos', 'Favorites', 'Favoritos');
   String favoritesCount(int n) => _t(

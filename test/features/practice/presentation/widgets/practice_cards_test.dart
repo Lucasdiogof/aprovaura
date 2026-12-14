@@ -5,37 +5,56 @@ import 'package:aura/features/practice/presentation/widgets/practice_cards.dart'
 import '../../../../helpers/pump_app.dart';
 
 void main() {
-  Widget errors({int? count}) => Scaffold(
-    body: ErrorsBanner(
-      title: 'Revisar erros',
-      tagline: 'Transforme seus erros em aprendizado.',
-      count: count,
-      unit: 'questões para revisar',
-      allClearTitle: 'Tudo em dia',
-      allClearBody: 'Nenhum erro pendente.',
-      focused: false,
-      onTap: () {},
-    ),
-  );
-
-  testWidgets('mostra a quantidade real de erros', (tester) async {
-    await tester.pumpApp(errors(count: 239));
+  testWidgets('o herói mostra o número real como protagonista', (tester) async {
+    await tester.pumpApp(
+      Scaffold(
+        body: PracticeHero(
+          icon: Icons.bolt_rounded,
+          eyebrow: 'Revisar erros',
+          value: 239,
+          unit: 'questões para revisar',
+          body: 'Transforme seus erros em aprendizado.',
+          cta: 'Revisar agora',
+          onTap: () {},
+        ),
+      ),
+    );
     expect(find.text('239'), findsOneWidget);
     expect(find.text('questões para revisar'), findsOneWidget);
+    expect(find.text('Revisar agora'), findsOneWidget);
   });
 
-  testWidgets('sem erros pendentes: estado positivo, sem número', (
-    tester,
-  ) async {
-    await tester.pumpApp(errors(count: 0));
-    expect(find.text('Tudo em dia'), findsOneWidget);
-    expect(find.text('0'), findsNothing);
+  testWidgets('o herói sem número usa o título', (tester) async {
+    await tester.pumpApp(
+      Scaffold(
+        body: PracticeHero(
+          icon: Icons.bolt_rounded,
+          eyebrow: 'Prática rápida',
+          title: 'Treine agora',
+          body: 'Questões variadas.',
+          cta: 'Começar',
+          onTap: () {},
+        ),
+      ),
+    );
+    expect(find.text('Treine agora'), findsOneWidget);
+    expect(find.text('Começar'), findsOneWidget);
   });
 
-  testWidgets('contagem desconhecida: nenhum número inventado', (tester) async {
-    await tester.pumpApp(errors());
-    expect(find.text('Transforme seus erros em aprendizado.'), findsOneWidget);
-    expect(find.text('0'), findsNothing);
-    expect(find.text('Tudo em dia'), findsNothing);
+  testWidgets('o tile responde ao toque', (tester) async {
+    var taps = 0;
+    await tester.pumpApp(
+      Scaffold(
+        body: PracticeTile(
+          icon: Icons.style_rounded,
+          title: 'Flashcards',
+          subtitle: 'Revisão espaçada',
+
+          onTap: () => taps++,
+        ),
+      ),
+    );
+    await tester.tap(find.text('Flashcards'));
+    expect(taps, 1);
   });
 }

@@ -97,9 +97,16 @@ class _StreakFlameState extends State<StreakFlame>
               shape: BoxShape.circle,
               boxShadow: [
                 BoxShadow(
-                  color: widget.color.withValues(alpha: 0.10 + breath * 0.22),
-                  blurRadius: 8 + breath * 10,
-                  spreadRadius: breath * 2,
+                  color: const Color(
+                    0xFFFFB347,
+                  ).withValues(alpha: 0.28 + breath * 0.30),
+                  blurRadius: 10 + breath * 8,
+                  spreadRadius: 1 + breath * 2,
+                ),
+                BoxShadow(
+                  color: widget.color.withValues(alpha: 0.18 + breath * 0.22),
+                  blurRadius: 14 + breath * 8,
+                  spreadRadius: 2 + breath * 2,
                 ),
               ],
             ),

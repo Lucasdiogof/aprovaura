@@ -71,7 +71,7 @@ void main() {
 
     expect(find.text('Meta batida!'), findsOneWidget);
     expect(find.text('Meta de hoje'), findsNothing);
-    expect(find.text('10 / 10 questões'), findsOneWidget);
+    expect(find.text('10 questões hoje'), findsOneWidget);
     expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
@@ -82,7 +82,7 @@ void main() {
     await tester.pumpWidget(host(const DailyGoal(answered: 14)));
     await tester.pumpAndSettle();
 
-    expect(find.text('14 / 10 questões'), findsOneWidget);
+    expect(find.text('14 questões hoje'), findsOneWidget);
     expect(find.text('Você passou da meta de hoje!'), findsOneWidget);
     expect(barValue(tester), 1.0);
     expect(isAnimating(tester), isFalse);

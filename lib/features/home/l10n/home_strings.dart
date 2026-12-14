@@ -47,9 +47,16 @@ class HomeStrings {
   };
 
   String streakDaysCount(int days) => switch (language) {
-    AppLanguage.portuguese => '$days ${days == 1 ? 'dia' : 'dias'}',
-    AppLanguage.english => '$days ${days == 1 ? 'day' : 'days'}',
-    AppLanguage.spanish => '$days ${days == 1 ? 'día' : 'días'}',
+    AppLanguage.portuguese =>
+      days == 0
+          ? 'Comece sua sequência'
+          : 'Sequência de $days ${days == 1 ? 'dia' : 'dias'} estudando',
+    AppLanguage.english =>
+      days == 0 ? 'Start your streak' : '$days-day study streak',
+    AppLanguage.spanish =>
+      days == 0
+          ? 'Empieza tu racha'
+          : 'Racha de $days ${days == 1 ? 'día' : 'días'} estudiando',
   };
 
   String get streakSubtitle => switch (language) {
@@ -60,10 +67,26 @@ class HomeStrings {
       '¡Completa una actividad hoy para mantener tu racha!',
   };
 
-  String get streakDoneTodaySubtitle => switch (language) {
-    AppLanguage.portuguese => 'Você já estudou hoje. Volte amanhã!',
-    AppLanguage.english => 'You already studied today. Come back tomorrow!',
-    AppLanguage.spanish => 'Ya estudiaste hoy. ¡Vuelve mañana!',
+  /// Today already counts: celebrates the habit, never closes the day.
+  String streakDoneTodaySubtitle(int days) => switch (language) {
+    AppLanguage.portuguese => switch (days) {
+      <= 1 => 'Um ótimo começo para o seu hábito de estudo.',
+      < 7 => 'Você está mantendo sua sequência de estudos.',
+      < 30 => 'Seu ritmo está consistente.',
+      _ => 'Sua consistência está fazendo a diferença.',
+    },
+    AppLanguage.english => switch (days) {
+      <= 1 => 'A great start to your study habit.',
+      < 7 => "You're keeping your study streak going.",
+      < 30 => 'Your rhythm is consistent.',
+      _ => 'Your consistency is making a difference.',
+    },
+    AppLanguage.spanish => switch (days) {
+      <= 1 => 'Un gran comienzo para tu hábito de estudio.',
+      < 7 => 'Estás manteniendo tu racha de estudio.',
+      < 30 => 'Tu ritmo es constante.',
+      _ => 'Tu constancia está marcando la diferencia.',
+    },
   };
 
   String get chooseSubjectHeading => switch (language) {
@@ -82,6 +105,22 @@ class HomeStrings {
     AppLanguage.portuguese => '$answered / $target questões',
     AppLanguage.english => '$answered / $target questions',
     AppLanguage.spanish => '$answered / $target preguntas',
+  };
+
+  /// Goal met: the day's real count stands alone, the target goes below it.
+  String dailyGoalDoneCount(int answered) => switch (language) {
+    AppLanguage.portuguese =>
+      answered == 1 ? '1 questão hoje' : '$answered questões hoje',
+    AppLanguage.english =>
+      answered == 1 ? '1 question today' : '$answered questions today',
+    AppLanguage.spanish =>
+      answered == 1 ? '1 pregunta hoy' : '$answered preguntas hoy',
+  };
+
+  String dailyGoalTargetLine(int target) => switch (language) {
+    AppLanguage.portuguese => 'Meta de $target questões',
+    AppLanguage.english => 'Goal: $target questions',
+    AppLanguage.spanish => 'Meta de $target preguntas',
   };
 
   /// Under the count once the goal is passed. [times] is the whole number
