@@ -1,0 +1,111 @@
+{
+ "batch_id": "T-etica_servico_publico-01",
+ "planejadas": 2,
+ "produzidas": 2,
+ "itens": [
+  {
+   "source_id": "TES01-etica_servico_publico-0001",
+   "slug": "etica-sp-etica-moral",
+   "title": "Ética e moral no serviço público",
+   "subject": "etica_servico_publico",
+   "catalog_node_id": "002c9035-d199-2068-d8e3-3c2413853e19",
+   "no": "Ética e moral",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 451,
+   "read_minutes": 3,
+   "referencias": 1,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Planalto — Decreto 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)"
+   ]
+  },
+  {
+   "source_id": "TES01-etica_servico_publico-0002",
+   "slug": "etica-sp-conflito-comissoes",
+   "title": "Conflito de interesses e comissões de ética",
+   "subject": "etica_servico_publico",
+   "catalog_node_id": "d74bcd1e-6147-d19b-c728-94d955a6a647",
+   "no": "Conflito de interesses e comissões de ética",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 520,
+   "read_minutes": 4,
+   "referencias": 2,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Planalto — Lei 12.813/2013 (conflito de interesses no Poder Executivo federal)",
+    "referencia parcial: Planalto — Decreto 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)"
+   ]
+  }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 2,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-etica_servico_publico-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "etica_servico_publico": 2
+ },
+ "conferencia_numerica": {
+  "observacao": "Lote T-etica_servico_publico-01, 2 textos. Decreto 1.171/1994 e Lei 12.813/2013 foram abertos no Planalto por leitura automática resumida; nenhuma referência está marcada como verificada. Sem cálculos.",
+  "palavras_total": 971,
+  "referencias": 3,
+  "urls_distintas": 2
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0.0043,
+  "intra_lote_par": [
+   "TES01-etica_servico_publico-0001",
+   "TES01-etica_servico_publico-0002"
+  ],
+  "contra_250_originais_max": 0.0164,
+  "contra_250_originais_par": [
+   "TES01-etica_servico_publico-0001",
+   "L2-adm_arq-teo-03"
+  ],
+  "contra_outros_lotes_max": 0.0058,
+  "contra_outros_lotes_par": [
+   "TES01-etica_servico_publico-0002",
+   "TEC01-etica_empresarial-0003"
+  ],
+  "outros_lotes_registros": 559,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Escopo: 2 fichas, uma por nó do lote congelado.",
+  "Itens do Decreto 1.171 revogados pelo Decreto 6.029/2007 foram citados como revogados, sem descrever o rito atual.",
+  "A página do Planalto remete ao art. 11 da Lei 8.429/1992; o texto adverte para conferir a redação atual dessa lei."
+ ],
+ "referencias_nota": [
+  "3 citacoes em 2 enderecos distintos; 0 verificadas e 3 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "Moralidade administrativa (CF art. 37) mencionada sem leitura do texto do artigo.",
+  "Decreto 6.029/2007 (Sistema de Gestão da Ética) não foi aberto; o rito atual das comissões de ética não foi descrito.",
+  "Comissão de Ética Pública e CGU: competências vistas só no art. 8 da Lei 12.813."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Abrir o Decreto 6.029/2007 e a Lei 8.429/1992 com as alterações da Lei 14.230/2021 para atualizar as leituras.",
+  "Revisão humana por especialista antes de qualquer publicação."
+ ],
+ "validacao_conjunta": {}
+}
