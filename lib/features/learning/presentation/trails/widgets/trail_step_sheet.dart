@@ -27,6 +27,8 @@ Future<void> showTrailStepSheet(
   Future<void> Function(TrackStep step)? onOpenResource,
   Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus,
   String? Function()? failureText,
+  TrackStep? Function()? nextStep,
+  ValueChanged<TrackStep>? onOpenNext,
 }) {
   return AppSheetFrame.show(
     context,
@@ -39,6 +41,8 @@ Future<void> showTrailStepSheet(
       onOpenResource: onOpenResource,
       onStudyStatus: onStudyStatus,
       failureText: failureText,
+      nextStep: nextStep,
+      onOpenNext: onOpenNext,
     ),
   );
 }
@@ -53,6 +57,8 @@ class TrailStepSheetContent extends StatefulWidget {
     this.onStudyStatus,
     required this.onRecord,
     this.failureText,
+    this.nextStep,
+    this.onOpenNext,
     super.key,
   });
 
@@ -67,6 +73,10 @@ class TrailStepSheetContent extends StatefulWidget {
   /// Texto da recusa quando [onRecord] falha; null = mensagem genérica.
   final String? Function()? failureText;
 
+  /// Próxima etapa a estudar (depois de concluir esta) e como abri-la.
+  final TrackStep? Function()? nextStep;
+  final ValueChanged<TrackStep>? onOpenNext;
+
   @override
   State<TrailStepSheetContent> createState() => _TrailStepSheetContentState();
 }
@@ -75,6 +85,8 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
   late TrackStep _step = widget.step;
   Map<String, dynamic>? _study;
   bool _busy = false;
+  bool _justCompleted = false;
+  TrackStep? _next;
   String? _error;
 
   @override
@@ -108,7 +120,14 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
           ? widget.failureText?.call() ??
                 TrailsStrings(widget.language).actionFailed
           : null;
-      if (updated != null) _step = updated;
+      if (updated != null) {
+        _step = updated;
+        if (updated.state == StepState.completed) {
+          _justCompleted = true;
+          final n = widget.nextStep?.call();
+          _next = n != null && n.id != updated.id ? n : null;
+        }
+      }
     });
     // O botão de marcar some quando dá certo: anuncia o novo estado.
     if (updated != null) {
@@ -183,7 +202,10 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
               child: _SheetAction(
                 icon: Icons.menu_book_outlined,
                 label: t.readSheet(i, s.sheetSlugs.length),
-                onTap: () => widget.onOpenSheet(s.sheetSlugs[i]),
+                onTap: () {
+                  setState(() => _error = null);
+                  widget.onOpenSheet(s.sheetSlugs[i]);
+                },
               ),
             ),
           if (s.theoryDone)
@@ -271,6 +293,26 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
           ],
         ],
       ],
+      if (_justCompleted) ...[
+        const SizedBox(height: AppSpacing.xl),
+        TrailStatusLine(
+          icon: Icons.check_circle,
+          iconColor: colors.success,
+          text: t.stepCompleted,
+        ),
+        const SizedBox(height: AppSpacing.md),
+        if (_next != null && widget.onOpenNext != null)
+          AppButton(
+            label: '${t.nextStepButton}: ${_next!.displayTitle}',
+            onPressed: () {
+              final next = _next!;
+              Navigator.of(context).pop();
+              widget.onOpenNext!(next);
+            },
+          )
+        else if (_next == null)
+          Text(t.trailFinished, style: TextStyle(color: colors.textSecondary)),
+      ],
       if (_busy) ...[
         const SizedBox(height: AppSpacing.md),
         const LinearProgressIndicator(),
@@ -292,19 +334,14 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
     );
   }
 
-  // Etapa mista sem prática: tira "teoria e prática" do título e "e resolver
-  // questões" do objetivo (texto vem do banco; não é alterado lá).
-  static final _mixedTitle = RegExp(
-    r'\s*[:\-–—]\s*(teoria e prática|theory and practice|teoría y práctica)\s*$',
-    caseSensitive: false,
-  );
+  // Texto vindo do banco (não alterado lá): "e resolver questões" sai do
+  // objetivo quando a etapa só tem teoria.
   static final _mixedObjective = RegExp(
     r'\s+(e|and|y)\s+(resolver questões|solve questions|resolver preguntas)[^.]*',
     caseSensitive: false,
   );
 
-  String _shownTitle(TrackStep s) =>
-      s.shownKind == s.kind ? s.title : s.title.replaceFirst(_mixedTitle, '');
+  String _shownTitle(TrackStep s) => s.displayTitle;
 
   String? _shownObjective(TrackStep s) {
     final o = s.objective;

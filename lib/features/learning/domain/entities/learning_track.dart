@@ -108,6 +108,14 @@ class TrackStep {
   bool get hasPractice => practiceTarget > 0;
   bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
 
+  static final _modeSuffix = RegExp(
+    r'\s*[:\-–—]\s*(teoria e prática|theory and practice|teoría y práctica)\s*$',
+    caseSensitive: false,
+  );
+
+  /// Título sem o sufixo "teoria e prática" (o tipo já aparece ao lado).
+  String get displayTitle => title.replaceFirst(_modeSuffix, '');
+
   /// Tipo mostrado ao aluno: uma etapa mista sem questões (ou sem fichas) é
   /// apresentada só pelo que existe. Não altera conclusão nem progresso.
   StepKind get shownKind {

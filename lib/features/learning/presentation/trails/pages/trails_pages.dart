@@ -56,6 +56,7 @@ class _TrailsTabBody extends StatelessWidget {
         hasError: state is TrackListError,
         isOffline: state is TrackListLoaded && state.offlineReason != null,
         tracks: state is TrackListLoaded ? state.tracks : null,
+        otherTracks: state is TrackListLoaded ? state.otherTracks : const [],
         onRetry: cubit.load,
         onOpen: (t) async {
           await (onOpenTrail?.call(context, t.slug) ??
@@ -159,6 +160,11 @@ class _DetailBody extends StatelessWidget {
           ? null
           : (step) => onOpenResource!(context, step),
       onStudyStatus: onStudyStatus,
+      nextStep: () {
+        final s = cubit.state;
+        return s is TrackDetailLoaded ? s.detail.nextStep : null;
+      },
+      onOpenNext: (next) => _openStep(context, next),
       failureText: () {
         final s = cubit.state;
         return s is TrackDetailLoaded && s.ruleError != null

@@ -343,6 +343,8 @@ void main() {
       void Function(List<String>, String)? onPractice,
       RecordStepEvent? onRecord,
       String? Function()? failureText,
+      TrackStep? Function()? nextStep,
+      ValueChanged<TrackStep>? onOpenNext,
     }) async {
       _size(tester, 360, 1400);
       await tester.pumpApp(
@@ -354,6 +356,8 @@ void main() {
             onPractice: onPractice ?? (_, _) {},
             onRecord: onRecord ?? (_, _) async => null,
             failureText: failureText,
+            nextStep: nextStep,
+            onOpenNext: onOpenNext,
           ),
         ),
       );
@@ -442,6 +446,39 @@ void main() {
       expect(find.text('Teoria'), findsOneWidget);
       expect(find.text('Praticar'), findsOneWidget);
       expect(find.textContaining('Etapa 2 · Teoria e prática'), findsOneWidget);
+    });
+
+    testWidgets('concluir etapa mostra confirmacao e leva a proxima', (
+      tester,
+    ) async {
+      final done = _step(1, StepState.completed, kind: StepKind.theory);
+      final next = _step(2, StepState.notStarted);
+      TrackStep? opened;
+      await pump(
+        tester,
+        _step(1, StepState.inProgress, kind: StepKind.theory),
+        onRecord: (_, _) async => done,
+        nextStep: () => next,
+        onOpenNext: (s) => opened = s,
+      );
+      await tester.tap(find.text('Marcar teoria como estudada'));
+      await tester.pumpAndSettle();
+      expect(find.text('Etapa concluída'), findsOneWidget);
+      await tester.tap(find.textContaining('Próxima etapa'));
+      expect(opened?.id, 's2');
+    });
+
+    testWidgets('ultima etapa concluida informa fim da trilha', (tester) async {
+      await pump(
+        tester,
+        _step(1, StepState.inProgress, kind: StepKind.theory),
+        onRecord: (_, _) async =>
+            _step(1, StepState.completed, kind: StepKind.theory),
+        nextStep: () => null,
+      );
+      await tester.tap(find.text('Marcar teoria como estudada'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('concluiu esta trilha'), findsOneWidget);
     });
 
     testWidgets('meta cumprida oferece repetir', (tester) async {

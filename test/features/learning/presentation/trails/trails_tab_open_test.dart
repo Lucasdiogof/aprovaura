@@ -22,6 +22,9 @@ void main() {
     t,
   ) async {
     final repo = _Repo();
+    when(
+      () => repo.listTracks(allCategories: true),
+    ).thenAnswer((_) async => const Success([]));
     when(() => repo.listTracks(subject: any(named: 'subject'))).thenAnswer(
       (_) async => const Success([
         LearningTrackSummary(

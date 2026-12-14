@@ -18,6 +18,7 @@ class TrailsListView extends StatelessWidget {
     required this.onOpen,
     super.key,
     this.tracks,
+    this.otherTracks = const [],
     this.isLoading = false,
     this.hasError = false,
     this.isOffline = false,
@@ -27,6 +28,9 @@ class TrailsListView extends StatelessWidget {
 
   final AppLanguage language;
   final List<LearningTrackSummary>? tracks;
+
+  /// Trilhas de outras categorias, num bloco à parte no fim da tela geral.
+  final List<LearningTrackSummary> otherTracks;
   final bool isLoading;
   final bool hasError;
 
@@ -42,7 +46,7 @@ class TrailsListView extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = TrailsStrings(language);
     final list = tracks;
-    if (list == null || list.isEmpty) {
+    if ((list == null || list.isEmpty) && otherTracks.isEmpty) {
       if (isLoading) return const Center(child: AppAuraLoader.medium());
       if (hasError) {
         return _Notice(
@@ -61,9 +65,12 @@ class TrailsListView extends StatelessWidget {
       );
     }
 
-    final running = list.where((e) => e.inProgress).toList();
-    final completed = list.where((e) => e.completed).toList();
-    final available = list.where((e) => !e.inProgress && !e.completed).toList();
+    final list0 = list ?? const <LearningTrackSummary>[];
+    final running = list0.where((e) => e.inProgress).toList();
+    final completed = list0.where((e) => e.completed).toList();
+    final available = list0
+        .where((e) => !e.inProgress && !e.completed)
+        .toList();
     final pad = appHorizontalPadding(context);
 
     Widget section(String title, List<LearningTrackSummary> items) =>
@@ -133,6 +140,11 @@ class TrailsListView extends StatelessWidget {
         if (running.isNotEmpty) section(t.sectionInProgress, running),
         if (available.isNotEmpty) section(t.sectionAvailable, available),
         if (completed.isNotEmpty) section(t.sectionCompleted, completed),
+        if (otherTracks.isNotEmpty)
+          section(
+            list0.isEmpty ? t.sectionAvailable : t.sectionOtherCategories,
+            otherTracks,
+          ),
         const SliverToBoxAdapter(child: SizedBox(height: AppSpacing.xxl)),
       ],
     );

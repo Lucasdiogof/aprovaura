@@ -25,6 +25,30 @@ class TrailsStrings {
     AppLanguage.spanish => 'Disponibles',
   };
 
+  String get stepCompleted => switch (language) {
+    AppLanguage.portuguese => 'Etapa concluída',
+    AppLanguage.english => 'Step completed',
+    AppLanguage.spanish => 'Etapa completada',
+  };
+
+  String get nextStepButton => switch (language) {
+    AppLanguage.portuguese => 'Próxima etapa',
+    AppLanguage.english => 'Next step',
+    AppLanguage.spanish => 'Siguiente etapa',
+  };
+
+  String get trailFinished => switch (language) {
+    AppLanguage.portuguese => 'Você concluiu esta trilha. Parabéns!',
+    AppLanguage.english => 'You finished this track. Congratulations!',
+    AppLanguage.spanish => 'Completaste esta ruta. ¡Felicidades!',
+  };
+
+  String get sectionOtherCategories => switch (language) {
+    AppLanguage.portuguese => 'Outras categorias',
+    AppLanguage.english => 'Other categories',
+    AppLanguage.spanish => 'Otras categorías',
+  };
+
   String get sectionCompleted => switch (language) {
     AppLanguage.portuguese => 'Concluídas',
     AppLanguage.english => 'Completed',

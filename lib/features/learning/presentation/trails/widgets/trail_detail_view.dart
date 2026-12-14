@@ -174,14 +174,18 @@ class TrailDetailView extends StatelessWidget {
                 children: [
                   Padding(
                     padding: const EdgeInsets.only(top: 3, right: 8),
-                    child: Icon(Icons.check, size: 16, color: colors.primary),
+                    child: Icon(
+                      Icons.flag_outlined,
+                      size: 16,
+                      color: colors.primary,
+                    ),
                   ),
                   Expanded(child: Text(o)),
                 ],
               ),
             ),
         ],
-        if (subjects.isNotEmpty) ...[
+        if (subjects.length > 1) ...[
           h(t.coversTitle),
           Text(
             subjects.join(', '),
@@ -221,7 +225,7 @@ class _NextCard extends StatelessWidget {
       button: true,
       excludeSemantics: true,
       label:
-          '${t.nextTitle}: ${t.stepNumber(step.position)}, ${step.title}, '
+          '${t.nextTitle}: ${t.stepNumber(step.position)}, ${step.displayTitle}, '
           '${t.kindLabel(step.shownKind)}',
       onTap: onTap,
       child: LearningFocusRing(
@@ -245,7 +249,7 @@ class _NextCard extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          step.title,
+                          step.displayTitle,
                           style: TextStyle(
                             fontWeight: FontWeight.w700,
                             color: colors.textPrimary,
@@ -331,7 +335,7 @@ class _StepRow extends StatelessWidget {
       button: true,
       excludeSemantics: true,
       label:
-          '${t.stepNumber(step.position)}, ${step.title}, '
+          '${t.stepNumber(step.position)}, ${step.displayTitle}, '
           '${t.stateLabel(step.state)}, $meta',
       onTap: onTap,
       child: LearningFocusRing(
@@ -371,7 +375,7 @@ class _StepRow extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            step.title,
+                            step.displayTitle,
                             style: TextStyle(
                               fontWeight: FontWeight.w700,
                               color: locked
