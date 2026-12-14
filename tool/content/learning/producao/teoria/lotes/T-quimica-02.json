@@ -1,0 +1,1167 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-quimica-02",
+ "frente": "teoria-quimica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0001",
+   "slug": "quimica-solucoes-solubilidade-e-concentracao",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Soluções: solubilidade, saturação e unidades de concentração",
+   "body_md": "## Ideia central\n\nUma **solução** é uma mistura **homogênea**: a olho nu e ao microscópio comum, apresenta uma só fase. O componente que dissolve, em geral presente em maior quantidade, é o **solvente**; o que é dissolvido é o **soluto**. A quantidade máxima de soluto que se dissolve em certa quantidade de solvente, a uma dada temperatura, é a **solubilidade**. Para comparar soluções e fazer cálculos, usam-se **unidades de concentração**, que relacionam a quantidade de soluto com a quantidade de solução ou de solvente.\n\n## Classificações\n\n| Critério | Tipos | Exemplos |\n|---|---|---|\n| Estado físico | Sólidas, líquidas, gasosas | Ligas metálicas (latão), água com sal, ar filtrado |\n| Natureza das partículas dispersas | Moleculares, iônicas | Açúcar em água (moléculas), sal em água (íons) |\n| Condução de eletricidade | Eletrolíticas (com íons livres), não eletrolíticas | $\\mathrm{NaCl}$ em água conduz; sacarose em água praticamente não |\n| Quantidade de soluto em relação à solubilidade | Insaturada, saturada, supersaturada | Ver abaixo |\n\n### Insaturada, saturada e supersaturada\n\n- **Insaturada**: contém menos soluto que o máximo possível; ainda dissolve mais.\n- **Saturada**: contém exatamente o máximo dissolvido naquela temperatura. Se houver excesso de soluto, ele fica como **corpo de fundo**, e a solução sobrenadante é saturada.\n- **Supersaturada**: contém mais soluto dissolvido do que a solubilidade permite. É **instável**: obtida, por exemplo, resfriando lentamente uma solução saturada quente sem agitação; uma perturbação ou um pequeno cristal provoca a cristalização do excesso.\n\n## Solubilidade\n\n### \"Semelhante dissolve semelhante\"\n\nSubstâncias polares e iônicas tendem a se dissolver em solventes polares (como a água); substâncias apolares tendem a se dissolver em solventes apolares (como a gasolina). É uma regra prática, com exceções: muitos compostos iônicos são pouco solúveis em água, como o carbonato de cálcio.\n\n### Efeito da temperatura\n\n| Tipo de soluto | Efeito do aumento da temperatura | Observação |\n|---|---|---|\n| Maioria dos sólidos em água | Solubilidade aumenta | Há exceções; o sulfato de cério(III) e alguns outros sais têm solubilidade que diminui |\n| Gases em líquidos | Solubilidade diminui | Água aquecida retém menos oxigênio dissolvido |\n\n### Efeito da pressão sobre gases\n\nA solubilidade de um gás em um líquido **aumenta com a pressão parcial** desse gás sobre o líquido (**lei de Henry**, válida para soluções diluídas e gases que não reagem fortemente com o solvente). Refrigerantes são engarrafados com $\\mathrm{CO_2}$ sob pressão; ao abrir a garrafa, a pressão cai e o gás escapa.\n\n### Curvas de solubilidade\n\nGráficos de solubilidade (por exemplo, em gramas de soluto por 100 g de água) em função da temperatura permitem:\n\n- identificar se uma solução é insaturada (ponto abaixo da curva), saturada (sobre a curva) ou supersaturada (acima, condição instável);\n- calcular quanto soluto cristaliza ao resfriar uma solução saturada.\n\n### Exemplo resolvido de curva\n\nUm sal tem solubilidade de 60 g por 100 g de água a 60 °C e de 30 g por 100 g de água a 20 °C. Uma solução saturada preparada com 200 g de água a 60 °C é resfriada a 20 °C. Quanto sal cristaliza?\n\n1. A 60 °C, em 200 g de água, dissolvem-se $2 \\times 60 = 120$ g.\n2. A 20 °C, em 200 g de água, permanecem dissolvidos $2 \\times 30 = 60$ g.\n3. Cristalizam $120 - 60 = 60$ g (supondo que a solução não fique supersaturada).\n\n## Unidades de concentração\n\n| Grandeza | Definição | Unidade usual |\n|---|---|---|\n| Concentração comum ($C$) | $C = \\dfrac{m_{\\text{soluto}}}{V_{\\text{solução}}}$ | g/L |\n| Concentração em quantidade de matéria (molaridade, $M$) | $M = \\dfrac{n_{\\text{soluto}}}{V_{\\text{solução}}}$ | mol/L |\n| Título em massa ($\\tau$) ou porcentagem em massa | $\\tau = \\dfrac{m_{\\text{soluto}}}{m_{\\text{solução}}}$ | adimensional ou % |\n| Porcentagem em volume | $\\dfrac{V_{\\text{soluto}}}{V_{\\text{solução}}} \\times 100\\%$ | % (v/v) |\n| Partes por milhão (ppm) | Partes de soluto por $10^{6}$ partes de solução (em massa, em geral) | ppm |\n| Densidade da solução ($d$) | $d = \\dfrac{m_{\\text{solução}}}{V_{\\text{solução}}}$ | g/mL ou g/L |\n\nRelações úteis:\n\n$$C = M \\cdot \\text{(massa molar)} \\qquad C = 1000 \\cdot d \\cdot \\tau$$\n\n(com $C$ em g/L e $d$ em g/mL).\n\nNão confunda **concentração** (propriedade da solução) com **densidade** (massa da solução por volume).\n\nEm soluções aquosas muito diluídas, 1 ppm equivale aproximadamente a 1 mg de soluto por litro de solução, porque 1 L dessa solução tem massa próxima de 1 kg.\n\n### Exemplos resolvidos\n\n**1. Concentração comum e molaridade.** Dissolvem-se 5,85 g de $\\mathrm{NaCl}$ (massa molar 58,5 g/mol) em água suficiente para 500 mL de solução.\n\n- $C = \\dfrac{5{,}85\\ \\text{g}}{0{,}500\\ \\text{L}} = 11{,}7$ g/L\n- $n = \\dfrac{5{,}85}{58{,}5} = 0{,}100$ mol, logo $M = \\dfrac{0{,}100}{0{,}500} = 0{,}200$ mol/L\n\n**2. Título e densidade.** Uma solução de ácido sulfúrico tem título 0,98 e densidade 1,84 g/mL. Sua concentração comum é $C = 1000 \\cdot 1{,}84 \\cdot 0{,}98 \\approx 1803$ g/L. Com massa molar de 98 g/mol, $M \\approx \\dfrac{1803}{98} \\approx 18{,}4$ mol/L.\n\n**3. ppm.** A água de um rio tem 0,004 mg de mercúrio por litro. Isso corresponde a cerca de 0,004 ppm, ou 4 ppb (partes por bilhão).\n\n## Aplicações práticas\n\n- Soro fisiológico (cloreto de sódio a 0,9% em massa por volume, isto é, 0,9 g por 100 mL).\n- Teor de álcool em bebidas e em produtos de limpeza, expresso em porcentagem em volume ou em massa (as duas formas dão números diferentes).\n- Padrões de potabilidade da água, expressos em mg/L.\n\n## Erros comuns\n\n- Usar o volume de **solvente** em vez do volume de **solução** no cálculo de $C$ e de $M$.\n- Confundir densidade com concentração.\n- Achar que agitar aumenta a solubilidade: agitar acelera a dissolução, mas não muda a quantidade máxima dissolvida.\n- Esquecer que a solubilidade de gases diminui com o aumento da temperatura.\n\n## Pontos importantes para provas\n\n- Interprete curvas de solubilidade e calcule massas cristalizadas.\n- Converta entre g/L, mol/L, título e densidade.\n- Diferencie solução saturada com corpo de fundo de solução supersaturada.\n- Relacione a solubilidade de gases à temperatura e à pressão.\n\n## Em resumo\n\n- Solução é uma mistura homogênea de soluto e solvente.\n- Solubilidade é a quantidade máxima de soluto dissolvido em dada temperatura.\n- Concentração comum (g/L) e molaridade (mol/L) usam o volume da solução.\n- $C = M \\cdot$ massa molar e $C = 1000\\,d\\,\\tau$.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 11.3: Solubility.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.3: Molarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.4: Other Units for Solution Concentrations.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-4-other-units-for-solution-concentrations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "f41ba2d7-4462-4a77-8362-272bb8313c47",
+   "topic_key": "quimica.solucoes.concentracao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0002",
+   "slug": "quimica-solucoes-diluicao-e-mistura",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Soluções: diluição e mistura de soluções",
+   "body_md": "## Ideia central\n\n**Diluir** uma solução é acrescentar solvente: o volume aumenta, mas a **quantidade de soluto permanece a mesma**, e por isso a concentração diminui. **Misturar soluções** pode ter três resultados: se o soluto for o mesmo, as quantidades de soluto se somam; se forem solutos diferentes que não reagem, cada um apenas fica mais diluído; se os solutos **reagem**, é preciso usar a estequiometria da reação. Quase todos os cálculos desse tema usam uma aproximação: **os volumes são aditivos** (o volume final é a soma dos volumes misturados), o que é razoável para soluções aquosas diluídas, mas não é exato em todos os casos.\n\n## Diluição\n\nComo a quantidade de soluto se conserva:\n\n$$n_{\\text{inicial}} = n_{\\text{final}} \\quad\\Rightarrow\\quad M_{1}V_{1} = M_{2}V_{2}$$\n\nDa mesma forma, para concentração comum:\n\n$$C_{1}V_{1} = C_{2}V_{2}$$\n\nCondições: não há perda de soluto (por evaporação ou reação) e a concentração final se refere ao volume total de solução.\n\n### Exemplo 1\n\nQuantos mililitros de solução de $\\mathrm{HCl}$ 6,0 mol/L são necessários para preparar 500 mL de solução 0,30 mol/L?\n\n$$V_{1} = \\frac{M_{2}V_{2}}{M_{1}} = \\frac{0{,}30 \\times 500}{6{,}0} = 25\\ \\text{mL}$$\n\nTransfere-se 25 mL da solução concentrada e completa-se com água até 500 mL. Por segurança, em laboratório, **ácidos concentrados são adicionados lentamente à água**, e não o contrário, porque a dissolução libera muito calor.\n\n### Exemplo 2\n\nA 200 mL de solução de glicose 0,50 mol/L adicionam-se 300 mL de água. Considerando volumes aditivos, o volume final é 500 mL:\n\n$$M_{2} = \\frac{0{,}50 \\times 200}{500} = 0{,}20\\ \\text{mol/L}$$\n\n### Concentração por evaporação\n\nRetirar solvente (por evaporação) é o processo inverso: a quantidade de soluto não muda e a concentração aumenta. A mesma relação $M_{1}V_{1} = M_{2}V_{2}$ vale, desde que o soluto não seja volátil.\n\n## Mistura de soluções do mesmo soluto\n\nAs quantidades de soluto se somam:\n\n$$M_{f} = \\frac{M_{1}V_{1} + M_{2}V_{2}}{V_{1} + V_{2}}$$\n\n(com volumes aditivos). A concentração final fica **entre** as duas iniciais, mais próxima da solução de maior volume.\n\n### Exemplo 3\n\nMisturam-se 100 mL de $\\mathrm{NaCl}$ 0,20 mol/L com 300 mL de $\\mathrm{NaCl}$ 0,40 mol/L:\n\n$$M_{f} = \\frac{0{,}20 \\times 100 + 0{,}40 \\times 300}{400} = \\frac{20 + 120}{400} = 0{,}35\\ \\text{mol/L}$$\n\n## Mistura de solutos diferentes sem reação\n\nCada soluto apenas se dilui no volume total. Misturando 100 mL de $\\mathrm{NaCl}$ 0,20 mol/L com 100 mL de $\\mathrm{KCl}$ 0,40 mol/L:\n\n- $[\\mathrm{NaCl}] = \\dfrac{0{,}20 \\times 100}{200} = 0{,}10$ mol/L\n- $[\\mathrm{KCl}] = \\dfrac{0{,}40 \\times 100}{200} = 0{,}20$ mol/L\n- Como os dois sais fornecem $\\mathrm{Cl^-}$: $[\\mathrm{Cl^-}] = 0{,}10 + 0{,}20 = 0{,}30$ mol/L\n\n## Mistura com reação química\n\nQuando os solutos reagem, como um ácido e uma base, segue-se o roteiro:\n\n1. Escrever e balancear a equação.\n2. Calcular a quantidade de matéria de cada reagente ($n = M \\cdot V$).\n3. Identificar o **reagente limitante** e o excesso.\n4. Calcular as quantidades de produtos e do excesso.\n5. Dividir pelo volume total para obter as concentrações finais.\n\n### Exemplo 4\n\nMisturam-se 50 mL de $\\mathrm{HCl}$ 0,20 mol/L com 50 mL de $\\mathrm{NaOH}$ 0,10 mol/L.\n\n$$\\mathrm{HCl + NaOH \\rightarrow NaCl + H_2O}$$\n\n- $n(\\mathrm{HCl}) = 0{,}20 \\times 0{,}050 = 0{,}010$ mol\n- $n(\\mathrm{NaOH}) = 0{,}10 \\times 0{,}050 = 0{,}0050$ mol\n- Proporção 1 : 1; o $\\mathrm{NaOH}$ é o limitante. Sobram $0{,}0050$ mol de $\\mathrm{HCl}$ e formam-se $0{,}0050$ mol de $\\mathrm{NaCl}$.\n- Volume total (aditivo): 100 mL = 0,100 L.\n- $[\\mathrm{HCl}]_{\\text{excesso}} = 0{,}050$ mol/L e $[\\mathrm{NaCl}] = 0{,}050$ mol/L.\n\nA solução final é ácida. Como o $\\mathrm{HCl}$ é um ácido forte, considerado totalmente ionizado em solução diluída, $[\\mathrm{H^+}] \\approx 0{,}050$ mol/L.\n\n### Titulação\n\nA **titulação** usa essa lógica para determinar uma concentração desconhecida: adiciona-se uma solução de concentração conhecida até o **ponto de equivalência**, em que os reagentes reagiram na proporção estequiométrica. Para um ácido e uma base que reagem 1 : 1:\n\n$$M_{\\text{ácido}}V_{\\text{ácido}} = M_{\\text{base}}V_{\\text{base}}$$\n\nSe a proporção for outra (como $\\mathrm{H_2SO_4}$ com $\\mathrm{NaOH}$, 1 : 2), a relação precisa incluir os coeficientes.\n\n### Exemplo 5\n\nSão gastos 20,0 mL de $\\mathrm{NaOH}$ 0,100 mol/L para neutralizar 25,0 mL de uma solução de $\\mathrm{H_2SO_4}$.\n\n$$\\mathrm{H_2SO_4 + 2\\,NaOH \\rightarrow Na_2SO_4 + 2\\,H_2O}$$\n\n- $n(\\mathrm{NaOH}) = 0{,}100 \\times 0{,}0200 = 2{,}00 \\times 10^{-3}$ mol\n- $n(\\mathrm{H_2SO_4}) = \\tfrac{1}{2} \\times 2{,}00 \\times 10^{-3} = 1{,}00 \\times 10^{-3}$ mol\n- $M(\\mathrm{H_2SO_4}) = \\dfrac{1{,}00 \\times 10^{-3}}{0{,}0250} = 0{,}0400$ mol/L\n\n## A hipótese dos volumes aditivos\n\nAo misturar líquidos, o volume final nem sempre é a soma dos volumes. Exemplo conhecido: 50 mL de etanol com 50 mL de água resultam em menos de 100 mL de mistura, por causa das interações entre as moléculas. Para soluções aquosas **diluídas**, a diferença costuma ser pequena e a aproximação é aceitável. Quando o enunciado informa o volume final, use-o.\n\n## Erros comuns\n\n- Somar concentrações em vez de somar quantidades de soluto.\n- Esquecer de usar o volume **total** após a mistura.\n- Ignorar a estequiometria em misturas com reação.\n- Aplicar $M_{1}V_{1} = M_{2}V_{2}$ entre ácido e base de proporção diferente de 1 : 1.\n- Adicionar água a ácido concentrado (procedimento perigoso).\n\n## Pontos importantes para provas\n\n- Diluição: a quantidade de soluto se conserva.\n- Mistura do mesmo soluto: média ponderada pelos volumes.\n- Mistura com reação: limitante, excesso e volume total.\n- Titulação: ponto de equivalência e proporção estequiométrica.\n\n## Em resumo\n\n- Na diluição, $M_{1}V_{1} = M_{2}V_{2}$.\n- Na mistura do mesmo soluto, somam-se as quantidades de soluto.\n- Solutos diferentes sem reação apenas se diluem no volume total.\n- Com reação, usa-se a estequiometria e identifica-se o limitante.\n- Volumes aditivos são uma aproximação, válida em geral para soluções aquosas diluídas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 3.3: Molarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "f41ba2d7-4462-4a77-8362-272bb8313c47",
+   "topic_key": "quimica.solucoes.diluicao_mistura",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0003",
+   "slug": "quimica-fisico-quimica-gases-e-termoquimica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Físico-Química: estudo dos gases e termoquímica",
+   "body_md": "## Ideia central\n\nEsta parte da Físico-Química reúne dois temas que usam grandezas físicas para descrever a matéria. O **estudo dos gases** relaciona pressão, volume, temperatura e quantidade de matéria por meio do modelo do **gás ideal**. A **termoquímica** estuda o calor liberado ou absorvido nas transformações químicas, expresso pela **variação de entalpia** ($\\Delta H$). Os dois temas aparecem com frequência em cálculos de vestibulares e do ENEM, e ambos dependem de cuidado com unidades e condições.\n\n## Estudo dos gases\n\n### Variáveis de estado\n\n| Variável | Símbolo | Unidades comuns | Observação |\n|---|---|---|---|\n| Pressão | $P$ | atm, mmHg, Pa | 1 atm = 760 mmHg ≈ 101,3 kPa |\n| Volume | $V$ | L, mL, $\\mathrm{m^3}$ | |\n| Temperatura | $T$ | **K (kelvin)** | $T(\\mathrm{K}) = t(°\\mathrm{C}) + 273$ |\n| Quantidade de matéria | $n$ | mol | |\n\nNas leis dos gases, a temperatura deve estar **sempre em kelvin**.\n\n### Leis e transformações\n\n| Transformação | Variável constante | Relação |\n|---|---|---|\n| Isotérmica (Boyle) | $T$ | $P_{1}V_{1} = P_{2}V_{2}$ |\n| Isobárica (Charles e Gay-Lussac) | $P$ | $\\dfrac{V_{1}}{T_{1}} = \\dfrac{V_{2}}{T_{2}}$ |\n| Isocórica ou isovolumétrica | $V$ | $\\dfrac{P_{1}}{T_{1}} = \\dfrac{P_{2}}{T_{2}}$ |\n| Geral (quantidade constante) | $n$ | $\\dfrac{P_{1}V_{1}}{T_{1}} = \\dfrac{P_{2}V_{2}}{T_{2}}$ |\n\n### Equação de estado (Clapeyron)\n\n$$PV = nRT$$\n\ncom $R \\approx 0{,}082$ atm·L/(mol·K) ou $8{,}31$ J/(mol·K).\n\n**Condições de validade**: o modelo do gás ideal supõe partículas de volume desprezível e sem interações. Funciona bem em **pressões baixas** e **temperaturas altas**, longe da condensação. Gases reais se afastam do modelo em pressões altas e temperaturas baixas.\n\n### Hipótese de Avogadro e volume molar\n\nVolumes iguais de gases, nas mesmas condições de temperatura e pressão, contêm o mesmo número de partículas. A 0 °C e 1 atm, o volume ocupado por 1 mol de gás ideal é cerca de **22,4 L**. Atenção: as condições normais de temperatura e pressão (CNTP) usadas em provas brasileiras costumam ser 0 °C e 1 atm; a IUPAC adota atualmente 0 °C e 1 bar como padrão (volume molar de cerca de 22,7 L). Use o valor indicado no enunciado.\n\n### Misturas gasosas (Dalton)\n\nEm uma mistura de gases que não reagem, a pressão total é a soma das **pressões parciais**, e a pressão parcial de cada gás é proporcional à sua fração em quantidade de matéria:\n\n$$P_{A} = x_{A} \\cdot P_{\\text{total}}$$\n\n### Exemplos resolvidos\n\n**1. Transformação geral.** Um gás ocupa 10,0 L a 27 °C e 1,0 atm. Qual o volume a 127 °C e 2,0 atm?\n\n$$V_{2} = \\frac{P_{1}V_{1}T_{2}}{P_{2}T_{1}} = \\frac{1{,}0 \\times 10{,}0 \\times 400}{2{,}0 \\times 300} \\approx 6{,}67\\ \\text{L}$$\n\n**2. Clapeyron.** Quantos mols de gás há em um recipiente de 8,2 L a 27 °C e 3,0 atm?\n\n$$n = \\frac{PV}{RT} = \\frac{3{,}0 \\times 8{,}2}{0{,}082 \\times 300} = 1{,}0\\ \\text{mol}$$\n\n## Termoquímica\n\n### Entalpia e sinal de $\\Delta H$\n\nA **entalpia** ($H$) é uma grandeza associada à energia de um sistema a pressão constante. Mede-se a sua variação:\n\n$$\\Delta H = H_{\\text{produtos}} - H_{\\text{reagentes}}$$\n\n| Processo | Calor | Sinal de $\\Delta H$ | Exemplos |\n|---|---|---|---|\n| Exotérmico | Liberado para o ambiente | Negativo | Combustões, neutralização, condensação, solidificação |\n| Endotérmico | Absorvido do ambiente | Positivo | Fusão, vaporização, decomposição térmica do $\\mathrm{CaCO_3}$, fotossíntese |\n\n### Equação termoquímica\n\nIndica estados físicos, coeficientes e $\\Delta H$ para as quantidades escritas:\n\n$$\\mathrm{CH_4(g) + 2\\,O_2(g) \\rightarrow CO_2(g) + 2\\,H_2O(l)} \\qquad \\Delta H \\approx -890\\ \\text{kJ}$$\n\n- Multiplicando a equação por um fator, multiplica-se o $\\Delta H$ pelo mesmo fator.\n- Invertendo a equação, inverte-se o sinal de $\\Delta H$.\n- O estado físico importa: formar água líquida libera mais energia que formar vapor.\n\n### Entalpia de formação\n\n**Entalpia padrão de formação** ($\\Delta H_{f}^{\\circ}$) é o $\\Delta H$ da formação de 1 mol de substância a partir de seus elementos na forma mais estável, no estado padrão. Por convenção, substâncias simples na forma mais estável (como $\\mathrm{O_2(g)}$ e C grafita) têm $\\Delta H_{f}^{\\circ} = 0$.\n\n$$\\Delta H_{\\text{reação}} = \\sum \\Delta H_{f}^{\\circ}(\\text{produtos}) - \\sum \\Delta H_{f}^{\\circ}(\\text{reagentes})$$\n\n(cada termo multiplicado pelo coeficiente).\n\n### Lei de Hess\n\nO $\\Delta H$ de uma reação depende apenas dos estados inicial e final, não do caminho. Assim, é possível somar equações conhecidas para obter outra.\n\n### Energia de ligação\n\nRomper ligações **absorve** energia; formar ligações **libera** energia. De forma aproximada:\n\n$$\\Delta H \\approx \\sum E(\\text{ligações rompidas}) - \\sum E(\\text{ligações formadas})$$\n\nOs valores de energia de ligação são médios, por isso o resultado é uma estimativa.\n\n### Exemplos resolvidos\n\n**3. Proporção.** Se a combustão de 1 mol de metano (16 g) libera cerca de 890 kJ, a combustão de 4,0 g libera $\\dfrac{4{,}0}{16} \\times 890 \\approx 222{,}5$ kJ.\n\n**4. Hess.** Dados:\n\n- $\\mathrm{C(grafita) + O_2(g) \\rightarrow CO_2(g)}$, $\\Delta H_{1} = -394$ kJ\n- $\\mathrm{CO(g) + \\tfrac{1}{2}O_2(g) \\rightarrow CO_2(g)}$, $\\Delta H_{2} = -283$ kJ\n\nPara $\\mathrm{C(grafita) + \\tfrac{1}{2}O_2(g) \\rightarrow CO(g)}$: mantém-se a primeira e inverte-se a segunda.\n\n$$\\Delta H = -394 + 283 = -111\\ \\text{kJ}$$\n\n**5. Formação.** Com $\\Delta H_{f}^{\\circ}$: $\\mathrm{CO_2(g)} = -394$ kJ/mol, $\\mathrm{H_2O(l)} = -286$ kJ/mol, $\\mathrm{CH_4(g)} = -75$ kJ/mol:\n\n$$\\Delta H = [-394 + 2(-286)] - [-75 + 0] = -891\\ \\text{kJ}$$\n\nvalor coerente com a combustão do metano.\n\n## Erros comuns\n\n- Usar temperatura em °C nas leis dos gases.\n- Usar 22,4 L/mol fora de 0 °C e 1 atm.\n- Esquecer de multiplicar $\\Delta H_{f}^{\\circ}$ pelos coeficientes.\n- Inverter o sinal: exotérmica tem $\\Delta H$ negativo.\n- Achar que \"romper ligações libera energia\".\n\n## Pontos importantes para provas\n\n- Leis dos gases com conversão para kelvin.\n- Equação $PV = nRT$ e suas condições de validade.\n- Lei de Hess, entalpias de formação e de ligação.\n- Interpretação de gráficos de entalpia (reagentes acima dos produtos: exotérmica).\n\n## Em resumo\n\n- Gases ideais: $PV = nRT$, com $T$ em kelvin; bom modelo em baixa pressão e alta temperatura.\n- Exotérmico: $\\Delta H$ negativo; endotérmico: $\\Delta H$ positivo.\n- $\\Delta H$ pode ser calculado por Hess, por entalpias de formação ou, aproximadamente, por energias de ligação.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 9.2: Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 5.3: Enthalpy.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+   "topic_key": "quimica.fisico_quimica.gases_termoquimica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0004",
+   "slug": "quimica-fisico-quimica-cinetica-equilibrio-e-ph",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Físico-Química: cinética, equilíbrio químico e pH",
+   "body_md": "## Ideia central\n\nEsta parte da Físico-Química trata de **quão rápido** e **até onde** uma reação avança. A **cinética química** estuda a velocidade das reações e os fatores que a alteram. O **equilíbrio químico** descreve a situação em que as reações direta e inversa ocorrem com a mesma velocidade, e as concentrações deixam de variar. Um caso especial e muito cobrado é o **equilíbrio da água e o pH**, que mede a acidez de soluções aquosas.\n\n## Cinética química\n\n### Velocidade média\n\n$$v = \\frac{|\\Delta[\\text{substância}]|}{\\Delta t}$$\n\nPara uma reação $\\mathrm{a\\,A + b\\,B \\rightarrow c\\,C}$, as velocidades de consumo e de formação se relacionam pelos coeficientes: $\\dfrac{v_{A}}{a} = \\dfrac{v_{B}}{b} = \\dfrac{v_{C}}{c}$.\n\n### Teoria das colisões\n\nPara reagir, as partículas precisam **colidir** com **energia suficiente** (pelo menos a **energia de ativação**) e com **orientação adequada**. No ponto de maior energia do caminho forma-se o **complexo ativado**.\n\n### Fatores que alteram a velocidade\n\n| Fator | Efeito | Explicação |\n|---|---|---|\n| Temperatura | Aumentar a temperatura em geral acelera a reação | Mais partículas com energia acima da de ativação |\n| Concentração de reagentes | Em geral, maior concentração → maior velocidade | Mais colisões por unidade de tempo |\n| Superfície de contato (sólidos) | Maior superfície → maior velocidade | Mais partículas expostas |\n| Catalisador | Acelera a reação sem ser consumido | Oferece caminho com **menor energia de ativação** |\n| Pressão (gases) | Maior pressão → maior concentração → em geral, maior velocidade | |\n\nO catalisador **não altera** o $\\Delta H$ da reação nem a posição do equilíbrio; ele apenas faz o equilíbrio ser atingido mais depressa. Enzimas são catalisadores biológicos.\n\n### Lei de velocidade\n\nPara uma reação $\\mathrm{a\\,A + b\\,B \\rightarrow produtos}$:\n\n$$v = k\\,[\\mathrm{A}]^{x}\\,[\\mathrm{B}]^{y}$$\n\nOs expoentes $x$ e $y$ (ordens) são determinados **experimentalmente**. Eles só coincidem com os coeficientes da equação quando a reação ocorre em **uma única etapa** (reação elementar). Em reações com várias etapas, a etapa mais lenta determina a velocidade.\n\n### Exemplo 1\n\nPara $v = k[\\mathrm{A}]^{2}$, se $[\\mathrm{A}]$ dobrar, a velocidade fica multiplicada por $2^{2} = 4$.\n\n## Equilíbrio químico\n\n### Característica dinâmica\n\nEm um sistema fechado, à medida que reagentes formam produtos, os produtos também reagem no sentido inverso. Quando as velocidades se igualam, as concentrações ficam **constantes**, mas as reações **continuam ocorrendo** (equilíbrio dinâmico). Constantes não significa iguais.\n\n### Constante de equilíbrio\n\nPara $\\mathrm{a\\,A + b\\,B \\rightleftharpoons c\\,C + d\\,D}$:\n\n$$K_{c} = \\frac{[\\mathrm{C}]^{c}\\,[\\mathrm{D}]^{d}}{[\\mathrm{A}]^{a}\\,[\\mathrm{B}]^{b}}$$\n\n- Usam-se as concentrações **no equilíbrio**.\n- Sólidos e líquidos puros não entram na expressão.\n- $K_{c}$ depende **apenas da temperatura** (para uma dada reação escrita de certa forma).\n- $K_{c}$ grande: produtos favorecidos; $K_{c}$ pequeno: reagentes favorecidos.\n- Para gases, pode-se usar $K_{p}$, com pressões parciais.\n\n### Exemplo 2\n\nPara $\\mathrm{A + B \\rightleftharpoons 2\\,C}$, no equilíbrio, $[\\mathrm{A}] = 1{,}0$ mol/L, $[\\mathrm{B}] = 2{,}0$ mol/L e $[\\mathrm{C}] = 2{,}0$ mol/L:\n\n$$K_{c} = \\frac{(2{,}0)^{2}}{1{,}0 \\times 2{,}0} = 2{,}0$$\n\n### Princípio de Le Chatelier\n\nQuando um sistema em equilíbrio sofre uma perturbação, ele se desloca no sentido que tende a reduzir essa perturbação.\n\n| Perturbação | Deslocamento | $K$ muda? |\n|---|---|---|\n| Adicionar reagente | Para os produtos | Não |\n| Retirar produto | Para os produtos | Não |\n| Aumentar a pressão (reduzindo o volume), com gases | Para o lado com **menos mols de gás** | Não |\n| Aumentar a temperatura | No sentido **endotérmico** | Sim |\n| Diminuir a temperatura | No sentido **exotérmico** | Sim |\n| Adicionar catalisador | Não desloca | Não |\n\n### Exemplo 3\n\nNa síntese da amônia, $\\mathrm{N_2(g) + 3\\,H_2(g) \\rightleftharpoons 2\\,NH_3(g)}$, com $\\Delta H$ negativo: aumentar a pressão favorece a amônia (4 mols de gás → 2 mols); diminuir a temperatura também favorece a amônia, mas torna a reação mais lenta. Na indústria, usa-se uma temperatura intermediária, alta pressão e catalisador, um compromisso entre rendimento e velocidade.\n\n## Equilíbrio da água e pH\n\nA água sofre autoionização:\n\n$$\\mathrm{H_2O(l) \\rightleftharpoons H^+(aq) + OH^-(aq)} \\qquad K_{w} = [\\mathrm{H^+}][\\mathrm{OH^-}]$$\n\n(mais rigorosamente, o $\\mathrm{H^+}$ está associado à água como $\\mathrm{H_3O^+}$).\n\nDefinições:\n\n$$\\mathrm{pH} = -\\log[\\mathrm{H^+}] \\qquad \\mathrm{pOH} = -\\log[\\mathrm{OH^-}]$$\n\n### Condições das aproximações usuais\n\n- **A 25 °C**, $K_{w} = 1{,}0 \\times 10^{-14}$, logo $\\mathrm{pH} + \\mathrm{pOH} = 14$ e a água pura tem pH 7.\n- $K_{w}$ **varia com a temperatura**. Em temperaturas mais altas, $K_{w}$ é maior, e a água pura neutra tem pH **menor que 7** (por exemplo, cerca de 6,3 a 80 °C). Neutro significa $[\\mathrm{H^+}] = [\\mathrm{OH^-}]$, e não \"pH 7\" em qualquer temperatura.\n- As concentrações em mol/L substituem as atividades em soluções **diluídas**; em soluções concentradas, o cálculo simples perde precisão.\n- Para ácidos e bases **fortes** em solução diluída, considera-se ionização ou dissociação completa.\n- Para soluções extremamente diluídas (por exemplo, $10^{-8}$ mol/L de $\\mathrm{HCl}$), não se pode ignorar o $\\mathrm{H^+}$ da própria água: o pH não fica básico, fica ligeiramente abaixo de 7.\n\n### Exemplos resolvidos\n\n**4.** Solução de $\\mathrm{HCl}$ 0,010 mol/L a 25 °C: $[\\mathrm{H^+}] = 1{,}0 \\times 10^{-2}$, pH = 2.\n\n**5.** Solução de $\\mathrm{NaOH}$ 0,0010 mol/L a 25 °C: $[\\mathrm{OH^-}] = 10^{-3}$, pOH = 3, pH = 11.\n\n**6.** Diluir 10 vezes uma solução de ácido forte aumenta o pH em 1 unidade (de 2 para 3), enquanto a solução permanecer bem acima de $10^{-7}$ mol/L.\n\n### Ácidos fracos\n\nPara um ácido fraco $\\mathrm{HA \\rightleftharpoons H^+ + A^-}$, a **constante de acidez** é $K_{a} = \\dfrac{[\\mathrm{H^+}][\\mathrm{A^-}]}{[\\mathrm{HA}]}$. Quando a ionização é pequena, usa-se a aproximação\n\n$$[\\mathrm{H^+}] \\approx \\sqrt{K_{a} \\cdot M}$$\n\n**7.** Ácido acético 0,10 mol/L, $K_{a} \\approx 1{,}8 \\times 10^{-5}$: $[\\mathrm{H^+}] \\approx \\sqrt{1{,}8 \\times 10^{-6}} \\approx 1{,}3 \\times 10^{-3}$ mol/L, pH ≈ 2,9. Ionização de cerca de 1,3%, o que confirma que a aproximação é aceitável.\n\n**Grau de ionização** ($\\alpha$): fração das moléculas ionizadas. Para $\\alpha$ pequeno, $K_{a} \\approx \\alpha^{2} M$ (lei de diluição de Ostwald): diluir um ácido fraco **aumenta** seu grau de ionização.\n\n### Soluções-tampão e hidrólise (noções)\n\n- **Tampão**: mistura de ácido fraco e sua base conjugada (ou base fraca e seu ácido conjugado) que resiste a variações de pH. O sangue tem sistemas tampão, como o par ácido carbônico e bicarbonato.\n- **Hidrólise salina**: sais de ácido forte com base fraca (como $\\mathrm{NH_4Cl}$) dão soluções ácidas; de ácido fraco com base forte (como $\\mathrm{CH_3COONa}$), soluções básicas.\n\n## Erros comuns\n\n- Achar que no equilíbrio as concentrações são iguais ou que as reações param.\n- Dizer que o catalisador aumenta o rendimento no equilíbrio.\n- Incluir sólidos e líquidos puros na expressão de $K$.\n- Usar pH + pOH = 14 em qualquer temperatura.\n- Confundir ácido forte com ácido concentrado.\n\n## Pontos importantes para provas\n\n- Fatores que alteram a velocidade e o papel do catalisador.\n- Expressão de $K_{c}$ e efeito da temperatura sobre $K$.\n- Le Chatelier aplicado à síntese da amônia e a outros sistemas.\n- pH de ácidos e bases fortes e fracos, com as condições das aproximações.\n\n## Em resumo\n\n- Velocidade depende de temperatura, concentração, superfície e catalisador.\n- Equilíbrio é dinâmico; $K$ depende só da temperatura.\n- Le Chatelier prevê o deslocamento após perturbações.\n- pH = −log[H⁺]; a escala 0–14 com neutro em 7 vale a 25 °C para soluções diluídas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 12.2: Factors Affecting Reaction Rates.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 13.2: Equilibrium Constants.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 13.3: Shifting Equilibria: Le Châtelier's Principle.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.2: pH and pOH.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+   "topic_key": "quimica.fisico_quimica.cinetica_equilibrio_ph",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0005",
+   "slug": "quimica-inorganica-acidos-e-bases",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química inorgânica: ácidos e bases (definições, força e nomenclatura)",
+   "body_md": "## Ideia central\n\n**Ácidos** e **bases** são definidos por diferentes **modelos**, cada um útil em um contexto. No modelo de **Arrhenius**, ácidos liberam $\\mathrm{H^+}$ (como $\\mathrm{H_3O^+}$) e bases liberam $\\mathrm{OH^-}$ em água. No de **Brønsted-Lowry**, ácido é doador de próton e base é receptora de próton. No de **Lewis**, ácido recebe e base doa um par de elétrons. Um ponto essencial: **força** de um ácido (o quanto ele se ioniza) é diferente de **concentração** (quanto ácido há por volume).\n\n## Modelos de definição\n\n| Modelo | Ácido | Base | Alcance |\n|---|---|---|---|\n| Arrhenius | Em água, produz $\\mathrm{H^+}$ ($\\mathrm{H_3O^+}$) | Em água, produz $\\mathrm{OH^-}$ | Restrito a soluções aquosas |\n| Brønsted-Lowry | Doa próton ($\\mathrm{H^+}$) | Recebe próton | Inclui bases sem $\\mathrm{OH^-}$, como $\\mathrm{NH_3}$ |\n| Lewis | Recebe par de elétrons | Doa par de elétrons | O mais amplo; inclui reações sem transferência de próton |\n\n### Exemplos\n\n- Arrhenius: $\\mathrm{HCl(aq) \\rightarrow H^+(aq) + Cl^-(aq)}$; $\\mathrm{NaOH(s) \\rightarrow Na^+(aq) + OH^-(aq)}$.\n- Brønsted-Lowry: $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. A amônia recebe próton (base) e a água doa (ácido).\n- Lewis: $\\mathrm{BF_3 + NH_3 \\rightarrow F_3B{-}NH_3}$. O $\\mathrm{BF_3}$ recebe o par de elétrons do nitrogênio.\n\n### Pares conjugados\n\nNo modelo de Brønsted-Lowry, ao doar um próton, o ácido se torna sua **base conjugada**; ao receber, a base se torna seu **ácido conjugado**:\n\n$$\\mathrm{HCl + H_2O \\rightarrow Cl^- + H_3O^+}$$\n\nPares: $\\mathrm{HCl/Cl^-}$ e $\\mathrm{H_3O^+/H_2O}$. A água é **anfótera**: pode agir como ácido ou como base. Quanto mais forte o ácido, mais fraca sua base conjugada.\n\n## Classificação dos ácidos\n\n| Critério | Tipos | Exemplos |\n|---|---|---|\n| Presença de oxigênio | Hidrácidos (sem O) e oxiácidos (com O) | $\\mathrm{HCl}$, $\\mathrm{H_2S}$; $\\mathrm{H_2SO_4}$, $\\mathrm{HNO_3}$ |\n| Número de hidrogênios ionizáveis | Mono, di, tri... | $\\mathrm{HNO_3}$ (mono), $\\mathrm{H_2SO_4}$ (di), $\\mathrm{H_3PO_4}$ (tri) |\n| Força | Fortes, moderados, fracos | Fortes: $\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$, $\\mathrm{HNO_3}$, $\\mathrm{H_2SO_4}$ (1ª ionização); fracos: $\\mathrm{HF}$, $\\mathrm{H_2S}$, $\\mathrm{HCN}$, $\\mathrm{H_2CO_3}$ |\n\nAtenção ao **ácido fosforoso** ($\\mathrm{H_3PO_3}$): tem 3 hidrogênios, mas apenas 2 ionizáveis, porque um deles está ligado diretamente ao fósforo.\n\n### Regra prática para oxiácidos\n\nCalcula-se a diferença $x$ entre o número de átomos de O e o número de H ionizáveis: $x \\geq 2$ costuma indicar ácido forte; $x = 1$, moderado; $x = 0$, fraco. Por exemplo, $\\mathrm{H_2SO_4}$: $4 - 2 = 2$ (forte); $\\mathrm{H_3PO_4}$: $4 - 3 = 1$ (moderado); $\\mathrm{HClO}$: $1 - 1 = 0$ (fraco). É uma regra empírica, com exceções; o $\\mathrm{H_2CO_3}$, por exemplo, daria $x = 1$, mas é fraco.\n\n## Classificação das bases\n\n- **Fortes**: hidróxidos de metais alcalinos ($\\mathrm{NaOH}$, $\\mathrm{KOH}$) e de alguns alcalinoterrosos ($\\mathrm{Ca(OH)_2}$, $\\mathrm{Ba(OH)_2}$), que se dissociam completamente na parte que se dissolve.\n- **Fracas**: $\\mathrm{NH_3}$ (ou $\\mathrm{NH_4OH}$, na notação tradicional), hidróxidos de muitos metais de transição.\n- **Solubilidade**: hidróxidos alcalinos são solúveis; $\\mathrm{Mg(OH)_2}$ e $\\mathrm{Al(OH)_3}$ são pouco solúveis (usados em antiácidos).\n\nUma base pode ser forte e pouco solúvel: a pequena parte dissolvida se dissocia por completo.\n\n## Força × concentração\n\n| Situação | Força | Concentração | Consequência |\n|---|---|---|---|\n| $\\mathrm{HCl}$ 0,001 mol/L | Forte | Baixa | Ionização praticamente total, mas pouco $\\mathrm{H^+}$ (pH 3, a 25 °C) |\n| Ácido acético 1 mol/L | Fraco | Alta | Pequena fração ionizada (pH cerca de 2,4, a 25 °C) |\n\nPor isso, uma solução de ácido fraco concentrado pode ter pH **menor** que uma de ácido forte muito diluído. Força é propriedade da substância (medida por $K_{a}$ ou pelo grau de ionização); concentração é propriedade da solução.\n\n## Nomenclatura\n\n### Ácidos\n\n| Tipo | Regra | Exemplo |\n|---|---|---|\n| Hidrácido | Ácido + nome do elemento + **ídrico** | $\\mathrm{HCl}$: ácido clorídrico; $\\mathrm{H_2S}$: ácido sulfídrico |\n| Oxiácido, Nox maior | Ácido + elemento + **ico** | $\\mathrm{H_2SO_4}$: ácido sulfúrico; $\\mathrm{HNO_3}$: ácido nítrico |\n| Oxiácido, Nox menor | Ácido + elemento + **oso** | $\\mathrm{H_2SO_3}$: ácido sulfuroso; $\\mathrm{HNO_2}$: ácido nitroso |\n| Série do cloro | **hipo...oso**, **...oso**, **...ico**, **per...ico** | $\\mathrm{HClO}$, $\\mathrm{HClO_2}$, $\\mathrm{HClO_3}$, $\\mathrm{HClO_4}$ |\n\n### Bases\n\nHidróxido de + nome do cátion: $\\mathrm{NaOH}$, hidróxido de sódio; $\\mathrm{Fe(OH)_2}$, hidróxido de ferro(II); $\\mathrm{Fe(OH)_3}$, hidróxido de ferro(III).\n\n## Indicadores e escala de pH\n\nIndicadores ácido-base mudam de cor em faixas de pH: a **fenolftaleína** é incolor em meio ácido e neutro e rosa em meio básico (a partir de pH próximo de 8 a 10); o **tornassol** fica vermelho em meio ácido e azul em meio básico; o extrato de repolho roxo muda de cor ao longo de uma faixa ampla. A 25 °C, em soluções diluídas, pH abaixo de 7 é ácido, 7 é neutro e acima de 7 é básico (o cálculo de pH está detalhado em Físico-Química).\n\n## Aplicações práticas\n\n- $\\mathrm{H_2SO_4}$: o ácido mais produzido industrialmente; baterias de automóveis, fertilizantes.\n- $\\mathrm{HCl}$: presente no suco gástrico; limpeza de superfícies (ácido muriático).\n- $\\mathrm{NaOH}$: produção de sabão, desentupidores (muito corrosivo).\n- $\\mathrm{Mg(OH)_2}$ e $\\mathrm{Al(OH)_3}$: antiácidos.\n\n## Erros comuns\n\n- Confundir ácido forte com concentrado e fraco com diluído.\n- Achar que toda base precisa ter $\\mathrm{OH^-}$ na fórmula (a amônia é base de Brønsted-Lowry).\n- Contar todos os H como ionizáveis no $\\mathrm{H_3PO_3}$.\n- Tratar os três modelos como contraditórios: eles são complementares, com alcances diferentes.\n\n## Pontos importantes para provas\n\n- Identifique ácidos e bases segundo cada modelo e os pares conjugados.\n- Classifique ácidos por força, número de H ionizáveis e presença de oxigênio.\n- Diferencie força e concentração.\n- Dê nomes a ácidos e bases pelas regras de nomenclatura.\n\n## Em resumo\n\n- Arrhenius: $\\mathrm{H^+}$ e $\\mathrm{OH^-}$ em água; Brønsted-Lowry: doa ou recebe próton; Lewis: recebe ou doa par de elétrons.\n- Força mede a extensão da ionização; concentração mede a quantidade por volume.\n- Hidrácidos terminam em \"ídrico\"; oxiácidos, em \"ico\" ou \"oso\".\n- Indicadores mudam de cor conforme o pH.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.1: Brønsted-Lowry Acids and Bases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 14.3: Relative Strengths of Acids and Bases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.7: Chemical Nomenclature.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "047a3c19-6572-45e7-87fa-ba36b78190d0",
+   "topic_key": "quimica.inorganica.acidos_bases",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0006",
+   "slug": "quimica-inorganica-sais-oxidos-e-reacoes",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química inorgânica: sais, óxidos, reações e número de oxidação",
+   "body_md": "## Ideia central\n\nAlém dos ácidos e das bases, a química inorgânica classifica os compostos em **sais** e **óxidos**. Sais se formam, por exemplo, na **neutralização** entre ácidos e bases; óxidos são compostos binários do oxigênio com outro elemento. Essas substâncias participam de reações classificadas em **síntese**, **decomposição**, **simples troca** e **dupla troca**. Para entender muitas delas, especialmente as de oxirredução, usa-se o **número de oxidação** (Nox).\n\n## Sais\n\n### Neutralização\n\n$$\\mathrm{HCl + NaOH \\rightarrow NaCl + H_2O}$$\n\n$$\\mathrm{H_2SO_4 + 2\\,NaOH \\rightarrow Na_2SO_4 + 2\\,H_2O}$$\n\nNa neutralização total, todos os $\\mathrm{H^+}$ ionizáveis reagem com todos os $\\mathrm{OH^-}$. Na parcial, podem se formar **hidrogenossais** (como $\\mathrm{NaHCO_3}$) ou **hidroxissais**.\n\n### Nomenclatura\n\nNome do ânion + de + nome do cátion. O ânion recebe terminação conforme o ácido de origem:\n\n| Terminação do ácido | Terminação do ânion | Exemplo |\n|---|---|---|\n| ídrico | eto | $\\mathrm{HCl}$ → cloreto; $\\mathrm{NaCl}$: cloreto de sódio |\n| ico | ato | $\\mathrm{H_2SO_4}$ → sulfato; $\\mathrm{CaSO_4}$: sulfato de cálcio |\n| oso | ito | $\\mathrm{HNO_2}$ → nitrito; $\\mathrm{KNO_2}$: nitrito de potássio |\n\nOutros exemplos: $\\mathrm{CaCO_3}$, carbonato de cálcio (calcário, mármore); $\\mathrm{NaHCO_3}$, hidrogenocarbonato de sódio (bicarbonato de sódio); $\\mathrm{NaClO}$, hipoclorito de sódio (água sanitária).\n\n### Propriedades\n\n- Em geral, sólidos iônicos com altos pontos de fusão.\n- Conduzem eletricidade quando fundidos ou dissolvidos em água.\n- Solubilidade em água variável: sais de sódio, potássio, amônio e nitratos costumam ser solúveis; muitos carbonatos, fosfatos e sulfetos são pouco solúveis; o $\\mathrm{AgCl}$ é pouco solúvel. Essas tendências são regras práticas, com exceções.\n\n## Óxidos\n\n| Tipo | Comportamento | Exemplos |\n|---|---|---|\n| Ácidos (anidridos) | Em geral de ametais; com água formam ácidos e reagem com bases | $\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3}$; $\\mathrm{SO_3 + H_2O \\rightarrow H_2SO_4}$ |\n| Básicos | Em geral de metais alcalinos e alcalinoterrosos; com água formam bases e reagem com ácidos | $\\mathrm{CaO + H_2O \\rightarrow Ca(OH)_2}$ (cal virgem → cal hidratada) |\n| Anfóteros | Reagem com ácidos e com bases fortes | $\\mathrm{Al_2O_3}$, $\\mathrm{ZnO}$ |\n| Neutros | Não reagem com água, ácidos ou bases nas condições usuais | $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_2O}$ |\n| Peróxidos | Oxigênio com Nox −1 | $\\mathrm{H_2O_2}$, $\\mathrm{Na_2O_2}$ |\n\nÓxidos ácidos como $\\mathrm{SO_2}$, $\\mathrm{SO_3}$ e $\\mathrm{NO_2}$ estão ligados à chuva ácida; óxidos básicos como a cal virgem ($\\mathrm{CaO}$) são usados para corrigir a acidez de solos.\n\n## Número de oxidação (Nox)\n\nÉ a carga que um átomo teria se os elétrons das ligações fossem atribuídos ao átomo mais eletronegativo.\n\nRegras práticas:\n\n1. Substância simples: Nox = 0 ($\\mathrm{O_2}$, $\\mathrm{Fe}$).\n2. Íon monoatômico: Nox = carga ($\\mathrm{Na^+}$: +1; $\\mathrm{Cl^-}$: −1).\n3. Em compostos: metais alcalinos +1; alcalinoterrosos +2; hidrogênio geralmente +1 (−1 em hidretos metálicos, como $\\mathrm{NaH}$); oxigênio geralmente −2 (−1 em peróxidos; +2 no $\\mathrm{OF_2}$).\n4. A soma dos Nox é zero em compostos neutros e igual à carga em íons.\n\n### Exemplos\n\n- $\\mathrm{H_2SO_4}$: $2(+1) + x + 4(-2) = 0 \\Rightarrow x = +6$ para o enxofre.\n- $\\mathrm{Cr_2O_7^{2-}}$: $2x + 7(-2) = -2 \\Rightarrow x = +6$ para o cromo.\n- $\\mathrm{NH_4^+}$: $x + 4(+1) = +1 \\Rightarrow x = -3$ para o nitrogênio.\n\n## Reações inorgânicas\n\n| Tipo | Esquema | Exemplo |\n|---|---|---|\n| Síntese (adição) | $\\mathrm{A + B \\rightarrow AB}$ | $\\mathrm{2\\,H_2 + O_2 \\rightarrow 2\\,H_2O}$ |\n| Decomposição (análise) | $\\mathrm{AB \\rightarrow A + B}$ | $\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}$ (com aquecimento) |\n| Simples troca (deslocamento) | $\\mathrm{A + BC \\rightarrow AC + B}$ | $\\mathrm{Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu}$ |\n| Dupla troca | $\\mathrm{AB + CD \\rightarrow AD + CB}$ | $\\mathrm{AgNO_3 + NaCl \\rightarrow AgCl + NaNO_3}$ |\n\n### Quando ocorrem\n\n- **Simples troca**: o elemento isolado precisa ser **mais reativo** que o que será deslocado. Na fila de reatividade dos metais, o zinco é mais reativo que o cobre, por isso desloca o cobre da solução; o cobre não desloca o zinco. Metais mais reativos que o hidrogênio (como zinco e ferro) liberam $\\mathrm{H_2}$ ao reagir com ácidos diluídos; o cobre, nas mesmas condições, não libera.\n- **Dupla troca** em solução ocorre, em geral, quando há formação de **precipitado** (substância pouco solúvel), de **gás** ou de **substância pouco ionizada** (como a água).\n\n### Oxirredução\n\nReação em que há **transferência de elétrons**, com variação de Nox:\n\n$$\\mathrm{Zn(s) + Cu^{2+}(aq) \\rightarrow Zn^{2+}(aq) + Cu(s)}$$\n\n- Zinco: Nox de 0 para +2 → **perde elétrons** → sofre **oxidação** → é o **agente redutor**.\n- Cobre: Nox de +2 para 0 → **ganha elétrons** → sofre **redução** → o $\\mathrm{Cu^{2+}}$ é o **agente oxidante**.\n\nO número de elétrons perdidos é igual ao de elétrons ganhos, o que permite balancear equações de oxirredução. Esse tipo de reação é a base das **pilhas** e da **eletrólise**, temas da eletroquímica.\n\n## Erros comuns\n\n- Achar que todo sal é neutro: sais podem formar soluções ácidas ou básicas por hidrólise.\n- Confundir agente oxidante (que é reduzido) com espécie oxidada.\n- Esquecer a exceção do Nox do oxigênio nos peróxidos.\n- Prever simples troca sem verificar a reatividade.\n\n## Pontos importantes para provas\n\n- Nomenclatura de sais e de óxidos.\n- Classificação dos óxidos e relação com chuva ácida e correção de solos.\n- Cálculo de Nox e identificação de oxidação e redução.\n- Condições de ocorrência de simples e dupla troca.\n\n## Em resumo\n\n- Sais formam-se na neutralização; o ânion recebe as terminações eto, ato ou ito.\n- Óxidos podem ser ácidos, básicos, anfóteros, neutros ou peróxidos.\n- Reações inorgânicas: síntese, decomposição, simples troca e dupla troca.\n- Oxirredução envolve transferência de elétrons e variação de Nox.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 4.2: Classifying Chemical Reactions.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.7: Chemical Nomenclature.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "047a3c19-6572-45e7-87fa-ba36b78190d0",
+   "topic_key": "quimica.inorganica.sais_oxidos_reacoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0007",
+   "slug": "quimica-organica-o-carbono-e-os-compostos-organicos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química orgânica: o carbono, representações e propriedades gerais",
+   "body_md": "## Ideia central\n\nA **química orgânica** estuda os compostos de **carbono**, com exceção de algumas substâncias tradicionalmente tratadas na química inorgânica, como $\\mathrm{CO}$, $\\mathrm{CO_2}$, carbonatos, cianetos e carbetos. O carbono forma uma enorme variedade de compostos porque faz **quatro ligações covalentes** e se liga facilmente a outros átomos de carbono, formando cadeias e anéis. Para estudar essas moléculas, é preciso saber **representá-las**, reconhecer o **tipo de ligação** de cada carbono e relacionar a estrutura às **propriedades gerais**.\n\n## Um pouco de história\n\nAté o início do século XIX, acreditava-se que compostos orgânicos só poderiam ser produzidos por seres vivos, graças a uma \"força vital\". Em 1828, Friedrich Wöhler obteve **ureia**, substância presente na urina, a partir do cianato de amônio, um composto considerado inorgânico. Esse e outros experimentos contribuíram para abandonar a teoria da força vital. Hoje, milhões de compostos orgânicos são conhecidos, naturais ou sintéticos.\n\n## Características do carbono\n\n- **Tetravalência**: em geral, forma quatro ligações covalentes.\n- **Encadeamento**: liga-se a outros carbonos, formando cadeias longas, ramificadas e cíclicas.\n- **Ligações simples, duplas e triplas** entre carbonos ou com outros átomos.\n- Liga-se a **heteroátomos**, como O, N, S e halogênios.\n\n### Tipos de carbono quanto às ligações\n\n| Ligações do carbono | Hibridização | Geometria aproximada | Ângulo aproximado | Exemplo |\n|---|---|---|---|---|\n| 4 simples | $sp^{3}$ | Tetraédrica | 109,5° | Metano, $\\mathrm{CH_4}$ |\n| 1 dupla e 2 simples | $sp^{2}$ | Trigonal plana | 120° | Eteno, $\\mathrm{H_2C{=}CH_2}$ |\n| 1 tripla e 1 simples (ou 2 duplas) | $sp$ | Linear | 180° | Etino, $\\mathrm{HC{\\equiv}CH}$ |\n\nUma ligação simples é do tipo **sigma** (σ); uma dupla tem uma σ e uma **pi** (π); uma tripla tem uma σ e duas π. A ligação π impede a rotação livre em torno da ligação dupla, o que é importante na isomeria geométrica.\n\n## Representações\n\n| Representação | Etanol |\n|---|---|\n| Fórmula molecular | $\\mathrm{C_2H_6O}$ |\n| Fórmula estrutural condensada | $\\mathrm{CH_3CH_2OH}$ ou $\\mathrm{CH_3{-}CH_2{-}OH}$ |\n| Fórmula estrutural plana | Todos os átomos e ligações desenhados (em texto: H₃C–CH₂–OH, mostrando cada H) |\n| Fórmula de linhas (bastão) | Cada vértice e extremidade é um carbono; os hidrogênios ligados ao carbono ficam implícitos |\n\nA fórmula molecular **não** identifica a substância: $\\mathrm{C_2H_6O}$ corresponde ao etanol ($\\mathrm{CH_3CH_2OH}$) e ao éter dimetílico ($\\mathrm{CH_3OCH_3}$), substâncias diferentes (isômeros).\n\n### Contagem de hidrogênios na fórmula de linhas\n\nComo cada carbono faz 4 ligações, o número de H implícitos é 4 menos o número de ligações já desenhadas. Um vértice com duas linhas simples tem 2 H; um vértice ligado a três carbonos tem 1 H.\n\n## Propriedades gerais dos compostos orgânicos\n\nSão tendências, não regras absolutas:\n\n| Propriedade | Tendência | Exceções e cuidados |\n|---|---|---|\n| Ligações | Predominantemente covalentes | Sais orgânicos (como o acetato de sódio) têm ligação iônica |\n| Polaridade | Hidrocarbonetos são apolares; grupos com O e N aumentam a polaridade | Depende da estrutura total |\n| Solubilidade em água | Baixa para hidrocarbonetos; maior para moléculas pequenas com grupos polares (como etanol, ácido acético) | Cadeias carbônicas longas reduzem a solubilidade em água |\n| Pontos de fusão e ebulição | Em geral mais baixos que os de compostos iônicos | Aumentam com o tamanho da molécula e com ligações de hidrogênio |\n| Combustibilidade | Muitos são inflamáveis | Combustão completa forma $\\mathrm{CO_2}$ e $\\mathrm{H_2O}$ |\n| Condutividade | Em geral, não conduzem eletricidade | Ácidos orgânicos em água conduzem um pouco |\n\n## Por que estudar por grupos\n\nMoléculas com o mesmo **grupo funcional** (como o grupo –OH dos álcoois) tendem a apresentar comportamento químico semelhante. Por isso, a química orgânica é organizada em **funções** (detalhadas em \"Funções orgânicas\"), com regras de **nomenclatura**, estudo de **isomeria**, **reações** e aplicações como **polímeros**.\n\n## Química orgânica no cotidiano e na vida\n\n- **Combustíveis**: gasolina, diesel, gás natural, etanol.\n- **Biomoléculas**: carboidratos, lipídios, proteínas e ácidos nucleicos (estudados também em Biologia, com foco na função biológica; aqui o foco é a estrutura e a reatividade).\n- **Materiais**: plásticos, fibras, borrachas, tintas.\n- **Medicamentos**, cosméticos, aromas e corantes.\n\n## Erros comuns\n\n- Achar que \"orgânico\" significa \"natural\" ou \"produzido por seres vivos\".\n- Classificar $\\mathrm{CO_2}$ ou carbonatos como compostos orgânicos no sentido usual.\n- Dizer que todo composto orgânico é insolúvel em água.\n- Esquecer os hidrogênios implícitos nas fórmulas de linhas.\n\n## Pontos importantes para provas\n\n- Relacione tipo de ligação, hibridização e geometria do carbono.\n- Converta entre fórmulas molecular, condensada e de linhas.\n- Reconheça que a mesma fórmula molecular pode corresponder a compostos diferentes.\n- Use as propriedades gerais como tendências, verificando os grupos presentes.\n\n## Em resumo\n\n- Química orgânica estuda compostos de carbono (com algumas exceções históricas).\n- O carbono é tetravalente e forma cadeias e anéis.\n- Carbono $sp^{3}$: tetraédrico; $sp^{2}$: trigonal plano; $sp$: linear.\n- Fórmulas estruturais revelam o que a fórmula molecular esconde.\n- As propriedades dependem dos grupos funcionais e do tamanho da cadeia.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 8.2: Hybrid Atomic Orbitals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 3.1: Functional Groups.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/3-1-functional-groups",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "2fa65779-5326-4e6f-b1c0-5c608d960eb3",
+   "topic_key": "quimica.organica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0008",
+   "slug": "quimica-cadeias-carbonicas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Cadeias carbônicas: classificação dos carbonos e das cadeias",
+   "body_md": "## Ideia central\n\nA **cadeia carbônica** é o \"esqueleto\" de uma molécula orgânica: o conjunto de átomos de carbono ligados entre si e os heteroátomos que estejam **entre** carbonos. As cadeias são classificadas segundo quatro critérios: **disposição** (aberta ou fechada), **ramificação** (normal ou ramificada), **tipo de ligação** (saturada ou insaturada) e **natureza dos átomos** (homogênea ou heterogênea). Antes disso, cada carbono pode ser classificado pelo número de carbonos a que está ligado (primário, secundário, terciário ou quaternário).\n\n## Classificação dos carbonos\n\n| Carbono | Ligado a quantos outros carbonos | Exemplo no isobutano, $\\mathrm{(CH_3)_3CH}$ |\n|---|---|---|\n| Primário | 0 ou 1 | Os três $\\mathrm{CH_3}$ |\n| Secundário | 2 | Nenhum |\n| Terciário | 3 | O carbono central (CH) |\n| Quaternário | 4 | Nenhum |\n\nNo metano, o único carbono não está ligado a outros carbonos e é considerado primário.\n\n### Exemplo\n\nNo 2,2-dimetilbutano, $\\mathrm{CH_3{-}C(CH_3)_2{-}CH_2{-}CH_3}$:\n\n- Primários: 4 (os quatro $\\mathrm{CH_3}$).\n- Secundário: 1 (o $\\mathrm{CH_2}$).\n- Quaternário: 1 (o carbono 2, ligado a quatro carbonos).\n- Terciário: 0.\n\n## Classificação das cadeias\n\n### 1. Disposição\n\n| Tipo | Característica | Exemplo |\n|---|---|---|\n| **Aberta** (acíclica, alifática) | Extremidades livres | Butano, $\\mathrm{CH_3CH_2CH_2CH_3}$ |\n| **Fechada** (cíclica) | Forma anel | Ciclo-hexano, $\\mathrm{C_6H_{12}}$ |\n| **Mista** | Parte cíclica e parte aberta | Metilciclo-hexano |\n\nCadeias fechadas se dividem em:\n\n- **Aromáticas**: possuem anel aromático, como o anel benzênico ($\\mathrm{C_6H_6}$), com elétrons π deslocalizados.\n- **Alicíclicas** (não aromáticas): anéis sem aromaticidade, como o ciclo-hexano.\n\nAromáticas podem ser **mononucleares** (um anel benzênico) ou **polinucleares** (vários anéis, isolados ou condensados, como no naftaleno).\n\n### 2. Ramificação (cadeias abertas)\n\n- **Normal** (reta, não ramificada): só há carbonos primários e secundários; a cadeia tem apenas duas extremidades.\n- **Ramificada**: há pelo menos um carbono terciário ou quaternário, ou seja, mais de duas extremidades.\n\n\"Reta\" não se refere à forma geométrica real: a cadeia \"normal\" é, na verdade, em zigue-zague, por causa dos ângulos tetraédricos.\n\n### 3. Tipo de ligação entre carbonos\n\n- **Saturada**: apenas ligações simples entre carbonos.\n- **Insaturada**: pelo menos uma ligação dupla ou tripla **entre carbonos**.\n\nUma ligação dupla $\\mathrm{C{=}O}$, como em aldeídos e cetonas, **não** torna a cadeia insaturada, porque não é entre carbonos.\n\n### 4. Natureza dos átomos na cadeia\n\n- **Homogênea**: só carbonos na cadeia.\n- **Heterogênea**: há um **heteroátomo** (O, N, S...) **entre dois carbonos**.\n\nExemplos:\n\n| Composto | Fórmula | Homogênea ou heterogênea | Por quê |\n|---|---|---|---|\n| Etanol | $\\mathrm{CH_3CH_2OH}$ | Homogênea | O oxigênio está na extremidade, não entre carbonos |\n| Éter dimetílico | $\\mathrm{CH_3{-}O{-}CH_3}$ | Heterogênea | O oxigênio está entre dois carbonos |\n| Metilamina | $\\mathrm{CH_3NH_2}$ | Homogênea | N na extremidade |\n| Dimetilamina | $\\mathrm{CH_3{-}NH{-}CH_3}$ | Heterogênea | N entre carbonos |\n\nEm cadeias fechadas, anéis com heteroátomos são chamados **heterocíclicos** (como a piridina).\n\n## Exemplo completo\n\nClassifique a cadeia de $\\mathrm{CH_3{-}CH{=}CH{-}CH(CH_3){-}CH_3}$ (4-metilpent-2-eno):\n\n1. Aberta.\n2. Ramificada (há um carbono terciário, o C4).\n3. Insaturada (dupla entre C2 e C3).\n4. Homogênea (só carbonos na cadeia).\n\n## Fórmula geral e insaturações\n\nPara hidrocarbonetos de cadeia aberta e saturada (alcanos), a fórmula geral é $\\mathrm{C_nH_{2n+2}}$. Cada ligação dupla ou cada anel reduz 2 hidrogênios; cada tripla reduz 4. Isso permite estimar, a partir da fórmula molecular, o número de insaturações e anéis:\n\n$$\\text{insaturações} = \\frac{2C + 2 + N - H - X}{2}$$\n\n(C = carbonos, H = hidrogênios, N = nitrogênios, X = halogênios; o oxigênio não entra). Para o benzeno, $\\mathrm{C_6H_6}$: $\\dfrac{12 + 2 - 6}{2} = 4$ (um anel e três duplas).\n\n## Erros comuns\n\n- Considerar heterogênea uma cadeia com heteroátomo apenas na extremidade.\n- Considerar insaturada uma cadeia que só tem dupla C=O.\n- Confundir cadeia aromática com \"cadeia que tem cheiro\".\n- Contar ramificação sem identificar carbonos terciários ou quaternários.\n\n## Pontos importantes para provas\n\n- Classifique carbonos (primário a quaternário).\n- Aplique os quatro critérios de classificação de cadeias.\n- Diferencie aromáticas e alicíclicas.\n- Use a fórmula geral para reconhecer insaturações e anéis.\n\n## Em resumo\n\n- Carbonos são primários, secundários, terciários ou quaternários conforme os carbonos vizinhos.\n- Cadeias: abertas, fechadas ou mistas; normais ou ramificadas; saturadas ou insaturadas; homogêneas ou heterogêneas.\n- Insaturação e heteroátomo só contam quando estão entre carbonos.\n- Cadeias fechadas podem ser aromáticas ou alicíclicas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.1: Hydrocarbons.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 8.2: Hybrid Atomic Orbitals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "0f844d56-03ad-4c25-b48b-ce3ce4a5715e",
+   "topic_key": "quimica.organica.cadeias",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0009",
+   "slug": "quimica-funcoes-organicas-visao-integrada",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Funções orgânicas: como identificar os grupos funcionais",
+   "body_md": "## Ideia central\n\nUma **função orgânica** é um conjunto de compostos com o mesmo **grupo funcional**, isto é, o mesmo arranjo de átomos responsável por propriedades químicas semelhantes. Reconhecer grupos funcionais é a habilidade central da química orgânica: ela permite nomear compostos, prever propriedades e entender reações. Este tópico apresenta o mapa geral das funções e uma estratégia para identificá-las; cada função é aprofundada em seu próprio tópico.\n\n## Quadro geral das funções\n\n| Função | Grupo funcional | Exemplo | Nome |\n|---|---|---|---|\n| Hidrocarboneto | Só C e H | $\\mathrm{CH_3CH_3}$ | Etano |\n| Álcool | –OH em carbono **saturado** | $\\mathrm{CH_3CH_2OH}$ | Etanol |\n| Fenol | –OH ligado diretamente a **anel aromático** | $\\mathrm{C_6H_5OH}$ | Fenol (hidroxibenzeno) |\n| Enol | –OH em carbono de **dupla C=C** | $\\mathrm{CH_2{=}CHOH}$ | Etenol (instável) |\n| Éter | C–**O**–C | $\\mathrm{CH_3OCH_3}$ | Metoximetano |\n| Aldeído | –**CHO** (carbonila na extremidade) | $\\mathrm{CH_3CHO}$ | Etanal |\n| Cetona | C–**CO**–C (carbonila entre carbonos) | $\\mathrm{CH_3COCH_3}$ | Propanona |\n| Ácido carboxílico | –**COOH** | $\\mathrm{CH_3COOH}$ | Ácido etanoico |\n| Éster | –**COO**–C | $\\mathrm{CH_3COOCH_3}$ | Etanoato de metila |\n| Amina | N ligado a carbono, derivado da amônia | $\\mathrm{CH_3NH_2}$ | Metilamina (metanamina) |\n| Amida | N ligado à **carbonila**: –**CONH₂** | $\\mathrm{CH_3CONH_2}$ | Etanamida |\n| Haleto orgânico | C–X (X = F, Cl, Br, I) | $\\mathrm{CH_3Cl}$ | Clorometano |\n| Nitrocomposto | –$\\mathrm{NO_2}$ | $\\mathrm{CH_3NO_2}$ | Nitrometano |\n| Nitrila | –C≡N | $\\mathrm{CH_3CN}$ | Etanonitrila |\n\n## Estratégia de identificação\n\n1. **Há oxigênio?**\n   - Um O com H (–OH): verificar onde está o carbono → álcool (carbono saturado), fenol (anel aromático) ou enol (C=C).\n   - Um O entre dois carbonos, sem carbonila: **éter**.\n   - Há **carbonila** (C=O)? Então:\n     - C=O na extremidade, ligada a H: **aldeído**.\n     - C=O entre dois carbonos: **cetona**.\n     - C=O ligada a –OH: **ácido carboxílico**.\n     - C=O ligada a O–C: **éster**.\n     - C=O ligada a N: **amida**.\n2. **Há nitrogênio sem carbonila vizinha?** **Amina** (ou nitrila, nitrocomposto, conforme o grupo).\n3. **Há halogênio?** Haleto orgânico.\n4. **Só C e H?** Hidrocarboneto.\n\n### Pares que mais se confundem\n\n| Par | Diferença decisiva |\n|---|---|\n| Álcool × fenol | No fenol, o –OH está **diretamente** no anel aromático. Em $\\mathrm{C_6H_5CH_2OH}$ (álcool benzílico), o –OH está em um carbono saturado fora do anel: é **álcool** |\n| Éter × éster | Éster tem **carbonila** ao lado do oxigênio: –COO–. Éter não tem carbonila: –O– |\n| Amina × amida | Amida tem o nitrogênio ligado à **carbonila**; amina não |\n| Aldeído × cetona | Aldeído: carbonila na **ponta** da cadeia (ligada a pelo menos um H); cetona: carbonila **entre** carbonos |\n| Ácido carboxílico × éster | No ácido, a carbonila está ligada a **OH**; no éster, a **O–C** |\n\n## Compostos com várias funções\n\nMuitas moléculas têm mais de um grupo funcional (**funções mistas**):\n\n- **Aminoácidos**: amina e ácido carboxílico (como a glicina, $\\mathrm{H_2NCH_2COOH}$).\n- **Ácido salicílico**: fenol e ácido carboxílico.\n- **Ácido acetilsalicílico**: éster e ácido carboxílico (o –OH fenólico do ácido salicílico foi transformado em éster).\n- **Glicose** (forma aberta): aldeído e vários grupos álcool.\n\nEm provas, é comum pedir para identificar todas as funções presentes em uma estrutura de medicamento, hormônio ou aroma.\n\n## Grupos funcionais e propriedades\n\n- Grupos que formam **ligações de hidrogênio** (–OH, –COOH, –NH₂, –CONH₂) aumentam os pontos de ebulição e a solubilidade em água, especialmente em moléculas pequenas.\n- Éteres, aldeídos, cetonas e ésteres são polares, mas não formam ligações de hidrogênio entre suas próprias moléculas; têm pontos de ebulição intermediários.\n- Hidrocarbonetos são apolares e têm os menores pontos de ebulição para massas molares comparáveis.\n\nExemplo de comparação, com massas molares próximas (cerca de 46 g/mol): etanol (ebulição perto de 78 °C) e éter dimetílico (ebulição perto de −24 °C). A diferença decorre das ligações de hidrogênio no etanol.\n\n## Erros comuns\n\n- Classificar como fenol qualquer composto aromático com –OH, sem verificar se o OH está no anel.\n- Confundir éter com éster e amina com amida.\n- Esquecer funções secundárias em moléculas grandes.\n- Achar que toda molécula com O é polar o suficiente para ser solúvel em água: cadeias longas reduzem a solubilidade.\n\n## Pontos importantes para provas\n\n- Identifique todos os grupos funcionais de uma estrutura.\n- Use a posição da carbonila e dos heteroátomos para diferenciar funções.\n- Relacione grupos funcionais a ligações de hidrogênio, pontos de ebulição e solubilidade.\n\n## Em resumo\n\n- Função orgânica = grupo de compostos com o mesmo grupo funcional.\n- A carbonila (C=O) define aldeídos, cetonas, ácidos, ésteres e amidas, conforme o vizinho.\n- Álcool × fenol, éter × éster e amina × amida são os pares mais confundidos.\n- Moléculas reais costumam ter várias funções.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 3.1: Functional Groups.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/3-1-functional-groups",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f6780f3c-d1a8-4091-8106-bbac738a0f99",
+   "topic_key": "quimica.organica.funcoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0010",
+   "slug": "quimica-hidrocarbonetos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Hidrocarbonetos: alcanos, alcenos, alcinos, ciclos e aromáticos",
+   "body_md": "## Ideia central\n\n**Hidrocarbonetos** são compostos formados **apenas por carbono e hidrogênio**. São a base de combustíveis como o gás natural, o gás de cozinha, a gasolina e o diesel, e matéria-prima para plásticos e muitos outros produtos. Classificam-se pelo tipo de ligação e de cadeia em **alcanos**, **alcenos**, **alcinos**, **alcadienos**, **ciclanos**, **ciclenos** e **aromáticos**. Por serem **apolares**, são praticamente insolúveis em água e têm pontos de ebulição que aumentam com o tamanho da cadeia.\n\n## Classes\n\n| Classe | Característica | Fórmula geral (cadeia típica) | Exemplo |\n|---|---|---|---|\n| Alcanos (parafinas) | Cadeia aberta, só ligações simples | $\\mathrm{C_nH_{2n+2}}$ | Propano, $\\mathrm{C_3H_8}$ |\n| Alcenos (olefinas) | Cadeia aberta, uma dupla C=C | $\\mathrm{C_nH_{2n}}$ | Eteno, $\\mathrm{C_2H_4}$ |\n| Alcinos | Cadeia aberta, uma tripla C≡C | $\\mathrm{C_nH_{2n-2}}$ | Etino (acetileno), $\\mathrm{C_2H_2}$ |\n| Alcadienos (dienos) | Cadeia aberta, duas duplas | $\\mathrm{C_nH_{2n-2}}$ | Buta-1,3-dieno, $\\mathrm{C_4H_6}$ |\n| Ciclanos (cicloalcanos) | Cadeia fechada, só simples | $\\mathrm{C_nH_{2n}}$ | Ciclo-hexano, $\\mathrm{C_6H_{12}}$ |\n| Ciclenos (cicloalcenos) | Cadeia fechada, uma dupla | $\\mathrm{C_nH_{2n-2}}$ | Ciclo-hexeno, $\\mathrm{C_6H_{10}}$ |\n| Aromáticos | Pelo menos um anel aromático | Varia | Benzeno ($\\mathrm{C_6H_6}$), tolueno ($\\mathrm{C_6H_5CH_3}$) |\n\nAs fórmulas gerais valem para os casos indicados (uma insaturação, um anel). Alcenos e ciclanos com o mesmo número de carbonos têm a **mesma fórmula geral**, e por isso podem ser isômeros; o mesmo vale para alcinos, alcadienos e ciclenos.\n\n## Alcanos mais simples\n\n| Nome | Fórmula | Estado a 25 °C e 1 atm | Uso |\n|---|---|---|---|\n| Metano | $\\mathrm{CH_4}$ | Gás | Principal componente do gás natural; também produzido na decomposição anaeróbica (biogás) |\n| Etano | $\\mathrm{C_2H_6}$ | Gás | Componente do gás natural |\n| Propano | $\\mathrm{C_3H_8}$ | Gás | Componente do gás liquefeito de petróleo (GLP) |\n| Butano | $\\mathrm{C_4H_{10}}$ | Gás | Componente do GLP |\n| Pentano a cerca de C16 | — | Líquidos | Frações da gasolina, querosene, diesel |\n| Acima de cerca de C17 | — | Sólidos | Parafinas, velas |\n\n## Propriedades físicas\n\n- **Apolares**: praticamente insolúveis em água; solúveis em solventes apolares.\n- **Densidade** em geral menor que a da água: óleos e gasolina flutuam.\n- **Ponto de ebulição aumenta com o número de carbonos**, porque cresce a superfície de contato e as forças de dispersão (de London).\n- Entre isômeros, **mais ramificações** tendem a **diminuir** o ponto de ebulição, por reduzir a superfície de contato. O pentano ferve perto de 36 °C; o dimetilpropano (neopentano), isômero muito ramificado, perto de 10 °C.\n\n## Propriedades químicas\n\n- **Alcanos** são pouco reativos nas condições ambientes; reagem principalmente por **combustão** e por **substituição** (por exemplo, com halogênios na presença de luz).\n- **Alcenos e alcinos** são mais reativos por causa das ligações π: fazem **reações de adição** (de $\\mathrm{H_2}$, halogênios, haletos de hidrogênio, água) e **polimerização** (o eteno forma polietileno).\n- **Aromáticos** são estáveis por causa da deslocalização eletrônica; reagem preferencialmente por **substituição**, e não por adição.\n\n### Combustão\n\nCompleta (com oxigênio suficiente):\n\n$$\\mathrm{C_3H_8 + 5\\,O_2 \\rightarrow 3\\,CO_2 + 4\\,H_2O}$$\n\nIncompleta (com pouco oxigênio): forma $\\mathrm{CO}$ (tóxico) ou fuligem (C). Por isso, aquecedores a gás e fogões precisam de ambiente ventilado.\n\n## Petróleo e gás natural\n\nO **petróleo** é uma mistura complexa, sobretudo de hidrocarbonetos. A **destilação fracionada** separa frações por faixas de ponto de ebulição (gases, gasolina, querosene, diesel, óleos lubrificantes, resíduos como asfalto). O **craqueamento** quebra moléculas grandes em menores, aumentando a produção de frações mais procuradas, como a gasolina. O **gás natural** é formado principalmente por metano.\n\n### Octanagem\n\nA octanagem mede a resistência da gasolina à **detonação** antecipada no motor. Hidrocarbonetos ramificados, como o 2,2,4-trimetilpentano (chamado de isoctano), resistem melhor que os de cadeia normal, como o heptano. A escala usa esses dois como referência (100 e 0).\n\n## Exemplos resolvidos\n\n**1.** Qual a fórmula molecular de um alcano com 8 carbonos? $\\mathrm{C_8H_{2 \\cdot 8 + 2}} = \\mathrm{C_8H_{18}}$.\n\n**2.** Quantos mols de $\\mathrm{O_2}$ são necessários para a combustão completa de 1 mol de butano?\n\n$$\\mathrm{2\\,C_4H_{10} + 13\\,O_2 \\rightarrow 8\\,CO_2 + 10\\,H_2O}$$\n\nPara 1 mol de butano: 6,5 mol de $\\mathrm{O_2}$.\n\n**3.** Ordene por ponto de ebulição crescente: butano, propano, pentano. Resposta: propano, butano, pentano (aumenta com a cadeia).\n\n## Erros comuns\n\n- Chamar de \"aromático\" qualquer composto com cheiro.\n- Esquecer que ramificações diminuem o ponto de ebulição entre isômeros.\n- Achar que alcanos fazem adição como os alcenos.\n- Ignorar a formação de $\\mathrm{CO}$ na combustão incompleta.\n\n## Pontos importantes para provas\n\n- Classifique hidrocarbonetos e use as fórmulas gerais.\n- Relacione tamanho e ramificação aos pontos de ebulição.\n- Balanceie equações de combustão.\n- Relacione frações do petróleo e octanagem.\n\n## Em resumo\n\n- Hidrocarbonetos têm só C e H e são apolares.\n- Alcanos ($\\mathrm{C_nH_{2n+2}}$) são pouco reativos; alcenos e alcinos fazem adição; aromáticos preferem substituição.\n- O ponto de ebulição cresce com a cadeia e diminui com ramificações.\n- Combustão completa forma $\\mathrm{CO_2}$ e $\\mathrm{H_2O}$; a incompleta forma CO e fuligem.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.1: Hydrocarbons.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "0b38a8c8-d003-4a83-a64c-e9d13a55d2f2",
+   "topic_key": "quimica.organica.funcoes.hidrocarbonetos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0011",
+   "slug": "quimica-alcoois",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Álcoois: classificação, propriedades e usos",
+   "body_md": "## Ideia central\n\n**Álcoois** são compostos orgânicos com o grupo **hidroxila** (–OH) ligado a um carbono **saturado**, isto é, um carbono que faz apenas ligações simples. O –OH permite a formação de **ligações de hidrogênio**, o que dá aos álcoois pontos de ebulição mais altos que os de hidrocarbonetos de massa semelhante e, nos álcoois pequenos, boa solubilidade em água. O etanol é o álcool mais conhecido: combustível, solvente, desinfetante e componente de bebidas.\n\n## Estrutura e classificação\n\n### Pela posição do –OH\n\n| Tipo | –OH ligado a carbono | Exemplo |\n|---|---|---|\n| Primário | Primário | Etanol, $\\mathrm{CH_3CH_2OH}$ |\n| Secundário | Secundário | Propan-2-ol (isopropanol), $\\mathrm{CH_3CH(OH)CH_3}$ |\n| Terciário | Terciário | 2-metilpropan-2-ol, $\\mathrm{(CH_3)_3COH}$ |\n\n### Pelo número de hidroxilas\n\n- **Monoálcool**: um –OH (etanol).\n- **Diol**: dois –OH (etano-1,2-diol, o etilenoglicol, usado em fluidos de arrefecimento).\n- **Triol**: três –OH (propano-1,2,3-triol, a glicerina ou glicerol).\n\n## Nomenclatura\n\nSufixo **-ol**, com a posição do –OH indicada pelo menor número possível na cadeia principal:\n\n| Fórmula | Nome IUPAC | Nome usual |\n|---|---|---|\n| $\\mathrm{CH_3OH}$ | Metanol | Álcool metílico |\n| $\\mathrm{CH_3CH_2OH}$ | Etanol | Álcool etílico |\n| $\\mathrm{CH_3CH_2CH_2OH}$ | Propan-1-ol | Álcool propílico |\n| $\\mathrm{CH_3CH(OH)CH_3}$ | Propan-2-ol | Álcool isopropílico |\n\n## Propriedades físicas\n\n- **Ligações de hidrogênio** entre moléculas → pontos de ebulição relativamente altos. O etanol ferve perto de 78 °C, enquanto o propano, com massa molar parecida, ferve perto de −42 °C.\n- **Solubilidade em água**: metanol, etanol e propanol são miscíveis com água em qualquer proporção. À medida que a cadeia carbônica cresce, a parte apolar predomina e a solubilidade cai. O octan-1-ol é pouco solúvel.\n- Álcoois pequenos também dissolvem muitas substâncias apolares, o que os torna bons solventes.\n\n## Propriedades químicas\n\n- **Acidez muito fraca**: em água, os álcoois são aproximadamente tão ácidos quanto a própria água; não alteram o pH de forma perceptível e não reagem com bases como o NaOH em solução aquosa. Reagem com metais muito reativos, como o sódio, liberando $\\mathrm{H_2}$.\n- **Combustão**: $\\mathrm{C_2H_5OH + 3\\,O_2 \\rightarrow 2\\,CO_2 + 3\\,H_2O}$.\n- **Oxidação** (com oxidantes como o dicromato ou permanganato, em meio ácido):\n\n| Álcool | Produto da oxidação |\n|---|---|\n| Primário | Aldeído e, com oxidação mais intensa, ácido carboxílico |\n| Secundário | Cetona |\n| Terciário | Não se oxida nas condições usuais |\n\nO teste do bafômetro antigo (com dicromato de potássio, de cor alaranjada) se baseava na oxidação do etanol, que provocava mudança de cor para verde, pela redução do cromo. A oxidação do etanol a ácido acético também explica o vinho que \"azeda\" e vira vinagre pela ação de bactérias.\n\n- **Desidratação** (aquecimento com ácido sulfúrico concentrado): pode formar **alceno** (intramolecular) ou **éter** (intermolecular), conforme as condições.\n- **Esterificação**: com ácidos carboxílicos, formam **ésteres** e água.\n\n## Etanol no Brasil\n\n- Produzido principalmente por **fermentação** de açúcares da cana:\n\n$$\\mathrm{C_6H_{12}O_6 \\rightarrow 2\\,C_2H_5OH + 2\\,CO_2}$$\n\n- Usado como combustível (etanol hidratado) e misturado à gasolina (etanol anidro); os teores obrigatórios de mistura são definidos por regulamentação e mudam ao longo do tempo.\n- Considerado um combustível renovável, porque o $\\mathrm{CO_2}$ liberado na combustão foi, em parte, retirado da atmosfera pela fotossíntese da cana; o balanço total depende também das emissões do cultivo, do transporte e da produção.\n\n### Metanol\n\nÉ **tóxico**: a ingestão pode causar cegueira e morte, porque o organismo o transforma em substâncias muito nocivas. Não deve ser confundido com o etanol.\n\n## Exemplo resolvido\n\nClassifique e dê o produto de oxidação do butan-2-ol, $\\mathrm{CH_3CH(OH)CH_2CH_3}$.\n\n1. O –OH está em carbono secundário → álcool secundário.\n2. A oxidação de álcool secundário forma cetona: **butanona**, $\\mathrm{CH_3COCH_2CH_3}$.\n\n## Erros comuns\n\n- Classificar como álcool um –OH ligado diretamente a anel aromático (é fenol).\n- Achar que álcoois são bases porque têm \"OH\" na fórmula: o –OH do álcool não é liberado como $\\mathrm{OH^-}$.\n- Dizer que todos os álcoois são solúveis em água.\n- Esquecer que álcoois terciários não se oxidam nas condições usuais.\n\n## Pontos importantes para provas\n\n- Classifique álcoois em primários, secundários e terciários.\n- Preveja os produtos de oxidação.\n- Explique pontos de ebulição e solubilidade pelas ligações de hidrogênio e pelo tamanho da cadeia.\n- Relacione fermentação, etanol combustível e ciclo do carbono.\n\n## Em resumo\n\n- Álcool: –OH em carbono saturado; sufixo -ol.\n- Ligações de hidrogênio elevam o ponto de ebulição; cadeias curtas são solúveis em água.\n- Primário → aldeído → ácido; secundário → cetona; terciário não se oxida facilmente.\n- Álcoois não são bases e são ácidos muito fracos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.2: Alcohols and Ethers.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "bfab5e46-9539-4913-9b74-9caa035c2ee2",
+   "topic_key": "quimica.organica.funcoes.alcool",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0012",
+   "slug": "quimica-fenois",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fenóis: estrutura, acidez e usos",
+   "body_md": "## Ideia central\n\n**Fenóis** são compostos em que o grupo **hidroxila** (–OH) está ligado **diretamente a um carbono de anel aromático**. O composto mais simples é o próprio **fenol**, $\\mathrm{C_6H_5OH}$ (hidroxibenzeno). Apesar de terem –OH, como os álcoois, fenóis são **mais ácidos** que os álcoois: reagem com bases fortes como o NaOH. Essa diferença vem da interação entre o oxigênio e o anel aromático, que estabiliza o ânion formado quando o fenol perde o próton.\n\n## Fenol ou álcool?\n\n| Composto | Fórmula | Função | Motivo |\n|---|---|---|---|\n| Fenol | $\\mathrm{C_6H_5OH}$ | Fenol | –OH ligado ao anel |\n| Álcool benzílico | $\\mathrm{C_6H_5CH_2OH}$ | Álcool | –OH ligado a carbono saturado ($\\mathrm{CH_2}$), fora do anel |\n| Ciclo-hexanol | $\\mathrm{C_6H_{11}OH}$ | Álcool | O anel não é aromático |\n| Cresóis (metilfenóis) | $\\mathrm{CH_3C_6H_4OH}$ | Fenol | –OH ligado ao anel aromático |\n\nA presença de um anel aromático na molécula **não** basta: é preciso que o –OH esteja **no** anel.\n\n## Acidez\n\nEm água, o fenol se ioniza parcialmente:\n\n$$\\mathrm{C_6H_5OH + H_2O \\rightleftharpoons C_6H_5O^- + H_3O^+}$$\n\nO íon fenóxido ($\\mathrm{C_6H_5O^-}$) é estabilizado porque a carga negativa se espalha pelo anel (**ressonância**).\n\n| Substância | Constante de acidez aproximada a 25 °C | Reage com NaOH aquoso? | Reage com $\\mathrm{NaHCO_3}$? |\n|---|---|---|---|\n| Etanol | Ordem de $10^{-16}$ | Não de forma significativa | Não |\n| Fenol | Ordem de $10^{-10}$ | Sim, forma fenóxido de sódio | Não |\n| Ácido acético | Cerca de $1{,}8 \\times 10^{-5}$ | Sim | Sim, libera $\\mathrm{CO_2}$ |\n\nOrdem de acidez: **álcool menor que fenol menor que ácido carboxílico**. O fenol é ácido fraco: não é ácido o suficiente para reagir com bicarbonato. Esse comportamento permite separar fenóis de ácidos carboxílicos em laboratório.\n\nReação com base forte:\n\n$$\\mathrm{C_6H_5OH + NaOH \\rightarrow C_6H_5ONa + H_2O}$$\n\nGrupos que atraem elétrons no anel (como $\\mathrm{NO_2}$) aumentam a acidez; o 2,4,6-trinitrofenol (ácido pícrico) é bem mais ácido que o fenol.\n\n## Nomenclatura\n\n- O nome **fenol** é aceito pela IUPAC para o composto mais simples.\n- Derivados são nomeados com números indicando as posições no anel, a partir do carbono ligado ao –OH (posição 1). Exemplo: 2-metilfenol (orto-cresol), 4-metilfenol (para-cresol).\n- Nomes usuais: orto (posições 1,2), meta (1,3) e para (1,4).\n- Como prefixo, o grupo –OH é chamado **hidróxi**.\n\n## Propriedades físicas\n\n- Formam **ligações de hidrogênio**: o fenol é sólido em temperatura ambiente (funde perto de 41 °C).\n- Solubilidade em água **moderada** para o fenol; menor para fenóis com grupos apolares maiores.\n- Muitos fenóis têm odor característico.\n\n## Ocorrência e usos\n\n- **Antissépticos**: o fenol (antigamente chamado ácido fênico) foi um dos primeiros antissépticos usados em cirurgias. É corrosivo e tóxico, e hoje se usam derivados menos agressivos.\n- **Antioxidantes**: compostos fenólicos em alimentos (como polifenóis do chá e de frutas) e aditivos sintéticos que retardam a oxidação de óleos.\n- **Ácido salicílico**: tem um grupo fenol e um ácido carboxílico; é precursor do ácido acetilsalicílico, no qual o –OH fenólico foi convertido em éster.\n- **Indústria**: produção de resinas (como a baquelite, polímero de fenol e formaldeído), corantes e medicamentos.\n- **Timol** e **eugenol** (este no óleo de cravo) são fenóis naturais com aroma característico.\n\n## Erros comuns\n\n- Classificar o álcool benzílico como fenol.\n- Achar que fenóis são neutros como os álcoois.\n- Dizer que fenóis reagem com bicarbonato como os ácidos carboxílicos.\n- Confundir \"fenil\" (grupo $\\mathrm{C_6H_5}$–) com \"fenol\" (função).\n\n## Pontos importantes para provas\n\n- Identifique o fenol pelo –OH ligado diretamente ao anel aromático.\n- Compare a acidez de álcoois, fenóis e ácidos carboxílicos.\n- Escreva a reação do fenol com NaOH.\n- Reconheça grupos fenólicos em moléculas de medicamentos e de alimentos.\n\n## Em resumo\n\n- Fenol: –OH ligado diretamente a anel aromático.\n- É mais ácido que álcool e menos ácido que ácido carboxílico.\n- Reage com NaOH, mas não com bicarbonato.\n- Usos: antissépticos, antioxidantes, resinas e medicamentos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 17.9: Phenols and Their Uses.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-9-phenols-and-their-uses",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "a6ee5567-9eaa-4311-b38d-0d558fc20104",
+   "topic_key": "quimica.organica.funcoes.fenol",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0013",
+   "slug": "quimica-eteres",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Éteres: estrutura, propriedades e nomenclatura",
+   "body_md": "## Ideia central\n\n**Éteres** são compostos em que um átomo de **oxigênio** está ligado a **dois grupos carbônicos**: R–O–R'. Diferentemente dos álcoois, não têm hidrogênio ligado ao oxigênio e, por isso, **não formam ligações de hidrogênio entre suas próprias moléculas**. Têm pontos de ebulição baixos, próximos aos de hidrocarbonetos de massa semelhante, e são bons **solventes** para substâncias orgânicas. O exemplo clássico é o éter dietílico, usado no passado como anestésico.\n\n## Estrutura\n\n- Grupo funcional: **C–O–C**, sem carbonila.\n- O oxigênio forma um ângulo (geometria angular), por isso os éteres são **ligeiramente polares**.\n- **Simétricos**: os dois grupos são iguais ($\\mathrm{CH_3CH_2{-}O{-}CH_2CH_3}$).\n- **Assimétricos**: grupos diferentes ($\\mathrm{CH_3{-}O{-}CH_2CH_3}$).\n- **Éteres cíclicos**: o oxigênio faz parte de um anel, como o tetra-hidrofurano (THF) e os epóxidos (anel de três átomos, muito reativo).\n\n## Éter × éster\n\n| Característica | Éter | Éster |\n|---|---|---|\n| Grupo | R–O–R' | R–CO–O–R' |\n| Carbonila (C=O) | **Não** | **Sim**, vizinha ao O |\n| Exemplo | $\\mathrm{CH_3OCH_3}$, metoximetano | $\\mathrm{CH_3COOCH_3}$, etanoato de metila |\n\nBasta verificar se o carbono vizinho ao oxigênio tem dupla com outro oxigênio.\n\n## Nomenclatura\n\n### IUPAC (substitutiva)\n\nO grupo menor é nomeado como **prefixo alcóxi** (metóxi, etóxi...) seguido do nome do hidrocarboneto maior:\n\n| Fórmula | Nome IUPAC |\n|---|---|\n| $\\mathrm{CH_3{-}O{-}CH_3}$ | Metoximetano |\n| $\\mathrm{CH_3{-}O{-}CH_2CH_3}$ | Metoxietano |\n| $\\mathrm{CH_3CH_2{-}O{-}CH_2CH_3}$ | Etoxietano |\n\n### Usual (funcional)\n\n\"Éter\" + nomes dos grupos em ordem alfabética + \"ico\", ou os nomes dos grupos seguidos de \"éter\": etoxietano é o **éter dietílico** (ou dietil éter); metoxietano, **éter etílico e metílico**.\n\n## Propriedades físicas\n\n| Substância | Massa molar aproximada (g/mol) | Ebulição aproximada | Interação predominante |\n|---|---|---|---|\n| Butano | 58 | −1 °C | Dispersão |\n| Éter dietílico | 74 | 35 °C | Dipolo e dispersão |\n| Butan-1-ol | 74 | 118 °C | Ligações de hidrogênio |\n\n- O éter dietílico e o butan-1-ol são **isômeros** ($\\mathrm{C_4H_{10}O}$), mas o álcool ferve a temperatura muito mais alta, por causa das ligações de hidrogênio.\n- Éteres podem **receber** ligações de hidrogênio da água (o oxigênio tem pares de elétrons livres), por isso éteres pequenos têm alguma solubilidade em água. O éter dietílico é pouco solúvel (cerca de 6 g por 100 mL); o THF é miscível com água.\n- São muito **voláteis** e **inflamáveis**; os vapores do éter dietílico formam misturas explosivas com o ar.\n\n## Propriedades químicas\n\n- São **pouco reativos** nas condições usuais, o que os torna bons solventes para reações.\n- Quando armazenados por muito tempo em contato com o ar e a luz, alguns éteres formam **peróxidos**, que podem ser explosivos. Por isso exigem cuidados no armazenamento.\n- Podem ser obtidos pela **desidratação intermolecular** de álcoois (com ácido sulfúrico e aquecimento controlado):\n\n$$\\mathrm{2\\,CH_3CH_2OH \\rightarrow CH_3CH_2{-}O{-}CH_2CH_3 + H_2O}$$\n\n## Usos\n\n- **Solventes** em laboratório e na indústria (extração de óleos, gorduras e outras substâncias apolares).\n- O **éter dietílico** foi um dos primeiros anestésicos gerais (século XIX), substituído por substâncias mais seguras.\n- O **MTBE** (éter metil-terc-butílico) foi usado como aditivo de gasolina em alguns países, mas seu uso foi reduzido por contaminar águas subterrâneas.\n\n## Erros comuns\n\n- Confundir éter (sem carbonila) com éster (com carbonila).\n- Achar que éteres formam ligações de hidrogênio entre si.\n- Considerar heterogênea apenas a cadeia de ésteres: a cadeia de éteres também é heterogênea (O entre carbonos).\n- Esquecer que éteres são isômeros de função de álcoois.\n\n## Pontos importantes para provas\n\n- Identifique o grupo C–O–C e diferencie de ésteres.\n- Compare pontos de ebulição de éteres, álcoois e hidrocarbonetos.\n- Dê nomes IUPAC (alcóxi) e usuais.\n- Reconheça a isomeria de função entre álcoois e éteres.\n\n## Em resumo\n\n- Éter: oxigênio entre dois carbonos, sem carbonila.\n- Não forma ligações de hidrogênio entre suas moléculas; ponto de ebulição baixo.\n- É bom solvente, volátil e inflamável.\n- Éteres e álcoois de mesma fórmula molecular são isômeros de função.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.2: Alcohols and Ethers.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "a1e1464d-452e-4217-b190-6066b91e6084",
+   "topic_key": "quimica.organica.funcoes.eter",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0014",
+   "slug": "quimica-aldeidos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Aldeídos: grupo formila, propriedades e exemplos",
+   "body_md": "## Ideia central\n\n**Aldeídos** são compostos com o grupo **carbonila** (C=O) na **extremidade** da cadeia, ligado a pelo menos um hidrogênio. Esse grupo, –CHO, é chamado **formila** ou grupo aldeído. Aldeídos são intermediários importantes: formam-se na oxidação de álcoois primários e se oxidam facilmente a ácidos carboxílicos. O formaldeído (metanal) e o acetaldeído (etanal) são os mais conhecidos.\n\n## Estrutura\n\n- Grupo funcional: R–CHO, em que o carbono da carbonila está ligado a H e a um grupo R (ou a outro H, no caso do metanal).\n- O carbono da carbonila é $sp^{2}$ (geometria trigonal plana).\n- A ligação C=O é **polar**: o oxigênio é mais eletronegativo.\n\n| Fórmula | Nome IUPAC | Nome usual |\n|---|---|---|\n| $\\mathrm{HCHO}$ | Metanal | Formaldeído (aldeído fórmico) |\n| $\\mathrm{CH_3CHO}$ | Etanal | Acetaldeído |\n| $\\mathrm{CH_3CH_2CHO}$ | Propanal | Propionaldeído |\n| $\\mathrm{C_6H_5CHO}$ | Benzaldeído | Aroma de amêndoas |\n\n## Nomenclatura\n\nSufixo **-al**. O carbono da carbonila é sempre o **carbono 1** da cadeia principal, por isso não é preciso indicar sua posição. Exemplo: $\\mathrm{CH_3CH(CH_3)CH_2CHO}$ é o **3-metilbutanal** (numeração a partir do CHO).\n\n## Aldeído × cetona\n\n| Característica | Aldeído | Cetona |\n|---|---|---|\n| Posição da carbonila | Extremidade (C ligado a H) | Entre dois carbonos |\n| Sufixo | -al | -ona |\n| Oxidação com oxidantes brandos | Ocorre (forma ácido carboxílico) | Em geral, não ocorre |\n| Origem por oxidação | Álcool primário | Álcool secundário |\n\n## Propriedades físicas\n\n- Polares, mas **sem ligações de hidrogênio entre suas moléculas** (não têm H ligado ao O).\n- Pontos de ebulição maiores que os de hidrocarbonetos de massa semelhante e menores que os de álcoois.\n- Aldeídos pequenos são solúveis em água, porque o oxigênio da carbonila recebe ligações de hidrogênio da água; a solubilidade cai com o aumento da cadeia.\n- O metanal é gás à temperatura ambiente; sua solução aquosa (cerca de 37% em massa) é chamada **formol**.\n\n## Propriedades químicas\n\n### Oxidação\n\nAldeídos se oxidam com facilidade a **ácidos carboxílicos**:\n\n$$\\mathrm{R{-}CHO + [O] \\rightarrow R{-}COOH}$$\n\nPor isso, servem como **agentes redutores** em testes clássicos de laboratório:\n\n- **Reativo de Tollens** (solução amoniacal de nitrato de prata): o aldeído reduz o $\\mathrm{Ag^+}$ a prata metálica, que forma um \"espelho\" no tubo de ensaio.\n- **Reativo de Fehling** (íons $\\mathrm{Cu^{2+}}$ em meio básico): forma-se um precipitado vermelho-tijolo de $\\mathrm{Cu_2O}$.\n\nCetonas, em geral, não dão esses testes, o que permite distingui-las de aldeídos.\n\n### Redução\n\nAldeídos podem ser reduzidos (por exemplo, com $\\mathrm{H_2}$ e catalisador) a **álcoois primários**.\n\n### Obtenção\n\nPor oxidação controlada de álcoois primários:\n\n$$\\mathrm{CH_3CH_2OH + [O] \\rightarrow CH_3CHO + H_2O}$$\n\nO símbolo [O] representa, de forma simplificada, o oxigênio fornecido pelo agente oxidante.\n\n## Aldeídos no organismo e no cotidiano\n\n- O **etanal** se forma no fígado na metabolização do etanol; seu acúmulo está associado a efeitos desagradáveis após o consumo de álcool.\n- O **formaldeído** é usado na produção de resinas e, em solução (formol), como conservante de peças anatômicas. É tóxico e classificado como cancerígeno para seres humanos; seu uso em cosméticos, como alisantes, é restrito pela vigilância sanitária.\n- O **benzaldeído** (amêndoas), o **cinamaldeído** (canela) e a **vanilina** (baunilha; tem também grupos fenol e éter) são aldeídos responsáveis por aromas.\n- A **glicose**, em sua forma de cadeia aberta, tem um grupo aldeído (é uma aldose).\n\n## Erros comuns\n\n- Numerar a cadeia sem começar pelo carbono do grupo CHO.\n- Confundir aldeído (carbonila na ponta) com cetona (carbonila no meio).\n- Achar que aldeídos formam ligações de hidrogênio entre si.\n- Esquecer que a oxidação de aldeído forma ácido carboxílico.\n\n## Pontos importantes para provas\n\n- Identifique o grupo –CHO e dê nomes com sufixo -al.\n- Diferencie aldeídos de cetonas por estrutura e por testes (Tollens e Fehling).\n- Relacione oxidação de álcool primário → aldeído → ácido.\n- Reconheça aldeídos em aromas e na glicose.\n\n## Em resumo\n\n- Aldeído: carbonila na extremidade, grupo –CHO; sufixo -al.\n- Oxida-se facilmente a ácido carboxílico; reduz-se a álcool primário.\n- Dá teste positivo com Tollens e Fehling.\n- Formaldeído e acetaldeído são os mais simples; vários aromas naturais são aldeídos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "bf6b8661-333d-4328-a787-c65089ba7e26",
+   "topic_key": "quimica.organica.funcoes.aldeido",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0015",
+   "slug": "quimica-cetonas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Cetonas: carbonila entre carbonos",
+   "body_md": "## Ideia central\n\n**Cetonas** são compostos com o grupo **carbonila** (C=O) ligado a **dois átomos de carbono**, isto é, no meio da cadeia: R–CO–R'. A cetona mais simples e conhecida é a **propanona** (acetona), usada como solvente em removedores de esmalte. Por não terem hidrogênio ligado ao carbono da carbonila, as cetonas são **mais resistentes à oxidação** que os aldeídos.\n\n## Estrutura\n\n- Grupo funcional: C–CO–C. Por isso, uma cetona tem **pelo menos três carbonos**.\n- O carbono da carbonila é $sp^{2}$, com geometria trigonal plana.\n- A ligação C=O é polar.\n\n| Fórmula | Nome IUPAC | Nome usual |\n|---|---|---|\n| $\\mathrm{CH_3COCH_3}$ | Propanona | Acetona (dimetilcetona) |\n| $\\mathrm{CH_3COCH_2CH_3}$ | Butanona | Metiletilcetona |\n| $\\mathrm{CH_3COCH_2CH_2CH_3}$ | Pentan-2-ona | Metilpropilcetona |\n| $\\mathrm{CH_3CH_2COCH_2CH_3}$ | Pentan-3-ona | Dietilcetona |\n| $\\mathrm{C_6H_{10}O}$ (anel) | Ciclo-hexanona | — |\n\n## Nomenclatura\n\nSufixo **-ona**, indicando a posição da carbonila com o menor número possível. Na propanona e na butanona não é necessário indicar a posição, porque só há uma possibilidade.\n\nPentan-2-ona e pentan-3-ona são **isômeros de posição**. Cetonas e aldeídos com a mesma fórmula molecular (como propanona e propanal, $\\mathrm{C_3H_6O}$) são **isômeros de função**.\n\n## Propriedades físicas\n\n- Polares, sem ligações de hidrogênio entre suas próprias moléculas.\n- Pontos de ebulição intermediários entre hidrocarbonetos e álcoois de massa semelhante. A acetona ferve perto de 56 °C.\n- Cetonas pequenas são solúveis em água; a **acetona é miscível com água** e também dissolve muitas substâncias apolares, o que a torna um solvente versátil.\n- São voláteis e inflamáveis.\n\n## Propriedades químicas\n\n### Resistência à oxidação\n\nCom oxidantes brandos, como os reagentes de Tollens e Fehling, as cetonas **não reagem** (com raras exceções). Essa diferença é usada para distingui-las dos aldeídos. Oxidantes muito fortes, em condições drásticas, podem romper a cadeia.\n\n### Redução\n\nCetonas são reduzidas a **álcoois secundários**:\n\n$$\\mathrm{CH_3COCH_3 + H_2 \\rightarrow CH_3CH(OH)CH_3}$$\n\n(com catalisador). A propanona forma propan-2-ol.\n\n### Obtenção\n\nPor oxidação de álcoois secundários:\n\n$$\\mathrm{CH_3CH(OH)CH_3 + [O] \\rightarrow CH_3COCH_3 + H_2O}$$\n\n## Cetonas no organismo e no cotidiano\n\n- **Corpos cetônicos**: em jejum prolongado ou em diabetes descompensado, o organismo produz substâncias como a acetona e o acetoacetato a partir da degradação de gorduras. A presença de acetona pode dar ao hálito um odor característico. A interpretação clínica desse quadro cabe a profissionais de saúde.\n- **Frutose**: em sua forma de cadeia aberta, tem grupo cetona (é uma cetose).\n- **Hormônios esteroides**, como a testosterona e a progesterona, têm grupos cetona.\n- **Solventes industriais**: acetona e butanona, em tintas, vernizes e colas.\n- Aromas: algumas cetonas contribuem para odores de frutas, como o da framboesa; a carvona está presente em óleos de hortelã e de alcaravia.\n\n## Exemplo resolvido\n\nUm composto de fórmula $\\mathrm{C_3H_6O}$ não reage com o reativo de Tollens. Qual é sua estrutura mais provável entre aldeído e cetona?\n\n1. As opções com carbonila e essa fórmula são propanal ($\\mathrm{CH_3CH_2CHO}$) e propanona ($\\mathrm{CH_3COCH_3}$).\n2. Aldeídos dão teste positivo com Tollens; cetonas, em geral, não.\n3. Logo, o composto é a **propanona**.\n\n## Erros comuns\n\n- Chamar de cetona uma carbonila na extremidade da cadeia (é aldeído).\n- Achar que existe \"etanona\" (com dois carbonos não há como a carbonila ficar entre carbonos).\n- Dizer que cetonas se oxidam facilmente como aldeídos.\n- Confundir a cetona com o éster, que tem um O adicional ligado à carbonila.\n\n## Pontos importantes para provas\n\n- Identifique a carbonila entre carbonos e use o sufixo -ona.\n- Diferencie cetonas e aldeídos por estrutura e por testes.\n- Relacione álcool secundário ↔ cetona por oxidação e redução.\n- Reconheça isomeria de função entre cetonas e aldeídos.\n\n## Em resumo\n\n- Cetona: carbonila entre dois carbonos; sufixo -ona.\n- A acetona é o exemplo mais comum, solvente miscível com água.\n- Cetonas resistem à oxidação branda e são reduzidas a álcoois secundários.\n- Aldeídos e cetonas de mesma fórmula são isômeros de função.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "0247a3f8-16d1-47df-b712-4862d0f1282f",
+   "topic_key": "quimica.organica.funcoes.cetona",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0016",
+   "slug": "quimica-acidos-carboxilicos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Ácidos carboxílicos: grupo carboxila, acidez e exemplos",
+   "body_md": "## Ideia central\n\n**Ácidos carboxílicos** são compostos com o grupo **carboxila**, –COOH, formado por uma carbonila e uma hidroxila ligadas ao mesmo carbono. São os ácidos orgânicos mais comuns: o ácido acético do vinagre, o ácido cítrico do limão e os ácidos graxos das gorduras. Em água, ionizam-se **parcialmente**, liberando $\\mathrm{H^+}$, por isso são **ácidos fracos**, mas bem mais ácidos que álcoois e fenóis.\n\n## Estrutura e nomenclatura\n\n- Grupo funcional: R–COOH. O carbono da carboxila é o **carbono 1** da cadeia principal.\n- Nome IUPAC: **ácido** + nome do hidrocarboneto com sufixo **-oico**.\n\n| Fórmula | Nome IUPAC | Nome usual | Onde ocorre |\n|---|---|---|---|\n| $\\mathrm{HCOOH}$ | Ácido metanoico | Ácido fórmico | Veneno de formigas e urtigas |\n| $\\mathrm{CH_3COOH}$ | Ácido etanoico | Ácido acético | Vinagre (cerca de 4% a 6%) |\n| $\\mathrm{CH_3CH_2COOH}$ | Ácido propanoico | Ácido propiônico | Conservante de alimentos |\n| $\\mathrm{CH_3(CH_2)_2COOH}$ | Ácido butanoico | Ácido butírico | Manteiga rançosa |\n| $\\mathrm{C_6H_5COOH}$ | Ácido benzoico | — | Conservante (na forma de benzoato) |\n| $\\mathrm{HOOC{-}COOH}$ | Ácido etanodioico | Ácido oxálico | Folhas de algumas plantas |\n\n## Acidez\n\n$$\\mathrm{CH_3COOH + H_2O \\rightleftharpoons CH_3COO^- + H_3O^+}$$\n\n- O ânion carboxilato ($\\mathrm{R{-}COO^-}$) é estabilizado por **ressonância**: a carga negativa se distribui entre os dois oxigênios.\n- Para o ácido acético, $K_{a} \\approx 1{,}8 \\times 10^{-5}$ a 25 °C. Em solução 0,10 mol/L, apenas cerca de 1,3% das moléculas estão ionizadas.\n- Ordem de acidez: **álcool menor que fenol menor que ácido carboxílico**.\n- Ácidos carboxílicos reagem com bases e com **bicarbonato**, liberando $\\mathrm{CO_2}$:\n\n$$\\mathrm{CH_3COOH + NaHCO_3 \\rightarrow CH_3COONa + H_2O + CO_2}$$\n\n(é a reação do vinagre com bicarbonato de sódio).\n\n### Fatores que alteram a acidez\n\n- **Grupos que atraem elétrons** perto da carboxila (como halogênios) aumentam a acidez: o ácido tricloroacético é muito mais ácido que o acético.\n- **Cadeias carbônicas maiores** tendem a reduzir ligeiramente a acidez.\n- O ácido fórmico é mais ácido que o acético.\n\n## Propriedades físicas\n\n- Formam **ligações de hidrogênio** fortes, inclusive pares de moléculas unidas (dímeros). Por isso têm pontos de ebulição altos: o ácido acético ferve perto de 118 °C.\n- Os de cadeia curta (até cerca de 4 carbonos) são miscíveis com água; a solubilidade cai com o aumento da cadeia.\n- Os ácidos de cadeia curta têm odores fortes (vinagre, manteiga rançosa, suor).\n\n## Ácidos graxos\n\nSão ácidos carboxílicos de cadeia longa, em geral com número par de carbonos (entre 12 e 22, aproximadamente).\n\n| Ácido graxo | Carbonos | Duplas C=C | Tipo |\n|---|---|---|---|\n| Palmítico | 16 | 0 | Saturado |\n| Esteárico | 18 | 0 | Saturado |\n| Oleico | 18 | 1 | Monoinsaturado |\n| Linoleico | 18 | 2 | Poli-insaturado |\n\nÉsteres de ácidos graxos com glicerol formam as gorduras e os óleos. Os **sais** de ácidos graxos são os **sabões**.\n\n## Reações importantes\n\n- **Neutralização**: ácido + base → sal (carboxilato) + água.\n- **Esterificação**: ácido + álcool ⇌ éster + água (catalisada por ácido).\n- **Redução**: podem ser reduzidos a álcoois primários, com redutores fortes.\n- **Obtenção**: oxidação de álcoois primários e de aldeídos.\n\n## Exemplo resolvido\n\nOrdene em acidez crescente: ácido acético, etanol, fenol.\n\n1. Etanol: o etóxido não é estabilizado por ressonância → o menos ácido.\n2. Fenol: o fenóxido é estabilizado pelo anel.\n3. Ácido acético: o carboxilato é estabilizado entre dois oxigênios → o mais ácido.\n\nResposta: etanol, fenol, ácido acético.\n\n## Erros comuns\n\n- Achar que ácidos carboxílicos são ácidos fortes como o HCl.\n- Confundir a carboxila (–COOH) com o grupo éster (–COO–C).\n- Numerar a cadeia sem começar pelo carbono da carboxila.\n- Dizer que todos os ácidos carboxílicos são solúveis em água.\n\n## Pontos importantes para provas\n\n- Identifique a carboxila e dê nomes com \"ácido ... -oico\".\n- Compare a acidez de álcoois, fenóis e ácidos carboxílicos.\n- Escreva reações com bases e bicarbonato.\n- Relacione ácidos graxos com gorduras, óleos e sabões.\n\n## Em resumo\n\n- Ácido carboxílico: grupo –COOH; nome \"ácido ... -oico\".\n- São ácidos fracos, mais ácidos que fenóis e álcoois.\n- Reagem com bases e com bicarbonato (liberando $\\mathrm{CO_2}$).\n- Ligações de hidrogênio fortes elevam os pontos de ebulição.\n- Ácidos graxos formam gorduras e, como sais, sabões.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "a9d41e8f-b75b-480b-bbe4-6539427e297c",
+   "topic_key": "quimica.organica.funcoes.acido_carboxilico",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0017",
+   "slug": "quimica-esteres",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Ésteres: esterificação, hidrólise, aromas e gorduras",
+   "body_md": "## Ideia central\n\n**Ésteres** são compostos em que o hidrogênio da carboxila de um ácido foi substituído por um grupo carbônico: **R–COO–R'**. Formam-se na reação entre um **ácido carboxílico** e um **álcool**, a **esterificação**, e podem ser desfeitos por **hidrólise**. Muitos ésteres têm aromas agradáveis e são responsáveis pelo cheiro de frutas e flores; gorduras e óleos também são ésteres.\n\n## Estrutura\n\n- Grupo funcional: –CO–O–C (carbonila ligada a um oxigênio que, por sua vez, está ligado a carbono).\n- Parte do ácido: R–CO–; parte do álcool: –O–R'.\n\n| Comparação | Ácido carboxílico | Éster | Éter |\n|---|---|---|---|\n| Grupo | R–CO–OH | R–CO–O–R' | R–O–R' |\n| Carbonila | Sim | Sim | Não |\n| H ligado a O | Sim | Não | Não |\n\n## Nomenclatura\n\nNome do **ânion** do ácido (terminação **-oato**) + **de** + nome do grupo do álcool (terminação **-ila**).\n\n| Fórmula | Ácido de origem | Álcool de origem | Nome |\n|---|---|---|---|\n| $\\mathrm{CH_3COOCH_3}$ | Etanoico (acético) | Metanol | Etanoato de metila (acetato de metila) |\n| $\\mathrm{CH_3COOCH_2CH_3}$ | Etanoico | Etanol | Etanoato de etila (acetato de etila) |\n| $\\mathrm{HCOOCH_2CH_3}$ | Metanoico | Etanol | Metanoato de etila |\n| $\\mathrm{CH_3CH_2CH_2COOCH_2CH_3}$ | Butanoico | Etanol | Butanoato de etila |\n\nPara identificar as partes, \"corte\" a molécula na ligação entre o oxigênio e o carbono do álcool: o lado com a carbonila vem do ácido.\n\n## Esterificação\n\n$$\\mathrm{CH_3COOH + CH_3CH_2OH \\rightleftharpoons CH_3COOCH_2CH_3 + H_2O}$$\n\n- É uma reação **reversível**, que atinge equilíbrio.\n- Usa-se um ácido forte (como o $\\mathrm{H_2SO_4}$) como **catalisador**.\n- Para aumentar o rendimento do éster (princípio de Le Chatelier), pode-se usar excesso de um reagente ou retirar a água formada.\n- Experimentos com oxigênio marcado mostram que, na esterificação de Fischer, o oxigênio da água formada vem do **ácido**, e não do álcool.\n\n## Hidrólise\n\n- **Ácida**: o inverso da esterificação; forma ácido e álcool.\n- **Básica (saponificação)**: com base forte (NaOH ou KOH), forma **sal do ácido** (carboxilato) e álcool. Não é reversível na prática, porque o carboxilato não reage com o álcool.\n\n$$\\mathrm{CH_3COOCH_2CH_3 + NaOH \\rightarrow CH_3COONa + CH_3CH_2OH}$$\n\n## Gorduras, óleos e sabão\n\n- **Triglicerídeos** (triacilgliceróis) são triésteres do **glicerol** com três ácidos graxos.\n- **Óleos** (líquidos à temperatura ambiente) têm mais ácidos graxos **insaturados**; **gorduras** (sólidas) têm mais **saturados**.\n- **Saponificação** de triglicerídeos com NaOH produz **glicerol** e **sabão** (sais de ácidos graxos).\n\nO sabão tem uma \"cabeça\" iônica, que interage com a água, e uma longa \"cauda\" apolar, que interage com gorduras. Em água, as moléculas formam **micelas** que envolvem a gordura e permitem removê-la na lavagem.\n\n- **Biodiesel**: obtido pela transesterificação de óleos vegetais ou gorduras com metanol ou etanol, formando ésteres de ácidos graxos e glicerol.\n\n## Propriedades físicas\n\n- Polares, sem ligações de hidrogênio entre suas moléculas: pontos de ebulição menores que os de ácidos e álcoois de massa semelhante.\n- Ésteres de baixa massa molar são **voláteis** e têm **odores agradáveis**.\n- Solubilidade em água baixa a moderada para os menores, diminuindo com a cadeia.\n\n| Éster | Aroma associado |\n|---|---|\n| Etanoato de isopentila (acetato de isoamila) | Banana |\n| Butanoato de etila | Abacaxi |\n| Etanoato de octila | Laranja |\n| Metanoato de etila | Rum (associação comum em livros) |\n\n## Outros ésteres importantes\n\n- **Ácido acetilsalicílico**: éster formado a partir do grupo fenol do ácido salicílico.\n- **Poliésteres**, como o PET, usado em garrafas e fibras têxteis.\n- **Acetato de etila**: solvente em removedores de esmalte e colas.\n\n## Erros comuns\n\n- Confundir éster com éter (o éster tem carbonila).\n- Inverter as partes do nome (o \"-oato\" vem do ácido; o \"-ila\", do álcool).\n- Achar que a saponificação é reversível como a esterificação.\n- Dizer que a bile ou o sabão \"digerem\" gordura: eles a emulsificam.\n\n## Pontos importantes para provas\n\n- Escreva e nomeie produtos da esterificação.\n- Aplique Le Chatelier ao equilíbrio de esterificação.\n- Explique a saponificação e a ação do sabão.\n- Relacione ésteres a aromas, gorduras e biodiesel.\n\n## Em resumo\n\n- Éster: R–COO–R', formado de ácido carboxílico e álcool.\n- Nome: \"-oato de -ila\".\n- Esterificação é reversível; saponificação forma sal de ácido graxo (sabão) e álcool.\n- Muitos ésteres têm aromas de frutas; gorduras e óleos são triésteres do glicerol.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "28c43ed0-e18f-41ac-84f3-0035879e636e",
+   "topic_key": "quimica.organica.funcoes.ester",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0018",
+   "slug": "quimica-aminas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Aminas: derivados da amônia e basicidade",
+   "body_md": "## Ideia central\n\n**Aminas** são compostos orgânicos derivados da **amônia** ($\\mathrm{NH_3}$) pela substituição de um, dois ou três hidrogênios por grupos carbônicos. O nitrogênio tem um **par de elétrons não ligante**, que pode receber um próton; por isso as aminas são **bases fracas**, como a amônia. Muitas substâncias biologicamente ativas têm grupos amina, como aminoácidos, neurotransmissores e alcaloides.\n\n## Classificação\n\n| Tipo | Grupos carbônicos ligados ao N | Exemplo |\n|---|---|---|\n| Primária | 1 | Metilamina (metanamina), $\\mathrm{CH_3NH_2}$ |\n| Secundária | 2 | Dimetilamina (N-metilmetanamina), $\\mathrm{(CH_3)_2NH}$ |\n| Terciária | 3 | Trimetilamina (N,N-dimetilmetanamina), $\\mathrm{(CH_3)_3N}$ |\n\nAtenção: a classificação de **aminas** depende do número de carbonos ligados ao **nitrogênio**, e não do tipo de carbono, como nos álcoois. A terc-butilamina, $\\mathrm{(CH_3)_3CNH_2}$, é amina **primária**, embora o nitrogênio esteja em um carbono terciário.\n\n- **Aminas aromáticas**: nitrogênio ligado diretamente ao anel. A mais simples é a **anilina** (fenilamina), $\\mathrm{C_6H_5NH_2}$.\n\n## Amina × amida\n\n| Característica | Amina | Amida |\n|---|---|---|\n| Grupo | C–N (sem carbonila vizinha) | **C(=O)**–N |\n| Caráter ácido-base | Básica | Praticamente neutra |\n| Exemplo | $\\mathrm{CH_3NH_2}$ | $\\mathrm{CH_3CONH_2}$ |\n\n## Nomenclatura\n\n- **Usual** (muito usada): nomes dos grupos + **amina** (metilamina, etilmetilamina, trimetilamina).\n- **IUPAC**: nome do hidrocarboneto + sufixo **-amina** (metanamina, etanamina); grupos adicionais no nitrogênio são indicados com **N-** (N-metiletanamina).\n- Como prefixo: **amino** (ácido 2-aminoetanoico é a glicina).\n\n## Basicidade\n\n$$\\mathrm{CH_3NH_2 + H_2O \\rightleftharpoons CH_3NH_3^+ + OH^-}$$\n\n- Aminas alifáticas simples são, em geral, bases **um pouco mais fortes** que a amônia, porque os grupos alquila aumentam a disponibilidade do par eletrônico.\n- **Aminas aromáticas** (como a anilina) são bases **mais fracas** que a amônia: o par de elétrons do nitrogênio interage com o anel e fica menos disponível.\n- Reagem com ácidos formando **sais de amônio**, que são solúveis em água:\n\n$$\\mathrm{CH_3NH_2 + HCl \\rightarrow CH_3NH_3^+Cl^-}$$\n\nMuitos medicamentos com grupos amina são comercializados como cloridratos (sais), que se dissolvem melhor em água.\n\n## Propriedades físicas\n\n- Aminas primárias e secundárias formam **ligações de hidrogênio** (N–H), mas mais fracas que as dos álcoois, porque o nitrogênio é menos eletronegativo que o oxigênio. Por isso, têm pontos de ebulição maiores que os de hidrocarbonetos e, em geral, menores que os de álcoois de massa semelhante.\n- **Aminas terciárias** não têm H no nitrogênio: não formam ligações de hidrogênio entre si.\n- Aminas pequenas são solúveis em água.\n- Muitas têm **odor desagradável**: a trimetilamina contribui para o cheiro de peixe; a putrescina e a cadaverina, para o odor de matéria em decomposição.\n\nO cheiro de peixe diminui com limão ou vinagre porque o ácido converte a amina volátil em sal, que não evapora.\n\n## Aminas na biologia e na saúde\n\n- **Aminoácidos**: têm grupo amina e grupo ácido carboxílico.\n- **Neurotransmissores e hormônios**: dopamina, serotonina, adrenalina, histamina.\n- **Alcaloides**: compostos nitrogenados de plantas, como cafeína, nicotina, morfina e cocaína (vários com grupos amina), muitos com forte ação no sistema nervoso.\n- **Anilina**: matéria-prima de corantes e de medicamentos.\n\n## Exemplo resolvido\n\nClassifique: (a) $\\mathrm{CH_3CH_2NH_2}$; (b) $\\mathrm{CH_3NHCH_2CH_3}$; (c) $\\mathrm{(CH_3CH_2)_3N}$.\n\n- (a) Um grupo no N → **primária** (etanamina ou etilamina).\n- (b) Dois grupos → **secundária** (N-metiletanamina ou etilmetilamina).\n- (c) Três grupos → **terciária** (N,N-dietiletanamina ou trietilamina).\n\n## Erros comuns\n\n- Classificar aminas pelo tipo de carbono, como nos álcoois.\n- Confundir amina com amida.\n- Achar que a anilina é base mais forte que as aminas alifáticas.\n- Dizer que aminas terciárias formam ligações de hidrogênio entre si.\n\n## Pontos importantes para provas\n\n- Classifique aminas em primárias, secundárias e terciárias.\n- Explique a basicidade e a formação de sais com ácidos.\n- Compare pontos de ebulição com álcoois e hidrocarbonetos.\n- Reconheça grupos amina em biomoléculas e medicamentos.\n\n## Em resumo\n\n- Amina: derivada da amônia, com N ligado a carbonos, sem carbonila vizinha.\n- É base fraca por causa do par de elétrons do nitrogênio.\n- Primária, secundária ou terciária conforme o número de carbonos ligados ao N.\n- Aminas aromáticas são bases mais fracas que as alifáticas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.4: Amines and Amides.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "46421855-4463-49fe-8248-16700eb7b3ac",
+   "topic_key": "quimica.organica.funcoes.amina",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0019",
+   "slug": "quimica-amidas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Amidas: grupo amida, ligação peptídica e ureia",
+   "body_md": "## Ideia central\n\n**Amidas** são compostos em que um átomo de **nitrogênio** está ligado diretamente a uma **carbonila**: R–CO–N. Podem ser vistas como derivadas de ácidos carboxílicos em que o –OH foi substituído por um grupo nitrogenado. Ao contrário das aminas, as amidas são **praticamente neutras**: o par de elétrons do nitrogênio está envolvido com a carbonila e quase não recebe prótons. A **ligação peptídica**, que une aminoácidos nas proteínas, é uma ligação amida.\n\n## Estrutura e classificação\n\n- Grupo funcional: –CO–NH₂ (amida não substituída), –CO–NH–R ou –CO–NR₂.\n\n| Tipo | Exemplo | Nome |\n|---|---|---|\n| Não substituída (primária) | $\\mathrm{CH_3CONH_2}$ | Etanamida (acetamida) |\n| N-substituída (secundária) | $\\mathrm{CH_3CONHCH_3}$ | N-metiletanamida |\n| N,N-dissubstituída (terciária) | $\\mathrm{HCON(CH_3)_2}$ | N,N-dimetilmetanamida (dimetilformamida) |\n\n## Amida × amina\n\n| Característica | Amida | Amina |\n|---|---|---|\n| Nitrogênio ligado à carbonila | **Sim** | Não |\n| Basicidade em água | Praticamente nula | Base fraca |\n| Exemplo | $\\mathrm{CH_3CONH_2}$ | $\\mathrm{CH_3CH_2NH_2}$ |\n\nO par de elétrons do nitrogênio da amida é compartilhado com a carbonila (**ressonância**). Isso também faz com que a ligação C–N tenha caráter parcial de dupla e que o grupo amida seja **plano**, com rotação restrita, característica importante na estrutura das proteínas.\n\n## Nomenclatura\n\nTroca-se a terminação **-oico** do ácido (ou \"ácido ... -ico\") por **-amida**:\n\n| Ácido de origem | Amida |\n|---|---|\n| Ácido metanoico | Metanamida (formamida) |\n| Ácido etanoico | Etanamida (acetamida) |\n| Ácido benzoico | Benzamida |\n\nGrupos no nitrogênio recebem a indicação **N-**.\n\n## Propriedades físicas\n\n- Amidas não substituídas e N-substituídas formam **ligações de hidrogênio** fortes (N–H com O=C).\n- Pontos de fusão e ebulição **altos**: a maioria das amidas simples, exceto a formamida, é sólida à temperatura ambiente. A acetamida funde perto de 80 °C.\n- Amidas pequenas são solúveis em água.\n- A dimetilformamida (sem H no nitrogênio) é um líquido polar usado como solvente.\n\n## Propriedades químicas\n\n### Hidrólise\n\nAmidas podem ser hidrolisadas, mas exigem condições mais drásticas que os ésteres (aquecimento com ácido ou base):\n\n- Hidrólise ácida: forma **ácido carboxílico** e **sal de amônio**.\n- Hidrólise básica: forma **sal do ácido (carboxilato)** e **amônia ou amina**.\n\n$$\\mathrm{CH_3CONH_2 + H_2O + HCl \\rightarrow CH_3COOH + NH_4Cl}$$\n\nNo organismo, enzimas (proteases) hidrolisam ligações peptídicas na digestão de proteínas.\n\n### Formação\n\nDe forma simplificada, a reação de um ácido carboxílico com amônia ou amina, com eliminação de água, forma amida. Na prática, usam-se derivados mais reativos do ácido ou aquecimento.\n\n## Amidas na biologia e nos materiais\n\n- **Ligação peptídica**: o grupo carboxila de um aminoácido reage com o grupo amina de outro, formando uma amida e liberando água. Cadeias de aminoácidos unidos assim formam peptídeos e proteínas.\n- **Ureia**, $\\mathrm{(NH_2)_2CO}$: diamida do ácido carbônico, principal forma de excreção de nitrogênio em mamíferos; também usada como fertilizante.\n- **Poliamidas**: o **náilon** e o **kevlar** são polímeros com ligações amida; as ligações de hidrogênio entre cadeias contribuem para sua resistência.\n- **Medicamentos**: o paracetamol tem um grupo amida (e um fenol).\n\n## Exemplo resolvido\n\nIdentifique as funções no paracetamol, $\\mathrm{HO{-}C_6H_4{-}NH{-}CO{-}CH_3}$ (com o –OH e o –NH– em posições opostas do anel).\n\n1. –OH ligado diretamente ao anel aromático → **fenol**.\n2. Nitrogênio ligado a uma carbonila → **amida** (N-substituída).\n\nNão há amina livre: o nitrogênio está ligado à carbonila.\n\n## Erros comuns\n\n- Classificar como amina um nitrogênio ligado a carbonila.\n- Achar que amidas são básicas como aminas.\n- Dizer que a ureia é uma amina.\n- Confundir a hidrólise de amidas com a de ésteres, que é mais fácil.\n\n## Pontos importantes para provas\n\n- Reconheça o grupo –CO–N– e diferencie de aminas.\n- Relacione a ligação peptídica e as poliamidas ao grupo amida.\n- Explique os pontos de fusão altos pelas ligações de hidrogênio.\n- Escreva produtos de hidrólise de amidas.\n\n## Em resumo\n\n- Amida: nitrogênio ligado diretamente à carbonila.\n- É praticamente neutra, porque o par do N está envolvido com a carbonila.\n- Forma ligações de hidrogênio fortes e tem pontos de fusão altos.\n- A ligação peptídica, a ureia, o náilon e o kevlar têm grupos amida.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.4: Amines and Amides.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "32224fa9-22dd-40b6-a5da-43f6996544ce",
+   "topic_key": "quimica.organica.funcoes.amida",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0020",
+   "slug": "quimica-nomenclatura-organica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Nomenclatura orgânica IUPAC: prefixo, infixo, sufixo e ramificações",
+   "body_md": "## Ideia central\n\nA **nomenclatura IUPAC** permite dar a cada composto orgânico um nome que corresponde a uma única estrutura. Para cadeias simples, o nome é montado com três partes: **prefixo** (número de carbonos da cadeia principal), **infixo** (tipo de ligação entre carbonos) e **sufixo** (função principal). Ramificações e grupos secundários entram antes, com números que indicam suas posições. Seguindo uma sequência fixa de passos, é possível nomear e desenhar a maioria dos compostos cobrados em provas.\n\n## Prefixo, infixo e sufixo\n\n| Carbonos | Prefixo |\n|---|---|\n| 1 | met |\n| 2 | et |\n| 3 | prop |\n| 4 | but |\n| 5 | pent |\n| 6 | hex |\n| 7 | hept |\n| 8 | oct |\n| 9 | non |\n| 10 | dec |\n\n| Ligações entre carbonos | Infixo |\n|---|---|\n| Só simples | an |\n| Uma dupla | en |\n| Uma tripla | in |\n| Duas duplas | adien |\n\n| Função | Sufixo |\n|---|---|\n| Hidrocarboneto | o |\n| Álcool | ol |\n| Aldeído | al |\n| Cetona | ona |\n| Ácido carboxílico | ácido ... oico |\n| Amina | amina |\n| Amida | amida |\n\nExemplos: **prop + an + o** = propano; **but + en + o** = buteno; **et + an + ol** = etanol; **prop + an + ona** = propanona.\n\nNa grafia atual recomendada, a posição de duplas, triplas e grupos é indicada **antes da parte a que se refere**: but-1-eno, propan-2-ol, pentan-2-ona. Muitos livros e provas ainda usam a forma antiga (1-buteno, 2-propanol, 2-pentanona). As duas aparecem em provas e indicam o mesmo composto.\n\n## Passos para nomear\n\n1. **Identificar a função principal** (a de maior prioridade). Prioridade decrescente usual: ácido carboxílico, éster, amida, aldeído, cetona, álcool, amina; hidrocarbonetos e haletos não definem sufixo quando há outra função.\n2. **Escolher a cadeia principal**: a que contém o carbono da função principal, o **maior número de insaturações** e, depois, o **maior número de carbonos**. (As regras IUPAC mais recentes priorizam o comprimento da cadeia sobre as insaturações em alguns casos; em provas do ensino médio, costuma-se adotar a regra tradicional indicada aqui.)\n3. **Numerar** a cadeia principal de modo que a função principal receba o **menor número**; depois, as insaturações; depois, as ramificações.\n4. **Nomear as ramificações** (grupos substituintes) como prefixos, em **ordem alfabética**, com seus números. Grupos repetidos recebem di, tri, tetra (que não contam na ordem alfabética).\n5. **Montar o nome**: ramificações + prefixo da cadeia + infixo + sufixo.\n\n### Grupos substituintes comuns\n\n| Grupo | Fórmula | Nome |\n|---|---|---|\n| Metil | –$\\mathrm{CH_3}$ | metil |\n| Etil | –$\\mathrm{CH_2CH_3}$ | etil |\n| Propil | –$\\mathrm{CH_2CH_2CH_3}$ | propil |\n| Isopropil | –$\\mathrm{CH(CH_3)_2}$ | isopropil (propan-2-il) |\n| terc-Butil | –$\\mathrm{C(CH_3)_3}$ | terc-butil |\n| Fenil | –$\\mathrm{C_6H_5}$ | fenil |\n| Vinil | –$\\mathrm{CH{=}CH_2}$ | vinil (etenil) |\n| Halogênios | –F, –Cl, –Br, –I | fluoro, cloro, bromo, iodo |\n\n## Exemplos resolvidos\n\n**1.** $\\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_3}$\n\n- Cadeia principal: 4 carbonos (butano). Uma metila.\n- Numeração que dá o menor número à ramificação: carbono 2.\n- Nome: **2-metilbutano**.\n\n**2.** $\\mathrm{CH_3{-}CH(CH_3){-}CH(CH_2CH_3){-}CH_2{-}CH_2{-}CH_3}$\n\n- Há duas cadeias de 6 carbonos: uma passa pelo grupo etil e outra não. Em caso de empate, escolhe-se a que tem **mais ramificações**: a cadeia que não passa pelo etil tem duas (metil e etil); a outra teria só uma (isopropil). A cadeia principal é um hexano.\n- Numerando pela extremidade mais próxima das ramificações: metil em 2 e etil em 3.\n- Ordem alfabética (etil antes de metil): **3-etil-2-metil-hexano**.\n\n**3.** $\\mathrm{CH_2{=}CH{-}CH_2{-}CH_3}$\n\n- 4 carbonos, uma dupla, numerada a partir da ponta mais próxima: **but-1-eno** (1-buteno).\n\n**4.** $\\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$\n\n- Função álcool; 4 carbonos; –OH no carbono 2: **butan-2-ol** (2-butanol).\n\n**5.** $\\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}COOH}$\n\n- Função ácido; o carbono da carboxila é o C1; metila no C3: **ácido 3-metilbutanoico**.\n\n## Compostos aromáticos\n\n- O benzeno com um substituinte recebe o nome do grupo + benzeno: metilbenzeno (tolueno), etilbenzeno, clorobenzeno.\n- Com dois substituintes, indicam-se as posições: 1,2 (orto), 1,3 (meta) e 1,4 (para). Exemplo: 1,4-dimetilbenzeno (para-xileno).\n\n## Nomes usuais ainda frequentes\n\nMuitos compostos têm nomes consagrados que aparecem em provas: acetona (propanona), ácido acético (ácido etanoico), formaldeído (metanal), acetileno (etino), etileno (eteno), tolueno (metilbenzeno), glicerina (propano-1,2,3-triol), éter etílico (etoxietano).\n\n## Erros comuns\n\n- Escolher a cadeia principal pela forma desenhada (horizontal), sem procurar a mais longa.\n- Numerar sem priorizar a função principal.\n- Ordenar ramificações pelo número, e não alfabeticamente.\n- Confundir \"propil\" e \"isopropil\", ou esquecer o carbono da carboxila na contagem.\n\n## Pontos importantes para provas\n\n- Monte nomes com prefixo, infixo e sufixo.\n- Aplique as regras de cadeia principal e numeração.\n- Converta nome em estrutura e estrutura em nome.\n- Reconheça as duas formas de indicar posição (but-1-eno e 1-buteno).\n\n## Em resumo\n\n- Nome = ramificações + prefixo + infixo + sufixo.\n- A cadeia principal contém a função principal e, tradicionalmente, o maior número de insaturações e de carbonos.\n- A numeração dá o menor número à função principal, depois às insaturações e às ramificações.\n- Ramificações em ordem alfabética; grupos repetidos com di, tri.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.1: Hydrocarbons.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.2: Alcohols and Ethers.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "5a184c6f-1a60-4351-afa3-dbd35050d165",
+   "topic_key": "quimica.organica.nomenclatura",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0021",
+   "slug": "quimica-isomeria",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Isomeria constitucional e espacial",
+   "body_md": "## Ideia central\n\n**Isômeros** são compostos diferentes que têm a **mesma fórmula molecular**. Eles se dividem em dois grandes grupos. Na **isomeria constitucional** (plana), os átomos estão ligados em sequências diferentes, o que se percebe pela fórmula estrutural plana. Na **isomeria espacial** (estereoisomeria), a sequência de ligações é a mesma, mas os átomos estão dispostos de modo diferente no espaço. Isômeros podem ter propriedades físicas, químicas e biológicas bem diferentes.\n\n## Isomeria constitucional (plana)\n\n| Tipo | O que muda | Exemplo |\n|---|---|---|\n| **De função** | A função orgânica | Etanol ($\\mathrm{CH_3CH_2OH}$) e metoximetano ($\\mathrm{CH_3OCH_3}$), ambos $\\mathrm{C_2H_6O}$ |\n| **De cadeia** | O tipo de cadeia (normal × ramificada, aberta × fechada) | Butano e metilpropano ($\\mathrm{C_4H_{10}}$); propeno e ciclopropano ($\\mathrm{C_3H_6}$) |\n| **De posição** | A posição de um grupo, ramificação ou insaturação | Propan-1-ol e propan-2-ol ($\\mathrm{C_3H_8O}$); but-1-eno e but-2-eno ($\\mathrm{C_4H_8}$) |\n| **De compensação (metameria)** | A posição do heteroátomo na cadeia | Etoxietano e metoxipropano ($\\mathrm{C_4H_{10}O}$) |\n| **Tautomeria** | Isômeros em equilíbrio dinâmico, pela migração de um H e de uma dupla | Etenol ⇌ etanal (forma enol e forma carbonílica) |\n\nPares clássicos de **isomeria de função**:\n\n- Álcool × éter.\n- Aldeído × cetona.\n- Ácido carboxílico × éster.\n- Fenol × álcool aromático × éter aromático (como 2-metilfenol, álcool benzílico e metoxibenzeno, todos $\\mathrm{C_7H_8O}$).\n\nNa tautomeria, o equilíbrio costuma favorecer fortemente a forma carbonílica: o etenol praticamente não se acumula.\n\n## Isomeria espacial\n\n### Geométrica (cis-trans)\n\nOcorre quando a rotação em torno de uma ligação está **impedida** e há grupos diferentes em cada carbono envolvido:\n\n- Em **alcenos**: cada carbono da dupla precisa ter **dois ligantes diferentes** entre si.\n- Em **ciclos**: dois carbonos do anel com ligantes diferentes.\n\n| Isômero | Disposição | Exemplo: but-2-eno, $\\mathrm{CH_3CH{=}CHCH_3}$ |\n|---|---|---|\n| Cis | Grupos iguais (ou de maior prioridade) do **mesmo lado** | cis-but-2-eno |\n| Trans | Grupos do **lado oposto** | trans-but-2-eno |\n\nO but-1-eno ($\\mathrm{CH_2{=}CHCH_2CH_3}$) **não** tem isomeria geométrica: o carbono 1 tem dois hidrogênios iguais.\n\nPara casos mais gerais, a IUPAC usa a notação **E/Z**, baseada em prioridades dos grupos; \"cis\" e \"trans\" bastam para alcenos com grupos iguais nos dois carbonos.\n\n**Propriedades**: isômeros cis e trans têm pontos de fusão, de ebulição e polaridade diferentes. O ácido maleico (cis) e o ácido fumárico (trans), ambos ácido butenodioico, são um exemplo clássico. As **gorduras trans**, formadas em processos como a hidrogenação parcial de óleos, têm ácidos graxos com duplas em configuração trans e estão associadas a efeitos negativos à saúde cardiovascular, o que levou vários países, incluindo o Brasil, a restringir seu uso em alimentos.\n\n### Óptica\n\nOcorre em moléculas **quirais**, isto é, que não se sobrepõem à sua imagem especular, como as mãos direita e esquerda.\n\n- A causa mais comum é o **carbono assimétrico** (quiral), um carbono com **quatro ligantes diferentes**, frequentemente marcado com asterisco (C*).\n- Os dois isômeros, imagens especulares um do outro, são **enantiômeros**.\n- Enantiômeros têm as mesmas propriedades físicas comuns (pontos de fusão e ebulição, densidade), mas **desviam o plano da luz polarizada** em sentidos opostos: **dextrogiro** (+) e **levogiro** (−).\n- A mistura com quantidades iguais dos dois enantiômeros é a **mistura racêmica**, opticamente inativa.\n- Enantiômeros podem ter efeitos biológicos diferentes, porque enzimas e receptores também são quirais. Um caso histórico é o da **talidomida**, cujos enantiômeros têm efeitos diferentes e que, além disso, se interconvertem no organismo.\n\n### Número de estereoisômeros\n\nPara uma molécula com $n$ carbonos assimétricos **diferentes**, o número máximo de estereoisômeros ópticos é $2^{n}$. Quando a molécula tem simetria interna, alguns desses isômeros são iguais (formas **meso**, opticamente inativas), e o número real é menor.\n\n### Exemplo resolvido\n\nO butan-2-ol, $\\mathrm{CH_3{-}C^{*}H(OH){-}CH_2{-}CH_3}$, tem um carbono ligado a H, OH, $\\mathrm{CH_3}$ e $\\mathrm{CH_2CH_3}$: quatro ligantes diferentes. Portanto, tem um carbono assimétrico e $2^{1} = 2$ enantiômeros. Já o propan-2-ol, $\\mathrm{CH_3CH(OH)CH_3}$, não tem carbono assimétrico (dois ligantes iguais, $\\mathrm{CH_3}$).\n\n## Como resolver questões de isomeria\n\n1. Confirme que as fórmulas moleculares são iguais.\n2. Compare as funções: se diferem, é isomeria de função.\n3. Se a função é a mesma, compare a cadeia, a posição dos grupos e a posição do heteroátomo.\n4. Se a estrutura plana é igual, procure dupla com ligantes diferentes (geométrica) ou carbono com quatro ligantes diferentes (óptica).\n\n## Erros comuns\n\n- Considerar isômeros compostos com fórmulas moleculares diferentes.\n- Afirmar isomeria geométrica em alcenos com dois ligantes iguais no mesmo carbono da dupla.\n- Contar como assimétrico um carbono com dois grupos iguais.\n- Dizer que enantiômeros têm pontos de ebulição diferentes.\n- Aplicar $2^{n}$ sem considerar formas meso.\n\n## Pontos importantes para provas\n\n- Classifique a isomeria plana (função, cadeia, posição, compensação, tautomeria).\n- Identifique isomeria geométrica e diferencie cis e trans.\n- Encontre carbonos assimétricos e calcule o número de estereoisômeros.\n- Relacione isomeria a propriedades e efeitos biológicos.\n\n## Em resumo\n\n- Isômeros têm a mesma fórmula molecular e estruturas diferentes.\n- Isomeria plana: função, cadeia, posição, compensação e tautomeria.\n- Isomeria geométrica: rotação impedida e ligantes diferentes em cada carbono.\n- Isomeria óptica: moléculas quirais, em geral com carbono assimétrico; enantiômeros desviam a luz polarizada em sentidos opostos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 7.4: Cis–Trans Isomerism in Alkenes.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 5.1: Enantiomers and the Tetrahedral Carbon.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "6e3937ec-84c9-4de7-86ea-ffb98fb8f93f",
+   "topic_key": "quimica.organica.isomeria",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0022",
+   "slug": "quimica-reacoes-organicas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Reações orgânicas: substituição, adição, eliminação, oxidação e combustão",
+   "body_md": "## Ideia central\n\nAs **reações orgânicas** podem ser organizadas em poucos tipos gerais, conforme o que acontece com as ligações: **substituição** (um átomo ou grupo troca de lugar com outro), **adição** (átomos se somam a uma ligação múltipla), **eliminação** (átomos saem e forma-se ligação múltipla), além de **oxidação e redução**, **combustão** e reações de grupos funcionais como **esterificação** e **hidrólise**. Conhecer o tipo de reação típico de cada classe de compostos permite prever produtos.\n\n## Tipos principais\n\n| Tipo | O que acontece | Compostos que a fazem tipicamente |\n|---|---|---|\n| Substituição | Um átomo ou grupo é trocado por outro | Alcanos (com halogênios e luz), aromáticos, haletos orgânicos |\n| Adição | Átomos se adicionam a uma dupla ou tripla, que se torna simples ou dupla | Alcenos, alcinos, aldeídos e cetonas (na carbonila) |\n| Eliminação | Saem átomos de carbonos vizinhos e forma-se uma ligação múltipla | Álcoois (desidratação), haletos orgânicos |\n| Oxidação | Aumento do número de ligações C–O, ou perda de H | Álcoois, aldeídos, alcenos |\n| Redução | Aumento de ligações C–H, ou ganho de H | Aldeídos, cetonas, alcenos (hidrogenação) |\n\n## Substituição\n\n### Halogenação de alcanos\n\n$$\\mathrm{CH_4 + Cl_2 \\xrightarrow{\\text{luz}} CH_3Cl + HCl}$$\n\nA reação pode continuar, formando $\\mathrm{CH_2Cl_2}$, $\\mathrm{CHCl_3}$ e $\\mathrm{CCl_4}$. Em alcanos maiores, formam-se misturas de produtos; a substituição tende a ser mais fácil em carbonos terciários, depois secundários e, por fim, primários.\n\n### Substituição em aromáticos\n\nO benzeno, por ser estável, prefere substituição a adição:\n\n- **Nitração**: $\\mathrm{C_6H_6 + HNO_3 \\rightarrow C_6H_5NO_2 + H_2O}$ (com $\\mathrm{H_2SO_4}$ como catalisador).\n- **Halogenação**: $\\mathrm{C_6H_6 + Br_2 \\rightarrow C_6H_5Br + HBr}$ (com catalisador como $\\mathrm{FeBr_3}$).\n- **Alquilação e acilação de Friedel-Crafts**: introduzem grupos alquila e acila.\n\nGrupos já presentes no anel orientam a posição da nova substituição: grupos como $\\mathrm{{-}OH}$, $\\mathrm{{-}CH_3}$ e $\\mathrm{{-}NH_2}$ orientam para as posições **orto e para**; grupos como $\\mathrm{{-}NO_2}$, $\\mathrm{{-}COOH}$ e $\\mathrm{{-}CHO}$ orientam para **meta**.\n\n## Adição\n\n| Reação | Exemplo |\n|---|---|\n| Hidrogenação | $\\mathrm{CH_2{=}CH_2 + H_2 \\rightarrow CH_3CH_3}$ (com catalisador como Ni ou Pt) |\n| Halogenação | $\\mathrm{CH_2{=}CH_2 + Br_2 \\rightarrow BrCH_2CH_2Br}$ |\n| Adição de HX | $\\mathrm{CH_2{=}CH_2 + HCl \\rightarrow CH_3CH_2Cl}$ |\n| Hidratação | $\\mathrm{CH_2{=}CH_2 + H_2O \\rightarrow CH_3CH_2OH}$ (meio ácido) |\n\nO descoramento da **água de bromo** (castanho-avermelhada) é um teste clássico para insaturações C=C.\n\n### Regra de Markovnikov\n\nNa adição de HX ou de água a um alceno assimétrico, o **hidrogênio** tende a se ligar ao carbono da dupla que **já tem mais hidrogênios**:\n\n$$\\mathrm{CH_3CH{=}CH_2 + HBr \\rightarrow CH_3CHBrCH_3}$$\n\nO produto principal é o 2-bromopropano. Em presença de peróxidos, a adição de HBr pode seguir o sentido oposto (efeito anti-Markovnikov).\n\nA **hidrogenação parcial** de óleos vegetais transforma parte das duplas em simples, deixando o produto mais sólido (como nas margarinas antigas), mas pode gerar gorduras trans.\n\n## Eliminação\n\n### Desidratação de álcoois\n\nCom ácido sulfúrico concentrado e aquecimento:\n\n- **Intramolecular** (temperatura mais alta): forma alceno. $\\mathrm{CH_3CH_2OH \\rightarrow CH_2{=}CH_2 + H_2O}$\n- **Intermolecular** (temperatura mais baixa): forma éter. $\\mathrm{2\\,CH_3CH_2OH \\rightarrow CH_3CH_2OCH_2CH_3 + H_2O}$\n\nQuando há mais de uma possibilidade, tende a predominar o alceno **mais substituído** (regra de Zaitsev).\n\n## Oxidação e redução\n\n| Substrato | Oxidação branda | Oxidação enérgica |\n|---|---|---|\n| Álcool primário | Aldeído | Ácido carboxílico |\n| Álcool secundário | Cetona | Cetona (ou quebra da cadeia, em condições drásticas) |\n| Álcool terciário | Não reage nas condições usuais | — |\n| Aldeído | Ácido carboxílico | Ácido carboxílico |\n| Alceno | Diol (oxidação branda, com permanganato diluído) | Quebra da dupla, formando ácidos, cetonas ou $\\mathrm{CO_2}$ (ozonólise ou permanganato concentrado) |\n\n**Redução**: aldeídos → álcoois primários; cetonas → álcoois secundários; alcenos → alcanos.\n\n## Combustão\n\nCompleta: $\\mathrm{C_xH_y}$ + $\\mathrm{O_2}$ → $\\mathrm{CO_2 + H_2O}$. Exemplo: $\\mathrm{C_2H_5OH + 3\\,O_2 \\rightarrow 2\\,CO_2 + 3\\,H_2O}$. Incompleta: forma $\\mathrm{CO}$ ou fuligem.\n\n## Reações de grupos funcionais\n\n- **Esterificação**: ácido + álcool ⇌ éster + água.\n- **Hidrólise de ésteres**: ácida (reversível) ou básica (saponificação).\n- **Ácido + base**: formação de sal.\n- **Formação de amidas** a partir de ácidos e aminas (ligação peptídica).\n\n## Exemplos resolvidos\n\n**1.** Qual o produto principal da adição de água ao propeno, em meio ácido? Pela regra de Markovnikov, o H vai para o C1 e o OH para o C2: **propan-2-ol**.\n\n**2.** Um álcool $\\mathrm{C_3H_8O}$, oxidado, forma uma cetona. Qual é o álcool? Só um álcool secundário forma cetona: **propan-2-ol**, que forma propanona.\n\n## Erros comuns\n\n- Dizer que o benzeno faz adição com facilidade como os alcenos.\n- Inverter a regra de Markovnikov.\n- Esquecer que a desidratação pode formar alceno ou éter, conforme as condições.\n- Achar que álcoois terciários se oxidam como primários.\n\n## Pontos importantes para provas\n\n- Classifique reações em substituição, adição, eliminação, oxidação e redução.\n- Aplique Markovnikov e Zaitsev.\n- Preveja produtos de oxidação de álcoois.\n- Use o teste com água de bromo para identificar insaturações.\n\n## Em resumo\n\n- Alcanos e aromáticos: substituição. Alcenos e alcinos: adição.\n- Álcoois: eliminação (desidratação), oxidação e esterificação.\n- Markovnikov: H no carbono da dupla com mais H.\n- Oxidação de álcool primário → aldeído → ácido; secundário → cetona.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 6.1: Kinds of Organic Reactions.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/6-1-kinds-of-organic-reactions",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "4d4f08dd-12b7-447c-8a16-17a5ec57eb26",
+   "topic_key": "quimica.organica.reacoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0023",
+   "slug": "quimica-polimeros",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Polímeros: adição, condensação, propriedades e reciclagem",
+   "body_md": "## Ideia central\n\n**Polímeros** são macromoléculas formadas pela repetição de unidades estruturais derivadas de moléculas menores, os **monômeros**. A reação que os forma é a **polimerização**. Plásticos, borrachas, fibras sintéticas, mas também amido, celulose, proteínas e DNA, são polímeros. Os sintéticos se dividem em dois grandes tipos de formação: **polímeros de adição** (crescimento em cadeia), formados a partir de monômeros com ligação dupla, e **polímeros de condensação** (crescimento em etapas), formados com eliminação de moléculas pequenas, como a água.\n\n## Polímeros de adição\n\nOs monômeros têm uma dupla C=C; a ligação π se abre e as unidades se unem em uma cadeia longa, **sem perda de átomos**:\n\n$$n\\,\\mathrm{CH_2{=}CH_2} \\rightarrow \\mathrm{({-}CH_2{-}CH_2{-})_n}$$\n\n| Polímero | Sigla | Monômero | Usos |\n|---|---|---|---|\n| Polietileno | PE (PEAD, PEBD) | Eteno, $\\mathrm{CH_2{=}CH_2}$ | Sacolas, frascos, embalagens |\n| Polipropileno | PP | Propeno, $\\mathrm{CH_2{=}CHCH_3}$ | Potes, tampas, peças automotivas |\n| Policloreto de vinila | PVC | Cloroeteno, $\\mathrm{CH_2{=}CHCl}$ | Tubos, fios, revestimentos |\n| Poliestireno | PS | Estireno (vinilbenzeno), $\\mathrm{CH_2{=}CHC_6H_5}$ | Copos descartáveis; expandido (isopor) |\n| Politetrafluoroetileno | PTFE (teflon) | Tetrafluoroeteno, $\\mathrm{CF_2{=}CF_2}$ | Revestimento antiaderente |\n| Poliacrilonitrila | PAN | Acrilonitrila, $\\mathrm{CH_2{=}CHCN}$ | Fibras acrílicas |\n| Polimetacrilato de metila | PMMA (acrílico) | Metacrilato de metila | Placas transparentes, lentes |\n\nA massa do polímero é praticamente a soma das massas dos monômeros incorporados.\n\n### Borrachas\n\nA **borracha natural** é um polímero de adição do **isopreno** (2-metilbuta-1,3-dieno). A **vulcanização**, aquecimento com enxofre, forma pontes de enxofre entre as cadeias, deixando a borracha mais resistente e menos pegajosa. Borrachas sintéticas, como a de butadieno-estireno (SBR), são **copolímeros**, formados por mais de um tipo de monômero.\n\n## Polímeros de condensação\n\nMonômeros com **dois grupos funcionais** reagem entre si, eliminando uma molécula pequena (em geral água) a cada ligação formada.\n\n| Polímero | Ligação formada | Monômeros | Usos |\n|---|---|---|---|\n| Poliéster (PET) | Éster | Ácido tereftálico + etilenoglicol | Garrafas, fibras têxteis |\n| Poliamidas (náilon) | Amida | Diácido (ou derivado) + diamina | Fibras, cordas, peças |\n| Kevlar | Amida (aromática) | Diácido aromático + diamina aromática | Coletes, cabos resistentes |\n| Policarbonatos | Carbonato | Bisfenol A + derivado do ácido carbônico | Peças transparentes resistentes |\n| Baquelite | Ligações entre anéis de fenol e grupos do formaldeído | Fenol + metanal | Cabos de panelas, peças elétricas (termofixo) |\n\nNa formação do náilon-6,6, por exemplo, cada ligação amida formada libera uma molécula de água (quando se usa o diácido).\n\n## Polímeros naturais\n\n| Polímero | Monômero | Tipo de ligação |\n|---|---|---|\n| Amido, glicogênio, celulose | Glicose | Glicosídica |\n| Proteínas | Aminoácidos | Peptídica (amida) |\n| DNA e RNA | Nucleotídeos | Fosfodiéster |\n| Borracha natural | Isopreno | Adição |\n\n## Estrutura e propriedades\n\n| Característica | Termoplásticos | Termofixos (termorrígidos) |\n|---|---|---|\n| Estrutura | Cadeias lineares ou pouco ramificadas, sem ligações cruzadas | Rede tridimensional com ligações cruzadas |\n| Com aquecimento | Amolecem e podem ser remoldados | Não amolecem; degradam |\n| Reciclagem mecânica | Possível | Muito difícil |\n| Exemplos | PE, PP, PVC, PET, PS | Baquelite, algumas resinas epóxi |\n\nOutros fatores: o PEAD (alta densidade) tem cadeias pouco ramificadas, que se empacotam melhor, sendo mais rígido; o PEBD (baixa densidade) tem mais ramificações e é mais flexível. Interações entre cadeias, como ligações de hidrogênio nas poliamidas, aumentam a resistência.\n\n## Impactos ambientais e reciclagem\n\n- A maioria dos plásticos sintéticos se degrada muito lentamente no ambiente e se fragmenta em **microplásticos**.\n- **Reciclagem mecânica**: termoplásticos são triturados, fundidos e remoldados. A simbologia com números de 1 a 7 (1 PET, 2 PEAD, 3 PVC, 4 PEBD, 5 PP, 6 PS, 7 outros) ajuda na separação.\n- **Reciclagem química**: quebra dos polímeros em moléculas menores para nova produção.\n- **Reciclagem energética**: queima com aproveitamento de calor, com controle de emissões.\n- **Polímeros biodegradáveis** (como o PLA, poliácido lático) se degradam sob certas condições, em geral em compostagem industrial, e não necessariamente em qualquer ambiente.\n- A queima de PVC sem controle pode liberar substâncias tóxicas, como $\\mathrm{HCl}$ e outros compostos clorados.\n\n## Erros comuns\n\n- Dizer que polímeros de adição liberam água na formação.\n- Confundir termoplástico com termofixo.\n- Achar que \"biodegradável\" significa que se degrada rapidamente em qualquer lugar.\n- Considerar proteínas e celulose como \"não polímeros\" por serem naturais.\n\n## Pontos importantes para provas\n\n- Identifique o monômero a partir da unidade de repetição e vice-versa.\n- Diferencie polímeros de adição e de condensação.\n- Relacione estrutura (ligações cruzadas, ramificações) a propriedades.\n- Discuta reciclagem e impactos ambientais dos plásticos.\n\n## Em resumo\n\n- Polímeros são macromoléculas formadas por monômeros.\n- Adição: monômeros com dupla C=C, sem perda de átomos (PE, PP, PVC, PS).\n- Condensação: monômeros bifuncionais, com eliminação de água ou outra molécula pequena (PET, náilon).\n- Termoplásticos são remoldáveis e recicláveis mecanicamente; termofixos, não.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 31.1: Chain-Growth Polymers.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Organic Chemistry (McMurry), livro aberto",
+     "citation": "Seção 31.4: Step-Growth Polymers.",
+     "url": "https://openstax.org/books/organic-chemistry/pages/31-4-step-growth-polymers",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "b645c629-c218-475a-ad49-7524c0d4efe3",
+   "topic_key": "quimica.organica.polimeros",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ02-quimica-0024",
+   "slug": "quimica-ambiental-e-cotidiano",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Química ambiental e cotidiano: ar, água, solo e clima",
+   "body_md": "## Ideia central\n\nA **química ambiental** estuda as substâncias químicas no ar, na água e no solo: de onde vêm, como reagem e como afetam os seres vivos e os materiais. Para analisar um problema ambiental com clareza, é útil separar quatro aspectos: **o poluente** (qual substância), **o mecanismo químico** (que reações ocorrem), **o impacto** (que danos causa) e **as medidas de prevenção ou correção**. A mesma lógica ajuda a entender fenômenos do cotidiano, como a ação de produtos de limpeza, a conservação de alimentos e o tratamento de água.\n\n## Atmosfera\n\n| Problema | Poluentes | Mecanismo químico | Impactos | Prevenção e controle |\n|---|---|---|---|---|\n| Chuva ácida | $\\mathrm{SO_2}$, $\\mathrm{NO_x}$ | Oxidação e reação com água, formando $\\mathrm{H_2SO_4}$ e $\\mathrm{HNO_3}$ | Acidificação de lagos e solos, corrosão de mármore e metais | Dessulfurização de combustíveis, catalisadores veiculares, filtros |\n| Efeito estufa intensificado | $\\mathrm{CO_2}$, $\\mathrm{CH_4}$, $\\mathrm{N_2O}$ | Absorção de radiação infravermelha | Aquecimento global e mudanças climáticas | Redução do uso de combustíveis fósseis e do desmatamento; eficiência energética |\n| Destruição da camada de ozônio | CFCs e outros compostos halogenados | Átomos de cloro, liberados pela radiação ultravioleta na estratosfera, catalisam a decomposição do $\\mathrm{O_3}$ | Mais radiação ultravioleta na superfície | Protocolo de Montreal (1987), substituição dos CFCs |\n| Smog fotoquímico | $\\mathrm{NO_x}$, compostos orgânicos voláteis | Reações movidas pela luz solar formam ozônio troposférico e outros oxidantes | Irritação respiratória, danos a plantas | Controle de emissões veiculares e industriais |\n| Monóxido de carbono | $\\mathrm{CO}$ | Combustão incompleta | Liga-se à hemoglobina e reduz o transporte de $\\mathrm{O_2}$ | Ventilação, manutenção de motores e aquecedores |\n\n### Equações associadas\n\nChuva ácida:\n\n$$\\mathrm{2\\,SO_2 + O_2 \\rightarrow 2\\,SO_3} \\qquad \\mathrm{SO_3 + H_2O \\rightarrow H_2SO_4}$$\n\n$$\\mathrm{CaCO_3 + H_2SO_4 \\rightarrow CaSO_4 + H_2O + CO_2}$$\n\nA chuva natural já é levemente ácida (pH em torno de 5,6), por causa do $\\mathrm{CO_2}$ dissolvido; a chuva ácida tem pH menor.\n\nSegundo o relatório de síntese do IPCC publicado em 2023, a temperatura média global da superfície em 2011–2020 foi cerca de 1,1 °C superior à de 1850–1900, e esse aquecimento foi causado inequivocamente por atividades humanas, principalmente pela emissão de gases de efeito estufa.\n\n## Água\n\n### Poluição\n\n- **Matéria orgânica de esgoto**: sua decomposição por micro-organismos aeróbicos consome oxigênio dissolvido. A **demanda bioquímica de oxigênio (DBO)** mede esse consumo; quanto maior, mais poluída a água.\n- **Nutrientes** (nitrato e fosfato): provocam **eutrofização**, com proliferação de algas, posterior decomposição e falta de oxigênio.\n- **Metais pesados** (mercúrio, chumbo, cádmio): tóxicos e persistentes; o mercúrio pode ser convertido em metilmercúrio e se acumular nas cadeias alimentares.\n- **Poluição térmica**: água aquecida dissolve menos oxigênio.\n\n### Tratamento de água para consumo\n\n| Etapa | O que ocorre |\n|---|---|\n| Coagulação | Adição de sulfato de alumínio ou outros coagulantes; forma-se hidróxido de alumínio, que agrega partículas |\n| Floculação | Agitação lenta forma flocos maiores |\n| Decantação | Os flocos se depositam |\n| Filtração | Camadas de areia, cascalho e, às vezes, carvão retêm partículas menores |\n| Desinfecção | Adição de cloro (formando ácido hipocloroso) ou outros agentes, para eliminar micro-organismos |\n| Fluoretação e correção de pH | Adição de compostos de flúor (prevenção de cáries) e ajuste do pH |\n\nReação ilustrativa da coagulação, quando há alcalinidade suficiente na água:\n\n$$\\mathrm{Al_2(SO_4)_3 + 3\\,Ca(OH)_2 \\rightarrow 2\\,Al(OH)_3 + 3\\,CaSO_4}$$\n\n### Dureza da água\n\nÁgua com muitos íons $\\mathrm{Ca^{2+}}$ e $\\mathrm{Mg^{2+}}$ é chamada **dura**. Esses íons formam sais insolúveis com o sabão, reduzindo a formação de espuma, e depositam calcário em encanamentos e chuveiros.\n\n## Solo\n\n- **Agrotóxicos** persistentes podem contaminar solo e águas subterrâneas.\n- **Chorume** de lixões contém matéria orgânica e metais; aterros sanitários impermeabilizam o solo e tratam esse líquido.\n- **Correção da acidez** do solo é feita com calcário (calagem), que neutraliza ácidos.\n\n## Química no cotidiano\n\n| Situação | Química envolvida |\n|---|---|\n| Água sanitária | Solução de hipoclorito de sódio ($\\mathrm{NaClO}$), oxidante e desinfetante. **Nunca deve ser misturada** com produtos à base de amônia ou com ácidos, porque libera gases tóxicos |\n| Fermento químico | O bicarbonato de sódio libera $\\mathrm{CO_2}$ quando aquecido ou ao reagir com ácidos, fazendo a massa crescer |\n| Antiácidos | Bases fracas ou sais, como hidróxido de magnésio ou bicarbonato, neutralizam parte do ácido do estômago |\n| Conservação de alimentos | Sal e açúcar (osmose), refrigeração (reações mais lentas), conservantes, embalagens sem oxigênio |\n| Ferrugem | Oxidação do ferro na presença de água e oxigênio; reduzida por pintura, galvanização (zinco) ou ligas como o aço inoxidável |\n| Sabões e detergentes | Moléculas com parte polar e parte apolar formam micelas que removem gorduras |\n\n## Química verde\n\nConjunto de princípios para reduzir ou eliminar o uso e a geração de substâncias perigosas: prevenir resíduos, aproveitar ao máximo os átomos dos reagentes, usar solventes e condições mais seguras, preferir matérias-primas renováveis e catalisadores, projetar produtos que se degradem após o uso.\n\n## Erros comuns\n\n- Confundir camada de ozônio com efeito estufa.\n- Achar que toda chuva com pH abaixo de 7 é chuva ácida.\n- Dizer que o cloro da água \"torna a água pura\": ele desinfeta, mas não remove todos os contaminantes químicos.\n- Misturar produtos de limpeza achando que aumentam a eficácia.\n\n## Pontos importantes para provas\n\n- Para cada problema ambiental, identifique poluente, mecanismo, impacto e prevenção.\n- Escreva as equações da chuva ácida e da ação sobre o calcário.\n- Explique as etapas do tratamento de água.\n- Relacione fenômenos do cotidiano a reações e propriedades químicas.\n\n## Em resumo\n\n- Química ambiental analisa poluentes, mecanismos, impactos e prevenção.\n- Chuva ácida, efeito estufa, camada de ozônio e smog são problemas diferentes.\n- O tratamento de água combina coagulação, floculação, decantação, filtração e desinfecção.\n- Muitas situações do cotidiano envolvem reações ácido-base, oxirredução e solubilidade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso",
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "U.S. Environmental Protection Agency (EPA) — What is Acid Rain?",
+     "citation": "Página explicativa sobre causas e formas de deposição ácida.",
+     "url": "https://www.epa.gov/acidrain/what-acid-rain",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos SO2 e NOx como precursores, queima de combustiveis fosseis como fonte principal e deposicao umida e seca"
+     }
+    },
+    {
+     "source": "IPCC — Sixth Assessment Report (AR6), Synthesis Report: Headline Statements",
+     "citation": "Declarações principais do Resumo para Formuladores de Políticas (2023), seção A.1.",
+     "url": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "localizada por busca; o trecho no resultado traz o aquecimento de 1,1 °C em 2011-2020 em relacao a 1850-1900 atribuido inequivocamente a atividades humanas; pagina nao aberta diretamente"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 11.3: Solubility.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "73cac530-0e0d-4775-b9c0-ae6ce4912b8c",
+   "topic_key": "quimica.ambiental",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}

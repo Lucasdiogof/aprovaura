@@ -1,0 +1,1125 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-quimica-01",
+ "frente": "teoria-quimica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-12T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0001",
+   "slug": "quimica-fundamentos-materia-substancias-e-misturas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Fundamentos da Química: matéria, substâncias, misturas e transformações",
+   "body_md": "## Ideia central\n\nA **Química** estuda a **matéria**: sua composição, sua estrutura, suas propriedades e as **transformações** que ela sofre. Para organizar esse estudo, a matéria é classificada em **substâncias** (puras) e **misturas**, as substâncias em **simples** e **compostas**, e as transformações em **físicas** e **químicas**. Esses conceitos aparecem em quase todas as questões introdutórias e servem de base para o resto da disciplina.\n\n## Matéria e seus estados físicos\n\n| Estado | Forma | Volume | Organização das partículas |\n|---|---|---|---|\n| Sólido | Definida | Definido | Partículas próximas, vibrando em posições fixas |\n| Líquido | Variável (do recipiente) | Definido | Partículas próximas, com mobilidade |\n| Gasoso | Variável | Variável | Partículas afastadas, com grande liberdade de movimento |\n\n### Mudanças de estado\n\n- **Fusão** (sólido → líquido) e **solidificação** (líquido → sólido).\n- **Vaporização** (líquido → gasoso), que pode ser **evaporação** (lenta, na superfície, em qualquer temperatura), **ebulição** (rápida, em todo o líquido, na temperatura de ebulição) ou **calefação** (contato com superfície muito quente).\n- **Condensação** ou **liquefação** (gasoso → líquido).\n- **Sublimação** (sólido → gasoso) e **ressublimação** ou **deposição** (gasoso → sólido). Exemplo: gelo-seco ($\\mathrm{CO_2}$ sólido) sublima à pressão ambiente.\n\nFusão, vaporização e sublimação **absorvem** energia; solidificação, condensação e deposição **liberam** energia.\n\n## Substâncias e misturas\n\n| Classificação | Definição | Exemplos |\n|---|---|---|\n| Substância simples | Formada por um único elemento químico | $\\mathrm{O_2}$, $\\mathrm{O_3}$, $\\mathrm{Fe}$, $\\mathrm{N_2}$ |\n| Substância composta | Formada por dois ou mais elementos | $\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{NaCl}$ |\n| Mistura homogênea | Uma fase | Ar filtrado, água com sal dissolvido, ligas metálicas |\n| Mistura heterogênea | Duas ou mais fases | Água e óleo, granito, água com areia |\n\n- **Alotropia**: um mesmo elemento formando substâncias simples diferentes. Exemplos: oxigênio ($\\mathrm{O_2}$) e ozônio ($\\mathrm{O_3}$); grafite, diamante e fulerenos (carbono); fósforo branco e vermelho.\n- Atenção: \"homogêneo\" depende da escala de observação. Leite e sangue parecem homogêneos a olho nu, mas são heterogêneos ao microscópio.\n\n### Como distinguir substância pura de mistura\n\nUma substância pura tem **temperaturas de fusão e de ebulição constantes** (a pressão constante). Em uma mistura comum, a temperatura varia durante a mudança de estado. Há exceções: misturas **eutéticas** fundem em temperatura constante, e misturas **azeotrópicas** fervem em temperatura constante (como a de cerca de 96% de etanol e 4% de água).\n\nEm um gráfico de temperatura × tempo de aquecimento, a substância pura mostra **patamares horizontais** nas mudanças de estado; a mistura comum mostra trechos inclinados.\n\n## Propriedades da matéria\n\n- **Gerais**: comuns a toda matéria (massa, volume, inércia, impenetrabilidade).\n- **Específicas**: identificam substâncias. Podem ser **físicas** (densidade, pontos de fusão e ebulição, solubilidade), **químicas** (reatividade, combustibilidade) ou **organolépticas** (cor, odor, sabor; estas nunca devem ser testadas diretamente em laboratório).\n\n### Densidade\n\n$$d = \\frac{m}{V}$$\n\nExemplo: um objeto de 54 g que ocupa 20 mL tem densidade $54/20 = 2{,}7$ g/mL, valor compatível com o alumínio. A densidade da água líquida é próxima de 1,0 g/mL; o gelo é menos denso (cerca de 0,92 g/mL) e flutua.\n\n## Fenômenos físicos e químicos\n\n| Fenômeno | O que acontece | Exemplos |\n|---|---|---|\n| Físico | A substância continua a mesma; muda estado, forma ou tamanho | Derreter gelo, quebrar vidro, dissolver açúcar |\n| Químico (reação) | Formam-se novas substâncias | Queimar papel, enferrujar ferro, cozinhar ovo, digestão |\n\nIndícios de reação química: mudança de cor, liberação de gás, formação de sólido (precipitado), liberação ou absorção de calor ou luz. Nenhum indício isolado prova uma reação: a ebulição também libera gás e é física.\n\n## Separação de misturas\n\n| Mistura | Método | Princípio |\n|---|---|---|\n| Sólido + sólido | Peneiração, catação, separação magnética, dissolução fracionada | Tamanho, propriedade magnética, solubilidade |\n| Sólido + líquido (heterogênea) | Filtração, decantação, centrifugação | Tamanho das partículas, densidade |\n| Líquidos imiscíveis | Decantação em funil de separação | Densidade |\n| Sólido dissolvido em líquido | Evaporação, destilação simples | Diferença de volatilidade |\n| Líquidos miscíveis | Destilação fracionada | Diferentes pontos de ebulição |\n| Gases | Liquefação seguida de destilação fracionada | Diferentes pontos de ebulição (separação do ar) |\n\n## Erros comuns\n\n- Confundir substância simples com substância pura: água é substância pura, mas composta.\n- Achar que toda mistura homogênea é solução líquida (o ar e as ligas também são).\n- Considerar a dissolução do sal em água uma reação química (é, em geral, tratada como fenômeno físico).\n- Concluir que houve reação só porque houve mudança de estado.\n\n## Pontos importantes para provas\n\n- Classifique substâncias e misturas e reconheça alotropia.\n- Interprete gráficos de aquecimento de substâncias e misturas.\n- Diferencie fenômenos físicos e químicos.\n- Escolha o método de separação adequado.\n\n## Em resumo\n\n- Matéria pode estar nos estados sólido, líquido e gasoso.\n- Substâncias são simples ou compostas; misturas, homogêneas ou heterogêneas.\n- Substâncias puras têm pontos de fusão e ebulição constantes (exceções: eutéticos e azeótropos).\n- Fenômeno químico forma novas substâncias; físico não.\n- Métodos de separação exploram diferenças de propriedades.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "topic_key": "quimica.fundamentos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0002",
+   "slug": "quimica-estrutura-atomica-visao-geral",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Estrutura atômica: partículas, número atômico e número de massa",
+   "body_md": "## Ideia central\n\nO **átomo** é formado por um **núcleo**, muito pequeno e denso, que contém **prótons** (carga positiva) e **nêutrons** (sem carga), e por uma **eletrosfera**, região muito maior onde estão os **elétrons** (carga negativa). O número de prótons, chamado **número atômico** ($Z$), identifica o elemento químico. A soma de prótons e nêutrons é o **número de massa** ($A$). Com esses dois números, é possível descrever qualquer átomo ou íon e compará-lo com outros.\n\n## As partículas\n\n| Partícula | Local | Carga relativa | Massa relativa aproximada |\n|---|---|---|---|\n| Próton | Núcleo | +1 | 1 |\n| Nêutron | Núcleo | 0 | 1 |\n| Elétron | Eletrosfera | −1 | Cerca de 1/1836 da massa do próton |\n\n- A **massa** do átomo está praticamente toda no núcleo.\n- O **volume** do átomo é ocupado quase todo pela eletrosfera: o núcleo é dezenas de milhares de vezes menor que o átomo.\n- A carga do elétron tem o mesmo valor absoluto que a do próton, cerca de $1{,}6 \\times 10^{-19}$ C.\n- Prótons e nêutrons são formados por partículas menores (quarks); para a Química do ensino médio, basta tratá-los como partículas do núcleo.\n\n## Número atômico e número de massa\n\n$$Z = p \\qquad A = p + n = Z + n$$\n\nem que $p$ é o número de prótons e $n$ o de nêutrons.\n\n### Notação\n\nO símbolo do elemento é escrito com o número de massa acima e o número atômico abaixo, à esquerda: por exemplo, ${}^{23}_{11}\\mathrm{Na}$ representa o sódio com $Z = 11$ e $A = 23$.\n\n- Em um **átomo neutro**, o número de elétrons é igual ao de prótons: $e = Z$.\n- Em um **íon**, o número de elétrons é diferente: cátions perderam elétrons e ânions ganharam (detalhes em \"Íons\").\n\n### Exemplos resolvidos\n\n**1.** Para ${}^{56}_{26}\\mathrm{Fe}$: prótons = 26; nêutrons = $56 - 26 = 30$; elétrons (átomo neutro) = 26.\n\n**2.** Para ${}^{35}_{17}\\mathrm{Cl^-}$: prótons = 17; nêutrons = $35 - 17 = 18$; elétrons = $17 + 1 = 18$.\n\n**3.** Um átomo tem 20 prótons e 20 nêutrons. $Z = 20$ (cálcio) e $A = 40$.\n\n## Elemento químico\n\n**Elemento químico** é o conjunto de átomos com o **mesmo número atômico**. Todos os átomos de carbono têm 6 prótons; se um átomo tem 7 prótons, já é nitrogênio. O número de nêutrons pode variar dentro de um mesmo elemento (isótopos), e o número de elétrons pode variar quando o átomo forma íons, mas o número de prótons não muda nas reações químicas.\n\n## Semelhanças atômicas\n\n| Relação | Igual | Diferente | Exemplo |\n|---|---|---|---|\n| Isótopos | $Z$ (prótons) | $A$ e nêutrons | ${}^{12}\\mathrm{C}$ e ${}^{14}\\mathrm{C}$ |\n| Isóbaros | $A$ | $Z$ | ${}^{40}_{18}\\mathrm{Ar}$ e ${}^{40}_{20}\\mathrm{Ca}$ |\n| Isótonos | Número de nêutrons | $Z$ e $A$ | ${}^{37}_{17}\\mathrm{Cl}$ e ${}^{40}_{20}\\mathrm{Ca}$ (20 nêutrons cada) |\n| Isoeletrônicos | Número de elétrons | Podem diferir em $Z$ | $\\mathrm{Na^+}$, $\\mathrm{Ne}$ e $\\mathrm{F^-}$ (10 elétrons cada) |\n\nIsótopos são aprofundados em \"Isótopos\".\n\n## Eletrosfera\n\nOs elétrons são organizados em **níveis de energia** (camadas), **subníveis** e **orbitais**. A forma como os elétrons se distribuem determina o comportamento químico do elemento e a posição na tabela periódica. A distribuição eletrônica é tratada em \"Elétrons\"; a evolução das ideias sobre a estrutura do átomo, em \"Modelos atômicos\".\n\n## Ordem de grandeza\n\n- Raio de um átomo: da ordem de $10^{-10}$ m (0,1 nm).\n- Raio do núcleo: da ordem de $10^{-15}$ a $10^{-14}$ m.\n- Se o núcleo tivesse o tamanho de uma bola de gude, o átomo teria o tamanho de um estádio de futebol, comparação frequente para ilustrar o \"vazio\" do átomo.\n\n## Erros comuns\n\n- Achar que o número de massa é a massa do átomo em gramas.\n- Calcular nêutrons como $Z - A$ em vez de $A - Z$.\n- Esquecer que, em íons, o número de elétrons difere do número de prótons.\n- Dizer que o número de nêutrons define o elemento.\n\n## Pontos importantes para provas\n\n- Calcule prótons, nêutrons e elétrons a partir da notação.\n- Use corretamente $Z$, $A$ e a carga do íon.\n- Diferencie isótopos, isóbaros, isótonos e isoeletrônicos.\n- Relacione massa ao núcleo e volume à eletrosfera.\n\n## Em resumo\n\n- O átomo tem núcleo (prótons e nêutrons) e eletrosfera (elétrons).\n- $Z$ = número de prótons e identifica o elemento; $A = Z + n$.\n- No átomo neutro, elétrons = prótons.\n- Quase toda a massa está no núcleo; quase todo o volume, na eletrosfera.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "topic_key": "quimica.fundamentos.estrutura_atomica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0003",
+   "slug": "quimica-protons",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Prótons: número atômico e identidade do elemento",
+   "body_md": "## Ideia central\n\nO **próton** é uma partícula do núcleo atômico com **carga elétrica positiva** e massa aproximadamente igual à do nêutron. O número de prótons de um átomo é o seu **número atômico** ($Z$), e é ele que define **qual elemento** o átomo é. Nas reações químicas, o número de prótons **não muda**: os elementos se conservam. Só processos nucleares alteram o número de prótons e transformam um elemento em outro.\n\n## Características\n\n| Propriedade | Valor aproximado |\n|---|---|\n| Carga | $+1{,}6 \\times 10^{-19}$ C (carga elementar positiva) |\n| Massa | $1{,}67 \\times 10^{-27}$ kg, cerca de 1 unidade de massa atômica (u) |\n| Localização | Núcleo |\n\nA massa do próton é cerca de 1836 vezes a do elétron.\n\n## Número atômico e identidade do elemento\n\n- Cada elemento tem um $Z$ único: hidrogênio ($Z = 1$), carbono ($Z = 6$), oxigênio ($Z = 8$), ferro ($Z = 26$), ouro ($Z = 79$).\n- A tabela periódica moderna é organizada em ordem **crescente de número atômico**.\n- Átomos com o mesmo $Z$ e números de nêutrons diferentes são **isótopos** do mesmo elemento.\n\n### Por que o próton, e não o elétron, define o elemento\n\nO número de elétrons muda quando o átomo forma íons, e o número de nêutrons varia entre isótopos. Já o número de prótons só muda em transformações nucleares. Por isso, o $Z$ é a identidade do elemento: um íon $\\mathrm{Na^+}$ continua sendo sódio, porque tem 11 prótons.\n\n## Um pouco de história\n\n- No fim do século XIX, experimentos com tubos de descarga revelaram partículas positivas, os **raios canais**, estudados por Goldstein.\n- No início do século XX, os experimentos de **Rutherford** e colaboradores mostraram que a carga positiva está concentrada em um núcleo muito pequeno. Rutherford identificou o núcleo de hidrogênio como uma partícula fundamental presente em outros núcleos e propôs o nome **próton**.\n- Em 1913, **Moseley** mostrou, a partir de espectros de raios X, que cada elemento tem um número inteiro característico, o número atômico, relacionado à carga do núcleo. Isso levou à organização da tabela periódica por $Z$, e não pela massa atômica.\n\n## Prótons e carga do núcleo\n\n- A carga do núcleo é $+Z$ (em unidades de carga elementar).\n- A atração entre o núcleo e os elétrons mantém a eletrosfera. Quanto maior o número de prótons em um mesmo período da tabela, maior a atração sobre os elétrons de valência, o que ajuda a explicar a diminuição do raio atômico ao longo do período (ver \"Propriedades periódicas\").\n\n### Por que o núcleo não se desfaz\n\nPrótons se repelem eletricamente. O núcleo se mantém unido pela **força nuclear forte**, que atua entre prótons e nêutrons em distâncias muito curtas e é mais intensa que a repulsão elétrica nessas distâncias. Os nêutrons contribuem para essa coesão.\n\n## Prótons em ácidos e bases\n\nNa química de soluções, o termo \"próton\" também é usado para o íon $\\mathrm{H^+}$, que é um átomo de hidrogênio sem seu único elétron, ou seja, um próton isolado. No modelo de Brønsted-Lowry, ácido é doador de próton e base é receptora de próton. Em água, o $\\mathrm{H^+}$ está associado a moléculas de água, e costuma ser representado como $\\mathrm{H_3O^+}$.\n\n## Exemplos resolvidos\n\n**1.** Um átomo tem $A = 32$ e 16 nêutrons. Quantos prótons? $Z = A - n = 32 - 16 = 16$ (enxofre).\n\n**2.** O íon $\\mathrm{Mg^{2+}}$ tem 10 elétrons. Quantos prótons? Um cátion 2+ perdeu 2 elétrons; portanto, $Z = 10 + 2 = 12$ (magnésio).\n\n**3.** Em uma reação química, o átomo de ferro passa de $\\mathrm{Fe}$ para $\\mathrm{Fe^{3+}}$. O número de prótons continua 26; mudou apenas o número de elétrons (de 26 para 23).\n\n## Erros comuns\n\n- Achar que perder ou ganhar prótons é o que forma íons em reações químicas.\n- Confundir número atômico com número de massa.\n- Dizer que a tabela periódica atual é organizada por massa atômica.\n- Esquecer que $\\mathrm{H^+}$ corresponde a um próton.\n\n## Pontos importantes para provas\n\n- Use $Z$ para identificar o elemento.\n- Calcule prótons a partir de $A$ e $n$, ou a partir de elétrons e da carga do íon.\n- Relacione a carga nuclear à atração sobre os elétrons.\n- Reconheça o próton no contexto de ácidos e bases.\n\n## Em resumo\n\n- O próton tem carga positiva e massa próxima de 1 u.\n- O número de prótons é o número atômico e define o elemento.\n- Reações químicas não alteram o número de prótons; processos nucleares podem alterar.\n- A tabela periódica é ordenada por número atômico, conforme os trabalhos de Moseley.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.protons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0004",
+   "slug": "quimica-neutrons",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Nêutrons: número de massa e estabilidade do núcleo",
+   "body_md": "## Ideia central\n\nO **nêutron** é uma partícula do núcleo atômico **sem carga elétrica** e com massa ligeiramente maior que a do próton. O número de nêutrons ($n$) não muda a identidade do elemento, mas altera o **número de massa** ($A = Z + n$) e a **estabilidade do núcleo**. Átomos do mesmo elemento com números diferentes de nêutrons são os **isótopos**. Do ponto de vista químico, isótopos se comportam de forma muito parecida; do ponto de vista nuclear, podem ser muito diferentes (alguns são radioativos).\n\n## Características\n\n| Propriedade | Valor aproximado |\n|---|---|\n| Carga | Zero |\n| Massa | $1{,}675 \\times 10^{-27}$ kg, cerca de 1 u (um pouco maior que a do próton) |\n| Localização | Núcleo |\n\n### Cálculo\n\n$$n = A - Z$$\n\n**Exemplo 1.** O ${}^{238}_{92}\\mathrm{U}$ tem $238 - 92 = 146$ nêutrons; o ${}^{235}_{92}\\mathrm{U}$ tem 143.\n\n**Exemplo 2.** O hidrogênio comum (${}^{1}\\mathrm{H}$, prótio) não tem nêutrons; o deutério (${}^{2}\\mathrm{H}$) tem 1; o trítio (${}^{3}\\mathrm{H}$) tem 2. O prótio é o único núcleo estável sem nêutrons.\n\n## Descoberta\n\nRutherford sugeriu, por volta de 1920, que deveria existir uma partícula neutra no núcleo, porque a massa dos núcleos era maior que a soma das massas dos prótons. Em **1932**, **James Chadwick** identificou experimentalmente o nêutron, ao estudar a radiação emitida quando o berílio era bombardeado com partículas alfa. A descoberta explicou a diferença entre número atômico e número de massa e a existência de isótopos.\n\n## Nêutrons e estabilidade do núcleo\n\n- Os nêutrons participam da **força nuclear forte**, que mantém prótons e nêutrons unidos, sem contribuir para a repulsão elétrica.\n- Em núcleos leves e estáveis, o número de nêutrons é próximo do de prótons (por exemplo, ${}^{12}\\mathrm{C}$: 6 e 6; ${}^{16}\\mathrm{O}$: 8 e 8).\n- Em núcleos mais pesados, núcleos estáveis têm **mais nêutrons que prótons** (por exemplo, ${}^{208}\\mathrm{Pb}$: 82 prótons e 126 nêutrons), porque a repulsão entre muitos prótons precisa ser compensada.\n- Núcleos com excesso ou falta de nêutrons em relação à faixa de estabilidade tendem a ser **instáveis** e podem sofrer **decaimento radioativo**. Todos os elementos com $Z$ acima de 83 têm apenas isótopos instáveis.\n\nOs detalhes do decaimento radioativo, da energia nuclear e de $E = mc^{2}$ são estudados também em Física; em Química, o foco está na composição do núcleo, nos isótopos e em aplicações.\n\n## Nêutrons e isótopos\n\n| Isótopo | Prótons | Nêutrons | Observação |\n|---|---|---|---|\n| ${}^{12}\\mathrm{C}$ | 6 | 6 | Estável; referência para a unidade de massa atômica |\n| ${}^{13}\\mathrm{C}$ | 6 | 7 | Estável; cerca de 1% do carbono natural |\n| ${}^{14}\\mathrm{C}$ | 6 | 8 | Radioativo; usado em datação |\n\nComo o comportamento químico depende sobretudo dos elétrons, o ${}^{14}\\mathrm{C}$ forma $\\mathrm{CO_2}$ e é incorporado pelos seres vivos como o ${}^{12}\\mathrm{C}$. A diferença de massa causa apenas pequenas variações em velocidades de reação e em propriedades físicas (por exemplo, a \"água pesada\", $\\mathrm{D_2O}$, tem ponto de ebulição um pouco maior que a água comum).\n\n## Aplicações\n\n- **Reatores nucleares**: nêutrons provocam a fissão de núcleos como o ${}^{235}\\mathrm{U}$, liberando energia e mais nêutrons. A água pesada e o grafite foram usados como moderadores, desacelerando nêutrons.\n- **Produção de isótopos** para medicina e indústria, por bombardeamento com nêutrons.\n- **Análises de materiais** por técnicas que usam nêutrons.\n\n## Exemplos resolvidos\n\n**3.** Um átomo tem 35 prótons e $A = 80$. Quantos nêutrons? $80 - 35 = 45$.\n\n**4.** Os átomos ${}^{40}_{19}\\mathrm{K}$ e ${}^{40}_{20}\\mathrm{Ca}$ têm o mesmo número de massa. O potássio tem 21 nêutrons e o cálcio, 20. Eles são **isóbaros**, não isótopos.\n\n## Erros comuns\n\n- Achar que o número de nêutrons define o elemento.\n- Dizer que nêutrons não têm massa.\n- Afirmar que isótopos têm propriedades químicas muito diferentes.\n- Supor que todo núcleo tem o mesmo número de prótons e nêutrons.\n\n## Pontos importantes para provas\n\n- Calcule $n = A - Z$.\n- Relacione nêutrons a isótopos e a estabilidade nuclear.\n- Reconheça a descoberta de Chadwick e sua importância.\n- Diferencie efeitos químicos (pequenos) e nucleares (grandes) da variação de nêutrons.\n\n## Em resumo\n\n- O nêutron não tem carga e tem massa próxima de 1 u.\n- $n = A - Z$; nêutrons não mudam o elemento, mas mudam o isótopo.\n- Nêutrons ajudam a manter o núcleo coeso; o excesso ou a falta leva à instabilidade.\n- Foi identificado por Chadwick em 1932.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.neutrons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0005",
+   "slug": "quimica-eletrons-distribuicao-eletronica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Elétrons: níveis, subníveis, orbitais e distribuição eletrônica",
+   "body_md": "## Ideia central\n\nOs **elétrons** são partículas de carga negativa que ocupam a **eletrosfera**. Eles não giram em trajetórias definidas como planetas: o modelo atual, da **mecânica quântica**, descreve regiões de maior probabilidade de encontrá-los, os **orbitais**, organizados em **níveis** e **subníveis** de energia. A forma como os elétrons se distribuem, a **configuração eletrônica**, explica a posição do elemento na tabela periódica e grande parte de seu comportamento químico, porque são os elétrons mais externos que participam das ligações.\n\n## Níveis, subníveis e orbitais\n\n### Níveis (camadas)\n\nNumerados por $n = 1, 2, 3, \\dots$ (ou K, L, M, N, O, P, Q). Quanto maior $n$, maior a energia média e a distância média do núcleo. O número máximo de elétrons em um nível é $2n^{2}$, mas, nos elementos conhecidos, as camadas mais externas não chegam a esse limite.\n\n| Camada | K | L | M | N | O | P | Q |\n|---|---|---|---|---|---|---|---|\n| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| Máximo teórico $2n^{2}$ | 2 | 8 | 18 | 32 | 50 | 72 | 98 |\n| Máximo nos elementos conhecidos | 2 | 8 | 18 | 32 | 32 | 18 | 8 |\n\n### Subníveis\n\n| Subnível | Número de orbitais | Máximo de elétrons |\n|---|---|---|\n| s | 1 | 2 |\n| p | 3 | 6 |\n| d | 5 | 10 |\n| f | 7 | 14 |\n\n### Orbitais e spin\n\n- Cada **orbital** comporta no máximo **2 elétrons**, com **spins opostos** (princípio da exclusão de Pauli).\n- Em orbitais de mesma energia (por exemplo, os três orbitais p), os elétrons ocupam primeiro orbitais vazios, com spins iguais, antes de formar pares (**regra de Hund**).\n\n### Números quânticos\n\n| Número quântico | Símbolo | Informa | Valores |\n|---|---|---|---|\n| Principal | $n$ | Nível | 1, 2, 3... |\n| Secundário (azimutal) | $\\ell$ | Subnível | 0 (s), 1 (p), 2 (d), 3 (f) |\n| Magnético | $m_{\\ell}$ | Orbital | de $-\\ell$ a $+\\ell$ |\n| Spin | $m_{s}$ | Orientação do spin | $+\\tfrac{1}{2}$ ou $-\\tfrac{1}{2}$ |\n\nDois elétrons de um mesmo átomo não podem ter os quatro números quânticos iguais. (A convenção de qual spin é \"positivo\" varia entre livros; siga a do enunciado.)\n\n## Distribuição eletrônica (diagrama de Linus Pauling)\n\nOs subníveis são preenchidos em ordem **crescente de energia**:\n\n$$1s \\; 2s \\; 2p \\; 3s \\; 3p \\; 4s \\; 3d \\; 4p \\; 5s \\; 4d \\; 5p \\; 6s \\; 4f \\; 5d \\; 6p \\; 7s \\; 5f \\; 6d \\; 7p$$\n\nRepare que o **4s** é preenchido antes do **3d**.\n\n### Exemplos\n\n| Elemento | $Z$ | Distribuição | Camada de valência |\n|---|---|---|---|\n| Oxigênio | 8 | $1s^{2}\\,2s^{2}\\,2p^{4}$ | 2ª camada: 6 elétrons |\n| Sódio | 11 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{1}$ | 3ª camada: 1 elétron |\n| Cloro | 17 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{5}$ | 3ª camada: 7 elétrons |\n| Ferro | 26 | $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}\\,4s^{2}\\,3d^{6}$ | 4ª camada: 2 elétrons |\n\nDistribuição do ferro **por camadas**: K = 2, L = 8, M = 14, N = 2.\n\nPara escrever em **ordem geométrica** (por camadas), reorganiza-se: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}\\,3d^{6}\\,4s^{2}$.\n\n### Forma abreviada\n\nUsa-se o gás nobre anterior entre colchetes: sódio = $[\\mathrm{Ne}]\\,3s^{1}$; ferro = $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{6}$.\n\n### Elétrons de valência e subnível mais energético\n\n- **Camada de valência**: a de maior $n$ ocupada. Nos elementos representativos, o número de elétrons nela relaciona-se ao grupo da tabela.\n- **Subnível mais energético**: o último a ser preenchido no diagrama (no ferro, $3d^{6}$), que indica o bloco da tabela (s, p, d ou f).\n\n### Exceções\n\nAlguns elementos de transição não seguem exatamente o diagrama. Exemplos conhecidos: o **cromo** ($Z = 24$) tem configuração $[\\mathrm{Ar}]\\,4s^{1}\\,3d^{5}$, e o **cobre** ($Z = 29$), $[\\mathrm{Ar}]\\,4s^{1}\\,3d^{10}$, e não as previstas $4s^{2}\\,3d^{4}$ e $4s^{2}\\,3d^{9}$. O diagrama de Pauling é uma ferramenta prática, não uma lei sem exceções.\n\n## Distribuição em íons\n\nRetiram-se (ou acrescentam-se) elétrons a partir da **camada mais externa**. Em metais de transição, os elétrons **4s saem antes dos 3d**:\n\n- $\\mathrm{Fe^{2+}}$: $[\\mathrm{Ar}]\\,3d^{6}$ (saíram os dois elétrons 4s).\n- $\\mathrm{Fe^{3+}}$: $[\\mathrm{Ar}]\\,3d^{5}$.\n- $\\mathrm{Cl^-}$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}$ (18 elétrons).\n\n## Elétrons e luz\n\nQuando recebem energia, elétrons podem passar a níveis mais altos; ao voltar, emitem energia na forma de luz com cores características. É o princípio do **teste de chama** e dos fogos de artifício (ver \"Modelo de Bohr\").\n\n## Erros comuns\n\n- Escrever 3d antes de 4s no preenchimento pelo diagrama.\n- Retirar elétrons do 3d antes do 4s ao formar cátions de metais de transição.\n- Confundir camada de valência com subnível mais energético.\n- Pensar que elétrons descrevem órbitas circulares definidas.\n\n## Pontos importantes para provas\n\n- Faça a distribuição pelo diagrama de Pauling e por camadas.\n- Identifique camada de valência, subnível mais energético e número de elétrons desemparelhados.\n- Distribua elétrons em íons.\n- Reconheça as exceções do cromo e do cobre.\n\n## Em resumo\n\n- Elétrons ocupam orbitais organizados em níveis e subníveis.\n- Cada orbital comporta 2 elétrons de spins opostos (Pauli); orbitais de mesma energia são preenchidos um a um primeiro (Hund).\n- O diagrama de Pauling dá a ordem de preenchimento: 1s, 2s, 2p, 3s, 3p, 4s, 3d...\n- Os elétrons de valência determinam o comportamento químico.",
+   "locale": "pt-BR",
+   "categories": [
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.eletrons",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0006",
+   "slug": "quimica-ions-cations-e-anions",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Íons: formação de cátions e ânions",
+   "body_md": "## Ideia central\n\n**Íons** são átomos (ou grupos de átomos) com **carga elétrica**, porque o número de elétrons ficou diferente do número de prótons. Quando um átomo **perde elétrons**, forma um **cátion** (carga positiva); quando **ganha elétrons**, forma um **ânion** (carga negativa). O número de prótons não muda. Íons estão presentes nos compostos iônicos, como o sal de cozinha, e em soluções que conduzem eletricidade, incluindo os líquidos do corpo humano.\n\n## Cátions e ânions\n\n| Tipo | Processo | Carga | Tendência | Exemplos |\n|---|---|---|---|---|\n| Cátion | Perda de elétrons | Positiva | Metais, que têm poucos elétrons de valência | $\\mathrm{Na^+}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{Al^{3+}}$ |\n| Ânion | Ganho de elétrons | Negativa | Ametais, que têm muitos elétrons de valência | $\\mathrm{Cl^-}$, $\\mathrm{O^{2-}}$, $\\mathrm{N^{3-}}$ |\n\n### Contagem de partículas\n\n$$\\text{elétrons} = Z - \\text{carga}$$\n\n| Espécie | $Z$ | Carga | Elétrons |\n|---|---|---|---|\n| $\\mathrm{Na}$ | 11 | 0 | 11 |\n| $\\mathrm{Na^+}$ | 11 | +1 | 10 |\n| $\\mathrm{O^{2-}}$ | 8 | −2 | 10 |\n| $\\mathrm{Al^{3+}}$ | 13 | +3 | 10 |\n| $\\mathrm{Fe^{3+}}$ | 26 | +3 | 23 |\n\n$\\mathrm{Na^+}$, $\\mathrm{O^{2-}}$ e $\\mathrm{Al^{3+}}$ são **isoeletrônicos**: têm 10 elétrons, como o neônio.\n\n## Por que se formam: estabilidade e regra do octeto\n\nMuitos elementos representativos formam íons que ficam com a mesma configuração eletrônica de um **gás nobre** (oito elétrons na camada de valência, ou dois no caso de ficar como o hélio). Essa observação deu origem à **regra do octeto**, um modelo didático útil para prever cargas:\n\n| Grupo | Elétrons de valência | Íon comum |\n|---|---|---|\n| 1 (alcalinos) | 1 | +1 |\n| 2 (alcalinoterrosos) | 2 | +2 |\n| 13 | 3 | +3 (como o $\\mathrm{Al^{3+}}$) |\n| 15 | 5 | −3 (como o $\\mathrm{N^{3-}}$) |\n| 16 | 6 | −2 (como o $\\mathrm{O^{2-}}$ e o $\\mathrm{S^{2-}}$) |\n| 17 (halogênios) | 7 | −1 |\n\nA regra tem limitações: **metais de transição** formam íons de cargas variadas que, em geral, não têm configuração de gás nobre ($\\mathrm{Fe^{2+}}$ e $\\mathrm{Fe^{3+}}$; $\\mathrm{Cu^{+}}$ e $\\mathrm{Cu^{2+}}$), e há muitos compostos em que o octeto não se aplica.\n\nDo ponto de vista energético, arrancar um elétron de um átomo isolado **sempre exige energia** (energia de ionização). Compostos iônicos se formam porque a forte atração entre cátions e ânions no retículo cristalino libera energia suficiente para tornar o processo global favorável. A ideia de que o átomo \"quer\" o octeto é uma simplificação.\n\n## Distribuição eletrônica de íons\n\n- Ânions: acrescentam-se elétrons à camada de valência. $\\mathrm{S^{2-}}$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{6}$.\n- Cátions: retiram-se elétrons da camada **mais externa**. Para metais de transição, os elétrons $4s$ saem antes dos $3d$: $\\mathrm{Fe^{2+}} = [\\mathrm{Ar}]\\,3d^{6}$.\n\n## Tamanho dos íons\n\n- Um **cátion é menor** que o átomo de origem: perde elétrons (às vezes uma camada inteira), e a atração do núcleo sobre os restantes aumenta.\n- Um **ânion é maior** que o átomo de origem: os elétrons a mais aumentam a repulsão entre eles.\n- Em uma série isoeletrônica, quanto **maior o número de prótons, menor o raio**: $\\mathrm{O^{2-}}$ maior que $\\mathrm{F^-}$, maior que $\\mathrm{Na^+}$, maior que $\\mathrm{Mg^{2+}}$, maior que $\\mathrm{Al^{3+}}$.\n\n## Íons poliatômicos\n\nGrupos de átomos ligados covalentemente que, em conjunto, têm carga:\n\n| Íon | Nome |\n|---|---|\n| $\\mathrm{NH_4^+}$ | Amônio |\n| $\\mathrm{OH^-}$ | Hidróxido |\n| $\\mathrm{NO_3^-}$ | Nitrato |\n| $\\mathrm{SO_4^{2-}}$ | Sulfato |\n| $\\mathrm{CO_3^{2-}}$ | Carbonato |\n| $\\mathrm{PO_4^{3-}}$ | Fosfato |\n\n## Íons no cotidiano e no organismo\n\n- **Eletrólitos** do corpo: $\\mathrm{Na^+}$, $\\mathrm{K^+}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{Cl^-}$, $\\mathrm{HCO_3^-}$ participam da transmissão nervosa, da contração muscular e do equilíbrio de água.\n- Soluções com íons dissolvidos **conduzem eletricidade**; água destilada conduz muito pouco.\n- Compostos iônicos sólidos não conduzem eletricidade, porque os íons estão presos no retículo; fundidos ou dissolvidos, conduzem.\n\n## Erros comuns\n\n- Dizer que cátions se formam pelo ganho de prótons.\n- Errar o sinal: cátion perdeu elétrons e é positivo.\n- Afirmar que o cátion é maior que o átomo de origem.\n- Aplicar a regra do octeto a metais de transição sem ressalvas.\n\n## Pontos importantes para provas\n\n- Calcule elétrons em íons e identifique espécies isoeletrônicas.\n- Preveja cargas de íons de elementos representativos pelo grupo.\n- Compare raios de íons e átomos.\n- Reconheça íons poliatômicos comuns.\n\n## Em resumo\n\n- Íon é uma espécie com número de elétrons diferente do número de prótons.\n- Cátion perdeu elétrons (positivo); ânion ganhou elétrons (negativo).\n- A regra do octeto prevê cargas de muitos elementos representativos, com limitações.\n- Cátions são menores e ânions maiores que os átomos de origem.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.ions",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0007",
+   "slug": "quimica-isotopos-isobaros-isotonos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Isótopos, isóbaros, isótonos e massa atômica",
+   "body_md": "## Ideia central\n\n**Isótopos** são átomos do **mesmo elemento** (mesmo número de prótons, $Z$) com **números de massa diferentes**, porque têm números diferentes de nêutrons. Como o comportamento químico depende principalmente dos elétrons, isótopos de um elemento têm propriedades químicas muito semelhantes. Suas diferenças aparecem na massa e na estabilidade do núcleo. A **massa atômica** que aparece na tabela periódica é uma **média ponderada** das massas dos isótopos naturais de cada elemento.\n\n## Definições relacionadas\n\n| Relação | O que é igual | O que é diferente | Exemplo |\n|---|---|---|---|\n| **Isótopos** | Número de prótons ($Z$) | Número de nêutrons e $A$ | ${}^{35}_{17}\\mathrm{Cl}$ e ${}^{37}_{17}\\mathrm{Cl}$ |\n| **Isóbaros** | Número de massa ($A$) | $Z$ | ${}^{14}_{6}\\mathrm{C}$ e ${}^{14}_{7}\\mathrm{N}$ |\n| **Isótonos** | Número de nêutrons | $Z$ e $A$ | ${}^{13}_{6}\\mathrm{C}$ e ${}^{14}_{7}\\mathrm{N}$ (7 nêutrons cada) |\n\nIsóbaros e isótonos são **elementos diferentes**; só isótopos pertencem ao mesmo elemento.\n\n## Exemplos de isótopos\n\n| Elemento | Isótopos | Observações |\n|---|---|---|\n| Hidrogênio | ${}^{1}\\mathrm{H}$ (prótio), ${}^{2}\\mathrm{H}$ (deutério), ${}^{3}\\mathrm{H}$ (trítio) | Únicos isótopos com nomes próprios; o trítio é radioativo |\n| Carbono | ${}^{12}\\mathrm{C}$, ${}^{13}\\mathrm{C}$, ${}^{14}\\mathrm{C}$ | ${}^{12}\\mathrm{C}$ é a referência da unidade de massa atômica; ${}^{14}\\mathrm{C}$ é radioativo |\n| Oxigênio | ${}^{16}\\mathrm{O}$, ${}^{17}\\mathrm{O}$, ${}^{18}\\mathrm{O}$ | Todos estáveis |\n| Urânio | ${}^{235}\\mathrm{U}$, ${}^{238}\\mathrm{U}$ | O ${}^{235}\\mathrm{U}$ é físsil; no urânio natural, é minoria |\n\n## Massa atômica\n\nA **unidade de massa atômica** (u) corresponde a 1/12 da massa de um átomo de ${}^{12}\\mathrm{C}$. A massa atômica de um elemento é a média das massas de seus isótopos, ponderada por suas **abundâncias** naturais:\n\n$$\\bar{M} = \\sum (\\text{massa do isótopo} \\times \\text{fração de abundância})$$\n\n### Exemplo resolvido\n\nO cloro natural tem cerca de 75,8% de ${}^{35}\\mathrm{Cl}$ (massa ≈ 34,97 u) e 24,2% de ${}^{37}\\mathrm{Cl}$ (massa ≈ 36,97 u):\n\n$$\\bar{M} \\approx 34{,}97 \\times 0{,}758 + 36{,}97 \\times 0{,}242 \\approx 35{,}45\\ \\text{u}$$\n\nEsse é o valor que aparece na tabela periódica. Nenhum átomo individual de cloro tem massa 35,45 u: trata-se de uma média.\n\n### Exemplo inverso\n\nUm elemento tem dois isótopos, de massas 10 u e 11 u, e massa atômica média 10,8 u. Chamando de $x$ a fração do isótopo de massa 10:\n\n$$10x + 11(1 - x) = 10{,}8 \\;\\Rightarrow\\; x = 0{,}2$$\n\nLogo, 20% do isótopo 10 e 80% do isótopo 11 (valores próximos aos do boro).\n\nComo a abundância isotópica pode variar um pouco conforme a origem da amostra, a IUPAC passou a apresentar, para alguns elementos, intervalos de massa atômica; em provas, usa-se o valor indicado no enunciado ou na tabela fornecida.\n\n## Propriedades\n\n- **Químicas**: praticamente iguais, porque o número de elétrons é o mesmo. A água com deutério ($\\mathrm{D_2O}$, \"água pesada\") forma as mesmas reações que a água comum, embora com pequenas diferenças de velocidade.\n- **Físicas**: diferem levemente por causa da massa (densidade, pontos de fusão e ebulição, velocidade de difusão). Essas diferenças são exploradas no **enriquecimento de urânio**, que aumenta a proporção de ${}^{235}\\mathrm{U}$.\n- **Nucleares**: podem ser muito diferentes. Alguns isótopos são estáveis; outros, **radioativos** (radioisótopos), emitem radiação até se transformarem em núcleos estáveis.\n\n## Aplicações de isótopos\n\n| Aplicação | Isótopo | Princípio |\n|---|---|---|\n| Datação de materiais orgânicos | ${}^{14}\\mathrm{C}$ | A fração de ${}^{14}\\mathrm{C}$ diminui após a morte do organismo, em ritmo conhecido (meia-vida de cerca de 5.700 anos) |\n| Diagnóstico da tireoide | Isótopos de iodo | A tireoide concentra iodo |\n| Exames de imagem | Tecnécio-99m e outros | Emissão de radiação detectável |\n| Radioterapia | Cobalto-60 e outros | Radiação que danifica células tumorais |\n| Traçadores em pesquisa | ${}^{18}\\mathrm{O}$, ${}^{13}\\mathrm{C}$, ${}^{15}\\mathrm{N}$ | Acompanhar átomos em reações (por exemplo, a origem do $\\mathrm{O_2}$ na fotossíntese) |\n| Energia nuclear | ${}^{235}\\mathrm{U}$ | Fissão nuclear |\n\nO uso de radioisótopos exige controle rigoroso, porque a radiação ionizante pode causar danos aos tecidos. No Brasil, essa atividade é regulada por autoridade nuclear federal.\n\n## Erros comuns\n\n- Dizer que isótopos são elementos diferentes.\n- Confundir isótopos com isóbaros.\n- Achar que a massa atômica da tabela é a massa do isótopo mais comum.\n- Afirmar que todos os isótopos são radioativos.\n\n## Pontos importantes para provas\n\n- Identifique isótopos, isóbaros e isótonos.\n- Calcule massas atômicas médias e abundâncias.\n- Relacione isótopos radioativos a aplicações (datação, medicina).\n- Diferencie propriedades químicas (iguais) de nucleares (diferentes).\n\n## Em resumo\n\n- Isótopos: mesmo $Z$, diferentes números de nêutrons e de massa.\n- Têm comportamento químico praticamente igual e propriedades nucleares que podem diferir muito.\n- A massa atômica é a média ponderada das massas dos isótopos naturais.\n- Radioisótopos são usados em datação, diagnóstico, terapia e energia.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "topic_key": "quimica.fundamentos.estrutura_atomica.isotopos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0008",
+   "slug": "quimica-modelos-atomicos-visao-geral",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelos atômicos: como e por que os modelos mudaram",
+   "body_md": "## Ideia central\n\nUm **modelo atômico** é uma representação simplificada que explica um conjunto de observações experimentais sobre a matéria. Os modelos mudaram ao longo do tempo não porque os anteriores fossem \"errados\" em tudo, mas porque **novos experimentos** revelaram fatos que eles não conseguiam explicar. Cada modelo manteve parte do anterior e corrigiu outra parte. Hoje, a descrição aceita é o **modelo da mecânica quântica**, em que os elétrons são descritos por orbitais (regiões de probabilidade), e não por órbitas.\n\n## Linha do tempo\n\n| Modelo | Época | Experimento ou base principal | O que propôs | Limitação principal |\n|---|---|---|---|---|\n| Dalton | 1803–1808 | Leis ponderais (conservação da massa, proporções definidas) | Átomos indivisíveis, iguais para um mesmo elemento, que se combinam em proporções fixas | Não explicava a natureza elétrica da matéria nem a existência de partículas menores |\n| Thomson | 1897–1904 | Raios catódicos: descoberta do elétron | Esfera positiva com elétrons distribuídos (\"pudim de passas\") | Não explicava o espalhamento de partículas alfa |\n| Rutherford | 1911 | Espalhamento de partículas alfa por lâmina de ouro | Núcleo pequeno, denso e positivo; elétrons ao redor; átomo com grande espaço vazio | Pela física clássica, elétrons em órbita perderiam energia e cairiam no núcleo; não explicava os espectros |\n| Bohr | 1913 | Espectros de linhas do hidrogênio | Elétrons em níveis de energia permitidos; energia absorvida ou emitida em saltos entre níveis | Funcionava bem para o hidrogênio, mas não para átomos com muitos elétrons; usava órbitas definidas |\n| Quântico (Schrödinger, Heisenberg e outros) | Década de 1920 em diante | Comportamento ondulatório do elétron; princípio da incerteza | Orbitais como regiões de maior probabilidade; números quânticos | Modelo matemático complexo; é o aceito atualmente |\n\nOutras contribuições importantes: Chadwick (nêutron, 1932) completou a descrição do núcleo; Sommerfeld propôs órbitas elípticas, uma extensão do modelo de Bohr.\n\n## Antecedentes\n\nNa Grécia antiga, Leucipo e Demócrito propuseram que a matéria seria formada por partículas indivisíveis, os **átomos** (\"sem divisão\"). Era uma ideia filosófica, sem base experimental. A teoria atômica de Dalton foi a primeira a apoiar-se em resultados quantitativos de laboratório.\n\n## O que cada modelo explicava\n\n| Fenômeno | Dalton | Thomson | Rutherford | Bohr | Quântico |\n|---|---|---|---|---|---|\n| Conservação da massa nas reações | Sim | Sim | Sim | Sim | Sim |\n| Existência de elétrons e eletrização | Não | Sim | Sim | Sim | Sim |\n| Desvio de partículas alfa (núcleo) | Não | Não | Sim | Sim | Sim |\n| Espectros de linhas do hidrogênio | Não | Não | Não | Sim | Sim |\n| Espectros de átomos multieletrônicos e ligações químicas em detalhe | Não | Não | Não | Limitado | Sim |\n\n## Modelos em ciência\n\n- Um modelo é uma **ferramenta**: útil dentro de certos limites. O modelo de Bohr, por exemplo, ainda é usado para explicar o teste de chama e os níveis de energia, embora não descreva corretamente o átomo.\n- Modelos são **substituídos ou refinados** quando surgem evidências que eles não explicam.\n- Em provas, é comum associar o experimento ao modelo que ele motivou e identificar o que cada modelo **não** explicava.\n\n## Analogias e seus limites\n\nAs analogias populares ajudam, mas podem induzir a erros:\n\n- \"Bola de bilhar\" (Dalton): sugere um átomo maciço e indivisível.\n- \"Pudim de passas\" (Thomson): sugere elétrons fixos dentro de uma massa positiva.\n- \"Sistema solar\" (Rutherford e Bohr): sugere órbitas definidas, que o modelo atual não aceita.\n- \"Nuvem eletrônica\" (quântico): representa a probabilidade de encontrar o elétron, não uma \"névoa\" material.\n\n## Exemplo de raciocínio\n\nEm um experimento, a maioria das partículas alfa atravessa uma lâmina metálica fina sem desvio, e uma pequena fração sofre grandes desvios. Qual modelo isso contradiz e qual sustenta?\n\n1. Se a carga positiva estivesse espalhada por todo o átomo (Thomson), não haveria desvios grandes.\n2. Os grandes desvios indicam uma região pequena, densa e positiva: o **núcleo**.\n3. A passagem da maioria das partículas indica que o átomo é, em grande parte, **espaço vazio**.\n4. O resultado contradiz Thomson e sustenta Rutherford.\n\n## Erros comuns\n\n- Apresentar o modelo de Bohr como descrição atual do átomo.\n- Achar que Dalton já falava em elétrons ou núcleo.\n- Dizer que Rutherford descobriu o nêutron (foi Chadwick).\n- Tratar a troca de modelos como \"erro\" dos cientistas, e não como avanço baseado em evidências.\n\n## Pontos importantes para provas\n\n- Associe cada modelo ao experimento que o originou.\n- Identifique o que cada modelo explicava e quais eram suas limitações.\n- Reconheça que o modelo atual é o da mecânica quântica, com orbitais.\n- Interprete experimentos clássicos (raios catódicos, lâmina de ouro, espectros).\n\n## Em resumo\n\n- Dalton: átomos indivisíveis, base nas leis ponderais.\n- Thomson: elétron descoberto; esfera positiva com elétrons.\n- Rutherford: núcleo pequeno e positivo; átomo com muito espaço vazio.\n- Bohr: níveis de energia quantizados; explica o espectro do hidrogênio.\n- Modelo atual: mecânica quântica, com orbitais e números quânticos.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "topic_key": "quimica.fundamentos.modelos_atomicos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0009",
+   "slug": "quimica-modelo-de-dalton",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelo de Dalton e as leis ponderais",
+   "body_md": "## Ideia central\n\nJohn **Dalton**, no início do século XIX, propôs a primeira **teoria atômica científica**: a matéria é formada por **átomos**, partículas indivisíveis e indestrutíveis; átomos de um mesmo elemento são iguais entre si; e as reações químicas são **rearranjos** de átomos, que se combinam em proporções de números inteiros. O ponto forte do modelo foi explicar, com uma única ideia, as **leis ponderais** que os químicos haviam observado em experimentos quantitativos.\n\n## Postulados de Dalton\n\n1. Toda matéria é formada por **átomos**, partículas muito pequenas e indivisíveis.\n2. Átomos de um mesmo elemento são **idênticos** em massa e propriedades; átomos de elementos diferentes são diferentes.\n3. Átomos não são criados nem destruídos em reações químicas; as reações são **rearranjos** de átomos.\n4. Compostos se formam pela combinação de átomos de elementos diferentes em **proporções fixas de números inteiros** pequenos.\n\nO modelo costuma ser associado à imagem de uma **esfera maciça**, como uma bola de bilhar.\n\n## Leis ponderais explicadas pelo modelo\n\n### Lei da conservação da massa (Lavoisier)\n\nEm um sistema fechado, a massa total dos reagentes é igual à massa total dos produtos.\n\n**Explicação de Dalton**: os átomos apenas se rearranjam; nenhum é criado ou destruído.\n\nExemplo: 12 g de carbono reagem com 32 g de oxigênio e formam 44 g de gás carbônico ($12 + 32 = 44$).\n\n### Lei das proporções definidas (Proust)\n\nUma substância composta tem sempre a mesma proporção em massa entre seus elementos, qualquer que seja sua origem.\n\n**Explicação de Dalton**: cada composto é formado sempre pela mesma combinação de átomos.\n\nExemplo: na água, a proporção entre hidrogênio e oxigênio é de cerca de 1 : 8 em massa. Se 2 g de hidrogênio reagem com 16 g de oxigênio, formam 18 g de água; 4 g de hidrogênio reagem com 32 g de oxigênio, formando 36 g de água.\n\n### Lei das proporções múltiplas (Dalton)\n\nQuando dois elementos formam mais de um composto, as massas de um deles que se combinam com uma massa fixa do outro estão em uma razão de **números inteiros pequenos**.\n\nExemplo: no $\\mathrm{CO}$, 12 g de carbono combinam-se com 16 g de oxigênio; no $\\mathrm{CO_2}$, com 32 g. A razão é $32 : 16 = 2 : 1$, compatível com um ou dois átomos de oxigênio por átomo de carbono.\n\n## Exemplos resolvidos\n\n**1.** Em um recipiente fechado, 5,6 g de ferro reagem completamente com 3,2 g de enxofre. Qual a massa de sulfeto de ferro formada? Pela conservação da massa: $5{,}6 + 3{,}2 = 8{,}8$ g.\n\n**2.** Se 7 g de ferro reagem com 4 g de enxofre, quanto enxofre reage com 21 g de ferro? Pela lei de Proust, a proporção é constante: $\\dfrac{21}{7} \\times 4 = 12$ g.\n\n## Limitações do modelo\n\n| Afirmação de Dalton | O que se sabe hoje |\n|---|---|\n| Átomos são indivisíveis | Átomos têm prótons, nêutrons e elétrons; podem perder ou ganhar elétrons e, em processos nucleares, se transformar |\n| Átomos do mesmo elemento são idênticos | Existem **isótopos**, com massas diferentes |\n| Átomos são indestrutíveis | Reações nucleares transformam núcleos |\n| Não aborda cargas elétricas | Não explicava eletrização, íons nem eletrólise |\n\nDalton também propôs fórmulas que hoje sabemos estarem erradas; por exemplo, considerava a água como HO, por supor a combinação mais simples possível. Trabalhos posteriores, como os de Gay-Lussac e Avogadro com volumes de gases, ajudaram a corrigir isso.\n\nMesmo com essas limitações, a ideia de que as reações químicas **rearranjam átomos sem criá-los nem destruí-los** continua válida e está na base do **balanceamento de equações**.\n\n## Representações\n\nDalton criou símbolos circulares para os elementos. Os símbolos com letras usados hoje foram propostos depois, por Berzelius.\n\n## Erros comuns\n\n- Atribuir a Dalton a ideia de elétrons ou de núcleo.\n- Dizer que o modelo de Dalton é \"inútil\" por ter sido superado.\n- Confundir as leis de Lavoisier, Proust e Dalton.\n- Esquecer que a conservação da massa vale em sistema fechado (em sistema aberto, gases podem escapar).\n\n## Pontos importantes para provas\n\n- Enuncie os postulados de Dalton.\n- Relacione o modelo às leis ponderais.\n- Resolva problemas de conservação da massa e proporções definidas.\n- Identifique as limitações do modelo e o que veio depois.\n\n## Em resumo\n\n- Dalton propôs átomos indivisíveis, iguais para um mesmo elemento, que se rearranjam nas reações.\n- O modelo explica as leis de Lavoisier, de Proust e das proporções múltiplas.\n- Não explica cargas elétricas nem a existência de isótopos.\n- A ideia de rearranjo de átomos ainda sustenta o balanceamento de equações.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "topic_key": "quimica.fundamentos.modelos_atomicos.dalton",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0010",
+   "slug": "quimica-modelo-de-thomson",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelo de Thomson e a descoberta do elétron",
+   "body_md": "## Ideia central\n\nEm 1897, Joseph John **Thomson** mostrou, com experimentos de **raios catódicos**, que eles são formados por partículas com **carga negativa** e massa muito menor que a de qualquer átomo: os **elétrons**. Como essas partículas eram iguais qualquer que fosse o metal do eletrodo ou o gás usado, Thomson concluiu que elas fazem parte de todos os átomos. Isso derrubou a ideia de átomo indivisível. Seu modelo descrevia o átomo como uma **esfera de carga positiva** com elétrons distribuídos nela, de modo que o conjunto fosse eletricamente neutro.\n\n## O experimento dos raios catódicos\n\n1. Um tubo de vidro com gás a pressão muito baixa tem dois eletrodos ligados a uma fonte de alta tensão.\n2. Do eletrodo negativo (**cátodo**) sai um feixe, os raios catódicos, que faz o vidro brilhar no lado oposto.\n3. O feixe é **desviado por campos elétricos e magnéticos**. O sentido do desvio em um campo elétrico, em direção à placa positiva, mostra que as partículas têm **carga negativa**.\n4. Medindo os desvios, Thomson determinou a **razão entre carga e massa** dessas partículas. O valor era muito maior que o de íons conhecidos, indicando uma massa muito pequena.\n5. O resultado era o mesmo para diferentes gases e metais: os elétrons são componentes universais da matéria.\n\nDepois, em 1909, o experimento da gota de óleo de **Millikan** permitiu medir a carga do elétron; com a razão carga/massa, calculou-se sua massa.\n\n## O modelo de Thomson\n\n- O átomo seria uma **esfera de carga positiva distribuída uniformemente**, com **elétrons** imersos nela.\n- A carga total positiva igualaria a negativa, deixando o átomo **neutro**.\n- A imagem popular é a do **\"pudim de passas\"**: os elétrons seriam as passas na massa positiva. Em português, às vezes se usa a imagem de um panetone.\n\n## O que o modelo explicava\n\n| Fenômeno | Explicação |\n|---|---|\n| Natureza elétrica da matéria | Átomos têm partículas com carga |\n| Eletrização por atrito | Transferência de elétrons entre corpos |\n| Formação de íons | Átomos podem perder ou ganhar elétrons |\n| Corrente elétrica em metais e em gases sob alta tensão | Movimento de partículas carregadas |\n\nO modelo também ajudou a explicar a **radioatividade beta** e a ideia de que os átomos têm estrutura interna.\n\n## Raios canais\n\nEm tubos com cátodo perfurado, observou-se também um feixe que se move em sentido oposto, formado por **partículas positivas** (raios canais, estudados por Goldstein). Diferentemente dos elétrons, sua razão carga/massa dependia do gás do tubo, porque eram **íons positivos** do gás. O menor deles vinha do hidrogênio e corresponde, na verdade, ao próton.\n\n## Limitações\n\n- O modelo **não previa** o resultado do experimento de Rutherford com partículas alfa: com a carga positiva espalhada pelo átomo, não deveria haver desvios grandes, e eles ocorreram.\n- Não explicava os **espectros de linhas** emitidos pelos elementos.\n- Não identificava uma região de concentração da massa (o núcleo).\n\n## Aplicações históricas\n\nO tubo de raios catódicos foi a base de tecnologias como os antigos televisores e monitores de tubo (CRT) e os tubos de raios X, em que elétrons acelerados atingem um alvo metálico.\n\n## Exemplo de questão\n\nEm um tubo de raios catódicos, o feixe é desviado em direção à placa positiva de um campo elétrico. O que se conclui?\n\n1. Cargas de sinais opostos se atraem.\n2. O feixe é atraído pela placa positiva, logo é formado por partículas **negativas**.\n3. Como o resultado não depende do gás nem do metal, essas partículas estão presentes em todos os átomos.\n\n## Erros comuns\n\n- Dizer que Thomson propôs o núcleo.\n- Achar que, no modelo de Thomson, os elétrons giram em órbitas.\n- Confundir raios catódicos (elétrons) com raios canais (íons positivos).\n- Considerar que o modelo de Thomson explicava os espectros atômicos.\n\n## Pontos importantes para provas\n\n- Descreva o experimento dos raios catódicos e sua conclusão.\n- Explique o modelo do \"pudim de passas\" e o que ele resolvia em relação a Dalton.\n- Identifique a limitação revelada pelo experimento de Rutherford.\n\n## Em resumo\n\n- Thomson descobriu o elétron com os raios catódicos (1897).\n- Propôs um átomo como esfera positiva com elétrons distribuídos, eletricamente neutro.\n- O modelo explicava a natureza elétrica da matéria e a formação de íons.\n- Foi superado pelo modelo nuclear de Rutherford.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "topic_key": "quimica.fundamentos.modelos_atomicos.thomson",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0011",
+   "slug": "quimica-modelo-de-rutherford",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelo de Rutherford e o núcleo atômico",
+   "body_md": "## Ideia central\n\nEm 1911, Ernest **Rutherford**, com base em experimentos realizados por Geiger e Marsden, propôs que o átomo tem um **núcleo** muito pequeno, denso e com carga **positiva**, onde se concentra quase toda a massa, e que os **elétrons** ficam ao redor, em uma região muito maior, a **eletrosfera**. A conclusão mais surpreendente foi que o átomo é formado, em sua maior parte, por **espaço vazio**. O modelo ficou conhecido como **modelo nuclear** ou, por analogia, \"modelo planetário\".\n\n## O experimento da lâmina de ouro\n\n1. Uma fonte radioativa emitia **partículas alfa** (núcleos de hélio, com carga positiva).\n2. As partículas eram dirigidas contra uma **lâmina de ouro muito fina**.\n3. Uma tela com material que brilha ao ser atingido, ao redor da lâmina, registrava as partículas.\n\n### Observações e conclusões\n\n| Observação | Conclusão |\n|---|---|\n| A **maioria** das partículas atravessou a lâmina **sem desvio** | O átomo é, em grande parte, **espaço vazio** |\n| **Algumas** partículas sofreram **desvios** | Existe uma região com **carga positiva** que repele as partículas alfa |\n| **Pouquíssimas** partículas **voltaram** (desvios muito grandes) | Essa região é muito **pequena e densa**: o **núcleo** |\n\nSe o modelo de Thomson estivesse correto, com a carga positiva espalhada, as partículas alfa deveriam passar com desvios pequenos. Rutherford comparou a surpresa a disparar um projétil contra uma folha de papel e vê-lo voltar.\n\n## O modelo\n\n- **Núcleo**: pequeno, positivo, concentra quase toda a massa do átomo.\n- **Eletrosfera**: os elétrons se movem ao redor do núcleo, ocupando um volume muito maior.\n- O raio do átomo é cerca de **10 mil a 100 mil vezes** maior que o raio do núcleo.\n\nRutherford também propôs, depois, que o núcleo conteria partículas positivas (prótons) e previu a existência de partículas neutras, identificadas por Chadwick em 1932 (nêutrons).\n\n## Limitações\n\n### Instabilidade prevista pela física clássica\n\nPela eletrodinâmica clássica, uma carga em movimento circular (acelerada) **emite radiação** e perde energia. Um elétron girando em torno do núcleo deveria, então, perder energia continuamente e **cair no núcleo** em uma fração mínima de segundo. Como os átomos são estáveis, o modelo não explicava por que isso não acontece.\n\n### Espectros\n\nO modelo não explicava por que cada elemento, ao ser excitado, emite luz apenas em certas cores (**espectro de linhas**), e não em um espectro contínuo.\n\nEssas limitações levaram ao modelo de **Bohr** (1913), que manteve o núcleo de Rutherford e introduziu níveis de energia quantizados.\n\n## Modelo de Rutherford × modelo de Thomson\n\n| Característica | Thomson | Rutherford |\n|---|---|---|\n| Carga positiva | Espalhada por todo o átomo | Concentrada no núcleo |\n| Massa | Distribuída | Concentrada no núcleo |\n| Espaço vazio | Não previsto | Maior parte do átomo |\n| Prevê desvios grandes de partículas alfa? | Não | Sim |\n\n## Exemplo de questão\n\nEm um experimento semelhante ao de Rutherford, de cada 10 mil partículas alfa, cerca de 1 sofre desvio maior que 90°. O que isso indica?\n\n1. Desvios grandes são raros → o núcleo ocupa uma **fração muito pequena** do volume do átomo.\n2. Os desvios grandes ocorrem quando a partícula passa muito perto do núcleo positivo, sendo fortemente repelida.\n3. A maior parte das partículas passa sem desvio → o átomo tem muito espaço vazio.\n\n## Analogia de escala\n\nSe o núcleo de um átomo tivesse o tamanho de uma ervilha, o átomo inteiro poderia ter o tamanho de um estádio. Essas comparações variam, porque o tamanho do átomo e do núcleo depende do elemento, mas ilustram a proporção.\n\n## Erros comuns\n\n- Dizer que as partículas alfa são elétrons (são núcleos de hélio, positivos).\n- Achar que Rutherford descobriu o nêutron.\n- Considerar o modelo de Rutherford a descrição atual do átomo.\n- Concluir que o núcleo é negativo porque \"atrai os elétrons\".\n\n## Pontos importantes para provas\n\n- Relacione cada observação do experimento à sua conclusão.\n- Compare os modelos de Thomson e Rutherford.\n- Explique a principal limitação do modelo (instabilidade das órbitas e espectros).\n\n## Em resumo\n\n- O experimento da lâmina de ouro revelou o núcleo atômico.\n- O átomo tem núcleo pequeno, denso e positivo e uma eletrosfera muito maior.\n- A maior parte do átomo é espaço vazio.\n- O modelo não explicava a estabilidade do átomo nem os espectros, o que levou ao modelo de Bohr.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "topic_key": "quimica.fundamentos.modelos_atomicos.rutherford",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0012",
+   "slug": "quimica-modelo-de-bohr",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelo de Bohr: níveis de energia, espectros e limitações",
+   "body_md": "## Ideia central\n\nEm 1913, Niels **Bohr** manteve o núcleo de Rutherford e propôs que os elétrons só podem ocupar **níveis de energia permitidos** (quantizados). Enquanto está em um desses níveis, o elétron **não emite energia**. Ao receber energia, ele pode **saltar** para um nível mais alto; ao voltar, **emite** a diferença de energia como luz de uma cor definida. Isso explicou o **espectro de linhas do hidrogênio**. O modelo de Bohr foi um passo decisivo, mas **não é a descrição atual do átomo**: funciona bem para o hidrogênio e íons com um só elétron e falha para átomos com vários elétrons.\n\n## Postulados\n\n1. Os elétrons se movem em torno do núcleo em **órbitas circulares** de energia definida, chamadas **níveis** ou **camadas** (K, L, M, N...).\n2. Em uma órbita permitida, o elétron **não emite nem absorve** energia (estado estacionário).\n3. Ao **absorver** uma quantidade exata de energia, o elétron passa a um nível mais externo (estado **excitado**).\n4. Ao **voltar** a um nível mais interno, ele **emite** essa energia na forma de um **fóton** (luz), com energia igual à diferença entre os níveis:\n\n$$E_{\\text{fóton}} = E_{\\text{final}} - E_{\\text{inicial}} \\quad (\\text{em módulo}) = h\\,f$$\n\nem que $h$ é a constante de Planck e $f$ a frequência da luz.\n\n## Espectros\n\n- A luz branca, ao passar por um prisma, forma um **espectro contínuo**.\n- Um gás de um elemento, excitado por calor ou descarga elétrica, emite apenas certas cores: um **espectro de linhas** (ou descontínuo), característico de cada elemento, como uma \"impressão digital\".\n- No modelo de Bohr, cada linha corresponde a uma transição entre dois níveis específicos.\n\nComo os níveis são quantizados, as energias emitidas também são, e só aparecem certas frequências.\n\n## Teste de chama e aplicações\n\nAo aquecer sais na chama, os elétrons de certos átomos são excitados e, ao voltar, emitem luz com cores características:\n\n| Elemento | Cor típica na chama |\n|---|---|\n| Sódio | Amarela intensa |\n| Potássio | Violeta-lilás |\n| Lítio | Vermelha (carmim) |\n| Estrôncio | Vermelha |\n| Bário | Verde-amarelada |\n| Cobre | Verde ou verde-azulada |\n| Cálcio | Vermelho-alaranjada |\n\nAplicações: identificação de elementos, **fogos de artifício**, lâmpadas de vapor de sódio (luz amarela da iluminação pública antiga), letreiros luminosos de gases.\n\nFenômenos relacionados são a **fluorescência** e a **fosforescência**, em que materiais absorvem energia (por exemplo, radiação ultravioleta) e emitem luz visível.\n\n## Energia dos níveis (hidrogênio)\n\nPara o átomo de hidrogênio, o modelo de Bohr dá níveis com energia aproximada:\n\n$$E_{n} = -\\frac{13{,}6\\ \\text{eV}}{n^{2}}$$\n\n- O sinal negativo indica que o elétron está **ligado** ao núcleo.\n- Os níveis ficam mais próximos entre si à medida que $n$ aumenta.\n- Exemplo: na transição de $n = 3$ para $n = 2$, a energia emitida é $13{,}6\\left(\\tfrac{1}{4} - \\tfrac{1}{9}\\right) \\approx 1{,}89$ eV, que corresponde a luz vermelha (cerca de 656 nm).\n\nOs cálculos detalhados com fótons e frequências também são estudados em Física; em Química, o foco é a relação entre níveis de energia, espectros e estrutura eletrônica.\n\n## Limitações do modelo de Bohr\n\n| Limitação | Explicação |\n|---|---|\n| Só funciona bem para o hidrogênio e íons com um elétron | Em átomos com vários elétrons, as interações entre elétrons tornam as previsões incorretas |\n| Supõe órbitas definidas | O princípio da incerteza mostra que não é possível conhecer simultaneamente posição e velocidade do elétron com precisão arbitrária |\n| Não explica as intensidades das linhas nem seu desdobramento em campos magnéticos | Exigiu extensões (como as de Sommerfeld) e, depois, a mecânica quântica |\n| Não explica as ligações químicas de forma satisfatória | A teoria de ligação moderna usa orbitais |\n\n### O modelo atual\n\nA **mecânica quântica** (Schrödinger, Heisenberg, Pauli e outros, a partir da década de 1920) descreve o elétron com caráter ondulatório. Em vez de órbitas, usa **orbitais**, regiões em que a **probabilidade** de encontrar o elétron é alta, caracterizados por **números quânticos**. Do modelo de Bohr, permanece a ideia de **níveis de energia quantizados**, que continua útil para explicar espectros e o teste de chama.\n\n## Erros comuns\n\n- Apresentar o átomo de Bohr como descrição atual e completa.\n- Dizer que o elétron emite luz enquanto está em uma órbita estável.\n- Inverter: absorção leva a nível **mais alto**; emissão ocorre na **volta**.\n- Achar que qualquer quantidade de energia pode ser absorvida.\n\n## Pontos importantes para provas\n\n- Explique saltos quânticos, absorção e emissão de energia.\n- Relacione espectro de linhas, teste de chama e fogos de artifício ao modelo.\n- Identifique as limitações de Bohr e o que o modelo quântico acrescentou.\n\n## Em resumo\n\n- Bohr: elétrons em níveis de energia quantizados; sem emissão em órbita estável.\n- Saltos entre níveis absorvem ou emitem energia em quantidades definidas.\n- Explicou o espectro de linhas do hidrogênio e as cores do teste de chama.\n- Não descreve corretamente átomos com muitos elétrons; o modelo atual usa orbitais.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "topic_key": "quimica.fundamentos.modelos_atomicos.bohr",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0013",
+   "slug": "quimica-tabela-periodica-organizacao",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Tabela periódica: organização e relação com a distribuição eletrônica",
+   "body_md": "## Ideia central\n\nA **tabela periódica** organiza os elementos químicos em ordem **crescente de número atômico** ($Z$), em linhas (**períodos**) e colunas (**grupos** ou **famílias**). Elementos do mesmo grupo têm configurações eletrônicas de valência semelhantes e, por isso, propriedades químicas parecidas. A tabela é uma ferramenta de **previsão**: a partir da posição de um elemento, é possível estimar sua configuração eletrônica, o tipo de íon que tende a formar, se é metal ou ametal e como variam propriedades como raio e eletronegatividade.\n\n## Um pouco de história\n\n- Em 1869, **Mendeleev** organizou os elementos conhecidos por **massa atômica** e propriedades, deixando lacunas para elementos ainda não descobertos e prevendo suas propriedades (como o gálio e o germânio, encontrados depois).\n- Algumas posições não seguiam a ordem das massas (como telúrio e iodo). Em 1913, **Moseley** mostrou que a ordem correta é a do **número atômico**, que corresponde à carga do núcleo.\n- Hoje, a tabela tem 118 elementos com nomes reconhecidos pela IUPAC; os de números 113, 115, 117 e 118 foram os últimos a serem nomeados, em 2016.\n\n## Estrutura\n\n| Elemento da tabela | Quantidade | Significado |\n|---|---|---|\n| Períodos (linhas) | 7 | Número de camadas eletrônicas ocupadas |\n| Grupos (colunas) | 18 | Configuração de valência semelhante |\n\nA numeração atual dos grupos, de 1 a 18, é a recomendada pela IUPAC. Livros mais antigos usam a notação com letras (1A, 2A... 8A e 1B... 8B); as duas aparecem em provas.\n\n### Os lantanídeos e actinídeos\n\nSão mostrados em duas linhas separadas, abaixo da tabela, apenas para que ela não fique muito larga. Pertencem aos períodos 6 e 7.\n\n## Relação com a distribuição eletrônica: blocos\n\nO **subnível mais energético** (último preenchido no diagrama de Pauling) indica o **bloco**:\n\n| Bloco | Grupos | Tipo de elemento |\n|---|---|---|\n| s | 1 e 2 (e o hélio) | Representativos |\n| p | 13 a 18 | Representativos |\n| d | 3 a 12 | Transição |\n| f | Lantanídeos e actinídeos | Transição interna |\n\n### Localizar um elemento pela configuração\n\n- **Período** = maior número quântico principal ($n$) ocupado.\n- **Grupo** (representativos): no bloco s, grupo = número de elétrons de valência (1 ou 2); no bloco p, grupo = 10 + número de elétrons de valência (de 13 a 18).\n\n### Exemplos resolvidos\n\n**1.** $Z = 15$: $1s^{2}\\,2s^{2}\\,2p^{6}\\,3s^{2}\\,3p^{3}$. Maior $n$ = 3 → **3º período**. Valência: 5 elétrons ($3s^{2}\\,3p^{3}$), bloco p → grupo $10 + 5 = 15$. É o **fósforo**.\n\n**2.** $Z = 20$: $[\\mathrm{Ar}]\\,4s^{2}$. **4º período**, bloco s, **grupo 2** (cálcio, um metal alcalinoterroso).\n\n**3.** $Z = 26$: $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{6}$. **4º período**, bloco d → elemento de **transição** (ferro, grupo 8).\n\n## Classificações\n\n- **Metais**, **ametais** e **semimetais** (ver \"Metais, ametais e semimetais\"). Os metais são a grande maioria.\n- **Gases nobres** (grupo 18).\n- **Hidrogênio**: colocado no grupo 1 por ter um elétron de valência, mas **não é metal alcalino**; tem propriedades próprias.\n- **Representativos** (blocos s e p) e **de transição** (blocos d e f).\n- **Naturais** e **artificiais** (sintéticos): os elementos com $Z$ acima do urânio (92), os transurânicos, foram obtidos artificialmente (alguns existem em traços na natureza).\n\n### Estado físico a 25 °C e 1 atm\n\n- A maioria dos elementos é **sólida**.\n- **Líquidos**: mercúrio (metal) e bromo (ametal). Gálio e césio fundem em temperaturas pouco acima da ambiente.\n- **Gases**: hidrogênio, nitrogênio, oxigênio, flúor, cloro e os gases nobres.\n\n## Famílias com nomes especiais\n\n| Grupo | Nome | Exemplos |\n|---|---|---|\n| 1 | Metais alcalinos (exceto H) | Li, Na, K |\n| 2 | Metais alcalinoterrosos | Be, Mg, Ca |\n| 16 | Calcogênios | O, S, Se |\n| 17 | Halogênios | F, Cl, Br, I |\n| 18 | Gases nobres | He, Ne, Ar |\n\nOs detalhes de cada família estão nos tópicos \"Famílias\", \"Metais alcalinos\", \"Halogênios\" e \"Gases nobres\"; as tendências de raio, energia de ionização e eletronegatividade, em \"Propriedades periódicas\".\n\n## Erros comuns\n\n- Dizer que a tabela atual é organizada por massa atômica.\n- Achar que o hidrogênio é metal alcalino.\n- Determinar o período pelo número de elétrons de valência (é pelo número de camadas).\n- Confundir as notações de grupo (1 a 18 e com letras).\n\n## Pontos importantes para provas\n\n- Localize elementos a partir da configuração eletrônica (período, grupo, bloco).\n- Use a posição para prever o tipo de íon e o caráter metálico.\n- Reconheça as famílias com nomes especiais e o estado físico de elementos comuns.\n\n## Em resumo\n\n- A tabela periódica ordena os elementos por número atômico.\n- Períodos indicam o número de camadas; grupos reúnem configurações de valência semelhantes.\n- Blocos s, p, d e f correspondem ao subnível mais energético.\n- A posição permite prever propriedades e comportamento químico.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "topic_key": "quimica.fundamentos.tabela_periodica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0014",
+   "slug": "quimica-tabela-periodica-periodos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Períodos da tabela periódica",
+   "body_md": "## Ideia central\n\nOs **períodos** são as **sete linhas horizontais** da tabela periódica. Todos os elementos de um mesmo período têm o **mesmo número de camadas eletrônicas ocupadas**: o número do período é igual ao maior número quântico principal ($n$) presente na configuração eletrônica. Ao longo de um período, da esquerda para a direita, o número atômico aumenta de um em um, os elétrons de valência vão sendo acrescentados à mesma camada, e as propriedades mudam de forma gradual, de metálicas para não metálicas.\n\n## Número de elementos por período\n\n| Período | Camada de valência | Subníveis preenchidos | Número de elementos |\n|---|---|---|---|\n| 1º | K ($n = 1$) | 1s | 2 |\n| 2º | L ($n = 2$) | 2s, 2p | 8 |\n| 3º | M ($n = 3$) | 3s, 3p | 8 |\n| 4º | N ($n = 4$) | 4s, 3d, 4p | 18 |\n| 5º | O ($n = 5$) | 5s, 4d, 5p | 18 |\n| 6º | P ($n = 6$) | 6s, 4f, 5d, 6p | 32 |\n| 7º | Q ($n = 7$) | 7s, 5f, 6d, 7p | 32 |\n\nO número de elementos em cada período corresponde ao número de elétrons que cabem nos subníveis preenchidos naquele período: no 4º período, por exemplo, $2 + 10 + 6 = 18$.\n\nRepare que os elementos de transição do 4º período preenchem o **3d**, e não o 4d: o subnível d fica \"atrasado\" uma camada, e o f, duas.\n\n## Determinação do período\n\n**Período = maior valor de $n$ na configuração eletrônica.**\n\n| Elemento | $Z$ | Configuração | Período |\n|---|---|---|---|\n| Lítio | 3 | $1s^{2}\\,2s^{1}$ | 2º |\n| Enxofre | 16 | $[\\mathrm{Ne}]\\,3s^{2}\\,3p^{4}$ | 3º |\n| Bromo | 35 | $[\\mathrm{Ar}]\\,4s^{2}\\,3d^{10}\\,4p^{5}$ | 4º |\n| Prata | 47 | $[\\mathrm{Kr}]\\,5s^{2}\\,4d^{9}$ pelo diagrama (configuração real: $5s^{1}\\,4d^{10}$) | 5º |\n\nO período não depende de o último elétron entrar em um subnível d ou f: no bromo, o 3d está preenchido, mas a camada mais externa ocupada é a 4ª.\n\n## Variação de propriedades ao longo de um período\n\nDa esquerda para a direita (excluindo os gases nobres na análise de algumas propriedades):\n\n| Propriedade | Tendência geral | Motivo |\n|---|---|---|\n| Número de elétrons de valência | Aumenta | Elétrons acrescentados à mesma camada |\n| Carga nuclear | Aumenta | Mais prótons |\n| Raio atômico | Diminui | Mais prótons atraem a mesma camada com mais força |\n| Energia de ionização | Aumenta, com exceções | Elétrons mais presos |\n| Eletronegatividade | Aumenta | Maior atração por elétrons em ligações |\n| Caráter metálico | Diminui | Menor tendência a perder elétrons |\n\nExceções importantes à energia de ionização dentro de um período estão em \"Propriedades periódicas\" (por exemplo, a do boro é menor que a do berílio).\n\n### Exemplo: o 3º período\n\n| Elemento | Na | Mg | Al | Si | P | S | Cl | Ar |\n|---|---|---|---|---|---|---|---|---|\n| Classificação | Metal | Metal | Metal | Semimetal | Ametal | Ametal | Ametal | Gás nobre |\n| Óxido típico | $\\mathrm{Na_2O}$ (básico) | $\\mathrm{MgO}$ (básico) | $\\mathrm{Al_2O_3}$ (anfótero) | $\\mathrm{SiO_2}$ (ácido) | $\\mathrm{P_4O_{10}}$ (ácido) | $\\mathrm{SO_3}$ (ácido) | $\\mathrm{Cl_2O_7}$ (ácido) | — |\n\nO caráter dos óxidos muda de básico para ácido ao longo do período, acompanhando a mudança de metal para ametal.\n\n## Primeiro período\n\nTem apenas **hidrogênio** e **hélio**, porque a camada K comporta só 2 elétrons. O hidrogênio é um ametal; o hélio é um gás nobre com configuração $1s^{2}$, colocado no grupo 18 por suas propriedades, embora pertença ao bloco s.\n\n## Erros comuns\n\n- Achar que o período é dado pelo número de elétrons de valência.\n- Dizer que o raio aumenta da esquerda para a direita no período.\n- Confundir período (linha) com grupo (coluna).\n- Supor que todos os períodos têm 8 elementos.\n\n## Pontos importantes para provas\n\n- Determine o período pela camada mais externa ocupada.\n- Explique o número de elementos de cada período pelos subníveis preenchidos.\n- Descreva a variação de propriedades ao longo de um período.\n\n## Em resumo\n\n- Períodos são as 7 linhas da tabela.\n- O número do período é o número de camadas ocupadas.\n- Os períodos têm 2, 8, 8, 18, 18, 32 e 32 elementos.\n- Ao longo do período, o raio diminui e a eletronegatividade e o caráter não metálico aumentam.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 4,
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "topic_key": "quimica.fundamentos.tabela_periodica.periodos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0015",
+   "slug": "quimica-tabela-periodica-familias",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "fundamental",
+   "title": "Famílias (grupos) da tabela periódica",
+   "body_md": "## Ideia central\n\nAs **famílias** ou **grupos** são as **18 colunas** da tabela periódica. Elementos de um mesmo grupo têm, em geral, o **mesmo número de elétrons de valência** e a mesma configuração de valência (com $n$ diferente). Como o comportamento químico depende principalmente desses elétrons, elementos do mesmo grupo costumam ter **propriedades químicas semelhantes**, como o tipo de íon que formam e as fórmulas de seus compostos. Essa semelhança é mais forte nos grupos dos elementos representativos.\n\n## Grupos dos elementos representativos\n\n| Grupo (IUPAC) | Notação antiga | Nome | Configuração de valência | Elétrons de valência | Íon ou comportamento típico |\n|---|---|---|---|---|---|\n| 1 | 1A | Metais alcalinos (exceto H) | $ns^{1}$ | 1 | Cátion +1 |\n| 2 | 2A | Metais alcalinoterrosos | $ns^{2}$ | 2 | Cátion +2 |\n| 13 | 3A | Família do boro | $ns^{2}\\,np^{1}$ | 3 | +3 (alumínio) |\n| 14 | 4A | Família do carbono | $ns^{2}\\,np^{2}$ | 4 | Compartilha elétrons (C, Si) |\n| 15 | 5A | Família do nitrogênio | $ns^{2}\\,np^{3}$ | 5 | −3 em alguns compostos iônicos |\n| 16 | 6A | Calcogênios | $ns^{2}\\,np^{4}$ | 6 | Ânion −2 |\n| 17 | 7A | Halogênios | $ns^{2}\\,np^{5}$ | 7 | Ânion −1 |\n| 18 | 8A ou 0 | Gases nobres | $ns^{2}\\,np^{6}$ (He: $1s^{2}$) | 8 (He: 2) | Pouquíssima reatividade |\n\nOs grupos 3 a 12 reúnem os **metais de transição** (bloco d); lantanídeos e actinídeos formam a **transição interna** (bloco f). Nesses elementos, a semelhança entre membros de um mesmo grupo também existe, mas os números de elétrons de valência e as cargas dos íons são mais variados.\n\n## Elétrons de valência e fórmulas\n\nElementos do mesmo grupo formam compostos de fórmulas análogas:\n\n| Grupo | Exemplo de compostos com o cloro | Exemplo de óxidos |\n|---|---|---|\n| 1 | $\\mathrm{LiCl}$, $\\mathrm{NaCl}$, $\\mathrm{KCl}$ | $\\mathrm{Li_2O}$, $\\mathrm{Na_2O}$ |\n| 2 | $\\mathrm{MgCl_2}$, $\\mathrm{CaCl_2}$ | $\\mathrm{MgO}$, $\\mathrm{CaO}$ |\n| 16 (com H) | $\\mathrm{H_2O}$, $\\mathrm{H_2S}$, $\\mathrm{H_2Se}$ | — |\n\nIsso permite prever fórmulas: se o sódio forma $\\mathrm{NaCl}$, o potássio forma $\\mathrm{KCl}$.\n\n## Variação de propriedades em um grupo\n\nDe cima para baixo:\n\n| Propriedade | Tendência geral |\n|---|---|\n| Número de camadas | Aumenta |\n| Raio atômico | Aumenta |\n| Energia de ionização | Diminui |\n| Eletronegatividade | Diminui |\n| Caráter metálico | Aumenta |\n| Reatividade dos metais (grupos 1 e 2) | Aumenta |\n| Reatividade dos halogênios (grupo 17) | Diminui |\n\nPor isso, no grupo 14, o carbono é ametal, silício e germânio são semimetais e estanho e chumbo são metais.\n\n## Calcogênios (grupo 16)\n\n- Oxigênio, enxofre, selênio, telúrio e polônio.\n- O oxigênio é o elemento mais abundante na crosta terrestre (em massa) e forma óxidos com quase todos os elementos.\n- O enxofre aparece em sulfetos, sulfatos e em proteínas.\n- Tendem a formar ânions −2 em compostos iônicos ($\\mathrm{O^{2-}}$, $\\mathrm{S^{2-}}$) e duas ligações covalentes em moléculas ($\\mathrm{H_2O}$, $\\mathrm{H_2S}$).\n\n## Família do carbono (grupo 14) e do nitrogênio (grupo 15)\n\n- **Carbono**: base da química orgânica; alótropos como grafite e diamante.\n- **Silício**: semimetal usado em chips e células solares; o $\\mathrm{SiO_2}$ é o principal componente da areia.\n- **Nitrogênio**: cerca de 78% do ar (em volume), na forma de $\\mathrm{N_2}$, muito estável pela ligação tripla; essencial em proteínas e ácidos nucleicos.\n- **Fósforo**: presente no DNA, no ATP e em ossos; usado em fertilizantes.\n\n## Exemplos resolvidos\n\n**1.** Um elemento tem configuração de valência $4s^{2}\\,4p^{5}$. Grupo 17 (halogênio), 4º período: **bromo**. Tende a formar ânion −1.\n\n**2.** Se o magnésio forma $\\mathrm{MgO}$, qual a fórmula do óxido de bário (grupo 2)? $\\mathrm{BaO}$.\n\n## Erros comuns\n\n- Incluir o hidrogênio entre os metais alcalinos.\n- Achar que todos os elementos de um grupo têm propriedades idênticas: há variação gradual de cima para baixo.\n- Atribuir número fixo de elétrons de valência a metais de transição como se fossem representativos.\n- Confundir calcogênios (grupo 16) com halogênios (grupo 17).\n\n## Pontos importantes para provas\n\n- Relacione grupo, configuração de valência e tipo de íon.\n- Preveja fórmulas de compostos por analogia dentro do grupo.\n- Descreva a variação de propriedades de cima para baixo.\n\n## Em resumo\n\n- Grupos são as 18 colunas da tabela.\n- Elementos do mesmo grupo têm configuração de valência semelhante e propriedades químicas parecidas.\n- Grupos 1, 2, 16, 17 e 18 têm nomes especiais.\n- De cima para baixo, o raio e o caráter metálico aumentam; a eletronegatividade diminui.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "topic_key": "quimica.fundamentos.tabela_periodica.familias",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0016",
+   "slug": "quimica-metais-ametais-semimetais",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Metais, ametais e semimetais",
+   "body_md": "## Ideia central\n\nOs elementos podem ser classificados, de acordo com suas propriedades, em **metais**, **ametais** (não metais) e **semimetais** (metaloides). Os metais são a grande maioria: tendem a perder elétrons, conduzem bem eletricidade e calor e são maleáveis. Os ametais tendem a ganhar ou compartilhar elétrons e, em geral, são maus condutores. Os semimetais têm propriedades intermediárias e são importantes em eletrônica. A divisão não é absolutamente rígida: há elementos com classificação discutida entre autores.\n\n## Comparação\n\n| Propriedade | Metais | Ametais | Semimetais |\n|---|---|---|---|\n| Condutividade elétrica e térmica | Alta | Baixa (exceto a grafite) | Intermediária; semicondutores |\n| Brilho | Metálico | Em geral sem brilho metálico | Muitas vezes com brilho |\n| Maleabilidade e ductilidade | Maleáveis (lâminas) e dúcteis (fios) | Sólidos quebradiços | Quebradiços |\n| Estado a 25 °C | Sólidos (exceto mercúrio, líquido) | Sólidos, líquido (bromo) ou gases | Sólidos |\n| Tendência em reações | Perder elétrons (formar cátions) | Ganhar elétrons (ânions) ou compartilhar | Intermediária |\n| Eletronegatividade | Baixa | Alta | Intermediária |\n| Óxidos | Em geral básicos | Em geral ácidos | Muitas vezes anfóteros ou fracamente ácidos |\n\n## Localização\n\n- **Metais**: lado esquerdo e centro da tabela (grupos 1 e 2, transição, parte dos grupos 13 a 16).\n- **Ametais**: canto superior direito, mais o hidrogênio. Exemplos: C, N, O, F, P, S, Cl, Se, Br, I.\n- **Semimetais**: em uma faixa diagonal entre metais e ametais. Costumam ser incluídos boro, silício, germânio, arsênio, antimônio e telúrio; alguns autores incluem também o polônio ou o astato, e outros excluem algum dos citados.\n- **Gases nobres** costumam ser tratados como um grupo à parte.\n\nNão existe uma lista única e oficial de semimetais, e alguns livros brasileiros mais recentes deixaram de usar essa classe, distribuindo esses elementos entre metais e ametais. Muitos livros e provas ainda utilizam a classificação com semimetais; siga a convenção do enunciado.\n\n## Metais: a ligação metálica\n\nNos metais, os elétrons de valência estão **deslocalizados** em uma \"nuvem\" ou \"mar\" de elétrons que envolve os cátions metálicos. Esse modelo explica:\n\n- **Condutividade elétrica**: elétrons livres se movem sob uma diferença de potencial.\n- **Condutividade térmica**: elétrons transferem energia rapidamente.\n- **Maleabilidade**: camadas de cátions podem deslizar sem romper a ligação, porque o \"mar\" de elétrons se ajusta.\n- **Brilho**: elétrons livres interagem com a luz e a refletem.\n\n### Ligas metálicas\n\nMisturas de um metal com outros elementos, que melhoram propriedades:\n\n| Liga | Composição principal | Uso |\n|---|---|---|\n| Aço | Ferro e carbono | Construção, ferramentas |\n| Aço inoxidável | Ferro, cromo, níquel | Utensílios resistentes à corrosão |\n| Bronze | Cobre e estanho | Estátuas, sinos |\n| Latão | Cobre e zinco | Instrumentos musicais, conexões |\n| Ouro 18 quilates | 75% ouro e outros metais | Joias mais resistentes que o ouro puro |\n\n## Ametais\n\n- Formam **moléculas** com ligações covalentes ($\\mathrm{O_2}$, $\\mathrm{N_2}$, $\\mathrm{Cl_2}$, $\\mathrm{S_8}$) ou **redes covalentes** (diamante, grafite).\n- Com metais, formam **compostos iônicos** (como o $\\mathrm{NaCl}$).\n- Entre si, formam **compostos moleculares** ($\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{NH_3}$).\n- Exceção marcante: a **grafite** (carbono) conduz eletricidade, por ter elétrons deslocalizados entre as camadas.\n\n## Semimetais e semicondutores\n\n- O **silício** e o **germânio** são **semicondutores**: conduzem menos que os metais, e sua condutividade aumenta com a temperatura e com a adição controlada de pequenas quantidades de outros elementos (**dopagem**).\n- Essa propriedade é a base de transistores, chips e células solares.\n\n## Exemplos resolvidos\n\n**1.** Um elemento conduz bem a eletricidade, é maleável e forma óxido que reage com água produzindo uma base. Trata-se de um **metal** (por exemplo, sódio ou cálcio).\n\n**2.** Um elemento sólido, quebradiço, sem brilho metálico, cujo óxido reage com água formando um ácido: **ametal** (por exemplo, enxofre ou fósforo).\n\n## Erros comuns\n\n- Dizer que todo metal é sólido (o mercúrio é líquido).\n- Achar que nenhum ametal conduz eletricidade (a grafite conduz).\n- Tratar a lista de semimetais como unânime entre os autores.\n- Confundir ligação metálica com iônica.\n\n## Pontos importantes para provas\n\n- Compare propriedades de metais, ametais e semimetais.\n- Explique propriedades dos metais pelo modelo do \"mar de elétrons\".\n- Localize os grupos na tabela e reconheça as exceções.\n- Relacione semimetais à tecnologia de semicondutores.\n\n## Em resumo\n\n- Metais: maioria dos elementos, condutores, maleáveis, formam cátions.\n- Ametais: canto superior direito, maus condutores (exceto a grafite), formam ânions ou compartilham elétrons.\n- Semimetais: propriedades intermediárias; silício e germânio são semicondutores.\n- A classificação dos semimetais varia entre autores.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "topic_key": "quimica.fundamentos.tabela_periodica.classificacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0017",
+   "slug": "quimica-gases-nobres",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Gases nobres",
+   "body_md": "## Ideia central\n\nOs **gases nobres** formam o **grupo 18** da tabela periódica: hélio (He), neônio (Ne), argônio (Ar), criptônio (Kr), xenônio (Xe) e radônio (Rn), além do oganessônio (Og), elemento sintético com propriedades ainda pouco conhecidas. Têm a **camada de valência completa** ($ns^{2}\\,np^{6}$, ou $1s^{2}$ no hélio), o que os torna **muito pouco reativos**. Por isso existem na natureza como **átomos isolados** (gases monoatômicos). Essa estabilidade inspirou a **regra do octeto**, mas os gases nobres não são completamente inertes: o xenônio, por exemplo, forma compostos.\n\n## Configurações e propriedades\n\n| Gás nobre | $Z$ | Configuração de valência | Ebulição aproximada |\n|---|---|---|---|\n| Hélio | 2 | $1s^{2}$ | −269 °C |\n| Neônio | 10 | $2s^{2}\\,2p^{6}$ | −246 °C |\n| Argônio | 18 | $3s^{2}\\,3p^{6}$ | −186 °C |\n| Criptônio | 36 | $4s^{2}\\,4p^{6}$ | −153 °C |\n| Xenônio | 54 | $5s^{2}\\,5p^{6}$ | −108 °C |\n| Radônio | 86 | $6s^{2}\\,6p^{6}$ | −62 °C |\n\n- São **incolores, inodoros** e, nas condições ambientes, **gasosos**.\n- As únicas forças entre seus átomos são as **forças de dispersão** (de London), muito fracas. Por isso, os pontos de ebulição são muito baixos e **aumentam de cima para baixo**, com o tamanho dos átomos.\n- Têm as **maiores energias de ionização** de seus períodos.\n- O **hélio** tem o menor ponto de ebulição de todas as substâncias e só se solidifica sob pressão.\n\n## Reatividade\n\n- Até o início da década de 1960, acreditava-se que não formavam compostos e eram chamados de \"inertes\".\n- Em 1962, Neil **Bartlett** obteve um composto de xenônio. Depois, foram preparados outros, como os fluoretos de xenônio ($\\mathrm{XeF_2}$, $\\mathrm{XeF_4}$, $\\mathrm{XeF_6}$) e óxidos.\n- O criptônio também forma alguns compostos (como o $\\mathrm{KrF_2}$).\n- Hélio, neônio e argônio praticamente não formam compostos estáveis em condições usuais.\n\nA reatividade, quando existe, aumenta de cima para baixo: átomos maiores, com energia de ionização menor, perdem ou compartilham elétrons com mais facilidade, sobretudo com elementos muito eletronegativos como o flúor e o oxigênio.\n\n## Regra do octeto: origem e limites\n\nA observação de que os gases nobres têm oito elétrons na camada de valência (dois no hélio) e são estáveis levou à ideia de que outros átomos, ao formar ligações, tenderiam a atingir configuração semelhante. Essa **regra do octeto** é um **modelo didático útil** para muitos compostos dos elementos representativos, mas tem exceções (detalhadas em \"Ligações químicas\"). A própria existência de compostos de xenônio mostra que ter oito elétrons de valência não impede a formação de ligações.\n\n## Ocorrência e obtenção\n\n- O **argônio** é o terceiro gás mais abundante no ar seco (cerca de 0,93% em volume), depois do nitrogênio e do oxigênio.\n- Neônio, criptônio e xenônio são obtidos por **destilação fracionada do ar liquefeito**.\n- O **hélio** é obtido principalmente de reservas de gás natural; forma-se no subsolo pelo decaimento radioativo de elementos como urânio e tório. É relativamente escasso na Terra, porque, por ser muito leve, escapa da atmosfera.\n- O **radônio** é **radioativo** e forma-se no decaimento do urânio presente em rochas e solos.\n\n## Aplicações\n\n| Gás | Uso | Propriedade aproveitada |\n|---|---|---|\n| Hélio | Balões e dirigíveis; resfriamento de ímãs supercondutores (ressonância magnética); misturas para mergulho profundo | Baixa densidade, não inflamável, ponto de ebulição muito baixo, baixa solubilidade no sangue |\n| Neônio | Letreiros luminosos (luz vermelho-alaranjada) | Emissão de luz quando excitado por descarga elétrica |\n| Argônio | Atmosfera inerte em lâmpadas incandescentes e em soldas | Pouca reatividade |\n| Criptônio e xenônio | Lâmpadas especiais, faróis, flashes | Emissão de luz intensa |\n| Radônio | Monitoramento como risco ambiental em ambientes fechados | Radioatividade |\n\nO acúmulo de radônio em ambientes fechados e mal ventilados, em regiões com rochas ricas em urânio, é considerado um fator de risco para câncer de pulmão; a avaliação de riscos e medidas cabe a órgãos de saúde e de radioproteção.\n\n## Erros comuns\n\n- Dizer que gases nobres nunca formam compostos.\n- Achar que o hélio tem oito elétrons de valência.\n- Considerar a regra do octeto uma lei sem exceções.\n- Afirmar que todos os gases nobres são obtidos do ar (o hélio vem principalmente do gás natural).\n\n## Pontos importantes para provas\n\n- Relacione camada de valência completa à baixa reatividade.\n- Explique por que são monoatômicos e têm pontos de ebulição baixos.\n- Associe aplicações às propriedades.\n- Reconheça os compostos de xenônio como exceção à ideia de inércia.\n\n## Em resumo\n\n- Gases nobres: grupo 18, camada de valência completa.\n- São monoatômicos, muito pouco reativos e com pontos de ebulição muito baixos.\n- Xenônio e criptônio formam compostos, sobretudo com flúor e oxigênio.\n- Usos: iluminação, atmosferas inertes, balões e criogenia.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "topic_key": "quimica.fundamentos.tabela_periodica.gases_nobres",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0018",
+   "slug": "quimica-metais-alcalinos",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Metais alcalinos",
+   "body_md": "## Ideia central\n\nOs **metais alcalinos** formam o **grupo 1** da tabela periódica, com exceção do hidrogênio: lítio (Li), sódio (Na), potássio (K), rubídio (Rb), césio (Cs) e frâncio (Fr, radioativo e raríssimo). Têm **um elétron de valência** ($ns^{1}$), que perdem com facilidade, formando cátions **+1**. São os metais **mais reativos**: reagem vigorosamente com água e com o oxigênio do ar e, por isso, **não existem livres na natureza**, apenas em compostos.\n\n## Propriedades físicas\n\n| Metal | $Z$ | Configuração de valência | Fusão aproximada | Densidade aproximada (g/cm³) |\n|---|---|---|---|---|\n| Lítio | 3 | $2s^{1}$ | 181 °C | 0,53 |\n| Sódio | 11 | $3s^{1}$ | 98 °C | 0,97 |\n| Potássio | 19 | $4s^{1}$ | 63 °C | 0,86 |\n| Rubídio | 37 | $5s^{1}$ | 39 °C | 1,53 |\n| Césio | 55 | $6s^{1}$ | 28 °C | 1,93 |\n\n- São **macios** (o sódio pode ser cortado com faca) e têm **brilho prateado** quando recém-cortados, que logo escurece pela reação com o ar.\n- Têm **baixos pontos de fusão** para metais, que **diminuem de cima para baixo**.\n- Lítio, sódio e potássio são **menos densos que a água**.\n- A densidade tende a aumentar no grupo, mas o potássio é uma exceção (é menos denso que o sódio).\n\n## Reatividade\n\nA reatividade **aumenta de cima para baixo**: o átomo fica maior, o elétron de valência fica mais distante do núcleo e é perdido com mais facilidade (energia de ionização menor).\n\n### Com água\n\n$$\\mathrm{2\\,Na(s) + 2\\,H_2O(l) \\rightarrow 2\\,NaOH(aq) + H_2(g)}$$\n\n- Forma-se um **hidróxido** (base forte) e **gás hidrogênio**.\n- A reação é **exotérmica**. Com o sódio, o metal se move na superfície da água; com o potássio, o calor pode inflamar o hidrogênio; com rubídio e césio, a reação é explosiva.\n- Por isso, esses metais são guardados **imersos em querosene ou óleo mineral**, longe de água e do ar.\n\n### Com oxigênio e halogênios\n\n- Com o oxigênio, formam óxidos (como o $\\mathrm{Li_2O}$) e, no caso dos mais pesados, também peróxidos e superóxidos.\n- Com halogênios, formam **halogenetos** iônicos: $\\mathrm{2\\,Na + Cl_2 \\rightarrow 2\\,NaCl}$.\n\n### Hidrogênio no grupo 1\n\nO hidrogênio está no grupo 1 por ter configuração $1s^{1}$, mas **não é metal**: é um gás diatômico ($\\mathrm{H_2}$), forma ligações covalentes e pode também formar o ânion hidreto ($\\mathrm{H^-}$) com metais muito reativos.\n\n## Teste de chama\n\n| Metal | Cor |\n|---|---|\n| Lítio | Vermelha (carmim) |\n| Sódio | Amarela intensa |\n| Potássio | Violeta-lilás |\n\n## Obtenção\n\nComo são muito reativos, não podem ser obtidos facilmente pela redução de seus compostos com outros metais. O sódio é produzido industrialmente pela **eletrólise do cloreto de sódio fundido**:\n\n$$\\mathrm{2\\,NaCl(l) \\rightarrow 2\\,Na(l) + Cl_2(g)}$$\n\n## Compostos e aplicações\n\n| Composto | Nome | Uso |\n|---|---|---|\n| $\\mathrm{NaCl}$ | Cloreto de sódio | Sal de cozinha; matéria-prima industrial |\n| $\\mathrm{NaOH}$ | Hidróxido de sódio (soda cáustica) | Sabões, papel, desentupidores |\n| $\\mathrm{NaHCO_3}$ | Bicarbonato de sódio | Fermento químico, antiácido |\n| $\\mathrm{Na_2CO_3}$ | Carbonato de sódio (barrilha) | Fabricação de vidro |\n| $\\mathrm{KNO_3}$ | Nitrato de potássio | Fertilizantes; pólvora |\n| $\\mathrm{KCl}$ | Cloreto de potássio | Fertilizantes |\n| Compostos de lítio | — | Baterias de íons de lítio; alguns medicamentos de uso controlado |\n\nOs íons **sódio** e **potássio** são essenciais ao organismo: participam do equilíbrio de água e da transmissão do impulso nervoso (bomba de sódio e potássio).\n\nO **césio** é usado em **relógios atômicos**: a definição do segundo no Sistema Internacional se baseia em uma transição do átomo de césio-133.\n\n## Erros comuns\n\n- Achar que o hidrogênio é um metal alcalino.\n- Dizer que a reatividade diminui de cima para baixo no grupo 1.\n- Esquecer que a reação com água forma hidróxido e $\\mathrm{H_2}$.\n- Guardar esses metais em água (é extremamente perigoso).\n\n## Pontos importantes para provas\n\n- Relacione o elétron de valência $ns^{1}$ à formação de cátions +1.\n- Explique o aumento de reatividade no grupo.\n- Escreva a reação com água e identifique os produtos.\n- Associe compostos de sódio e potássio a usos cotidianos.\n\n## Em resumo\n\n- Metais alcalinos: grupo 1 (exceto H), um elétron de valência, cátions +1.\n- São macios, de baixa densidade e baixo ponto de fusão.\n- Reagem vigorosamente com água, formando hidróxido e hidrogênio.\n- A reatividade aumenta de cima para baixo.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "topic_key": "quimica.fundamentos.tabela_periodica.alcalinos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0019",
+   "slug": "quimica-halogenios",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Halogênios",
+   "body_md": "## Ideia central\n\nOs **halogênios** formam o **grupo 17**: flúor (F), cloro (Cl), bromo (Br), iodo (I), astato (At, radioativo e raro) e tenesso (Ts, sintético). Têm **sete elétrons de valência** ($ns^{2}\\,np^{5}$) e tendem a **ganhar um elétron**, formando ânions **−1**, ou a compartilhar um par de elétrons em ligações covalentes. São **ametais muito reativos**, especialmente o flúor, e existem na forma de **moléculas diatômicas** ($\\mathrm{F_2}$, $\\mathrm{Cl_2}$, $\\mathrm{Br_2}$, $\\mathrm{I_2}$). O nome significa \"formadores de sais\".\n\n## Propriedades físicas\n\n| Halogênio | Estado a 25 °C | Cor | Ebulição aproximada |\n|---|---|---|---|\n| $\\mathrm{F_2}$ | Gás | Amarelo-pálido | −188 °C |\n| $\\mathrm{Cl_2}$ | Gás | Amarelo-esverdeado | −34 °C |\n| $\\mathrm{Br_2}$ | Líquido | Vermelho-acastanhado | 59 °C |\n| $\\mathrm{I_2}$ | Sólido | Cinza-escuro, com vapor violeta | 184 °C |\n\n- Os pontos de fusão e ebulição **aumentam de cima para baixo**, porque as moléculas maiores têm forças de dispersão mais intensas.\n- O **bromo** é um dos dois elementos líquidos à temperatura ambiente (o outro é o mercúrio).\n- O **iodo** sublima com facilidade quando aquecido, formando vapor violeta.\n\n## Reatividade\n\nA reatividade **diminui de cima para baixo**: o flúor é o mais reativo e o mais eletronegativo de todos os elementos.\n\n- Átomos menores atraem mais fortemente o elétron que recebem; por isso, o flúor tem a maior tendência a ganhar elétrons.\n- Uma consequência é a **reação de deslocamento**: um halogênio mais reativo **desloca** um halogênio menos reativo de seus sais.\n\n$$\\mathrm{Cl_2 + 2\\,KBr \\rightarrow 2\\,KCl + Br_2}$$\n\n$$\\mathrm{Cl_2 + 2\\,KI \\rightarrow 2\\,KCl + I_2}$$\n\nO bromo não desloca o cloro de seus sais, porque é menos reativo.\n\n### Com metais e com hidrogênio\n\n- Com metais, formam **halogenetos** iônicos: $\\mathrm{2\\,Na + Cl_2 \\rightarrow 2\\,NaCl}$.\n- Com hidrogênio, formam **halogenetos de hidrogênio** ($\\mathrm{HF}$, $\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$), gases que, em água, formam ácidos. HCl, HBr e HI são ácidos fortes; o HF é **fraco**, apesar de o flúor ser o mais eletronegativo, por causa da ligação H–F muito forte e de outros efeitos.\n\n### Números de oxidação\n\nO flúor tem sempre Nox −1 em compostos. Os outros halogênios têm −1 em halogenetos, mas podem ter Nox positivos quando ligados a oxigênio ou a halogênios mais eletronegativos (por exemplo, +1 no $\\mathrm{HClO}$ e +7 no $\\mathrm{HClO_4}$).\n\n## Ocorrência e obtenção\n\n- Na natureza aparecem como **íons halogeneto**, em sais: cloreto de sódio na água do mar e em minas de sal, fluoreto em minerais como a fluorita, iodeto em algas e na água do mar.\n- O **cloro** é produzido industrialmente pela **eletrólise** de solução de cloreto de sódio, processo que também gera hidróxido de sódio e hidrogênio.\n\n## Aplicações\n\n| Substância | Uso |\n|---|---|\n| Cloro e hipoclorito de sódio | Desinfecção de água de abastecimento e de piscinas; alvejantes |\n| PVC (contém cloro) | Tubos, revestimentos |\n| Fluoretos | Prevenção de cáries (água fluoretada, cremes dentais) |\n| Iodo | Antissépticos; iodação do sal para prevenir distúrbios da tireoide |\n| Bromo | Retardantes de chama, alguns medicamentos e fotografia (sais de prata, no passado) |\n\n## Cuidados\n\n- Halogênios elementares são **tóxicos e corrosivos**. O cloro gasoso é muito irritante para as vias respiratórias.\n- **Nunca misturar** água sanitária (hipoclorito) com produtos ácidos ou com amônia: liberam gases tóxicos, como o próprio cloro.\n- Alguns compostos orgânicos halogenados, como os **CFCs**, foram restringidos por destruírem a camada de ozônio.\n\n## Comparação com os metais alcalinos\n\n| Característica | Metais alcalinos (grupo 1) | Halogênios (grupo 17) |\n|---|---|---|\n| Elétrons de valência | 1 | 7 |\n| Tendência | Perder 1 elétron | Ganhar 1 elétron |\n| Íon | +1 | −1 |\n| Reatividade no grupo | Aumenta de cima para baixo | Diminui de cima para baixo |\n| Juntos formam | Sais iônicos, como o NaCl | |\n\n## Erros comuns\n\n- Dizer que a reatividade dos halogênios aumenta de cima para baixo.\n- Achar que o HF é ácido forte por o flúor ser muito eletronegativo.\n- Representar os halogênios elementares como átomos isolados (são diatômicos).\n- Esquecer que cloro, bromo e iodo podem ter Nox positivos.\n\n## Pontos importantes para provas\n\n- Relacione os sete elétrons de valência ao ânion −1.\n- Explique a variação de reatividade e de estado físico no grupo.\n- Preveja reações de deslocamento entre halogênios e halogenetos.\n- Associe halogênios a desinfecção, saúde bucal e tireoide.\n\n## Em resumo\n\n- Halogênios: grupo 17, sete elétrons de valência, ânions −1.\n- São diatômicos; F₂ e Cl₂ gasosos, Br₂ líquido, I₂ sólido.\n- A reatividade diminui de cima para baixo; o flúor é o mais reativo.\n- Um halogênio mais reativo desloca outro menos reativo de seus sais.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 5,
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "topic_key": "quimica.fundamentos.tabela_periodica.halogenios",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0020",
+   "slug": "quimica-propriedades-periodicas",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Propriedades periódicas: raio, energia de ionização, afinidade eletrônica e eletronegatividade",
+   "body_md": "## Ideia central\n\n**Propriedades periódicas** são características dos elementos que variam de forma regular ao longo dos períodos e dos grupos da tabela periódica. As principais são **raio atômico**, **energia de ionização**, **afinidade eletrônica** e **eletronegatividade**. Elas podem ser explicadas por dois fatores: o **número de camadas** ocupadas (que aumenta de cima para baixo) e a **atração efetiva do núcleo** sobre os elétrons mais externos (que aumenta, em geral, da esquerda para a direita). As tendências são **gerais**, com exceções importantes.\n\n## Dois fatores que explicam tudo\n\n1. **Número de camadas**: mais camadas → elétrons de valência mais distantes do núcleo → menor atração.\n2. **Carga nuclear efetiva**: a atração \"sentida\" pelos elétrons externos, que é a carga do núcleo parcialmente compensada (blindada) pelos elétrons internos. Ao longo de um período, o número de prótons aumenta e a blindagem cresce pouco → maior carga efetiva → maior atração.\n\n## Raio atômico\n\nMetade da distância entre os núcleos de dois átomos iguais ligados (o átomo não tem um limite nítido, por isso o raio depende do tipo de medida).\n\n| Direção | Tendência | Motivo |\n|---|---|---|\n| Grupo (de cima para baixo) | Aumenta | Mais camadas |\n| Período (da esquerda para a direita) | Diminui | Maior carga nuclear efetiva sobre a mesma camada |\n\nExemplos: raio do Na maior que o do Cl (mesmo período); raio do K maior que o do Na (mesmo grupo).\n\n### Raio iônico\n\n- Cátion **menor** que o átomo de origem; ânion **maior**.\n- Em espécies isoeletrônicas, quanto mais prótons, **menor** o raio: $\\mathrm{O^{2-}}$ maior que $\\mathrm{F^-}$, maior que $\\mathrm{Na^+}$, maior que $\\mathrm{Mg^{2+}}$.\n\n## Energia de ionização\n\nEnergia necessária para **retirar um elétron** de um átomo **isolado, no estado gasoso**:\n\n$$\\mathrm{X(g) \\rightarrow X^+(g) + e^-}$$\n\n| Direção | Tendência geral |\n|---|---|\n| Grupo (de cima para baixo) | Diminui |\n| Período (da esquerda para a direita) | Aumenta |\n\n- Os **gases nobres** têm as maiores energias de ionização de seus períodos; os **metais alcalinos**, as menores.\n- **Sucessivas energias de ionização** aumentam sempre ($E_{1}$ menor que $E_{2}$, menor que $E_{3}$...), porque fica mais difícil retirar elétrons de um íon cada vez mais positivo. Um **salto grande** indica que se começou a retirar elétrons de uma camada interna. Para o magnésio ($[\\mathrm{Ne}]\\,3s^{2}$), há um grande aumento entre a 2ª e a 3ª energia de ionização, o que indica 2 elétrons de valência.\n\n### Exceções ao longo do período\n\n- **Berílio maior que boro**: o elétron retirado do boro está em um subnível 2p, de energia mais alta e mais blindado que o 2s do berílio.\n- **Nitrogênio maior que oxigênio**: no oxigênio, um dos orbitais 2p tem dois elétrons, e a repulsão entre eles facilita a retirada de um.\n\nO mesmo padrão aparece nos períodos seguintes (Mg maior que Al; P maior que S).\n\n## Afinidade eletrônica\n\nEnergia **liberada** (ou envolvida) quando um átomo **isolado, no estado gasoso**, **recebe um elétron**:\n\n$$\\mathrm{X(g) + e^- \\rightarrow X^-(g)}$$\n\n- Em geral, os **halogênios** têm as maiores afinidades eletrônicas (liberam mais energia ao receber um elétron).\n- A tendência geral é aumentar ao longo do período, mas há **muitas exceções**: gases nobres e alguns elementos com subníveis semipreenchidos ou completos (como o nitrogênio e o berílio) têm afinidade muito baixa ou não liberam energia.\n- O **cloro** tem afinidade eletrônica maior que o **flúor**, porque o flúor é tão pequeno que o elétron adicionado sofre forte repulsão dos outros elétrons.\n- A convenção de sinal varia entre livros (alguns apresentam os valores como positivos para energia liberada; outros, como negativos). Leia o enunciado.\n\n## Eletronegatividade\n\nTendência de um átomo **atrair os elétrons de uma ligação** química. Diferente das anteriores, refere-se a átomos **ligados**, e não isolados. A escala mais usada é a de **Pauling**.\n\n| Direção | Tendência |\n|---|---|\n| Grupo (de cima para baixo) | Diminui |\n| Período (da esquerda para a direita) | Aumenta |\n\n- O **flúor** é o elemento mais eletronegativo (cerca de 4,0 na escala de Pauling), seguido pelo **oxigênio** (cerca de 3,4); o nitrogênio e o cloro vêm logo depois (por volta de 3,0 e 3,2).\n- Uma sequência usada para memorização é F, O, N, Cl, Br, I, S, C, P, H. Ela é aproximada: os valores de alguns elementos (como N e Cl, ou C, S e I) são muito próximos, e a ordem exata depende da escala adotada.\n- Os gases nobres em geral não recebem valor na escala de Pauling.\n- A **diferença de eletronegatividade** entre dois átomos ajuda a prever o tipo e a polaridade da ligação (ver \"Ligações químicas\").\n\n### Eletropositividade e caráter metálico\n\nTendência a **perder** elétrons. Varia de forma oposta à eletronegatividade: aumenta para baixo e para a esquerda. Os metais mais reativos (como césio e frâncio) ficam no canto inferior esquerdo.\n\n## Quadro-resumo\n\n| Propriedade | No grupo (descendo) | No período (para a direita) |\n|---|---|---|\n| Raio atômico | Aumenta | Diminui |\n| Energia de ionização | Diminui | Aumenta (com exceções) |\n| Afinidade eletrônica | Tende a diminuir (com exceções) | Tende a aumentar (com muitas exceções) |\n| Eletronegatividade | Diminui | Aumenta |\n| Caráter metálico | Aumenta | Diminui |\n\n## Propriedades aperiódicas\n\nAlgumas propriedades **não** se repetem periodicamente, como a **massa atômica**, que apenas aumenta com o número atômico, e o calor específico de muitos elementos.\n\n## Erros comuns\n\n- Achar que o raio aumenta da esquerda para a direita no período.\n- Confundir afinidade eletrônica (átomo isolado ganha elétron) com eletronegatividade (atração em ligação).\n- Esquecer as exceções Be/B e N/O na energia de ionização.\n- Usar a sequência F, O, N, Cl... como se fosse uma escala exata.\n\n## Pontos importantes para provas\n\n- Explique tendências pelos dois fatores: camadas e carga nuclear efetiva.\n- Compare raios de átomos e íons, inclusive isoeletrônicos.\n- Interprete sequências de energias de ionização para descobrir o grupo.\n- Diferencie energia de ionização, afinidade eletrônica e eletronegatividade.\n\n## Em resumo\n\n- Raio aumenta para baixo e diminui para a direita.\n- Energia de ionização e eletronegatividade aumentam para cima e para a direita (com exceções na energia de ionização).\n- Afinidade eletrônica tende a ser maior nos halogênios, com muitas exceções.\n- As tendências são gerais, não leis absolutas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 7,
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "topic_key": "quimica.fundamentos.tabela_periodica.propriedades",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0021",
+   "slug": "quimica-ligacoes-ionica-covalente-metalica",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Ligações químicas: iônica, covalente e metálica",
+   "body_md": "## Ideia central\n\n**Ligações químicas** são as interações que mantêm átomos unidos em substâncias. Há três modelos principais. Na **ligação iônica**, elétrons são transferidos de um átomo para outro, formando cátions e ânions que se atraem eletrostaticamente. Na **ligação covalente**, átomos compartilham pares de elétrons. Na **ligação metálica**, cátions metálicos ficam imersos em um \"mar\" de elétrons deslocalizados. O tipo de ligação explica muitas propriedades dos materiais: pontos de fusão, condutividade elétrica, dureza e solubilidade. A **regra do octeto** é um modelo didático útil para prever ligações, mas tem exceções.\n\n## Regra do octeto: modelo e limites\n\nMuitos átomos de elementos representativos, ao se ligar, ficam com **oito elétrons na camada de valência** (dois, no caso do hidrogênio), configuração semelhante à dos gases nobres.\n\nExceções importantes:\n\n| Tipo de exceção | Exemplo | O que acontece |\n|---|---|---|\n| Octeto incompleto | $\\mathrm{BF_3}$, $\\mathrm{BeCl_2}$ (em fase gasosa) | Boro com 6 elétrons; berílio com 4 |\n| Número ímpar de elétrons | $\\mathrm{NO}$, $\\mathrm{NO_2}$ | Não é possível que todos os átomos fiquem com 8 |\n| Octeto expandido | $\\mathrm{PCl_5}$, $\\mathrm{SF_6}$ | Átomos do 3º período em diante com mais de 8 elétrons ao redor |\n| Metais de transição | $\\mathrm{Fe^{3+}}$, $\\mathrm{Cu^{2+}}$ | Íons sem configuração de gás nobre |\n\n## Ligação iônica\n\n### Formação\n\nOcorre, em geral, entre **metais** (baixa energia de ionização) e **ametais** (alta afinidade eletrônica). O metal cede elétrons e forma cátion; o ametal recebe e forma ânion.\n\n$$\\mathrm{Na \\rightarrow Na^+ + e^-} \\qquad \\mathrm{Cl + e^- \\rightarrow Cl^-}$$\n\n### Fórmula\n\nO composto é **eletricamente neutro**: a soma das cargas é zero. Uma regra prática é \"cruzar\" as cargas e simplificar:\n\n| Cátion | Ânion | Fórmula |\n|---|---|---|\n| $\\mathrm{Na^+}$ | $\\mathrm{Cl^-}$ | $\\mathrm{NaCl}$ |\n| $\\mathrm{Ca^{2+}}$ | $\\mathrm{Cl^-}$ | $\\mathrm{CaCl_2}$ |\n| $\\mathrm{Al^{3+}}$ | $\\mathrm{O^{2-}}$ | $\\mathrm{Al_2O_3}$ |\n| $\\mathrm{Mg^{2+}}$ | $\\mathrm{O^{2-}}$ | $\\mathrm{MgO}$ |\n| $\\mathrm{Ca^{2+}}$ | $\\mathrm{PO_4^{3-}}$ | $\\mathrm{Ca_3(PO_4)_2}$ |\n\nA fórmula de um composto iônico indica a **proporção** entre os íons, não uma molécula: o $\\mathrm{NaCl}$ sólido é um **retículo cristalino** com bilhões de íons alternados.\n\n### Propriedades dos compostos iônicos\n\n- Sólidos à temperatura ambiente, com **pontos de fusão altos** (o NaCl funde perto de 801 °C).\n- **Duros e quebradiços**: um deslocamento das camadas aproxima íons de mesma carga, que se repelem.\n- **Não conduzem** eletricidade no estado sólido; **conduzem** quando fundidos ou dissolvidos em água, porque os íons ficam livres.\n- Muitos são solúveis em água, mas não todos (o $\\mathrm{CaCO_3}$ e o $\\mathrm{AgCl}$ são pouco solúveis).\n\n## Ligação covalente\n\n### Formação\n\nOcorre, em geral, entre **ametais** (e hidrogênio): cada ligação é um **par de elétrons compartilhado**.\n\n| Tipo | Pares compartilhados | Exemplo |\n|---|---|---|\n| Simples | 1 | $\\mathrm{H{-}H}$, $\\mathrm{H{-}Cl}$ |\n| Dupla | 2 | $\\mathrm{O{=}O}$, $\\mathrm{O{=}C{=}O}$ |\n| Tripla | 3 | $\\mathrm{N{\\equiv}N}$ |\n\n- Na **ligação covalente dativa** (coordenada), os dois elétrons do par vêm do mesmo átomo, como na formação do $\\mathrm{NH_4^+}$ a partir de $\\mathrm{NH_3}$ e $\\mathrm{H^+}$. Depois de formada, ela é igual às outras ligações N–H.\n\n### Estruturas de Lewis\n\nRepresentam os elétrons de valência como pontos ou traços. Exemplo: no $\\mathrm{H_2O}$, o oxigênio faz duas ligações simples com hidrogênios e tem **dois pares de elétrons não ligantes**; no $\\mathrm{CO_2}$, o carbono faz duas ligações duplas.\n\nContagem útil: número de ligações que um átomo costuma fazer (para completar o octeto): H = 1, O = 2, N = 3, C = 4, halogênios = 1.\n\n### Substâncias moleculares e covalentes de rede\n\n| Tipo | Estrutura | Propriedades | Exemplos |\n|---|---|---|---|\n| Moleculares | Moléculas discretas unidas por forças intermoleculares | Pontos de fusão e ebulição em geral baixos; não conduzem eletricidade (em geral) | $\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{O_2}$, açúcar |\n| Covalentes de rede (cristais covalentes) | Rede contínua de ligações covalentes | Pontos de fusão muito altos; grande dureza | Diamante, quartzo ($\\mathrm{SiO_2}$), grafite |\n\nA grafite é uma exceção: conduz eletricidade por ter elétrons deslocalizados entre as camadas.\n\n## Ligação metálica\n\nOs elétrons de valência ficam **deslocalizados** entre cátions metálicos (modelo do \"mar de elétrons\"). Isso explica:\n\n- **Condutividade** elétrica e térmica elevadas.\n- **Maleabilidade e ductilidade**: as camadas de cátions deslizam sem quebrar a ligação.\n- **Brilho** metálico.\n- Pontos de fusão variados (do mercúrio, líquido, ao tungstênio, que funde acima de 3.400 °C).\n\n## Diferença de eletronegatividade: um contínuo\n\nAs ligações não se dividem de forma rígida em iônicas e covalentes. Quanto maior a **diferença de eletronegatividade** ($\\Delta$) entre os átomos, mais polar a ligação, até se tornar predominantemente iônica.\n\n| Situação | Exemplo | Caráter |\n|---|---|---|\n| Átomos iguais ($\\Delta = 0$) | $\\mathrm{H_2}$, $\\mathrm{Cl_2}$ | Covalente apolar |\n| $\\Delta$ moderada | $\\mathrm{HCl}$, $\\mathrm{H_2O}$ | Covalente polar |\n| $\\Delta$ grande (em geral, acima de cerca de 1,7 a 2) | $\\mathrm{NaCl}$ | Predominantemente iônica |\n\nO valor de corte varia entre livros e é apenas uma orientação: há compostos de metal e ametal com caráter covalente importante (como o $\\mathrm{AlCl_3}$).\n\n## Comparação geral\n\n| Propriedade | Iônica | Covalente molecular | Covalente de rede | Metálica |\n|---|---|---|---|---|\n| Partículas | Íons | Moléculas | Átomos em rede | Cátions e elétrons livres |\n| Ponto de fusão | Alto | Em geral baixo | Muito alto | Variável |\n| Condução no sólido | Não | Não | Não (exceto grafite) | Sim |\n| Condução fundido ou em solução | Sim | Em geral não (exceto se ionizar, como o HCl em água) | Não se aplica | Sim (fundido) |\n\n## Erros comuns\n\n- Tratar a regra do octeto como lei sem exceções.\n- Dizer que o NaCl é formado por \"moléculas de NaCl\".\n- Achar que ligação metálica é compartilhamento entre dois átomos fixos.\n- Confundir ligação covalente (dentro da molécula) com interação intermolecular (entre moléculas).\n\n## Pontos importantes para provas\n\n- Preveja o tipo de ligação a partir dos elementos e da diferença de eletronegatividade.\n- Monte fórmulas de compostos iônicos.\n- Desenhe estruturas de Lewis simples.\n- Relacione tipo de ligação a propriedades dos materiais.\n\n## Em resumo\n\n- Iônica: transferência de elétrons e atração entre íons; retículo cristalino.\n- Covalente: compartilhamento de pares de elétrons; moléculas ou redes.\n- Metálica: cátions em um \"mar\" de elétrons deslocalizados.\n- A regra do octeto é útil, mas tem exceções.\n- A polaridade das ligações forma um contínuo, conforme a diferença de eletronegatividade.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "topic_key": "quimica.ligacoes.tipos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TQ01-quimica-0022",
+   "slug": "quimica-geometria-polaridade-forcas-intermoleculares",
+   "subject": "quimica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Geometria molecular, polaridade e forças intermoleculares",
+   "body_md": "## Ideia central\n\nA forma tridimensional de uma molécula, sua **geometria**, e a distribuição de cargas determinam se ela é **polar** ou **apolar**. Essas características, por sua vez, definem as **forças intermoleculares**, isto é, as atrações **entre** moléculas. São essas forças, e não as ligações covalentes dentro das moléculas, que determinam propriedades como pontos de fusão e ebulição, solubilidade e tensão superficial de substâncias moleculares. Ligações químicas e interações intermoleculares são coisas diferentes: ferver a água separa moléculas de $\\mathrm{H_2O}$, mas não quebra as ligações O–H.\n\n## Geometria molecular (modelo da repulsão dos pares eletrônicos)\n\nOs pares de elétrons da camada de valência do átomo central (ligantes e não ligantes) **se repelem** e se afastam o máximo possível. Ligações duplas e triplas contam como uma única região de elétrons.\n\n| Regiões de elétrons no átomo central | Pares não ligantes | Geometria molecular | Ângulo aproximado | Exemplo |\n|---|---|---|---|---|\n| 2 | 0 | Linear | 180° | $\\mathrm{CO_2}$, $\\mathrm{BeCl_2}$ |\n| 3 | 0 | Trigonal plana | 120° | $\\mathrm{BF_3}$, $\\mathrm{SO_3}$ |\n| 3 | 1 | Angular | Menor que 120° | $\\mathrm{SO_2}$, $\\mathrm{O_3}$ |\n| 4 | 0 | Tetraédrica | 109,5° | $\\mathrm{CH_4}$, $\\mathrm{CCl_4}$ |\n| 4 | 1 | Piramidal | Cerca de 107° | $\\mathrm{NH_3}$ |\n| 4 | 2 | Angular | Cerca de 104,5° | $\\mathrm{H_2O}$ |\n| 5 | 0 | Bipirâmide trigonal | 90° e 120° | $\\mathrm{PCl_5}$ |\n| 6 | 0 | Octaédrica | 90° | $\\mathrm{SF_6}$ |\n\nPares não ligantes ocupam mais espaço que pares ligantes e \"comprimem\" os ângulos: por isso o ângulo do $\\mathrm{NH_3}$ e o da $\\mathrm{H_2O}$ são menores que 109,5°.\n\nMoléculas com **dois átomos** são sempre lineares.\n\n## Polaridade\n\n### Polaridade das ligações\n\nUma ligação entre átomos de **eletronegatividades diferentes** é polar: o átomo mais eletronegativo fica com carga parcial negativa ($\\delta^{-}$) e o outro com carga parcial positiva ($\\delta^{+}$).\n\n### Polaridade das moléculas\n\nDepende de duas coisas: das **ligações polares** e da **geometria**. Se os vetores de polaridade das ligações se **anulam** por simetria, a molécula é **apolar**, mesmo tendo ligações polares.\n\n| Molécula | Ligações | Geometria | Polaridade da molécula |\n|---|---|---|---|\n| $\\mathrm{H_2}$, $\\mathrm{O_2}$ | Apolares | Linear | Apolar |\n| $\\mathrm{CO_2}$ | Polares | Linear (simétrica) | **Apolar** |\n| $\\mathrm{CH_4}$, $\\mathrm{CCl_4}$ | Pouco polar / polares | Tetraédrica (simétrica) | **Apolar** |\n| $\\mathrm{BF_3}$ | Polares | Trigonal plana (simétrica) | **Apolar** |\n| $\\mathrm{H_2O}$ | Polares | Angular | **Polar** |\n| $\\mathrm{NH_3}$ | Polares | Piramidal | **Polar** |\n| $\\mathrm{HCl}$ | Polar | Linear (átomos diferentes) | **Polar** |\n| $\\mathrm{CHCl_3}$ | Polares | Tetraédrica, mas com ligantes diferentes | **Polar** |\n\nRegra prática (com exceções): se o átomo central **não tem pares não ligantes** e **todos os ligantes são iguais**, a molécula tende a ser apolar.\n\n## Forças intermoleculares\n\n| Força | Entre | Intensidade relativa | Exemplos |\n|---|---|---|---|\n| **Dispersão de London** (dipolo induzido) | Todas as moléculas; única nas apolares | Em geral fraca, mas cresce com o tamanho e a superfície da molécula | $\\mathrm{H_2}$, $\\mathrm{CH_4}$, $\\mathrm{I_2}$, gases nobres |\n| **Dipolo-dipolo** (dipolo permanente) | Moléculas polares | Intermediária | $\\mathrm{HCl}$, $\\mathrm{CH_3COCH_3}$ (acetona) |\n| **Ligação de hidrogênio** | H ligado a **F, O ou N** interagindo com F, O ou N de outra molécula | A mais forte entre as forças intermoleculares comuns | $\\mathrm{H_2O}$, $\\mathrm{NH_3}$, $\\mathrm{HF}$, álcoois, ácidos carboxílicos |\n| **Íon-dipolo** | Íons e moléculas polares | Forte | $\\mathrm{Na^+}$ e $\\mathrm{Cl^-}$ dissolvidos em água |\n\nApesar do nome, a \"ligação\" de hidrogênio é uma **interação intermolecular** (também pode ocorrer dentro de uma mesma molécula grande, como nas proteínas e no DNA), muito mais fraca que uma ligação covalente.\n\n### Efeitos sobre propriedades\n\n**Pontos de ebulição**: quanto mais intensas as forças intermoleculares, mais energia é necessária para separar as moléculas e maior o ponto de ebulição.\n\n- $\\mathrm{H_2O}$ (ebulição a 100 °C) × $\\mathrm{H_2S}$ (cerca de −60 °C): a água forma ligações de hidrogênio.\n- Nos haletos de hidrogênio, o **HF** tem ponto de ebulição anormalmente alto (cerca de 20 °C) por causa das ligações de hidrogênio; de HCl a HI, o ponto de ebulição cresce com o tamanho da molécula (forças de dispersão).\n- Para moléculas apolares semelhantes, o ponto de ebulição aumenta com a massa e o tamanho: $\\mathrm{F_2}$ e $\\mathrm{Cl_2}$ são gases, $\\mathrm{Br_2}$ é líquido e $\\mathrm{I_2}$ é sólido.\n- Entre isômeros, moléculas mais **ramificadas** (menor superfície de contato) têm pontos de ebulição menores.\n\n**Solubilidade**: \"semelhante dissolve semelhante\". Substâncias polares e iônicas tendem a se dissolver em solventes polares; apolares, em apolares. Óleo (apolar) e água (polar) não se misturam.\n\n**Outros fenômenos**:\n\n- A **tensão superficial** alta da água permite que pequenos insetos caminhem sobre ela.\n- O **gelo é menos denso** que a água líquida: as ligações de hidrogênio organizam as moléculas em uma estrutura aberta. Por isso o gelo flutua e lagos congelam de cima para baixo.\n\n## Exemplo resolvido\n\nOrdene por ponto de ebulição crescente: $\\mathrm{CH_4}$, $\\mathrm{H_2O}$, $\\mathrm{HCl}$.\n\n1. $\\mathrm{CH_4}$: apolar, só dispersão → o menor.\n2. $\\mathrm{HCl}$: polar, dipolo-dipolo.\n3. $\\mathrm{H_2O}$: ligações de hidrogênio → o maior.\n\nResposta: $\\mathrm{CH_4}$ (cerca de −162 °C), $\\mathrm{HCl}$ (cerca de −85 °C), $\\mathrm{H_2O}$ (100 °C).\n\n## Erros comuns\n\n- Achar que molécula com ligações polares é sempre polar ($\\mathrm{CO_2}$ e $\\mathrm{CCl_4}$ são apolares).\n- Dizer que a fervura da água quebra ligações O–H.\n- Considerar ligação de hidrogênio qualquer interação com H (exige H ligado a F, O ou N).\n- Esquecer os pares não ligantes ao determinar a geometria.\n\n## Pontos importantes para provas\n\n- Determine a geometria pelo número de regiões eletrônicas e pares não ligantes.\n- Decida a polaridade da molécula combinando ligações e geometria.\n- Identifique o tipo de força intermolecular e compare pontos de ebulição.\n- Explique solubilidade e fenômenos como a densidade do gelo.\n\n## Em resumo\n\n- Pares de elétrons se repelem e definem a geometria molecular.\n- Polaridade molecular depende das ligações e da simetria.\n- Forças intermoleculares: dispersão, dipolo-dipolo, ligação de hidrogênio e íon-dipolo.\n- Elas determinam pontos de ebulição e solubilidade, e não se confundem com ligações químicas.",
+   "locale": "pt-BR",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 6,
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "topic_key": "quimica.ligacoes.geometria_polaridade",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
