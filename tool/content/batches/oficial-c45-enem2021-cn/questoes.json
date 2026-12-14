@@ -1,0 +1,434 @@
+[
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q091",
+  "subject": "quimica",
+  "topic_key": "439a5ca3-9680-e2a4-ee2a-964c9cf6ce7d",
+  "prompt": "No cultivo por hidroponia, são utilizadas soluções nutritivas contendo macronutrientes e micronutrientes essenciais. Além dos nutrientes, o pH é um parâmetro de extrema importância, uma vez que ele afeta a preparação da solução nutritiva e a absorção dos nutrientes pelas plantas. Para o cultivo de alface, valores de pH entre 5,5 e 6,5 são ideais para o seu desenvolvimento. As correções de pH são feitas pela adição de compostos ácidos ou básicos, mas não devem introduzir elementos nocivos às plantas. Na tabela, são apresentados alguns dados da composição da solução nutritiva de referência para esse cultivo. Também é apresentada a composição de uma solução preparada por um produtor de cultivo hidropônico.\n[Figura/quadro transcrito em texto.] Concentração em mmol/L, composição de referência (5,5 < pH < 6,5) / solução nutritiva preparada (pH = 4,3). Macronutrientes: N (NH₄⁺): 1,0 / 0,8; P (H₂PO₄⁻): 1,0 / 1,0; K⁺: 6,0 / 3,5; Ca²⁺: 4,0 / 3,0; SO₄²⁻: 2,0 / 1,0. Micronutrientes: Fe²⁺: 90 × 10⁻³ / 70 × 10⁻³; Cl⁻: - / 4,5 × 10⁻³.\nPara correção do pH da solução nutritiva preparada, esse produtor pode empregar uma solução de",
+  "options": [
+   "ácido fosfórico, H₃PO₄.",
+   "sulfato de cálcio, CaSO₄.",
+   "óxido de alumínio, Al₂O₃.",
+   "cloreto de ferro(II), FeCl₂.",
+   "hidróxido de potássio, KOH."
+  ],
+  "correct_index": 4,
+  "explanation": "O pH da solução preparada (4,3) está abaixo da faixa ideal (5,5 a 6,5), então é preciso elevá-lo, adicionando uma base. O KOH é uma base forte e fornece íons K⁺, macronutriente cuja concentração está abaixo da referência (3,5 contra 6,0 mmol/L), sem introduzir elementos nocivos (E). O H₃PO₄ é ácido e abaixaria ainda mais o pH; o CaSO₄ e o FeCl₂ não são bases e não corrigem o pH de forma adequada; o Al₂O₃ é pouco solúvel e o alumínio é nocivo às plantas.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q092",
+  "subject": "fisica",
+  "topic_key": "9ca4a4fc-b6d0-49e5-48af-b55c2d421f6e",
+  "prompt": "O sino dos ventos é composto por várias barras metálicas de mesmo material e espessura, mas de comprimentos diferentes.\n[Figura/quadro transcrito em texto.] A figura mostra um sino dos ventos com várias barras penduradas; o comprimento 1 corresponde a uma barra menor e o comprimento 2 a uma barra maior.\nConsidere f₁ e v₁, respectivamente, como a frequência fundamental e a velocidade de propagação do som emitido pela barra de menor comprimento e f₂ e v₂ são essas mesmas grandezas para o som emitido pela barra de maior comprimento.\nAs relações entre as frequências fundamentais e entre as velocidades de propagação são, respectivamente,",
+  "options": [
+   "f₁ < f₂ e v₁ < v₂.",
+   "f₁ < f₂ e v₁ = v₂.",
+   "f₁ < f₂ e v₁ > v₂.",
+   "f₁ > f₂ e v₁ = v₂.",
+   "f₁ > f₂ e v₁ > v₂."
+  ],
+  "correct_index": 3,
+  "explanation": "Em uma barra, quanto menor o comprimento, maior a frequência fundamental, então f₁ > f₂. A velocidade de propagação do som depende do meio em que a onda se propaga, e as barras são do mesmo material, de modo que v₁ = v₂ (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q093",
+  "subject": "biologia",
+  "topic_key": "43ed3c8b-df34-b1c5-af02-e9c11bb2e436",
+  "prompt": "O polvo mimético apresenta padrões cromáticos e comportamentos muito curiosos. Frequentemente, muda a orientação de seus tentáculos, assemelhando-se a alguns animais. As imagens 1, 3 e 5 apresentam polvos mimetizando, respectivamente, um peixe-linguado (2), um peixe-leão (4) e uma serpente-marinha (6).\n[Figura/quadro transcrito em texto.] As fotos mostram o polvo com o corpo e os tentáculos dispostos de modo a lembrar cada um desses três animais.\nDo ponto de vista evolutivo, a capacidade apresentada se estabeleceu porque os polvos",
+  "options": [
+   "originaram-se do mesmo ancestral que esses animais.",
+   "passaram por mutações similares a esses organismos.",
+   "observaram esses animais em seus nichos ecológicos.",
+   "resultaram de convergência adaptativa com essas espécies.",
+   "sobreviveram às pressões seletivas com esses comportamentos."
+  ],
+  "correct_index": 4,
+  "explanation": "Pela seleção natural, os polvos que apresentavam variações que os faziam parecer animais perigosos ou impalatáveis escapavam mais dos predadores, sobreviviam e deixavam mais descendentes. Assim, a característica se difundiu na população (E). Polvos e esses peixes não têm ancestral comum recente, e animais não adquirem comportamentos por observação deliberada nem por mutações iguais às de outras espécies; a convergência adaptativa ocorre entre linhagens que sofrem pressões semelhantes e não explica a imitação de outra espécie.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q095",
+  "subject": "quimica",
+  "topic_key": "cfba1629-403f-bdbf-bc3c-ecebfd0aacd3",
+  "prompt": "Os pesticidas organoclorados foram amplamente empregados na agricultura, contudo, em razão das suas elevadas toxicidades e persistências no meio ambiente, eles foram banidos. Considere a aplicação de 500 g de um pesticida organoclorado em uma cultura e que, em certas condições, o tempo de meia-vida do pesticida no solo seja de 5 anos.\nA massa do pesticida no decorrer de 35 anos será mais próxima de",
+  "options": [
+   "3,9 g.",
+   "31,2 g.",
+   "62,5 g.",
+   "125,0 g.",
+   "250,0 g."
+  ],
+  "correct_index": 0,
+  "explanation": "35 anos correspondem a 35/5 = 7 meias-vidas. A massa restante é 500 · (1/2)⁷ = 500/128 ≈ 3,9 g (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q096",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "A sequência de nucleotídeos do RNA mensageiro presentes em um gene de um fungo, constituída de sete códons, está escrita a seguir.\n[Figura/quadro transcrito em texto.] Códons 1 a 7: 1: AUG; 2: UUU; 3: GUU; 4: CAA; 5: UGU; 6: AGU; 7: UAG.\nPesquisadores submeteram a sequência a mutações independentes. Sabe-se que os códons UAG e UAA são terminais, ou seja, indicam a interrupção da tradução.\nQual mutação produzirá a menor proteína?",
+  "options": [
+   "Deleção de G no códon 3.",
+   "Substituição de C por U no códon 4.",
+   "Substituição de G por C no códon 6.",
+   "Substituição de A por G no códon 7.",
+   "Deleção dos dois primeiros nucleotídeos no códon 5."
+  ],
+  "correct_index": 1,
+  "explanation": "Substituir C por U no códon 4 transforma CAA em UAA, um códon de parada, e a tradução termina após três aminoácidos (B). A deleção dos dois primeiros nucleotídeos do códon 5 desloca a leitura e gera UAG no quinto códon, produzindo uma proteína de quatro aminoácidos. A deleção de G no códon 3 só gera parada mais adiante; a substituição no códon 6 é neutra quanto à parada, e UAG → UGG no códon 7 elimina a parada, alongando a proteína.",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q099",
+  "subject": "fisica",
+  "topic_key": "6689b539-26ec-cbd2-3809-7bb4471e4d5d",
+  "prompt": "Na cidade de São Paulo, as ilhas de calor são responsáveis pela alteração da direção do fluxo da brisa marítima que deveria atingir a região de mananciais. Mas, ao cruzar a ilha de calor, a brisa marítima agora encontra um fluxo de ar vertical, que transfere para ela energia térmica absorvida das superfícies quentes da cidade, deslocando-a para altas altitudes. Dessa maneira, há condensação e chuvas fortes no centro da cidade, em vez de na região de mananciais. A imagem apresenta os três subsistemas que trocam energia nesse fenômeno.\n[Figura/quadro transcrito em texto.] Esquema com o Sol, a ilha de calor (prédios) e a brisa marítima, que sobe ao cruzar a ilha de calor.\nNo processo de fortes chuvas no centro da cidade de São Paulo, há dois mecanismos dominantes de transferência de calor: entre o Sol e a ilha de calor, e entre a ilha de calor e a brisa marítima.\nEsses mecanismos são, respectivamente,",
+  "options": [
+   "irradiação e convecção.",
+   "irradiação e irradiação.",
+   "condução e irradiação.",
+   "convecção e irradiação.",
+   "convecção e convecção."
+  ],
+  "correct_index": 0,
+  "explanation": "Do Sol até a cidade não há meio material, de modo que a energia chega por irradiação. Entre a ilha de calor e a brisa marítima, o ar aquecido sobe e transporta energia térmica por movimento de massa de fluido, isto é, por convecção (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q101",
+  "subject": "quimica",
+  "topic_key": "a1e8b288-06e7-1b3b-2306-4e5bf4d6a5e3",
+  "prompt": "A obtenção de etanol utilizando a cana-de-açúcar envolve a fermentação dos monossacarídeos formadores da sacarose contida no melaço. Um desses formadores é a glicose (C₆H₁₂O₆), cuja fermentação produz cerca de 50 g de etanol a partir de 100 g de glicose, conforme a equação química descrita.\nC₆H₁₂O₆ → 2 CH₃CH₂OH + 2 CO₂ (fermentação alcoólica)\nEm uma condição específica de fermentação, obtém-se 80% de conversão em etanol que, após sua purificação, apresenta densidade igual a 0,80 g/mL. O melaço utilizado apresentou 50 kg de monossacarídeos na forma de glicose.\nO volume de etanol, em litro, obtido nesse processo é mais próximo de",
+  "options": [
+   "16.",
+   "20.",
+   "25.",
+   "64.",
+   "100."
+  ],
+  "correct_index": 2,
+  "explanation": "Se 100 g de glicose produzem 50 g de etanol, 50 kg produzem 25 kg. Com 80% de conversão: 0,8 · 25 = 20 kg = 20 000 g. Volume: 20 000 g ÷ 0,80 g/mL = 25 000 mL = 25 L (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q103",
+  "subject": "quimica",
+  "topic_key": "439a5ca3-9680-e2a4-ee2a-964c9cf6ce7d",
+  "prompt": "Um técnico analisou um lote de analgésicos que supostamente estava fora das especificações. A composição prevista era 100 mg de ácido acetilsalicílico por comprimido (princípio ativo, cuja estrutura é apresentada na figura), além do amido e da celulose (componentes inertes). O técnico realizou os seguintes testes:\n1) obtenção da massa do comprimido;\n2) medição da densidade do comprimido;\n3) verificação do pH com papel indicador;\n4) determinação da temperatura de fusão do comprimido;\n5) titulação com solução aquosa de NaOH.\n[Figura/quadro transcrito em texto.] A figura mostra a estrutura do ácido acetilsalicílico: um anel benzênico com um grupo carboxila (COOH) e, na posição vizinha, um grupo acetoxila (éster).\nApós a realização dos testes, o lote do medicamento foi reprovado porque a quantidade de ácido acetilsalicílico por comprimido foi de apenas 40% da esperada.\nO teste que permitiu reprovar o lote de analgésicos foi o de número",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "correct_index": 4,
+  "explanation": "Só a titulação com NaOH quantifica o ácido: o grupo carboxila reage com a base em proporção estequiométrica, e o volume gasto permite calcular a massa de ácido acetilsalicílico (E). A massa e a densidade do comprimido dependem também dos componentes inertes; o pH com papel indicador é qualitativo e a temperatura de fusão indica pureza, mas não a quantidade do princípio ativo.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q105",
+  "subject": "fisica",
+  "topic_key": "8db05a11-44d7-fc3e-8584-e0888ecae5bc",
+  "prompt": "Duas esferas carregadas com cargas iguais em módulo e sinais contrários estão ligadas por uma haste rígida isolante na forma de haltere. O sistema se movimenta sob ação da gravidade numa região que tem um campo magnético horizontal uniforme (B), da esquerda para a direita. A imagem apresenta o sistema visto de cima para baixo, no mesmo sentido da aceleração da gravidade (g) que atua na região.\n[Figura/quadro transcrito em texto.] Vista de cima: o campo B aponta para a direita; o haltere está na horizontal, com a carga positiva à esquerda e a negativa à direita; g aponta para dentro da página (o sistema se move para dentro da página).\nVisto de cima, o diagrama esquemático das forças magnéticas que atuam no sistema, no momento inicial em que as cargas penetram na região de campo magnético, está representado em",
+  "options": [
+   "Carga positiva com força para baixo (na página) e carga negativa com força para cima.",
+   "As duas cargas com força para baixo.",
+   "Forças horizontais: a carga positiva empurrada para a direita e a negativa para a esquerda (apontando uma para a outra).",
+   "As duas cargas com força para cima.",
+   "Carga positiva com força para cima e carga negativa com força para baixo."
+  ],
+  "correct_index": 0,
+  "explanation": "A velocidade das cargas aponta para dentro da página e o campo B para a direita. Para a carga positiva, F = qv × B: com x para a direita, y para cima e z para fora da página, v = −z e B = +x, então v × B = −(z × x) = −y, ou seja, para baixo na página. Para a carga negativa, a força tem sentido oposto, para cima. A força magnética é perpendicular a v e B, então não pode ser horizontal (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q106",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "A icterícia, popularmente conhecida por amarelão, é uma patologia frequente em recém-nascidos. Um bebê com icterícia neonatal não consegue metabolizar e excretar de forma eficiente a bilirrubina. Com isso, o acúmulo dessa substância deixa-o com a pele amarelada. A fototerapia é um tratamento da icterícia neonatal, que consiste na irradiação de luz no bebê. Na presença de luz, a bilirrubina é convertida no seu isômero lumirrubina que, por ser mais solúvel em água, é excretada pela bile ou pela urina. A imagem ilustra o que ocorre nesse tratamento.\n[Figura/quadro transcrito em texto.] Esquema: a bilirrubina (cadeia aberta com quatro anéis pirrólicos ligados por pontes, com dois grupos COOH), sob radiação de 400 a 500 nm, converte-se na lumirrubina (forma isomérica, com um anel adicional formado na estrutura), que é excretada na bile e na urina; a bilirrubina não é suficientemente excretada pelo recém-nascido, causando hiperbilirrubinemia.\nNa fototerapia, a luz provoca a conversão da bilirrubina no seu isômero",
+  "options": [
+   "ótico.",
+   "funcional.",
+   "de cadeia.",
+   "de posição.",
+   "geométrico."
+  ],
+  "correct_index": 2,
+  "explanation": "Bilirrubina e lumirrubina têm a mesma fórmula molecular. Na conversão, a cadeia carbônica passa de aberta para cíclica, com a formação de um novo anel, e os grupos funcionais são os mesmos. Essa mudança no tipo de cadeia caracteriza a isomeria de cadeia (C), e não a funcional, de posição, ótica ou geométrica.",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q107",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "Analisando a ficha técnica de um automóvel popular, verificam-se algumas características em relação ao seu desempenho. Considerando o mesmo automóvel em duas versões, uma delas funcionando a álcool e outra, a gasolina, tem-se os dados apresentados no quadro, em relação ao desempenho de cada motor.\n[Figura/quadro transcrito em texto.] Aceleração: motor a gasolina, de 0 a 100 km/h em 13,4 s; motor a álcool, de 0 a 100 km/h em 12,9 s. Velocidade máxima: gasolina 165 km/h; álcool 163 km/h.\nConsiderando desprezível a resistência do ar, qual versão apresenta a maior potência?",
+  "options": [
+   "Como a versão a gasolina consegue a maior aceleração, esta é a que desenvolve a maior potência.",
+   "Como a versão a gasolina atinge o maior valor de energia cinética, esta é a que desenvolve a maior potência.",
+   "Como a versão a álcool apresenta a maior taxa de variação de energia cinética, esta é a que desenvolve a maior potência.",
+   "Como ambas as versões apresentam a mesma variação de velocidade no cálculo da aceleração, a potência desenvolvida é a mesma.",
+   "Como a versão a gasolina fica com o motor trabalhando por mais tempo para atingir os 100 km/h, esta é a que desenvolve a maior potência."
+  ],
+  "correct_index": 2,
+  "explanation": "Potência é a taxa de variação da energia cinética no tempo. Ambas as versões chegam a 100 km/h (mesma variação de energia cinética), mas a de álcool faz isso em 12,9 s, menos que os 13,4 s da gasolina, portanto tem a maior taxa e a maior potência (C). A aceleração maior ou a velocidade máxima não definem a potência por si só.",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q109",
+  "subject": "fisica",
+  "topic_key": "0120a5fb-4d29-c008-0534-57054b6db281",
+  "prompt": "Cientistas da Universidade de New South Wales, na Austrália, demonstraram em 2012 que a Lei de Ohm é válida mesmo para fios finíssimos, cuja área da seção reta compreende alguns poucos átomos. A tabela apresenta as áreas e comprimentos de alguns dos fios construídos (respectivamente com as mesmas unidades de medida). Considere que a resistividade mantém-se constante para todas as geometrias (uma aproximação confirmada pelo estudo).\n[Figura/quadro transcrito em texto.] Fio, área, comprimento, resistência: Fio 1: 9, 312, R1; Fio 2: 4, 47, R2; Fio 3: 2, 54, R3; Fio 4: 1, 106, R4.\nAs resistências elétricas dos fios, em ordem crescente, são",
+  "options": [
+   "R1 < R2 < R3 < R4.",
+   "R2 < R1 < R3 < R4.",
+   "R2 < R3 < R1 < R4.",
+   "R4 < R1 < R3 < R2.",
+   "R4 < R3 < R2 < R1."
+  ],
+  "correct_index": 2,
+  "explanation": "Com resistividade constante, R é proporcional a L/A: Fio 1: 312/9 ≈ 34,7; Fio 2: 47/4 = 11,75; Fio 3: 54/2 = 27; Fio 4: 106/1 = 106. Ordem crescente: R2 < R3 < R1 < R4 (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q112",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "Os búfalos são animais considerados rústicos pelos criadores e, por isso, são deixados no campo sem controle reprodutivo. Por causa desse tipo de criação, a consanguinidade é favorecida, proporcionando o aparecimento de enfermidades, como o albinismo, defeitos cardíacos, entre outros. Separar os animais de forma adequada minimizaria a ocorrência desses problemas.\nQual procedimento biotecnológico prévio é recomendado nessa situação?",
+  "options": [
+   "Transgenia.",
+   "Terapia gênica.",
+   "Vacina de DNA.",
+   "Clonagem terapêutica.",
+   "Mapeamento genético."
+  ],
+  "correct_index": 4,
+  "explanation": "O mapeamento genético permite identificar quais animais são portadores de alelos que causam as doenças, de modo que os criadores possam separar os cruzamentos de risco e evitar a consanguinidade entre eles (E). Transgenia, terapia gênica, vacina de DNA e clonagem terapêutica modificam ou tratam organismos, mas não identificam os portadores.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q113",
+  "subject": "quimica",
+  "topic_key": "bc8d8ec6-65df-cf2e-ba21-74909000cc28",
+  "prompt": "O ciclo do cobre é um experimento didático em que o cobre metálico é utilizado como reagente de partida. Após uma sequência de reações (I, II, III, IV e V), o cobre retorna ao seu estado inicial ao final do ciclo.\n[Figura/quadro transcrito em texto.] Ciclo: Cu →(I, HNO₃) Cu(NO₃)₂ →(II, NaOH) Cu(OH)₂ →(III, aquecimento) CuO →(IV, H₂SO₄) CuSO₄ →(V, Zn, HCl) Cu.\nA reação de redução do cobre ocorre na etapa",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "correct_index": 4,
+  "explanation": "Redução é o ganho de elétrons, com diminuição do NOX. Na etapa V, o Cu²⁺ do CuSO₄ é reduzido a Cu⁰ pelo zinco, que se oxida (E). Em I, o cobre se oxida de 0 a +2; em II, III e IV, o NOX do cobre permanece +2.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q115",
+  "subject": "fisica",
+  "topic_key": "6689b539-26ec-cbd2-3809-7bb4471e4d5d",
+  "prompt": "Na montagem de uma cozinha para um restaurante, a escolha do material correto para as panelas é importante, pois a panela que conduz mais calor é capaz de cozinhar os alimentos mais rapidamente e, com isso, há economia de gás. A taxa de condução do calor depende da condutividade k do material, de sua área A, da diferença de temperatura ΔT e da espessura d do material, sendo dada pela relação ΔQ/Δt = k·A·ΔT/d. Em panelas com dois materiais, a taxa de condução é dada por ΔQ/Δt = A·ΔT/(d₁/k₁ + d₂/k₂), em que d₁ e d₂ são as espessuras dos dois materiais, e k₁ e k₂ são as condutividades de cada material. Os materiais mais comuns no mercado para panelas são o alumínio (k = 20 W/m K), o ferro (k = 8 W/m K) e o aço (k = 5 W/m K) combinado com o cobre (k = 40 W/m K).\nCompara-se uma panela de ferro, uma de alumínio e uma composta de 1/2 da espessura em cobre e 1/2 da espessura em aço, todas com a mesma espessura total e com a mesma área de fundo.\nA ordem crescente da mais econômica para a menos econômica é",
+  "options": [
+   "cobre-aço, alumínio e ferro.",
+   "alumínio, cobre-aço e ferro.",
+   "cobre-aço, ferro e alumínio.",
+   "alumínio, ferro e cobre-aço.",
+   "ferro, alumínio e cobre-aço."
+  ],
+  "correct_index": 1,
+  "explanation": "A mais econômica é a de maior taxa de condução. Com a mesma área, ΔT e espessura total d, compara-se a condutividade equivalente: alumínio, 20; ferro, 8; cobre-aço, d/(d/2/40 + d/2/5) = 1/(1/80 + 1/10) = 80/9 ≈ 8,9. Ordem da mais para a menos econômica: alumínio (20), cobre-aço (8,9) e ferro (8) (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q116",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "As águas subterrâneas têm sido contaminadas pelo uso de pesticidas na agricultura. Entre as várias substâncias usualmente encontradas, algumas são apresentadas na figura. A distinção dessas substâncias pode ser feita por meio de uma análise química qualitativa, ou seja, determinando sua presença mediante a adição de um reagente específico. O hidróxido de sódio é capaz de identificar a presença de um desses pesticidas pela reação ácido-base de Brönsted-Lowry.\n[Figura/quadro transcrito em texto.] Estruturas: I, ureia dimetilada ligada a um anel benzênico com dois átomos de cloro; II, anel de cinco membros com nitrogênios e grupo nitroimina, ligado a um anel de piridina clorado; III, dois anéis benzênicos clorados, cada um com um grupo OH (fenol), ligados por um grupo CH₂; IV, anel aromático com grupo metila ligado a uma sulfona com dois átomos de iodo; V, composto com silício, dois anéis aromáticos ligados por éter, um átomo de flúor e um grupo etoxila.\nO teste positivo será observado com o pesticida",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "correct_index": 2,
+  "explanation": "A reação ácido-base com NaOH exige uma substância com hidrogênio ácido. Em III, os grupos OH ligados diretamente ao anel aromático (fenóis), com átomos de cloro retirando elétrons, são ácidos e reagem com a base formando fenóxido (C). As demais estruturas não têm hidrogênio suficientemente ácido para reagir com o NaOH nessa condição.",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q117",
+  "subject": "quimica",
+  "topic_key": "cfba1629-403f-bdbf-bc3c-ecebfd0aacd3",
+  "prompt": "Com o aumento da população de suínos no Brasil, torna-se necessária a adoção de métodos para reduzir o potencial poluidor dos resíduos dessa agroindústria, uma vez que, comparativamente ao esgoto doméstico, os dejetos suínos são 200 vezes mais poluentes. Sendo assim, a utilização desses resíduos como matéria-prima na obtenção de combustíveis é uma alternativa que permite diversificar a matriz energética nacional, ao mesmo tempo em que parte dos recursos hídricos do país são preservados.\nO biocombustível a que se refere o texto é o",
+  "options": [
+   "etanol.",
+   "biogás.",
+   "butano.",
+   "metanol.",
+   "biodiesel."
+  ],
+  "correct_index": 1,
+  "explanation": "Dejetos animais passam por biodigestão anaeróbica, em que micro-organismos produzem biogás, mistura rica em metano, combustível renovável (B). O etanol vem da fermentação de açúcares, o biodiesel de óleos e gorduras por transesterificação, e butano e metanol não são obtidos diretamente por esse processo.",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q118",
+  "subject": "biologia",
+  "topic_key": "a5e876bb-a1a0-ac50-b91e-dfd6c32da056",
+  "prompt": "A curcumina, uma das substâncias que confere a cor alaranjada ao açafrão, pode auxiliar no combate à dengue quando adicionada à água de criadouros do mosquito transmissor. Essa substância acumula-se no intestino do inseto após ser ingerida com a água do criadouro e, quando ativada pela luz, induz a produção de espécies reativas de oxigênio que danificam de forma fatal o tecido do tubo digestório.\nA forma de combate relatada tem como atividade o(a)",
+  "options": [
+   "morte do indivíduo adulto.",
+   "redução da eclosão dos ovos.",
+   "comprometimento da metamorfose.",
+   "impedimento do desenvolvimento da larva.",
+   "repelência da forma transmissora da doença."
+  ],
+  "correct_index": 3,
+  "explanation": "O mosquito vive na água na fase de larva, quando ingere a água do criadouro com a curcumina, que se acumula no intestino e, sob luz, lesa o tubo digestório, matando a larva e impedindo seu desenvolvimento (D). O adulto não vive na água, a substância não age sobre os ovos e a morte da larva ocorre antes da metamorfose.",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q119",
+  "subject": "biologia",
+  "topic_key": "bd42bf6b-861b-f8c9-6296-37d63273b085",
+  "prompt": "Com o objetivo de identificar a melhor espécie produtora de madeira para construção (com resistência mecânica e à degradação), foram analisadas as estruturas anatômicas de cinco espécies, conforme o quadro.\n[Figura/quadro transcrito em texto.] Quadro com os tecidos analisados (Periderme/Esclerênquima; Floema/Esclerênquima; Xilema alburno; Xilema cerne). Espécie 1: + / +; + / −; +; +++. Espécie 2: + / −; + / −; +++; −. Espécie 3: ++ / −; +++ / +; +; −. Espécie 4: +++ / +; +++ / −; +; −. Espécie 5: +++ / +; +++ / +; ++; +. Legenda: (−) ausente, (+) presente em pequena quantidade, (++) presente em média quantidade, (+++) presente em grande quantidade.\nQual espécie corresponde ao objetivo proposto?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct_index": 0,
+  "explanation": "A madeira de construção vem do xilema secundário. O cerne é a parte mais interna, desativada, impregnada de substâncias que dão resistência mecânica e à degradação, e o alburno é a parte periférica, mais jovem e menos resistente. A espécie 1 tem o cerne em grande quantidade (+++) e pouco alburno (+), sendo a mais adequada (A). As espécies 2, 3 e 4 têm cerne ausente ou muito escasso.",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q120",
+  "subject": "biologia",
+  "topic_key": "bd42bf6b-861b-f8c9-6296-37d63273b085",
+  "prompt": "No outono, as folhas das árvores mudam de cor, de verde para tons de amarelo, castanho, laranja e vermelho. A cor verde das folhas deve-se ao pigmento clorofila. Nas plantas de folhas caducas, a produção de clorofila diminui e o tom verde desvanece, permitindo assim que outros pigmentos, como o caroteno, de coloração amarelo-alaranjada, e a antocianina, de tons avermelhados, passem a dominar a tonalidade das folhas. A coloração observada se dá em função da interação desses pigmentos com a radiação solar.\nConforme apresentado no espectro de absorção, as moléculas de clorofila absorvem a radiação solar nas regiões do azul e do vermelho, assim a luz refletida pelas folhas tem falta desses dois tons e as vemos na cor verde. Já as antocianinas absorvem a luz desde o azul até o verde. Nesse caso, a luz refletida pelas folhas que contêm antocianinas aparece conforme as cores complementares, ou seja, vermelho-alaranjado.\n[Figura/quadro transcrito em texto.] Espectro de absorção na região do visível (300 a 700 nm): a clorofila tem picos de absorção em torno de 430–450 nm (azul) e 650 nm (vermelho); a antocianina absorve de cerca de 400 a 600 nm, com pico em torno de 530 nm. Roda de cores complementares com as faixas: violeta (400–430 nm), azul (430–480), verde (480–560), amarelo (560–590), laranja (590–630) e vermelho (630–750).\nEm qual faixa visível os carotenos absorvem majoritariamente?",
+  "options": [
+   "Entre o violeta e o azul.",
+   "Entre o azul e o verde.",
+   "Entre o verde e o amarelo.",
+   "Entre o amarelo e o laranja.",
+   "Entre o laranja e o vermelho."
+  ],
+  "correct_index": 0,
+  "explanation": "Pelo texto, a cor percebida é a complementar da cor absorvida. O caroteno é amarelo-alaranjado, então absorve a cor complementar a essa, na região do violeta e do azul (cerca de 400 a 480 nm), como mostra a roda de cores (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q121",
+  "subject": "biologia",
+  "topic_key": "43ed3c8b-df34-b1c5-af02-e9c11bb2e436",
+  "prompt": "Entre 2014 e 2016, as regiões central e oeste da África sofreram uma grave epidemia de febre hemorrágica causada pelo vírus ebola, que se manifesta em até 21 dias após a infecção e cuja taxa de letalidade (enfermos que vão a óbito) pode chegar a 90%. Em regiões de clima tropical e subtropical, um outro vírus também pode causar febre hemorrágica: o vírus da dengue, que, embora tenha período de incubação menor (até 10 dias), apresenta taxa de letalidade abaixo de 1%.\nSegundo as informações do texto e aplicando princípios de evolução biológica às relações do tipo patógeno-hospedeiro, qual dos dois vírus infecta seres humanos há mais tempo?",
+  "options": [
+   "Ebola, pois o maior período de incubação reflete duração mais longa do processo de coevolução patógeno-hospedeiro.",
+   "Dengue, pois o menor período de incubação reflete duração mais longa do processo de coevolução patógeno-hospedeiro.",
+   "Ebola, cuja alta letalidade indica maior eficiência do vírus em parasitar seus hospedeiros, estabelecida ao longo de sua evolução.",
+   "Ebola, cujos surtos epidêmicos concentram-se no continente africano, reconhecido como berço da origem evolutiva dos seres humanos.",
+   "Dengue, cuja baixa letalidade indica maior eficiência do vírus em parasitar seus hospedeiros, estabelecida ao longo da coevolução patógeno-hospedeiro."
+  ],
+  "correct_index": 4,
+  "explanation": "Na coevolução, a relação parasita-hospedeiro tende a se tornar menos letal, pois o parasita que mata o hospedeiro depressa reduz suas chances de se transmitir. Assim, a baixa letalidade da dengue indica relação mais antiga e maior eficiência em parasitar (E). A alta letalidade do ebola sugere relação mais recente. O tempo de incubação e a localização geográfica não indicam a duração da coevolução.",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q122",
+  "subject": "biologia",
+  "topic_key": "2aebdb5a-2491-3e3a-9a33-fbf20dca5e71",
+  "prompt": "A imagem apresenta as etapas do funcionamento de uma estação individual para tratamento do esgoto residencial.\n[Figura/quadro transcrito em texto.] Etapas: 1, caixa de gordura (retém os detritos da pia e da cozinha, liberando água quase isenta de gordura); 2, caixa de passagem (recebe o que vem dos banheiros e da lavanderia, reunindo todo o esgoto residencial); 3, tanque séptico (aqui o esgoto deve ficar em repouso por um período relativamente maior que nas outras etapas); 4, caixa de inspeção (facilita a distribuição dos efluentes); 5, filtro biológico (aqui colônias de bactérias consomem a matéria orgânica); 6, cisternas (aqui, como etapa final, o sistema será tratado com cloro).\nEm qual etapa decanta-se o lodo a ser separado do esgoto residencial?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "correct_index": 2,
+  "explanation": "A decantação do lodo ocorre quando o esgoto fica em repouso, para que os sólidos mais densos se depositem no fundo. Isso acontece no tanque séptico, etapa 3 (C). A caixa de gordura retém gordura, a de passagem reúne o esgoto, o filtro biológico degrada a matéria orgânica e a cisterna recebe o cloro.",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q123",
+  "subject": "biologia",
+  "topic_key": "bd42bf6b-861b-f8c9-6296-37d63273b085",
+  "prompt": "O plantio por estaquia é um método de propagação de plantas no qual partes de uma espécime são colocadas no solo para produzir novas gerações. Na floricultura, é comum utilizar o caule das roseiras para estaquia, pois a propagação da planta é positiva em razão da aplicação de auxinas na porção inferior do caule.\nA utilização de auxinas no método de estaquia das roseiras contribui para",
+  "options": [
+   "floração da planta.",
+   "produção de gemas laterais.",
+   "formação de folhas maiores.",
+   "formação de raízes adventícias.",
+   "produção de compostos energéticos."
+  ],
+  "correct_index": 3,
+  "explanation": "A auxina é um hormônio vegetal que estimula a formação de raízes adventícias na base da estaca, permitindo que ela se enraíze e dê origem a uma nova planta (D). Floração e outros processos não dependem da aplicação de auxina na base da estaca.",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q124",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "O emprego de células de combustível a hidrogênio pode ser uma tecnologia adequada ao transporte automotivo. O quadro apresenta características de cinco tecnologias mais proeminentes de células de combustível.\n[Figura/quadro transcrito em texto.] Tipo, temperatura operacional (°C), eletrólito, semirreações: AFC, 90–100, hidróxido de potássio aquoso, H₂ + 2 OH⁻ → 2 H₂O + 2 e⁻ e 1/2 O₂ + H₂O + 2 e⁻ → 2 OH⁻; MSFC, 600–1 000, carbonatos de lítio, sódio e/ou potássio fundidos, H₂ + CO₃²⁻ → H₂O + CO₂ + 2 e⁻ e 1/2 O₂ + CO₂ + 2 e⁻ → CO₃²⁻; PEM, 60–100, ácido poliperfluorossulfônico sólido, H₂ → 2 H⁺ + 2 e⁻ e 1/2 O₂ + 2 H⁺ + 2 e⁻ → H₂O; PAFC, 175–200, ácido fosfórico líquido (mesmas semirreações da PEM); SOFC, 600–1 000, óxido de zircônio(IV) sólido (mesmas semirreações da PEM).\nTestes operacionais com esses tipos de células têm indicado que as melhores alternativas para veículos são as que operam em baixos níveis de energia térmica, são formadas por membranas de eletrólitos poliméricos e ocorrem em meio ácido.\nA tecnologia testada mais adequada para o emprego em veículos automotivos é a célula de combustível",
+  "options": [
+   "AFC.",
+   "MSFC.",
+   "PEM.",
+   "PAFC.",
+   "SOFC."
+  ],
+  "correct_index": 2,
+  "explanation": "Os critérios são baixa temperatura, eletrólito polimérico (membrana) e meio ácido. A PEM opera a 60–100 °C, tem eletrólito polimérico sólido (ácido poliperfluorossulfônico) e semirreações com H⁺, isto é, meio ácido (C). A AFC é em meio básico, a MSFC e a SOFC operam a 600–1 000 °C e a PAFC usa ácido fosfórico líquido, não polimérico.",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q130",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "Com o objetivo de proporcionar aroma e sabor a diversos alimentos, a indústria alimentícia utiliza flavorizantes. Em geral, essas substâncias são ésteres, como as apresentadas no quadro.\n[Figura/quadro transcrito em texto.] Nome, fórmula e aroma: benzoato de metila, C₆H₅CO₂CH₃, kiwi; acetato de isoamila, CH₃CO₂(CH₂)₂CH(CH₃)₂, banana; acetato de benzila, CH₃CO₂CH₂C₆H₅, pêssego; propanoato de isobutila, CH₃CH₂CO₂CH₂CH(CH₃)₂, rum; antranilato de metila, C₆H₄NH₂CO₂CH₃, uva.\nO aroma do flavorizante derivado do ácido etanoico e que apresenta cadeia carbônica saturada é de",
+  "options": [
+   "kiwi.",
+   "banana.",
+   "pêssego.",
+   "rum.",
+   "uva."
+  ],
+  "correct_index": 1,
+  "explanation": "Os derivados do ácido etanoico (acético) são os acetatos: o de isoamila (banana) e o de benzila (pêssego). O acetato de benzila tem anel aromático, ou seja, cadeia insaturada, enquanto o de isoamila tem cadeia alifática saturada, o que corresponde ao aroma de banana (B). O propanoato vem do ácido propanoico, e o benzoato e o antranilato têm anel aromático.",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q133",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "O quadro lista alguns dispositivos eletrônicos que estão presentes no dia a dia, bem como a faixa de força eletromotriz necessária ao seu funcionamento.\n[Figura/quadro transcrito em texto.] Dispositivo, faixa de força eletromotriz (V): I, relógio de parede, 1,2 a 1,5; II, celular, 3,5 a 3,8; III, câmera digital, 7,5 a 7,8; IV, carrinho de controle remoto, 10,5 a 10,9; V, notebook/laptop, 19,5 a 20,0.\nConsidere que uma bateria é construída pela associação em série de três pilhas de lítio-iodo, nas condições-padrão, conforme as semiequações de redução apresentadas.\nI₂ + 2 e⁻ → 2 I⁻, E° = +0,54 V\nLi⁺ + e⁻ → Li, E° = −3,05 V\nEssa bateria é adequada para o funcionamento de qual dispositivo eletrônico?",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "correct_index": 3,
+  "explanation": "Em cada pilha, o iodo (maior E°) se reduz e o lítio se oxida: ΔE° = 0,54 − (−3,05) = 3,59 V. Em série, as três pilhas somam 3 × 3,59 = 10,77 V, que está na faixa de 10,5 a 10,9 V, a do carrinho de controle remoto, dispositivo IV (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2021-D2-CD7-Q134",
+  "subject": "fisica",
+  "topic_key": "6689b539-26ec-cbd2-3809-7bb4471e4d5d",
+  "prompt": "O alcoolômetro Gay Lussac é um instrumento destinado a medir o teor de álcool, em porcentagem de volume (v/v), de soluções de água e álcool na faixa de 0 °GL a 100 °GL, com divisões de 0,1 °GL. A concepção do alcoolômetro se baseia no princípio de flutuabilidade de Arquimedes, semelhante ao funcionamento de um densímetro. A escala do instrumento é aferida a 20 °C, sendo necessária a correção da medida, caso a temperatura da solução não esteja na temperatura de aferição. É apresentada parte da tabela de correção de um alcoolômetro, com a temperatura.\n[Figura/quadro transcrito em texto.] Tabela de correção do alcoolômetro com temperatura 20 °C. Para a leitura de 35 °GL, em função da temperatura (20, 21, 22, 23, 24 e 25 °C): 35,0; 34,6; 34,2; 33,8; 33,4; 33,0. Para 36 °GL: 36,0; 35,6; 35,2; 34,8; 34,4; 34,0.\nÉ necessária a correção da medida do instrumento, pois um aumento na temperatura promove o(a)",
+  "options": [
+   "aumento da dissociação da água.",
+   "aumento da densidade da água e do álcool.",
+   "mudança do volume dos materiais por dilatação.",
+   "aumento da concentração de álcool durante a medida.",
+   "alteração das propriedades químicas da mistura álcool e água."
+  ],
+  "correct_index": 2,
+  "explanation": "Com o aumento da temperatura, a água, o álcool e o próprio instrumento se dilatam, mudando o volume e, portanto, a densidade da mistura, o que altera a flutuação e a leitura do alcoolômetro (C). A dilatação reduz, e não aumenta, a densidade; a concentração e as propriedades químicas da mistura não mudam apenas com a temperatura.",
+  "k": "C"
+ }
+]
