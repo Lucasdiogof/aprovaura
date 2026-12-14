@@ -1,0 +1,5273 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "F-quimica-01",
+ "frente": "flashcards-quimica",
+ "produced_by": "claude",
+ "produced_at": "2026-12-14T12:00:00-03:00",
+ "records": [
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f300eda1-0001",
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que estuda a Química?",
+   "back_md": "A composição, as propriedades e as transformações da matéria e da energia envolvida.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "definicao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f300eda1-0002",
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é matéria?",
+   "back_md": "Tudo o que tem massa e ocupa lugar no espaço.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "materia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f300eda1-0003",
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "subject": "quimica",
+   "kind": "comparacao",
+   "front_md": "Qual a diferença entre substância simples e composta?",
+   "back_md": "A simples é formada por átomos de um só elemento. A composta, por átomos de elementos diferentes.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "substancias"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f300eda1-0004",
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "subject": "quimica",
+   "kind": "comparacao",
+   "front_md": "Qual a diferença entre mistura homogênea e heterogênea?",
+   "back_md": "A homogênea tem uma só fase. A heterogênea tem duas ou mais fases visíveis.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "misturas"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f300eda1-0005",
+   "catalog_node_id": "f300eda1-d4f6-43d8-829f-29bf66347eae",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais são os estados físicos da matéria mais comuns?",
+   "back_md": "Sólido, líquido e gasoso.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "estados"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.2: Phases and Classification of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 1.3: Physical and Chemical Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-44ae7326-0001",
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é o átomo?",
+   "back_md": "A menor unidade de um elemento químico que conserva suas propriedades, formado por núcleo e eletrosfera.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "atomo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-44ae7326-0002",
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é número atômico?",
+   "back_md": "O número de prótons no núcleo de um átomo, representado por Z.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "numero-atomico"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-44ae7326-0003",
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "subject": "quimica",
+   "kind": "formula",
+   "front_md": "Como se calcula o número de massa?",
+   "back_md": "A = Z + N, em que Z é o número de prótons e N, o de nêutrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "massa"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-44ae7326-0004",
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um elemento químico?",
+   "back_md": "Conjunto de átomos com o mesmo número atômico.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "elemento"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-44ae7326-0005",
+   "catalog_node_id": "44ae7326-6451-4558-928a-c1c21eeb68ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Onde ficam as partículas do átomo?",
+   "back_md": "Prótons e nêutrons no núcleo. Elétrons na eletrosfera.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "particulas"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f7d3367f-0001",
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual a carga elétrica do próton?",
+   "back_md": "Positiva, de valor igual e sinal oposto ao do elétron.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "carga"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f7d3367f-0002",
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Onde se encontram os prótons?",
+   "back_md": "No núcleo do átomo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "local"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f7d3367f-0003",
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que define o elemento químico pelo número de prótons?",
+   "back_md": "O número de prótons é o número atômico e identifica o elemento.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "identidade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f7d3367f-0004",
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual a massa relativa aproximada do próton?",
+   "back_md": "Cerca de uma unidade de massa atômica.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "massa"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-f7d3367f-0005",
+   "catalog_node_id": "f7d3367f-0ede-4557-b30c-9ff239249e46",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Em um átomo neutro, qual a relação entre prótons e elétrons?",
+   "back_md": "O número de prótons é igual ao de elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "neutro"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-923a07a3-0001",
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual a carga elétrica do nêutron?",
+   "back_md": "Nula, é uma partícula sem carga.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "carga"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-923a07a3-0002",
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "subject": "quimica",
+   "kind": "pergunta_resposta",
+   "front_md": "Quem descobriu o nêutron, em 1932?",
+   "back_md": "James Chadwick.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "chadwick"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-923a07a3-0003",
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "subject": "quimica",
+   "kind": "formula",
+   "front_md": "Como obter o número de nêutrons?",
+   "back_md": "N = A − Z, ou seja, número de massa menos número atômico.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "calculo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-923a07a3-0004",
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que função os nêutrons têm no núcleo?",
+   "back_md": "Contribuem para a massa e para a estabilidade do núcleo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "estabilidade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-923a07a3-0005",
+   "catalog_node_id": "923a07a3-fe07-459f-bb12-d7487ee924ee",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos nêutrons tem o carbono-12?",
+   "back_md": "Seis, pois A = 12 e Z = 6.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "carbono"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 21.1: Nuclear Structure and Stability.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8c2a2d8d-0001",
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual a carga elétrica do elétron?",
+   "back_md": "Negativa.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "carga"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8c2a2d8d-0002",
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "subject": "quimica",
+   "kind": "pergunta_resposta",
+   "front_md": "Quem descobriu o elétron, em 1897?",
+   "back_md": "J. J. Thomson.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "thomson"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8c2a2d8d-0003",
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Onde ficam os elétrons?",
+   "back_md": "Na eletrosfera, ao redor do núcleo.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "local"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8c2a2d8d-0004",
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são elétrons de valência?",
+   "back_md": "Os elétrons da camada mais externa, que participam das ligações.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "valencia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8c2a2d8d-0005",
+   "catalog_node_id": "8c2a2d8d-fbff-4b4a-8010-a79227baf853",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como a massa do elétron se compara à do próton?",
+   "back_md": "É muito menor, cerca de duas mil vezes menor.",
+   "level": "intermediario",
+   "categories": [
+    "vestibular"
+   ],
+   "tags": [
+    "massa"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7ff92853-0001",
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um cátion?",
+   "back_md": "Íon de carga positiva, formado quando um átomo perde elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "cation"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7ff92853-0002",
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um ânion?",
+   "back_md": "Íon de carga negativa, formado quando um átomo ganha elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "anion"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7ff92853-0003",
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos prótons e elétrons tem o íon Na com carga 1+, sabendo que Z = 11?",
+   "back_md": "11 prótons e 10 elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "sodio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7ff92853-0004",
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais metais costumam formar cátions?",
+   "back_md": "Os metais, que tendem a perder elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "metais"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7ff92853-0005",
+   "catalog_node_id": "7ff92853-53ea-456f-81d2-d266d9a2cb74",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que tipo de íon os halogênios costumam formar?",
+   "back_md": "Ânions com carga 1−.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "halogenios"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.1: Ionic Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-4523e44f-0001",
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são isótopos?",
+   "back_md": "Átomos do mesmo elemento, com o mesmo número atômico e diferente número de massa.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "isotopos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-4523e44f-0002",
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que exemplo de isótopos tem o hidrogênio?",
+   "back_md": "Prótio, deutério e trítio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "hidrogenio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-4523e44f-0003",
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são isóbaros?",
+   "back_md": "Átomos de elementos diferentes com o mesmo número de massa.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "isobaros"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-4523e44f-0004",
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são isótonos?",
+   "back_md": "Átomos de elementos diferentes com o mesmo número de nêutrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "isotonos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-4523e44f-0005",
+   "catalog_node_id": "4523e44f-8897-4776-a810-64248b111623",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Para que serve o carbono-14?",
+   "back_md": "Para datação de materiais orgânicos antigos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "c14"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.3: Atomic Structure and Symbolism.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Compendium of Chemical Terminology (Gold Book): isotopes",
+     "citation": "Verbete 'isotopes'.",
+     "url": "https://goldbook.iupac.org/terms/view/I03331",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; definicao conferida: nuclideos com mesmo numero atomico e numeros de massa diferentes"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-9f2e679d-0001",
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são modelos atômicos?",
+   "back_md": "Representações teóricas que explicam a estrutura do átomo e que mudaram ao longo da história.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "modelos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-9f2e679d-0002",
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual a ordem cronológica dos modelos atômicos clássicos?",
+   "back_md": "Dalton, Thomson, Rutherford e Bohr.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ordem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-9f2e679d-0003",
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Por que os modelos atômicos são revistos?",
+   "back_md": "Porque novos experimentos mostram fenômenos que os modelos anteriores não explicam.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "revisao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-9f2e679d-0004",
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é o modelo atômico atual?",
+   "back_md": "O modelo quântico, com orbitais e probabilidade de encontrar os elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "atual"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-9f2e679d-0005",
+   "catalog_node_id": "9f2e679d-ca9c-49b8-b8a6-c2f1dcec5517",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um orbital?",
+   "back_md": "A região do espaço com maior probabilidade de encontrar um elétron.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "orbital"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1d7027f0-0001",
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como Dalton imaginou o átomo?",
+   "back_md": "Como uma esfera maciça, indivisível e indestrutível, a bola de bilhar.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "bola"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1d7027f0-0002",
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que ideia de Dalton diz que átomos de um elemento são iguais entre si?",
+   "back_md": "Átomos do mesmo elemento têm as mesmas propriedades e a mesma massa.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "iguais"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1d7027f0-0003",
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que acontece nas reações químicas, segundo Dalton?",
+   "back_md": "Rearranjo de átomos, sem que eles sejam criados ou destruídos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "reacoes"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1d7027f0-0004",
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Em que século Dalton propôs seu modelo?",
+   "back_md": "No início do século XIX.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "seculo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1d7027f0-0005",
+   "catalog_node_id": "1d7027f0-9cb2-46bc-a969-71fb69e1c2c5",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que o modelo de Dalton não explicava?",
+   "back_md": "A existência de partículas menores que o átomo e a eletricidade.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "limite"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.1: Early Ideas in Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-a6800379-0001",
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como Thomson descreveu o átomo?",
+   "back_md": "Como uma esfera positiva com elétrons incrustados, o pudim de passas.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "pudim"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-a6800379-0002",
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que experimento levou ao modelo de Thomson?",
+   "back_md": "Os raios catódicos, que revelaram partículas negativas.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "catodicos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-a6800379-0003",
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que o modelo de Thomson explicava?",
+   "back_md": "A existência de elétrons e a neutralidade do átomo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "explica"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-a6800379-0004",
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que o modelo de Thomson não explicava?",
+   "back_md": "A existência do núcleo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "limite"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-a6800379-0005",
+   "catalog_node_id": "a6800379-be79-4f16-a0d5-9f741c728963",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual característica do átomo de Thomson tinha carga positiva?",
+   "back_md": "A esfera maciça que continha os elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "carga"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-732824ff-0001",
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que experimento Rutherford realizou?",
+   "back_md": "Bombardeou uma fina lâmina de ouro com partículas alfa e observou como elas se desviavam.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ouro"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-732824ff-0002",
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que conclusão veio do fato de a maioria das partículas alfa atravessar a lâmina?",
+   "back_md": "O átomo tem grandes espaços vazios.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "vazio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-732824ff-0003",
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que as partículas que se desviavam mostraram?",
+   "back_md": "A existência de um núcleo pequeno, denso e positivo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "nucleo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-732824ff-0004",
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como é o modelo de Rutherford?",
+   "back_md": "Um núcleo central com elétrons girando ao redor, como o sistema solar.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "planetario"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-732824ff-0005",
+   "catalog_node_id": "732824ff-da40-4a2a-9f16-44c5274ba4b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que limitação o modelo de Rutherford tinha?",
+   "back_md": "Não explicava por que os elétrons não cairiam no núcleo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "limite"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.2: Evolution of Atomic Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8dabaafe-0001",
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que propôs Bohr?",
+   "back_md": "Elétrons em órbitas circulares com energias definidas, chamadas camadas ou níveis.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "bohr"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8dabaafe-0002",
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que acontece quando um elétron salta para um nível mais energético?",
+   "back_md": "Ele absorve energia.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "absorcao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8dabaafe-0003",
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que acontece quando um elétron retorna a um nível de menor energia?",
+   "back_md": "Emite energia, na forma de luz.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "emissao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8dabaafe-0004",
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que explica o teste da chama?",
+   "back_md": "A emissão de luz de cores características, pelos elétrons que voltam a níveis mais baixos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "chama"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8dabaafe-0005",
+   "catalog_node_id": "8dabaafe-27a9-467e-907c-7ed9aa0236b8",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que limitação o modelo de Bohr tinha?",
+   "back_md": "Explicava bem o hidrogênio, mas não átomos com mais elétrons.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "limite"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.2: The Bohr Model.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.3: Development of Quantum Theory.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1e5c5853-0001",
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como os elementos estão organizados na tabela periódica atual?",
+   "back_md": "Em ordem crescente de número atômico.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ordem"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1e5c5853-0002",
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos grupos e períodos tem a tabela periódica atual?",
+   "back_md": "Dezoito grupos (famílias) e sete períodos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "estrutura"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1e5c5853-0003",
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "subject": "quimica",
+   "kind": "pergunta_resposta",
+   "front_md": "Quem propôs uma tabela periódica organizada por massa atômica e previu elementos?",
+   "back_md": "Dmitri Mendeleev.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "mendeleev"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1e5c5853-0004",
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são elementos representativos?",
+   "back_md": "Elementos dos grupos 1, 2 e 13 a 18.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "representativos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1e5c5853-0005",
+   "catalog_node_id": "1e5c5853-82d6-4cde-abe8-bec5089a6d5a",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são elementos de transição?",
+   "back_md": "Elementos dos grupos 3 a 12.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "transicao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "IUPAC — Periodic Table of Elements",
+     "citation": "Página oficial da tabela periódica da IUPAC (versão de 4 de maio de 2022, segundo a página).",
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "type": "site_oficial",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; conferidos titulo, data da versao indicada no corpo da pagina e mencao aos elementos 113, 115, 117 e 118"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0017fec-0001",
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um período da tabela periódica?",
+   "back_md": "Cada linha horizontal, que indica o número de camadas eletrônicas dos átomos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "periodo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0017fec-0002",
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos períodos tem a tabela?",
+   "back_md": "Sete.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "numero"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0017fec-0003",
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que os elementos de um mesmo período têm em comum?",
+   "back_md": "O mesmo número de camadas eletrônicas.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "camadas"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0017fec-0004",
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como varia o número atômico ao longo de um período?",
+   "back_md": "Aumenta da esquerda para a direita.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "variacao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0017fec-0005",
+   "catalog_node_id": "e0017fec-c1a0-44a2-9501-073e14904f77",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Onde ficam os lantanídeos e os actinídeos?",
+   "back_md": "Em duas linhas separadas, abaixo do corpo principal da tabela.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "lantanideos"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-2880a5d7-0001",
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é uma família ou grupo?",
+   "back_md": "Cada coluna vertical da tabela, com elementos de propriedades químicas semelhantes.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "familia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-2880a5d7-0002",
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que os elementos de um mesmo grupo têm em comum?",
+   "back_md": "O mesmo número de elétrons de valência, nos grupos representativos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "valencia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-2880a5d7-0003",
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como se chama o grupo 1, sem o hidrogênio?",
+   "back_md": "Metais alcalinos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "g1"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-2880a5d7-0004",
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como se chama o grupo 2?",
+   "back_md": "Metais alcalinoterrosos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "g2"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-2880a5d7-0005",
+   "catalog_node_id": "2880a5d7-04f0-4587-8c21-6225dba9a778",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais são os grupos de calcogênios e halogênios?",
+   "back_md": "Calcogênios, grupo 16. Halogênios, grupo 17.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "g16"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 2.5: The Periodic Table.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.4: Electronic Structure of Atoms (Electron Configurations).",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-db4c138e-0001",
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais propriedades marcam os metais?",
+   "back_md": "Brilho, condutividade elétrica e térmica, maleabilidade e ductilidade.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "metais"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-db4c138e-0002",
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais propriedades marcam os ametais?",
+   "back_md": "Em geral não conduzem eletricidade, são quebradiços e podem ser gasosos ou sólidos opacos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ametais"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-db4c138e-0003",
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que são semimetais?",
+   "back_md": "Elementos de propriedades intermediárias entre metais e ametais, como o silício.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "semimetais"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-db4c138e-0004",
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual metal é líquido à temperatura ambiente?",
+   "back_md": "O mercúrio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "mercurio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-db4c138e-0005",
+   "catalog_node_id": "db4c138e-2f1d-4b62-9c05-772bbfcd8a7e",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que elemento é um ametal e conduz eletricidade na forma de grafite?",
+   "back_md": "O carbono.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "grafite"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.5: The Solid State of Matter.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-61b08c3e-0001",
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais são os gases nobres?",
+   "back_md": "Hélio, neônio, argônio, criptônio, xenônio e radônio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "lista"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-61b08c3e-0002",
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Em que grupo ficam os gases nobres?",
+   "back_md": "Grupo 18.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "grupo"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-61b08c3e-0003",
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Por que os gases nobres são pouco reativos?",
+   "back_md": "Porque têm a camada de valência completa, o que lhes dá estabilidade.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "estabilidade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-61b08c3e-0004",
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos elétrons de valência tem o hélio?",
+   "back_md": "Dois, e é a exceção entre os gases nobres.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "helio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-61b08c3e-0005",
+   "catalog_node_id": "61b08c3e-7325-4199-9fb1-3b1a891d2b5b",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que uso se faz do hélio?",
+   "back_md": "Balões, mergulho e refrigeração, por exemplo.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "uso"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.12: Occurrence, Preparation, and Properties of the Noble Gases.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.3: Lewis Symbols and Structures.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8388a421-0001",
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais elementos formam os metais alcalinos?",
+   "back_md": "Lítio, sódio, potássio, rubídio, césio e frâncio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "lista"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8388a421-0002",
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos elétrons de valência têm os alcalinos?",
+   "back_md": "Um.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "valencia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8388a421-0003",
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que carga os alcalinos costumam formar?",
+   "back_md": "Cátions com carga 1+.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "carga"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8388a421-0004",
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como os alcalinos reagem com a água?",
+   "back_md": "De forma violenta, formando hidróxidos e liberando hidrogênio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "agua"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-8388a421-0005",
+   "catalog_node_id": "8388a421-a787-4bf0-9e15-fee32a78e884",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como se guarda o sódio metálico?",
+   "back_md": "Em óleo, para evitar o contato com o ar e a umidade.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "armazenamento"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.1: Periodicity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.2: Occurrence and Preparation of the Representative Metals.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7a0bf96c-0001",
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais elementos formam os halogênios?",
+   "back_md": "Flúor, cloro, bromo, iodo e astato.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "lista"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7a0bf96c-0002",
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quantos elétrons de valência têm os halogênios?",
+   "back_md": "Sete.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "valencia"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7a0bf96c-0003",
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual o estado físico do cloro, do bromo e do iodo à temperatura ambiente?",
+   "back_md": "Cloro, gás. Bromo, líquido. Iodo, sólido.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "estados"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7a0bf96c-0004",
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual o halogênio mais eletronegativo?",
+   "back_md": "O flúor.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "fluor"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-7a0bf96c-0005",
+   "catalog_node_id": "7a0bf96c-65fd-4af6-b8c1-a69d0f51b0a3",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que íon os halogênios costumam formar?",
+   "back_md": "Ânions com carga 1−, chamados haletos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "anions"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 18.11: Occurrence, Preparation, and Properties of Halogens.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0d8da54-0001",
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é raio atômico e como ele varia no grupo?",
+   "back_md": "É o tamanho do átomo. Aumenta de cima para baixo em um grupo, pelo acréscimo de camadas.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "raio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0d8da54-0002",
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é energia de ionização?",
+   "back_md": "A energia mínima para remover um elétron de um átomo isolado, no estado gasoso.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ionizacao"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0d8da54-0003",
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é eletronegatividade?",
+   "back_md": "A tendência de um átomo de atrair elétrons em uma ligação.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "eletronegatividade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0d8da54-0004",
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "subject": "quimica",
+   "kind": "comparacao",
+   "front_md": "Como variam a eletronegatividade e a energia de ionização na tabela?",
+   "back_md": "Aumentam da esquerda para a direita nos períodos e de baixo para cima nos grupos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "tendencias"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-e0d8da54-0005",
+   "catalog_node_id": "e0d8da54-8dd1-478e-98ed-1c168d697958",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é afinidade eletrônica?",
+   "back_md": "A energia liberada quando um átomo isolado, no estado gasoso, recebe um elétron.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "afinidade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 6.5: Periodic Variations in Element Properties.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.2: Covalent Bonding.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0001",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é a regra do octeto?",
+   "back_md": "Átomos tendem a ficar com oito elétrons na camada de valência, como os gases nobres.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "octeto"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0002",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é ligação iônica?",
+   "back_md": "Ligação por transferência de elétrons, entre metal e ametal, que forma íons de cargas opostas.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "ionica"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0003",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é ligação covalente?",
+   "back_md": "Ligação por compartilhamento de pares de elétrons, em geral entre ametais.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "covalente"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0004",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é ligação metálica?",
+   "back_md": "Ligação entre átomos de metais, com elétrons livres que formam uma nuvem eletrônica.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "metalica"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0005",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Que propriedades têm os compostos iônicos?",
+   "back_md": "Sólidos, com alto ponto de fusão, que conduzem eletricidade quando fundidos ou dissolvidos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "propriedades"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0006",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é a polaridade de uma molécula?",
+   "back_md": "A distribuição de cargas que depende da diferença de eletronegatividade e da geometria.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "polaridade"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0007",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quais são as principais forças intermoleculares?",
+   "back_md": "Dipolo induzido, dipolo permanente e ligação de hidrogênio.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "intermoleculares"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-806021ed-0008",
+   "catalog_node_id": "806021ed-dee3-457f-94b5-a8e94e8b51aa",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Quando ocorre a ligação de hidrogênio?",
+   "back_md": "Quando o hidrogênio se liga a flúor, oxigênio ou nitrogênio e interage com outro átomo desses.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "hidrogenio"
+   ],
+   "references": [
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 7.6: Molecular Structure and Polarity.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    },
+    {
+     "source": "OpenStax — Chemistry 2e (Flowers, Theopold, Langley, Robinson et al.), livro aberto",
+     "citation": "Seção 10.1: Intermolecular Forces.",
+     "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+     "type": "livro",
+     "verified": "verificada",
+     "verificacao": {
+      "data": "2026-12-12",
+      "metodo": "webfetch",
+      "situacao": "verificada",
+      "nota": "pagina aberta; titulo e subtitulos da secao conferidos (cobrem o tema da ficha); afirmacoes especificas da ficha nao foram conferidas linha a linha contra a fonte"
+     }
+    }
+   ],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0001",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é um mol?",
+   "back_md": "A quantidade de matéria que contém 6,02 vezes dez elevado a 23 entidades.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "mol"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0002",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual é o valor da constante de Avogadro?",
+   "back_md": "Aproximadamente 6,02 vezes dez elevado a 23 por mol.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "avogadro"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0003",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "formula",
+   "front_md": "Como calcular a quantidade de matéria a partir da massa?",
+   "back_md": "n = m dividido por M, em que m é a massa e M, a massa molar.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "quantidade-materia"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0004",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Qual o volume molar de um gás nas CNTP?",
+   "back_md": "Cerca de 22,7 litros por mol, em 1 bar e 0 grau Celsius, ou 22,4 litros em 1 atmosfera.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "volume-molar"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0005",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é massa molar?",
+   "back_md": "A massa de um mol de entidades, em gramas por mol, numericamente igual à massa atômica ou molecular.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "massa-molar"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0006",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que diz a lei de Lavoisier?",
+   "back_md": "Em um sistema fechado, a massa total antes e depois da reação é a mesma.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "lavoisier"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0007",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que diz a lei de Proust?",
+   "back_md": "Uma substância tem proporção constante entre as massas dos seus elementos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "proust"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0008",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é o reagente limitante?",
+   "back_md": "O reagente que se esgota primeiro e determina a quantidade de produto formado.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "limitante"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0009",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é rendimento de uma reação?",
+   "back_md": "A razão entre a quantidade obtida e a quantidade teórica, em percentual.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "rendimento"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0010",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "O que é balancear uma equação química?",
+   "back_md": "Ajustar os coeficientes para que o número de átomos de cada elemento seja igual nos dois lados.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "balanceamento"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  },
+  {
+   "record_type": "flashcard",
+   "id": "FC-quimica-1694b662-0011",
+   "catalog_node_id": "1694b662-d892-4687-8727-9f74c2715b11",
+   "subject": "quimica",
+   "kind": "conceito",
+   "front_md": "Como os coeficientes de uma equação se relacionam com a proporção entre mols?",
+   "back_md": "Indicam a proporção de mols entre reagentes e produtos.",
+   "level": "intermediario",
+   "categories": [
+    "enem",
+    "vestibular"
+   ],
+   "tags": [
+    "coeficientes"
+   ],
+   "references": [],
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false,
+   "version": 1
+  }
+ ]
+}
