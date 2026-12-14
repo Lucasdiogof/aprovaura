@@ -1,0 +1,682 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-arquitetura_computadores-01",
+ "frente": "teoria-arquitetura-computadores",
+ "produced_by": "claude",
+ "produced_at": "2026-12-13T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0001",
+   "slug": "bd-modelo-entidade-relacionamento",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Modelo entidade-relacionamento",
+   "body_md": "## Modelo entidade-relacionamento\n\nO **modelo entidade-relacionamento (MER)** foi proposto por Peter Chen em artigo de 1976, publicado na ACM Transactions on Database Systems. Segundo o resumo do próprio artigo, ele visa unificar visões de dados dos modelos de rede, relacional e de conjunto de entidades, adotando a visão de que o mundo real é formado por entidades e relacionamentos. É a técnica clássica de **modelagem conceitual**, anterior ao modelo lógico (relacional) e ao físico (tabelas, índices, armazenamento).\n\n## Elementos\n\n- **Entidade:** coisa de interesse do domínio (Aluno, Curso).\n- **Atributo:** propriedade da entidade. Pode ser **simples**, **composto** (endereço dividido em partes), **multivalorado** (telefones) ou **derivado** (idade, calculada a partir da data de nascimento). O **identificador** distingue cada ocorrência.\n- **Relacionamento:** associação entre entidades (Aluno se matricula em Curso).\n- **Cardinalidade:** quantas ocorrências se associam: 1:1, 1:N ou N:N.\n- **Participação:** total (obrigatória) ou parcial (opcional).\n- **Entidade fraca:** depende de outra para ser identificada (Dependente de Funcionário).\n- **Generalização e especialização:** hierarquia de tipos (Pessoa, com Aluno e Professor), também chamada de modelo ER estendido.\n\n## Do modelo conceitual ao relacional\n\n1. Cada entidade forte vira uma **tabela**, com o identificador como chave primária.\n2. Relacionamento **1:N**: a chave da entidade do lado 1 vira **chave estrangeira** na tabela do lado N.\n3. Relacionamento **N:N**: gera uma **tabela associativa**, cuja chave é composta pelas chaves das duas entidades, com os atributos do próprio relacionamento.\n4. Atributo multivalorado vira uma tabela própria.\n5. Entidade fraca recebe como parte da chave a chave da entidade forte.\n\n## Exemplo original\n\n```sql\nCREATE TABLE aluno (id INTEGER PRIMARY KEY, nome TEXT NOT NULL);\nCREATE TABLE curso (id INTEGER PRIMARY KEY, nome TEXT NOT NULL);\nCREATE TABLE matricula (\n  aluno_id INTEGER REFERENCES aluno(id),\n  curso_id INTEGER REFERENCES curso(id),\n  nota INTEGER,\n  PRIMARY KEY (aluno_id, curso_id)\n);\n```\n\nAluno e Curso têm relacionamento N:N (um aluno cursa vários cursos, e um curso tem vários alunos). A tabela matricula materializa o relacionamento e guarda o atributo nota.\n\n## Pendências\n\nO artigo de Chen foi visto em trechos de resumo; as convenções gráficas (retângulos, losangos) variam entre autores e notações, como a de Chen e a de pé de galinha, e não foram detalhadas.\n\n## Erros comuns\n\n1. Confundir entidade com instância.\n2. Modelar N:N com chave estrangeira em uma das tabelas.\n3. Tratar atributo derivado como coluna obrigatoriamente armazenada.\n4. Misturar modelo conceitual com detalhes físicos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Chen, P. — The Entity-Relationship Model: Toward a Unified View of Data (ACM TODS, 1976)",
+     "citation": "Modelo ER, vol. 1, n. 1, pp. 9-36.",
+     "url": "https://www.comp.nus.edu.sg/~lingtw/papers/tods76.chen.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+     "citation": "Artigo que propõe o modelo relacional.",
+     "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+     "citation": "Modelagem ER, SQL, normalização e índices.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "8eb4a08e-9a96-fd62-88bc-223fab478733",
+   "topic_key": "banco_dados.modelo_entidade_relacionamento",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0002",
+   "slug": "bd-sql-fundamentos-consultas",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "SQL: fundamentos e consultas",
+   "body_md": "## SQL: fundamentos e consultas\n\n**SQL** é a linguagem declarativa dos bancos relacionais: descreve o resultado, não o algoritmo. Surgiu das pesquisas sobre o modelo relacional de Codd (1970), que propôs a organização dos dados em relações. As instruções costumam ser agrupadas em:\n\n- **DDL** (definição): CREATE, ALTER, DROP.\n- **DML** (manipulação): INSERT, UPDATE, DELETE e, em muitas classificações, SELECT.\n- **DQL** (consulta): SELECT, quando separada da DML.\n- **DCL** (controle): GRANT, REVOKE.\n- **TCL** (transações): COMMIT, ROLLBACK, SAVEPOINT.\n\nA classificação varia entre autores, principalmente quanto ao lugar do SELECT.\n\n## Ordem lógica de uma consulta\n\nLê-se o SELECT de cima para baixo, mas a avaliação lógica segue: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY e, por fim, LIMIT. Por isso um alias definido no SELECT nem sempre pode ser usado no WHERE.\n\n## Filtros e NULL\n\nNULL representa valor desconhecido ou ausente. Comparações com NULL resultam em desconhecido, e não em verdadeiro. Usa-se IS NULL e IS NOT NULL. A lógica é de três valores: verdadeiro, falso e desconhecido.\n\n```sql\nSELECT nome, salario FROM funcionario\nWHERE depto_id IS NULL\nORDER BY nome;\n```\n\nTambém são usuais: DISTINCT (elimina duplicatas), BETWEEN, IN, LIKE (padrões com percentual e sublinhado) e funções escalares.\n\n## Exemplo verificado\n\nTabela funcionario com 4 linhas, das quais uma (Davi) tem depto_id nulo. O resultado de contar todas as linhas e contar a coluna depto_id é 4 e 3: COUNT(*) conta linhas, e COUNT(coluna) ignora os nulos. Esse comportamento foi conferido por execução no SQLite.\n\n## Pendências\n\nO padrão ISO/IEC 9075 não foi consultado (é pago); os comportamentos descritos são comuns aos principais SGBDs, mas há variações de sintaxe. Os resultados foram testados no SQLite.\n\n## Erros comuns\n\n1. Escrever coluna igual a NULL em vez de IS NULL.\n2. Achar que COUNT(coluna) conta nulos.\n3. Usar alias do SELECT no WHERE.\n4. Supor que SELECT sem ORDER BY devolve ordem garantida.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "IBM — História do banco de dados relacional",
+     "citation": "Codd em 1970; System R em 1973; Chamberlin e Boyce na criação do SQL.",
+     "url": "https://www.ibm.com/history/relational-database",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+     "citation": "Artigo que propõe o modelo relacional.",
+     "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Date, C. J. Introdução a sistemas de bancos de dados",
+     "citation": "Teoria relacional.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "topic_key": "banco_dados.sql_fundamentos_consultas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0003",
+   "slug": "bd-sql-juncoes",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "SQL: junções (joins)",
+   "body_md": "## SQL: junções (joins)\n\nUma **junção** combina linhas de duas tabelas por uma condição. A documentação do PostgreSQL define que há junções internas, externas e cruzadas, e que INNER é o padrão, enquanto LEFT, RIGHT e FULL indicam junção externa.\n\n## Tipos\n\n- **INNER JOIN:** só linhas com correspondência nas duas tabelas.\n- **LEFT (OUTER) JOIN:** todas as linhas da tabela da esquerda; sem correspondência, as colunas da direita vêm nulas.\n- **RIGHT JOIN:** o inverso do anterior.\n- **FULL JOIN:** todas as linhas de ambas as tabelas.\n- **CROSS JOIN:** produto cartesiano (n x m linhas).\n- **Auto junção:** a tabela unida a si mesma.\n\n## Exemplo verificado\n\nTabelas: departamento (Vendas, TI, RH) e funcionario (Ana em Vendas; Bruno e Carla em TI; Davi sem departamento).\n\n```sql\n-- funcionarios com departamento (INNER)\nSELECT f.nome, d.nome FROM funcionario f\nINNER JOIN departamento d ON d.id = f.depto_id;\n```\n\nResultado conferido no SQLite: Ana/Vendas, Bruno/TI, Carla/TI. Davi some, por não ter correspondência.\n\n```sql\n-- todos os funcionarios, com ou sem departamento (LEFT)\nSELECT f.nome, d.nome FROM funcionario f\nLEFT JOIN departamento d ON d.id = f.depto_id;\n```\n\nAgora Davi aparece com departamento nulo (4 linhas). Para achar departamentos sem funcionários:\n\n```sql\nSELECT d.nome FROM departamento d\nLEFT JOIN funcionario f ON d.id = f.depto_id\nWHERE f.id IS NULL;\n```\n\nO resultado é RH. Já o produto cartesiano de 4 funcionários por 3 departamentos tem 12 linhas.\n\n## Cuidados\n\n- Condição no **WHERE** sobre a tabela da direita de um LEFT JOIN pode anular o efeito da junção externa (comporta-se como INNER). Filtros que preservam a externa vão no ON.\n- Junção sem condição gera produto cartesiano.\n- Colunas com mesmo nome exigem alias.\n\n## Pendências\n\nA documentação do PostgreSQL foi vista em trechos de várias versões; a sintaxe descrita é comum, mas dialetos variam (por exemplo, FULL JOIN não existe em algumas versões antigas de outros SGBDs).\n\n## Erros comuns\n\n1. Usar INNER JOIN e esperar linhas sem correspondência.\n2. Colocar no WHERE um filtro da tabela da direita e perder a natureza de junção externa.\n3. Esquecer a condição e produzir produto cartesiano.\n4. Confundir LEFT e RIGHT conforme a ordem das tabelas no FROM.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "PostgreSQL — Documentação: junções (tutorial)",
+     "citation": "Junções externas: linhas sem correspondência da tabela da esquerda recebem nulos.",
+     "url": "https://www.postgresql.org/docs/14/tutorial-join.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "PostgreSQL — Documentação: expressões de tabela (versão antiga 7.3)",
+     "citation": "INNER é o padrão; LEFT, RIGHT e FULL implicam junção externa.",
+     "url": "https://www.postgresql.org/docs/7.3/queries-table-expressions.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "topic_key": "banco_dados.sql_juncoes",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0004",
+   "slug": "bd-sql-agregacao-subconsultas",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "SQL: agregação, agrupamento e subconsultas",
+   "body_md": "## SQL: agregação, agrupamento e subconsultas\n\n## Funções de agregação\n\nCOUNT, SUM, AVG, MIN e MAX resumem várias linhas em um valor. Funções de agregação ignoram valores nulos, exceto COUNT(*). Sem GROUP BY, o resultado é uma linha única.\n\n## GROUP BY e HAVING\n\n**GROUP BY** divide as linhas em grupos. **WHERE** filtra linhas **antes** do agrupamento; **HAVING** filtra grupos **depois** dele.\n\n```sql\nSELECT d.nome, AVG(f.salario) AS media\nFROM funcionario f JOIN departamento d ON d.id = f.depto_id\nGROUP BY d.id\nHAVING AVG(f.salario) > 5500;\n```\n\nCom os dados do exemplo (Vendas: 5000; TI: 7000 e 6000), o resultado é TI com média 6500, conferida no SQLite. O departamento de Vendas, com média 5000, é filtrado.\n\n## Agregação com junção externa\n\nPara contar também departamentos vazios, usa-se LEFT JOIN e COUNT sobre a coluna da direita:\n\n```sql\nSELECT d.nome, COUNT(f.id), SUM(f.salario)\nFROM departamento d LEFT JOIN funcionario f ON d.id = f.depto_id\nGROUP BY d.id;\n```\n\nResultado: Vendas 1 e 5000; TI 2 e 13000; RH 0 e nulo. A soma de um conjunto vazio é nula, e a contagem é zero.\n\n## Subconsultas\n\n- **Escalar:** devolve um valor. Exemplo: funcionários com salário acima da média geral. Com os dados do exemplo, a média é 5500 e o resultado são Bruno e Carla.\n- **Com IN, EXISTS e NOT EXISTS.**\n\n```sql\nSELECT nome FROM funcionario\nWHERE salario > (SELECT AVG(salario) FROM funcionario);\n```\n\n## Armadilha do NOT IN com nulos\n\nSe a subconsulta devolve algum NULL, NOT IN não devolve nenhuma linha, pois a comparação resulta em desconhecido. No exemplo, `SELECT nome FROM departamento WHERE id NOT IN (SELECT depto_id FROM funcionario)` retornou vazio, porque Davi tem depto_id nulo. Já com NOT EXISTS, o resultado correto foi o departamento RH. Ambos os comportamentos foram conferidos por execução.\n\n## Pendências\n\nOs resultados valem para o SQLite; os padrões SQL tratam nulos de modo equivalente nos principais SGBDs, mas o texto da norma não foi consultado.\n\n## Erros comuns\n\n1. Usar WHERE para filtrar o resultado de uma função de agregação.\n2. Selecionar coluna não agrupada sem função de agregação.\n3. Usar NOT IN com subconsulta que pode devolver nulos.\n4. Esperar que SUM de conjunto vazio dê zero.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "PostgreSQL — Documentação: junções (tutorial)",
+     "citation": "Junções externas: linhas sem correspondência da tabela da esquerda recebem nulos.",
+     "url": "https://www.postgresql.org/docs/14/tutorial-join.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Date, C. J. Introdução a sistemas de bancos de dados",
+     "citation": "Teoria relacional.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+   "topic_key": "banco_dados.sql_agregacao_subconsultas",
+   "order_index": 2,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0005",
+   "slug": "bd-normalizacao-formas-normais",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Normalização: dependências e formas normais",
+   "body_md": "## Normalização\n\n**Normalização** é o processo de organizar as tabelas para reduzir redundância e evitar anomalias de inserção, atualização e exclusão. Foi introduzida por Codd em seu artigo de 1970, que apresentou o modelo relacional e a ideia de forma normal. Baseia-se em **dependências funcionais**: X determina Y quando cada valor de X está associado a um único valor de Y.\n\n## Anomalias\n\nUma tabela com aluno, curso e nota repete o nome do aluno e do curso a cada matrícula:\n\n- **Atualização:** mudar o nome de um curso exige alterar várias linhas, e falhar em uma gera inconsistência.\n- **Inserção:** não se pode cadastrar um curso sem aluno matriculado.\n- **Exclusão:** apagar a última matrícula de um curso apaga também a informação do curso.\n\n## Primeira forma normal (1FN)\n\nOs atributos são **atômicos**: sem valores multivalorados nem grupos repetidos em uma mesma coluna. Um campo telefones com valores separados por vírgula viola a 1FN.\n\n## Segunda forma normal (2FN)\n\nEstá na 1FN e todo atributo não chave depende da **chave inteira**, não de parte dela. Só tem sentido com chave composta. Em matricula(aluno_id, curso_id, aluno_nome, nota), aluno_nome depende só de aluno_id, parte da chave: viola a 2FN.\n\n## Terceira forma normal (3FN)\n\nEstá na 2FN e não há **dependência transitiva**: atributo não chave não determina outro atributo não chave. Em funcionario(id, depto_id, depto_nome), depto_nome depende de depto_id, que não é chave: viola a 3FN.\n\n## Exemplo verificado\n\nA tabela inicial matricula_nao_norm tinha: (1, Ana, 10, BD, 8), (1, Ana, 20, Redes, 9), (2, Bia, 10, BD, 7). O nome BD aparecia em 2 linhas. Após a decomposição em aluno, curso e matricula (aluno_id, curso_id, nota), as informações foram reconstruídas por junção, com o mesmo resultado: Ana/BD/8, Ana/Redes/9, Bia/BD/7. A execução foi conferida no SQLite.\n\n## Pendências\n\nO artigo de Codd foi visto em trechos; as definições seguem a apresentação usual dos manuais, não o texto original, que trata principalmente da primeira forma normal.\n\n## Erros comuns\n\n1. Aplicar 2FN a tabela com chave simples e achar que há violação.\n2. Confundir dependência transitiva com parcial.\n3. Considerar atômico o que depende do contexto de uso sem avaliar.\n4. Dizer que normalizar sempre melhora o desempenho.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+     "citation": "Artigo que propõe o modelo relacional.",
+     "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+     "citation": "Modelagem ER, SQL, normalização e índices.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Date, C. J. Introdução a sistemas de bancos de dados",
+     "citation": "Teoria relacional.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "e787ae05-1302-8519-6bb9-3286c5f50def",
+   "topic_key": "banco_dados.normalizacao_formas_normais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0006",
+   "slug": "bd-normalizacao-bcnf-desnormalizacao",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Normalização: BCNF, formas superiores e desnormalização",
+   "body_md": "## Normalização: BCNF, formas superiores e desnormalização\n\n## Forma normal de Boyce-Codd (BCNF)\n\nUma relação está na BCNF quando, para toda dependência funcional não trivial X determina Y, X é uma **superchave**. É mais rigorosa que a 3FN, que admite exceções quando Y faz parte de uma chave candidata. Casos em que 3FN e BCNF diferem aparecem em tabelas com chaves candidatas sobrepostas.\n\n## Exemplo original\n\nUma tabela oferta(aluno, disciplina, professor) em que cada professor leciona uma única disciplina, e um aluno cursa cada disciplina com um só professor. Dependências: (aluno, disciplina) determina professor, e professor determina disciplina. A segunda dependência tem lado esquerdo que não é superchave, então viola a BCNF. A decomposição em professor_disciplina(professor, disciplina) e aluno_professor(aluno, professor) resolve o problema, com o cuidado de verificar se a decomposição preserva as dependências.\n\n## Quarta e quinta formas normais\n\n- **4FN:** elimina **dependências multivaloradas** não triviais que não decorrem de superchave. Aparece quando uma tabela guarda dois fatos independentes multivalorados sobre a mesma entidade, como idiomas e hobbies de uma pessoa na mesma tabela, gerando combinações.\n- **5FN:** elimina dependências de junção que não decorrem das chaves candidatas.\n\n## Decomposição sem perdas\n\nUma boa decomposição deve ser **sem perda de junção** (a junção das partes reproduz a original) e, se possível, **preservar dependências**.\n\n## Desnormalização\n\nÉ a introdução controlada de redundância para melhorar o desempenho de leitura, por exemplo, guardar o total do pedido ou duplicar um nome em uma tabela de consulta frequente. Cobra custos: mais espaço, risco de inconsistência e lógica adicional para manter os dados sincronizados. É comum em ambientes analíticos, onde a leitura predomina.\n\n## Pendências\n\nAs definições seguem manuais clássicos e a apresentação usual da teoria relacional; a norma ou obra original não foi consultada. O exemplo de BCNF é didático e deve ser conferido em um manual.\n\n## Erros comuns\n\n1. Dizer que toda relação na 3FN está na BCNF.\n2. Confundir dependência multivalorada com funcional.\n3. Desnormalizar sem medir o ganho.\n4. Esquecer de testar a decomposição sem perda.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Codd, E. F. — A Relational Model of Data for Large Shared Data Banks (1970)",
+     "citation": "Artigo que propõe o modelo relacional.",
+     "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+     "citation": "Modelagem ER, SQL, normalização e índices.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "e787ae05-1302-8519-6bb9-3286c5f50def",
+   "topic_key": "banco_dados.normalizacao_bcnf_desnormalizacao",
+   "order_index": 1,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0007",
+   "slug": "bd-indices-desempenho",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Índices e desempenho",
+   "body_md": "## Índices e desempenho\n\nUm **índice** é uma estrutura auxiliar que permite localizar linhas sem percorrer a tabela inteira. A documentação do SQLite explica que o planejador de consultas precisa de índices para trabalhar bem e que escolhe, por estimativa de custo, o plano que considera mais rápido.\n\n## Estruturas\n\n- **Árvore B (B-tree e B+tree):** a mais usada, ordenada, boa para igualdade, faixas e ordenação.\n- **Hash:** boa para igualdade, não serve para faixas (em SGBDs que a oferecem).\n- **Bitmap:** útil para colunas de baixa cardinalidade em ambientes analíticos, em alguns SGBDs.\n\n## Tipos\n\n- **Primário e secundário**, **único** e **composto** (várias colunas).\n- **Agrupado (clustered)**: define a ordem física das linhas, em SGBDs que oferecem a opção; só pode haver um por tabela.\n- **De cobertura (covering)**: contém todas as colunas necessárias à consulta, e dispensa a leitura da tabela.\n\n## Exemplo verificado\n\nTabela pedido (id, cliente_id, status, valor) com 1.000 linhas e 100 clientes diferentes. No SQLite 3.53:\n\n```sql\nEXPLAIN QUERY PLAN SELECT * FROM pedido WHERE cliente_id = 7;\n-- SCAN pedido   (leitura completa)\n\nCREATE INDEX idx_pedido_cliente ON pedido(cliente_id);\n-- SEARCH pedido USING INDEX idx_pedido_cliente (cliente_id=?)\n\nCREATE INDEX idx_pedido_cli_valor ON pedido(cliente_id, valor);\n-- SELECT cliente_id, valor ... WHERE cliente_id = 7\n-- SEARCH pedido USING COVERING INDEX idx_pedido_cli_valor (cliente_id=?)\n```\n\nCom o índice composto, uma consulta que pede só as colunas cliente_id e valor é atendida pelo índice, sem ler a tabela. Uma consulta por valor, sem cliente_id, continuou com SCAN, porque a primeira coluna do índice composto não foi usada. O texto do plano muda entre versões do SQLite, e a documentação diz que não se deve depender do formato.\n\n## Custos e armadilhas\n\n- Cada índice ocupa espaço e **encarece INSERT, UPDATE e DELETE**.\n- Colunas de baixa seletividade (poucos valores distintos) têm pouco ganho.\n- **Ordem das colunas** no índice composto importa: vale o prefixo mais à esquerda.\n- Aplicar função à coluna no WHERE costuma impedir o uso do índice comum.\n- Estatísticas e o planejador decidem; existir um índice não garante seu uso.\n\n## Pendências\n\nA documentação do SQLite foi vista em trechos; os comportamentos de índice agrupado, hash e bitmap variam entre SGBDs e não foram verificados em um produto específico.\n\n## Erros comuns\n\n1. Indexar todas as colunas.\n2. Esquecer a regra do prefixo no índice composto.\n3. Achar que o índice sempre acelera.\n4. Ignorar o custo nas escritas.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "SQLite — EXPLAIN QUERY PLAN",
+     "citation": "Exemplos de SCAN, SEARCH USING INDEX e COVERING INDEX; formato pode mudar entre versões.",
+     "url": "https://sqlite.org/eqp.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "SQLite — O planejador de consultas",
+     "citation": "Funcionamento de índices e do planejador.",
+     "url": "https://sqlite.org/queryplanner.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Silberschatz, A.; Korth, H.; Sudarshan, S. Sistema de banco de dados",
+     "citation": "Modelo relacional, SQL e normalização.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "e98aab8d-11ad-a423-3336-6fb8dbf7dbe6",
+   "topic_key": "banco_dados.indices_desempenho",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-banco_dados-0008",
+   "slug": "bd-nosql-data-warehouse",
+   "subject": "banco_dados",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "NoSQL e data warehouse",
+   "body_md": "## NoSQL e data warehouse\n\n## NoSQL\n\nO termo reúne bancos que fogem do modelo relacional clássico, em geral para escalar horizontalmente e lidar com dados variados. Famílias usuais:\n\n- **Chave-valor:** pares simples, acesso por chave.\n- **Documentos:** documentos semiestruturados (como JSON), com consultas por campos.\n- **Famílias de colunas (colunas largas):** linhas com conjuntos flexíveis de colunas, para grandes volumes.\n- **Grafos:** nós e arestas, para relacionamentos complexos.\n\n## ACID e BASE; teorema CAP\n\nBancos relacionais prezam as propriedades **ACID** (atomicidade, consistência, isolamento, durabilidade). Muitos sistemas NoSQL adotam o modelo **BASE** (basicamente disponível, estado flexível, consistência eventual). O **teorema CAP** afirma que, em um sistema distribuído sujeito a partições de rede, não é possível garantir ao mesmo tempo consistência e disponibilidade. Na prática, trata-se de escolhas e graus de ajuste, e não de rótulos fixos para cada produto.\n\n## Data warehouse\n\nUm **data warehouse (DW)** é um repositório integrado e histórico, orientado a assuntos, para apoiar a análise. Contrasta com os sistemas **OLTP**, voltados a transações curtas, e favorece o **OLAP**, com consultas analíticas sobre grandes volumes. O processo **ETL** extrai, transforma e carrega dados de várias fontes. Um **data mart** é um subconjunto voltado a uma área ou departamento.\n\n## Modelagem dimensional\n\nO **esquema estrela** tem uma tabela fato (medidas, como valor e quantidade) cercada por **dimensões** (tempo, produto). O **floco de neve** normaliza as dimensões em subtabelas.\n\n## Exemplo verificado\n\nFato de vendas com 5 linhas e dimensões de tempo e de produto. A consulta abaixo, executada no SQLite, devolve 2025/A: 170; 2025/B: 80; 2026/A: 30; 2026/B: 64. Somando por ano, são 250 em 2025 e 94 em 2026.\n\n```sql\nSELECT t.ano, p.categoria, SUM(f.valor)\nFROM fato_vendas f\nJOIN dim_tempo t ON t.id = f.tempo_id\nJOIN dim_produto p ON p.id = f.produto_id\nGROUP BY t.ano, p.categoria;\n```\n\nOperações OLAP comuns: **roll-up** (agregar para nível mais alto, de mês para ano), **drill-down** (o inverso), **slice** e **dice** (cortes por dimensão) e **pivot**.\n\n## Pendências\n\nO teorema CAP e as obras de Kimball e Inmon foram descritos por conhecimento geral; nenhuma fonte primária foi consultada. A classificação dos produtos NoSQL varia.\n\n## Erros comuns\n\n1. Dizer que NoSQL não tem esquema algum ou que nunca é consistente.\n2. Confundir OLTP e OLAP.\n3. Colocar medidas nas dimensões, em vez de na tabela fato.\n4. Entender o CAP como escolha permanente de duas propriedades em qualquer situação.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Kimball, R.; Ross, M. The Data Warehouse Toolkit",
+     "citation": "Modelagem dimensional.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Inmon, W. H. Building the Data Warehouse",
+     "citation": "Conceito de data warehouse.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Elmasri, R.; Navathe, S. Sistemas de banco de dados",
+     "citation": "Modelagem ER, SQL, normalização e índices.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "d7c317ca-03db-2caa-3d31-71864826d370",
+   "topic_key": "banco_dados.nosql_data_warehouse",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-engenharia_software-0009",
+   "slug": "es-processos-ciclo-vida",
+   "subject": "engenharia_software",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Processos e ciclo de vida de software",
+   "body_md": "## Processos e ciclo de vida de software\n\nUm **processo de software** é o conjunto de atividades para especificar, desenvolver, validar e evoluir um sistema. O **ciclo de vida** é a sucessão das fases pelas quais o software passa, da concepção à aposentadoria.\n\n## Atividades fundamentais\n\nEspecificação (requisitos), projeto e implementação, verificação e validação (testes) e evolução (manutenção).\n\n## Modelos clássicos\n\n- **Cascata:** fases sequenciais (requisitos, projeto, implementação, testes, manutenção). Simples e documentado, mas pouco flexível a mudanças.\n- **Prototipação:** protótipos para esclarecer requisitos.\n- **Incremental:** entregas parciais e sucessivas, cada uma acrescentando funcionalidades.\n- **Espiral:** ciclos iterativos com análise de riscos.\n- **Processo Unificado (RUP):** iterativo, dirigido por casos de uso e centrado na arquitetura.\n\n## Métodos ágeis e Scrum\n\nO **Scrum** é um framework ágil leve. O Scrum Guide de 2020 define:\n\n- **Responsabilidades (accountabilities):** Developers, Product Owner e Scrum Master, no mesmo Scrum Team. A edição de 2020 substituiu o termo \"papéis\" por \"responsabilidades\".\n- **Eventos:** a **Sprint**, que contém os demais, a Sprint Planning, a Daily Scrum, a Sprint Review e a Sprint Retrospective.\n- **Artefatos e compromissos:** Product Backlog (compromisso: Product Goal), Sprint Backlog (Sprint Goal) e Incremento (Definition of Done).\n- **Pilares empíricos:** transparência, inspeção e adaptação.\n\nSegundo o guia, a Sprint tem duração de um mês ou menos; os limites de tempo dos demais eventos também variam conforme a duração da Sprint e devem ser conferidos no guia.\n\n## Comparação\n\nCascata: planejamento prévio detalhado e mudança custosa. Ágil: entregas curtas e frequentes, e adaptação a mudanças. A escolha depende de clareza dos requisitos, risco, regulação e cultura.\n\n## Exemplo original\n\nUma equipe desenvolve um aplicativo de agendamento. Em vez de entregar tudo ao final, a cada Sprint de duas semanas acrescenta um incremento utilizável: primeiro o cadastro, depois a marcação, depois lembretes. A cada Sprint Review, os usuários opinam, e o Product Backlog é reordenado.\n\n## Pendências\n\nDo Scrum Guide foram vistos trechos de resumo e página de revisões; limites de tempo dos eventos e o texto integral não foram lidos. Descrições de cascata, espiral e RUP seguem conhecimento geral.\n\n## Erros comuns\n\n1. Dizer que o Scrum Master é gerente do time.\n2. Achar que o Scrum Guide de 2020 ainda usa \"papéis\".\n3. Confundir incremento com protótipo descartável.\n4. Pensar que cascata e ágil se aplicam do mesmo modo a qualquer projeto.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Scrum Guides — The Scrum Guide (2020)",
+     "citation": "Scrum Team, eventos, artefatos e compromissos.",
+     "url": "https://www.scrumguides.org/scrum-guide.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Scrum Guides — Revisões do Scrum Guide",
+     "citation": "Histórico de revisões do guia.",
+     "url": "https://scrumguides.org/revisions.html",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Sommerville, I. Engenharia de software",
+     "citation": "Processos e ciclo de vida.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Pressman, R. Engenharia de software: uma abordagem profissional",
+     "citation": "Processos, UML e modelagem.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "f9ecc1ca-41cd-b01e-78da-a3774dbc8659",
+   "topic_key": "engenharia_software.processos_ciclo_vida",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAR01-engenharia_software-0010",
+   "slug": "es-uml-padroes-projeto",
+   "subject": "engenharia_software",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "UML e padrões de projeto",
+   "body_md": "## UML e padrões de projeto\n\n## UML\n\nA **UML (Unified Modeling Language)** é uma linguagem gráfica padronizada para visualizar, especificar, construir e documentar artefatos de sistemas. É mantida pela OMG, e a versão formal mais recente indicada é a 2.5.1, adotada em dezembro de 2017. Define 14 tipos de diagrama em duas famílias, segundo a literatura consultada.\n\n- **Estruturais:** classes, objetos, componentes, estrutura composta, pacotes, implantação e perfis.\n- **Comportamentais:** casos de uso, atividades, máquina de estados e os de interação (sequência, comunicação, visão geral da interação e tempo).\n\n### Relacionamentos em diagramas de classes\n\n- **Associação:** relação estrutural entre classes, com multiplicidade.\n- **Agregação:** todo-parte em que a parte existe sem o todo.\n- **Composição:** todo-parte forte, em que a parte não existe sem o todo.\n- **Generalização (herança)** e **realização** (implementação de interface).\n- **Dependência:** uso temporário.\n\nCasos de uso mostram atores e funcionalidades; sequência mostra a troca de mensagens ao longo do tempo.\n\n## Padrões de projeto (GoF)\n\nO livro *Design Patterns*, de Gamma, Helm, Johnson e Vlissides (1994), descreve 23 padrões em três grupos:\n\n- **Criação (5):** Abstract Factory, Builder, Factory Method, Prototype, Singleton.\n- **Estrutura (7):** Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy.\n- **Comportamento (11):** Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor.\n\n## Exemplo verificado: Strategy\n\n```python\nclass SemDesconto:\n    def aplicar(self, v): return v\n\nclass Percentual:\n    def __init__(self, p): self.p = p\n    def aplicar(self, v): return v * (100 - self.p) // 100\n\nclass Pedido:\n    def __init__(self, v, estrategia):\n        self.v, self.e = v, estrategia\n    def total(self): return self.e.aplicar(self.v)\n\nprint(Pedido(200, SemDesconto()).total())    # 200\nprint(Pedido(200, Percentual(15)).total())   # 170\n```\n\nO comportamento (cálculo do desconto) fica encapsulado e intercambiável. No padrão **Observer**, objetos se inscrevem para receber notificações; em um teste com dois observadores, a notificação do valor 5 produziu as entradas A com 5 e B com 10. No **Singleton**, duas chamadas ao construtor devolveram a mesma instância.\n\n## Pendências\n\nA especificação UML foi vista na página da OMG e em resumos; o livro dos quatro autores não foi consultado, e a contagem de 23 padrões e seus grupos segue o conhecimento geral. A distinção entre agregação e composição varia entre autores.\n\n## Erros comuns\n\n1. Confundir agregação e composição.\n2. Classificar Observer como padrão de criação.\n3. Trocar a direção de uma herança ou dependência.\n4. Achar que a UML exige todos os diagramas em todo projeto.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "OMG — Sobre a UML",
+     "citation": "UML 2.5.1 (formal/17-12-05).",
+     "url": "https://www.omg.org/spec/UML/About-UML/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IEEE Technology Navigator — Unified Modeling Language",
+     "citation": "Quatorze tipos de diagrama, sete estruturais e sete comportamentais.",
+     "url": "https://technav.ieee.org/topic/unified-modeling-language/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Gamma, E.; Helm, R.; Johnson, R.; Vlissides, J. Padrões de projeto (Design Patterns)",
+     "citation": "Catálogo de 23 padrões.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    },
+    {
+     "source": "Pressman, R. Engenharia de software: uma abordagem profissional",
+     "citation": "Processos, UML e modelagem.",
+     "type": "livro",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "Edição e páginas não indicadas; obra nao consultada nesta sessao, citada como fonte de conhecimento geral"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "612981d2-cb8e-8527-f57b-61669e272f91",
+   "topic_key": "engenharia_software.uml_padroes_projeto",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
