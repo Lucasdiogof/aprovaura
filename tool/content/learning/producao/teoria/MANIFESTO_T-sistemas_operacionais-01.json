@@ -1,0 +1,89 @@
+{
+ "batch_id": "T-sistemas_operacionais-01",
+ "planejadas": 1,
+ "produzidas": 1,
+ "itens": [
+  {
+   "source_id": "TSY01-sistemas_operacionais-0001",
+   "slug": "so-sistemas-arquivos",
+   "title": "Sistemas de arquivos",
+   "subject": "sistemas_operacionais",
+   "catalog_node_id": "37928166-c65f-0315-89cc-5700231da376",
+   "no": "Sistemas de arquivos",
+   "status": "produzida",
+   "level": "intermediario",
+   "palavras_espaco": 560,
+   "read_minutes": 4,
+   "referencias": 4,
+   "categories": [
+    "concurso"
+   ],
+   "version": 1,
+   "pendencias": [
+    "revisao humana de conteudo",
+    "referencia parcial: Linux Kernel — Overview of the Linux Virtual File System",
+    "referencia parcial: Linux Kernel — Filesystems index",
+    "referencia parcial: Tanenbaum, A. S.; Bos, H. Sistemas operacionais modernos",
+    "referencia parcial: Silberschatz, A.; Galvin, P.; Gagne, G. Fundamentos de sistemas operacionais"
+   ]
+  }
+ ],
+ "estado": "rascunho (requires_human_review=true, published=false). Validacao estrutural nao e aprovacao pedagogica nem revisao humana.",
+ "validacao": {
+  "data": "2026-12-13",
+  "validador": "contratos/validate_batch.py do pacote de 12/12/2026 e o do repositorio (main 1.6.0+19, fc58171)",
+  "registros": 1,
+  "erros": 0,
+  "avisos": 0,
+  "por_codigo": {},
+  "exit_code": 0,
+  "relatorio": "producao/teoria/relatorios/T-sistemas_operacionais-01/relatorio_validacao.md"
+ },
+ "subjects": {
+  "sistemas_operacionais": 1
+ },
+ "conferencia_numerica": {
+  "observacao": "Um texto sobre sistemas de arquivos. Cálculos e comportamento de links conferidos por programa (blocos de 4096 bytes, limite do inode ilustrativo com 12 ponteiros diretos, link físico e simbólico, modo 640). Documentação do VFS do kernel vista por trechos de busca. Nenhuma referência está marcada como verificada.",
+  "palavras_total": 560,
+  "referencias": 4,
+  "urls_distintas": 3
+ },
+ "similaridade": {
+  "metodo": "Jaccard de 4-gramas sobre body_md normalizado (sem acentos, minusculas)",
+  "limites_validador": "aviso a partir de 0,6; erro a partir de 0,85",
+  "intra_lote_max": 0,
+  "intra_lote_par": [
+   "",
+   ""
+  ],
+  "contra_250_originais_max": 0.0025,
+  "contra_250_originais_par": [
+   "TSY01-sistemas_operacionais-0001",
+   "L5-0005-sistemas_operacionais-teoria-T03"
+  ],
+  "contra_outros_lotes_max": 0.0054,
+  "contra_outros_lotes_par": [
+   "TSY01-sistemas_operacionais-0001",
+   "TIN01-informatica-0002"
+  ],
+  "outros_lotes_registros": 611,
+  "ids_e_slugs_unicos": true,
+  "colisoes_ids": [],
+  "colisoes_slugs": []
+ },
+ "decisoes_mapeamento": [
+  "Estrutura do inode apresentada como modelo ilustrativo, sem afirmar o layout do ext4."
+ ],
+ "referencias_nota": [
+  "4 citacoes em 3 enderecos distintos; 0 verificadas e 4 parciais.",
+  "Verificada = pagina ou PDF aberto e o conteudo citado lido; nao significa conferencia linha a linha de cada afirmacao do texto, e isso consta na nota de cada referencia.",
+  "Documentação do ext4, NTFS e FAT não consultada; journaling descrito por conhecimento geral."
+ ],
+ "pendencias_lote": [
+  "Revisao humana de conteudo de todas as fichas (nenhuma foi aprovada; revisao por IA nao equivale a revisao humana).",
+  "Conferir ext4, NTFS e FAT em documentação específica.",
+  "Obras de Tanenbaum e Silberschatz não consultadas.",
+  "Revisão humana especializada ainda não realizada."
+ ],
+ "validacao_conjunta": {}
+}
