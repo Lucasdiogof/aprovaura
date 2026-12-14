@@ -1,0 +1,659 @@
+{
+ "contract_version": "1.1.0",
+ "batch_id": "T-auditoria-01",
+ "frente": "teoria-auditoria",
+ "produced_by": "claude",
+ "produced_at": "2026-12-13T00:00:00-03:00",
+ "records": [
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-auditoria-0001",
+   "slug": "aud-conceitos-tipos",
+   "subject": "auditoria",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Conceitos e tipos de auditoria",
+   "body_md": "## Conceitos e tipos de auditoria\n\n**Auditoria** é o exame sistemático de informações, controles ou operações por quem tem competência e independência para emitir uma opinião ou um parecer fundamentado. Seu valor está em aumentar a confiança dos usuários na informação auditada.\n\n## Segurança razoável\n\nA norma brasileira de auditoria independente, a NBC TA 200, trata das responsabilidades gerais do auditor independente na condução da auditoria de demonstrações contábeis e foi elaborada de acordo com a norma internacional equivalente, a ISA 200. O auditor busca **segurança razoável**, e não absoluta, de que as demonstrações como um todo estão livres de distorção relevante, causada por fraude ou erro. A segurança é razoável porque há limitações inerentes: uso de testes por amostragem, julgamento e possibilidade de conluio.\n\n## Tipos de auditoria\n\n- **Independente (externa):** feita por profissional sem vínculo com a entidade, sobre as demonstrações contábeis, regida pelas NBC TA e NBC PA.\n- **Interna:** função da própria organização, que avalia controles, riscos e governança e ajuda a administração.\n- **Governamental:** exercida por órgãos de controle sobre a gestão de recursos públicos.\n- Quanto ao objeto: de demonstrações contábeis, **operacional** (desempenho e economia) e de **conformidade** (cumprimento de normas).\n\n## Etapas\n\n1. **Planejamento:** entendimento da entidade, avaliação de riscos e definição da materialidade.\n2. **Execução:** procedimentos para obter evidência apropriada e suficiente, como inspeção, observação, confirmação externa, recálculo e indagação.\n3. **Relatório:** emissão da opinião, conforme a NBC TA 700.\n\n## Tipos de opinião\n\nA NBC TA 705 trata das modificações na opinião. Em linhas gerais: **sem ressalva** (demonstrações adequadas), **com ressalva** (distorção relevante, mas não generalizada), **adversa** (distorção relevante e generalizada) e **abstenção de opinião** (impossibilidade de obter evidência suficiente). Os parágrafos de ênfase e de outros assuntos são tratados na NBC TA 706.\n\n## Exemplo original\n\nEm uma auditoria, o auditor não consegue observar a contagem física de estoques que representa parte relevante do ativo, e não há procedimento alternativo. Se o efeito possível é relevante, mas limitado, a opinião tende a ser com ressalva; se for relevante e generalizado, abstenção.\n\n## Erros comuns\n\n1. Dizer que o auditor garante a ausência de fraude.\n2. Confundir auditoria interna com independente.\n3. Achar que a opinião adversa significa que o auditor não conseguiu provas.\n4. Tratar materialidade como valor fixo para qualquer entidade.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Legisweb — NBC TA 200 (Resolução CFC 1.203/2009)",
+     "citation": "Objetivos gerais do auditor independente; equivalente à ISA 200.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=110772",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "1c19a977-c518-9619-805a-47e0cb28b5f1",
+   "topic_key": "auditoria.conceitos_tipos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-auditoria-0002",
+   "slug": "aud-controles-internos",
+   "subject": "auditoria",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Controles internos",
+   "body_md": "## Controles internos\n\n**Controle interno** é o conjunto de processos, políticas e procedimentos que a administração implanta para dar segurança razoável quanto ao alcance de objetivos de operações, de informação e de conformidade. O modelo mais conhecido é o do **COSO**, cuja versão revisada foi emitida em 14 de maio de 2013 e substituiu a original ao final de 2014, conforme comunicado da IFAC.\n\n## Componentes do COSO\n\nO modelo mantém cinco componentes e os detalha em 17 princípios:\n\n1. **Ambiente de controle:** integridade, valores éticos, estrutura, atribuição de responsabilidades.\n2. **Avaliação de riscos:** objetivos claros e identificação e análise de riscos.\n3. **Atividades de controle:** políticas e procedimentos, como autorizações, conciliações e segregação de funções.\n4. **Informação e comunicação:** qualidade da informação e fluxo entre as pessoas.\n5. **Atividades de monitoramento:** avaliações contínuas ou pontuais, comunicação de deficiências.\n\nAs três categorias de objetivos são **operações**, **divulgação (relatórios)** e **conformidade**.\n\n## Tipos de controle\n\n- **Preventivos:** evitam o erro ou a fraude, como autorização prévia e senhas.\n- **Detectivos:** identificam o problema depois, como conciliações e revisões.\n- **Corretivos:** reparam o dano e ajustam o processo.\n- **Manuais e automatizados**, e **gerais** (ambiente de tecnologia) ou **de aplicação** (processo específico).\n\n## Segregação de funções\n\nQuem autoriza, executa, registra e guarda ativos deve ser, sempre que possível, pessoas diferentes. Assim, uma única pessoa não consegue cometer e esconder uma irregularidade.\n\n## Limitações\n\nO controle oferece segurança razoável, não absoluta. Limitam-no o custo-benefício, o erro humano, o conluio entre pessoas e a possibilidade de a administração se sobrepor aos controles.\n\n## Papel na auditoria\n\nO auditor avalia o controle para definir a natureza e a extensão dos testes. A NBC TA 315 trata da identificação e avaliação dos riscos de distorção relevante por meio do entendimento da entidade e de seu ambiente, e os testes de controle verificam se eles operaram durante o período.\n\n## Exemplo original\n\nEm uma prefeitura, o servidor que solicita a compra também recebe o material e aprova o pagamento. Falta segregação, e o risco de desvio sobe. Separar as três funções e exigir conciliação periódica do estoque reduz o risco.\n\n## Erros comuns\n\n1. Achar que controle interno elimina a fraude.\n2. Confundir controle detectivo com preventivo.\n3. Dizer que o controle interno é tarefa só da auditoria interna.\n4. Esquecer que o monitoramento é um componente do modelo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "IFAC — Revised COSO framework improved (2013)",
+     "citation": "Versão revisada do COSO emitida em 14/05/2013, com cinco componentes e 17 princípios.",
+     "url": "https://www.ifac.org/about-ifac/professional-accountants-business/news-events/2013-07/revised-coso-framework-improved",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "KPMG — COSO 2013 Framework, resumo (Appendix A)",
+     "citation": "Relação de componentes, princípios e categorias de objetivos.",
+     "url": "https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TA de auditoria independente (lista de normas)",
+     "citation": "Relação das normas NBC TA, incluindo as de relatório e de risco.",
+     "url": "https://cfc.org.br/tecnica/normasbrasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "a2dbd7a7-a0f4-5994-8d03-0b02c3976eb4",
+   "topic_key": "auditoria.controles_internos",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-conhecimentos_bancarios-0003",
+   "slug": "cb-mercado-capitais-cambio",
+   "subject": "conhecimentos_bancarios",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Mercado de capitais e de câmbio",
+   "body_md": "## Mercado de capitais e de câmbio\n\nO sistema financeiro nacional é regulado e monitorado, segundo a B3, pelo **Conselho Monetário Nacional (CMN)**, pelo **Banco Central do Brasil (BCB)** e pela **Comissão de Valores Mobiliários (CVM)**. A CVM, segundo seu caderno educativo, é a instituição do governo responsável pela regulação e fiscalização do mercado de capitais no Brasil.\n\n## Mercado de capitais\n\nÉ o mercado de **valores mobiliários**, em que empresas captam recursos de longo prazo de investidores. Os valores mobiliários mais conhecidos incluem:\n\n- **ações** (parcelas do capital social, sem prazo de resgate),\n- **debêntures** (títulos de dívida emitidos por companhias),\n- **cotas de fundos e clubes de investimento**,\n- **contratos derivativos**, como futuros e opções.\n\n**Mercado primário:** a emissão nova de valores, em que os recursos vão para a empresa emissora (por exemplo, uma oferta pública inicial). **Mercado secundário:** negociação dos valores já emitidos entre investidores, em bolsa ou balcão; a empresa não recebe os recursos dessas negociações.\n\n## Mercado de câmbio\n\nMercado em que se compram e vendem moedas. O Brasil adota o regime de **câmbio flutuante**, no qual as taxas são formadas pela oferta e demanda de divisas, com possibilidade de intervenção do Banco Central. O mercado à vista é dividido em dois segmentos, conforme a literatura de referência:\n\n- **Primário (de varejo):** operações entre as instituições autorizadas e seus clientes, envolvendo a entrada e saída de moeda estrangeira do país.\n- **Secundário (interbancário):** negócios entre as próprias instituições.\n\nO BCB divulga a taxa PTAX, calculada a partir de consultas a instituições credenciadas (dealers), conforme documento sobre sua formação.\n\n## Cálculo simples\n\nConverter 1.000 dólares à taxa de 5,00 reais por dólar resulta em 5.000 reais. Se uma casa compra a 4,95 e vende a 5,05, o **spread** é de 0,10, ou seja, 2% sobre 5,00.\n\n## Exemplo original\n\nUma empresa emite debêntures para financiar uma fábrica. A venda inicial aos investidores é mercado primário. Quando um investidor revende essas debêntures a outro na B3, a operação é no mercado secundário, e o dinheiro vai ao vendedor, e não à empresa.\n\n## Erros comuns\n\n1. Dizer que o mercado de capitais é regulado pelo Banco Central, em vez de pela CVM.\n2. Achar que toda negociação em bolsa financia a empresa.\n3. Trocar compra e venda no spread cambial.\n4. Atribuir ao Brasil câmbio fixo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CVM — Caderno educativo 1: a CVM",
+     "citation": "Papel da CVM e valores mobiliários do mercado de capitais.",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/cadernos/cvm-caderno-1.pdf",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "B3 — Estrutura do mercado financeiro brasileiro",
+     "citation": "CMN, BCB e CVM como reguladores do mercado.",
+     "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/s_di_train_prog/",
+     "type": "site_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "IPEA — Mercado de câmbio brasileiro, intervenções do Banco Central e controles de capitais de 1999 a 2012",
+     "citation": "Funcionamento do mercado de câmbio e regime flutuante.",
+     "url": "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "2858ba7e-26eb-9e8d-ebb4-dfc22398faef",
+   "topic_key": "conhecimentos_bancarios.mercado_capitais_cambio",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_custos-0004",
+   "slug": "cc-custeio-abc-padrao",
+   "subject": "contabilidade_custos",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Custeio ABC e custo-padrão",
+   "body_md": "## Custeio ABC e custo-padrão\n\n## Custeio baseado em atividades (ABC)\n\nNo **ABC (Activity Based Costing)**, os custos indiretos são atribuídos primeiro às **atividades** que os consomem, por meio de **direcionadores de recursos**, e depois aos produtos, por meio de **direcionadores de atividades**. A ideia é substituir rateios por volume por relações de causa e efeito, e melhora a precisão do custo de produtos diferentes em complexidade.\n\nEtapas usuais: identificar as atividades relevantes, atribuir custos a elas, escolher direcionadores e calcular o custo por unidade de direcionador.\n\n## Exemplo verificado\n\nCustos indiretos de 120.000: preparação de máquinas, 60.000 (30 preparações); inspeção, 40.000 (400 inspeções); expedição, 20.000 (200 envios). Taxas: 2.000 por preparação, 100 por inspeção e 100 por envio.\n\n- Produto A: 10 preparações, 100 inspeções, 150 envios. Custo indireto: 20.000 + 10.000 + 15.000 = 45.000.\n- Produto B: 20 preparações, 300 inspeções, 50 envios. Custo indireto: 40.000 + 30.000 + 5.000 = 75.000.\n\nPelo rateio por unidades produzidas, com 3.000 unidades de A e 1.000 de B, o custo seria de 30 por unidade: A recebe 90.000 e B recebe 30.000. O ABC mostra que B, mais complexo, consome mais recursos do que o rateio indicava.\n\n## Custo-padrão\n\nÉ o custo que se espera que o produto tenha em condições normais de eficiência, fixado antes da produção e comparado ao custo real. As diferenças são **variações**, em geral analisadas por preço e quantidade. Finalidades citadas na literatura: estabelecer um padrão de comportamento dos custos e apoiar o controle.\n\n## Exemplo verificado de variações\n\nPadrão: 2 kg de material por unidade a 5,00 por kg. Produção de 1.000 unidades: custo padrão de 10.000. Real: 2.100 kg a 5,20, ou 10.920.\n\n- Variação de preço: (5,20 - 5,00) x 2.100 = 420, desfavorável.\n- Variação de quantidade: (2.100 - 2.000) x 5,00 = 500, desfavorável.\n- Variação total: 920, que é a diferença entre 10.920 e 10.000.\n\n## Erros comuns\n\n1. Dizer que o ABC elimina todos os rateios.\n2. Aplicar o preço padrão na variação de preço, em vez do preço real, e a quantidade real em vez da diferença.\n3. Considerar toda variação desfavorável como ineficiência da produção.\n4. Usar o ABC como se só servisse à indústria.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Unicamp — material sobre custeio por atividades",
+     "citation": "Fluxo recursos, direcionadores, atividades e produtos.",
+     "url": "https://www.bibliotecadigital.unicamp.br/document/down.php?down=39",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CRC-CE — apresentação de custos (ABC e custo-padrão)",
+     "citation": "Etapas do ABC e finalidades do custeio-padrão.",
+     "url": "https://www.crc-ce.org.br/crcnovo/files/custos3crc.pdf",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "c0bd84d6-ef44-01e8-32f5-9ff4f760d2be",
+   "topic_key": "contabilidade_custos.custeio_abc_padrao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_geral-0005",
+   "slug": "cg-patrimonio-equacao",
+   "subject": "contabilidade_geral",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Patrimônio e equação fundamental",
+   "body_md": "## Patrimônio e equação fundamental\n\n**Patrimônio** é o conjunto de bens, direitos e obrigações de uma entidade que podem ser avaliados em moeda. A **equação fundamental** da contabilidade é:\n\nAtivo = Passivo + Patrimônio Líquido\n\n## Definições conceituais\n\nSegundo o CPC 00 (R2), em resumo:\n\n- **Ativo:** recurso econômico presente controlado pela entidade como resultado de eventos passados. Recurso econômico é um direito com potencial de produzir benefícios econômicos.\n- **Passivo:** obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados.\n- **Patrimônio líquido:** o interesse residual nos ativos da entidade depois de deduzidos todos os seus passivos.\n\nNa versão R1, a definição de ativo falava em recurso controlado do qual se espera benefício futuro; a revisão alterou o texto, por isso questões antigas podem usar a redação anterior.\n\n## Situação líquida\n\n- **Positiva:** ativo maior que o passivo, e o patrimônio líquido é positivo.\n- **Nula:** ativo igual ao passivo.\n- **Negativa (passivo a descoberto):** passivo maior que o ativo.\n\n## Fatos contábeis\n\n- **Permutativos:** trocam elementos sem alterar o patrimônio líquido, como comprar um bem à vista.\n- **Modificativos:** alteram o patrimônio líquido, como receita (aumentativo) e despesa (diminutivo).\n- **Mistos:** têm parte permutativa e parte modificativa, como pagar uma dívida com juros.\n\n## Exemplo verificado\n\nUma entidade tem ativo de 500 e passivo de 300, logo o patrimônio líquido é de 200. Ao comprar um equipamento de 50 à vista, o ativo muda de composição, mas continua em 500. Ao reconhecer uma despesa de 20 paga em dinheiro, o ativo cai para 480 e o patrimônio líquido para 180, com o passivo igual a 300, o que mantém a igualdade.\n\n## Pendências\n\nA leitura das definições veio de resultados de busca e de uma deliberação da CVM que ratifica o CPC 00 (R2); o texto integral do pronunciamento não foi lido.\n\n## Erros comuns\n\n1. Dizer que o patrimônio líquido é um passivo para a entidade, sem considerar o conceito de interesse residual.\n2. Confundir fato permutativo com modificativo.\n3. Achar que passivo a descoberto é igual a prejuízo do exercício.\n4. Tratar o ativo como tudo o que a entidade possui, sem exigir controle e benefício econômico.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CPC 00 (R2) — Estrutura conceitual para relatório financeiro (cópia hospedada pela USP)",
+     "citation": "Definições de ativo, passivo e patrimônio líquido.",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/7043548/mod_resource/content/1/573_CPC00%28R2%29.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "3a284858-e476-8619-47d1-5b37cde1408d",
+   "topic_key": "contabilidade_geral.patrimonio_equacao",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_geral-0006",
+   "slug": "cg-escrituracao-contas",
+   "subject": "contabilidade_geral",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Escrituração e contas",
+   "body_md": "## Escrituração e contas\n\n**Escrituração** é o registro ordenado dos fatos contábeis nos livros. O método usado é o das **partidas dobradas**: todo lançamento tem ao menos um débito e um crédito de valores iguais.\n\n## Débito e crédito\n\nDébito e crédito não significam aumento e diminuição de forma geral; dependem da natureza da conta.\n\n- Contas de **ativo** e de **despesa** têm natureza devedora: aumentam a débito e diminuem a crédito.\n- Contas de **passivo**, **patrimônio líquido** e **receita** têm natureza credora: aumentam a crédito e diminuem a débito.\n- Contas **retificadoras**, como depreciação acumulada, têm natureza oposta à da conta que retificam.\n\n## Livros e instrumentos\n\n- **Diário:** registro cronológico dos lançamentos.\n- **Razão:** agrupa os lançamentos por conta.\n- **Balancete de verificação:** lista saldos de todas as contas e confere se a soma dos saldos devedores é igual à dos credores.\n\nUm erro que mantém a igualdade, como lançar a débito e a crédito em contas erradas, não é detectado pelo balancete.\n\n## Exemplo verificado\n\n1. Integralização de capital em dinheiro de 1.000: débito em Caixa 1.000, crédito em Capital Social 1.000.\n2. Compra de mercadoria a prazo por 400: débito em Estoque 400, crédito em Fornecedores 400.\n3. Venda à vista de mercadoria por 600, com custo de 300: débito em Caixa 600, crédito em Receita 600; e débito em Custo da Mercadoria Vendida 300, crédito em Estoque 300.\n\nSaldos: Caixa 1.600 devedor; Estoque 100 devedor; Capital 1.000 credor; Fornecedores 400 credor; Receita 600 credor; CMV 300 devedor. Devedores: 1.600 + 100 + 300 = 2.000. Credores: 1.000 + 400 + 600 = 2.000.\n\n## Plano de contas\n\nÉ a lista estruturada das contas, com código, nome e natureza, que dá padronização ao registro. Na administração pública, a Lei 4.320, art. 85, determina que os serviços de contabilidade permitam acompanhar a execução orçamentária, conhecer a composição patrimonial, apurar custos de serviços industriais, levantar balanços e analisar resultados econômicos e financeiros.\n\n## Erros comuns\n\n1. Achar que débito sempre aumenta.\n2. Esquecer a natureza credora da receita.\n3. Dizer que o balancete equilibrado prova que a escrituração está correta.\n4. Lançar depreciação acumulada no ativo com natureza devedora.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "91a6a5a8-2b65-9fc5-7b17-573ba17ce857",
+   "topic_key": "contabilidade_geral.escrituracao_contas",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_geral-0007",
+   "slug": "cg-demonstracoes-contabeis",
+   "subject": "contabilidade_geral",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Demonstrações contábeis: BP, DRE, DFC e DMPL",
+   "body_md": "## Demonstrações contábeis: BP, DRE, DFC e DMPL\n\nO **CPC 26 (R1)**, que trata da apresentação das demonstrações contábeis, estabelece a base para que elas sejam comparáveis com as de períodos anteriores e de outras entidades. Segundo o sumário publicado pela CVM, o conjunto completo inclui, como regra, o balanço patrimonial, a demonstração do resultado, a demonstração do resultado abrangente, a demonstração das mutações do patrimônio líquido, a demonstração dos fluxos de caixa e as notas explicativas. O conjunto deve ser apresentado ao menos anualmente.\n\n## Balanço patrimonial (BP)\n\nMostra a posição patrimonial e financeira em uma data. Divide-se em **ativo**, **passivo** e **patrimônio líquido**; ativo e passivo são classificados em circulante e não circulante.\n\n## Demonstração do resultado (DRE)\n\nApresenta receitas e despesas do período, da receita à apuração do resultado. Estrutura simplificada:\n\n1. Receita líquida\n2. menos custo das mercadorias ou serviços = lucro bruto\n3. menos despesas operacionais = resultado operacional\n4. menos imposto de renda e contribuição social = resultado líquido\n\n## Exemplo verificado\n\nReceita líquida de 1.000, custo de 600: lucro bruto de 400. Despesas operacionais de 250: resultado operacional de 150. Com imposto de 30% sobre 150, ou 45, o resultado líquido é 105. A alíquota é hipotética, para ilustrar.\n\n## Demonstração dos fluxos de caixa (DFC)\n\nEvidencia as entradas e saídas de caixa em atividades **operacionais**, de **investimento** e de **financiamento**. O fluxo operacional pode ser apresentado pelo método **direto** ou **indireto**; o indireto parte do resultado e o ajusta.\n\n## DMPL\n\nMostra a movimentação de cada componente do patrimônio líquido: capital, reservas, lucros ou prejuízos acumulados, ajustes. A DRA complementa o resultado com outros resultados abrangentes.\n\n## Atualização normativa\n\nUm resultado de busca mostra a NBC TG 51, de novembro de 2025, sobre apresentação e divulgação em demonstrações contábeis. Como pode alterar a estrutura descrita acima, a vigência e o alcance dessa norma devem ser conferidos antes de estudar questões recentes.\n\n## Erros comuns\n\n1. Dizer que a DFC é uma demonstração de lucro.\n2. Colocar a depreciação como saída de caixa.\n3. Confundir DRE com DMPL.\n4. Achar que a DRA não faz parte do conjunto no CPC 26.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "Legisweb — NBC TG 51 (novembro de 2025), apresentação e divulgação em demonstrações contábeis",
+     "citation": "Norma recente que pode alterar a estrutura do CPC 26; alcance e vigência não verificados.",
+     "url": "https://www.legisweb.com.br/legislacao/?id=488310",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "8eb3fe6e-2fee-f621-f893-65b93debbab3",
+   "topic_key": "contabilidade_geral.demonstracoes_contabeis",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_geral-0008",
+   "slug": "cg-depreciacao-imobilizado",
+   "subject": "contabilidade_geral",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Depreciação e ativo imobilizado",
+   "body_md": "## Depreciação e ativo imobilizado\n\nO **ativo imobilizado** reúne bens tangíveis mantidos para uso na produção ou fornecimento de bens e serviços, para aluguel ou finalidades administrativas e que se espera usar por mais de um período. O **CPC 27** trata de seu reconhecimento, mensuração e depreciação.\n\n## Conceitos\n\nSegundo o pronunciamento, em resumo:\n\n- **Valor depreciável:** custo do ativo, ou outro valor que o substitua, menos o seu valor residual.\n- **Depreciação:** alocação sistemática do valor depreciável ao longo da vida útil.\n- **Valor residual:** valor estimado que a entidade obteria com a venda do ativo, deduzidas as despesas estimadas de venda, se ele já tivesse a idade e a condição esperadas para o fim da vida útil.\n- **Vida útil:** o período durante o qual se espera que o ativo esteja disponível para uso, ou a quantidade de unidades de produção que se espera obter.\n\nO método deve refletir o padrão de consumo dos benefícios econômicos futuros. O valor residual e a vida útil devem ser revisados pelo menos ao final de cada exercício, conforme texto do CPC 27 reproduzido em interpretação do CPC.\n\n## Métodos\n\n- **Linear (quotas constantes):** o mesmo valor por período.\n- **Saldos decrescentes** e **soma dos dígitos dos anos:** quotas maiores no início.\n- **Unidades produzidas:** conforme o uso.\n\n## Exemplo verificado: método linear\n\nCusto de 120.000, valor residual de 20.000 e vida útil de 10 anos. Valor depreciável: 100.000. Quota anual: 10.000. Depreciação acumulada em 3 anos: 30.000. Valor contábil ao fim do terceiro ano: 90.000.\n\n## Exemplo verificado: soma dos dígitos\n\nCusto de 100.000, residual de 10.000, vida útil de 5 anos. Valor depreciável: 90.000. A soma dos dígitos 1 a 5 é 15. Primeiro ano: 90.000 x 5/15 = 30.000. Segundo ano: 90.000 x 4/15 = 24.000.\n\n## Pontos de atenção\n\n- Terrenos, em geral, não são depreciados por terem vida útil ilimitada, conforme prática geral; o item do pronunciamento não foi lido.\n- A depreciação é despesa que não envolve saída de caixa no período.\n- Além da depreciação, deve ser feito o teste de redução ao valor recuperável quando houver indício.\n\n## Erros comuns\n\n1. Aplicar a taxa sobre o custo, esquecendo de subtrair o residual.\n2. Dizer que a depreciação acumulada é passivo.\n3. Tratar mudança de vida útil como retificação de erro e não como mudança de estimativa.\n4. Confundir depreciação com amortização ou exaustão sem considerar o tipo de ativo.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CPC 27 — Ativo imobilizado (CVM)",
+     "citation": "Valor depreciável, depreciação, método, vida útil e valor residual.",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_27_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "ef1c0788-7705-fe06-9b66-fc442a64ffaa",
+   "topic_key": "contabilidade_geral.depreciacao_imobilizado",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_geral-0009",
+   "slug": "cg-analise-demonstracoes",
+   "subject": "contabilidade_geral",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Análise das demonstrações",
+   "body_md": "## Análise das demonstrações\n\nA **análise das demonstrações contábeis** transforma números em indicadores para avaliar liquidez, estrutura de capital e rentabilidade. Os indicadores só têm sentido quando comparados com períodos anteriores, com concorrentes ou com padrões do setor.\n\n## Análise horizontal e vertical\n\n- **Horizontal:** compara uma conta ao longo do tempo, com base em um período-base igual a 100.\n- **Vertical:** mostra cada conta como percentual de um total, como o ativo total no balanço ou a receita líquida na DRE.\n\n## Indicadores de liquidez\n\n- **Liquidez corrente:** ativo circulante dividido pelo passivo circulante.\n- **Liquidez seca:** (ativo circulante menos estoques) dividido pelo passivo circulante.\n- **Liquidez imediata:** disponibilidades divididas pelo passivo circulante.\n- **Liquidez geral:** (ativo circulante + realizável a longo prazo) dividido por (passivo circulante + exigível a longo prazo).\n\n## Estrutura de capital\n\n- **Endividamento geral:** capitais de terceiros divididos pelo ativo total.\n- **Composição do endividamento:** passivo circulante dividido pelo capital de terceiros.\n- **Grau de imobilização:** quanto do patrimônio líquido está aplicado em ativos não circulantes de uso.\n\n## Rentabilidade\n\n- **Margem líquida:** resultado líquido dividido pela receita líquida.\n- **Retorno sobre o ativo (ROA):** resultado dividido pelo ativo.\n- **Retorno sobre o patrimônio líquido (ROE):** resultado líquido dividido pelo patrimônio líquido.\n\n## Exemplo verificado\n\nAtivo circulante de 500, passivo circulante de 250 e estoques de 150. Liquidez corrente: 500 / 250 = 2,0. Liquidez seca: (500 - 150) / 250 = 1,4. Com patrimônio líquido de 400 e lucro líquido de 80, o ROE é 80 / 400 = 20%.\n\n## Como interpretar\n\nLiquidez corrente maior que 1 indica que, em tese, o ativo circulante cobre o passivo circulante, mas não garante a conversão em prazo hábil. ROE alto pode refletir elevado endividamento, e por isso deve ser lido junto com a estrutura de capital.\n\n## Erros comuns\n\n1. Esquecer de retirar os estoques da liquidez seca.\n2. Calcular o ROE sobre o ativo.\n3. Achar que liquidez maior é sempre melhor.\n4. Comparar índices de empresas de setores muito distintos.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "CPC 26 (R1) — Apresentação das demonstrações contábeis (CVM)",
+     "citation": "Conjunto completo de demonstrações (item 10).",
+     "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_26_R1_rev_14.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+   "topic_key": "contabilidade_geral.analise_demonstracoes",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_publica-0010",
+   "slug": "cp-campo-aplicacao-principios",
+   "subject": "contabilidade_publica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Campo de aplicação e princípios da contabilidade pública",
+   "body_md": "## Campo de aplicação e princípios da contabilidade pública\n\nA **Contabilidade Aplicada ao Setor Público (CASP)** registra, controla e evidencia os atos e fatos que afetam o patrimônio público, sob enfoques orçamentário, patrimonial e financeiro. As principais fontes de estudo são a Lei 4.320/1964, o Manual de Contabilidade Aplicada ao Setor Público (MCASP), editado pela Secretaria do Tesouro Nacional, e as normas do Conselho Federal de Contabilidade, as NBC TSP. O MCASP declara observar a Lei 4.320, a LRF e as normas do CFC.\n\n## Base legal\n\nA Lei 4.320, de 1964, estabelece normas gerais de direito financeiro para a elaboração e o controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal. Segundo o art. 85, os serviços de contabilidade devem permitir o acompanhamento da execução orçamentária, o conhecimento da composição patrimonial, a apuração de custos de serviços industriais, o levantamento de balanços e a análise de resultados econômicos e financeiros.\n\n## Campo de aplicação\n\nNa linha geral das normas, aplica-se aos órgãos, fundos e entidades da administração direta e indireta, e a entidades que recebam recursos públicos para realizar objetivos públicos. As regras detalhadas, inclusive sobre as empresas estatais, devem ser conferidas na norma própria, que não foi lida integralmente.\n\n## Regime contábil\n\n- O art. 35 da Lei 4.320 diz que pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas. Na prática, o enfoque **orçamentário** segue esse critério: receita por regime de caixa e despesa por empenho.\n- O enfoque **patrimonial**, nas normas atuais, reconhece fatos pelo regime de competência.\n\n## Princípios e aspectos\n\nOs princípios de contabilidade, como entidade, continuidade, oportunidade, registro pelo valor original, competência e prudência, são aplicados ao setor público segundo a norma do CFC. Além deles, a contabilidade pública convive com princípios orçamentários, como unidade, universalidade e anualidade.\n\n## Exemplo original\n\nUma prefeitura empenha em dezembro a compra de material entregue em janeiro. Para o orçamento, a despesa pertence ao exercício em que foi empenhada. Para a contabilidade patrimonial, o reconhecimento do estoque e da obrigação depende da entrega, pelo regime de competência.\n\n## Pendências\n\nO texto integral das NBC TSP e do MCASP vigente não foi lido; as indicações acima seguem a Lei 4.320 e resultados de busca.\n\n## Erros comuns\n\n1. Dizer que a receita orçamentária segue o regime de competência.\n2. Confundir o MCASP, que é manual, com lei.\n3. Achar que a contabilidade pública se limita à execução orçamentária.\n4. Atribuir à Lei 4.320 as normas de depreciação do setor público.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "b069411c-d453-3d93-4fec-24cb59b1b1c8",
+   "topic_key": "contabilidade_publica.campo_aplicacao_principios",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_publica-0011",
+   "slug": "cp-variacoes-patrimoniais",
+   "subject": "contabilidade_publica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Variações patrimoniais",
+   "body_md": "## Variações patrimoniais\n\nNo setor público, a **variação patrimonial** é a mudança no patrimônio decorrente de fatos contábeis. O MCASP, na parte de procedimentos patrimoniais, trata das variações patrimoniais aumentativas e diminutivas.\n\n## Classificação\n\n- **Variações patrimoniais quantitativas:** alteram o patrimônio líquido. Dividem-se em **aumentativas (VPA)** e **diminutivas (VPD)**.\n- **Variações patrimoniais qualitativas:** alteram a composição dos elementos patrimoniais sem mudar o patrimônio líquido (por exemplo, compra de um bem com pagamento à vista).\n\nO **resultado patrimonial** do período é a diferença entre as VPA e as VPD: se positivo, superávit patrimonial; se negativo, déficit.\n\n## Exemplos de natureza\n\n- **VPA:** impostos e contribuições, receitas de serviços, transferências recebidas, ganhos com alienação.\n- **VPD:** pessoal e encargos, depreciação, transferências concedidas, perdas.\n\n## Despesa orçamentária e VPD\n\nNem toda despesa orçamentária é VPD, e nem toda VPD é despesa orçamentária:\n\n- A compra de um veículo é despesa orçamentária de capital, mas, para o patrimônio, aumenta o ativo imobilizado e reduz o caixa: variação qualitativa, sem VPD.\n- A **depreciação** é VPD, mas não passa pela execução orçamentária.\n- O pagamento de salários é despesa orçamentária e VPD, em regra reconhecida pela competência.\n\n## Exemplo verificado\n\nEm um período, as VPA somam 800 e as VPD, 650. O resultado patrimonial é 800 - 650 = 150, um superávit. Se, nesse período, houve compra à vista de um bem de 100, isso não altera o resultado, apenas move valor do caixa para o imobilizado.\n\n## Pontos de atenção\n\nA estrutura de contas e a classificação exata das variações dependem do Plano de Contas Aplicado ao Setor Público, atualizado anualmente, segundo o próprio manual; confira o plano do exercício da questão.\n\n## Erros comuns\n\n1. Igualar despesa orçamentária e VPD.\n2. Considerar o resultado patrimonial como igual ao resultado orçamentário.\n3. Achar que a compra de bem permanente reduz o patrimônio líquido.\n4. Esquecer que depreciação é variação diminutiva.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    },
+    {
+     "source": "CFC — NBC TSP 17 (ativo imobilizado do setor público)",
+     "citation": "Norma do setor público sobre imobilizado.",
+     "url": "https://cfc.org.br/wp-content/uploads/2016/02/NBC_TSP_17.pdf",
+     "type": "norma_oficial",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "385ad0cf-d098-65e5-70be-3912b45a3e71",
+   "topic_key": "contabilidade_publica.variacoes_patrimoniais",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_publica-0012",
+   "slug": "cp-demonstracoes-setor-publico",
+   "subject": "contabilidade_publica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Demonstrações contábeis aplicadas ao setor público",
+   "body_md": "## Demonstrações contábeis aplicadas ao setor público\n\nO art. 101 da Lei 4.320 determina que os resultados gerais do exercício sejam demonstrados no **Balanço Orçamentário**, no **Balanço Financeiro**, no **Balanço Patrimonial** e na **Demonstração das Variações Patrimoniais**. A Parte V do MCASP, dedicada às Demonstrações Contábeis Aplicadas ao Setor Público (DCASP), padroniza a estrutura e as definições desses demonstrativos para a União, os Estados, o Distrito Federal e os Municípios, e acrescenta, entre outras, a demonstração dos fluxos de caixa e a das mutações do patrimônio líquido.\n\n## Balanço Orçamentário\n\nCompara as receitas previstas com as realizadas e as despesas fixadas com as executadas, nos estágios de empenho, liquidação e pagamento. Mostra o resultado da execução orçamentária.\n\n## Balanço Financeiro\n\nEvidencia as receitas e despesas **orçamentárias**, os **ingressos e dispêndios extraorçamentários** e os saldos em espécie do início e do fim do exercício. A estrutura é: saldo inicial mais receitas e ingressos igual a despesas e dispêndios mais saldo final.\n\n## Exemplo verificado\n\nSaldo inicial de 100, receitas orçamentárias de 500 e ingressos extraorçamentários de 50 somam 650. Do lado oposto, despesas orçamentárias de 480, dispêndios extraorçamentários de 40 e saldo final de 130 também somam 650.\n\n## Balanço Patrimonial\n\nApresenta ativo, passivo e patrimônio líquido, com classificação em circulante e não circulante. Em adaptação ao setor público, o ativo e o passivo podem ainda ser classificados em financeiro e permanente, e há quadro de contas de compensação, em linha com a prática do manual.\n\n## Demonstração das Variações Patrimoniais\n\nEvidencia as variações quantitativas e o resultado patrimonial do período.\n\n## Demais demonstrações\n\nA **DFC** mostra as entradas e saídas de caixa por atividades operacionais, de investimento e de financiamento. A **DMPL** mostra a evolução do patrimônio líquido. As **notas explicativas** completam o conjunto.\n\n## Pendências\n\nA lista exata de demonstrações obrigatórias e de quadros do balanço patrimonial segue a edição do MCASP vigente em cada exercício; a edição lida em resultado de busca é a de 2022, e a vigente deve ser conferida no site do Tesouro Nacional.\n\n## Erros comuns\n\n1. Confundir Balanço Financeiro com Balanço Patrimonial.\n2. Dizer que o Balanço Orçamentário apresenta o patrimônio líquido.\n3. Esquecer os ingressos extraorçamentários no Balanço Financeiro.\n4. Achar que a DVP evidencia o resultado orçamentário.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "1649b605-f698-04db-1ddd-5035cdbf8f5c",
+   "topic_key": "contabilidade_publica.demonstracoes_setor_publico",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  },
+  {
+   "record_type": "ficha",
+   "source_id": "TAU01-contabilidade_publica-0013",
+   "slug": "cp-patrimonio-divida-publica",
+   "subject": "contabilidade_publica",
+   "kind": "ficha",
+   "level": "intermediario",
+   "title": "Patrimônio e dívida pública",
+   "body_md": "## Patrimônio e dívida pública\n\nO **patrimônio público** abrange bens, direitos e obrigações do ente, avaliáveis em moeda, e serve à prestação de serviços públicos. O MCASP lembra que a definição de ativo e passivo exige controle, evento passado e potencial de serviço ou benefícios econômicos.\n\n## Componentes do patrimônio\n\n- **Ativo:** disponibilidades, créditos, estoques, investimentos e bens de uso, como imobilizado e intangível.\n- **Passivo:** obrigações com fornecedores, pessoal, empréstimos e financiamentos, precatórios e provisões.\n- **Patrimônio líquido:** resultado acumulado e demais componentes.\n\nOs bens de uso comum do povo, como ruas e praças, têm tratamento específico nas normas contábeis, que não foi lido em texto aqui.\n\n## Dívida pública na classificação clássica\n\nA Lei 4.320 divide a dívida em **flutuante** (de curto prazo, como restos a pagar, depósitos e serviços da dívida a pagar) e **fundada** (compromissos exigíveis em prazo superior a doze meses para atender a desequilíbrios orçamentários ou financiar obras e serviços). Os artigos específicos não foram lidos nesta produção; a explicação segue a doutrina geral. As normas mais recentes classificam passivos em circulante e não circulante.\n\n## LRF e limites\n\nO art. 30 da LRF prevê propostas de limites globais para a dívida consolidada e a mobiliária, expressos em percentual da receita corrente líquida e verificados ao final de cada quadrimestre. Cabe ao Presidente da República submeter ao Senado Federal a proposta de limites da dívida consolidada dos entes e ao Congresso Nacional o projeto sobre o limite da dívida mobiliária federal.\n\n## Exemplo verificado\n\nUma prefeitura tem 300 de restos a pagar processados e um financiamento de 2.000 a pagar em cinco anos. Pela classificação clássica, os restos a pagar são dívida flutuante, e o financiamento, dívida fundada. Se a receita corrente líquida é 10.000 e o limite fosse de 120%, a dívida consolidada máxima seria 12.000; a porcentagem é só ilustrativa e não representa limite real.\n\n## Erros comuns\n\n1. Classificar restos a pagar como dívida fundada.\n2. Dizer que a dívida mobiliária é a que tem garantia real.\n3. Achar que o limite da dívida é fixado pela própria LRF em percentuais únicos para todos os entes.\n4. Confundir dívida consolidada, como categoria da LRF, com dívida fundada, como categoria da Lei 4.320.",
+   "locale": "pt-BR",
+   "categories": [
+    "concurso"
+   ],
+   "references": [
+    {
+     "source": "Planalto — Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)",
+     "citation": "Art. 30 sobre limites da dívida consolidada e mobiliária (leitura parcial).",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); art. 30 lido no resumo; demais artigos nao lidos"
+     }
+    },
+    {
+     "source": "Planalto — Lei 4.320/1964 (normas gerais de direito financeiro)",
+     "citation": "Arts. 35, 85 e 101 sobre exercício financeiro, serviços de contabilidade e balanços. Artigos sobre dívida flutuante e fundada não lidos.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "type": "legislacao",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "webfetch",
+      "situacao": "parcial",
+      "nota": "pagina aberta por leitura automatica resumida (copia armazenada em 14/12/2026); conteudo conferido apenas no resumo, sem leitura integral do texto original"
+     }
+    },
+    {
+     "source": "Enap — repositório: material sobre MCASP/CASP",
+     "citation": "Contabilidade aplicada ao setor público e demonstrações.",
+     "url": "https://repositorio.enap.gov.br/bitstreams/cd430c2f-9b3a-4654-bc24-87437106d243/download",
+     "type": "artigo",
+     "verified": "parcial",
+     "verificacao": {
+      "data": "2026-12-13",
+      "metodo": "websearch",
+      "situacao": "parcial",
+      "nota": "apenas trecho em resultado de busca; pagina nao lida integralmente"
+     }
+    }
+   ],
+   "reference_date": "2026-12-12",
+   "read_minutes": 3,
+   "catalog_node_id": "40e1d145-f0ac-c6f9-2dba-891320a23a80",
+   "topic_key": "contabilidade_publica.patrimonio_divida_publica",
+   "order_index": 0,
+   "version": 1,
+   "review_state": "rascunho",
+   "requires_human_review": true,
+   "published": false
+  }
+ ]
+}
