@@ -111,7 +111,6 @@ void main() {
         nodeId: 'fixture',
         category: 'enem',
         limit: 5,
-        newLimit: 20,
         mode: 'new',
       ),
     );
@@ -125,7 +124,6 @@ void main() {
       'p_category': 'enem',
       'p_locale': 'en',
       'p_limit': 5,
-      'p_new_limit': 20,
       'p_mode': 'new',
     });
   });

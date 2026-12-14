@@ -70,35 +70,23 @@ class Flashcard {
 }
 
 /// Student-tunable study sizes, kept on the device per account. Defaults match
-/// the server's (20 per session, 10 new per day); the server still caps them.
+/// the server's (20 per session); the server still caps them.
 class FlashcardPrefs {
-  const FlashcardPrefs({
-    this.limit = 20,
-    this.newLimit = 10,
-    this.mode = 'mixed',
-  });
-  final int limit, newLimit;
+  const FlashcardPrefs({this.limit = 20, this.mode = 'mixed'});
+  final int limit;
 
   /// Último modo escolhido na preparação da sessão (`mixed` = recomendado).
   final String mode;
   static const limitRange = (min: 5, max: 100);
-  static const newRange = (min: 0, max: 50);
-  FlashcardPrefs copyWith({int? limit, int? newLimit, String? mode}) =>
-      FlashcardPrefs(
-        limit: (limit ?? this.limit).clamp(limitRange.min, limitRange.max),
-        newLimit: (newLimit ?? this.newLimit).clamp(newRange.min, newRange.max),
-        mode: mode ?? this.mode,
-      );
-  Map<String, dynamic> toJson() => {
-    'limit': limit,
-    'new_limit': newLimit,
-    'mode': mode,
-  };
+  FlashcardPrefs copyWith({int? limit, String? mode}) => FlashcardPrefs(
+    limit: (limit ?? this.limit).clamp(limitRange.min, limitRange.max),
+    mode: mode ?? this.mode,
+  );
+  Map<String, dynamic> toJson() => {'limit': limit, 'mode': mode};
   factory FlashcardPrefs.fromJson(Map<String, dynamic> j) {
     final mode = j['mode'];
     return const FlashcardPrefs().copyWith(
       limit: j['limit'] as int?,
-      newLimit: j['new_limit'] as int?,
       mode: mode == 'new' || mode == 'due' ? mode as String : 'mixed',
     );
   }
@@ -110,12 +98,11 @@ class FlashcardScope {
     this.subject,
     this.category,
     this.limit = 20,
-    this.newLimit = 10,
     this.mode = 'mixed',
   });
 
   final String? nodeId, subject, category;
-  final int limit, newLimit;
+  final int limit;
   final String mode;
 
   Map<String, dynamic> toJson() => {
@@ -123,7 +110,6 @@ class FlashcardScope {
     'subject': subject,
     'category': category,
     'limit': limit,
-    'new_limit': newLimit,
     'mode': mode,
   };
   factory FlashcardScope.fromJson(Map<String, dynamic> j) => FlashcardScope(
@@ -131,7 +117,6 @@ class FlashcardScope {
     subject: j['subject'] as String?,
     category: j['category'] as String?,
     limit: j['limit'] as int,
-    newLimit: j['new_limit'] as int,
     mode: j['mode'] as String? ?? 'mixed',
   );
   bool matches(FlashcardScope other) =>
@@ -139,7 +124,6 @@ class FlashcardScope {
       subject == other.subject &&
       category == other.category &&
       limit == other.limit &&
-      newLimit == other.newLimit &&
       mode == other.mode;
 }
 

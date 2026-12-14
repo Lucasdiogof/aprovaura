@@ -267,8 +267,7 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
     );
   }
 
-  /// Por que não veio nenhum cartão. A contagem do overview ignora a cota
-  /// diária de novos; a seleção do servidor não.
+  /// Por que não veio nenhum cartão.
   Future<FlashcardSessionEmpty> _diagnose() async {
     try {
       final r = await runtime.repository.overview(category: scope.category);
@@ -294,7 +293,6 @@ class FlashcardSessionCubit extends Cubit<FlashcardSessionState> {
           subject: scope.subject,
           category: scope.category,
           limit: 1,
-          newLimit: scope.newLimit,
           mode: scope.mode,
         ),
       );

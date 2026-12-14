@@ -200,7 +200,6 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
       subject: scope.subject,
       category: scope.category,
       limit: 100,
-      newLimit: state.prefs.newLimit,
       mode: mode,
     );
     final due = await runtime.repository.session(probe('due'));

@@ -153,7 +153,6 @@ class _Result extends StatelessWidget {
     ),
     FlashcardSessionEmpty(:final reason, :final newAvailable) => FcMessage(
       icon: switch (reason) {
-        FlashcardEmptyReason.dailyLimit => Icons.hourglass_bottom_rounded,
         FlashcardEmptyReason.noCards => Icons.inbox_outlined,
         _ => Icons.check_circle_outline_rounded,
       },
@@ -282,91 +281,112 @@ class _Deck extends StatelessWidget {
           child: LayoutBuilder(
             builder: (context, box) => SingleChildScrollView(
               padding: EdgeInsets.symmetric(horizontal: pad, vertical: 8),
-              child: ConstrainedBox(
+              child: Container(
+                width: double.infinity,
                 constraints: BoxConstraints(minHeight: box.maxHeight - 16),
-                child: Center(
-                  child: Container(
-                    width: double.infinity,
-                    constraints: const BoxConstraints(minHeight: 340),
-                    padding: const EdgeInsets.all(24),
-                    decoration: BoxDecoration(
-                      color: colors.surface,
-                      border: Border.all(color: colors.border),
-                      borderRadius: BorderRadius.circular(24),
+                padding: const EdgeInsets.all(24),
+                decoration: BoxDecoration(
+                  color: colors.surface,
+                  border: Border.all(color: colors.border),
+                  borderRadius: BorderRadius.circular(24),
+                ),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Container(
+                      width: 64,
+                      height: 64,
+                      decoration: BoxDecoration(
+                        color: colors.primary.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: Icon(
+                        Icons.lightbulb_outline_rounded,
+                        size: 32,
+                        color: colors.primary,
+                      ),
                     ),
-                    child: Column(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Icon(
-                          state.revealed
-                              ? Icons.lightbulb_outline_rounded
-                              : Icons.psychology_outlined,
-                          size: 30,
+                    const SizedBox(height: 12),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 5,
+                      ),
+                      decoration: BoxDecoration(
+                        color: colors.primary.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: Text(
+                        t.question.toUpperCase(),
+                        style: TextStyle(
+                          fontSize: 12,
+                          letterSpacing: 1.2,
+                          fontWeight: FontWeight.w700,
                           color: colors.primary,
                         ),
-                        const SizedBox(height: 10),
-                        Text(
-                          t.question.toUpperCase(),
-                          style: TextStyle(
-                            fontSize: 12,
-                            letterSpacing: 1,
-                            color: colors.textSecondary,
-                          ),
-                        ),
-                        const SizedBox(height: 14),
-                        DefaultTextStyle.merge(
-                          textAlign: TextAlign.center,
-                          child: TheoryMarkdown(data: card.front, scale: 1.2),
-                        ),
-                        if (card.hint != null &&
-                            card.hint!.isNotEmpty &&
-                            !state.revealed) ...[
-                          const SizedBox(height: 16),
-                          Text(
-                            t.hint,
-                            style: TextStyle(color: colors.textSecondary),
-                          ),
-                          TheoryMarkdown(data: card.hint!),
-                        ],
-                        AnimatedSize(
-                          duration: const Duration(milliseconds: 250),
-                          alignment: Alignment.topCenter,
-                          curve: Curves.easeOutCubic,
-                          child: AnimatedSwitcher(
-                            duration: const Duration(milliseconds: 250),
-                            child: !state.revealed
-                                ? const SizedBox(width: double.infinity)
-                                : Column(
-                                    key: const ValueKey('answer'),
-                                    children: [
-                                      const SizedBox(height: 20),
-                                      Divider(color: colors.border),
-                                      const SizedBox(height: 14),
-                                      Semantics(
-                                        header: true,
-                                        liveRegion: true,
-                                        child: Text(
-                                          t.answerLabel.toUpperCase(),
-                                          style: TextStyle(
-                                            fontSize: 12,
-                                            letterSpacing: 1,
-                                            fontWeight: FontWeight.w700,
-                                            color: colors.primary,
-                                          ),
-                                        ),
-                                      ),
-                                      const SizedBox(height: 12),
-                                      DefaultTextStyle.merge(
-                                        textAlign: TextAlign.center,
-                                        child: TheoryMarkdown(data: card.back),
-                                      ),
-                                    ],
-                                  ),
-                          ),
-                        ),
-                      ],
+                      ),
                     ),
-                  ),
+                    const SizedBox(height: 20),
+                    DefaultTextStyle.merge(
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                      child: TheoryMarkdown(
+                        data: card.front,
+                        centered: true,
+                        scale: state.revealed ? 1.2 : 1.6,
+                      ),
+                    ),
+                    if (card.hint != null &&
+                        card.hint!.isNotEmpty &&
+                        !state.revealed) ...[
+                      const SizedBox(height: 16),
+                      Text(
+                        t.hint,
+                        style: TextStyle(color: colors.textSecondary),
+                      ),
+                      TheoryMarkdown(data: card.hint!),
+                    ],
+                    AnimatedSize(
+                      duration: const Duration(milliseconds: 250),
+                      alignment: Alignment.topCenter,
+                      curve: Curves.easeOutCubic,
+                      child: AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 250),
+                        child: !state.revealed
+                            ? const SizedBox(width: double.infinity)
+                            : Column(
+                                key: const ValueKey('answer'),
+                                children: [
+                                  const SizedBox(height: 20),
+                                  Divider(color: colors.border),
+                                  const SizedBox(height: 14),
+                                  Semantics(
+                                    header: true,
+                                    liveRegion: true,
+                                    child: Text(
+                                      t.answerLabel.toUpperCase(),
+                                      style: TextStyle(
+                                        fontSize: 12,
+                                        letterSpacing: 1,
+                                        fontWeight: FontWeight.w700,
+                                        color: colors.primary,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(height: 12),
+                                  DefaultTextStyle.merge(
+                                    textAlign: TextAlign.center,
+                                    child: TheoryMarkdown(
+                                      data: card.back,
+                                      scale: 1.3,
+                                      centered: true,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ),

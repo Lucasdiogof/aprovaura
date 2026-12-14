@@ -91,7 +91,6 @@ class FlashcardRepositoryImpl implements FlashcardRepository {
         'p_category': scope.category,
         'p_locale': _locale.state.databaseLocale,
         'p_limit': scope.limit,
-        'p_new_limit': scope.newLimit,
         'p_mode': scope.mode,
       }, (raw) => _rows(raw).map(Flashcard.fromJson).toList(growable: false));
 

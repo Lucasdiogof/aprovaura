@@ -103,11 +103,7 @@ class FlashcardNavigation {
       }
       if (node == null) return;
       final prefs = await store?.prefs() ?? const FlashcardPrefs();
-      scope = FlashcardScope(
-        nodeId: node,
-        limit: prefs.limit,
-        newLimit: prefs.newLimit,
-      );
+      scope = FlashcardScope(nodeId: node, limit: prefs.limit);
     }
     if (!context.mounted) return;
     await openSession(context, scope, title: title);

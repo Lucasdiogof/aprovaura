@@ -22,18 +22,18 @@ FlashcardNodeOverview node(
 
 void main() {
   group('availability (cenário 0/5)', () {
-    // Administração Geral gastou a cota de 10 novos; o tópico tem 5 novos.
+    // Administração Geral já teve 10 estudados; o tópico tem 5 novos e não há cota diária.
     final rows = [
       node('adm', 'adm_geral', total: 60, studied: 10, fresh: 50),
       node('ctrl', 'adm_geral', fresh: 5),
     ];
     final scope = const FlashcardScope(nodeId: 'ctrl', subject: 'adm_geral');
 
-    test('contagem diz 5 novos, seleção entrega 0: limite diário', () {
+    test('sem cota diária: sem entrega com novos restantes é inesperado', () {
       final a = FlashcardAvailability.of(rows, scope, dueNow: 0, newNow: 0);
       expect(a.newAvailable, 5);
       expect(a.isEmpty, isTrue);
-      expect(a.reason, FlashcardEmptyReason.dailyLimit);
+      expect(a.reason, FlashcardEmptyReason.unknown);
     });
 
     test('sem novos nem revisões: tudo estudado', () {

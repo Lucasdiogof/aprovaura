@@ -135,10 +135,10 @@ void main() {
         learned: 0,
       );
 
-  // Regressão do tópico "0/5": o overview conta 5 novos, mas a cota diária de
-  // novos (já consumida por outra matéria) faz o servidor devolver 0 cartões.
+  // Regressão do tópico "0/5": não existe mais cota diária; se o servidor não
+  // entregar nada apesar de haver novos, o estado é genérico (sem "meta diária").
   test(
-    'empty deck with new cards left is explained as the daily limit',
+    'empty deck with new cards left is never explained as a daily limit',
     () async {
       deck = [];
       when(
@@ -147,13 +147,13 @@ void main() {
       final cubit = FlashcardSessionCubit(runtime, scope);
       await cubit.load();
       final s = cubit.state as FlashcardSessionEmpty;
-      expect(s.reason, FlashcardEmptyReason.dailyLimit);
+      expect(s.reason, FlashcardEmptyReason.unknown);
       expect(s.newAvailable, 5);
       await cubit.close();
     },
   );
 
-  test('empty deck with every card studied is not a daily limit', () async {
+  test('empty deck with every card studied is all-studied', () async {
     deck = [];
     when(
       () => repo.overview(category: 'enem'),

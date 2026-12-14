@@ -15,8 +15,6 @@ class FlashcardStrings {
       _t('Preferências de estudo', 'Study settings', 'Preferencias de estudio');
   String get perSession =>
       _t('Cartões por sessão', 'Cards per session', 'Tarjetas por sesión');
-  String get newPerDay =>
-      _t('Novos por dia', 'New cards per day', 'Nuevas por día');
   String get nothingNow => _t(
     'Nada para estudar agora nesta etapa. Volte quando houver revisões.',
     'Nothing to study right now in this step. Come back when reviews are due.',
@@ -248,11 +246,6 @@ class FlashcardStrings {
       _t('Quantidade de cartões', 'Number of cards', 'Cantidad de tarjetas');
   String get start => _t('Começar', 'Start', 'Empezar');
   String cardsN(int n) => _t('$n cartões', '$n cards', '$n tarjetas');
-  String get raiseLimit => _t(
-    'Liberar mais 10 novos hoje',
-    'Allow 10 more new cards today',
-    'Permitir 10 nuevas más hoy',
-  );
 
   // ── Estados vazios e de erro ───────────────────────────────────────────
   String emptyTitle(FlashcardEmptyReason r) => switch (r) {
@@ -265,11 +258,6 @@ class FlashcardStrings {
       'Tudo em dia por aqui',
       'All caught up here',
       'Todo al día por aquí',
-    ),
-    FlashcardEmptyReason.dailyLimit => _t(
-      'Meta diária de novos cartões atingida',
-      "Today's new-card limit reached",
-      'Límite diario de tarjetas nuevas alcanzado',
     ),
     FlashcardEmptyReason.noReviews => _t(
       'Nenhuma revisão por agora',
@@ -292,11 +280,6 @@ class FlashcardStrings {
       'Você já estudou todos os cartões novos e não há revisões vencidas. Elas aparecem aqui quando chegar a hora, no ritmo da repetição espaçada.',
       'You have studied every new card and no reviews are due. They show up here when the time comes, following spaced repetition.',
       'Ya estudiaste todas las tarjetas nuevas y no hay repasos vencidos. Aparecerán aquí cuando llegue el momento.',
-    ),
-    FlashcardEmptyReason.dailyLimit => _t(
-      'Você já estudou os novos cartões que definiu para hoje. Os outros $fresh cartões novos continuam esperando: voltam amanhã, ou libere mais hoje.',
-      'You already studied the new cards you set for today. The other $fresh new cards are waiting: they return tomorrow, or allow more today.',
-      'Ya estudiaste las tarjetas nuevas que definiste para hoy. Las otras $fresh nuevas siguen esperando: vuelven mañana, o permite más hoy.',
     ),
     FlashcardEmptyReason.noReviews => _t(
       'Sua memória está em dia. Quando houver revisões, elas aparecem aqui.',

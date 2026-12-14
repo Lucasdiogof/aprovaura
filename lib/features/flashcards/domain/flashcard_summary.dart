@@ -29,16 +29,10 @@ class FlashcardSubjectSummary {
 
 /// Por que uma sessão não tem cartões. Cada motivo pede uma mensagem e uma
 /// ação diferentes.
-enum FlashcardEmptyReason {
-  noCards,
-  allNewStudied,
-  dailyLimit,
-  noReviews,
-  unknown,
-}
+enum FlashcardEmptyReason { noCards, allNewStudied, noReviews, unknown }
 
 /// Contagens de um escopo (soma das linhas do overview) e o que o servidor
-/// entregaria agora, já respeitando o limite diário de novos.
+/// entregaria agora.
 class FlashcardAvailability {
   const FlashcardAvailability({
     required this.total,
@@ -51,19 +45,16 @@ class FlashcardAvailability {
   /// Cartões publicados, novos nunca vistos e revisões vencidas do escopo.
   final int total, newAvailable, due;
 
-  /// Entregáveis agora (até 100 cada): revisões e novos dentro do limite diário.
+  /// Entregáveis agora (até 100 cada): revisões e novos.
   final int dueNow, newNow;
 
   int get recommended => (dueNow + newNow).clamp(0, 100);
   bool get isEmpty => dueNow + newNow == 0;
 
-  /// Contagem e seleção divergem só por um motivo legítimo: a cota diária de
-  /// novos. O `new_available` do overview não a considera.
   FlashcardEmptyReason get reason {
     if (!isEmpty) throw StateError('not_empty');
     if (total == 0) return FlashcardEmptyReason.noCards;
     if (newAvailable == 0) return FlashcardEmptyReason.allNewStudied;
-    if (due == 0 && newNow == 0) return FlashcardEmptyReason.dailyLimit;
     return FlashcardEmptyReason.unknown;
   }
 

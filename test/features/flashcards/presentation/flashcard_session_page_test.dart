@@ -73,7 +73,7 @@ void main() {
       cubit,
       const Stream<FlashcardSessionState>.empty(),
       initialState: const FlashcardSessionEmpty(
-        FlashcardEmptyReason.dailyLimit,
+        FlashcardEmptyReason.allNewStudied,
         newAvailable: 5,
       ),
     );
@@ -83,7 +83,7 @@ void main() {
         child: const FlashcardSessionPage(),
       ),
     );
-    expect(find.text('Meta diária de novos cartões atingida'), findsOneWidget);
+    expect(find.text('Tudo em dia por aqui'), findsOneWidget);
     expect(find.byType(TheoryMarkdown), findsNothing);
   });
 }

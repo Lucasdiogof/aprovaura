@@ -251,11 +251,8 @@ void main() {
       final a = FlashcardOfflineStore(prefs, 'prefs-A');
       final b = FlashcardOfflineStore(prefs, 'prefs-B');
       expect((await a.prefs()).limit, 20);
-      await a.savePrefs(
-        const FlashcardPrefs().copyWith(limit: 999, newLimit: -3),
-      );
+      await a.savePrefs(const FlashcardPrefs().copyWith(limit: 999));
       expect((await a.prefs()).limit, 100);
-      expect((await a.prefs()).newLimit, 0);
       expect((await b.prefs()).limit, 20);
       await a.deleteAccountData();
       expect((await a.prefs()).limit, 20);

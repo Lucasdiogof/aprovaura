@@ -208,15 +208,6 @@ class FlashcardHubPage extends StatelessWidget {
                 step: 5,
                 onChanged: (v) => set(() => value = value.copyWith(limit: v)),
               ),
-              _Stepper(
-                label: t.newPerDay,
-                value: value.newLimit,
-                min: FlashcardPrefs.newRange.min,
-                max: FlashcardPrefs.newRange.max,
-                step: 5,
-                onChanged: (v) =>
-                    set(() => value = value.copyWith(newLimit: v)),
-              ),
             ],
           ),
           actions: [

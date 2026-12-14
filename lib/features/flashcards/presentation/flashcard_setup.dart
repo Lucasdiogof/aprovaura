@@ -40,6 +40,7 @@ class FlashcardStart {
       scope = resume;
     } else {
       final prefs = hub.state.prefs;
+      final nav = Navigator.of(context, rootNavigator: true);
       unawaited(
         showDialog<void>(
           context: context,
@@ -56,8 +57,8 @@ class FlashcardStart {
         ),
       );
       final probe = await hub.availability(base);
+      nav.pop();
       if (!context.mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
       final a = probe is Success<FlashcardAvailability> ? probe.data : null;
       if (a != null &&
           !a.isEmpty &&
@@ -129,7 +130,6 @@ class FlashcardStart {
     subject: base.subject,
     category: base.category,
     limit: limit,
-    newLimit: mode == 'due' ? 0 : prefs.newLimit,
     mode: mode,
   );
 }
@@ -208,37 +208,15 @@ class _SetupSheetState extends State<_SetupSheet> {
             );
     } else if (a.isEmpty) {
       final reason = a.reason;
-      final canRaise =
-          reason == FlashcardEmptyReason.dailyLimit &&
-          hub.state.prefs.newLimit < FlashcardPrefs.newRange.max;
       body = FcMessage(
         scrollable: false,
-        icon: reason == FlashcardEmptyReason.dailyLimit
-            ? Icons.hourglass_bottom_rounded
-            : reason == FlashcardEmptyReason.noCards
+        icon: reason == FlashcardEmptyReason.noCards
             ? Icons.inbox_outlined
             : Icons.check_circle_outline_rounded,
         title: t.emptyTitle(reason),
         body: t.emptyBody(reason, fresh: a.newAvailable),
-        action: canRaise ? t.raiseLimit : t.close,
-        onAction: canRaise
-            ? () async {
-                final p = hub.state.prefs;
-                await hub.savePrefs(p.copyWith(newLimit: p.newLimit + 10));
-                if (!context.mounted) return;
-                Navigator.of(context).pop();
-                unawaited(
-                  FlashcardStart.run(
-                    context,
-                    hub,
-                    base: widget.base,
-                    title: widget.title,
-                  ),
-                );
-              }
-            : () => Navigator.of(context).pop(),
-        secondary: canRaise ? t.close : null,
-        onSecondary: () => Navigator.of(context).pop(),
+        action: t.close,
+        onAction: () => Navigator.of(context).pop(),
       );
     } else {
       final both = a.dueNow > 0 && a.newNow > 0;

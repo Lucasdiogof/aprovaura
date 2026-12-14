@@ -19,7 +19,11 @@ class TheoryMarkdown extends StatelessWidget {
     super.key,
     this.onOpenLink,
     this.scale = 1,
+    this.centered = false,
   });
+
+  /// Centraliza parágrafos (cartões de flashcard).
+  final bool centered;
 
   /// Multiplica os tamanhos de fonte (fórmulas incluídas); padrão 1.
   final double scale;
@@ -49,6 +53,7 @@ class TheoryMarkdown extends StatelessWidget {
 
     final sheet = MarkdownStyleSheet.fromTheme(theme).copyWith(
       p: body,
+      textAlign: centered ? WrapAlignment.center : WrapAlignment.start,
       a: TextStyle(color: colors.primary, decoration: TextDecoration.underline),
       h1: body.copyWith(fontSize: 24, fontWeight: FontWeight.w700),
       h2: body.copyWith(fontSize: 21, fontWeight: FontWeight.w700, height: 1.3),
