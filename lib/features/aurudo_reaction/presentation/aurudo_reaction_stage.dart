@@ -158,13 +158,16 @@ class _AurudoReactionStageState extends State<AurudoReactionStage>
               if (widget.showMascot)
                 SizedBox(
                   width: widget.mascotSize * 1.6,
-                  height: widget.mascotSize * 1.6,
+                  height:
+                      widget.mascotSize *
+                      1.2, // folga só p/ partículas; 1.6 deixava ~48 dp vazios em cima e embaixo
                   child: t < AurudoReactionSequence.mascotAt
                       ? null
                       : _MascotEntrance(
                           instant: sequence.reducedMotion,
                           child: Stack(
                             alignment: Alignment.center,
+                            clipBehavior: Clip.none,
                             children: [
                               if (particlesStyle != null &&
                                   !sequence.reducedMotion)

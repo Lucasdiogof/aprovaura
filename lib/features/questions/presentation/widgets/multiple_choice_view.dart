@@ -13,6 +13,7 @@ import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_secondary_achievement.dart';
+import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_sequence.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_achievement_badge.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_activity_completion.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
@@ -464,6 +465,7 @@ class _FinishedViewState extends State<_FinishedView> {
               xpEarned: xpEarned,
               showXp: widget.awardsRewards,
               strings: strings,
+              instant: _instant,
             ),
             stats: reaction.secondary.isEmpty
                 ? null
@@ -540,8 +542,10 @@ class _ResultStatsCard extends StatelessWidget {
     required this.xpEarned,
     required this.showXp,
     required this.strings,
+    this.instant = false,
   });
 
+  final bool instant;
   final int correctCount;
   final int totalCount;
   final int percent;
@@ -564,31 +568,43 @@ class _ResultStatsCard extends StatelessWidget {
           child: Row(
             children: [
               Expanded(
-                child: StatCell(
-                  icon: Icons.track_changes_rounded,
-                  iconColor: context.colors.primary,
-                  value: '$correctCount/$totalCount',
-                  label: strings.finishedCorrectLabel,
+                child: _CountUp(
+                  end: correctCount,
+                  animate: !instant,
+                  builder: (n) => StatCell(
+                    icon: Icons.track_changes_rounded,
+                    iconColor: context.colors.primary,
+                    value: '$n/$totalCount',
+                    label: strings.finishedCorrectLabel,
+                  ),
                 ),
               ),
               VerticalDivider(color: context.colors.border, width: 1),
               Expanded(
-                child: StatCell(
-                  icon: Icons.bar_chart_rounded,
-                  iconColor: context.colors.primary,
-                  value: '$percent%',
-                  label: strings.finishedScoreLabel,
+                child: _CountUp(
+                  end: percent,
+                  animate: !instant,
+                  builder: (n) => StatCell(
+                    icon: Icons.bar_chart_rounded,
+                    iconColor: context.colors.primary,
+                    value: '$n%',
+                    label: strings.finishedScoreLabel,
+                  ),
                 ),
               ),
               if (showXp) ...[
                 VerticalDivider(color: context.colors.border, width: 1),
                 Expanded(
-                  child: StatCell(
-                    icon: Icons.star_rounded,
-                    iconColor: context.colors.auraViolet,
-                    iconWidget: const AuraGlyph(size: 22),
-                    value: '+$xpEarned',
-                    label: AuraStrings.unit,
+                  child: _CountUp(
+                    end: xpEarned,
+                    animate: !instant,
+                    builder: (n) => StatCell(
+                      icon: Icons.star_rounded,
+                      iconColor: context.colors.auraViolet,
+                      iconWidget: const AuraGlyph(size: 22),
+                      value: '+$n',
+                      label: AuraStrings.unit,
+                    ),
                   ),
                 ),
               ],
@@ -596,6 +612,47 @@ class _ResultStatsCard extends StatelessWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Conta de 0 até [end] quando o cartão aparece na sequência do Aurudo (o
+/// cartão entra em `resultAt`, então espera esse tempo antes de contar);
+/// sem animação com movimento reduzido ou quando a cena já foi vista.
+class _CountUp extends StatelessWidget {
+  const _CountUp({
+    required this.end,
+    required this.builder,
+    this.animate = true,
+  });
+
+  final int end;
+  final bool animate;
+  final Widget Function(int value) builder;
+
+  static const _count = Duration(milliseconds: 900);
+
+  @override
+  Widget build(BuildContext context) {
+    if (!animate || MediaQuery.disableAnimationsOf(context) || end == 0) {
+      return builder(end);
+    }
+    final wait = Duration(
+      milliseconds:
+          (AurudoReactionSequence.totalDuration.inMilliseconds *
+                  AurudoReactionSequence.resultAt)
+              .round(),
+    );
+    final total = wait + _count;
+    return TweenAnimationBuilder<int>(
+      tween: IntTween(begin: 0, end: end),
+      duration: total,
+      curve: Interval(
+        wait.inMilliseconds / total.inMilliseconds,
+        1,
+        curve: Curves.easeOutCubic,
+      ),
+      builder: (_, n, _) => builder(n),
     );
   }
 }
