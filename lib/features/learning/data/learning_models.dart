@@ -121,6 +121,8 @@ TrackStep trackStepFromJson(Map<String, dynamic> j) => TrackStep(
   practiceTarget: _int(j, 'practice_target'),
   practiceAnswered: _int(j, 'practice_answered'),
   practiceAvailable: _int(j, 'practice_available'),
+  practiceCorrect: _int(j, 'practice_correct'),
+  passPct: _intOrNull(j, 'pass_pct'),
   estimatedMinutes: _intOrNull(j, 'est_minutes'),
 );
 
@@ -157,7 +159,7 @@ ContinueLearning continueLearningFromJson(Map<String, dynamic> j) {
   return ContinueLearning(
     trackSlug: _req(j, 'track_slug'),
     trackTitle: _req(j, 'track_title'),
-    stepTitle: _str(j, 'step_title') ?? '',
+    stepTitle: TrackStep.stripModeSuffix(_str(j, 'step_title') ?? ''),
     completedSteps: _int(j, 'completed_steps'),
     stepCount: _int(j, 'step_count'),
     sheetSlug: _str(j, 'sheet_slug'),

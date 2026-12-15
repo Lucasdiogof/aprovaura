@@ -21,9 +21,11 @@ Future<void> showTrailStepSheet(
   BuildContext context, {
   required TrackStep step,
   required AppLanguage language,
-  required ValueChanged<String> onOpenSheet,
-  required void Function(List<String> nodeIds, String stepId) onPractice,
+  required FutureOr<void> Function(String slug) onOpenSheet,
+  required FutureOr<void> Function(List<String> nodeIds, String stepId)
+  onPractice,
   required RecordStepEvent onRecord,
+  Future<TrackStep?> Function(String stepId)? onRefresh,
   Future<void> Function(TrackStep step)? onOpenResource,
   Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus,
   String? Function()? failureText,
@@ -38,6 +40,7 @@ Future<void> showTrailStepSheet(
       onOpenSheet: onOpenSheet,
       onPractice: onPractice,
       onRecord: onRecord,
+      onRefresh: onRefresh,
       onOpenResource: onOpenResource,
       onStudyStatus: onStudyStatus,
       failureText: failureText,
@@ -55,6 +58,7 @@ class TrailStepSheetContent extends StatefulWidget {
     required this.onPractice,
     this.onOpenResource,
     this.onStudyStatus,
+    this.onRefresh,
     required this.onRecord,
     this.failureText,
     this.nextStep,
@@ -64,8 +68,11 @@ class TrailStepSheetContent extends StatefulWidget {
 
   final TrackStep step;
   final AppLanguage language;
-  final ValueChanged<String> onOpenSheet;
-  final void Function(List<String> nodeIds, String stepId) onPractice;
+  final FutureOr<void> Function(String slug) onOpenSheet;
+  final FutureOr<void> Function(List<String> nodeIds, String stepId) onPractice;
+
+  /// Recarrega a etapa depois de ler uma ficha ou praticar (progresso mudou).
+  final Future<TrackStep?> Function(String stepId)? onRefresh;
   final Future<void> Function(TrackStep step)? onOpenResource;
   final Future<Map<String, dynamic>?> Function(TrackStep step)? onStudyStatus;
   final RecordStepEvent onRecord;
@@ -105,6 +112,15 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
     }
     final st = await load(s);
     if (mounted) setState(() => _study = st);
+  }
+
+  Future<void> _refresh() async {
+    final updated = await widget.onRefresh?.call(_step.id);
+    if (!mounted) return;
+    setState(() {
+      _error = null;
+      if (updated != null) _step = updated;
+    });
   }
 
   Future<void> _mark(String event) async {
@@ -202,9 +218,10 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
               child: _SheetAction(
                 icon: Icons.menu_book_outlined,
                 label: t.readSheet(i, s.sheetSlugs.length),
-                onTap: () {
+                onTap: () async {
                   setState(() => _error = null);
-                  widget.onOpenSheet(s.sheetSlugs[i]);
+                  await widget.onOpenSheet(s.sheetSlugs[i]);
+                  await _refresh();
                 },
               ),
             ),
@@ -262,14 +279,29 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
           const SizedBox(height: AppSpacing.sm),
           ...[
             Text(
-              t.answered(
-                s.practiceAnswered,
-                s.practiceAvailable < s.practiceTarget
-                    ? s.practiceAvailable
-                    : s.practiceTarget,
-              ),
+              t.answered(s.practiceProgress, s.practiceGoal),
               style: TextStyle(color: colors.textPrimary),
             ),
+            if (s.passPct != null && s.practiceAnswered > 0) ...[
+              const SizedBox(height: AppSpacing.xs),
+              Text(
+                t.scoreLine(
+                  s.practiceCorrect,
+                  s.practiceAnswered,
+                  s.scorePct,
+                  s.passPct!,
+                ),
+                style: TextStyle(color: colors.textSecondary),
+              ),
+              if (_practiceDone(s) && !s.passScoreMet)
+                Padding(
+                  padding: const EdgeInsets.only(top: AppSpacing.xs),
+                  child: Text(
+                    t.passScoreHint,
+                    style: TextStyle(color: colors.textPrimary),
+                  ),
+                ),
+            ],
             if (s.practiceAvailable < s.practiceTarget) ...[
               const SizedBox(height: AppSpacing.xs),
               Text(
@@ -280,9 +312,15 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
             const SizedBox(height: AppSpacing.md),
             AppButton(
               label: _practiceDone(s) ? t.practiceAgain : t.practice,
-              onPressed: () => widget.onPractice(s.nodeIds, s.id),
+              onPressed: () async {
+                setState(() => _error = null);
+                await widget.onPractice(s.nodeIds, s.id);
+                await _refresh();
+              },
             ),
-            if (_practiceDone(s) && s.state != StepState.completed) ...[
+            if (_practiceDone(s) &&
+                s.passScoreMet &&
+                s.state != StepState.completed) ...[
               const SizedBox(height: AppSpacing.sm),
               _SheetAction(
                 icon: Icons.task_alt,
@@ -291,6 +329,9 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
               ),
             ],
           ],
+        ] else if (s.practiceUnavailable && !s.hasTheory) ...[
+          const SizedBox(height: AppSpacing.lg),
+          Text(t.noQuestions, style: TextStyle(color: colors.textSecondary)),
         ],
       ],
       if (_justCompleted) ...[

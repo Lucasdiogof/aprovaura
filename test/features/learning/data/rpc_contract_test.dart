@@ -176,6 +176,8 @@ const _stepKeys = {
   'practice_target',
   'practice_answered',
   'practice_available',
+  'practice_correct',
+  'pass_pct',
   'est_minutes',
 };
 
@@ -686,7 +688,16 @@ void main() {
         expect(c.kind, ContinueKind.track);
         expect(c.trackSlug, j['track_slug']);
         expect(c.trackTitle, j['track_title']);
-        expect(c.stepTitle, j['step_title']);
+        expect(
+          c.stepTitle,
+          (j['step_title'] as String).replaceFirst(
+            RegExp(
+              r'\s*[:\-–—]\s*(teoria e prática|theory and practice|teoría y práctica)\s*$',
+              caseSensitive: false,
+            ),
+            '',
+          ),
+        );
         expect(c.completedSteps, j['completed_steps']);
         expect(c.stepCount, j['step_count']);
         expect(c.sheetSlug, j['sheet_slug']);

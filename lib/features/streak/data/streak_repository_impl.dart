@@ -17,9 +17,13 @@ class StreakRepositoryImpl implements StreakRepository {
   final ConnectionMonitor _monitor;
   final PendingSyncQueue _queue;
 
+  // Days kept offline go first: otherwise the server sees a gap, zeroes the
+  // streak and raises the break notice just before the queued day restores it.
   @override
-  Future<Result<Streak>> getOrRefresh() =>
-      _callAndParse('get_or_refresh_user_streak');
+  Future<Result<Streak>> getOrRefresh() async {
+    if (_monitor.isOnline) await _queue.flush();
+    return _callAndParse('get_or_refresh_user_streak');
+  }
 
   // Offline, the completion is kept with its Sao Paulo calendar day and sent
   // later; register_activity_completion(p_activity_date) credits that day,

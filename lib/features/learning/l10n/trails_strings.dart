@@ -412,6 +412,29 @@ class TrailsStrings {
     AppLanguage.spanish => 'Meta de práctica cumplida',
   };
 
+  String scoreLine(
+    int correct,
+    int answered,
+    int pct,
+    int min,
+  ) => switch (language) {
+    AppLanguage.portuguese =>
+      'Acertos: $correct de $answered ($pct%). Mínimo para concluir: $min%.',
+    AppLanguage.english =>
+      'Correct: $correct of $answered ($pct%). Minimum to complete: $min%.',
+    AppLanguage.spanish =>
+      'Aciertos: $correct de $answered ($pct%). Mínimo para completar: $min%.',
+  };
+
+  String get passScoreHint => switch (language) {
+    AppLanguage.portuguese =>
+      'Refaça as questões que errou para chegar ao mínimo e concluir a etapa.',
+    AppLanguage.english =>
+      'Redo the questions you missed to reach the minimum and complete the step.',
+    AppLanguage.spanish =>
+      'Rehaz las preguntas que fallaste para llegar al mínimo y completar la etapa.',
+  };
+
   String get noQuestions => switch (language) {
     AppLanguage.portuguese =>
       'Ainda não há questões disponíveis para esta etapa. '
@@ -452,6 +475,7 @@ class TrailsStrings {
     'practice_not_reached' => practiceMissing(
       (f.intField('required') ?? 0) - (f.intField('answered') ?? 0),
     ),
+    'pass_score_not_reached' => passScoreHint,
     'study_step_criteria_not_met' => stepCriteria,
     'step_unavailable' ||
     'track_unavailable' ||

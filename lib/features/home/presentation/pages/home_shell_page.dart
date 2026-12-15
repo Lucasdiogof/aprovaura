@@ -30,13 +30,21 @@ class HomeShellPage extends StatefulWidget {
 class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
   final _shellCubit = HomeShellCubit();
   late final _profileCubit = ProfileCubit(sl<ProfileRepository>(), widget.user);
+  // Back from the background (maybe on another day): streak and goal may differ.
+  late final AppLifecycleListener _lifecycle;
 
   @override
   void initState() {
     super.initState();
+    _lifecycle = AppLifecycleListener(onResume: _refresh);
     sl<StreakCubit>().load();
     sl<XpCubit>().load();
     sl<HomeSummaryCubit>().load();
+  }
+
+  void _refresh() {
+    sl<StreakCubit>().load();
+    sl<HomeSummaryCubit>().refresh();
   }
 
   @override
@@ -47,15 +55,16 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
   }
 
   // Fires when a pushed screen (quick practice, review errors, favorites,
-  // a catalog activity) pops back to the shell -- refreshes the daily-goal
-  // and pending/favorites counts without needing a real navigation event
-  // wired through every one of those screens.
+  // a catalog activity, a trail) pops back to the shell -- refreshes the
+  // streak, daily-goal and pending/favorites counts without needing a real
+  // navigation event wired through every one of those screens.
   @override
-  void didPopNext() => sl<HomeSummaryCubit>().refresh();
+  void didPopNext() => _refresh();
 
   @override
   void dispose() {
     appRouteObserver.unsubscribe(this);
+    _lifecycle.dispose();
     _shellCubit.close();
     _profileCubit.close();
     super.dispose();

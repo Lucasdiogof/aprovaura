@@ -81,6 +81,8 @@ class TrackStep {
     this.practiceTarget = 0,
     this.practiceAnswered = 0,
     this.practiceAvailable = 0,
+    this.practiceCorrect = 0,
+    this.passPct,
     this.estimatedMinutes,
   });
 
@@ -102,10 +104,38 @@ class TrackStep {
 
   /// Questões serváveis hoje; < [practiceTarget] ⇒ a UI explica, sem quebrar.
   final int practiceAvailable;
+
+  /// Respondidas hoje certas (a última resposta de cada questão vale).
+  final int practiceCorrect;
+
+  /// Acerto mínimo (%) para concluir a prática; só a avaliação final tem.
+  final int? passPct;
   final int? estimatedMinutes;
 
   bool get hasTheory => sheetSlugs.isNotEmpty;
   bool get hasPractice => practiceTarget > 0;
+
+  /// Meta efetiva: a da etapa, ou o que existe de questões se for menos.
+  int get practiceGoal =>
+      practiceAvailable < practiceTarget ? practiceAvailable : practiceTarget;
+
+  /// Respondidas limitadas à meta (as respostas de outras etapas do mesmo
+  /// tópico também contam, então o bruto pode passar da meta). Etapa
+  /// concluída mostra a meta cheia: o marco é definitivo, mas o bruto muda
+  /// quando o objetivo (categoria) ou o banco de questões muda.
+  int get practiceProgress =>
+      state == StepState.completed || practiceAnswered > practiceGoal
+      ? practiceGoal
+      : practiceAnswered;
+
+  /// Acerto atual em % (0 sem respostas).
+  int get scorePct => practiceAnswered == 0
+      ? 0
+      : (practiceCorrect * 100 / practiceAnswered).round();
+
+  /// Mesma regra do servidor: sem mínimo, ou acerto*100 >= mínimo*respondidas.
+  bool get passScoreMet =>
+      passPct == null || practiceCorrect * 100 >= passPct! * practiceAnswered;
   bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
 
   static final _modeSuffix = RegExp(
@@ -114,7 +144,10 @@ class TrackStep {
   );
 
   /// Título sem o sufixo "teoria e prática" (o tipo já aparece ao lado).
-  String get displayTitle => title.replaceFirst(_modeSuffix, '');
+  String get displayTitle => stripModeSuffix(title);
+
+  static String stripModeSuffix(String title) =>
+      title.replaceFirst(_modeSuffix, '');
 
   /// Tipo mostrado ao aluno: uma etapa mista sem questões (ou sem fichas) é
   /// apresentada só pelo que existe. Não altera conclusão nem progresso.

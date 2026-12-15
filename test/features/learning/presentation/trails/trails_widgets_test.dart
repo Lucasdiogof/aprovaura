@@ -43,6 +43,8 @@ TrackStep _step(
   int available = 20,
   bool theoryDone = false,
   bool noSheets = false,
+  int correct = 0,
+  int? passPct,
 }) => TrackStep(
   id: 's$pos',
   position: pos,
@@ -54,6 +56,8 @@ TrackStep _step(
   practiceTarget: target,
   practiceAnswered: answered,
   practiceAvailable: available,
+  practiceCorrect: correct,
+  passPct: passPct,
   theoryDone: theoryDone,
 );
 
@@ -345,6 +349,7 @@ void main() {
       String? Function()? failureText,
       TrackStep? Function()? nextStep,
       ValueChanged<TrackStep>? onOpenNext,
+      Future<TrackStep?> Function(String)? onRefresh,
     }) async {
       _size(tester, 360, 1400);
       await tester.pumpApp(
@@ -358,10 +363,76 @@ void main() {
             failureText: failureText,
             nextStep: nextStep,
             onOpenNext: onOpenNext,
+            onRefresh: onRefresh,
           ),
         ),
       );
     }
+
+    testWidgets('voltar da pratica recarrega a etapa e limpa o erro', (
+      tester,
+    ) async {
+      await pump(
+        tester,
+        _step(2, StepState.inProgress, answered: 0),
+        onRefresh: (_) async => _step(2, StepState.inProgress, answered: 8),
+      );
+      expect(find.text('Respondidas: 0 de 10'), findsOneWidget);
+      await tester.tap(find.text('Praticar'));
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('Respondidas: 8 de 10'), findsOneWidget);
+    });
+
+    testWidgets('respondidas acima da meta aparecem limitadas a ela', (
+      tester,
+    ) async {
+      await pump(tester, _step(2, StepState.inProgress, answered: 14));
+      expect(find.text('Respondidas: 10 de 10'), findsOneWidget);
+    });
+
+    testWidgets(
+      'avaliacao abaixo do minimo: mostra acerto e esconde concluir',
+      (tester) async {
+        await pump(
+          tester,
+          _step(
+            3,
+            StepState.inProgress,
+            kind: StepKind.assessment,
+            answered: 10,
+            correct: 6,
+            passPct: 70,
+            noSheets: true,
+          ),
+        );
+        expect(
+          find.text('Acertos: 6 de 10 (60%). Mínimo para concluir: 70%.'),
+          findsOneWidget,
+        );
+        expect(find.text('Meta de prática cumprida'), findsNothing);
+        expect(find.textContaining('Refaça as questões'), findsOneWidget);
+      },
+    );
+
+    testWidgets('avaliacao no minimo: permite concluir a pratica', (
+      tester,
+    ) async {
+      await pump(
+        tester,
+        _step(
+          3,
+          StepState.inProgress,
+          kind: StepKind.assessment,
+          answered: 10,
+          correct: 7,
+          passPct: 70,
+          noSheets: true,
+        ),
+      );
+      expect(find.text('Meta de prática cumprida'), findsOneWidget);
+      expect(find.textContaining('Refaça as questões'), findsNothing);
+    });
 
     testWidgets('fichas, pratica e meta', (tester) async {
       String? sheet;
@@ -585,5 +656,20 @@ void main() {
       expect(find.text('4 de 6 etapas · 2 etapas novas'), findsOneWidget);
       expect(find.text('Ver trilhas'), findsNothing);
     });
+  });
+
+  test('practiceProgress: meta cheia quando concluída, senão limitada', () {
+    expect(_step(1, StepState.completed, answered: 0).practiceProgress, 10);
+    expect(_step(1, StepState.inProgress, answered: 14).practiceProgress, 10);
+    expect(_step(1, StepState.inProgress, answered: 3).practiceProgress, 3);
+    expect(
+      _step(
+        1,
+        StepState.inProgress,
+        answered: 9,
+        available: 6,
+      ).practiceProgress,
+      6,
+    );
   });
 }

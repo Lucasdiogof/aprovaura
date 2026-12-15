@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:aura/core/di/injection_container.dart';
@@ -95,12 +97,16 @@ class TrailsListPage extends StatelessWidget {
 }
 
 typedef OpenTrail = Future<void> Function(BuildContext context, String slug);
-typedef OpenSheet = void Function(BuildContext context, String slug);
+typedef OpenSheet = FutureOr<void> Function(BuildContext context, String slug);
 typedef StudyStatus = Future<Map<String, dynamic>?> Function(TrackStep step);
 typedef OpenResource =
     Future<void> Function(BuildContext context, TrackStep step);
 typedef StartPractice =
-    void Function(BuildContext context, List<String> nodeIds, String stepId);
+    FutureOr<void> Function(
+      BuildContext context,
+      List<String> nodeIds,
+      String stepId,
+    );
 
 /// Detalhe de uma trilha. Abrir ficha e iniciar prática ficam por conta de
 /// quem integra (leitor de teoria e sessão de questões).
@@ -156,6 +162,15 @@ class _DetailBody extends StatelessWidget {
       language: language,
       onOpenSheet: (s) => onOpenSheet?.call(context, s),
       onPractice: (nodes, id) => onPractice?.call(context, nodes, id),
+      onRefresh: (id) async {
+        await cubit.refresh();
+        final s = cubit.state;
+        if (s is! TrackDetailLoaded) return null;
+        for (final x in s.detail.steps) {
+          if (x.id == id) return x;
+        }
+        return null;
+      },
       onOpenResource: onOpenResource == null
           ? null
           : (step) => onOpenResource!(context, step),
