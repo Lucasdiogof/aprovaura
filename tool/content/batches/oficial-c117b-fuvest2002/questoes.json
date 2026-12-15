@@ -1,0 +1,434 @@
+[
+  {
+    "source_key": "FUVEST-2002-F1-V-Q042",
+    "subject": "fisica",
+    "topic_key": "89939da9-3bec-40f4-826d-514c063a9351",
+    "prompt": "No medidor de energia elétrica usado na medição do consumo de residências, há um disco, visível externamente, que pode girar. Cada rotação completa do disco corresponde a um consumo de energia elétrica de 3,6 watt-hora. Mantendo-se, em uma residência, apenas um equipamento ligado, observa-se que o disco executa uma volta a cada 40 segundos. Nesse caso, a potência consumida por esse equipamento é de, aproximadamente,",
+    "options": [
+      "36 W",
+      "90 W",
+      "144 W",
+      "324 W",
+      "1000 W"
+    ],
+    "correct_index": 3,
+    "explanation": "Como 40 s correspondem a 1/90 h, a potência é 3,6 Wh ÷ (1/90 h) = 324 W. Os demais valores não reproduzem a taxa de consumo dada. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-V-Q046",
+    "subject": "fisica",
+    "topic_key": "8f3b95a7-93f3-4d62-b383-d9b66d005f08",
+    "prompt": "Radiações como raios X, luz verde, luz ultravioleta, micro-ondas ou ondas de rádio são caracterizadas por seu comprimento de onda (λ) e por sua frequência (f). Quando essas radiações se propagam no vácuo, todas apresentam o mesmo valor para",
+    "options": [
+      "λ",
+      "f",
+      "f·λ",
+      "λ/f",
+      "λ²/f"
+    ],
+    "correct_index": 2,
+    "explanation": "A relação é c = fλ, constante para ondas eletromagnéticas no vácuo. A frequência, o comprimento de onda e os quocientes propostos variam. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-V-Q059",
+    "subject": "fisica",
+    "topic_key": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+    "prompt": "Um equipamento possui um sistema formado por um pistão, com massa de 10 kg, que se movimenta, sem atrito, em um cilindro de seção transversal S = 0,01 m². Operando em uma região onde a pressão atmosférica é de 10,0 × 10⁴ Pa, o ar aprisionado abaixo do pistão mantém o pistão a uma altura H = 18 cm. Quando esse sistema é levado a operar em uma região onde a pressão atmosférica é de 8,0 × 10⁴ Pa, mantendo-se a mesma temperatura, a nova altura H no interior do cilindro passa a ser aproximadamente de (g = 10 m/s²)",
+    "options": [
+      "5,5 cm",
+      "14,7 cm",
+      "20 cm",
+      "22 cm",
+      "36 cm"
+    ],
+    "correct_index": 3,
+    "explanation": "A pressão do gás é a atmosférica mais mg/S = 10.000 Pa. Assim, P₁ = 110.000 Pa e P₂ = 90.000 Pa. Pela transformação isotérmica, P₁H₁ = P₂H₂, resultando em H₂ = 22 cm. As demais alturas não satisfazem essa relação. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-V-Q072",
+    "subject": "quimica",
+    "topic_key": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+    "prompt": "Considere três metais A, B e C, dos quais apenas A reage com ácido clorídrico diluído, liberando hidrogênio. Varetas de A, B e C foram espetadas em uma laranja, cujo suco é uma solução aquosa de pH = 4. A e B foram ligados externamente por um resistor (formação da pilha 1). Após alguns instantes, removeu-se o resistor, que foi então utilizado para ligar A e C (formação da pilha 2). Nesse experimento, o polo positivo e o metal corroído na pilha 1 e o polo positivo e o metal corroído na pilha 2 são, respectivamente,",
+    "options": [
+      "B, A; A, C",
+      "B, A; C, A",
+      "B, B; C, C",
+      "A, A; C, A",
+      "A, B; A, C"
+    ],
+    "correct_index": 1,
+    "explanation": "A é o metal mais facilmente oxidado e atua como ânodo nas duas pilhas, sofrendo corrosão. B e C são os respectivos cátodos, polos positivos. As outras combinações invertem polos ou metais corroídos. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-V-Q078",
+    "subject": "quimica",
+    "topic_key": "2e117b4e-3e7c-492e-82dc-22b964209b9a",
+    "prompt": "O vírus da febre aftosa não sobrevive em pH < 6 ou pH > 9, condições essas que provocam a reação de hidrólise das ligações peptídicas de sua camada proteica. Para evitar a proliferação dessa febre, pessoas que deixam zonas infectadas mergulham, por instantes, as solas de seus sapatos em uma solução aquosa de desinfetante, que pode ser o carbonato de sódio. Neste caso, considere que a velocidade da reação de hidrólise aumenta com o aumento da concentração de íons hidroxila (OH⁻). Em uma zona afetada, foi utilizada uma solução aquosa de carbonato de sódio, mantida à temperatura ambiente, mas que se mostrou pouco eficiente. Para tornar este procedimento mais eficaz, bastaria",
+    "options": [
+      "utilizar a mesma solução, porém a uma temperatura mais baixa.",
+      "preparar uma nova solução utilizando água dura (rica em íons Ca²⁺).",
+      "preparar uma nova solução mais concentrada.",
+      "adicionar água destilada à mesma solução.",
+      "utilizar a mesma solução, porém com menor tempo de contato."
+    ],
+    "correct_index": 2,
+    "explanation": "Segundo o modelo da prova, o carbonato sofre hidrólise e gera OH⁻. Aumentar sua concentração favorece a reação. Resfriar ou diluir diminui a velocidade; cálcio pode precipitar carbonato; reduzir o contato não melhora a ação. É uma questão de cinética, não uma orientação sanitária. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q002",
+    "subject": "geografia",
+    "topic_key": "3da92cbb-f674-4829-ad98-d346809fcb78",
+    "prompt": "Considere as afirmações abaixo sobre os polos tecnológicos no Brasil, no contexto da prova de 2002. I. Os polos tecnológicos concentram as atividades de pesquisa e desenvolvimento de tecnologias de ponta. II. Os polos tecnológicos concentram atividades industriais que independem de outros setores da economia. III. O principal polo tecnológico do país é a Zona Franca de Manaus, devido à presença de várias incubadoras tecnológicas. IV. Os principais polos tecnológicos do Estado de São Paulo se localizam na capital, em São José dos Campos, Campinas e São Carlos. Está correto o que se afirma em",
+    "options": [
+      "I e II.",
+      "I e III.",
+      "I e IV.",
+      "II e III.",
+      "II e IV."
+    ],
+    "correct_index": 2,
+    "explanation": "I descreve a concentração de pesquisa e inovação e IV identifica centros paulistas importantes naquele contexto. II é falsa porque a inovação depende de redes econômicas e institucionais. III confunde um polo industrial com o principal polo tecnológico. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q004",
+    "subject": "geografia",
+    "topic_key": "cfe523b9-6edd-4b76-85ac-76bcbf1b49ba",
+    "prompt": "Quanto à formação do território brasileiro, podemos afirmar que",
+    "options": [
+      "a mineração, no século XVIII, foi importante na integração do território devido às relações com o Sul, provedor de charque e mulas, e com o Rio de Janeiro, por onde escoava o ouro.",
+      "a pecuária no rio São Francisco, desenvolvida a partir das numerosas vilas da Zona da Mata, foi um elemento importante na integração do território nacional.",
+      "a economia baseada, no século XVI, na exploração das drogas do sertão integrou a porção Centro-Oeste à região Sul.",
+      "a economia açucareira do Nordeste brasileiro, baseada no binômio plantation e escravidão, foi a responsável pela incorporação, ao Brasil, de territórios pertencentes à Espanha.",
+      "a extração do pau-brasil, promovida pelos paulistas, por meio das entradas e bandeiras, foi importante na expansão das fronteiras do território brasileiro."
+    ],
+    "correct_index": 0,
+    "explanation": "A mineração articulou regiões fornecedoras de animais e alimentos e rotas de exportação pelo Rio de Janeiro. A origem da pecuária em B é incorreta; drogas do sertão remetem à Amazônia; açúcar e pau-brasil não explicam as expansões indicadas em D e E. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q005",
+    "subject": "geografia",
+    "topic_key": "3da92cbb-f674-4829-ad98-d346809fcb78",
+    "prompt": "No Brasil, a atuação de empresas transnacionais no setor agroindustrial apresenta: I. Investimentos no plantio e na aquisição de terras. II. Participação na produção vinícola que integra a base alimentar da população brasileira. III. Investimentos no beneficiamento de produtos agrícolas. IV. Associação e fusão com empresas de capital nacional do setor. Está correto o que se afirma em",
+    "options": [
+      "apenas I.",
+      "I e II.",
+      "I, III e IV.",
+      "II, III e IV.",
+      "apenas IV."
+    ],
+    "correct_index": 2,
+    "explanation": "As transnacionais atuam no plantio, na aquisição de terras, no beneficiamento agrícola e na associação com empresas nacionais. I, III e IV são verdadeiras; II é falsa, pois a produção vinícola não integra a base alimentar brasileira. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q009",
+    "subject": "geografia",
+    "topic_key": "38591ed7-9d86-4b5e-9330-b8810e8ef782",
+    "prompt": "A construção de um conjunto habitacional, em área outrora usada como depósito de lixo industrial, pode ocasionar",
+    "options": [
+      "inversão térmica causada pela liberação de gases, nos meses mais quentes do ano.",
+      "rachaduras nos edifícios, pela acomodação das camadas de lixo.",
+      "fim do escoamento superficial, devido à impermeabilização do solo, provocada pela construção.",
+      "refluxo do chorume, devido ao rebaixamento do lençol freático.",
+      "aumento do processo erosivo, devido à elevação do lençol freático."
+    ],
+    "correct_index": 1,
+    "explanation": "Os resíduos podem compactar-se desigualmente, gerando recalques e rachaduras. Inversão térmica é fenômeno atmosférico; a impermeabilização aumenta o escoamento superficial; as consequências sobre chorume e erosão não decorrem necessariamente da situação descrita. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q014",
+    "subject": "geografia",
+    "topic_key": "c78a7a6e-b797-4f63-bc88-df1daefe4237",
+    "prompt": "Devido ao processo de mundialização da economia, podemos afirmar que as empresas transnacionais",
+    "options": [
+      "investem apenas em países que praticam baixas taxas de juros, aproveitando facilidades na obtenção de crédito.",
+      "investem apenas em países que oferecem um mercado consumidor expressivo, já que a produção destina-se ao mercado interno.",
+      "dispõem de grande mobilidade territorial, sendo que seus investimentos restringem-se a países que integram blocos econômicos comerciais.",
+      "investem em países aliados aos Estados Unidos, por determinação do Conselho de Segurança da ONU.",
+      "dispõem de grande mobilidade territorial, sendo que seus investimentos migram para países que oferecem vantagens fiscais."
+    ],
+    "correct_index": 4,
+    "explanation": "A mobilidade do capital facilita a busca de vantagens fiscais e produtivas. Investimentos não se restringem a juros baixos, grandes mercados, blocos comerciais ou aliados dos EUA, nem são determinados pelo Conselho de Segurança. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q017",
+    "subject": "geografia",
+    "topic_key": "c78a7a6e-b797-4f63-bc88-df1daefe4237",
+    "prompt": "No ano 2000, foi firmado um acordo entre os Estados Unidos e a China, visando facilitar investimentos de empresas norte-americanas no território chinês. No entanto, o acordo gerou protestos",
+    "options": [
+      "da União Europeia, pois ela perderia oportunidades de comércio com a China, principal exportador de cereais para o bloco.",
+      "de países da América Latina, pois desviaria investimentos destinados a essa região para a Ásia, dificultando as futuras relações comerciais na ALCA, em 2005.",
+      "de trabalhadores chineses, pois a chegada de capital externo não seria condizente com o modelo de desenvolvimento adotado na China desde a Revolução.",
+      "da Organização Mundial do Comércio, pois não incluía garantia de respeito aos direitos humanos entre as partes envolvidas nas negociações comerciais.",
+      "de trabalhadores sindicalizados dos Estados Unidos, por se sentirem ameaçados de perder postos de trabalho, devido à migração de capitais para a China."
+    ],
+    "correct_index": 4,
+    "explanation": "Sindicatos dos EUA temiam a transferência de empregos para a China, onde os custos de produção eram menores. As demais alternativas não identificam os agentes e motivos da oposição sindical ao acordo histórico. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q018",
+    "subject": "geografia",
+    "topic_key": "c78a7a6e-b797-4f63-bc88-df1daefe4237",
+    "prompt": "O processo de descolonização na África foi acompanhado por",
+    "options": [
+      "elevação nas taxas de crescimento da população do campo, que foi modernizado para produzir alimentos para o mercado interno.",
+      "abertura da economia dos países africanos, devido à dimensão do seu mercado consumidor, aumentando significativamente sua participação no comércio mundial.",
+      "democratização do continente, que se livrou das ditaduras nele instaladas nos anos noventa do século XX, com apoio das antigas metrópoles.",
+      "imposição política externa de limites fronteiriços, que gerou uma série de lutas políticas internas em vários países.",
+      "migração controlada da população africana, decorrente dos conflitos tribais, para países que anteriormente dominaram o continente."
+    ],
+    "correct_index": 3,
+    "explanation": "As novas nações herdaram fronteiras coloniais definidas externamente, que reuniram ou separaram grupos e territórios e contribuíram para conflitos. As demais opções generalizam modernização rural, abertura econômica, democratização e migração controlada, que não caracterizaram o processo como um todo. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q023",
+    "subject": "biologia",
+    "topic_key": "4c802fad-3592-4adb-9031-5b7f4cf48fe0",
+    "prompt": "Os dois processos que ocorrem na meiose, responsáveis pela variabilidade genética dos organismos que se reproduzem sexuadamente, são:",
+    "options": [
+      "duplicação dos cromossomos e pareamento dos cromossomos homólogos.",
+      "segregação independente dos pares de cromossomos homólogos e permutação entre os cromossomos homólogos.",
+      "separação da dupla-hélice da molécula de DNA e replicação de cada uma das fitas.",
+      "duplicação dos cromossomos e segregação independente dos pares de cromossomos homólogos.",
+      "replicação da dupla-hélice da molécula de DNA e permutação entre os cromossomos homólogos."
+    ],
+    "correct_index": 1,
+    "explanation": "A segregação independente distribui diferentes combinações cromossômicas; a permutação troca segmentos entre cromátides de homólogos. Replicação e duplicação conservam a informação genética, e pareamento isolado não é recombinação. Somente a segunda opção reúne os dois mecanismos. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q027",
+    "subject": "biologia",
+    "topic_key": "ac32071e-53bb-4644-bc7e-a0dfe219e216",
+    "prompt": "Considere o surgimento de flor, fruto e semente: A — em uma planta ao longo de um ano e B — no reino vegetal ao longo do tempo evolutivo. Comparando A e B, a sequência em que os órgãos surgem, nos dois casos, é",
+    "options": [
+      "diferente, pois, em A, a sequência é flor, seguida simultaneamente por fruto e semente; e, em B, é fruto e semente simultaneamente, seguidos por flor.",
+      "diferente, pois, em A, a sequência é flor, seguida por fruto, seguido por semente; e, em B, é flor e semente simultaneamente, seguidas por fruto.",
+      "diferente, pois, em A, a sequência é flor, seguida simultaneamente por fruto e semente; e, em B, é semente, seguida simultaneamente por flor e fruto.",
+      "igual, pois, em ambos, a sequência é flor, seguida simultaneamente por fruto e semente.",
+      "igual, pois, em ambos, a sequência é flor, seguida por fruto, seguido por semente."
+    ],
+    "correct_index": 2,
+    "explanation": "Nas angiospermas, a flor antecede o desenvolvimento de fruto e sementes. Evolutivamente, sementes antecederam flores e frutos, como mostram as gimnospermas. As demais opções igualam os processos ou invertem a sequência evolutiva. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q029",
+    "subject": "biologia",
+    "topic_key": "18976237-e643-437e-8216-7ff0c5a09df5",
+    "prompt": "A bactéria Streptococcus iniae afeta o cérebro de peixes, causando a doença do peixe louco. A partir de 1995, os criadores de trutas de Israel começaram a vacinar seus peixes. Apesar disso, em 1997, ocorreu uma epidemia causada por uma linhagem de bactéria resistente à vacina. Os cientistas acreditam que essa linhagem surgiu por pressão evolutiva induzida pela vacina, o que quer dizer que a vacina",
+    "options": [
+      "induziu mutações específicas nas bactérias, tornando-as resistentes ao medicamento.",
+      "induziu mutações específicas nos peixes, tornando-os suscetíveis à infecção pela outra linhagem de bactéria.",
+      "causou o enfraquecimento dos órgãos dos peixes, permitindo sua infecção pela outra linhagem de bactéria.",
+      "levou ao desenvolvimento de anticorpos específicos que, ao se ligarem às bactérias, tornaram-nas mais agressivas.",
+      "permitiu a proliferação de bactérias mutantes resistentes, ao impedir o desenvolvimento das bactérias da linhagem original."
+    ],
+    "correct_index": 4,
+    "explanation": "A vacina impôs pressão seletiva que favoreceu variantes resistentes. Não induziu mutações direcionadas em bactérias ou peixes, nem implica enfraquecimento dos órgãos ou aumento da agressividade bacteriana provocado por anticorpos. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q032",
+    "subject": "biologia",
+    "topic_key": "ac32071e-53bb-4644-bc7e-a0dfe219e216",
+    "prompt": "Os adubos inorgânicos industrializados, conhecidos pela sigla NPK, contêm sais de três elementos químicos: nitrogênio, fósforo e potássio. Qual das alternativas indica as principais razões pelas quais esses elementos são indispensáveis à vida de uma planta? (Funções na ordem N, P e K.)",
+    "options": [
+      "Constituinte de ácidos nucleicos e proteínas; constituinte de ácidos nucleicos e proteínas; constituinte de ácidos nucleicos, glicídios e proteínas.",
+      "Atua no equilíbrio osmótico e na permeabilidade celular; constituinte de ácidos nucleicos; atua no equilíbrio osmótico e na permeabilidade celular.",
+      "Constituinte de ácidos nucleicos e proteínas; constituinte de ácidos nucleicos; atua no equilíbrio osmótico e na permeabilidade celular.",
+      "Constituinte de ácidos nucleicos, glicídios e proteínas; atua no equilíbrio osmótico e na permeabilidade celular; constituinte de proteínas.",
+      "Constituinte de glicídios; constituinte de ácidos nucleicos e proteínas; atua no equilíbrio osmótico e na permeabilidade celular."
+    ],
+    "correct_index": 2,
+    "explanation": "Nitrogênio integra aminoácidos e bases nitrogenadas; fósforo integra nucleotídeos; potássio regula o equilíbrio osmótico e o funcionamento das membranas. As demais combinações atribuem funções inadequadas, como potássio constituinte de proteínas ou nitrogênio constituinte de glicídios. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q034",
+    "subject": "biologia",
+    "topic_key": "d80746e0-0836-482c-8fc9-67d7596e8efb",
+    "prompt": "Em artigo publicado na Folha de S. Paulo em 6 de agosto de 2000, José Reis comenta pesquisas que relacionam a origem evolutiva da alga unicelular Cryptomonas à incorporação de um organismo por outro. O artigo explica que certas organelas celulares teriam se originado de células anteriormente livres, incorporadas por uma célula hospedeira. São exemplos de endossimbiontes em células animais e em células de plantas, respectivamente,",
+    "options": [
+      "aparelho de Golgi e centríolos.",
+      "centríolos e vacúolos.",
+      "lisossomos e cloroplastos.",
+      "mitocôndrias e vacúolos.",
+      "mitocôndrias e cloroplastos."
+    ],
+    "correct_index": 4,
+    "explanation": "Mitocôndrias descendem de bactérias aeróbias e cloroplastos de cianobactérias incorporadas por endossimbiose. DNA próprio e dupla membrana são evidências dessa origem. Golgi, centríolos, vacúolos e lisossomos não são de origem endossimbiótica. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q040",
+    "subject": "biologia",
+    "topic_key": "d00e2a28-2f3f-426a-b8c8-09029d320752",
+    "prompt": "O modo de nutrição das bactérias é muito diversificado: existem bactérias fotossintetizantes, que obtêm energia da luz; bactérias quimiossintetizantes, que obtêm energia de reações químicas inorgânicas; bactérias saprofágicas, que se alimentam de matéria orgânica morta; bactérias parasitas, que se alimentam de hospedeiros vivos. Indique a alternativa que relaciona corretamente cada tipo de bactéria com sua posição na teia alimentar, na ordem: fotossintetizante, quimiossintetizante, saprofágica e parasita.",
+    "options": [
+      "Decompositor, produtor, consumidor, decompositor.",
+      "Consumidor, consumidor, decompositor, consumidor.",
+      "Produtor, consumidor, decompositor, decompositor.",
+      "Produtor, decompositor, consumidor, consumidor.",
+      "Produtor, produtor, decompositor, consumidor."
+    ],
+    "correct_index": 4,
+    "explanation": "As fotossintetizantes e quimiossintetizantes autótrofas do modelo descrito são produtoras; as saprofágicas decompõem matéria orgânica morta; as parasitas consomem matéria orgânica de hospedeiros vivos. As demais opções trocam pelo menos um papel trófico. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q048",
+    "subject": "matematica",
+    "topic_key": "184775e6-5bcb-4648-80d5-e7d97ee02af7",
+    "prompt": "Dois triângulos congruentes, com lados coloridos, são indistinguíveis se podem ser sobrepostos de tal modo que as cores dos lados coincidentes sejam as mesmas. Dados dois triângulos equiláteros congruentes, cada um de seus lados é pintado com uma cor escolhida dentre duas possíveis, com igual probabilidade. A probabilidade de que esses triângulos sejam indistinguíveis é de:",
+    "options": [
+      "1/2",
+      "3/4",
+      "9/16",
+      "5/16",
+      "15/32"
+    ],
+    "correct_index": 3,
+    "explanation": "Configurações com o mesmo número de lados de uma cor são equivalentes por simetria. As probabilidades de 0, 1, 2 e 3 lados são 1/8, 3/8, 3/8 e 1/8. A coincidência tem probabilidade igual à soma dos quadrados: 20/64 = 5/16. Os demais valores não correspondem a essa distribuição. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q049",
+    "subject": "matematica",
+    "topic_key": "eaf55158-60df-41a1-a5e4-06a810df3d53",
+    "prompt": "Em um bloco retangular (isto é, paralelepípedo reto retângulo) de volume 27/8, as medidas das arestas concorrentes em um mesmo vértice estão em progressão geométrica. Se a medida da aresta maior é 2, a medida da aresta menor é:",
+    "options": [
+      "7/8",
+      "8/8",
+      "9/8",
+      "10/8",
+      "11/8"
+    ],
+    "correct_index": 2,
+    "explanation": "Para arestas a, b e 2 em PG, b² = 2a. O volume 2ab = b³ = 27/8 fornece b = 3/2; a = b²/2 = 9/8. Os demais valores não satisfazem simultaneamente volume e progressão. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q064",
+    "subject": "historia",
+    "topic_key": "e93f87be-ca79-4813-9a67-616320aa9a8a",
+    "prompt": "Em Viagem por toda a ilha da Grã-Bretanha (1724), Daniel Defoe descreve pequenas moradias dispersas em que trabalhadores, suas mulheres e filhos realizavam tarefas como cardar e fiar, garantindo sustento às famílias. Essa passagem descreve o sistema de trabalho",
+    "options": [
+      "manufatureiro, no qual um empregador reúne num único local dezenas de trabalhadores.",
+      "da corporação de ofício, no qual os trabalhadores têm o controle dos meios de produção.",
+      "fabril, no qual o empresário explora o trabalho do exército industrial de reserva.",
+      "em domicílio, no qual todos os membros de uma família trabalham em casa e por tarefa.",
+      "de cogestão, no qual todos os trabalhadores dirigem a produção."
+    ],
+    "correct_index": 3,
+    "explanation": "A atividade ocorre nas residências e envolve familiares, característica do sistema domiciliar. Não há concentração numa fábrica ou manufatura, nem referência a corporações de ofício ou cogestão. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q067",
+    "subject": "historia",
+    "topic_key": "9d1627ca-eade-4dcf-83dc-a1acfcd096c8",
+    "prompt": "Em carta de 1801, Beethoven relata que suas composições eram muito procuradas, recebia mais encomendas do que conseguia atender e podia negociar os valores de suas obras com diversos editores. Dessa afirmação, pode-se deduzir que Beethoven foi um artista que,",
+    "options": [
+      "ao se colocar sob a proteção dos mecenas, continuou a tradição dos antecessores.",
+      "ao vender suas obras no mercado, tornou-se independente dos mecenas.",
+      "ao se independizar dos mecenas, foi repudiado pelos demais músicos clássicos.",
+      "ao adaptar suas composições ao gosto popular, rompeu com a música erudita.",
+      "ao subordinar sua arte ao melhor preço, tornou-se um músico venal e conformista."
+    ],
+    "correct_index": 1,
+    "explanation": "A carta evidencia maior autonomia econômica em relação ao mecenato pela venda de obras. Não comprova rejeição por músicos, ruptura com a música erudita ou conformismo; a primeira opção contraria a autonomia expressa. A interpretação não significa que Beethoven nunca recebeu patrocínio. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q068",
+    "subject": "historia",
+    "topic_key": "ad10464d-0d11-4255-9fef-d341a0f856d6",
+    "prompt": "Em Cultura e opulência do Brasil (1711), Antonil descreve a condução de boiadas por trabalhadores de diferentes origens, incluindo brancos, mestiços, negros e indígenas, que procuravam obter algum lucro com a atividade. Alguns seguiam à frente dos animais e outros os conduziam por trás, mantendo a boiada unida. O texto expressa uma atividade econômica característica",
+    "options": [
+      "do sertão nordestino, dando origem a trabalhadores diferenciados do resto da colônia.",
+      "de regiões canavieiras onde se utilizava mão de obra disponível na entressafra do açúcar.",
+      "de todo o território da América portuguesa onde era fácil obter mão de obra indígena e negra.",
+      "das regiões do Nordeste, produtoras de charque, que empregavam mão de obra assalariada.",
+      "do sul da colônia, visando abastecer de carne a região açucareira do Nordeste."
+    ],
+    "correct_index": 0,
+    "explanation": "A pecuária do sertão nordestino desenvolveu organização do trabalho distinta da plantation. Não se trata de trabalho de entressafra, atividade homogênea em toda a colônia, fabricação de charque ou fornecimento de carne originado no Sul. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q070",
+    "subject": "historia",
+    "topic_key": "3a6764c6-67a5-4941-b3c0-aa0b5e17a190",
+    "prompt": "Os artigos 3 e 4 da Constituição do Haiti de 1801, assinada por Toussaint Louverture, determinavam a abolição da escravidão e o acesso a empregos independentemente da cor dos indivíduos. Lendo esse conteúdo e associando-o ao processo de independência das Américas espanhola e francesa, é possível concluir que",
+    "options": [
+      "como no Haiti, em todos os demais movimentos houve uma preocupação dominante com as aspirações populares.",
+      "a independência do Haiti foi um caso especial nas Américas, pois foi liderada por negros e mulatos.",
+      "na mesma década da independência do Haiti, as demais colônias do Caribe alcançaram a libertação.",
+      "o movimento de independência do Haiti foi inspirado pelo modelo dos Estados Unidos.",
+      "a independência do Haiti foi concedida por Napoleão Bonaparte, com base nos princípios liberais."
+    ],
+    "correct_index": 1,
+    "explanation": "A revolução haitiana distinguiu-se pela liderança de negros e mestiços e pela luta contra a escravidão. Outras independências foram frequentemente lideradas por elites; o Caribe não se libertou naquela década; o movimento teve dinâmica própria e enfrentou a intervenção napoleônica. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q071",
+    "subject": "historia",
+    "topic_key": "f479bffd-9b8d-4b42-aa90-b17fb95862f4",
+    "prompt": "No Brasil, tanto no Primeiro Reinado, quanto no período regencial,",
+    "options": [
+      "aconteceram reformas políticas que tinham por objetivo a democratização do poder.",
+      "ocorreram embates entre portugueses e brasileiros que chegaram a pôr em perigo a independência.",
+      "disseminaram-se as ideias republicanas até a constituição de um partido político.",
+      "mantiveram-se as mesmas estruturas institucionais do período colonial.",
+      "houve tentativas de separação das províncias que puseram em perigo a unidade nacional."
+    ],
+    "correct_index": 4,
+    "explanation": "A Confederação do Equador, no Primeiro Reinado, e a Revolução Farroupilha, iniciada na Regência, ameaçaram a unidade territorial. Não houve democratização ampla em ambos; a independência não foi ameaçada da maneira proposta; o partido republicano surgiu depois e as instituições mudaram. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q073",
+    "subject": "historia",
+    "topic_key": "9d1627ca-eade-4dcf-83dc-a1acfcd096c8",
+    "prompt": "Em texto de cerca de 1900, Luigi Molinari critica a pátria como instrumento de sustentação dos exércitos, a religião como meio de sujeição aos sacerdotes e ricos, e a propriedade como instituição sustentada pela violência e pela apropriação ilegítima. O texto expressa ideias filiadas ao",
+    "options": [
+      "sindicalismo.",
+      "chauvinismo.",
+      "evolucionismo.",
+      "anarquismo.",
+      "positivismo."
+    ],
+    "correct_index": 3,
+    "explanation": "A rejeição conjunta da autoridade estatal, da autoridade religiosa institucional e da propriedade, no contexto de Molinari, caracteriza o anarquismo. Sindicalismo diz respeito à organização dos trabalhadores; chauvinismo exalta a nação; evolucionismo e positivismo não explicam o conjunto de críticas. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FUVEST-2002-F1-T-Q077",
+    "subject": "historia",
+    "topic_key": "5508a9c1-91a7-463b-bf08-a36f296d2251",
+    "prompt": "No Manifesto dos ministros militares à Nação, de 29 de agosto de 1961, os ministros afirmavam que a posse de João Goulart em um regime presidencialista, que conferia amplos poderes ao chefe do governo, incentivaria o caos e a luta civil. Este Manifesto revela que os militares",
+    "options": [
+      "estavam excluídos de qualquer poder no regime de democracia presidencial.",
+      "eram favoráveis à manutenção do regime democrático e parlamentarista.",
+      "justificavam uma possibilidade de intervenção armada em regime democrático.",
+      "apoiavam a interferência externa nas questões de política interna do país.",
+      "eram contrários ao regime socialista implantado pelo presidente em exercício."
+    ],
+    "correct_index": 2,
+    "explanation": "O manifesto integrava a tentativa de impedir a posse constitucional de João Goulart após a renúncia de Jânio Quadros e justificava uma intervenção militar. Não mostra exclusão dos militares do poder, defesa inequívoca da democracia parlamentarista, apoio à ingerência estrangeira ou existência de regime socialista. Gabarito: (C).",
+    "k": "C"
+  }
+]
