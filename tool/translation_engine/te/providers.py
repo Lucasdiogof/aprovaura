@@ -53,6 +53,7 @@ class Provider:
     max_workers = 4
     chars_per_min = None     # throttling do plano gratuito
     local = False            # sem cobranca por traducao
+    html = True              # False: envia Markdown puro (LLMs)
 
     def __init__(self, cfg=None):
         self.cfg = cfg or {}
@@ -146,6 +147,7 @@ class Ollama(Provider):
     """LLM local (gratis). Baseline de qualidade e fallback offline."""
     name = 'ollama'
     local = True
+    html = False
     max_items, max_chars, max_workers = 1, 6000, 4
     LANG = {'en': 'American English', 'es': 'neutral Latin American Spanish'}
 
@@ -173,6 +175,26 @@ class Ollama(Provider):
         return out
 
 
+class TGemma(Ollama):
+    """TranslateGemma (Google) via Ollama: prompt oficial do modelo, sem system prompt."""
+    name = 'tgemma'
+    NAME = {'en': ('English', 'en'), 'es': ('Spanish', 'es')}
+
+    def translate(self, texts, src, tgt):
+        L, c = self.NAME[tgt]
+        out = []
+        for t in texts:
+            p = ('You are a professional Portuguese (pt-BR) to %s (%s) translator. Your goal is to accurately convey the meaning and '
+                 'nuances of the original Portuguese text while adhering to %s grammar, vocabulary, and cultural sensitivities.\n'
+                 'Produce only the %s translation, without any additional explanations or commentary. Keep every HTML tag and every '
+                 'placeholder such as XQ12X exactly as is. Please translate the following Portuguese text into %s:\n\n\n%s') % (L, c, L, L, L, t)
+            r = http_json(self.cfg.get('url', 'http://localhost:11434') + '/api/chat', {
+                'model': self.cfg.get('model', 'translategemma:12b'), 'stream': False, 'options': {'temperature': 0},
+                'messages': [{'role': 'user', 'content': p}]}, {}, timeout=600)
+            out.append(r['message']['content'].strip())
+        return out
+
+
 class Mock(Provider):
     """Deterministico, sem rede: para testes."""
     name = 'mock'
@@ -183,7 +205,7 @@ class Mock(Provider):
         return ['[%s] %s' % (tgt, t) for t in texts]
 
 
-PROVIDERS = {c.name: c for c in (Azure, Google, Libre, Ollama, Mock)}
+PROVIDERS = {c.name: c for c in (Azure, Google, Libre, Ollama, TGemma, Mock)}
 
 
 def register(name, cls):

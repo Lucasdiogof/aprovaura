@@ -103,7 +103,9 @@ def tokens_of(s):
 
 
 # ---- ida/volta do formato enviado ao provedor (HTML minimo) ----
-def to_wire(seg):
+def to_wire(seg, as_html=True):
+    if not as_html:  # LLMs entendem Markdown nativo: sem conversao para HTML
+        return seg
     s = html.escape(seg, quote=False)
     s = re.sub(r'\*\*(.+?)\*\*|__(.+?)__', lambda m: '<b>%s</b>' % (m.group(1) or m.group(2)), s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', s)
@@ -111,7 +113,9 @@ def to_wire(seg):
     return RX_TOK.sub(lambda m: '<span class="notranslate" translate="no">%s</span>' % m.group(0), s)
 
 
-def from_wire(out):
+def from_wire(out, as_html=True):
+    if not as_html:
+        return RX_SPAN.sub(r'\1', out).strip()
     s = RX_SPAN.sub(r'\1', out)
     s = re.sub(r'<b>\s*', '**', s, flags=re.I)
     s = re.sub(r'\s*</b>', '**', s, flags=re.I)

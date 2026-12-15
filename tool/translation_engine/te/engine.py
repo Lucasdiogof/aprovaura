@@ -99,7 +99,7 @@ class Engine:
         keys = list(todo)
         batches, cur, n = [], [], 0
         for k in keys:
-            w = P.to_wire(todo[k][1])
+            w = P.to_wire(todo[k][1], prov.html)
             if cur and (len(cur) >= prov.max_items or n + len(w) > prov.max_chars):
                 batches.append(cur)
                 cur, n = [], 0
@@ -127,7 +127,7 @@ class Engine:
             self.stats['segs_mt'] += len(b)
             for (k, _), o in zip(b, outs):
                 pr, s = todo[k]
-                md = P.from_wire(o)
+                md = P.from_wire(o, prov.html)
                 bad = P.wire_ok(s, md)
                 if bad:
                     problems.append({'sev': 'error', 'field': '?', 'msg': 'segmento %s: %s' % (k[:8], bad)})
