@@ -37,7 +37,7 @@ def row(kind, it, f):
 def export(store, outdir, kinds, langs, include_existing=False, chunk=100, dry=False):
     """Incremental: so itens validados ('done') ainda nao exportados."""
     sts = ("'done'", "'existing'") if include_existing else ("'done'",)
-    rows = store.q('select i.kind,i.id,i.lang,i.version,i.fields,i.origin from items i where i.status in (%s) and i.exported is null '
+    rows = store.q('select i.kind,i.id,i.lang,i.version,i.fields,i.origin from items i where i.status in (%s) and i.exported is null and not exists (select 1 from prod p where p.kind=i.kind and p.id=i.id and p.lang=i.lang) '
                    'and i.kind in (%s) and i.lang in (%s) order by i.kind,i.id,i.lang' % (
                        ','.join(sts), ','.join('?' * len(kinds)), ','.join('?' * len(langs))), (*kinds, *langs))
     stamp = time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())

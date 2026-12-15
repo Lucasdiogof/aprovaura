@@ -18,7 +18,7 @@ LANG = {'pt': 'pt', 'en': 'en', 'es': 'es'}
 
 def load_config(path=None):
     cfg = {'db': os.path.join(HERE, 'state', 'te.sqlite'), 'glossaries': os.path.join(HERE, 'glossaries'),
-           'providers': {}, 'workers': 4}
+           'providers': {}, 'workers': 4, 'auto_translate': False}
     path = path or os.path.join(HERE, 'te_config.json')
     if os.path.exists(path):
         cfg.update(json.load(open(path, encoding='utf-8')))
@@ -55,6 +55,9 @@ class Engine:
         self.stats = {'items': 0, 'segs_tm': 0, 'segs_mt': 0, 'chars': 0}
 
     def provider(self, name):
+        if not self.cfg.get('auto_translate'):
+            raise PV.ProviderError('traducao automatica DESATIVADA (decisao: traducoes sao feitas pelo GPT; use pack/import). '
+                                   'Para reativar: "auto_translate": true em te_config.json')
         p = PV.get(name, self.cfg['providers'].get(name, {}))
         why = p.missing()
         if why:

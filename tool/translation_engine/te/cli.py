@@ -4,7 +4,7 @@ import os
 import sys
 import time
 
-from . import adapters, report
+from . import adapters, gpt, report
 from . import providers as PV
 from .engine import Engine, load_config
 from .export import export
@@ -134,6 +134,17 @@ def main(argv=None):
     s.add_argument('--providers', default='azure,google,libre,ollama')
     s.add_argument('--langs', default='en,es')
     s.add_argument('--out', default=None)
+    s = sp.add_parser('reconcile', help='carrega a presenca de traducoes em producao (JSON de leitura) e marca o que ja existe')
+    s.add_argument('prod_json')
+    sp.add_parser('dedupe', help='copia traducoes para fontes identicas (0 tokens)')
+    s = sp.add_parser('pack', help='pacotes enxutos para o GPT (so pendentes)')
+    s.add_argument('--kinds', default='sheet,question')
+    s.add_argument('--max-chars', type=int, default=24000)
+    s.add_argument('--batches', type=int, default=4, help='maximo de pacotes POR TIPO')
+    s = sp.add_parser('import', help='importa saida_*.json do GPT e valida (estrutura, nao semantica)')
+    s.add_argument('files', nargs='+')
+    s = sp.add_parser('fixpack', help='pacotes de correcao so com os problemas')
+    s.add_argument('--max-chars', type=int, default=24000)
     s = sp.add_parser('mcp')
     a = ap.parse_args(argv)
     cfg = load_config(a.config)
@@ -144,6 +155,17 @@ def main(argv=None):
     if a.cmd == 'compare':
         return out(compare(cfg, a.sample, split(a.providers), split(a.langs), a.out or os.path.join(os.path.dirname(cfg['db']), 'compare')))
     eng = Engine(cfg)
+    if a.cmd == 'reconcile':
+        return out(gpt.reconcile(eng.store, json.load(open(a.prod_json, encoding='utf-8'))))
+    if a.cmd == 'dedupe':
+        return out({'copiadas': gpt.dedupe(eng.store)})
+    if a.cmd == 'pack':
+        gpt.dedupe(eng.store)
+        return out(gpt.pack(eng.store, cfg, split(a.kinds), a.max_chars, a.batches))
+    if a.cmd == 'import':
+        return out([gpt.import_file(eng.store, f) for p in a.files for f in adapters.expand([p])])
+    if a.cmd == 'fixpack':
+        return out(gpt.fixpack(eng.store, cfg, max_chars=a.max_chars))
     if a.cmd == 'ingest':
         out(do_ingest(eng, a.paths, split(a.langs)))
     elif a.cmd == 'seed':

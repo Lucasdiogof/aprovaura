@@ -16,6 +16,9 @@ create table if not exists items(kind text, id text, lang text, subject text, ve
   primary key(kind,id,lang));
 create index if not exists items_status on items(status, kind, lang);
 create table if not exists tm(key text primary key, lang text, src text, tgt text, origin text, created real);
+create table if not exists prod(kind text, id text, lang text, primary key(kind,id,lang));  -- o que ja esta no Supabase (leitura)
+create table if not exists batches(id text primary key, kind text, created real, state text, manifest text);  -- pacotes GPT
+create table if not exists batch_items(batch text, id text, kind text, k int, state text, primary key(batch,k));
 create table if not exists usage(provider text, period text, chars int default 0, requests int default 0,
   primary key(provider,period));
 """
