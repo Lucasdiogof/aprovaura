@@ -1,0 +1,514 @@
+[
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q141",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "Uma fábrica de sorvetes utiliza embalagens plásticas no formato de paralelepípedo retangular reto. Internamente, a embalagem tem 10 cm de altura e base de 20 cm por 10 cm. No processo de confecção do sorvete, uma mistura é colocada na embalagem no estado líquido e, quando levada ao congelador, tem seu volume aumentado em 25%, ficando com consistência cremosa.\nInicialmente é colocada na embalagem uma mistura sabor chocolate com volume de 1 000 cm3 e, após essa mistura ficar cremosa, será adicionada uma mistura sabor morango, de modo que, ao final do processo de congelamento, a embalagem fique completamente preenchida com sorvete, sem transbordar.\nO volume máximo, em cm³, da mistura sabor morango que deverá ser colocado na embalagem é",
+  "options": [
+   "450.",
+   "500.",
+   "600.",
+   "750.",
+   "1 000."
+  ],
+  "correct_index": 2,
+  "explanation": "O volume da embalagem é 20 × 10 × 10 = 2 000 cm³. O chocolate cremoso ocupa 1,25 × 1 000 = 1 250 cm³, restando 750 cm³. Como a mistura de morango também cresce 25%, o volume líquido máximo é 750 / 1,25 = 600 cm³ (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q142",
+  "subject": "matematica",
+  "topic_key": "bffeabfb-0137-3421-56b6-dbdb5a074754",
+  "prompt": "Em uma central de atendimento, cem pessoas receberam senhas numeradas de 1 até 100. Uma das senhas é sorteada ao acaso.\nQual é a probabilidade de a senha sorteada ser um número de 1 a 20?",
+  "options": [
+   "1/100",
+   "19/100",
+   "20/100",
+   "21/100",
+   "80/100"
+  ],
+  "correct_index": 2,
+  "explanation": "Há 20 senhas favoráveis, de 1 a 20, em 100 possíveis. A probabilidade é 20/100 (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q143",
+  "subject": "matematica",
+  "topic_key": "0b5be031-c0b4-8b29-3818-4eb328610557",
+  "prompt": "Em uma seletiva para a final dos 100 metros livres de natação, numa olimpíada, os atletas, em suas respectivas raias, obtiveram os seguintes tempos, em segundos: raia 1, 20,90; raia 2, 20,90; raia 3, 20,50; raia 4, 20,80; raia 5, 20,60; raia 6, 20,60; raia 7, 20,90; raia 8, 20,96.\nA mediana dos tempos apresentados no quadro é",
+  "options": [
+   "20,70.",
+   "20,77.",
+   "20,80.",
+   "20,85.",
+   "20,90."
+  ],
+  "correct_index": 3,
+  "explanation": "Em ordem crescente: 20,50; 20,60; 20,60; 20,80; 20,90; 20,90; 20,90; 20,96. Com 8 valores, a mediana é a média do 4º e do 5º: (20,80 + 20,90)/2 = 20,85 (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q144",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "O Esquema I mostra a configuração de uma quadra de basquete. Os trapézios em cinza, chamados de garrafões, correspondem a áreas restritivas. [Figura/imagem transcrita em texto.] No Esquema I (antes de 2010), cada garrafão é um trapézio com bases de 360 cm e 600 cm e altura de 580 cm. Visando atender as orientações do Comitê Central da Federação Internacional de Basquete (Fiba) em 2010, que unificou as marcações das diversas ligas, foi prevista uma modificação nos garrafões das quadras, que passariam a ser retângulos, como mostra o Esquema II: retângulo de 490 cm por 580 cm.\nApós executadas as modificações previstas, houve uma alteração na área ocupada por cada garrafão, que corresponde a um(a)",
+  "options": [
+   "aumento de 5 800 cm².",
+   "aumento de 75 400 cm².",
+   "aumento de 214 600 cm².",
+   "diminuição de 63 800 cm².",
+   "diminuição de 272 600 cm²."
+  ],
+  "correct_index": 0,
+  "explanation": "A área do trapézio é (360 + 600)/2 × 580 = 278 400 cm². A do retângulo é 490 × 580 = 284 200 cm². A diferença é 284 200 − 278 400 = 5 800 cm², um aumento (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q145",
+  "subject": "matematica",
+  "topic_key": "2a2a7580-0ee3-bd3c-8785-5158169a21a6",
+  "prompt": "O gerente de um cinema fornece anualmente ingressos gratuitos para escolas. Este ano serão distribuídos 400 ingressos para uma sessão vespertina e 320 ingressos para uma sessão noturna de um mesmo filme. Várias escolas podem ser escolhidas para receberem ingressos. Há alguns critérios para a distribuição dos ingressos:\n1) cada escola deverá receber ingressos para uma única sessão;\n2) todas as escolas contempladas deverão receber o mesmo número de ingressos;\n3) não haverá sobra de ingressos (ou seja, todos os ingressos serão distribuídos).\nO número mínimo de escolas que podem ser escolhidas para obter ingressos, segundo os critérios estabelecidos, é",
+  "options": [
+   "2.",
+   "4.",
+   "9.",
+   "40.",
+   "80."
+  ],
+  "correct_index": 2,
+  "explanation": "O número de ingressos por escola deve dividir 400 e 320. Para ter o mínimo de escolas, usa-se o maior valor, mdc(400, 320) = 80. São 400/80 = 5 escolas na sessão vespertina e 320/80 = 4 na noturna, ou seja, 9 escolas (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q146",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "Para resolver o problema de abastecimento de água foi decidida, numa reunião do condomínio, a construção de uma nova cisterna. A cisterna atual tem formato cilíndrico, com 3 m de altura e 2 m de diâmetro, e estimou-se que a nova cisterna deverá comportar 81 m3 de água, mantendo o formato cilíndrico e a altura da atual. Após a inauguração da nova cisterna a antiga será desativada. Utilize 3,0 como aproximação para π.\nQual deve ser o aumento, em metros, no raio da cisterna para atingir o volume desejado?",
+  "options": [
+   "0,5",
+   "1,0",
+   "2,0",
+   "3,5",
+   "8,0"
+  ],
+  "correct_index": 2,
+  "explanation": "A cisterna atual tem raio 1 m. Na nova, V = π r² h, então 81 = 3 × r² × 3, ou r² = 9 e r = 3 m. O aumento é 3 − 1 = 2,0 m (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q148",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "Uma carga de 100 contêineres, idênticos ao modelo apresentado na Figura 1, deverá ser descarregada no porto de uma cidade. Para isso, uma área retangular de 10 m por 32 m foi cedida para o empilhamento desses contêineres (Figura 2). [Figura/imagem transcrita em texto.] Na Figura 1, cada contêiner é um bloco retangular com 6,4 m de comprimento, 2,5 m de largura e 2,5 m de altura. De acordo com as normas desse porto, os contêineres deverão ser empilhados de forma a não sobrarem espaços nem ultrapassarem a área delimitada.\nApós o empilhamento total da carga e atendendo à norma do porto, a altura mínima a ser atingida por essa pilha de contêineres é",
+  "options": [
+   "12,5 m.",
+   "17,5 m.",
+   "25,0 m.",
+   "22,5 m.",
+   "32,5 m."
+  ],
+  "correct_index": 0,
+  "explanation": "A base de cada contêiner mede 6,4 × 2,5 = 16 m², e a área cedida é 10 × 32 = 320 m². Em cada camada cabem 320/16 = 20 contêineres. São 100/20 = 5 camadas de 2,5 m, ou seja, 12,5 m (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q149",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "Para o modelo de um troféu foi escolhido um poliedro P, obtido a partir de cortes nos vértices de um cubo. Com um corte plano em cada um dos cantos do cubo, retira-se o canto, que é um tetraedro de arestas menores do que metade da aresta do cubo. Cada face do poliedro P, então, é pintada usando uma cor distinta das demais faces.\nCom base nas informações, qual é a quantidade de cores que serão utilizadas na pintura das faces do troféu?",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "24",
+   "30"
+  ],
+  "correct_index": 2,
+  "explanation": "O cubo tem 6 faces, que continuam existindo. Cada um dos 8 cortes nos vértices cria 1 face nova. São 6 + 8 = 14 faces e, portanto, 14 cores (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q150",
+  "subject": "matematica",
+  "topic_key": "8bee72ed-99cd-47b8-09e9-d037139da3f5",
+  "prompt": "Uma padaria vende, em média, 100 pães especiais por dia e arrecada com essas vendas, em média, R$ 300,00. Constatou-se que a quantidade de pães especiais vendidos diariamente aumenta, caso o preço seja reduzido, de acordo com a equação q = 400 – 100p, na qual q representa a quantidade de pães especiais vendidos diariamente e p, o seu preço em reais.\nA fim de aumentar o fluxo de clientes, o gerente da padaria decidiu fazer uma promoção. Para tanto, modificará o preço do pão especial de modo que a quantidade a ser vendida diariamente seja a maior possível, sem diminuir a média de arrecadação diária na venda desse produto.\nO preço p, em reais, do pão especial nessa promoção deverá estar no intervalo",
+  "options": [
+   "R$ 0,50 ≤ p < R$ 1,50",
+   "R$ 1,50 ≤ p < R$ 2,50",
+   "R$ 2,50 ≤ p < R$ 3,50",
+   "R$ 3,50 ≤ p < R$ 4,50",
+   "R$ 4,50 ≤ p < R$ 5,50"
+  ],
+  "correct_index": 0,
+  "explanation": "A arrecadação p × (400 − 100p) deve ser pelo menos 300, ou seja, p² − 4p + 3 ≤ 0, o que dá 1 ≤ p ≤ 3. A quantidade é maior quando o preço é menor, então p = 1, com q = 300. Esse preço está no intervalo de R$ 0,50 a R$ 1,50 (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q151",
+  "subject": "matematica",
+  "topic_key": "bffeabfb-0137-3421-56b6-dbdb5a074754",
+  "prompt": "O HPV é uma doença sexualmente transmissível. Uma vacina com eficácia de 98% foi criada com o objetivo de prevenir a infecção por HPV e, dessa forma, reduzir o número de pessoas que venham a desenvolver câncer de colo de útero. Uma campanha de vacinação foi lançada em 2014 pelo SUS, para um público-alvo de meninas de 11 a 13 anos de idade. Considera-se que, em uma população não vacinada, o HPV acomete 50% desse público ao longo de suas vidas. Em certo município, a equipe coordenadora da campanha decidiu vacinar meninas entre 11 e 13 anos de idade em quantidade suficiente para que a probabilidade de uma menina nessa faixa etária, escolhida ao acaso, vir a desenvolver essa doença seja, no máximo, de 5,9%. Houve cinco propostas de cobertura, de modo a atingir essa meta:\nProposta I: vacinação de 90% do público-alvo.\nProposta II: vacinação de 55,8% do público-alvo.\nProposta III: vacinação de 88,2% do público-alvo.\nProposta IV: vacinação de 49% do público-alvo.\nProposta V: vacinação de 95,9% do público-alvo.\nPara diminuir os custos, a proposta escolhida deveria ser também aquela que vacinasse a menor quantidade possível de pessoas.\n(Disponível em: www.virushpv.com.br. Acesso em: 30 ago. 2014 (adaptado).)\nA proposta implementada foi a de número",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "correct_index": 0,
+  "explanation": "Com cobertura c, a probabilidade de adoecer é (1 − c) × 0,5 + c × 0,5 × 0,02 = 0,5 − 0,49c. Exige-se 0,5 − 0,49c ≤ 0,059, logo c ≥ 0,441/0,49 = 0,9. A menor cobertura que atende é 90%, da proposta I (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q152",
+  "subject": "matematica",
+  "topic_key": "62ac9463-4bb7-d8d0-19cf-71515f741a4e",
+  "prompt": "O acréscimo de tecnologias no sistema produtivo industrial tem por objetivo reduzir custos e aumentar a produtividade. No primeiro ano de funcionamento, uma indústria fabricou 8 000 unidades de um determinado produto. No ano seguinte, investiu em tecnologia adquirindo novas máquinas e aumentou a produção em 50%. Estima-se que esse aumento percentual se repita nos próximos anos, garantindo um crescimento anual de 50%. Considere P a quantidade anual de produtos fabricados no ano t de funcionamento da indústria.\nSe a estimativa for alcançada, qual é a expressão que determina o número de unidades produzidas P em função de t, para t ≥ 1?",
+  "options": [
+   "P(t) = 0,5 · t^(−1) + 8 000",
+   "P(t) = 50 · t^(−1) + 8 000",
+   "P(t) = 4 000 · t^(−1) + 8 000",
+   "P(t) = 8 000 · (0,5)^(t − 1)",
+   "P(t) = 8 000 · (1,5)^(t − 1)"
+  ],
+  "correct_index": 4,
+  "explanation": "É uma progressão geométrica de primeiro termo 8 000 (t = 1) e razão 1,5, pois cada ano tem 50% a mais. Assim P(t) = 8 000 · (1,5)^(t − 1) (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q155",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "Uma empresa de telefonia celular possui duas antenas que serão substituídas por uma nova, mais potente. As áreas de cobertura das antenas que serão substituídas são círculos de raio 2 km, cujas circunferências se tangenciam no ponto O. [Figura/imagem transcrita em texto.] O ponto O indica a posição da nova antena, e sua região de cobertura será um círculo cuja circunferência tangenciará externamente as circunferências das áreas de cobertura menores, de modo que os dois círculos menores ficam dentro do círculo da nova antena.\nCom a instalação da nova antena, a medida da área de cobertura, em quilômetros quadrados, foi ampliada em",
+  "options": [
+   "8π.",
+   "12π.",
+   "16π.",
+   "32π.",
+   "64π."
+  ],
+  "correct_index": 0,
+  "explanation": "Os centros dos círculos menores estão a 2 km de O, e a circunferência da nova antena os tangencia, então seu raio é 2 + 2 = 4 km. A área nova é π × 4² = 16π. A área antiga é 2 × π × 2² = 8π. O aumento é 16π − 8π = 8π km² (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q156",
+  "subject": "matematica",
+  "topic_key": "888b630f-f079-afd8-1418-281dc93ec368",
+  "prompt": "Um casal realiza um financiamento imobiliário de R$ 180 000,00, a ser pago em 360 prestações mensais, com taxa de juros efetiva de 1% ao mês. A primeira prestação é paga um mês após a liberação dos recursos e o valor da prestação mensal é de R$ 500,00 mais juro de 1% sobre o saldo devedor (valor devido antes do pagamento). Observe que, a cada pagamento, o saldo devedor se reduz em R$ 500,00 e considere que não há prestação em atraso.\nEfetuando o pagamento dessa forma, o valor, em reais, a ser pago ao banco na décima prestação é de",
+  "options": [
+   "2 075,00.",
+   "2 093,00.",
+   "2 138,00.",
+   "2 255,00.",
+   "2 300,00."
+  ],
+  "correct_index": 3,
+  "explanation": "Antes da 10ª prestação já foram pagas 9 amortizações de R$ 500,00, e o saldo devedor é 180 000 − 4 500 = R$ 175 500,00. O juro é 1% × 175 500 = 1 755. A prestação é 500 + 1 755 = R$ 2 255,00 (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q157",
+  "subject": "matematica",
+  "topic_key": "2a2a7580-0ee3-bd3c-8785-5158169a21a6",
+  "prompt": "As exportações de soja do Brasil totalizaram 4,129 milhões de toneladas no mês de julho de 2012, e registraram um aumento em relação ao mês de julho de 2011, embora tenha havido uma baixa em relação ao mês de maio de 2012.\n(Disponível em: www.noticiasagricolas.com.br. Acesso em: 2 ago. 2012.)\nA quantidade, em quilogramas, de soja exportada pelo Brasil no mês de julho de 2012 foi de",
+  "options": [
+   "4,129 × 10³",
+   "4,129 × 10⁶",
+   "4,129 × 10⁹",
+   "4,129 × 10¹²",
+   "4,129 × 10¹⁵"
+  ],
+  "correct_index": 2,
+  "explanation": "4,129 milhões de toneladas é 4,129 × 10⁶ t. Como 1 t = 10³ kg, o total é 4,129 × 10⁶ × 10³ = 4,129 × 10⁹ kg (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q158",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "A expressão “Fórmula de Young” é utilizada para calcular a dose infantil de um medicamento, dada a dose do adulto:\ndose de criança = [idade da criança (em anos) / (idade da criança (em anos) + 12)] · dose do adulto\nUma enfermeira deve administrar um medicamento X a uma criança inconsciente, cuja dosagem de adulto é de 60 mg. A enfermeira não consegue descobrir onde está registrada a idade da criança no prontuário, mas identifica que, algumas horas antes, foi administrada a ela uma dose de 14 mg de um medicamento Y, cuja dosagem de adulto é 42 mg. Sabe-se que a dose da medicação Y administrada à criança estava correta.\nEntão, a enfermeira deverá ministrar uma dosagem do medicamento X, em miligramas, igual a",
+  "options": [
+   "15.",
+   "20.",
+   "30.",
+   "36.",
+   "40."
+  ],
+  "correct_index": 1,
+  "explanation": "Com o medicamento Y, 14 = [i/(i + 12)] × 42, logo i/(i + 12) = 1/3 e i = 6 anos. Para o X, a dose é [6/(6 + 12)] × 60 = 60/3 = 20 mg (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q159",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "Segundo dados apurados no Censo 2010, para uma população de 101,8 milhões de brasileiros com 10 anos ou mais de idade e que teve algum tipo de rendimento em 2010, a renda média mensal apurada foi de R$ 1 202,00. A soma dos rendimentos mensais dos 10% mais pobres correspondeu a apenas 1,1% do total de rendimentos dessa população considerada, enquanto que a soma dos rendimentos mensais dos 10% mais ricos correspondeu a 44,5% desse total.\n(Disponível em: www.estadao.com.br. Acesso em: 16 nov. 2011 (adaptado).)\nQual foi a diferença, em reais, entre a renda média mensal de um brasileiro que estava na faixa dos 10% mais ricos e de um brasileiro que estava na faixa dos 10% mais pobres?",
+  "options": [
+   "240,40",
+   "548,11",
+   "1 723,67",
+   "4 026,70",
+   "5 216,68"
+  ],
+  "correct_index": 4,
+  "explanation": "Cada faixa de 10% tem 0,1 N pessoas, e o total de rendimentos é 1 202 N. A média dos mais ricos é 0,445 × 1 202 N / (0,1 N) = 5 348,90, e a dos mais pobres é 0,011 × 1 202 / 0,1 = 132,22. A diferença é 5 348,90 − 132,22 = R$ 5 216,68 (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q160",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "Um pesquisador, ao explorar uma floresta, fotografou uma caneta de 16,8 cm de comprimento ao lado de uma pegada. [Figura/imagem transcrita em texto.] Na fotografia, o comprimento da caneta (c) mede 1,4 cm, e a pegada tem largura (L) de 2,2 cm e comprimento (C) de 3,4 cm.\nA largura e o comprimento reais da pegada, em centímetros, são, respectivamente, iguais a",
+  "options": [
+   "4,9 e 7,6.",
+   "8,6 e 9,8.",
+   "14,2 e 15,4.",
+   "26,4 e 40,8.",
+   "27,5 e 42,5."
+  ],
+  "correct_index": 3,
+  "explanation": "A escala da fotografia é 16,8 / 1,4 = 12, ou seja, tudo é 12 vezes maior. A largura real é 2,2 × 12 = 26,4 cm e o comprimento real é 3,4 × 12 = 40,8 cm (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q161",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "Uma indústria produz malhas de proteção solar para serem aplicadas em vidros, de modo a diminuir a passagem de luz, a partir de fitas plásticas entrelaçadas perpendicularmente. Nas direções vertical e horizontal, são aplicadas fitas de 1 milímetro de largura, tal que a distância entre elas é de (d − 1) milímetros, conforme a figura. O material utilizado não permite a passagem da luz, ou seja, somente o raio de luz que atingir as lacunas deixadas pelo entrelaçamento consegue transpor essa proteção. [Figura/imagem transcrita em texto.] A malha forma uma quadrícula em que cada célula repetida tem lado d mm, composta por uma fita de 1 mm e uma lacuna de (d − 1) mm em cada direção.\nA taxa de cobertura do vidro é o percentual da área da região coberta pelas fitas da malha, que são colocadas paralelamente às bordas do vidro. Essa indústria recebeu a encomenda de uma malha de proteção solar para ser aplicada em um vidro retangular de 5 m de largura por 9 m de comprimento.\nA medida de d, em milímetros, para que a taxa de cobertura da malha seja de 75% é",
+  "options": [
+   "2",
+   "1",
+   "11/3",
+   "4/3",
+   "2/3"
+  ],
+  "correct_index": 0,
+  "explanation": "Em cada célula de lado d, a parte livre é um quadrado de lado (d − 1), então a fração livre é (d − 1)²/d². Para 75% de cobertura, a fração livre é 25%: ((d − 1)/d)² = 1/4, logo (d − 1)/d = 1/2 e d = 2 mm (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q162",
+  "subject": "matematica",
+  "topic_key": "2a2a7580-0ee3-bd3c-8785-5158169a21a6",
+  "prompt": "Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m.\nAtendendo o pedido do arquiteto, o carpinteiro deverá produzir",
+  "options": [
+   "105 peças.",
+   "120 peças.",
+   "210 peças.",
+   "243 peças.",
+   "420 peças."
+  ],
+  "correct_index": 4,
+  "explanation": "O comprimento deve dividir 540, 810 e 1 080, cujo mdc é 270. Os divisores de 270 menores que 200 têm máximo 135 cm. Cada tábua dá 540/135 = 4, 810/135 = 6 e 1 080/135 = 8 peças. O total é 40 × 4 + 30 × 6 + 10 × 8 = 160 + 180 + 80 = 420 peças (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q163",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "A insulina é utilizada no tratamento de pacientes com diabetes para o controle glicêmico. Para facilitar sua aplicação, foi desenvolvida uma “caneta” na qual pode ser inserido um refil contendo 3 mL de insulina. A um paciente foram prescritas duas aplicações diárias: 10 unidades de insulina pela manhã e 10 à noite.\nPara controle das aplicações, definiu-se a unidade de insulina como 0,01 mL. Antes de cada aplicação, é necessário descartar 2 unidades de insulina, de forma a retirar possíveis bolhas de ar.\nQual o número máximo de aplicações por refil que o paciente poderá utilizar com a dosagem prescrita?",
+  "options": [
+   "25",
+   "15",
+   "13",
+   "12",
+   "8"
+  ],
+  "correct_index": 0,
+  "explanation": "O refil tem 3 mL = 300 unidades (de 0,01 mL). Cada aplicação gasta 10 + 2 = 12 unidades. Assim, 300/12 = 25 aplicações (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q165",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "O proprietário de um parque aquático deseja construir uma piscina em suas dependências. A figura representa a vista superior dessa piscina, que é formada por três setores circulares idênticos, com ângulo central igual a 60°. O raio R deve ser um número natural. [Figura/imagem transcrita em texto.] O parque aquático já conta com uma piscina em formato retangular com dimensões 50 m x 24 m. O proprietário quer que a área ocupada pela nova piscina seja menor que a ocupada pela piscina já existente. Considere 3,0 como aproximação para π.\nO maior valor possível para R, em metros, deverá ser",
+  "options": [
+   "16.",
+   "28.",
+   "29.",
+   "31.",
+   "49."
+  ],
+  "correct_index": 1,
+  "explanation": "Três setores de 60° somam 180°, ou seja, meio círculo, de área π R² / 2 = 1,5 R². A piscina existente tem 50 × 24 = 1 200 m². Exige-se 1,5 R² < 1 200, logo R² < 800 e R < 28,3. O maior natural é 28 m (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q166",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "Alguns exames médicos requerem uma ingestão de água maior do que a habitual. Por recomendação médica, antes do horário do exame, uma paciente deveria ingerir 1 copo de água de 150 mililitros a cada meia hora, durante as 10 horas que antecederiam um exame. A paciente foi a um supermercado comprar água e verificou que havia garrafas dos seguintes tipos:\nGarrafa I: 0,15 litro\nGarrafa II: 0,30 litro\nGarrafa III: 0,75 litro\nGarrafa IV: 1,50 litro\nGarrafa V: 3,00 litros\nA paciente decidiu comprar duas garrafas do mesmo tipo, procurando atender à recomendação médica e, ainda, de modo a consumir todo o líquido das duas garrafas antes do exame.\nQual o tipo de garrafa escolhida pela paciente?",
+  "options": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "correct_index": 3,
+  "explanation": "Em 10 horas, com um copo a cada meia hora, são 20 copos de 150 mL, ou seja, 3 000 mL = 3 L. Duas garrafas iguais devem somar 3 L, então cada uma tem 1,5 L, que é a garrafa IV (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q168",
+  "subject": "matematica",
+  "topic_key": "bffeabfb-0137-3421-56b6-dbdb5a074754",
+  "prompt": "Em uma escola, a probabilidade de um aluno compreender e falar inglês é de 30%. Três alunos dessa escola, que estão em fase final de seleção de intercâmbio, aguardam, em uma sala, serem chamados para uma entrevista. Mas, ao invés de chamá-los um a um, o entrevistador entra na sala e faz, oralmente, uma pergunta em inglês que pode ser respondida por qualquer um dos alunos.\nA probabilidade de o entrevistador ser entendido e ter sua pergunta oralmente respondida em inglês é",
+  "options": [
+   "23,7%",
+   "30,0%",
+   "44,1%",
+   "65,7%",
+   "90,0%"
+  ],
+  "correct_index": 3,
+  "explanation": "A pergunta é respondida se pelo menos um dos três entende inglês. O complementar é nenhum entender: 0,7³ = 0,343. A probabilidade é 1 − 0,343 = 0,657 = 65,7% (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q169",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "O polímero de PET (Politereftalato de Etileno) é um dos plásticos mais reciclados em todo o mundo devido à sua extensa gama de aplicações, entre elas, fibras têxteis, tapetes, embalagens, filmes e cordas. Os gráficos mostram o destino do PET reciclado no Brasil, sendo que, no ano de 2010, o total de PET reciclado foi de 282 kton (quilotoneladas). [Figura/imagem transcrita em texto.] Gráfico 1, usos finais do PET reciclado em 2010: têxteis, 37,8%; resinas insaturadas e alquídicas, 18,9%; embalagens de alimentos e não alimentos, 17,2%; laminados e chapas, 7,9%; tubos, 7,6%; fitas de arquear, 6,8%; outros, 3,8%. Gráfico 2, usos finais têxteis: não tecidos, 43%; tecidos e malhas, 30%; cerdas, cordas e monofilamentos, 27%.\n(Disponível em: www.abipet.org.br. Acesso em: 12 jul. 2012 (adaptado).)\nDe acordo com os gráficos, a quantidade de embalagens PET recicladas destinadas à produção de tecidos e malhas, em kton, é mais aproximada de",
+  "options": [
+   "16,0.",
+   "22,9.",
+   "32,0.",
+   "84,6.",
+   "106,6."
+  ],
+  "correct_index": 2,
+  "explanation": "Os têxteis são 37,8% de 282 = 106,6 kton. Tecidos e malhas são 30% disso: 0,30 × 106,6 ≈ 32,0 kton (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q170",
+  "subject": "matematica",
+  "topic_key": "0b5be031-c0b4-8b29-3818-4eb328610557",
+  "prompt": "Um concurso é composto por cinco etapas. Cada etapa vale 100 pontos. A pontuação final de cada candidato é a média de suas notas nas cinco etapas. A classificação obedece à ordem decrescente das pontuações finais. O critério de desempate baseia-se na maior pontuação na quinta etapa.\nCandidato A: média nas quatro primeiras etapas 90, pontuação na quinta etapa 60.\nCandidato B: média nas quatro primeiras etapas 85, pontuação na quinta etapa 85.\nCandidato C: média nas quatro primeiras etapas 80, pontuação na quinta etapa 95.\nCandidato D: média nas quatro primeiras etapas 60, pontuação na quinta etapa 90.\nCandidato E: média nas quatro primeiras etapas 60, pontuação na quinta etapa 100.\nA ordem de classificação final desse concurso é",
+  "options": [
+   "A, B, C, E, D.",
+   "B, A, C, E, D.",
+   "C, B, E, A, D.",
+   "C, B, E, D, A.",
+   "E, C, D, B, A."
+  ],
+  "correct_index": 1,
+  "explanation": "A média final é (4 × média + quinta etapa) / 5. A: (360 + 60)/5 = 84. B: (340 + 85)/5 = 85. C: (320 + 95)/5 = 83. D: (240 + 90)/5 = 66. E: (240 + 100)/5 = 68. Em ordem decrescente: B, A, C, E, D (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q173",
+  "subject": "matematica",
+  "topic_key": "2a2a7580-0ee3-bd3c-8785-5158169a21a6",
+  "prompt": "Deseja-se comprar lentes para óculos. As lentes devem ter espessuras mais próximas possíveis da medida 3 mm. No estoque de uma loja, há lentes de espessuras: 3,10 mm; 3,021 mm; 2,96 mm; 2,099 mm e 3,07 mm.\nSe as lentes forem adquiridas nessa loja, a espessura escolhida será, em milímetros, de",
+  "options": [
+   "2,099.",
+   "2,96.",
+   "3,021.",
+   "3,07.",
+   "3,10."
+  ],
+  "correct_index": 2,
+  "explanation": "As diferenças em relação a 3 mm são: 0,10; 0,021; 0,04; 0,901 e 0,07. A menor é 0,021, da lente de 3,021 mm (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q174",
+  "subject": "matematica",
+  "topic_key": "8bee72ed-99cd-47b8-09e9-d037139da3f5",
+  "prompt": "Um estudante está pesquisando o desenvolvimento de certo tipo de bactéria. Para essa pesquisa, ele utiliza uma estufa para armazenar as bactérias. A temperatura no interior dessa estufa, em graus Celsius, é dada pela expressão T(h) = − h² + 22h − 85, em que h representa as horas do dia. Sabe-se que o número de bactérias é o maior possível quando a estufa atinge sua temperatura máxima e, nesse momento, ele deve retirá-las da estufa. A tabela associa intervalos de temperatura, em graus Celsius, com as classificações: T < 0, muito baixa; 0 < T < 17, baixa; 17 < T < 30, média; 30 < T < 43, alta; T > 43, muito alta.\nQuando o estudante obtém o maior número possível de bactérias, a temperatura no interior da estufa está classificada como",
+  "options": [
+   "muito baixa.",
+   "baixa.",
+   "média.",
+   "alta.",
+   "muito alta."
+  ],
+  "correct_index": 3,
+  "explanation": "A parábola tem concavidade para baixo, e o máximo ocorre em h = −22/(−2) = 11. Então T(11) = −121 + 242 − 85 = 36 °C. Como 30 < 36 < 43, a classificação é alta (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q175",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "A figura representa a vista superior de uma bola de futebol americano, cuja forma é um elipsoide obtido pela rotação de uma elipse em torno do eixo das abscissas. Os valores a e b são, respectivamente, a metade do seu comprimento horizontal e a metade do seu comprimento vertical. Para essa bola, a diferença entre os comprimentos horizontal e vertical é igual à metade do comprimento vertical.\nConsidere que o volume aproximado dessa bola é dado por V = 4ab².\nO volume dessa bola, em função apenas de b, é dado por",
+  "options": [
+   "8b³",
+   "6b³",
+   "5b³",
+   "4b³",
+   "2b³"
+  ],
+  "correct_index": 1,
+  "explanation": "Os comprimentos horizontal e vertical são 2a e 2b. A condição dá 2a − 2b = (2b)/2 = b, então 2a = 3b e a = 1,5b. Assim V = 4 · (1,5b) · b² = 6b³ (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q177",
+  "subject": "matematica",
+  "topic_key": "759ca47e-95e2-f684-123b-185c75f00698",
+  "prompt": "Alguns medicamentos para felinos são administrados com base na superfície corporal do animal. Foi receitado a um felino pesando 3,0 kg um medicamento na dosagem diária de 250 mg por metro quadrado de superfície corporal.\nO quadro apresenta a relação entre a massa do felino, em quilogramas, e a área de sua superfície corporal, em metros quadrados: 1,0 kg, 0,100 m²; 2,0 kg, 0,159 m²; 3,0 kg, 0,208 m²; 4,0 kg, 0,252 m²; 5,0 kg, 0,292 m².\n(NORSWORTHY, G. D. O paciente felino. São Paulo: Roca, 2009.)\nA dose diária, em miligramas, que esse felino deverá receber é de",
+  "options": [
+   "0,624.",
+   "52,0.",
+   "156,0.",
+   "750,0.",
+   "1 201,9."
+  ],
+  "correct_index": 1,
+  "explanation": "Pelo quadro, o felino de 3,0 kg tem superfície de 0,208 m². A dose é 250 mg/m² × 0,208 m² = 52,0 mg (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q178",
+  "subject": "matematica",
+  "topic_key": "2a2a7580-0ee3-bd3c-8785-5158169a21a6",
+  "prompt": "Para economizar em suas contas mensais de água, uma família de 10 pessoas deseja construir um reservatório para armazenar a água captada das chuvas, que tenha capacidade suficiente para abastecer a família por 20 dias. Cada pessoa da família consome, diariamente, 0,08 m³ de água.\nPara que os objetivos da família sejam atingidos, a capacidade mínima, em litros, do reservatório a ser construído deve ser",
+  "options": [
+   "16.",
+   "800.",
+   "1 600.",
+   "8 000.",
+   "16 000."
+  ],
+  "correct_index": 4,
+  "explanation": "O consumo total é 10 × 0,08 × 20 = 16 m³. Como 1 m³ = 1 000 L, são 16 000 L (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q179",
+  "subject": "matematica",
+  "topic_key": "bffeabfb-0137-3421-56b6-dbdb5a074754",
+  "prompt": "Uma competição esportiva envolveu 20 equipes com 10 atletas cada. Uma denúncia à organização dizia que um dos atletas havia utilizado substância proibida. Os organizadores, então, decidiram fazer um exame antidoping. Foram propostos três modos diferentes para escolher os atletas que irão realizá-lo:\nModo I: sortear três atletas dentre todos os participantes;\nModo II: sortear primeiro uma das equipes e, desta, sortear três atletas;\nModo III: sortear primeiro três equipes e, então, sortear um atleta de cada uma dessas três equipes.\nConsidere que todos os atletas têm igual probabilidade de serem sorteados e que P(I), P(II) e P(III) sejam as probabilidades de o atleta que utilizou a substância proibida seja um dos escolhidos para o exame no caso do sorteio ser feito pelo modo I, II ou III.\nComparando-se essas probabilidades, obtém-se",
+  "options": [
+   "P(I) < P(III) < P(II)",
+   "P(II) < P(I) < P(III)",
+   "P(I) < P(II) = P(III)",
+   "P(I) = P(II) < P(III)",
+   "P(I) = P(II) = P(III)"
+  ],
+  "correct_index": 4,
+  "explanation": "Há 200 atletas. No modo I, P = 3/200. No modo II, P = (1/20) × (3/10) = 3/200. No modo III, P = (3/20) × (1/10) = 3/200. As três são iguais (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "INEP-ENEM-2015-D2-CD7-Q180",
+  "subject": "matematica",
+  "topic_key": "8bee72ed-99cd-47b8-09e9-d037139da3f5",
+  "prompt": "Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), produtos sazonais são aqueles que apresentam ciclos bem definidos de produção, consumo e preço. Resumidamente, existem épocas do ano em que a sua disponibilidade nos mercados varejistas ora é escassa, com preços elevados, ora é abundante, com preços mais baixos, o que ocorre no mês de produção máxima da safra.\nA partir de uma série histórica, observou-se que o preço P, em reais, do quilograma de um certo produto sazonal pode ser descrito pela função P(x) = 8 + 5cos[(πx − π)/6], onde x representa o mês do ano, sendo x = 1 associado ao mês de janeiro, x = 2 ao mês de fevereiro, e assim sucessivamente, até x = 12 associado ao mês de dezembro.\n(Disponível em: www.ibge.gov.br. Acesso em: 2 ago. 2012 (adaptado).)\nNa safra, o mês de produção máxima desse produto é",
+  "options": [
+   "janeiro.",
+   "abril.",
+   "junho.",
+   "julho.",
+   "outubro."
+  ],
+  "correct_index": 3,
+  "explanation": "Na safra máxima, a oferta é abundante e o preço é o menor, o que ocorre quando cos[(πx − π)/6] = −1. Então π(x − 1)/6 = π, logo x − 1 = 6 e x = 7, que é julho (D).",
+  "k": "D"
+ }
+]
