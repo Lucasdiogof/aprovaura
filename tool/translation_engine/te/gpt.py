@@ -116,7 +116,7 @@ Cada lote: {{"b":ID,"kind":...,"t":[{{"k":N,"l":[idiomas],"f":{{campos em portug
 - Traduza tudo: nada resumido, omitido, acrescentado, reordenado ou "melhorado". Mesmos nomes de campo; `options` = lista com o mesmo numero e ordem (o gabarito e posicional) e alternativas que continuam distintas entre si.
 - Fidelidade de sentido: preserve negacoes, quantificadores (todos/nenhum/apenas/sempre), modalidade e o julgamento certo/errado. Termo tecnico, juridico e cientifico consagrado, nunca traducao literal; mesmo termo para o mesmo conceito em todo o pacote.
 - Markdown identico linha a linha (`##`, listas, negritos, tabelas com as mesmas linhas/colunas, linhas em branco). Traduza titulos, cabecalhos e o texto das celulas.
-- Formulas LaTeX (`$...$`, `$$...$$`), codigo, URLs, numeros (sem converter formato), siglas e numeracao de leis/artigos e referencias a alternativas "(C)" ficam IDENTICOS.
+- Formulas LaTeX (`$...$`, `$$...$$`), codigo, URLs, valores numericos, siglas e numeracao de leis/artigos e referencias a alternativas "(C)" ficam IDENTICOS. Formato numerico: EN usa ponto decimal e virgula de milhar (0,02 -> 0.02; R$ 1.000,50 -> R$ 1,000.50); ES mantem o formato do original. Seculos em EN: 20th century (nao romano).
 - Texto ja em ingles/espanhol (provas de idiomas) permanece como esta. Sem portugues residual, exceto nomes proprios e institucionais brasileiros (mantidos, com traducao curta na 1a ocorrencia). Nao inclua o gabarito onde o original nao o traz.
 - Nao altere `k`.
 """ + ('\n## Glossario (usar exatamente: PT = EN | ES)\n' + '\n'.join(gloss) + '\n' if gloss else '')
