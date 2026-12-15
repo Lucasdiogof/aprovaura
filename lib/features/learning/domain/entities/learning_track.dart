@@ -106,6 +106,15 @@ class TrackStep {
 
   bool get hasTheory => sheetSlugs.isNotEmpty;
   bool get hasPractice => practiceTarget > 0;
+
+  /// Meta efetiva: a da etapa, ou o que existe de questões se for menos.
+  int get practiceGoal =>
+      practiceAvailable < practiceTarget ? practiceAvailable : practiceTarget;
+
+  /// Respondidas limitadas à meta (as respostas de outras etapas do mesmo
+  /// tópico também contam, então o bruto pode passar da meta).
+  int get practiceProgress =>
+      practiceAnswered > practiceTarget ? practiceTarget : practiceAnswered;
   bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
 
   static final _modeSuffix = RegExp(

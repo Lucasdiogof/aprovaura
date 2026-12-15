@@ -345,6 +345,7 @@ void main() {
       String? Function()? failureText,
       TrackStep? Function()? nextStep,
       ValueChanged<TrackStep>? onOpenNext,
+      Future<TrackStep?> Function(String)? onRefresh,
     }) async {
       _size(tester, 360, 1400);
       await tester.pumpApp(
@@ -358,10 +359,33 @@ void main() {
             failureText: failureText,
             nextStep: nextStep,
             onOpenNext: onOpenNext,
+            onRefresh: onRefresh,
           ),
         ),
       );
     }
+
+    testWidgets('voltar da pratica recarrega a etapa e limpa o erro', (
+      tester,
+    ) async {
+      await pump(
+        tester,
+        _step(2, StepState.inProgress, answered: 0),
+        onRefresh: (_) async => _step(2, StepState.inProgress, answered: 8),
+      );
+      expect(find.text('Respondidas: 0 de 10'), findsOneWidget);
+      await tester.tap(find.text('Praticar'));
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('Respondidas: 8 de 10'), findsOneWidget);
+    });
+
+    testWidgets('respondidas acima da meta aparecem limitadas a ela', (
+      tester,
+    ) async {
+      await pump(tester, _step(2, StepState.inProgress, answered: 14));
+      expect(find.text('Respondidas: 10 de 10'), findsOneWidget);
+    });
 
     testWidgets('fichas, pratica e meta', (tester) async {
       String? sheet;

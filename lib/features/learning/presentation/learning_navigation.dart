@@ -26,12 +26,12 @@ class LearningNavigation {
 
   /// Abre uma ficha. [replace] troca a rota atual (anterior/próxima) em vez
   /// de empilhar.
-  static void openSheet(
+  static Future<void> openSheet(
     BuildContext context,
     String slug, {
     bool replace = false,
   }) {
-    if (openPaywallIfBlocked(context)) return;
+    if (openPaywallIfBlocked(context)) return Future<void>.value();
     final route = MaterialPageRoute<void>(
       settings: RouteSettings(name: 'theory/$slug'),
       builder: (_) => BlocProvider(
@@ -53,7 +53,7 @@ class LearningNavigation {
       ),
     );
     final nav = Navigator.of(context);
-    replace ? nav.pushReplacement(route) : nav.push(route);
+    return replace ? nav.pushReplacement<void, void>(route) : nav.push(route);
   }
 
   /// Sessão de questões do(s) tópico(s). Com vários tópicos e uma etapa
@@ -77,7 +77,7 @@ class LearningNavigation {
       final id = picked is Success<String?> ? picked.data : null;
       if (id != null && nodeIds.contains(id)) node = id;
     }
-    Navigator.of(context).push(
+    await Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: RouteSettings(name: 'practice/$node'),
         builder: (_) => _PracticePage(nodeId: node, title: title),
