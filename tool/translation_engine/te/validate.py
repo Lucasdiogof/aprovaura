@@ -51,6 +51,7 @@ def field(label, src, tgt, lang):
         err('estrutura markdown diferente (linhas/titulos/listas/tabelas)')
     so, srest = _opaque(src)
     to, trest = _opaque(tgt)
+    trest = re.sub(r'\b\d{2}(?:st|nd|rd|th)[ -]century', '', trest)  # EN: 'XX century' -> '20th century' (romano no original)
     if so != to:
         err('LaTeX/codigo/URL/alternativas alterados: %d -> %d' % (len(so), len(to)))
     ns = sorted(re.sub(r'[.,]', '', n) for n in _NUM.findall(srest))
