@@ -40,11 +40,10 @@ class LearningHomeSection extends StatelessWidget {
 class _Body extends StatelessWidget {
   const _Body();
 
-  Future<void> _open(BuildContext context, VoidCallback go) async {
+  Future<void> _open(BuildContext context, Future<void> Function() go) async {
     final cubit = context.read<ContinueLearningCubit>();
-    go();
-    // Ao voltar o progresso pode ter mudado.
-    await Future<void>.delayed(const Duration(milliseconds: 400));
+    // Espera a tela fechar: o progresso muda lá dentro.
+    await go();
     if (!cubit.isClosed) {
       await cubit.refresh();
     }

@@ -657,4 +657,19 @@ void main() {
       expect(find.text('Ver trilhas'), findsNothing);
     });
   });
+
+  test('practiceProgress: meta cheia quando concluída, senão limitada', () {
+    expect(_step(1, StepState.completed, answered: 0).practiceProgress, 10);
+    expect(_step(1, StepState.inProgress, answered: 14).practiceProgress, 10);
+    expect(_step(1, StepState.inProgress, answered: 3).practiceProgress, 3);
+    expect(
+      _step(
+        1,
+        StepState.inProgress,
+        answered: 9,
+        available: 6,
+      ).practiceProgress,
+      6,
+    );
+  });
 }

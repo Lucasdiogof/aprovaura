@@ -279,12 +279,7 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
           const SizedBox(height: AppSpacing.sm),
           ...[
             Text(
-              t.answered(
-                s.practiceAnswered < s.practiceGoal
-                    ? s.practiceAnswered
-                    : s.practiceGoal,
-                s.practiceGoal,
-              ),
+              t.answered(s.practiceProgress, s.practiceGoal),
               style: TextStyle(color: colors.textPrimary),
             ),
             if (s.passPct != null && s.practiceAnswered > 0) ...[

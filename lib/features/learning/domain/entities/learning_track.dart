@@ -120,9 +120,13 @@ class TrackStep {
       practiceAvailable < practiceTarget ? practiceAvailable : practiceTarget;
 
   /// Respondidas limitadas à meta (as respostas de outras etapas do mesmo
-  /// tópico também contam, então o bruto pode passar da meta).
+  /// tópico também contam, então o bruto pode passar da meta). Etapa
+  /// concluída mostra a meta cheia: o marco é definitivo, mas o bruto muda
+  /// quando o objetivo (categoria) ou o banco de questões muda.
   int get practiceProgress =>
-      practiceAnswered > practiceTarget ? practiceTarget : practiceAnswered;
+      state == StepState.completed || practiceAnswered > practiceGoal
+      ? practiceGoal
+      : practiceAnswered;
 
   /// Acerto atual em % (0 sem respostas).
   int get scorePct => practiceAnswered == 0

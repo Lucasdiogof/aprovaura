@@ -328,7 +328,7 @@ class _StepRow extends StatelessWidget {
       if (step.estimatedMinutes != null && step.estimatedMinutes! > 0)
         t.minutes(step.estimatedMinutes!),
       if (step.hasPractice && !step.practiceUnavailable)
-        '${step.practiceProgress}/${step.practiceTarget}',
+        '${step.practiceProgress}/${step.practiceGoal}',
     ].join(' · ');
 
     return Semantics(
