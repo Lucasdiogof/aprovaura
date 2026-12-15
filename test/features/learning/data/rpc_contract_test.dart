@@ -176,6 +176,8 @@ const _stepKeys = {
   'practice_target',
   'practice_answered',
   'practice_available',
+  'practice_correct',
+  'pass_pct',
   'est_minutes',
 };
 

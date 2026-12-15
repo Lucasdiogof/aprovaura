@@ -287,6 +287,26 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
               ),
               style: TextStyle(color: colors.textPrimary),
             ),
+            if (s.passPct != null && s.practiceAnswered > 0) ...[
+              const SizedBox(height: AppSpacing.xs),
+              Text(
+                t.scoreLine(
+                  s.practiceCorrect,
+                  s.practiceAnswered,
+                  s.scorePct,
+                  s.passPct!,
+                ),
+                style: TextStyle(color: colors.textSecondary),
+              ),
+              if (_practiceDone(s) && !s.passScoreMet)
+                Padding(
+                  padding: const EdgeInsets.only(top: AppSpacing.xs),
+                  child: Text(
+                    t.passScoreHint,
+                    style: TextStyle(color: colors.textPrimary),
+                  ),
+                ),
+            ],
             if (s.practiceAvailable < s.practiceTarget) ...[
               const SizedBox(height: AppSpacing.xs),
               Text(
@@ -303,7 +323,9 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
                 await _refresh();
               },
             ),
-            if (_practiceDone(s) && s.state != StepState.completed) ...[
+            if (_practiceDone(s) &&
+                s.passScoreMet &&
+                s.state != StepState.completed) ...[
               const SizedBox(height: AppSpacing.sm),
               _SheetAction(
                 icon: Icons.task_alt,

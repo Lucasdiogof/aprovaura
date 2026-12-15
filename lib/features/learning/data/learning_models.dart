@@ -121,6 +121,8 @@ TrackStep trackStepFromJson(Map<String, dynamic> j) => TrackStep(
   practiceTarget: _int(j, 'practice_target'),
   practiceAnswered: _int(j, 'practice_answered'),
   practiceAvailable: _int(j, 'practice_available'),
+  practiceCorrect: _int(j, 'practice_correct'),
+  passPct: _intOrNull(j, 'pass_pct'),
   estimatedMinutes: _intOrNull(j, 'est_minutes'),
 );
 

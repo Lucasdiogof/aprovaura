@@ -81,6 +81,8 @@ class TrackStep {
     this.practiceTarget = 0,
     this.practiceAnswered = 0,
     this.practiceAvailable = 0,
+    this.practiceCorrect = 0,
+    this.passPct,
     this.estimatedMinutes,
   });
 
@@ -102,6 +104,12 @@ class TrackStep {
 
   /// Questões serváveis hoje; < [practiceTarget] ⇒ a UI explica, sem quebrar.
   final int practiceAvailable;
+
+  /// Respondidas hoje certas (a última resposta de cada questão vale).
+  final int practiceCorrect;
+
+  /// Acerto mínimo (%) para concluir a prática; só a avaliação final tem.
+  final int? passPct;
   final int? estimatedMinutes;
 
   bool get hasTheory => sheetSlugs.isNotEmpty;
@@ -115,6 +123,15 @@ class TrackStep {
   /// tópico também contam, então o bruto pode passar da meta).
   int get practiceProgress =>
       practiceAnswered > practiceTarget ? practiceTarget : practiceAnswered;
+
+  /// Acerto atual em % (0 sem respostas).
+  int get scorePct => practiceAnswered == 0
+      ? 0
+      : (practiceCorrect * 100 / practiceAnswered).round();
+
+  /// Mesma regra do servidor: sem mínimo, ou acerto*100 >= mínimo*respondidas.
+  bool get passScoreMet =>
+      passPct == null || practiceCorrect * 100 >= passPct! * practiceAnswered;
   bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
 
   static final _modeSuffix = RegExp(

@@ -34,7 +34,7 @@ Todas via PostgREST `POST /rest/v1/rpc/<nome>` com JSON de parâmetros nomeados.
 | `get_continue_learning(p_locale, p_category?)` | `null` ou objeto `kind=track` \| `kind=sheet` (seção "Continuar estudando") |
 | `get_learning_availability(p_category?)` | `{theory_subjects:[text], track_subjects:[text], has_theory:bool, has_tracks:bool}` (seção "Disponibilidade") |
 
-`Step` = `{id, position, kind, title, objective|null, state, node_ids:[uuid], sheet_slugs:[text], theory_done, practice_target, practice_answered, practice_available, est_minutes|null, unlocked}`; `state` ∈ `not_started`|`in_progress`|`completed`|`locked`; `kind` ∈ theory|practice|mixed|review|assessment|mock. `sheet_slugs` só de fichas publicadas. `practice_available = 0` ⇒ etapa sem questões (não bloqueia).
+`Step` = `{id, position, kind, title, objective|null, state, node_ids:[uuid], sheet_slugs:[text], theory_done, practice_target, practice_answered, practice_available, practice_correct, pass_pct|null, est_minutes|null, unlocked}`; `state` ∈ `not_started`|`in_progress`|`completed`|`locked`; `kind` ∈ theory|practice|mixed|review|assessment|mock. `sheet_slugs` só de fichas publicadas. `practice_available = 0` ⇒ etapa sem questões (não bloqueia). `pass_pct` só existe em passo `assessment` (de `config.pass_pct`): `record_track_step_progress('practice_done')` recusa com PT422 `pass_score_not_reached` (detail `correct=;answered=;required_pct=`) enquanto `practice_correct*100 < pass_pct*practice_answered`; `practice_correct` conta as respondidas hoje certas (última resposta vale).
 
 **Escrita (aluno)**
 | RPC | Retorno | Erros possíveis |
