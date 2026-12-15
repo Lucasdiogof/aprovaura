@@ -1,0 +1,322 @@
+[
+ {
+  "source_key": "FUVEST-2005-F1-V-Q027",
+  "subject": "matematica",
+  "topic_key": "5f200e91-29b3-51ce-57e7-f4345481952e",
+  "prompt": "Participam de um torneio de voleibol 20 times distribuídos em 4 chaves, de 5 times cada. Na 1ª fase do torneio, os times jogam entre si uma única vez (um único turno), todos contra todos em cada chave, sendo que os 2 melhores de cada chave passam para a 2ª fase. Na 2ª fase, os jogos são eliminatórios; depois de cada partida, apenas o vencedor permanece no torneio. Logo, o número de jogos necessários até que se apure o campeão do torneio é",
+  "options": [
+   "39",
+   "41",
+   "43",
+   "45",
+   "47"
+  ],
+  "correct_index": 4,
+  "explanation": "Na 1ª fase, cada chave tem C(5,2) = 10 jogos, e as 4 chaves somam 40 jogos. Passam 2 × 4 = 8 times. Na fase eliminatória, cada jogo elimina um time, e para sobrar apenas o campeão é preciso eliminar 7, ou seja, 7 jogos. Total: 40 + 7 = 47 jogos (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q028",
+  "subject": "matematica",
+  "topic_key": "33db045d-fd67-936c-0473-effb7e9e2d64",
+  "prompt": "A soma das distâncias de um ponto interior de um triângulo equilátero aos seus lados é 9. Assim, a medida do lado do triângulo é",
+  "options": [
+   "5√3",
+   "6√3",
+   "7√3",
+   "8√3",
+   "9√3"
+  ],
+  "correct_index": 1,
+  "explanation": "Para qualquer ponto interior de um triângulo equilátero, a soma das distâncias aos três lados é igual à altura (teorema de Viviani). Logo h = 9. Como h = ℓ√3/2, temos ℓ = 2h/√3 = 18/√3 = 6√3 (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q033",
+  "subject": "historia",
+  "topic_key": "04744631-5f74-8f6f-0408-a574b1d00632",
+  "prompt": "“Vendo Sólon [que] a cidade se dividia pelas disputas entre facções e que alguns cidadãos, por apatia, estavam prontos a aceitar qualquer resultado, fez aprovar uma lei específica contra eles, obrigando-os, se não quisessem perder seus direitos de cidadãos, a escolher um dos partidos”.\n(Aristóteles, em A Constituição de Atenas)\nA lei visava",
+  "options": [
+   "diminuir a participação dos cidadãos na vida política da cidade.",
+   "obrigar os cidadãos a participar da vida política da cidade.",
+   "aumentar a segurança dos cidadãos que participavam da política.",
+   "deixar aos cidadãos a decisão de participar ou não da política.",
+   "impedir que conflitos entre os cidadãos prejudicassem a cidade."
+  ],
+  "correct_index": 1,
+  "explanation": "A lei de Sólon pune os apáticos com a perda dos direitos de cidadão se não escolherem um partido. Ela busca, portanto, forçar o engajamento político de todos, e não reduzi-lo, deixá-lo opcional ou apenas evitar conflitos (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q034",
+  "subject": "historia",
+  "topic_key": "a5c7936a-d158-6707-3996-6dfbe4e5d76e",
+  "prompt": "Na representação que a sociedade feudal, da Europa Ocidental, deixou de si mesma (em textos e em outros documentos não escritos),",
+  "options": [
+   "os nobres, por guerrearem, ocupavam o primeiro lugar na escala social.",
+   "as mulheres, quando ricas, ocupavam um alto lugar na escala social.",
+   "os clérigos, por orarem, ocupavam o segundo lugar na escala social.",
+   "os burgueses, por viverem no ócio, ocupavam um lugar médio na escala social.",
+   "os camponeses, por labutarem, ocupavam o último lugar na escala social."
+  ],
+  "correct_index": 4,
+  "explanation": "A imagem feudal da sociedade em três ordens colocava o clero (os que oram) em primeiro lugar, os nobres (os que guerreiam) em segundo e os camponeses (os que trabalham) no último. Por isso nobres não eram os primeiros, o clero não era o segundo, e a ordem não considerava mulheres ricas nem burgueses ociosos como categorias. Resta que os camponeses ocupavam o último lugar (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q035",
+  "subject": "historia",
+  "topic_key": "a9b5d0be-f5ca-ad0b-b7ee-765f6d7c61b8",
+  "prompt": "“Depois que a Bíblia foi traduzida para o inglês, todo homem, ou melhor, todo rapaz e toda rapariga, capaz de ler o inglês, convenceram-se de que falavam com Deus onipotente e que entendiam o que Ele dizia”.\nEsse comentário de Thomas Hobbes (1588-1679)",
+  "options": [
+   "ironiza uma das conseqüências da Reforma, que levou ao livre exame da Bíblia e à alfabetização dos fiéis.",
+   "alude à atitude do papado, o qual, por causa da Reforma, instou os leigos a que não deixassem de ler a Bíblia.",
+   "elogia a decisão dos reis Carlos I e Jaime I, ao permitir que seus súditos escolhessem entre as várias igrejas.",
+   "ressalta o papel positivo da liberdade religiosa para o fortalecimento do absolutismo monárquico.",
+   "critica a diminuição da religiosidade, resultante do incentivo à leitura da Bíblia pelas igrejas protestantes."
+  ],
+  "correct_index": 0,
+  "explanation": "Hobbes usa um tom irônico ao dizer que todos passaram a achar que entendiam diretamente a palavra divina. Isso remete ao livre exame das Escrituras defendido pela Reforma protestante e à difusão da leitura entre os fiéis, o que ele via com ressalvas. Não se trata de elogio ao papado nem de crítica à perda de religiosidade (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q039",
+  "subject": "historia",
+  "topic_key": "c9d80326-13f7-9ca1-092e-b76d938b87fe",
+  "prompt": "Sobre a chegada dos espanhóis à América e a subseqüente colonização, pode-se afirmar que",
+  "options": [
+   "as populações indígenas foram escravizadas, suas riquezas confiscadas e a evangelização do Novo Mundo atribuída, pela Coroa, exclusivamente aos jesuítas.",
+   "os indígenas, depois da execução dos seus imperadores, foram confinados dentro de missões religiosas e os espanhóis organizaram expedições para a captura dos fugitivos.",
+   "os espanhóis fizeram incursões bem sucedidas pelo interior do continente, dominaram culturas indígenas complexas e encontraram metais preciosos em abundância.",
+   "a agricultura de exportação foi a principal base do comércio colonial, sustentado por um sistema cooperativo de produção e pelo trabalho indígena compulsório.",
+   "o trabalho indígena eliminou a necessidade de escravos africanos, o lucro do comércio metropolitano permitiu afrouxar as regras do mercantilismo e estimular o sistema de frotas e galeões."
+  ],
+  "correct_index": 2,
+  "explanation": "Os espanhóis avançaram pelo interior, conquistaram impérios complexos como o asteca e o inca e extraíram prata e ouro em grande quantidade (Potosí, por exemplo). A evangelização não coube só aos jesuítas, outras ordens também atuaram. A economia colonial girou em torno da mineração, e o mercantilismo espanhol era rígido, o que descarta as demais alternativas (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q040",
+  "subject": "historia",
+  "topic_key": "d278dfe8-4d3c-a1b5-a02a-833162609ca7",
+  "prompt": "A exploração dos metais preciosos encontrados na América Portuguesa, no final do século XVII, trouxe importantes conseqüências tanto para a colônia quanto para a metrópole. Entre elas,",
+  "options": [
+   "o intervencionismo regulador metropolitano na região das Minas, o desaparecimento da produção açucareira do nordeste e a instalação do Tribunal da Inquisição na capitania.",
+   "a solução temporária de problemas financeiros em Portugal, alguma articulação entre áreas distantes da Colônia e o deslocamento de seu eixo administrativo para o centro-sul.",
+   "a separação e autonomia da capitania das Minas Gerais, a concessão do monopólio da extração dos metais aos paulistas e a proliferação da profissão de ourives.",
+   "a proibição do ingresso de ordens religiosas em Minas Gerais, o enriquecimento generalizado da população e o êxito no controle do contrabando.",
+   "o incentivo da Coroa à produção das artes, o afrouxamento do sistema de arrecadação de impostos e a importação dos produtos para a subsistência diretamente da metrópole."
+  ],
+  "correct_index": 1,
+  "explanation": "O ouro de Minas aliviou temporariamente a crise financeira de Portugal, integrou regiões distantes por meio do abastecimento (gado do Sul, produtos do Nordeste) e levou a capital da colônia de Salvador para o Rio de Janeiro em 1763, ou seja, deslocou o eixo administrativo para o centro-sul. As demais alternativas trazem erros: o açúcar não desapareceu, não houve enriquecimento generalizado nem afrouxamento fiscal (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q041",
+  "subject": "historia",
+  "topic_key": "d278dfe8-4d3c-a1b5-a02a-833162609ca7",
+  "prompt": "A invasão da Península Ibérica pelas forças de Napoleão Bonaparte levou a Coroa portuguesa, apoiada pela Inglaterra, a deixar Lisboa e instalar-se no Rio de Janeiro. Tal decisão teve desdobramentos notáveis para o Brasil. Entre eles,",
+  "options": [
+   "a chegada ao Brasil do futuro líder da independência, a extinção do tráfico negreiro e a criação das primeiras escolas primárias.",
+   "o surgimento das primeiras indústrias, muitas transformações arquitetônicas no Rio de Janeiro e a primeira constituição do Brasil.",
+   "o fim dos privilégios mercantilistas portugueses, o nascimento das universidades e algumas mudanças nas relações entre senhores e escravos.",
+   "a abertura dos portos brasileiros a outras nações, a assinatura de acordos comerciais favoráveis aos ingleses e a instalação da Imprensa Régia.",
+   "a elevação do Brasil à categoria de Reino Unido, a abertura de estradas de ferro ligando o litoral fluminense ao porto do Rio e a introdução do plantio do café."
+  ],
+  "correct_index": 3,
+  "explanation": "Com a corte no Rio, em 1808 foram abertos os portos às nações amigas, assinaram-se os tratados de 1810 favoráveis à Inglaterra e criou-se a Imprensa Régia. O tráfico negreiro não foi extinto nem houve constituição ou estradas de ferro nesse período, e o café já era plantado desde antes da elevação a Reino Unido (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q042",
+  "subject": "historia",
+  "topic_key": "263db1f4-14e3-4e9d-a361-06299b8b8f49",
+  "prompt": "Qual das afirmações seguintes, sobre o regime republicano de governo, é verdadeira?",
+  "options": [
+   "Na Europa, por volta de 1900, era o regime político da maioria dos países.",
+   "O Brasil adotou esse regime político por intervenção direta dos demais países da América espanhola.",
+   "Os Estados Unidos e o Canadá adotaram simultaneamente o regime referido.",
+   "Como regime político, apareceu no mundo ocidental, pela primeira vez, no século XVIII.",
+   "As ex-colônias espanholas da América adotaram tal regime político antes de sua ex-metrópole."
+  ],
+  "correct_index": 4,
+  "explanation": "Por volta de 1900 a maioria dos países europeus era monarquia (a França era exceção). O Brasil proclamou a República em 1889 por um golpe interno. Os EUA adotaram a república em 1776-1787, e o Canadá permaneceu monarquia. O regime existia desde a Antiguidade (Roma, Atenas). As colônias espanholas tornaram-se repúblicas nas independências do início do século XIX, e a Espanha só teve república em 1873 (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q059",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "Imagine que, no final deste século XXI, os habitantes da Lua vivam em um grande complexo pressurizado, em condições equivalentes às da Terra, tendo como única diferença a aceleração da gravidade, que é menor na Lua. Considere as situações imaginadas bem como as possíveis descrições de seus resultados, se realizadas dentro desse complexo, na Lua:\nI. Ao saltar, atinge-se uma altura maior do que quando o salto é realizado na Terra.\nII. Se uma bola está boiando em uma piscina, essa bola manterá maior volume fora da água do que quando a experiência é realizada na Terra.\nIII. Em pista horizontal, um carro, com velocidade V0, consegue parar completamente em uma distância maior do que quando o carro é freado na Terra.\nAssim, pode-se afirmar que estão corretos apenas os resultados propostos em",
+  "options": [
+   "I",
+   "I e II",
+   "I e III",
+   "II e III",
+   "I, II e III"
+  ],
+  "correct_index": 2,
+  "explanation": "I: com g menor, o mesmo impulso dá altura maior (h = v²/2g), correta. II: o corpo flutua com a fração submersa igual à razão das densidades (o empuxo e o peso variam juntos com g), então o volume fora da água não muda, errada. III: o atrito máximo é μmg, que diminui com g, logo a desaceleração é menor e a distância de frenagem é maior, correta. Corretas: I e III (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q069",
+  "subject": "quimica",
+  "topic_key": "2b857527-8c78-7327-0ca4-c92cc4904cf1",
+  "prompt": "Em um bate-papo na Internet, cinco estudantes de química decidiram não revelar seus nomes, mas apenas as duas primeiras letras, por meio de símbolos de elementos químicos. Nas mensagens, descreveram algumas características desses elementos.\n– É produzido, a partir da bauxita, por um processo que consome muita energia elétrica. Entretanto, parte do que é produzido, após utilização, é reciclado.\n– É o principal constituinte do aço. Reage com água e oxigênio, formando um óxido hidratado.\n– É o segundo elemento mais abundante na crosta terrestre. Na forma de óxido, está presente na areia. É empregado em componentes de computadores.\n– Reage com água, desprendendo hidrogênio. Combina-se com cloro, formando o principal constituinte do sal de cozinha.\n– Na forma de cátion, compõe o mármore e a cal.\nOs nomes dos estudantes, na ordem em que estão apresentadas as mensagens, podem ser",
+  "options": [
+   "Silvana, Carlos, Alberto, Nair, Fernando.",
+   "Alberto, Fernando, Silvana, Nair, Carlos.",
+   "Silvana, Carlos, Alberto, Fernando, Nair.",
+   "Nair, Alberto, Fernando, Silvana, Carlos.",
+   "Alberto, Fernando, Silvana, Carlos, Nair."
+  ],
+  "correct_index": 1,
+  "explanation": "As pistas indicam: alumínio (Al, da bauxita), ferro (Fe, aço e ferrugem), silício (Si, areia e chips), sódio (Na, reage com água e forma NaCl) e cálcio (Ca, em CaCO3 e CaO). Pelas duas primeiras letras: Alberto (Al), Fernando (Fe), Silvana (Si), Nair (Na) e Carlos (Ca) (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q073",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "Constituindo fraldas descartáveis, há um polímero capaz de absorver grande quantidade de água por um fenômeno de osmose, em que a membrana semi-permeável é o próprio polímero. Dentre os polímeros listados nas alternativas, aquele que corresponde ao polímero adequado para essa finalidade é o do",
+  "options": [
+   "polietileno.",
+   "poli(acrilato de sódio).",
+   "poli(metacrilato de metila).",
+   "poli(cloreto de vinila).",
+   "politetrafluoroetileno."
+  ],
+  "correct_index": 1,
+  "explanation": "Para absorver água o polímero precisa ser hidrofílico, com grupos iônicos ou polares. O poli(acrilato de sódio) tem grupos carboxilato de sódio, que interagem fortemente com a água. Polietileno, PVC e PTFE são apolares ou pouco polares e hidrofóbicos, e o PMMA é pouco hidrofílico (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q077",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "Os hidrocarbonetos isômeros antraceno e fenantreno diferem em suas entalpias (energias). Esta diferença de entalpia pode ser calculada, medindo-se o calor de combustão total desses compostos em idênticas condições de pressão e temperatura. Para o antraceno, há liberação de 7060 kJ mol⁻¹ e para o fenantreno, há liberação de 7040 kJ mol⁻¹. Sendo assim, para 10 mols de cada composto, a diferença de entalpia é igual a",
+  "options": [
+   "20 kJ, sendo o antraceno o mais energético.",
+   "20 kJ, sendo o fenantreno o mais energético.",
+   "200 kJ, sendo o antraceno o mais energético.",
+   "200 kJ, sendo o fenantreno o mais energético.",
+   "2000 kJ, sendo o antraceno o mais energético."
+  ],
+  "correct_index": 2,
+  "explanation": "Por mol, a diferença é 7060 − 7040 = 20 kJ, e para 10 mols, 200 kJ. Como os dois isômeros geram os mesmos produtos, quem libera mais calor na combustão parte de uma entalpia maior. Logo o antraceno é o mais energético (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q078",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "O Brasil produz, anualmente, cerca de 6 × 10⁶ toneladas de ácido sulfúrico pelo processo de contacto. Em uma das etapas do processo há, em fase gasosa, o equilíbrio 2 SO2(g) + O2(g) ⇌ 2 SO3(g), com Kp = 4,0 × 10⁴, que se estabelece à pressão total de P atm e temperatura constante. Nessa temperatura, para que o valor da relação x²(SO3) / [x²(SO2) · x(O2)] seja igual a 6,0 × 10⁴, o valor de P deve ser (x = fração em quantidade de matéria, ou fração molar, de cada constituinte na mistura gasosa; Kp = constante de equilíbrio)",
+  "options": [
+   "1,5",
+   "3,0",
+   "15",
+   "30",
+   "50"
+  ],
+  "correct_index": 0,
+  "explanation": "Em termos de frações molares, Kp = [x²(SO3)/(x²(SO2)·x(O2))] / P, pois p_i = x_i·P e a variação do número de mols gasosos é −1. Então 4,0 × 10⁴ = 6,0 × 10⁴ / P, logo P = 6,0/4,0 = 1,5 atm (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q090",
+  "subject": "biologia",
+  "topic_key": "12595126-24ed-6947-a2fb-d29bfdebaa15",
+  "prompt": "Um gráfico mostra os níveis de glicose no sangue de duas pessoas (A e B), nas cinco horas seguintes, após elas terem ingerido tipos e quantidades semelhantes de alimento. [Figura/imagem transcrita em texto.] Pessoa A mantém a glicemia mais alta que a pessoa B ao longo das cinco horas.\nA pessoa A é portadora de um distúrbio hormonal que se manifesta, em geral, após os 40 anos de idade. A pessoa B é saudável.\nQual das alternativas indica o hormônio alterado e a glândula produtora desse hormônio?",
+  "options": [
+   "Insulina; pâncreas.",
+   "Insulina; fígado.",
+   "Insulina; hipófise.",
+   "Glucagon; fígado.",
+   "Glucagon; supra-renal."
+  ],
+  "correct_index": 0,
+  "explanation": "A glicemia persistentemente mais alta após a refeição indica deficiência na ação da insulina, hormônio que reduz a glicose no sangue e é produzido pelas células beta das ilhotas do pâncreas. O quadro, de início tardio, corresponde ao diabetes tipo 2. O glucagon, ao contrário, eleva a glicemia (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q091",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "Quando afirmamos que o metabolismo da célula é controlado pelo núcleo celular, isso significa que",
+  "options": [
+   "todas as reações metabólicas são catalisadas por moléculas e componentes nucleares.",
+   "o núcleo produz moléculas que, no citoplasma, promovem a síntese de enzimas catalisadoras das reações metabólicas.",
+   "o núcleo produz e envia, para todas as partes da célula, moléculas que catalisam as reações metabólicas.",
+   "dentro do núcleo, moléculas sintetizam enzimas catalisadoras das reações metabólicas.",
+   "o conteúdo do núcleo passa para o citoplasma e atua diretamente nas funções celulares, catalisando as reações metabólicas."
+  ],
+  "correct_index": 1,
+  "explanation": "O DNA do núcleo é transcrito em RNAs mensageiros, que vão ao citoplasma, onde os ribossomos traduzem a informação em proteínas, entre elas as enzimas que catalisam o metabolismo. O controle é, portanto, indireto, via moléculas produzidas no núcleo que promovem a síntese de enzimas no citoplasma (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q092",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "No início do desenvolvimento, todo embrião humano tem estruturas que podem se diferenciar tanto no sistema reprodutor masculino quanto no feminino. Um gene do cromossomo Y, denominado SRY (sigla de sex-determining region Y), induz a formação dos testículos. Hormônios produzidos pelos testículos atuam no embrião, induzindo a diferenciação das outras estruturas do sistema reprodutor masculino e, portanto, o fenótipo masculino.\nSuponha que um óvulo tenha sido fecundado por um espermatozóide portador de um cromossomo Y com uma mutação que inativa completamente o gene SRY. Com base nas informações contidas no parágrafo anterior, pode-se prever que o zigoto",
+  "options": [
+   "será inviável e não se desenvolverá em um novo indivíduo.",
+   "se desenvolverá em um indivíduo cromossômica (XY) e fenotipicamente do sexo masculino, normal e fértil.",
+   "se desenvolverá em um indivíduo cromossômica (XY) e fenotipicamente do sexo masculino, mas sem testículos.",
+   "se desenvolverá em um indivíduo cromossomicamente do sexo masculino (XY), mas com fenótipo feminino.",
+   "se desenvolverá em um indivíduo cromossômica (XX) e fenotipicamente do sexo feminino."
+  ],
+  "correct_index": 3,
+  "explanation": "O zigoto é XY, mas sem o gene SRY funcional não se formam testículos nem os hormônios que induzem as estruturas masculinas. Sem esses hormônios o embrião segue o desenvolvimento feminino. O resultado é um indivíduo cromossomicamente XY com fenótipo feminino (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q094",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "No processo de divisão celular por mitose, chamamos de célula-mãe aquela que entra em divisão e de células-filhas, as que se formam como resultado do processo.\nAo final da mitose de uma célula, têm-se",
+  "options": [
+   "duas células, cada uma portadora de metade do material genético que a célula-mãe recebeu de sua genitora e a outra metade, recém-sintetizada.",
+   "duas células, uma delas com o material genético que a célula-mãe recebeu de sua genitora e a outra célula com o material genético recém-sintetizado.",
+   "três células, ou seja, a célula-mãe e duas células-filhas, essas últimas com metade do material genético que a célula-mãe recebeu de sua genitora e a outra metade, recém-sintetizada.",
+   "três células, ou seja, a célula-mãe e duas células-filhas, essas últimas contendo material genético recém-sintetizado.",
+   "quatro células, duas com material genético recém-sintetizado e duas com o material genético que a célula-mãe recebeu de sua genitora."
+  ],
+  "correct_index": 0,
+  "explanation": "A replicação do DNA é semiconservativa: cada molécula-filha conserva uma fita antiga e tem uma fita nova. Após a mitose, a célula-mãe deixa de existir como tal e resultam duas células-filhas, cada uma com metade do material genético original e metade recém-sintetizado (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q097",
+  "subject": "biologia",
+  "topic_key": "2aebdb5a-2491-3e3a-9a33-fbf20dca5e71",
+  "prompt": "Uma lagarta de mariposa absorve apenas metade das substâncias orgânicas que ingere, sendo a outra metade eliminada na forma de fezes. Cerca de 2/3 do material absorvido é utilizado como combustível na respiração celular, enquanto o 1/3 restante é convertido em matéria orgânica da lagarta. Considerando que uma lagarta tenha ingerido uma quantidade de folhas com matéria orgânica equivalente a 600 calorias, quanto dessa energia estará disponível para um predador da lagarta?",
+  "options": [
+   "100 calorias.",
+   "200 calorias.",
+   "300 calorias.",
+   "400 calorias.",
+   "600 calorias."
+  ],
+  "correct_index": 0,
+  "explanation": "Dos 600 cal ingeridos, metade é absorvida: 300 cal. Desses, 2/3 (200 cal) são gastos na respiração e 1/3 (100 cal) vira biomassa da lagarta. Só esses 100 cal ficam disponíveis para o predador (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "FUVEST-2005-F1-V-Q098",
+  "subject": "biologia",
+  "topic_key": "2aebdb5a-2491-3e3a-9a33-fbf20dca5e71",
+  "prompt": "Considere as seguintes atividades humanas:\nI - Uso de equipamento ligado à rede de energia gerada em usinas hidrelétricas.\nII - Preparação de alimentos em fogões a gás combustível.\nIII - Uso de equipamento rural movido por tração animal.\nIV - Transporte urbano movido a álcool combustível.\nAs transformações de energia solar, por ação direta ou indireta de organismos fotossintetizantes, ocorrem exclusivamente em",
+  "options": [
+   "I",
+   "II",
+   "II, III e IV",
+   "III e IV",
+   "IV"
+  ],
+  "correct_index": 2,
+  "explanation": "Na hidrelétrica a energia vem do ciclo da água (energia solar sem fotossíntese), então I fica fora. O gás combustível deriva de matéria orgânica fossilizada que um dia foi produzida por fotossíntese (II). A tração animal depende de alimentos vegetais (III) e o álcool vem da cana-de-açúcar (IV). Logo: II, III e IV (C).",
+  "k": "C"
+ }
+]
