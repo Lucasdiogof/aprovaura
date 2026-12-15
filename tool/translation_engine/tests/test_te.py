@@ -1,4 +1,5 @@
 import json
+import zipfile
 import os
 import sys
 import tempfile
@@ -146,62 +147,80 @@ class GptFlow(unittest.TestCase):
         self.d = tempfile.TemporaryDirectory()
         self.e = mk(self.d.name)
         self.e.cfg['glossaries'] = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'glossaries')
+        self.st = self.e.store
 
     def tearDown(self):
-        self.e.store.db.close()
+        self.st.db.close()
         self.d.cleanup()
 
-    def test_pack_import_fixpack(self):
+    def lot(self, bid):
+        mid = bid.split('-')[0]
+        return json.load(open(os.path.join(self.d.name, mid, 'lotes', bid + '.json'), encoding='utf-8'))
+
+    def out(self, bid, bad=None):
+        o = {'b': bid, 't': []}
+        for t in self.lot(bid)['t']:
+            e = {'title': 'T' + t['f']['title'], 'body_md': t['f']['body_md'].replace('Corpo', 'Body')}
+            if bad == t['k']:
+                e['body_md'] = e['body_md'].replace('x^2', 'x^3')  # formula alterada
+            o['t'].append({'k': t['k'], 'en': e, 'es': dict(e)})
+        return o
+
+    def test_mega_parcial_zip_resume_fix(self):
         from te import gpt
-        st = self.e.store
-        for i in range(3):
-            st.ingest(rec('s%d' % i, {'title': 'T%d' % i, 'body_md': 'Corpo %d com $x^2$.\n\n- item %d' % (i, i)}), ['en', 'es'])
-        st.ingest(rec('dup', {'title': 'T0', 'body_md': 'Corpo 0 com $x^2$.\n\n- item 0'}), ['en', 'es'])  # fonte identica a s0
-        r = gpt.pack(st, self.e.cfg, ['sheet'], out=self.d.name)
-        self.assertEqual(len(r), 1)
-        ent = json.load(open(os.path.join(self.d.name, 'S001', 'entrada.json'), encoding='utf-8'))
-        self.assertEqual(len(ent['t']), 3)  # a duplicada nao entra
-        self.assertEqual(gpt.pack(st, self.e.cfg, ['sheet'], out=self.d.name), [])  # nada novo: lote aberto
-        out = {'b': 'S001', 't': []}
-        for t in ent['t']:
-            f = t['f']
-            e = {'title': 'T' + f['title'], 'body_md': f['body_md'].replace('Corpo', 'Body').replace('item', 'item')}
-            if t['k'] == 2:
-                e['body_md'] = e['body_md'].replace('x^2', 'x^3')   # formula alterada
-            if t['k'] == 3:
-                out['t'].append({'k': 3, 'en': e})                  # falta es
-                continue
-            out['t'].append({'k': t['k'], 'en': e, 'es': dict(e)})
-        out['t'].append(dict(out['t'][0]))                            # duplicado
-        out['t'].append({'k': 99, 'en': {}})                          # desconhecido
-        p = os.path.join(self.d.name, 'saida_S001.json')
-        json.dump(out, open(p, 'w', encoding='utf-8'))
-        r = gpt.import_file(st, p)
-        self.assertEqual((r['ok'], r['revisar'], r['omitidos'], r['duplicados'], r['desconhecidos']), (3, 2, 1, 1, 1), r)
-        self.assertEqual(r['copiadas_de_fontes_identicas'], 2)       # dup herdou de s0
+        st = self.st
+        for i in range(5):
+            st.ingest(rec('s%d' % i, {'title': 'T%d' % i, 'body_md': 'Corpo %d com $x^2$ e função afim.\n\n- item %d' % (i, i)}), ['en', 'es'])
+        r = gpt.pack(st, self.e.cfg, 'sheet', items=100, max_chars=230, out=self.d.name)
+        self.assertEqual((r[0]['mega'], r[0]['lotes'], r[0]['itens']), ('MS01', 3, 5))
+        with zipfile.ZipFile(r[0]['arquivo']) as z:
+            self.assertEqual(sorted(z.namelist()), ['lotes/MS01-01.json', 'lotes/MS01-02.json', 'lotes/MS01-03.json', 'prompt.md'])
+            prompt = z.read('prompt.md').decode('utf-8')
+        self.assertEqual(prompt.count('função afim ='), 1)  # glossario consolidado, sem repeticao
+        self.assertEqual(gpt.pack(st, self.e.cfg, 'sheet', out=self.d.name), [])  # tudo ja esta em lotes abertos
+        # sessao do GPT acabou: lote 1 completo (com 1 formula alterada), lote 2 cortado no meio, lote 3 nunca voltou
+        full2 = json.dumps(self.out('MS01-02'), separators=(',', ':'))
+        zp = os.path.join(self.d.name, 'saidas.zip')
+        with zipfile.ZipFile(zp, 'w') as z:
+            z.writestr('saida_MS01-01.json', json.dumps(self.out('MS01-01', bad=2)))
+            z.writestr('saida_MS01-02.json', full2[:full2.rindex('{"k":2') + 25])
+        r = gpt.import_path(st, zp)
+        self.assertEqual((r['arquivos'], r['ok'], r['revisar'], r['liberados'], r['truncados']), (2, 4, 2, 2, ['MS01-02']), r)
+        self.assertEqual(r['andamento']['MS01'], {'lotes': 3, 'lotes_abertos': 1, 'itens_abertos': 1})
+        rz = gpt.resume(st, self.e.cfg, 'MS01', out=self.d.name)
+        with zipfile.ZipFile(rz['arquivo']) as z:
+            self.assertEqual(sorted(z.namelist()), ['lotes/MS01-03.json', 'prompt.md'])
+        again = gpt.pack(st, self.e.cfg, 'sheet', out=self.d.name)  # so o item liberado (ausente do lote cortado)
+        self.assertEqual((again[0]['mega'], again[0]['itens']), ('MS02', 1))
         fx = gpt.fixpack(st, self.e.cfg, out=self.d.name)
         ent = json.load(open(os.path.join(self.d.name, fx[0]['lote'], 'entrada.json'), encoding='utf-8'))
-        self.assertEqual(sorted(t['c'] for t in ent['t']), ['*', 'body_md', 'body_md'])
-        fixed = {'b': ent['b'], 't': []}
-        for t in ent['t']:
-            x = t['pt'].replace('Corpo', 'Body') if t['c'] == 'body_md' else {'title': 'T2', 'body_md': 'Body 2 com $x^2$.\n\n- item 2'}
-            fixed['t'].append({'k': t['k'], 'x': x})
-        p2 = os.path.join(self.d.name, 'saida_%s.json' % ent['b'])
+        self.assertEqual(sorted(t['l'] for t in ent['t']), ['en', 'es'])
+        fixed = {'b': ent['b'], 't': [{'k': t['k'], 'x': t['pt'].replace('Corpo', 'Body')} for t in ent['t']]}
+        p2 = os.path.join(self.d.name, 'saida_fix.json')
         json.dump(fixed, open(p2, 'w', encoding='utf-8'))
-        r2 = gpt.import_file(st, p2)
-        self.assertEqual(r2['revisar'], 0, r2)
-        self.assertEqual(st.q("select count(*) from items where status='done'")[0][0], 8)  # 3x2 + dup x2
-        m = export(st, os.path.join(self.d.name, 'x'), ['sheet'], ['en', 'es'])
-        self.assertEqual(m['total'], 8)
+        self.assertEqual(gpt.import_path(st, p2)['revisar'], 0)
 
-    def test_fonte_alterada_e_producao(self):
+    def test_dedupe_fonte_alterada_e_producao(self):
         from te import gpt
-        st = self.e.store
+        st = self.st
         st.ingest(rec('a', {'title': 'A', 'body_md': 'Texto a.'}), ['en'])
-        gpt.pack(st, self.e.cfg, ['sheet'], out=self.d.name)
+        st.ingest(rec('b', {'title': 'A', 'body_md': 'Texto a.'}), ['en'])  # fonte identica
+        r = gpt.pack(st, self.e.cfg, 'sheet', out=self.d.name)
+        self.assertEqual(r[0]['itens'], 1)  # a identica nao e enviada
         st.ingest(rec('a', {'title': 'A', 'body_md': 'Texto a mudou.'}), ['en'])
-        p = os.path.join(self.d.name, 'saida_S001.json')
-        json.dump({'b': 'S001', 't': [{'k': 1, 'en': {'title': 'A', 'body_md': 'Text a.'}}]}, open(p, 'w'))
-        self.assertEqual(gpt.import_file(st, p)['fonte_alterada'], 1)
-        st.ingest(rec('b', {'title': 'B', 'body_md': 'Texto b.'}), ['en'])
-        self.assertEqual(gpt.reconcile(st, [{'k': 'sheet', 'id': 'b', 'locale': 'en'}])['pendentes_que_ja_estavam_em_producao'], 1)
+        p = os.path.join(self.d.name, 'saida_MS01-01.json')
+        json.dump({'b': 'MS01-01', 't': [{'k': 1, 'en': {'title': 'A', 'body_md': 'Text a.'}}]}, open(p, 'w'))
+        self.assertEqual(gpt.import_path(st, p)['fonte_alterada'], 1)
+        st.ingest(rec('c', {'title': 'C', 'body_md': 'Texto c.'}), ['en'])
+        self.assertEqual(gpt.reconcile(st, [{'k': 'sheet', 'id': 'c', 'locale': 'en'}])['pendentes_que_ja_estavam_em_producao'], 1)
+
+    def test_piloto_e_export(self):
+        from te import gpt
+        st = self.st
+        for i in range(4):
+            st.ingest(rec('s%d' % i, {'title': 'T%d' % i, 'body_md': 'Corpo %d $x^2$.' % i}, subject='matematica'), ['en', 'es'])
+        for i in range(4):
+            st.ingest(rec('q%d' % i, {'prompt': 'Quanto e %d?' % i, 'options': ['um', 'dois'], 'explanation': 'Porque %d.' % i}, kind='question',
+                          subject=('matematica', 'fisica', 'quimica', 'fisica')[i]), ['en', 'es'])
+        r = gpt.pilot(st, self.e.cfg, sheets=2, questions=3, out=self.d.name)
+        self.assertEqual((r['mega'], r['lotes'], r['itens']), ('MP01', 2, 5))

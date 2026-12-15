@@ -15,9 +15,11 @@ TOOLS = {
     'te_show': ('Um item (origem x traducao), truncado.', {'kind': {'type': 'string'}, 'id': {'type': 'string'}, 'lang': {'type': 'string'}}),
     'te_run': ('Inicia traducao em SEGUNDO PLANO (retoma de onde parou). Respeita a franquia gratuita.',
                {'provider': {'type': 'string'}, 'limit': {'type': 'integer'}, 'max_chars': {'type': 'integer'}}),
-    'te_pack': ('Gera pacotes enxutos para o GPT (so pendentes) + prompt. Devolve so caminhos e contagens.',
-                {'kinds': {'type': 'string'}, 'batches': {'type': 'integer'}}),
-    'te_import': ('Importa saida_*.json do GPT e valida a estrutura (nao a semantica). Devolve contagens.', {'paths': {'type': 'array'}}),
+    'te_pack': ('Gera megapacote(s) para o GPT (100 fichas / 300 questoes, EN+ES). Devolve so caminhos e contagens.',
+                {'kind': {'type': 'string'}, 'megas': {'type': 'integer'}}),
+    'te_import': ('Importa .json/pasta/.zip de saidas do GPT (parciais ok) e valida a estrutura. Devolve contagens.', {'paths': {'type': 'array'}}),
+    'te_resume': ('Re-empacota so os lotes de um megapacote que ainda nao voltaram.', {'mega': {'type': 'string'}}),
+    'te_progress': ('Andamento por megapacote (lotes e itens abertos).', {}),
     'te_fixpack': ('Gera pacotes de correcao so com os problemas.', {}),
     'te_export': ('Gera SQL incremental (NAO executa em producao).', {'dry_run': {'type': 'boolean'}}),
 }
@@ -39,9 +41,13 @@ def call(eng, name, a):
         p = subprocess.Popen(cmd, cwd=HERE, stdout=log, stderr=log)
         return {'pid': p.pid, 'log': 'state/run.log', 'dica': 'use te_status para acompanhar'}
     if name == 'te_pack':
-        return gpt.pack(eng.store, eng.cfg, a.get('kinds', 'sheet,question').split(','), max_batches=a.get('batches', 4))
+        return gpt.pack(eng.store, eng.cfg, a.get('kind', 'sheet'), megas=a.get('megas', 1))
     if name == 'te_import':
-        return [gpt.import_file(eng.store, f) for f in a['paths']]
+        return [gpt.import_path(eng.store, f) for f in a['paths']]
+    if name == 'te_resume':
+        return gpt.resume(eng.store, eng.cfg, a['mega'])
+    if name == 'te_progress':
+        return gpt.progress(eng.store)
     if name == 'te_fixpack':
         return gpt.fixpack(eng.store, eng.cfg)
     if name == 'te_export':

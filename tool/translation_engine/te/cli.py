@@ -137,12 +137,17 @@ def main(argv=None):
     s = sp.add_parser('reconcile', help='carrega a presenca de traducoes em producao (JSON de leitura) e marca o que ja existe')
     s.add_argument('prod_json')
     sp.add_parser('dedupe', help='copia traducoes para fontes identicas (0 tokens)')
-    s = sp.add_parser('pack', help='pacotes enxutos para o GPT (so pendentes)')
-    s.add_argument('--kinds', default='sheet,question')
-    s.add_argument('--max-chars', type=int, default=24000)
-    s.add_argument('--batches', type=int, default=4, help='maximo de pacotes POR TIPO')
-    s = sp.add_parser('import', help='importa saida_*.json do GPT e valida (estrutura, nao semantica)')
-    s.add_argument('files', nargs='+')
+    s = sp.add_parser('pack', help='megapacote(s) para o GPT: 100 fichas ou 300 questoes, EN+ES, lotes internos')
+    s.add_argument('kind', choices=['sheet', 'question', 'flashcard'])
+    s.add_argument('--items', type=int, help='itens por megapacote (padrao 100 fichas / 300 questoes)')
+    s.add_argument('--megas', type=int, default=1)
+    s.add_argument('--max-chars', type=int, default=24000, help='tamanho de cada lote interno')
+    sp.add_parser('pilot', help='pacote piloto real e pequeno (fichas + questoes variadas)')
+    s = sp.add_parser('resume', help='re-empacota so os lotes do megapacote que ainda nao voltaram')
+    s.add_argument('mega')
+    sp.add_parser('progress')
+    s = sp.add_parser('import', help='importa .json, pasta ou .zip com varios saida_*.json (parciais aceitos)')
+    s.add_argument('paths', nargs='+')
     s = sp.add_parser('fixpack', help='pacotes de correcao so com os problemas')
     s.add_argument('--max-chars', type=int, default=24000)
     s = sp.add_parser('mcp')
@@ -161,9 +166,15 @@ def main(argv=None):
         return out({'copiadas': gpt.dedupe(eng.store)})
     if a.cmd == 'pack':
         gpt.dedupe(eng.store)
-        return out(gpt.pack(eng.store, cfg, split(a.kinds), a.max_chars, a.batches))
+        return out(gpt.pack(eng.store, cfg, a.kind, a.items, a.megas, a.max_chars))
+    if a.cmd == 'pilot':
+        return out(gpt.pilot(eng.store, cfg))
+    if a.cmd == 'resume':
+        return out(gpt.resume(eng.store, cfg, a.mega))
+    if a.cmd == 'progress':
+        return out(gpt.progress(eng.store))
     if a.cmd == 'import':
-        return out([gpt.import_file(eng.store, f) for p in a.files for f in adapters.expand([p])])
+        return out([gpt.import_path(eng.store, p) for p in a.paths])
     if a.cmd == 'fixpack':
         return out(gpt.fixpack(eng.store, cfg, max_chars=a.max_chars))
     if a.cmd == 'ingest':
