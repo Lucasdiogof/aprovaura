@@ -291,6 +291,9 @@ class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
               ),
             ],
           ],
+        ] else if (s.practiceUnavailable && !s.hasTheory) ...[
+          const SizedBox(height: AppSpacing.lg),
+          Text(t.noQuestions, style: TextStyle(color: colors.textSecondary)),
         ],
       ],
       if (_justCompleted) ...[

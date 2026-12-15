@@ -114,7 +114,10 @@ class TrackStep {
   );
 
   /// Título sem o sufixo "teoria e prática" (o tipo já aparece ao lado).
-  String get displayTitle => title.replaceFirst(_modeSuffix, '');
+  String get displayTitle => stripModeSuffix(title);
+
+  static String stripModeSuffix(String title) =>
+      title.replaceFirst(_modeSuffix, '');
 
   /// Tipo mostrado ao aluno: uma etapa mista sem questões (ou sem fichas) é
   /// apresentada só pelo que existe. Não altera conclusão nem progresso.
