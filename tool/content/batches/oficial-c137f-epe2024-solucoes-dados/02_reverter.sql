@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137f-epe2024-solucoes-dados');
