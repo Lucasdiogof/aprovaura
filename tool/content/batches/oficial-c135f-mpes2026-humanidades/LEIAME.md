@@ -1,0 +1,1 @@
+C135-F. 32 aprovadas de 33 candidatas. Reutilização staging CNS128, CNS122, CNS102; originais locais e gabarito definitivo, páginas 38,32,13. Questões dependentes de figuras, excertos extensos e legislação específica não selecionadas. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases.
