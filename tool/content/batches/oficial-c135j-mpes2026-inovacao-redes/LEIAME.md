@@ -1,0 +1,1 @@
+C135-J. 26 aprovadas de 29 candidatas. Reutilização staging CNS123, CNS127, CNS202, CNS204. Inventário de extração local, gabarito definitivo páginas 33,37,4,6 reabertas visualmente. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases. Itens legais e de classificação incerta não incluídos.
