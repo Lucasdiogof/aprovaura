@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c136j-alero2026-arquivologia');
