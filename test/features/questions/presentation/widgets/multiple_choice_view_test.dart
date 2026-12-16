@@ -180,8 +180,9 @@ void main() {
       expect(questionPromptFontSize('a' * 5000), 13);
     });
 
-    testWidgets('previous question is separate from exiting the session',
-        (tester) async {
+    testWidgets('previous question is separate from exiting the session', (
+      tester,
+    ) async {
       await tester.pumpApp(
         Builder(
           builder: (context) => Scaffold(
@@ -209,13 +210,20 @@ void main() {
       );
       await tester.tap(find.text('Abrir estudo'));
       await tester.pumpAndSettle();
+      bool enabled(Type t) =>
+          tester.widget<ButtonStyleButton>(find.byType(t)).onPressed != null;
+      expect(enabled(OutlinedButton), isFalse); // first question
+      expect(enabled(ElevatedButton), isFalse); // not answered yet
       await tester.tap(find.text('Paris'));
       await tester.pumpAndSettle();
+      expect(enabled(ElevatedButton), isTrue);
       await tester.tap(find.text('Próxima'));
       await tester.pumpAndSettle();
       expect(find.text(questionB.prompt), findsOneWidget);
+      expect(enabled(OutlinedButton), isTrue);
+      expect(find.text('Ver resultado'), findsOneWidget); // last question
 
-      await tester.tap(find.byTooltip('Questão anterior'));
+      await tester.tap(find.text('Anterior'));
       await tester.pumpAndSettle();
       expect(find.text(questionA.prompt), findsOneWidget);
       await tester.tap(find.text('Próxima'));
@@ -228,14 +236,18 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text(questionB.prompt), findsOneWidget);
 
-      await tester.tap(find.byTooltip('Sair do estudo'));
+      expect(find.byIcon(Icons.close_rounded), findsNothing);
+      await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(AppButton, 'Sair do estudo'));
       await tester.pumpAndSettle();
       expect(find.text('Abrir estudo'), findsOneWidget);
-      verify(() => progressRepository.registerQuestionAnswered(
-        questionId: 'q1', isCorrect: true,
-      )).called(1);
+      verify(
+        () => progressRepository.registerQuestionAnswered(
+          questionId: 'q1',
+          isCorrect: true,
+        ),
+      ).called(1);
     });
 
     // Answers every question, correctly or not per [correct], and lands on
@@ -304,6 +316,43 @@ void main() {
           isCorrect: true,
         ),
       ).called(1);
+    });
+
+    testWidgets('a 1,500-character prompt at 2x system text scale never '
+        'cuts the text and keeps both footer buttons on screen', (
+      tester,
+    ) async {
+      final prompt = 'Enunciado extremamente longo. ' * 50;
+      final q = Question(
+        id: 'qlong',
+        prompt: prompt,
+        options: ['um', 'dois', 'três', 'quatro'],
+        correctIndex: 0,
+      );
+      when(
+        () => questionRepository.getQuestions(
+          any(),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => Success([q]));
+      tester.view.physicalSize = const Size(360, 640);
+      tester.view.devicePixelRatio = 1;
+      tester.platformDispatcher.textScaleFactorTestValue = 2;
+      addTearDown(tester.view.reset);
+      addTearDown(tester.platformDispatcher.clearAllTestValues);
+
+      await pumpQuiz(tester);
+      await tester.pump();
+
+      expect(find.text(prompt), findsOneWidget); // whole text, not truncated
+      expect(find.text('Anterior'), findsOneWidget);
+      expect(find.text('Ver resultado'), findsOneWidget);
+      final prev = tester.getRect(find.byType(OutlinedButton));
+      final next = tester.getRect(find.byType(ElevatedButton));
+      expect(prev.height, next.height);
+      expect(prev.width, closeTo(next.width, 0.5));
+      expect(next.bottom, lessThanOrEqualTo(640));
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('10/10 (all correct) plays perfectFarmAura', (tester) async {

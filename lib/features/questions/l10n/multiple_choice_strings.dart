@@ -36,10 +36,10 @@ class MultipleChoiceStrings {
           'progreso cuando vuelva la conexión.',
   };
 
-  String get previousQuestion => switch (language) {
-    AppLanguage.portuguese => 'Questão anterior',
-    AppLanguage.english => 'Previous question',
-    AppLanguage.spanish => 'Pregunta anterior',
+  String get previousButton => switch (language) {
+    AppLanguage.portuguese => 'Anterior',
+    AppLanguage.english => 'Previous',
+    AppLanguage.spanish => 'Anterior',
   };
 
   String get exitStudy => switch (language) {
@@ -70,12 +70,6 @@ class MultipleChoiceStrings {
     AppLanguage.portuguese => 'Continuar estudando',
     AppLanguage.english => 'Keep studying',
     AppLanguage.spanish => 'Seguir estudiando',
-  };
-
-  String get savingAnswer => switch (language) {
-    AppLanguage.portuguese => 'Registrando resposta…',
-    AppLanguage.english => 'Saving answer…',
-    AppLanguage.spanish => 'Guardando respuesta…',
   };
 
   String get nextButton => switch (language) {

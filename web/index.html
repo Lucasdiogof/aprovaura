@@ -31,6 +31,14 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>AprovAura</title>
+  <script>
+    // Flutter sets document.title from each MaterialApp; an app without a
+    // title (splash, error fallbacks) would blank it and the tab would show
+    // the URL. Keep the brand no matter who writes it.
+    new MutationObserver(function () {
+      if (document.title !== 'AprovAura') document.title = 'AprovAura';
+    }).observe(document.querySelector('title'), { childList: true });
+  </script>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>

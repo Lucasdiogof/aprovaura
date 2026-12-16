@@ -217,7 +217,6 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
                     state: state,
                     showFavoriteButton: widget.trackProgress,
                     contextLabel: widget.contextLabel,
-                    onExit: () => _requestExit(context, t),
                   ),
                 },
               );
@@ -229,12 +228,95 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
   }
 }
 
+/// Fixed footer: Previous (outlined) and Next (filled), side by side, each
+/// half the width, same height and shape.
+class _QuestionNavBar extends StatelessWidget {
+  const _QuestionNavBar({required this.strings, required this.state});
+
+  final MultipleChoiceStrings strings;
+  final MultipleChoicePlaying state;
+
+  static const _shape = RoundedRectangleBorder(
+    borderRadius: BorderRadius.all(Radius.circular(16)),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    final cubit = context.read<MultipleChoiceCubit>();
+    final busy = state.isPersisting || state.isLoadingMore;
+    final labelStyle = Theme.of(
+      context,
+    ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600);
+    final canPrev = !state.isFirstQuestion && !busy;
+    final canNext = state.hasAnswered && !busy;
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: canPrev ? cubit.previous : null,
+              icon: const Icon(Icons.arrow_back_rounded),
+              label: Text(
+                strings.previousButton,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+              style: OutlinedButton.styleFrom(
+                textStyle: labelStyle,
+                minimumSize: const Size.fromHeight(52),
+                shape: _shape,
+                foregroundColor: colors.primary,
+                disabledForegroundColor: colors.primary.withValues(alpha: 0.4),
+                side: BorderSide(
+                  color: canPrev
+                      ? colors.primary
+                      : colors.primary.withValues(alpha: 0.4),
+                  width: 1.5,
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: ElevatedButton(
+              onPressed: canNext ? cubit.next : null,
+              style: ElevatedButton.styleFrom(
+                textStyle: labelStyle,
+                minimumSize: const Size.fromHeight(52),
+                shape: _shape,
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Flexible(
+                    child: Text(
+                      state.isLastQuestion
+                          ? strings.seeResultButton
+                          : strings.nextButton,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  const Icon(Icons.arrow_forward_rounded, size: 20),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 class _QuestionView extends StatelessWidget {
   const _QuestionView({
     required this.strings,
     required this.state,
     required this.showFavoriteButton,
-    required this.onExit,
     this.contextLabel,
   });
 
@@ -243,7 +325,6 @@ class _QuestionView extends StatelessWidget {
   final MultipleChoiceStrings strings;
   final MultipleChoicePlaying state;
   final bool showFavoriteButton;
-  final VoidCallback onExit;
   final String? contextLabel;
 
   QuizOptionStatus _statusFor(int index) {
@@ -355,22 +436,6 @@ class _QuestionView extends StatelessWidget {
                             : context.colors.textSecondary,
                       ),
                     ),
-                  IconButton(
-                    tooltip: state.isPersisting
-                        ? strings.savingAnswer
-                        : strings.exitStudy,
-                    onPressed: state.isPersisting ? null : onExit,
-                    visualDensity: VisualDensity.compact,
-                    padding: EdgeInsets.zero,
-                    constraints: const BoxConstraints.tightFor(
-                      width: 36,
-                      height: 36,
-                    ),
-                    icon: Icon(
-                      Icons.close_rounded,
-                      color: context.colors.textSecondary,
-                    ),
-                  ),
                 ],
               ),
             ],
@@ -419,37 +484,13 @@ class _QuestionView extends StatelessWidget {
             ),
           ),
         ),
-        if (state.hasAnswered || !state.isFirstQuestion)
-          SafeArea(
-            top: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
-              child: Row(
-                children: [
-                  if (!state.isFirstQuestion)
-                    IconButton(
-                      tooltip: strings.previousQuestion,
-                      onPressed: state.isPersisting || state.isLoadingMore
-                          ? null
-                          : () => context.read<MultipleChoiceCubit>().previous(),
-                      icon: const Icon(Icons.arrow_back_rounded),
-                    ),
-                  if (state.hasAnswered) ...[
-                    if (!state.isFirstQuestion) const SizedBox(width: 8),
-                    Expanded(
-                      child: AppButton(
-                        label: state.isLastQuestion
-                            ? strings.seeResultButton
-                            : strings.nextButton,
-                        isLoading: state.isPersisting || state.isLoadingMore,
-                        onPressed: () => context.read<MultipleChoiceCubit>().next(),
-                      ),
-                    ),
-                  ],
-                ],
-              ),
-            ),
+        SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+            child: _QuestionNavBar(strings: strings, state: state),
           ),
+        ),
       ],
     );
   }
