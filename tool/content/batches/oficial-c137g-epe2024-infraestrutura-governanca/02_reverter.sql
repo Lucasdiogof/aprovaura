@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137g-epe2024-infraestrutura-governanca');
