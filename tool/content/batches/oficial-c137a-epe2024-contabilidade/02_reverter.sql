@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137a-epe2024-contabilidade');
