@@ -39,6 +39,17 @@ import 'package:aura/shared/l10n/aura_strings.dart';
 import 'package:aura/shared/widgets/aura/aura_glyph.dart';
 import 'package:aura/shared/widgets/stat_cell.dart';
 
+/// Compact longer questions without truncating their content or overriding
+/// the user's system text scaling. Sizes are logical pixels.
+double questionPromptFontSize(String prompt) {
+  final length = prompt.trim().runes.length;
+  if (length <= 160) return 18;
+  if (length <= 350) return 16;
+  if (length <= 650) return 15;
+  if (length <= 1000) return 14;
+  return 13;
+}
+
 class MultipleChoiceView extends StatefulWidget {
   const MultipleChoiceView({
     required this.catalogNodeId,
@@ -88,6 +99,43 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
   // nothing to diff.
   AurudoRewardsSnapshot? _before;
   bool _snapshotTaken = false;
+  bool _exitRequestInProgress = false;
+
+  Future<void> _requestExit(
+    BuildContext context,
+    MultipleChoiceStrings strings,
+  ) async {
+    if (_exitRequestInProgress) return;
+    final cubit = context.read<MultipleChoiceCubit>();
+    final current = cubit.state;
+    if (current is! MultipleChoicePlaying || current.isPersisting) return;
+    final navigator = Navigator.of(context);
+    if (!navigator.canPop()) return;
+    _exitRequestInProgress = true;
+    var confirmed = false;
+    try {
+      if (current.answers.isEmpty) {
+        confirmed = true;
+      } else {
+        await AppInfoBottomSheet.showInfo(
+          context,
+          title: strings.exitStudy,
+          description: widget.trackProgress
+              ? strings.exitStudyDescription
+              : strings.exitUntrackedStudyDescription,
+          primaryActionLabel: strings.exitStudy,
+          secondaryActionLabel: strings.continueStudy,
+          onPrimaryAction: () => confirmed = true,
+        );
+      }
+      if (!mounted || !context.mounted || !confirmed) return;
+      final latest = cubit.state;
+      if (latest is MultipleChoicePlaying && latest.isPersisting) return;
+      if (ModalRoute.of(context)?.isCurrent == true) navigator.pop();
+    } finally {
+      _exitRequestInProgress = false;
+    }
+  }
 
   @override
   void didChangeDependencies() {
@@ -132,12 +180,13 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
             },
             builder: (context, state) {
               final canPop =
-                  state is! MultipleChoicePlaying || state.isFirstQuestion;
+                  state is! MultipleChoicePlaying ||
+                  (!state.isPersisting && state.answers.isEmpty);
               return PopScope(
                 canPop: canPop,
                 onPopInvokedWithResult: (didPop, result) {
                   if (didPop) return;
-                  context.read<MultipleChoiceCubit>().previous();
+                  unawaited(_requestExit(context, t));
                 },
                 child: switch (state) {
                   MultipleChoiceLoading() => const Center(
@@ -168,6 +217,7 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
                     state: state,
                     showFavoriteButton: widget.trackProgress,
                     contextLabel: widget.contextLabel,
+                    onExit: () => _requestExit(context, t),
                   ),
                 },
               );
@@ -184,6 +234,7 @@ class _QuestionView extends StatelessWidget {
     required this.strings,
     required this.state,
     required this.showFavoriteButton,
+    required this.onExit,
     this.contextLabel,
   });
 
@@ -192,6 +243,7 @@ class _QuestionView extends StatelessWidget {
   final MultipleChoiceStrings strings;
   final MultipleChoicePlaying state;
   final bool showFavoriteButton;
+  final VoidCallback onExit;
   final String? contextLabel;
 
   QuizOptionStatus _statusFor(int index) {
@@ -303,6 +355,22 @@ class _QuestionView extends StatelessWidget {
                             : context.colors.textSecondary,
                       ),
                     ),
+                  IconButton(
+                    tooltip: state.isPersisting
+                        ? strings.savingAnswer
+                        : strings.exitStudy,
+                    onPressed: state.isPersisting ? null : onExit,
+                    visualDensity: VisualDensity.compact,
+                    padding: EdgeInsets.zero,
+                    constraints: const BoxConstraints.tightFor(
+                      width: 36,
+                      height: 36,
+                    ),
+                    icon: Icon(
+                      Icons.close_rounded,
+                      color: context.colors.textSecondary,
+                    ),
+                  ),
                 ],
               ),
             ],
@@ -310,20 +378,21 @@ class _QuestionView extends StatelessWidget {
         ),
         Expanded(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(24, 14, 24, 24),
+            key: ValueKey(question.id),
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   question.prompt,
                   style: TextStyle(
-                    fontSize: 18.5,
-                    fontWeight: FontWeight.w700,
+                    fontSize: questionPromptFontSize(question.prompt),
+                    fontWeight: FontWeight.w500,
                     height: 1.3,
                     color: context.colors.textPrimary,
                   ),
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: 14),
                 for (var i = 0; i < question.options.length; i++) ...[
                   QuizAnswerOption(
                     letter: _letters[i],
@@ -350,19 +419,34 @@ class _QuestionView extends StatelessWidget {
             ),
           ),
         ),
-        if (state.hasAnswered)
+        if (state.hasAnswered || !state.isFirstQuestion)
           SafeArea(
             top: false,
             child: Padding(
               padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
-              child: AppButton(
-                label: state.isLastQuestion
-                    ? strings.seeResultButton
-                    : strings.nextButton,
-                // Disabled (with a spinner) until the answer just given is
-                // confirmed persisted -- see MultipleChoiceCubit.next().
-                isLoading: state.isPersisting || state.isLoadingMore,
-                onPressed: () => context.read<MultipleChoiceCubit>().next(),
+              child: Row(
+                children: [
+                  if (!state.isFirstQuestion)
+                    IconButton(
+                      tooltip: strings.previousQuestion,
+                      onPressed: state.isPersisting || state.isLoadingMore
+                          ? null
+                          : () => context.read<MultipleChoiceCubit>().previous(),
+                      icon: const Icon(Icons.arrow_back_rounded),
+                    ),
+                  if (state.hasAnswered) ...[
+                    if (!state.isFirstQuestion) const SizedBox(width: 8),
+                    Expanded(
+                      child: AppButton(
+                        label: state.isLastQuestion
+                            ? strings.seeResultButton
+                            : strings.nextButton,
+                        isLoading: state.isPersisting || state.isLoadingMore,
+                        onPressed: () => context.read<MultipleChoiceCubit>().next(),
+                      ),
+                    ),
+                  ],
+                ],
               ),
             ),
           ),
