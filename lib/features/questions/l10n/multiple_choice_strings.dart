@@ -36,6 +36,48 @@ class MultipleChoiceStrings {
           'progreso cuando vuelva la conexión.',
   };
 
+  String get previousQuestion => switch (language) {
+    AppLanguage.portuguese => 'Questão anterior',
+    AppLanguage.english => 'Previous question',
+    AppLanguage.spanish => 'Pregunta anterior',
+  };
+
+  String get exitStudy => switch (language) {
+    AppLanguage.portuguese => 'Sair do estudo',
+    AppLanguage.english => 'Exit study session',
+    AppLanguage.spanish => 'Salir del estudio',
+  };
+
+  String get exitStudyDescription => switch (language) {
+    AppLanguage.portuguese =>
+      'As respostas já registradas permanecem no seu progresso. '
+          'Você encerrará a sessão atual.',
+    AppLanguage.english =>
+      'Answers already recorded remain in your progress. '
+          'This will end the current session.',
+    AppLanguage.spanish =>
+      'Las respuestas ya registradas se mantienen en tu progreso. '
+          'Se cerrará la sesión actual.',
+  };
+
+  String get exitUntrackedStudyDescription => switch (language) {
+    AppLanguage.portuguese => 'Você encerrará a sessão atual.',
+    AppLanguage.english => 'This will end the current session.',
+    AppLanguage.spanish => 'Se cerrará la sesión actual.',
+  };
+
+  String get continueStudy => switch (language) {
+    AppLanguage.portuguese => 'Continuar estudando',
+    AppLanguage.english => 'Keep studying',
+    AppLanguage.spanish => 'Seguir estudiando',
+  };
+
+  String get savingAnswer => switch (language) {
+    AppLanguage.portuguese => 'Registrando resposta…',
+    AppLanguage.english => 'Saving answer…',
+    AppLanguage.spanish => 'Guardando respuesta…',
+  };
+
   String get nextButton => switch (language) {
     AppLanguage.portuguese => 'Próxima',
     AppLanguage.english => 'Next',
