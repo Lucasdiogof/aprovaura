@@ -1,0 +1,1268 @@
+[
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q36",
+    "subject": "arquitetura_computadores",
+    "catalog_node_id_proposed": "94de1074-c532-86e3-87c2-1b23b7688488",
+    "topic_title": "CPU, pipeline e hierarquia de memória",
+    "locale": "pt-BR",
+    "prompt": "A análise de desempenho de sistemas computacionais é uma atividade crítica para identificar gargalos, otimizar recursos e garantir a eficiência do hardware e do software utilizados.\nNesse contexto, a respeito do impacto de desempenho gerado pelo número de threads e de núcleos de processamento em hardware e em software, assinale a opção correta.",
+    "options": [
+      "O desempenho do sistema aumenta de maneira linear em relação ao aumento do número de threads e de núcleos de processamento.",
+      "O número de threads tem um impacto direto no desempenho do sistema, enquanto a influência do número de núcleos de processamento é insignificante.",
+      "O desempenho do sistema é afetado positivamente pelo aumento do número de threads e de núcleos de processamento até um certo limite dependente da aplicação.",
+      "O número de núcleos de processamento tem um impacto direto no desempenho do sistema, independentemente do número de threads utilizado.",
+      "O número de threads e de núcleos de processamento não possui relação direta com o desempenho do sistema, pois esse resultado é determinado, exclusivamente, por técnicas e por algoritmos utilizados no software."
+    ],
+    "correct_index": 2,
+    "official_key": "C",
+    "explanation": "A alternativa C está certa: adicionar threads e núcleos melhora o desempenho enquanto houver trabalho paralelizável, mas o ganho é limitado por trechos sequenciais (lei de Amdahl), sincronização, disputa por memória e custos de troca de contexto, e esse limite depende da aplicação. A está errada: o ganho não é linear em geral. B está errada: os núcleos influenciam muito o desempenho. D está errada: sem threads suficientes, os núcleos adicionais ficam ociosos, então não há impacto independente do número de threads. E está errada: hardware, threads e núcleos afetam o resultado, não apenas o software.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_da_computacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf",
+      "pages": [
+        37,
+        38
+      ],
+      "proof_sha256": "e9939d226a450fb55b09cc4caa7c1e44bb7f22933769bda5c0902ee8aa0021b4",
+      "key_sha256": "617675ef9276c7fd20c8b0285c679b766ef7ba5bd062d359917967b9a66ffd6e",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content",
+      "item": "https://hdl.handle.net/20.500.14135/1447",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia da computacao, questão 36. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1447; evidência https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q30",
+        "cosine": 0.29618
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q27",
+        "cosine": 0.22637
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q26",
+        "cosine": 0.17588
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q33",
+    "subject": "logica_programacao",
+    "catalog_node_id_proposed": "d03e5811-fc3d-d522-e37a-2647b67a680b",
+    "topic_title": "Complexidade de algoritmos",
+    "locale": "pt-BR",
+    "prompt": "Considere que seja necessário utilizar um algoritmo para resolver um determinado problema.\nDiante disso, vários profissionais propõem diferentes soluções. Nesse cenário, um possível critério para a escolha do algoritmo é que ele otimize a necessidade de recursos computacionais, como, por exemplo, de tempo de processamento.\nSabe-se que a notação O-grande (big O notation) é usada para classificar a resposta de algoritmos à variação no tamanho dos dados de entrada. Por exemplo, um algoritmo será classificado como O(N) se, ao receber um vetor de tamanho N, tiver tempo de processamento proporcional a N. Outro algoritmo será classificado como O(N²) se o tempo de processamento variar proporcionalmente a N².\nA seguir, são reproduzidos dois algoritmos como funções na linguagem C:\nA1: retorna 1 se um dado elemento está presente em um vetor de tamanho N e retorna 0, caso contrário.\nA2: soma matriz m1 com matriz m2 e armazena resultado na matriz m3, matrizes com N linhas e N colunas.\n#define N 8\nint A1(int vetor[], int elem) {\n    int i;\n    for(i = 0; i < N; i++) {\n        if (vetor[i] == elem)\n            return 1;\n    }\n    return 0;\n}\nvoid A2(int m1[][N], int m2[][N], int m3[][N]) {\n    int i, j;\n    for(i = 0; i < N; i++) {\n        for(j = 0; j < N; j++) {\n            m3[i][j] = m1[i][j] + m2[i][j];\n        }\n    }\n}\nDiante dessas informações, é correto afirmar que as classificações O-grande dos algoritmos A1 e A2 são, respectivamente,",
+    "options": [
+      "O(1) e O(N).",
+      "O(1) e O(N²).",
+      "O(N) e O(N).",
+      "O(N) e O(N²).",
+      "O(N²) e O(N²)."
+    ],
+    "correct_index": 3,
+    "official_key": "D",
+    "explanation": "Uma busca sequencial percorre até N elementos, portanto tem pior caso O(N). Dois laços aninhados com N iterações cada produzem O(N²); o valor N=8 é ilustrativo, não define a ordem assintótica.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_eletrica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_eletrica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_eletrica.pdf",
+      "pages": [
+        40,
+        41
+      ],
+      "proof_sha256": "e312054bd1d22716d00e87b8b416c1c93b6128ebca2e0907e7b7696bbb19c222",
+      "key_sha256": "58c9e33ab491a140060b33187bc97535aa26926d80c0e6ac008a12f0e6179b09",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/320dbdf1-d2c3-43fc-b2d2-47559262cac0/content",
+      "item": "https://hdl.handle.net/20.500.14135/1450",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia eletrica, questão 33. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_eletrica.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_eletrica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1450; evidência https://riep.inep.gov.br/server/api/core/bitstreams/320dbdf1-d2c3-43fc-b2d2-47559262cac0/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q18",
+        "cosine": 0.12654
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q34",
+        "cosine": 0.11575
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_computacao-Q34",
+        "cosine": 0.11472
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_quimica-Q34",
+    "subject": "logica_programacao",
+    "catalog_node_id_proposed": "788912c8-933a-9169-fb64-824c647a8447",
+    "topic_title": "Estruturas de controle",
+    "locale": "pt-BR",
+    "prompt": "Analise o pseudocódigo a seguir, em que re corresponde à resistência equivalente, considerando que os valores das variáveis r1, r2, r3, esc e nres estejam armazenados na memória.\nInício\n    Se esc == 1 e nres == 2\n        Então re := r1 + r2\n    Se não, se esc == 1 e nres == 3\n        Então re := r1 + r2 + r3\n    Fim\n    Se esc == 2 e nres == 2\n        Então re := (r1*r2) / (r1 + r2)\n    Se não, se esc == 2 e nres == 3\n        Então re := 1 / (1/r1 + 1/r2 + 1/r3)\n    Fim\n    Escreva re\nFim\nCom base no algoritmo apresentado, assinale a opção correta.",
+    "options": [
+      "Quando esc = 1 e nres = 2, o cálculo da resistência equivalente envolve um laço iterativo, o resultado é armazenado em re e o seu valor é impresso no console.",
+      "Quando esc = 1 e nres = 3, é realizado o cálculo da resistência equivalente pela soma de r1 e r2, o resultado é armazenado em re e o seu valor é impresso no console.",
+      "Quando esc = 2 e nres = 2, é realizado o cálculo da resistência equivalente pela soma de r1, r2 e r3, o resultado é armazenado em re e o seu valor é impresso no console.",
+      "Quando esc = 2 e nres = 3, é realizado o cálculo da resistência equivalente pela soma de r1, r2 e r3, o resultado é armazenado em re e o seu valor é impresso no console.",
+      "Quando esc = 2 e nres = 2, é realizado o cálculo da resistência equivalente por meio de\n(r1*r2) / (r1 + r2), o resultado é armazenado em re e o seu valor é impresso no console."
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "A alternativa E está certa: quando esc = 2 e nres = 2, a segunda estrutura condicional executa re := (r1*r2)/(r1 + r2), que é a resistência equivalente de dois resistores em paralelo; depois, o valor é impresso. A alternativa A está errada: o algoritmo não tem laço iterativo, apenas estruturas condicionais. A B está errada: para esc = 1 e nres = 3 o cálculo é a soma r1 + r2 + r3 (associação em série de três resistores), e não só r1 + r2. A C está errada: com esc = 2 e nres = 2 não há soma de três resistências, pois o cálculo é o do paralelo de duas. A D está errada: para esc = 2 e nres = 3 o resultado é 1/(1/r1 + 1/r2 + 1/r3), paralelo de três resistores, e não a soma simples.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_quimica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_quimica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_quimica.pdf",
+      "pages": [
+        36,
+        37
+      ],
+      "proof_sha256": "6b2cf2550afa122385c9115c65e87f7394819c38f41c6be9802c28b645e91002",
+      "key_sha256": "3ae3f7ce9e7ccc2964a9568a17c50e61914646463c052af9ade0daf7246a4cac",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/791c7bfb-e62d-493c-ae10-852016c8d431/content",
+      "item": "https://hdl.handle.net/20.500.14135/1453",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia quimica, questão 34. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_quimica.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_quimica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1453; evidência https://riep.inep.gov.br/server/api/core/bitstreams/791c7bfb-e62d-493c-ae10-852016c8d431/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q29",
+        "cosine": 0.0747
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_eletrica-Q14",
+        "cosine": 0.07136
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q15",
+        "cosine": 0.06098
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q20",
+    "subject": "logistica",
+    "catalog_node_id_proposed": "6f50c0be-6270-2d3d-4899-5b3d719806dd",
+    "topic_title": "Cadeia de suprimentos",
+    "locale": "pt-BR",
+    "prompt": "A tabela a seguir apresenta o histórico de consumo de um item em uma empresa.\nMês | Unidades\nmarço | 60\nabril | 70\nmaio | 85\njunho | 88\njulho | 94\nagosto | 98\nsetembro | 98\noutubro | 102\nnovembro | 105\ndezembro | 111\nCom base nos dados apresentados e considerando que os estudos acerca de estoques dependem da previsão do consumo de material, assinale a opção correta.",
+    "options": [
+      "Na previsão de consumo para meses futuros, visando reduzir a influência do baixo consumo nos meses de março e abril, pode-se utilizar o método da média móvel ponderada, caracterizado pela aplicação de pesos maiores aos dados de consumo mais recentes e pesos menores aos dados mais antigos.",
+      "No método da média móvel, a previsão do próximo período é calculada pela média do consumo dos períodos anteriores, obtendo-se valores menores que os ocorridos nos últimos períodos, caso o consumo tenha tendências decrescentes, e maiores se o consumo tiver tendências crescentes.",
+      "No método da média com ponderação exponencial, apenas o consumo dos meses de julho e dezembro deve ser utilizado na fórmula de cálculo da previsão do consumo para o próximo mês, janeiro.",
+      "No método da média móvel para três períodos, a previsão de consumo para o próximo mês, janeiro, é superior a 111 unidades, dada a tendência crescente de consumo.",
+      "No método do último período, a previsão de consumo para o próximo mês, janeiro, é de\n70 unidades."
+    ],
+    "correct_index": 0,
+    "official_key": "A",
+    "explanation": "A média móvel ponderada pode enfatizar os dados mais recentes, diminuindo a influência dos consumos antigos menores. A média simples dos últimos três meses é (102+105+111)/3=106, não mais que 111. O método do último período prevê 111. A média simples tende a atrasar uma tendência crescente ou decrescente, e a suavização exponencial não se limita arbitrariamente a julho e dezembro.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_producao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf",
+      "pages": [
+        23,
+        24
+      ],
+      "proof_sha256": "21cf222d24ad3087e57ca377e66692a3cd24caa92dc03787fe912a0431deb9d0",
+      "key_sha256": "564bff51b32a9931f7a4ab60d34851ddf727cfb2c64c267dda17920b32021c07",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content",
+      "item": "https://hdl.handle.net/20.500.14135/1449",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de producao, questão 20. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1449; evidência https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q18",
+        "cosine": 0.12711
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q19",
+        "cosine": 0.11135
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q24",
+        "cosine": 0.10411
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q22",
+    "subject": "logistica",
+    "catalog_node_id_proposed": "6f50c0be-6270-2d3d-4899-5b3d719806dd",
+    "topic_title": "Cadeia de suprimentos",
+    "locale": "pt-BR",
+    "prompt": "O gestor de um estabelecimento comercial adota o modelo de previsão de demanda pela média móvel simples para ração canina para cães adultos e para filhotes. Para a semana atual, os resultados referentes à demanda e previsão de demanda, em kg, são apresentados no quadro a seguir.\nCão | Semana Atual: Demanda | Semana Atual: Previsão\nAdulto | 6 200 | 6 350\nFilhote | 670 | 620\nA falta de produto para atender à demanda de ração para filhotes motivou o gestor a adotar o modelo de suavização exponencial para a previsão de demanda, com parâmetros suavizadores 0,2 e 0,5 para a ração canina para adultos e filhotes, respectivamente.\nDiante desses dados, verifica-se que a previsão da demanda de ração para cães adultos e filhotes, para a semana seguinte, deve ser, respectivamente, de",
+    "options": [
+      "6 320 e 645.",
+      "6 320 e 630.",
+      "6 305 e 640.",
+      "6 275 e 645.",
+      "6 275 e 630."
+    ],
+    "correct_index": 0,
+    "official_key": "A",
+    "explanation": "A previsão atualizada é F(n+1)=αD(n)+(1−α)F(n). Para adultos: 0,2×6200+0,8×6350=6320 kg. Para filhotes: 0,5×670+0,5×620=645 kg. Portanto, a alternativa A apresenta os dois valores corretos.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_producao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf",
+      "pages": [
+        25,
+        25
+      ],
+      "proof_sha256": "21cf222d24ad3087e57ca377e66692a3cd24caa92dc03787fe912a0431deb9d0",
+      "key_sha256": "564bff51b32a9931f7a4ab60d34851ddf727cfb2c64c267dda17920b32021c07",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content",
+      "item": "https://hdl.handle.net/20.500.14135/1449",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de producao, questão 22. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1449; evidência https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q13",
+        "cosine": 0.14578
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q24",
+        "cosine": 0.13228
+      },
+      {
+        "source_key": "INEP-ENADE-2019-medicina_veterinaria-Q31",
+        "cosine": 0.12359
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_controle_e_automacao-Q38",
+    "subject": "fisica",
+    "catalog_node_id_proposed": "89939da9-3bec-40f4-826d-514c063a9351",
+    "topic_title": "Eletricidade",
+    "locale": "pt-BR",
+    "prompt": "Os resistores são dispositivos de circuitos elétricos utilizados para se limitar a corrente elétrica em um\ncircuito, por apresentarem a propriedade da resistência elétrica, que é a capacidade de um corpo qualquer\nse opor à passagem de corrente elétrica. Diversos materiais podem ser utilizados como resistores,\ncomo níquel-cromo, carbono e grafite.\nDiante dessas informações, suponha que se pretenda construir resistores cilíndricos, na forma da figura\na seguir, para serem utilizados em um circuito de corrente contínua com fonte de tensão igual a 12V.\nConsidere L o comprimento do material e A sua área de seção transversal.\n[Transcrição da figura: cilindro de comprimento L e seção transversal A.]\nA tabela apresentada a seguir ilustra características de três tipos de materiais utilizados na fabricação dos resistores referidos na situação hipotética, como a resistividade r, o comprimento L e a área A.\nMaterial | r [ohm.mm²/m] | L (m) | A (mm²)\nCarbono | 40,00 | 1,00 | 2,50\nGrafite | 13,00 | 1,50 | 1,50\nNíquel-cromo | 1,10 | 5,00 | 0,50\nA partir dessas informações, conclui-se que, para se obter a configuração de resistores viável para se ter\ncorrente menor que 300 mA, é necessário utilizar apenas",
+    "options": [
+      "2 resistores de grafite em série.",
+      "2 resistores de grafite em paralelo.",
+      "2 resistores de carbono em paralelo.",
+      "3 resistores de carbono em série.",
+      "3 resistores de níquel-cromo em série."
+    ],
+    "correct_index": 3,
+    "official_key": "D",
+    "explanation": "R=ρL/A: carbono 16 Ω, grafite 13 Ω e níquel-cromo 11 Ω. Para I<0,3 A a 12 V, R equivalente deve superar 40 Ω. Três resistores de carbono em série somam 48 Ω e produzem 0,25 A. As demais associações dão 26, 6,5, 8 e 33 Ω, respectivamente, insuficientes.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_controle_e_automacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_controle_e_automacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_controle_e_automacao.pdf",
+      "pages": [
+        43,
+        48
+      ],
+      "proof_sha256": "c019e5a131ef382730feb9e89c18c8269912791d8dd7516c20c7bbcbb78d87d0",
+      "key_sha256": "6e07fecb1197ba554e4317f5fdc889cf6161dd2fdf7ac58dfa645a2a579cb86c",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/3b7f8540-f0b7-4f84-b373-773fc77e684e/content",
+      "item": "https://hdl.handle.net/20.500.14135/1448",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de controle e automacao, questão 38. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_controle_e_automacao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_controle_e_automacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1448; evidência https://riep.inep.gov.br/server/api/core/bitstreams/3b7f8540-f0b7-4f84-b373-773fc77e684e/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q10",
+        "cosine": 0.629
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_mecanica-Q11",
+        "cosine": 0.15522
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_civil-Q29",
+        "cosine": 0.14167
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q38",
+    "subject": "estatistica",
+    "catalog_node_id_proposed": "d41ce747-3446-d674-9dbf-f0a7cf2f58de",
+    "topic_title": "Probabilidade básica",
+    "locale": "pt-BR",
+    "prompt": "Considere que uma cidade possua, em atividade, duas lojas de materiais elétricos, quais sejam, A e B.\nEstima-se que 50% dos clientes em potencial faz negócios com a loja A, que 40% dos clientes em\npotencial faz negócios com a loja B e que 20% dos clientes em potencial não faz negócios com nenhuma\ndas duas lojas.\nCom base nas informações apresentadas, qual é a probabilidade, entre 0 e 1, de um cliente aleatório\nfazer negócios somente com a loja B?",
+    "options": [
+      "0,1.",
+      "0,3.",
+      "0,4.",
+      "0,6.",
+      "0,7."
+    ],
+    "correct_index": 1,
+    "official_key": "B",
+    "explanation": "P(A∪B)=1−0,20=0,80. Pela inclusão-exclusão, P(A∩B)=0,50+0,40−0,80=0,10. Logo P(somente B)=0,40−0,10=0,30. Não é necessário assumir independência dos eventos.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_eletrica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_eletrica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_eletrica.pdf",
+      "pages": [
+        45,
+        48
+      ],
+      "proof_sha256": "e312054bd1d22716d00e87b8b416c1c93b6128ebca2e0907e7b7696bbb19c222",
+      "key_sha256": "58c9e33ab491a140060b33187bc97535aa26926d80c0e6ac008a12f0e6179b09",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/320dbdf1-d2c3-43fc-b2d2-47559262cac0/content",
+      "item": "https://hdl.handle.net/20.500.14135/1450",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia eletrica, questão 38. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_eletrica.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_eletrica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1450; evidência https://riep.inep.gov.br/server/api/core/bitstreams/320dbdf1-d2c3-43fc-b2d2-47559262cac0/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q10",
+        "cosine": 0.15392
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_ambiental-Q15",
+        "cosine": 0.12251
+      },
+      {
+        "source_key": "INEP-ENADE-2023-tecnologia_em_gestao_ambiental-Q22",
+        "cosine": 0.11968
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q24",
+    "subject": "logistica",
+    "catalog_node_id_proposed": "6f50c0be-6270-2d3d-4899-5b3d719806dd",
+    "topic_title": "Cadeia de suprimentos",
+    "locale": "pt-BR",
+    "prompt": "Um fornecedor de buchas e cunhas recebeu de seu cliente a programação para as semanas 14 a\n23, conforme apresentado na tabela 1. Nela são apresentados os seguintes dados fornecidos pelo cliente: quantidade de itens em estoque no início da semana 14, estoque de segurança, a capacidade de produção diária para cada item e as necessidades de materiais referentes às semanas de 14 a 23.\nO fornecedor utilizou a regra de dimensionamento da quantidade fixa, correspondente à produção diária.\nOs lotes foram produzidos em múltiplos inteiros da produção diária. O fornecedor trabalha 6 dias por semana, não tendo restrição de capacidade para atender as demandas semanais previstas.\nO lead time para fabricação é de uma semana para todos os produtos, uma vez que o fornecedor não permite alterações na programação da semana em curso.\nTabela 1 – Dados para usinagem de buchas e cunhas\nItens | estoque disponível | estoque de segurança | produção diária | semana 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23\nBUCHA 0025 | 40 | 0 | 240 | — | — | — | — | 160 | — | — | — | — | —\nBUCHA 0029 | 60 | 40 | 240 | — | — | 120 | 180 | 60 | — | 180 | — | — | —\nBUCHA 0039 | 380 | 160 | 160 | 200 | 400 | 300 | 400 | 400 | 300 | 300 | 1500 | 1000 | 800\nCUNHA 0045 | 60 | 0 | 240 | 60 | — | — | — | 60 | — | — | 60 | — | —\nCUNHA 0046 | 76 | 30 | 96 | — | 40 | 80 | 40 | — | 80 | — | 80 | 120 | —\nCUNHA 0056 | 50 | 0 | 96 | — | 80 | — | — | 50 | 30 | 60 | — | — | 30\n[— representa célula em branco no original.]\nPara efeito de registro de estoque, o fornecedor utilizou o modelo da tabela 2, apresentada a seguir.\nTabela 2 – Modelo de registro de estoque\n[Quadro vazio: ITEM; Estoque Disponível; colunas das semanas 14–23; linhas Demanda, Estoque Projetado, Recebimento programado e Liberação de ordem de produção.]\nCom base nos dados apresentados, conclui-se que, para atender a demanda de",
+    "options": [
+      "BUCHA 0025, o fornecedor emite ordem de produção interna de 240 unidades na semana 15.",
+      "160 itens da BUCHA 0025, o fornecedor encerra a semana 23 com estoque projetado de 40 unidades.",
+      "250 itens da CUNHA 0056, o fornecedor encerra a semana 23 com estoque projetado de 30 unidades.",
+      "5 600 itens da BUCHA 0039, o fornecedor emite ordens de produção interna que totalizam 5 220 unidades.",
+      "BUCHA 0039, o fornecedor mantém o estoque projetado médio de 236 unidades por semana no horizonte planejado."
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "Para BUCHA 0039: estoque inicial 380, segurança 160, lote 160. Em cada semana recebe-se o menor múltiplo de 160 que mantém o saldo ≥160. Saldos das semanas 14–23: 180, 260, 280, 200, 280, 300, 160, 260, 220, 220; soma 2360, média 236. Ordens são liberadas uma semana antes; total recebido 5440. E.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_producao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf",
+      "pages": [
+        26,
+        27
+      ],
+      "proof_sha256": "21cf222d24ad3087e57ca377e66692a3cd24caa92dc03787fe912a0431deb9d0",
+      "key_sha256": "564bff51b32a9931f7a4ab60d34851ddf727cfb2c64c267dda17920b32021c07",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content",
+      "item": "https://hdl.handle.net/20.500.14135/1449",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de producao, questão 24. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_producao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_producao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1449; evidência https://riep.inep.gov.br/server/api/core/bitstreams/7ee35fe5-b345-415d-ae22-b7740a64cba1/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q26",
+        "cosine": 0.21623
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_florestal-Q36",
+        "cosine": 0.1525
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_controle_e_automacao-Q23",
+        "cosine": 0.14632
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q22",
+    "subject": "banco_dados",
+    "catalog_node_id_proposed": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+    "topic_title": "SQL: consultas e junções",
+    "locale": "pt-BR",
+    "prompt": "Considere um banco de dados relacional formado por três tabelas, conforme é apresentado na figura a seguir. As chaves primárias das tabelas cliente e funcionario são chaves estrangeiras da tabela pessoa.\n[Transcrição do diagrama: pessoa(id_pessoa: int, nome: varchar(255), cpf: varchar(255), rg: varchar(255), data_cadastro: date); cliente(id_cliente: int, data_cadastro: date, limite_credito: decimal(10,0), saldo_compras: decimal(10,0), saldo_devedor: decimal(10,0)); funcionario(id_funcionario: int, data_cadastro: date, cntps: varchar(255), matricula: varchar(255), pis: varchar(255), salario: decimal(10,0)). Chaves primárias: id_pessoa, id_cliente e id_funcionario. Vínculos: cliente.id_cliente e funcionario.id_funcionario relacionados a pessoa.id_pessoa, com cliente e funcionário opcionais para cada pessoa.]\nA partir dessas informações, considere que se queira realizar uma consulta que liste o nome e o saldo devedor de um subconjunto dos clientes. Essa consulta tem por objetivo encontrar clientes que são funcionários e que possuem saldo devedor maior do que seu salário.\nCom base nessas informações, assinale a opção que apresenta corretamente a consulta SQL, em ordem crescente por saldo devedor.",
+    "options": [
+      "SELECT * FROM cliente as c INNER JOIN pessoa as p, funcionario as f WHERE c.saldo_devedor > f.salario AND c.id_cliente=p.id_pessoa\nAND f.id_funcionario=p.id_pessoa ORDER BY c.saldo_devedor ASC",
+      "SELECT p.nome, c.saldo_devedor FROM cliente as c, pessoa as p WHERE c.saldo_devedor > f.salario AND c.id_cliente=p.id_pessoa AND f.id_funcionario=p.id_pessoa ORDER BY c.saldo_devedor DESC",
+      "SELECT p.nome, c.saldo_devedor FROM cliente as c, pessoa as p, funcionario as f WHERE c.saldo_devedor < f.salario AND c.id_cliente=p.id_pessoa AND f.id_funcionario=p.id_pessoa ORDER BY c.saldo_devedor ASC",
+      "SELECT p.nome, c.saldo_devedor FROM cliente as c LEFT OUTER JOIN pessoa as p on c.id_cliente=p.id_pessoa LEFT OUTER JOIN funcionario as f on p.id_pessoa=f.id_funcionario WHERE c.saldo_devedor > f.salario ORDER BY f.salario, c.saldo_devedor ASC",
+      "SELECT p.nome, c.saldo_devedor FROM cliente as c RIGHT OUTER JOIN pessoa as p ON c.id_cliente=p.id_pessoa RIGHT OUTER JOIN funcionario as f on p.id_pessoa=f.id_funcionario WHERE c.saldo_devedor > f.salario ORDER BY c.saldo_devedor ASC"
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "A opção E preserva os funcionários na junção externa e, pela comparação c.saldo_devedor > f.salario, elimina linhas sem cliente correspondente (NULL não satisfaz WHERE). Seleciona apenas nome e saldo devedor, ordenando pelo saldo devedor crescente. C inverte comparação, D ordena primeiro por salário, B omite tabela f, A projeta todas as colunas e tem sintaxe problemática. E.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_da_computacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf",
+      "pages": [
+        25,
+        26
+      ],
+      "proof_sha256": "e9939d226a450fb55b09cc4caa7c1e44bb7f22933769bda5c0902ee8aa0021b4",
+      "key_sha256": "617675ef9276c7fd20c8b0285c679b766ef7ba5bd062d359917967b9a66ffd6e",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content",
+      "item": "https://hdl.handle.net/20.500.14135/1447",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia da computacao, questão 22. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1447; evidência https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-tecnologia_em_gestao_hospitalar-Q15",
+        "cosine": 0.0762
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q12",
+        "cosine": 0.07497
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q10",
+        "cosine": 0.07467
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_alimentos-Q20",
+    "subject": "estatistica",
+    "catalog_node_id_proposed": "6a437235-3be0-2280-4dee-fccb3746bb05",
+    "topic_title": "Amostragem e inferência",
+    "locale": "pt-BR",
+    "prompt": "Uma empresa responsável pela distribuição de merenda escolar para todo o Brasil precisa selecionar uma manteiga para compor o cardápio do café da manhã. A empresa realizou um teste sensorial de aceitação com amostras de dois fornecedores para avaliar a opinião global dos produtos. Os testes foram realizados com potenciais consumidores do produto nas várias regiões do Brasil, utilizando-se escalas não estruturadas de 9 cm variando de “Desgostei extremamente” até “Gostei extremamente”.\nOs dados de aceitação foram comparados por análise de variância (nível de significância = 5%) e os resultados estão apresentados nas tabelas a seguir.\nTabela 1 - Resumo dos Resultados\nManteiga | Contagem | Soma | Média | Variância\nA | 120 | 837 | 7,0 | 1,7221\nB | 120 | 907 | 7,6 | 1,3579\nTabela 2 - Análise de Variância - Anova\nFonte de variação | SQ | gl | MQ | F | valor-P | F crítico\nAmostras | 20,4167 | 1 | 20,4167 | 16,2423 | 0,0001 | 3,9208\nProvadores | 216,9333 | 119 | 1,8230 | 1,4503 | 0,0218 | 1,3536\nResíduo | 149,5833 | 119 | 1,2570 | | |\nTotal | 386,9333 | 239 | | | |\nCom relação à análise sensorial das manteigas, é correto afirmar que",
+    "options": [
+      "os resultados obtidos não foram conclusivos.",
+      "os provadores estavam treinados para o estudo em questão.",
+      "as duas manteigas não apresentaram diferença significativa ao nível de significância de 5%.",
+      "a manteiga B foi significativamente mais aceita que a manteiga A ao nível de significância de 5%.",
+      "a manteiga A foi significativamente mais aceita que a manteiga B ao nível de significância de 5%."
+    ],
+    "correct_index": 3,
+    "official_key": "D",
+    "explanation": "O teste F para amostras dá 16,2423, superior a 3,9208, com p=0,0001<0,05. Rejeita-se a igualdade das médias. A amostra B tem média 7,6 contra 7,0 de A; logo B foi significativamente mais aceita. Os provadores são potenciais consumidores, não há demonstração de treinamento. Alternativa D.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_alimentos",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_alimentos.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_alimentos.pdf",
+      "pages": [
+        22,
+        23
+      ],
+      "proof_sha256": "3f980b5e1ed8bd3ed0f205a67d563d388485ed9d0da7ff68be3335ee98251369",
+      "key_sha256": "e7bfe66067860cac086cce24e4ca8e98061127d5d0cd215ee43b6eea0fafef7c",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/a58330aa-15c0-44f6-8089-ff7918d47918/content",
+      "item": "https://hdl.handle.net/20.500.14135/1446",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de alimentos, questão 20. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_alimentos.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_alimentos.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1446; evidência https://riep.inep.gov.br/server/api/core/bitstreams/a58330aa-15c0-44f6-8089-ff7918d47918/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q24",
+        "cosine": 0.14386
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q19",
+        "cosine": 0.11712
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q27",
+        "cosine": 0.11353
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q14",
+    "subject": "logica_programacao",
+    "catalog_node_id_proposed": "ab104b33-be73-46cd-ba04-a6f289bcc940",
+    "topic_title": "Funções e recursão",
+    "locale": "pt-BR",
+    "prompt": "Uma lista pode ser dividida em duas partes: o primeiro elemento (a cabeça da lista) e os demais elementos (sua cauda). Por exemplo, em uma lista de inteiros [1, 2, 3, 4], a cabeça dessa lista é o valor inteiro 1, enquanto sua cauda é a lista de inteiros [2, 3, 4]. Uma lista vazia é representada por [].\nO código a seguir define duas funções descritas em uma linguagem de programação funcional que manipulam listas de inteiros. A função enade recebe uma lista de inteiros e produz uma nova lista de inteiros. A função auxiliar é chamada pela função enade e possui dois parâmetros: um número inteiro e uma lista de inteiros. Essa função produz uma lista de inteiros.\nenade :: [Int] -> [Int]\nenade [] = []\nenade (cabeca:cauda) = auxiliar cabeca (enade cauda)\nauxiliar :: Int -> [Int] -> [Int]\nauxiliar x [] = [x]\nauxiliar x (cabeca:cauda)\n  | (x `mod` 2 == 0) = x:cabeca:cauda\n  | otherwise = cabeca:auxiliar x cauda\nConsiderando o código apresentado, é correto afirmar que se a função enade for executada recebendo como parâmetro de entrada a lista [1, 2, 3, 4, 5, 6, 7, 8], o resultado será",
+    "options": [
+      "[].",
+      "[2, 4, 6, 8].",
+      "[1, 2, 3, 4, 5, 6, 7, 8].",
+      "[2, 4, 6, 8, 1, 3, 5, 7].",
+      "[2, 4, 6, 8, 7, 5, 3, 1]."
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "A recursão primeiro processa a cauda. Ao inserir a cabeça, a função auxiliar coloca os pares no início e percorre a lista para acrescentar os ímpares ao fim. Assim os pares mantêm a ordem original e os ímpares aparecem invertidos: [2,4,6,8,7,5,3,1], alternativa E. Não há descarte de elementos.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_da_computacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf",
+      "pages": [
+        18,
+        19
+      ],
+      "proof_sha256": "e9939d226a450fb55b09cc4caa7c1e44bb7f22933769bda5c0902ee8aa0021b4",
+      "key_sha256": "617675ef9276c7fd20c8b0285c679b766ef7ba5bd062d359917967b9a66ffd6e",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content",
+      "item": "https://hdl.handle.net/20.500.14135/1447",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia da computacao, questão 14. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1447; evidência https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q19",
+        "cosine": 0.08814
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q18",
+        "cosine": 0.08147
+      },
+      {
+        "source_key": "INEP-ENADE-2023-nutricao-Q37",
+        "cosine": 0.08032
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q18",
+    "subject": "logica_programacao",
+    "catalog_node_id_proposed": "d03e5811-fc3d-d522-e37a-2647b67a680b",
+    "topic_title": "Complexidade de algoritmos",
+    "locale": "pt-BR",
+    "prompt": "Vetores de tamanho dinâmico são muito utilizados como estruturas de dados para armazenar listas e tabelas de dispersão (tabelas hash). Essa representação permite que o número máximo de elementos a ser inserido não precise ser pré-determinado. Uma técnica para implementar vetores de tamanho dinâmico é aquela que dobra o tamanho do vetor quando o número de itens a ser armazenado ultrapassa o tamanho atual do vetor. Essa operação requer uma alocação de memória para conter o vetor com o dobro do tamanho atual e a realização de cópia dos elementos para o novo vetor. Com base nessas informações, considere uma lista linear implementada com um vetor dinâmico. Assuma que todos os itens inseridos na lista tenham o mesmo tamanho e que o vetor tenha tamanho inicial para comportar apenas 1 item.\nConsiderando uma sequência de n inserções no final dessa lista, o tempo médio por inserção e o tempo total gasto para executar todas as n operações são, respectivamente, da ordem de",
+    "options": [
+      "Θ(log n) e Θ(n log n).",
+      "Θ(1) e Θ(n).",
+      "Θ(1) e Θ(n²).",
+      "Θ(n) e Θ(n²).",
+      "Θ(√n) e Θ(n^(3/2))."
+    ],
+    "correct_index": 1,
+    "official_key": "B",
+    "explanation": "Ao dobrar a capacidade, a soma dos elementos copiados nas realocações é 1+2+4+…<2n. Somadas às n inserções, as operações têm custo total Θ(n), e o custo amortizado por inserção é Θ(1), alternativa B. Uma inserção isolada que dispara a expansão pode custar Θ(n); isso não contradiz a média.",
+    "secondary_editorial_note": null,
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_da_computacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf",
+      "pages": [
+        22,
+        22
+      ],
+      "proof_sha256": "e9939d226a450fb55b09cc4caa7c1e44bb7f22933769bda5c0902ee8aa0021b4",
+      "key_sha256": "617675ef9276c7fd20c8b0285c679b766ef7ba5bd062d359917967b9a66ffd6e",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content",
+      "item": "https://hdl.handle.net/20.500.14135/1447",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia da computacao, questão 18. Caderno: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_da_computacao.pdf. Gabarito definitivo: https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_da_computacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), registro https://hdl.handle.net/20.500.14135/1447; evidência https://riep.inep.gov.br/server/api/core/bitstreams/f650b756-a0c7-4c11-abae-07564b73859c/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos pela licença institucional.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 22,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q30",
+        "cosine": 0.14293
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_da_computacao-Q34",
+        "cosine": 0.13482
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_controle_e_automacao-Q29",
+        "cosine": 0.13186
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_alimentos-Q30",
+    "subject": "quimica",
+    "catalog_node_id_proposed": "f41ba2d7-4462-4a77-8362-272bb8313c47",
+    "topic_title": "Soluções",
+    "locale": "pt-BR",
+    "prompt": "Em uma batelada, 250 kg de leite padronizado com 13% de sólidos totais são misturados a 55 kg de açúcar 100% seco e concentrados em um evaporador para a obtenção de doce de leite com 70% de sólidos totais.\nNesse processo, a massa de água evaporada é de",
+    "options": [
+      "46 kg.",
+      "125 kg.",
+      "180 kg.",
+      "204 kg.",
+      "259 kg."
+    ],
+    "correct_index": 2,
+    "official_key": "C",
+    "explanation": "A resposta é C (180 kg). Sólidos do leite: 0,13 x 250 = 32,5 kg; somados ao açúcar seco, 55 kg, dão 87,5 kg de sólidos, que não evaporam. No produto final com 70% de sólidos, a massa total é 87,5 / 0,70 = 125 kg. A massa inicial da mistura é 250 + 55 = 305 kg. A água evaporada é a diferença: 305 - 125 = 180 kg. A (46 kg) e D (204 kg) resultam de erros de conta com a fração de sólidos; B (125 kg) é a massa do produto final, não da água evaporada; E (259 kg) vem de desconsiderar a adição de açúcar ou os sólidos.",
+    "secondary_editorial_note": "C: 250×0,13+55=87,5 kg de sólidos; 87,5/0,70=125 kg de produto; 305−125=180 kg de água. Soluções: concentração mássica em mistura alimentar, sem exigir conhecimento industrial.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_alimentos",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_alimentos.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_alimentos.pdf",
+      "pages": [
+        32,
+        32
+      ],
+      "proof_sha256": "3f980b5e1ed8bd3ed0f205a67d563d388485ed9d0da7ff68be3335ee98251369",
+      "key_sha256": "e7bfe66067860cac086cce24e4ca8e98061127d5d0cd215ee43b6eea0fafef7c",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/a58330aa-15c0-44f6-8089-ff7918d47918/content",
+      "item": "https://hdl.handle.net/20.500.14135/1446",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de alimentos, questão 30. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_alimentos.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_alimentos.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/1446, evidência https://riep.inep.gov.br/server/api/core/bitstreams/a58330aa-15c0-44f6-8089-ff7918d47918/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_alimentos-Q28",
+        "cosine": 0.13049
+      },
+      {
+        "source_key": "INEP-ENADE-2019-zootecnia-Q31",
+        "cosine": 0.1011
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_florestal-Q20",
+        "cosine": 0.099
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_de_controle_e_automacao-Q19",
+    "subject": "fisica",
+    "catalog_node_id_proposed": "89939da9-3bec-40f4-826d-514c063a9351",
+    "topic_title": "Eletricidade",
+    "locale": "pt-BR",
+    "prompt": "Considere que um engenheiro de controle e automação tem em mãos uma fonte de tensão CC cujos dados não estão disponíveis. Realizando alguns testes com duas cargas conectadas a essa fonte, constatou que a primeira carga consumia a potência de 196 W, que a tensão aplicada era de 98 V e que, para a segunda carga, a tensão aplicada caía para 96 V e a potência consumida era de 384 W.\nCaso seja conectado um motor CC a essa fonte, cuja corrente nominal é 8 A, qual será a potência consumida na condição nominal?",
+    "options": [
+      "724 W.",
+      "736 W.",
+      "752 W.",
+      "768 W.",
+      "784 W."
+    ],
+    "correct_index": 1,
+    "official_key": "B",
+    "explanation": "A resposta é B (736 W). Modelo da fonte: tensão no terminal V = E - r.I. Carga 1: 196 W a 98 V dá corrente de 2 A. Carga 2: 384 W a 96 V dá 4 A. Então E - 2r = 98 e E - 4r = 96; subtraindo, 2r = 2, logo r = 1 ohm e E = 100 V. Com o motor consumindo 8 A, a tensão nos terminais é 100 - 8 x 1 = 92 V, e a potência consumida é 92 x 8 = 736 W. As demais alternativas resultam de erros: 784 W (E) seria 98 V x 8 A, desprezando a queda interna, 768 W (D) 96 V x 8 A, e 724 W e 752 W vêm de tensões incorretas.",
+    "secondary_editorial_note": "B: I1=2 A, I2=4 A, resistência interna=1 Ω e tensão em vazio=100 V. A 8 A, V=92 V, P=736 W. Explicitar modelo linear de Thévenin implicitamente adotado.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_de_controle_e_automacao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_controle_e_automacao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_controle_e_automacao.pdf",
+      "pages": [
+        22,
+        23
+      ],
+      "proof_sha256": "c019e5a131ef382730feb9e89c18c8269912791d8dd7516c20c7bbcbb78d87d0",
+      "key_sha256": "6e07fecb1197ba554e4317f5fdc889cf6161dd2fdf7ac58dfa645a2a579cb86c",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/3b7f8540-f0b7-4f84-b373-773fc77e684e/content",
+      "item": "https://hdl.handle.net/20.500.14135/1448",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia de controle e automacao, questão 19. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_de_controle_e_automacao.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_de_controle_e_automacao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/1448, evidência https://riep.inep.gov.br/server/api/core/bitstreams/3b7f8540-f0b7-4f84-b373-773fc77e684e/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q32",
+        "cosine": 0.14173
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q37",
+        "cosine": 0.12599
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_eletrica-Q30",
+        "cosine": 0.12455
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_mecanica-Q12",
+    "subject": "fisica",
+    "catalog_node_id_proposed": "bf4b630c-1de1-4cdd-9cbf-f31c70007234",
+    "topic_title": "Fluidos",
+    "locale": "pt-BR",
+    "prompt": "Considere que, para abastecer uma cidade de 360 000 habitantes, será construída uma nova estação de tratamento de água (ETA), com vazão total de 3 600 m³/h. O engenheiro responsável pelo projeto da ETA calculou que a bomba hidráulica do tipo centrífuga, responsável pelo processo de filtragem, deve vencer a altura estática de 3 m, a perda de carga deve ser de 42 m e o peso específico da água igual a 10 kN/m³. A bomba escolhida tem modernas características construtivas e, de acordo com informações técnicas obtidas no manual do fabricante, há a garantia de que o conjunto moto-bomba apresenta rendimento global de 50%.\nConsiderando a situação apresentada, conclui-se que a potência do motor elétrico que acionará a bomba hidráulica da referida ETA corresponde a",
+    "options": [
+      "30 kW.",
+      "60 kW.",
+      "450 kW.",
+      "840 kW.",
+      "900 kW."
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "A potência hidráulica é ρgQH; a altura total é 45 m. Considerando rendimento de 50%, a potência de acionamento é a potência hidráulica dividida por 0,5, resultando em 900 kW com os dados do item.",
+    "secondary_editorial_note": "E: 3600 m³/h=1 m³/s; H=3+42=45 m; 10 kN/m³×1×45/0,5=900 kW. Distinguir potência hidráulica de potência de acionamento.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_mecanica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf",
+      "pages": [
+        16,
+        16
+      ],
+      "proof_sha256": "f263511dabcc2390abaab37b9952045c8040ac9b118f35eb021a86eba153a576",
+      "key_sha256": "657e27c3b0b76c1f116ef58e6c62477baa9856dc9982a02414073385047d43ad",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content",
+      "item": "https://hdl.handle.net/20.500.14135/1452",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia mecanica, questão 12. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/1452, evidência https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_eletrica-Q11",
+        "cosine": 0.20499
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_civil-Q20",
+        "cosine": 0.15848
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_civil-Q22",
+        "cosine": 0.15143
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_mecanica-Q13",
+    "subject": "fisica",
+    "catalog_node_id_proposed": "bf4b630c-1de1-4cdd-9cbf-f31c70007234",
+    "topic_title": "Fluidos",
+    "locale": "pt-BR",
+    "prompt": "Uma empresa foi contratada para obter, experimentalmente, a força de arrasto em uma partícula metálica esférica com diâmetro de 1 mm quando submetida a escoamento de ar a 75 m/s. Diante das dificuldades de se trabalhar com um protótipo de pequenas dimensões, a equipe de engenheiros propôs a construção de um modelo em escala 200 vezes maior, o qual será testado em glicerina.\nConsidere que as viscosidades cinemáticas do ar e da glicerina correspondam, respectivamente, a 1,5x10⁻⁵ m²/s e 1,2x10⁻³ m²/s.\nDado que existe relação de semelhança entre o modelo e o protótipo, a velocidade de escoamento da glicerina, no referido experimento, deve ser de",
+    "options": [
+      "35 m/s.",
+      "30 m/s.",
+      "25 m/s.",
+      "20 m/s.",
+      "15 m/s."
+    ],
+    "correct_index": 1,
+    "official_key": "B",
+    "explanation": "Na semelhança dinâmica por número de Reynolds, Vmodelo Lmodelo/νmodelo = Vprotótipo Lprotótipo/νprotótipo. Substituindo os comprimentos e as viscosidades cinemáticas fornecidas, resulta velocidade de 30 m/s.",
+    "secondary_editorial_note": "B: igualdade de Reynolds implica Vm=75×(1,2×10⁻³/1,5×10⁻⁵)/200=30 m/s. Conteúdo avançado de fluidos; explicitar hipótese de semelhança dinâmica.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_mecanica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf",
+      "pages": [
+        16,
+        17
+      ],
+      "proof_sha256": "f263511dabcc2390abaab37b9952045c8040ac9b118f35eb021a86eba153a576",
+      "key_sha256": "657e27c3b0b76c1f116ef58e6c62477baa9856dc9982a02414073385047d43ad",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content",
+      "item": "https://hdl.handle.net/20.500.14135/1452",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia mecanica, questão 13. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/1452, evidência https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_quimica-Q21",
+        "cosine": 0.1415
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_quimica-Q22",
+        "cosine": 0.1359
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_producao-Q33",
+        "cosine": 0.1076
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-engenharia_mecanica-Q15",
+    "subject": "fisica",
+    "catalog_node_id_proposed": "c11d5ba1-65e8-487a-96e0-38e15a64af15",
+    "topic_title": "Termologia e Termodinâmica",
+    "locale": "pt-BR",
+    "prompt": "Suponha que um sistema de condicionamento de ar é utilizado para manter a temperatura interna de um quarto a 23 °C no verão. Após serem realizadas diversas medidas da temperatura superficial interna de uma parede do quarto, com 5 m de comprimento e 4 m de altura, foi obtido o valor médio de 27 °C.\nConsiderando-se os dados apresentados e que o coeficiente de transferência de calor por convecção no interior do quarto corresponde a 5 W/(m2 °C), desprezados os efeitos da radiação nesse ambiente, verifica-se que a taxa de transferência de calor que passa pela referida parede é de",
+    "options": [
+      "20 W.",
+      "100 W.",
+      "180 W.",
+      "360 W.",
+      "400 W."
+    ],
+    "correct_index": 4,
+    "official_key": "E",
+    "explanation": "A alternativa E está certa. A transferência de calor por convecção entre o ar e a superfície da parede é dada pela lei de resfriamento de Newton: q = h x A x deltaT. A área é 5 m x 4 m = 20 m², o coeficiente h vale 5 W/(m² °C) e a diferença de temperatura entre a superfície (27 °C) e o ar do ambiente (23 °C) é 4 °C. Logo q = 5 x 20 x 4 = 400 W. A alternativa A (20 W) ignora a área ou a diferença de temperatura; a B (100 W) usa apenas h x A; a C (180 W) e a D (360 W) resultam de erros de diferença de temperatura ou de área, por exemplo usar valores incorretos para deltaT. Somente a E corresponde ao produto correto das três grandezas.",
+    "secondary_editorial_note": "E: q=5×(5×4)×(27−23)=400 W. Calor flui da parede para o ar. Hipótese de radiação desprezada.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "engenharia_mecanica",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf",
+      "pages": [
+        17,
+        18
+      ],
+      "proof_sha256": "f263511dabcc2390abaab37b9952045c8040ac9b118f35eb021a86eba153a576",
+      "key_sha256": "657e27c3b0b76c1f116ef58e6c62477baa9856dc9982a02414073385047d43ad",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content",
+      "item": "https://hdl.handle.net/20.500.14135/1452",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — engenharia mecanica, questão 15. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_engenharia_mecanica.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_engenharia_mecanica.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/1452, evidência https://riep.inep.gov.br/server/api/core/bitstreams/0a413bf1-b6ae-4ff3-9c75-b7de48d7861d/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_de_controle_e_automacao-Q30",
+        "cosine": 0.69687
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_mecanica-Q27",
+        "cosine": 0.25426
+      },
+      {
+        "source_key": "INEP-ENADE-2023-engenharia_mecanica-Q14",
+        "cosine": 0.18448
+      }
+    ]
+  },
+  {
+    "source_key": "INEP-ENADE-2023-nutricao-Q36",
+    "subject": "contabilidade_custos",
+    "catalog_node_id_proposed": "8b4ead86-a641-bf5f-e52f-a0f7033a1561",
+    "topic_title": "Classificação e terminologia de custos",
+    "locale": "pt-BR",
+    "prompt": "A gestão financeira é um dos maiores desafios relacionados à manutenção dos serviços comerciais de alimentação. Diante desse fato, conhecer a composição de custos e definir preços adequados para obtenção das margens de lucro planejadas é imprescindível para o sucesso de empresas do ramo alimentício.\nAcerca dos custos referentes aos serviços mencionados no texto, assinale a opção correta.",
+    "options": [
+      "Aluguel e manutenção preventiva de equipamentos são exemplos de custos indiretos e variáveis.",
+      "A utilização apenas de estoque mínimo favorece a negociação por preços menores da matéria-prima alimentícia junto aos fornecedores.",
+      "Os serviços relacionados ao controle integrado de vetores e de pragas urbanas e à análise microbiológica de amostras são exemplos de gastos gerais.",
+      "Os gastos relacionados a aquisições de Equipamentos de Proteção Individual (EPIs) e de uniformes de funcionários são desconsiderados no cálculo de custo da refeição.",
+      "As sobras, independentemente da quantidade, impactam de maneira insignificante o custo da refeição."
+    ],
+    "correct_index": 2,
+    "official_key": "C",
+    "explanation": "Controle de pragas e análises microbiológicas são gastos gerais de operação e controle sanitário. Aluguel costuma ser custo fixo no intervalo relevante; EPIs, uniformes e sobras afetam o custo. Estoque mínimo não garante descontos por volume. C é a opção correta.",
+    "secondary_editorial_note": "C: controle de pragas e análise microbiológica são gastos gerais do serviço. Aluguel tende a ser fixo, e EPIs e perdas devem ser contabilizados. Não presumir desconto por estoque mínimo.",
+    "provenance": {
+      "institution": "INEP",
+      "exam_year": 2023,
+      "area": "nutricao",
+      "proof": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_nutricao.pdf",
+      "key": "https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_nutricao.pdf",
+      "pages": [
+        38,
+        38
+      ],
+      "proof_sha256": "7ef51dcf5846fbcce4ee8db5a6fd7fc22a9a0c66be2971c5184c64dbf35facc3",
+      "key_sha256": "2c755ffef3439fadc77c94ac4d797fe41526e9acedcbba879258f1e337f393c7",
+      "license": "CC BY 4.0 institutional; third-party rights separate",
+      "license_evidence": "https://riep.inep.gov.br/server/api/core/bitstreams/84527c9f-e942-4221-854b-4e50d21e33e7/content",
+      "item": "https://hdl.handle.net/20.500.14135/2093",
+      "attribution_required": true,
+      "editorial_adaptation_must_be_indicated": true
+    },
+    "attribution": "INEP. Enade 2023 — nutricao, questão 36. Caderno https://download.inep.gov.br/enade/provas_e_gabaritos/2023_PV_nutricao.pdf; gabarito https://download.inep.gov.br/enade/provas_e_gabaritos/2023_GB_nutricao.pdf. Licença institucional CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), depósito https://hdl.handle.net/20.500.14135/2093, evidência https://riep.inep.gov.br/server/api/core/bitstreams/84527c9f-e942-4221-854b-4e50d21e33e7/content. Transcrição/adaptação editorial e explicação: AprovAura. Direitos de terceiros não abrangidos.",
+    "asset_ids": [],
+    "stage": "editorial_text",
+    "handoff_round": 33,
+    "checks": {
+      "structure_pass": true,
+      "archived_definitive_key_matches": true,
+      "catalog_snapshot_subject_matches": true,
+      "document_hashes_match": true,
+      "visual_asset_integrity_pass": null
+    },
+    "blockers": [
+      "human_editorial_review",
+      "third_party_rights_final_check",
+      "current_database_approximate_deduplication",
+      "app_rendering_validation",
+      "explicit_import_authorization",
+      "live_curriculum_node_revalidation"
+    ],
+    "approved_for_import": false,
+    "archive_similarity_top3": [
+      {
+        "source_key": "INEP-ENADE-2023-tecnologia_em_gestao_hospitalar-Q19",
+        "cosine": 0.1921
+      },
+      {
+        "source_key": "INEP-ENADE-2023-tecnologia_em_agronegocio-Q14",
+        "cosine": 0.17413
+      },
+      {
+        "source_key": "INEP-ENADE-2019-engenharia_alimentos-Q31",
+        "cosine": 0.16719
+      }
+    ]
+  }
+]
