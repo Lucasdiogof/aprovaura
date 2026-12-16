@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c136h-cprm2025-comunicacao');
