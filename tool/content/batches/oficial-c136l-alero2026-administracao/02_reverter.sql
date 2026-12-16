@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c136l-alero2026-administracao');
