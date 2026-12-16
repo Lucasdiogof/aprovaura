@@ -13,7 +13,7 @@ _NUM = re.compile(r'\d+(?:[.,]\d+)*')
 
 def _shape(text):
     s = []
-    for ln in text.split('\n'):
+    for ln in text.strip().split('\n'):  # espacos/linhas em branco nas pontas nao contam
         t = ln.strip()
         if not t:
             s.append('b')
