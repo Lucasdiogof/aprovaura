@@ -1,0 +1,1 @@
+C135-I. 21 aprovadas de 25 candidatas. Reutilização staging CNS121 e CNS131. Inventário de extração local, gabarito definitivo páginas 31 e 41 reabertas visualmente. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases. Não incluídos itens legais ou dependentes de versão atual de sistema operacional.
