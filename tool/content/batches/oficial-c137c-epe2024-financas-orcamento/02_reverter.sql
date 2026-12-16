@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137c-epe2024-financas-orcamento');
