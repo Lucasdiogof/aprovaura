@@ -25,6 +25,7 @@ import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
+import 'package:aura/shared/widgets/app_button.dart';
 
 import '../../../../helpers/pump_app.dart';
 import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
@@ -169,6 +170,73 @@ void main() {
         BlocProvider<StreakCubit>.value(value: streakCubit),
       ],
     );
+
+    test('question prompt size decreases with length and has a floor', () {
+      expect(questionPromptFontSize('a' * 160), 18);
+      expect(questionPromptFontSize('a' * 161), 16);
+      expect(questionPromptFontSize('a' * 351), 15);
+      expect(questionPromptFontSize('a' * 651), 14);
+      expect(questionPromptFontSize('a' * 1001), 13);
+      expect(questionPromptFontSize('a' * 5000), 13);
+    });
+
+    testWidgets('previous question is separate from exiting the session',
+        (tester) async {
+      await tester.pumpApp(
+        Builder(
+          builder: (context) => Scaffold(
+            body: TextButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => Scaffold(
+                    body: MultipleChoiceView(
+                      catalogNodeId: 'node-1',
+                      repository: questionRepository,
+                      awardsRewards: false,
+                      onEmpty: (_) => const Text('vazio'),
+                    ),
+                  ),
+                ),
+              ),
+              child: const Text('Abrir estudo'),
+            ),
+          ),
+        ),
+        providers: [
+          BlocProvider<XpCubit>.value(value: xpCubit),
+          BlocProvider<StreakCubit>.value(value: streakCubit),
+        ],
+      );
+      await tester.tap(find.text('Abrir estudo'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Paris'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Próxima'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionB.prompt), findsOneWidget);
+
+      await tester.tap(find.byTooltip('Questão anterior'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionA.prompt), findsOneWidget);
+      await tester.tap(find.text('Próxima'));
+      await tester.pumpAndSettle();
+
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(find.text('Continuar estudando'), findsOneWidget);
+      await tester.tap(find.text('Continuar estudando'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionB.prompt), findsOneWidget);
+
+      await tester.tap(find.byTooltip('Sair do estudo'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(AppButton, 'Sair do estudo'));
+      await tester.pumpAndSettle();
+      expect(find.text('Abrir estudo'), findsOneWidget);
+      verify(() => progressRepository.registerQuestionAnswered(
+        questionId: 'q1', isCorrect: true,
+      )).called(1);
+    });
 
     // Answers every question, correctly or not per [correct], and lands on
     // the finished screen. Options are found by their own text rather than
