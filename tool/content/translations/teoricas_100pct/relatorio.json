@@ -1,0 +1,93 @@
+{
+ "pacote": "AprovAura_Traducoes_Teoricas_100pct.zip",
+ "fichas_producao": 963,
+ "traducoes_pacote": 1926,
+ "sha256sums": "186/186 ok",
+ "uuid_inexistente": 0,
+ "duplicadas": 0,
+ "versao_divergente": 0,
+ "hash_fonte_divergente": 0,
+ "inseridas": 1926,
+ "atualizadas": 0,
+ "preservadas_previas": 0,
+ "rejeitadas": 0,
+ "antes": {
+  "en": 0,
+  "es": 0
+ },
+ "depois": {
+  "en": 963,
+  "es": 963
+ },
+ "fichas_incompletas": 0,
+ "revisadas_manualmente_apos_alerta_do_validador": [
+  {
+   "sheet_id": "2f359ecc-e592-4761-b946-7e9ec6219b13",
+   "locale": "en",
+   "alerta": "numeros diferentes: ['1', '2'] -> []"
+  },
+  {
+   "sheet_id": "592485b3-bac6-4b89-bf09-14ee89103c5b",
+   "locale": "en",
+   "alerta": "numeros diferentes: ['2'] -> []"
+  },
+  {
+   "sheet_id": "592485b3-bac6-4b89-bf09-14ee89103c5b",
+   "locale": "es",
+   "alerta": "numeros diferentes: ['2'] -> []"
+  },
+  {
+   "sheet_id": "69c40c7f-26c9-48fc-acf9-e4cbd7b88195",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 57 -> 58"
+  },
+  {
+   "sheet_id": "7ad814ed-8a49-4627-9f6e-a8562f320923",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 42 -> 40"
+  },
+  {
+   "sheet_id": "8b732fe8-f498-4cb0-acad-172e690fa7ae",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 40 -> 39"
+  },
+  {
+   "sheet_id": "b625b249-add3-42cb-85ec-9ed30ebf85eb",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 41 -> 42"
+  },
+  {
+   "sheet_id": "b6841e26-b355-4f36-908f-50181fab58a4",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 23 -> 23"
+  },
+  {
+   "sheet_id": "b6841e26-b355-4f36-908f-50181fab58a4",
+   "locale": "es",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 23 -> 23"
+  },
+  {
+   "sheet_id": "d521bd58-b226-4dad-af30-b91382601c64",
+   "locale": "en",
+   "alerta": "tamanho fora da faixa (razao 1.88)"
+  },
+  {
+   "sheet_id": "d750348a-a213-4d76-960e-e35572d55edd",
+   "locale": "es",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 1 -> 0"
+  },
+  {
+   "sheet_id": "e5b3c85d-f26d-4621-9961-5f36a1a516d6",
+   "locale": "en",
+   "alerta": "numeros diferentes: ['1', '4', '88'] -> ['1', '1988', '4']"
+  },
+  {
+   "sheet_id": "fffee838-ba99-482f-8f4e-ad1e7e4c7efd",
+   "locale": "en",
+   "alerta": "LaTeX/codigo/URL/alternativas alterados: 2 -> 1"
+  }
+ ],
+ "nota": "13 traducoes acusaram alerta do validador estrutural (falsos positivos ou variacoes aceitaveis); inspecionadas por diff e publicadas. Sem revisao humana especializada nem atualizacao legislativa; avisos editoriais preservados (tabela nao tem colunas de procedencia; fichas originais intactas).",
+ "publicacao": "INSERT ... ON CONFLICT (sheet_id,locale) DO UPDATE ... WHERE source_version antiga; join com theory_sheets.content_version; simulacao com ROLLBACK antes do COMMIT",
+ "data": "2026-12-17"
+}
