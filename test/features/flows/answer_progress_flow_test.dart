@@ -22,7 +22,6 @@ import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/subjects/presentation/widgets/subject_card.dart';
 import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
-import 'package:aura/shared/widgets/app_button.dart';
 
 import '../../../integration_test/perf/perf_support.dart';
 
@@ -169,7 +168,7 @@ void main() {
       await tester.tap(opt.first);
       await settle(400);
       // "Próxima" / "Ver resultado"
-      final next = find.byType(AppButton);
+      final next = find.byType(ElevatedButton);
       await tester.tap(next.last, warnIfMissed: false);
       await settle(800);
     }

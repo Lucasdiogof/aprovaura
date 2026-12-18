@@ -39,6 +39,17 @@ import 'package:aura/shared/l10n/aura_strings.dart';
 import 'package:aura/shared/widgets/aura/aura_glyph.dart';
 import 'package:aura/shared/widgets/stat_cell.dart';
 
+/// Compact longer questions without truncating their content or overriding
+/// the user's system text scaling. Sizes are logical pixels.
+double questionPromptFontSize(String prompt) {
+  final length = prompt.trim().runes.length;
+  if (length <= 160) return 18;
+  if (length <= 350) return 16;
+  if (length <= 650) return 15;
+  if (length <= 1000) return 14;
+  return 13;
+}
+
 class MultipleChoiceView extends StatefulWidget {
   const MultipleChoiceView({
     required this.catalogNodeId,
@@ -88,6 +99,43 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
   // nothing to diff.
   AurudoRewardsSnapshot? _before;
   bool _snapshotTaken = false;
+  bool _exitRequestInProgress = false;
+
+  Future<void> _requestExit(
+    BuildContext context,
+    MultipleChoiceStrings strings,
+  ) async {
+    if (_exitRequestInProgress) return;
+    final cubit = context.read<MultipleChoiceCubit>();
+    final current = cubit.state;
+    if (current is! MultipleChoicePlaying || current.isPersisting) return;
+    final navigator = Navigator.of(context);
+    if (!navigator.canPop()) return;
+    _exitRequestInProgress = true;
+    var confirmed = false;
+    try {
+      if (current.answers.isEmpty) {
+        confirmed = true;
+      } else {
+        await AppInfoBottomSheet.showInfo(
+          context,
+          title: strings.exitStudy,
+          description: widget.trackProgress
+              ? strings.exitStudyDescription
+              : strings.exitUntrackedStudyDescription,
+          primaryActionLabel: strings.exitStudy,
+          secondaryActionLabel: strings.continueStudy,
+          onPrimaryAction: () => confirmed = true,
+        );
+      }
+      if (!mounted || !context.mounted || !confirmed) return;
+      final latest = cubit.state;
+      if (latest is MultipleChoicePlaying && latest.isPersisting) return;
+      if (ModalRoute.of(context)?.isCurrent == true) navigator.pop();
+    } finally {
+      _exitRequestInProgress = false;
+    }
+  }
 
   @override
   void didChangeDependencies() {
@@ -132,12 +180,13 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
             },
             builder: (context, state) {
               final canPop =
-                  state is! MultipleChoicePlaying || state.isFirstQuestion;
+                  state is! MultipleChoicePlaying ||
+                  (!state.isPersisting && state.answers.isEmpty);
               return PopScope(
                 canPop: canPop,
                 onPopInvokedWithResult: (didPop, result) {
                   if (didPop) return;
-                  context.read<MultipleChoiceCubit>().previous();
+                  unawaited(_requestExit(context, t));
                 },
                 child: switch (state) {
                   MultipleChoiceLoading() => const Center(
@@ -174,6 +223,90 @@ class _MultipleChoiceViewState extends State<MultipleChoiceView> {
             },
           );
         },
+      ),
+    );
+  }
+}
+
+/// Fixed footer: Previous (outlined) and Next (filled), side by side, each
+/// half the width, same height and shape.
+class _QuestionNavBar extends StatelessWidget {
+  const _QuestionNavBar({required this.strings, required this.state});
+
+  final MultipleChoiceStrings strings;
+  final MultipleChoicePlaying state;
+
+  static const _shape = RoundedRectangleBorder(
+    borderRadius: BorderRadius.all(Radius.circular(16)),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    final cubit = context.read<MultipleChoiceCubit>();
+    final busy = state.isPersisting || state.isLoadingMore;
+    final labelStyle = Theme.of(
+      context,
+    ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600);
+    final canPrev = !state.isFirstQuestion && !busy;
+    final canNext = state.hasAnswered && !busy;
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: canPrev ? cubit.previous : null,
+              icon: const Icon(Icons.arrow_back_rounded),
+              label: Text(
+                strings.previousButton,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+              style: OutlinedButton.styleFrom(
+                textStyle: labelStyle,
+                minimumSize: const Size.fromHeight(52),
+                shape: _shape,
+                foregroundColor: colors.primary,
+                disabledForegroundColor: colors.primary.withValues(alpha: 0.4),
+                side: BorderSide(
+                  color: canPrev
+                      ? colors.primary
+                      : colors.primary.withValues(alpha: 0.4),
+                  width: 1.5,
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: ElevatedButton(
+              onPressed: canNext ? cubit.next : null,
+              style: ElevatedButton.styleFrom(
+                textStyle: labelStyle,
+                minimumSize: const Size.fromHeight(52),
+                shape: _shape,
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Flexible(
+                    child: Text(
+                      state.isLastQuestion
+                          ? strings.seeResultButton
+                          : strings.nextButton,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  const Icon(Icons.arrow_forward_rounded, size: 20),
+                ],
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -310,20 +443,21 @@ class _QuestionView extends StatelessWidget {
         ),
         Expanded(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(24, 14, 24, 24),
+            key: ValueKey(question.id),
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   question.prompt,
                   style: TextStyle(
-                    fontSize: 18.5,
-                    fontWeight: FontWeight.w700,
+                    fontSize: questionPromptFontSize(question.prompt),
+                    fontWeight: FontWeight.w500,
                     height: 1.3,
                     color: context.colors.textPrimary,
                   ),
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: 14),
                 for (var i = 0; i < question.options.length; i++) ...[
                   QuizAnswerOption(
                     letter: _letters[i],
@@ -350,22 +484,13 @@ class _QuestionView extends StatelessWidget {
             ),
           ),
         ),
-        if (state.hasAnswered)
-          SafeArea(
-            top: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
-              child: AppButton(
-                label: state.isLastQuestion
-                    ? strings.seeResultButton
-                    : strings.nextButton,
-                // Disabled (with a spinner) until the answer just given is
-                // confirmed persisted -- see MultipleChoiceCubit.next().
-                isLoading: state.isPersisting || state.isLoadingMore,
-                onPressed: () => context.read<MultipleChoiceCubit>().next(),
-              ),
-            ),
+        SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+            child: _QuestionNavBar(strings: strings, state: state),
           ),
+        ),
       ],
     );
   }

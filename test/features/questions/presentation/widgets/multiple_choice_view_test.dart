@@ -25,6 +25,7 @@ import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
+import 'package:aura/shared/widgets/app_button.dart';
 
 import '../../../../helpers/pump_app.dart';
 import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
@@ -170,6 +171,85 @@ void main() {
       ],
     );
 
+    test('question prompt size decreases with length and has a floor', () {
+      expect(questionPromptFontSize('a' * 160), 18);
+      expect(questionPromptFontSize('a' * 161), 16);
+      expect(questionPromptFontSize('a' * 351), 15);
+      expect(questionPromptFontSize('a' * 651), 14);
+      expect(questionPromptFontSize('a' * 1001), 13);
+      expect(questionPromptFontSize('a' * 5000), 13);
+    });
+
+    testWidgets('previous question is separate from exiting the session', (
+      tester,
+    ) async {
+      await tester.pumpApp(
+        Builder(
+          builder: (context) => Scaffold(
+            body: TextButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => Scaffold(
+                    body: MultipleChoiceView(
+                      catalogNodeId: 'node-1',
+                      repository: questionRepository,
+                      awardsRewards: false,
+                      onEmpty: (_) => const Text('vazio'),
+                    ),
+                  ),
+                ),
+              ),
+              child: const Text('Abrir estudo'),
+            ),
+          ),
+        ),
+        providers: [
+          BlocProvider<XpCubit>.value(value: xpCubit),
+          BlocProvider<StreakCubit>.value(value: streakCubit),
+        ],
+      );
+      await tester.tap(find.text('Abrir estudo'));
+      await tester.pumpAndSettle();
+      bool enabled(Type t) =>
+          tester.widget<ButtonStyleButton>(find.byType(t)).onPressed != null;
+      expect(enabled(OutlinedButton), isFalse); // first question
+      expect(enabled(ElevatedButton), isFalse); // not answered yet
+      await tester.tap(find.text('Paris'));
+      await tester.pumpAndSettle();
+      expect(enabled(ElevatedButton), isTrue);
+      await tester.tap(find.text('Próxima'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionB.prompt), findsOneWidget);
+      expect(enabled(OutlinedButton), isTrue);
+      expect(find.text('Ver resultado'), findsOneWidget); // last question
+
+      await tester.tap(find.text('Anterior'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionA.prompt), findsOneWidget);
+      await tester.tap(find.text('Próxima'));
+      await tester.pumpAndSettle();
+
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(find.text('Continuar estudando'), findsOneWidget);
+      await tester.tap(find.text('Continuar estudando'));
+      await tester.pumpAndSettle();
+      expect(find.text(questionB.prompt), findsOneWidget);
+
+      expect(find.byIcon(Icons.close_rounded), findsNothing);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(AppButton, 'Sair do estudo'));
+      await tester.pumpAndSettle();
+      expect(find.text('Abrir estudo'), findsOneWidget);
+      verify(
+        () => progressRepository.registerQuestionAnswered(
+          questionId: 'q1',
+          isCorrect: true,
+        ),
+      ).called(1);
+    });
+
     // Answers every question, correctly or not per [correct], and lands on
     // the finished screen. Options are found by their own text rather than
     // index, since the cubit reshuffles them on every load().
@@ -236,6 +316,43 @@ void main() {
           isCorrect: true,
         ),
       ).called(1);
+    });
+
+    testWidgets('a 1,500-character prompt at 2x system text scale never '
+        'cuts the text and keeps both footer buttons on screen', (
+      tester,
+    ) async {
+      final prompt = 'Enunciado extremamente longo. ' * 50;
+      final q = Question(
+        id: 'qlong',
+        prompt: prompt,
+        options: ['um', 'dois', 'três', 'quatro'],
+        correctIndex: 0,
+      );
+      when(
+        () => questionRepository.getQuestions(
+          any(),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => Success([q]));
+      tester.view.physicalSize = const Size(360, 640);
+      tester.view.devicePixelRatio = 1;
+      tester.platformDispatcher.textScaleFactorTestValue = 2;
+      addTearDown(tester.view.reset);
+      addTearDown(tester.platformDispatcher.clearAllTestValues);
+
+      await pumpQuiz(tester);
+      await tester.pump();
+
+      expect(find.text(prompt), findsOneWidget); // whole text, not truncated
+      expect(find.text('Anterior'), findsOneWidget);
+      expect(find.text('Ver resultado'), findsOneWidget);
+      final prev = tester.getRect(find.byType(OutlinedButton));
+      final next = tester.getRect(find.byType(ElevatedButton));
+      expect(prev.height, next.height);
+      expect(prev.width, closeTo(next.width, 0.5));
+      expect(next.bottom, lessThanOrEqualTo(640));
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('10/10 (all correct) plays perfectFarmAura', (tester) async {

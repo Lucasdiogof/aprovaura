@@ -30,6 +30,7 @@ class _AppSplashState extends State<AppSplash>
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'AprovAura',
       debugShowCheckedModeBanner: false,
       home: Builder(
         builder: (context) {
