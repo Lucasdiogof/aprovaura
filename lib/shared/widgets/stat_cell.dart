@@ -12,6 +12,7 @@ class StatCell extends StatelessWidget {
     required this.label,
     super.key,
     this.iconWidget,
+    this.compact = false,
   });
 
   final IconData icon;
@@ -22,27 +23,32 @@ class StatCell extends StatelessWidget {
   /// Replaces [icon] inside the tinted circle (e.g. the Aura glyph).
   final Widget? iconWidget;
 
+  /// Versão menor (cartão de resultado): ícone, valor e rótulo reduzidos.
+  final bool compact;
+
   @override
   Widget build(BuildContext context) {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
         Container(
-          width: 44,
-          height: 44,
+          width: compact ? 36 : 44,
+          height: compact ? 36 : 44,
           alignment: Alignment.center,
           decoration: BoxDecoration(
             color: iconColor.withValues(alpha: 0.14),
             shape: BoxShape.circle,
           ),
-          child: iconWidget ?? Icon(icon, color: iconColor, size: 22),
+          child:
+              iconWidget ??
+              Icon(icon, color: iconColor, size: compact ? 18 : 22),
         ),
-        const SizedBox(height: 10),
+        SizedBox(height: compact ? 6 : 10),
         Text(
           value,
           style: TextStyle(
             fontWeight: FontWeight.w800,
-            fontSize: 22,
+            fontSize: compact ? 19 : 22,
             color: context.colors.textPrimary,
           ),
         ),
@@ -50,7 +56,10 @@ class StatCell extends StatelessWidget {
         Text(
           label,
           textAlign: TextAlign.center,
-          style: TextStyle(fontSize: 12, color: context.colors.textSecondary),
+          style: TextStyle(
+            fontSize: compact ? 11 : 12,
+            color: context.colors.textSecondary,
+          ),
         ),
       ],
     );

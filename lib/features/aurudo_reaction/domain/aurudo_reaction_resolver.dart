@@ -14,7 +14,11 @@ import 'package:aura/features/xp/domain/entities/user_xp.dart';
 /// input, which is what makes it worth testing on its own.
 ///
 /// Priority when nothing is perfect: levelUp > streakMilestone >
-/// dailyGoalComplete > great > normal > encourage. A perfect result
+/// dailyGoalComplete > great > normal > encourage -- but an achievement
+/// only takes over the main reaction when the result itself is
+/// celebratory (>= 50%). A weak result keeps its own reaction (the mascot
+/// never cheers over a 30%) and the achievement still rides along as a
+/// secondary badge. A perfect result
 /// always wins outright -- [AurudoReactionType.perfectFarmAura] is the
 /// app's signature reaction -- but every other achievement earned in the
 /// same activity still shows up in [AurudoReaction.secondary], never
@@ -62,25 +66,26 @@ class AurudoReactionResolver {
         ),
     ];
 
+    final celebrate = tier.isCelebratory;
     if (perfect) {
       return AurudoReaction(
         type: AurudoReactionType.perfectFarmAura,
         secondary: secondary,
       );
     }
-    if (leveledUpTo != null) {
+    if (celebrate && leveledUpTo != null) {
       return AurudoReaction(
         type: AurudoReactionType.levelUp,
         secondary: secondary,
       );
     }
-    if (milestoneReached != null) {
+    if (celebrate && milestoneReached != null) {
       return AurudoReaction(
         type: AurudoReactionType.streakMilestone,
         secondary: secondary,
       );
     }
-    if (goalJustCompleted) {
+    if (celebrate && goalJustCompleted) {
       return AurudoReaction(
         type: AurudoReactionType.dailyGoalComplete,
         secondary: secondary,

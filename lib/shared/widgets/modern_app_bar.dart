@@ -10,6 +10,7 @@ class ModernAppBar extends StatelessWidget {
     this.showBackButton = false,
     this.onBack,
     this.trailing,
+    this.compact = false,
   });
 
   final String title;
@@ -18,6 +19,9 @@ class ModernAppBar extends StatelessWidget {
   final VoidCallback? onBack;
   // Optional action at the far right (e.g. an overflow menu).
   final Widget? trailing;
+
+  /// Título menor (telas de prática, onde o topo precisa ceder espaço ao conteúdo).
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -74,7 +78,9 @@ class ModernAppBar extends StatelessWidget {
 
   Widget _buildTitle(BuildContext context) {
     // Títulos longos (nomes de tópico) encolhem para não tomar 3 linhas do topo.
-    final size = title.length > 32 ? 19.5 : 23.5;
+    final size = compact
+        ? (title.length > 32 ? 16.5 : 18.5)
+        : (title.length > 32 ? 19.5 : 23.5);
     final text = Text(
       title,
       maxLines: 2,
