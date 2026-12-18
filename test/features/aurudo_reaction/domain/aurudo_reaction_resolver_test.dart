@@ -83,6 +83,43 @@ void main() {
         );
       });
 
+      test('weak result (<50%) keeps its own reaction even with level up, '
+          'streak milestone and daily goal; achievements stay as badges', () {
+        for (final correct in [0, 3, 4]) {
+          final reaction = resolver.resolveActivity(
+            AurudoActivityOutcome(
+              correctCount: correct,
+              totalAnswered: 10,
+              xpBefore: const UserXp(totalXp: 690),
+              xpAfter: const UserXp(totalXp: 720),
+              streakBefore: streak(6),
+              streakAfter: streak(7),
+              dailyGoalBefore: const DailyGoal(answered: 9),
+              dailyGoalAfter: const DailyGoal(answered: 10),
+            ),
+          );
+          expect(
+            reaction.type,
+            correct == 0
+                ? AurudoReactionType.encourage
+                : AurudoReactionType.normal,
+          );
+          expect(reaction.secondary, hasLength(3));
+        }
+      });
+
+      test('exactly 50% already lets the daily goal be the main reaction', () {
+        final reaction = resolver.resolveActivity(
+          const AurudoActivityOutcome(
+            correctCount: 5,
+            totalAnswered: 10,
+            dailyGoalBefore: DailyGoal(answered: 9),
+            dailyGoalAfter: DailyGoal(answered: 10),
+          ),
+        );
+        expect(reaction.type, AurudoReactionType.dailyGoalComplete);
+      });
+
       test('no perfect, but a level up: levelUp is the main reaction', () {
         final reaction = resolver.resolveActivity(
           const AurudoActivityOutcome(
