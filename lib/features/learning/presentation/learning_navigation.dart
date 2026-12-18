@@ -147,7 +147,11 @@ class _PracticePage extends StatelessWidget {
       backgroundColor: context.colors.background,
       body: Column(
         children: [
-          ModernAppBar(title: title ?? t.tabQuestions, showBackButton: true),
+          ModernAppBar(
+            title: title ?? t.tabQuestions,
+            showBackButton: true,
+            compact: true,
+          ),
           Expanded(
             child: MultipleChoiceView(
               catalogNodeId: nodeId,

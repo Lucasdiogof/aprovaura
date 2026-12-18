@@ -578,46 +578,65 @@ class _FinishedViewState extends State<_FinishedView> {
     final tier = QuizResultTier.fromFraction(fraction);
     final xpEarned = widget.correctCount * UserXp.auraPerCorrectAnswer;
 
-    return SingleChildScrollView(
-      padding: const EdgeInsets.symmetric(vertical: 24),
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 480),
-          child: AurudoReactionStage(
-            reaction: reaction,
-            instant: _instant,
-            headline: _FinishedHeadline(
-              strings: strings,
-              type: reaction.type,
-              tier: tier,
-              percent: (fraction * 100).round(),
-              totalCount: widget.totalCount,
-              isCorrectionMode: widget.isCorrectionMode,
-            ),
-            content: _ResultStatsCard(
-              correctCount: widget.correctCount,
-              totalCount: widget.totalCount,
-              percent: (fraction * 100).round(),
-              xpEarned: xpEarned,
-              showXp: widget.awardsRewards,
-              strings: strings,
-              instant: _instant,
-            ),
-            stats: reaction.secondary.isEmpty
-                ? null
-                : _SecondaryBadgesRow(
-                    achievements: reaction.secondary,
+    // Botões fixos embaixo (fora da rolagem): "Revisar erros" e "Sair" nunca ficam fora da tela.
+    return Column(
+      children: [
+        Expanded(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(vertical: 12),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 480),
+                child: AurudoReactionStage(
+                  mascotSize: 128,
+                  reaction: reaction,
+                  instant: _instant,
+                  headline: _FinishedHeadline(
                     strings: strings,
+                    type: reaction.type,
+                    tier: tier,
+                    percent: (fraction * 100).round(),
+                    totalCount: widget.totalCount,
+                    isCorrectionMode: widget.isCorrectionMode,
                   ),
-            cta: _FinishedCtas(
-              strings: strings,
-              tier: tier,
-              isCorrectionMode: widget.isCorrectionMode,
-              hasMistakes: widget.correctCount < widget.totalCount,
+                  content: _ResultStatsCard(
+                    correctCount: widget.correctCount,
+                    totalCount: widget.totalCount,
+                    percent: (fraction * 100).round(),
+                    xpEarned: xpEarned,
+                    showXp: widget.awardsRewards,
+                    strings: strings,
+                    instant: _instant,
+                  ),
+                  stats: reaction.secondary.isEmpty
+                      ? null
+                      : _SecondaryBadgesRow(
+                          achievements: reaction.secondary,
+                          strings: strings,
+                        ),
+                ),
+              ),
             ),
           ),
         ),
-      ),
+        SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.only(top: 4, bottom: 8),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 480),
+                child: _FinishedCtas(
+                  strings: strings,
+                  tier: tier,
+                  isCorrectionMode: widget.isCorrectionMode,
+                  hasMistakes: widget.correctCount < widget.totalCount,
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
 }
@@ -653,7 +672,7 @@ class _FinishedHeadline extends StatelessWidget {
             textAlign: TextAlign.center,
             style: TextStyle(
               fontWeight: FontWeight.w800,
-              fontSize: 24,
+              fontSize: 21,
               color: context.colors.textPrimary,
             ),
           ),
@@ -695,7 +714,7 @@ class _ResultStatsCard extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 24),
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 12),
+        padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 8),
         decoration: BoxDecoration(
           color: context.colors.surface,
           borderRadius: BorderRadius.circular(20),
@@ -709,6 +728,7 @@ class _ResultStatsCard extends StatelessWidget {
                   end: correctCount,
                   animate: !instant,
                   builder: (n) => StatCell(
+                    compact: true,
                     icon: Icons.track_changes_rounded,
                     iconColor: context.colors.primary,
                     value: '$n/$totalCount',
@@ -722,6 +742,7 @@ class _ResultStatsCard extends StatelessWidget {
                   end: percent,
                   animate: !instant,
                   builder: (n) => StatCell(
+                    compact: true,
                     icon: Icons.bar_chart_rounded,
                     iconColor: context.colors.primary,
                     value: '$n%',
@@ -736,9 +757,10 @@ class _ResultStatsCard extends StatelessWidget {
                     end: xpEarned,
                     animate: !instant,
                     builder: (n) => StatCell(
+                      compact: true,
                       icon: Icons.star_rounded,
                       iconColor: context.colors.auraViolet,
-                      iconWidget: const AuraGlyph(size: 22),
+                      iconWidget: const AuraGlyph(size: 18),
                       value: '+$n',
                       label: AuraStrings.unit,
                     ),

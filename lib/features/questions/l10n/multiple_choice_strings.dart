@@ -287,9 +287,9 @@ class MultipleChoiceStrings {
   };
 
   String get finishedScoreLabel => switch (language) {
-    AppLanguage.portuguese => 'de aproveitamento',
+    AppLanguage.portuguese => 'aproveitamento',
     AppLanguage.english => 'score',
-    AppLanguage.spanish => 'de aciertos',
+    AppLanguage.spanish => 'aciertos',
   };
 
   String get continueButton => switch (language) {
