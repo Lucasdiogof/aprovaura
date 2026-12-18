@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137h-epe2024-comunicacao-comum');

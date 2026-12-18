@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c136i-cprm2025-raciocinio-matematica');

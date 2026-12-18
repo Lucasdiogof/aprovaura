@@ -1,0 +1,242 @@
+[
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q015",
+    "subject": "matematica",
+    "topic_key": "799c0dbd-3ee8-449b-a2e9-cc6b9ffe673c",
+    "prompt": "O perímetro do triângulo ABC retângulo em A, sabendo que AB = (x + 3) cm, AC = (x + 1) cm e BC = (2x) cm é:",
+    "options": [
+      "18 cm.",
+      "20 cm.",
+      "22 cm.",
+      "24 cm."
+    ],
+    "correct_index": 3,
+    "explanation": "Pelo teorema de Pitágoras, (x+3)²+(x+1)²=4x². Simplificando, x²−4x−5=0, cujas raízes são 5 e −1. Como as medidas devem ser positivas, x=5. Os lados medem 8, 6 e 10 cm, com perímetro de 24 cm. Os demais valores não satisfazem essas medidas. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q016",
+    "subject": "matematica",
+    "topic_key": "0363eefa-224b-4f7f-949b-118e86b2a3e8",
+    "prompt": "Uma empresa de bebidas envasou 18 litros de suco em garrafas com capacidade de 600 mL cada. Após o envase, todas as garrafas foram preenchidas completamente. Nesse caso, a quantidade de garrafas que foram necessárias para armazenar todo o suco foi:",
+    "options": [
+      "30 garrafas.",
+      "32 garrafas.",
+      "28 garrafas.",
+      "25 garrafas."
+    ],
+    "correct_index": 0,
+    "explanation": "Dezoito litros equivalem a 18.000 mL. Dividindo 18.000 por 600, obtêm-se 30 garrafas. As outras quantidades não correspondem exatamente ao volume envasado. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q017",
+    "subject": "matematica",
+    "topic_key": "0363eefa-224b-4f7f-949b-118e86b2a3e8",
+    "prompt": "Em uma lanchonete, foram vendidos em um dia 150 refrigerantes a R$ 4,00 cada. Também foram vendidos 80 sanduíches simples a R$ 6,00 cada e 40 sanduíches especiais a R$ 10,00 cada. Sabendo que a margem de lucro da lanchonete é de 28% sobre o valor das vendas, o lucro obtido nesse dia foi de:",
+    "options": [
+      "R$ 414,20.",
+      "R$ 414,40.",
+      "R$ 414,60.",
+      "R$ 414,80."
+    ],
+    "correct_index": 1,
+    "explanation": "As vendas totalizam 150×4+80×6+40×10=1.480 reais. O lucro corresponde a 0,28×1.480=414,40 reais. Os demais valores não representam os 28% informados. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q021",
+    "subject": "arquivologia",
+    "topic_key": "8ff0813b-4a43-e949-26fa-66e494f8a1f2",
+    "prompt": "No protocolo de uma Secretaria de Saúde, o almoxarife conduz um processo de aquisição de insumos. Um segundo processo, do mesmo fornecedor e do mesmo objeto, precisa ser unido ao primeiro para dar seguimento à apuração já em curso. A unidade protocolizadora determina que os autos passarão a tramitar em conjunto, que as folhas do segundo serão renumeradas na sequência do primeiro e que, concluída a operação, os dois formarão uma única unidade de arquivamento, sem previsão de separação posterior e sem que se possa retirar qualquer documento, salvo desentranhamento ou desmembramento justificado. O enunciado refere-se CORRETAMENTE ao procedimento de:",
+    "options": [
+      "Anexação.",
+      "Apensação.",
+      "Autuação.",
+      "Desmembramento."
+    ],
+    "correct_index": 0,
+    "explanation": "A anexação estabelece uma união definitiva entre processos. A apensação permite a união temporária, preservando a individualidade dos processos; a autuação formaliza a constituição de um processo; o desmembramento separa documentos ou partes de um processo. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q023",
+    "subject": "arquivologia",
+    "topic_key": "8ff0813b-4a43-e949-26fa-66e494f8a1f2",
+    "prompt": "No arquivo da Secretaria de Saúde, um conjunto de processos de inventário e de notas fiscais cumpriu o prazo na fase intermediária, deixou de servir à rotina administrativa e teve a guarda permanente definida na avaliação documental. Considerando que o almoxarife precisa indicar a operação que dará a esse conjunto o seu destino na fase seguinte, a operação arquivística CORRETAMENTE aplicável deve ser:",
+    "options": [
+      "Transferência.",
+      "Eliminação.",
+      "Empréstimo.",
+      "Recolhimento."
+    ],
+    "correct_index": 3,
+    "explanation": "Recolhimento é a passagem de documentos para guarda permanente. Transferência corresponde à passagem para a fase intermediária; eliminação é a destruição autorizada de documentos sem valor permanente; empréstimo é a disponibilização temporária. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q024",
+    "subject": "adm_materiais",
+    "topic_key": "e7443566-47bf-2686-fdbf-331c74291528",
+    "prompt": "No almoxarifado da Secretaria de Saúde, há dois lotes do mesmo medicamento. O lote A entrou no estoque em janeiro e vence em dezembro do ano seguinte. O lote B entrou em abril, três meses depois, e vence em março do ano seguinte, antes do lote A. Ao atender às requisições, o Almoxarife precisa decidir qual lote despachar primeiro, sabendo que a ordem de entrada e a ordem de validade não coincidem. Nesse caso, o critério de saída aplicável aos dois lotes é:",
+    "options": [
+      "Primeiro que entra, primeiro que sai.",
+      "Primeiro que vence, primeiro que sai.",
+      "Último que entra, primeiro que sai.",
+      "Saída pelo maior saldo disponível."
+    ],
+    "correct_index": 1,
+    "explanation": "O método PVPS (primeiro que vence, primeiro que sai) prioriza o lote de validade mais próxima, reduzindo perdas por vencimento. PEPS e UEPS usam a ordem de entrada; o maior saldo disponível não considera diretamente a validade. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q026",
+    "subject": "adm_materiais",
+    "topic_key": "e7443566-47bf-2686-fdbf-331c74291528",
+    "prompt": "No almoxarifado da Secretaria de Saúde, um item de uso contínuo tem consumo médio de 900 unidades por mês, o equivalente a 30 unidades por dia. O tempo de ressuprimento, do pedido à chegada do material, é de 8 dias. Mantém-se um estoque de segurança de 120 unidades para absorver variações de demanda nesse período. O Almoxarife precisa fixar o nível que dispara um novo pedido, integrando o consumo do período de ressuprimento e a reserva de segurança. Com base no caso, o nível de estoque que aciona CORRETAMENTE o reabastecimento é:",
+    "options": [
+      "120 unidades.",
+      "240 unidades.",
+      "360 unidades.",
+      "480 unidades."
+    ],
+    "correct_index": 2,
+    "explanation": "O ponto de pedido é o consumo durante o tempo de ressuprimento mais o estoque de segurança. Assim, 30×8+120=360 unidades. 120 e 240 representam apenas componentes do cálculo; 480 excede a soma indicada. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q027",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "No arquivo permanente da Secretaria de Saúde guardam-se documentos de três órgãos distintos: uma autarquia extinta, uma fundação de saúde incorporada e a própria Secretaria. Ao organizar o acervo, a equipe decide entre manter os documentos de cada órgão reunidos em conjuntos separados, conforme a origem institucional, ou reorganizá-los por assunto, juntando, por exemplo, todos os documentos sobre vacinação, qualquer que seja o órgão que os gerou. Dessa forma, o princípio que sustenta a manutenção dos conjuntos separados por origem é denominado como:",
+    "options": [
+      "Proveniência.",
+      "Pertinência.",
+      "Respeito à ordem original.",
+      "Indivisibilidade."
+    ],
+    "correct_index": 0,
+    "explanation": "O princípio da proveniência determina que os documentos de um produtor não sejam misturados aos de outros produtores. Pertinência privilegia o assunto; ordem original diz respeito à organização interna do fundo; indivisibilidade preserva a integridade do conjunto, mas o critério de separação por produtor identifica especificamente a proveniência. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q028",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "Ao descrever os documentos do setor, o almoxarife compara duas formas de nomear um mesmo documento: apenas relatório e, de modo completo, relatório de inventário de bens. Ele precisa identificar o que a segunda forma representa na terminologia arquivística, considerando que ela acrescenta à primeira a atividade que originou o documento. Acerca do tema, o conceito a que corresponde a designação relatório de inventário de bens é denominado como:",
+    "options": [
+      "Gênero documental.",
+      "Formato.",
+      "Suporte.",
+      "Tipo documental."
+    ],
+    "correct_index": 3,
+    "explanation": "O tipo documental resulta da associação da espécie documental à atividade que o produziu. Relatório é a espécie; relatório de inventário de bens é o tipo. Gênero relaciona-se à forma de representação da informação, formato às características físicas e suporte ao material em que a informação é registrada. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q030",
+    "subject": "arquivologia",
+    "topic_key": "8ff0813b-4a43-e949-26fa-66e494f8a1f2",
+    "prompt": "No protocolo da Secretaria de Meio Ambiente, chegam vários documentos avulsos de uma mesma aquisição, como o requerimento, a proposta e os comprovantes, ainda sem vínculo formal entre si. O setor precisa convertê-los em uma única unidade de arquivamento, que passará a tramitar com número próprio. Nesse contexto, a atividade de protocolo que realiza essa conversão é denominada como:",
+    "options": [
+      "Registro.",
+      "Distribuição.",
+      "Autuação.",
+      "Expedição."
+    ],
+    "correct_index": 2,
+    "explanation": "A autuação formaliza a constituição de um processo a partir dos documentos pertinentes. Registro identifica e cadastra documentos; distribuição encaminha à unidade responsável; expedição remete documentos ao destinatário. Nenhuma dessas três últimas operações, isoladamente, constitui um processo. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q031",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "Num setor da prefeitura, um mesmo ofício existe em três versões: a que foi redigida ainda de forma preliminar, sujeita à aprovação, antes do texto final; uma reprodução digitalizada; e o documento em sua forma definitiva. O servidor precisa identificar a versão preliminar. Nesse caso, assinale a denominação CORRETA da versão preliminar, anterior ao texto definitivo:",
+    "options": [
+      "Minuta.",
+      "Original.",
+      "Cópia.",
+      "Traslado."
+    ],
+    "correct_index": 0,
+    "explanation": "Minuta é a versão preparatória sujeita a revisão e aprovação. O original é o documento definitivo, a cópia é uma reprodução e o traslado é uma reprodução formal de um documento. Nenhum desses três últimos termos designa especificamente a versão preliminar. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q032",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "A Secretaria decide elaborar registros normalizados que descrevam, de forma autônoma, os órgãos que produziram seus arquivos, a própria unidade e os órgãos antecessores, reunindo o nome, a história e as relações de cada um, para servir de ponto de acesso às descrições dos documentos. De acordo com o tema, a norma aplicável a esses registros é:",
+    "options": [
+      "ISAD(G).",
+      "NOBRADE.",
+      "ISAAR(CPF).",
+      "ISDIAH."
+    ],
+    "correct_index": 2,
+    "explanation": "A ISAAR(CPF) é a norma internacional de registros de autoridade arquivística para entidades coletivas, pessoas e famílias. ISAD(G) e NOBRADE tratam da descrição arquivística de documentos e conjuntos documentais; ISDIAH trata da descrição de instituições com acervo arquivístico. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q033",
+    "subject": "arquivologia",
+    "topic_key": "91b820be-c066-7c78-a172-091a80df271c",
+    "prompt": "Na montagem do quadro de arranjo do arquivo permanente, a equipe reúne, numa única subdivisão e em sequência, todas as fichas de estoque do almoxarifado acumuladas ao longo dos anos, documentos do mesmo tipo gerados pela mesma atividade de controle. De acordo com o tema, o nível do quadro de arranjo correspondente a essa subdivisão é denominado como:",
+    "options": [
+      "Fundo.",
+      "Seção.",
+      "Dossiê.",
+      "Série."
+    ],
+    "correct_index": 3,
+    "explanation": "Uma série reúne documentos decorrentes de uma mesma função ou atividade, frequentemente do mesmo tipo documental. Fundo é o conjunto de documentos de um produtor; seção é uma subdivisão mais ampla; dossiê reúne documentos relativos a um assunto, pessoa, evento ou ação específica. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q034",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "No arquivo permanente convivem dois conjuntos documentais. O primeiro pertence à Secretaria de Saúde, que permanece em funcionamento. O segundo pertence a uma secretaria já extinta. Nesse caso, assinale CORRETAMENTE a classificação que cabe ao conjunto da Secretaria de Saúde:",
+    "options": [
+      "Coleção decrescente.",
+      "Fundo aberto.",
+      "Dossiê.",
+      "Série."
+    ],
+    "correct_index": 1,
+    "explanation": "Fundo aberto é o conjunto documental de um produtor ainda em atividade, que pode receber novos documentos. O produtor extinto dá origem a um fundo fechado. Coleção, dossiê e série não exprimem a condição de continuidade do produtor. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q038",
+    "subject": "arquivologia",
+    "topic_key": "754be419-189e-5df2-4d77-7802dbf983ea",
+    "prompt": "No almoxarifado da Secretaria de Saúde, os documentos de uma aquisição foram autuados formalmente no curso de uma ação administrativa, recebendo número único e tramitação controlada. Um servidor denomina esse conjunto de dossiê. A equipe revisa a denominação conforme a terminologia arquivística. Diante do exposto, assinale a unidade de arquivamento que corresponde tecnicamente a esse conjunto:",
+    "options": [
+      "Dossiê.",
+      "Processo.",
+      "Maço.",
+      "Coleção."
+    ],
+    "correct_index": 1,
+    "explanation": "A reunião formal de documentos autuados no curso de uma ação administrativa, com numeração e tramitação, caracteriza um processo. Dossiê reúne documentos relacionados a um assunto ou atividade; maço é um agrupamento físico; coleção resulta de reunião intencional de documentos. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-003-P01-Q039",
+    "subject": "arquivologia",
+    "topic_key": "91b820be-c066-7c78-a172-091a80df271c",
+    "prompt": "Concluída a avaliação das séries documentais, a comissão precisa consolidar, para cada série, o prazo de permanência em cada fase e a destinação ao fim do prazo. Um servidor afirma que o código de classificação já cumpre essa função. Com base no enunciado, o instrumento que consolida CORRETAMENTE essa decisão é:",
+    "options": [
+      "Código de classificação de documentos.",
+      "Inventário topográfico.",
+      "Tabela de temporalidade.",
+      "Índice onomástico."
+    ],
+    "correct_index": 2,
+    "explanation": "A tabela de temporalidade fixa prazos de guarda e destinação final dos documentos. O código de classificação organiza documentos segundo funções e atividades; o inventário topográfico auxilia na localização física; o índice onomástico permite a recuperação por nomes. Gabarito: (C).",
+    "k": "C"
+  }
+]

@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c136o-alero2026-redes-seguranca');

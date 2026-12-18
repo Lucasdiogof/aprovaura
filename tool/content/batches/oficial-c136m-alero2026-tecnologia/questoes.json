@@ -1,0 +1,402 @@
+[
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q051",
+    "subject": "seguranca_informacao",
+    "topic_key": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+    "prompt": "Uma empresa sofreu um ataque por meio do qual um funcionário recebeu um e-mail aparentemente legítimo do “departamento de TI” solicitando login e senha para atualização do sistema. O funcionário forneceu as credenciais, resultando em violação de dados. Esse tipo de ataque é conhecido como",
+    "options": [
+      "Ransomware.",
+      "Phishing.",
+      "Backdoor.",
+      "DDoS.",
+      "Man-in-the-middle."
+    ],
+    "correct_index": 1,
+    "explanation": "Phishing utiliza comunicações enganosas para induzir vítimas a revelar informações sensíveis, como credenciais. O cenário descreve justamente essa técnica. Gabarito: (B).",
+    "k": "B",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q052",
+    "subject": "redes",
+    "topic_key": "fce0d92f-6ff5-454e-840b-aa4226f5ea68",
+    "prompt": "Sobre os padrões Wi-Fi, assinale a afirmativa correta.",
+    "options": [
+      "O padrão 802.11ax (Wi-Fi 6) opera exclusivamente na frequência de 2.4 GHz.",
+      "O padrão 802.11ac opera apenas na banda de 5 GHz.",
+      "O 802.11n suporta MIMO, mas não opera em 5 GHz.",
+      "O 802.11g é compatível com dispositivos 802.11b, mas oferece velocidade menor.",
+      "O Wi-Fi 6E introduz suporte à banda de 6 GHz, mas com menor largura de canal."
+    ],
+    "correct_index": 1,
+    "explanation": "O padrão 802.11ac especifica operação em 5 GHz. O 802.11n pode operar em 2,4 e 5 GHz, e o 802.11g permite taxas superiores às do 802.11b. Gabarito: (B).",
+    "k": "B",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q060",
+    "subject": "seguranca_informacao",
+    "topic_key": "71e00068-71e1-0222-9cf2-8b081eeb379d",
+    "prompt": "O setor de TI da ALE-RO precisa proteger dados sensíveis em repouso em seus servidores. Para isso, precisa de uma solução que permita criptografia transparente dos dados, em que os arquivos são criptografados automaticamente quando salvos no disco e descriptografados quando acessados por usuários autorizados. Nesse caso, a solução mais adequada é",
+    "options": [
+      "implementar SSL/TLS para transferência de dados.",
+      "utilizar BitLocker Drive Encryption.",
+      "configurar autenticação multifator para acesso.",
+      "implementar assinatura digital nos documentos.",
+      "usar PGP para criptografia de arquivos individuais."
+    ],
+    "correct_index": 1,
+    "explanation": "BitLocker fornece criptografia de volumes, protegendo os dados em repouso e permitindo acesso transparente quando o volume está desbloqueado. TLS protege o trânsito de dados. Gabarito: (B).",
+    "k": "B",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q065",
+    "subject": "redes",
+    "topic_key": "e4789204-25f1-f33a-9111-1862bd9fd5b7",
+    "prompt": "Ao configurar a rede de um setor da ALE-RO, o técnico definiu os seguintes parâmetros em um computador: IP 192.168.1.45, Máscara 255.255.255.0 e Gateway 192.168.2.1. Contudo, após essa configuração, o computador não consegue acessar a internet. Assinale a causa provável do problema, considerando apenas a configuração informada.",
+    "options": [
+      "O endereço IP está configurado manualmente e não via DHCP.",
+      "O endereço de Gateway padrão está em uma subrede diferente do IP do computador.",
+      "O servidor DNS não foi configurado corretamente.",
+      "O endereço IP é do tipo “link-local” (APIPA).",
+      "A máscara de subrede está incorreta para a classe de endereço."
+    ],
+    "correct_index": 1,
+    "explanation": "Com máscara /24, o computador pertence à rede 192.168.1.0 e o gateway informado à rede 192.168.2.0. Na configuração comum, o gateway deve ser alcançável na sub-rede local. Gabarito: (B).",
+    "k": "B",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q066",
+    "subject": "redes",
+    "topic_key": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+    "prompt": "Um usuário da ALE-RO reclama que, ao digitar “www.google.com” no navegador Chrome, a página não carrega. No entanto, ao digitar o endereço IP “142.250.218.206”, o Google abre normalmente. Considerando o comportamento descrito, o componente da pilha TCP/IP mais provável de estar com problemas, é",
+    "options": [
+      "o protocolo HTTP na camada de Aplicação.",
+      "o protocolo TCP na camada de Transporte.",
+      "o protocolo IP na camada de Rede.",
+      "o servidor DNS na resolução de nomes.",
+      "o servidor DHCP na atribuição de IP."
+    ],
+    "correct_index": 3,
+    "explanation": "No cenário hipotético da prova, o acesso por endereço IP funciona, enquanto o acesso por nome falha. Isso indica um provável problema na resolução DNS. Gabarito: (D).",
+    "k": "D",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q068",
+    "subject": "redes",
+    "topic_key": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+    "prompt": "Um analista da ALE-RO está projetando uma rede para um novo setor. Ele precisa escolher um protocolo da camada de Aplicação da pilha TCP/IP que seja responsável por transferir arquivos de forma confiável, com autenticação e listagem de diretórios. Nesse caso, o protocolo que atende a esses requisitos é o",
+    "options": [
+      "SNMP (Simple Network Management Protocol).",
+      "FTP (File Transfer Protocol).",
+      "HTTP (Hypertext Transfer Protocol).",
+      "ICMP (Internet Control Message Protocol).",
+      "ARP (Address Resolution Protocol)."
+    ],
+    "correct_index": 1,
+    "explanation": "FTP oferece transferência de arquivos, autenticação e comandos para listagem de diretórios sobre TCP. FTP clássico não oferece criptografia por padrão; confiabilidade de transporte não significa confidencialidade. Gabarito: (B).",
+    "k": "B",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q070",
+    "subject": "redes",
+    "topic_key": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+    "prompt": "Em uma rede corporativa da ALE-RO, os telefones IP (hardphones) precisam se registrar em um servidor central para receber chamadas. O administrador da rede observa que os telefones estão enviando periodicamente mensagens de registro para o endereço do servidor na porta UDP 5060. Considerando a porta padrão utilizada, o protocolo que está sendo empregado nesse processo de registro dos telefones, é o",
+    "options": [
+      "H.323.",
+      "RTP (Real-time Transport Protocol).",
+      "SIP (Session Initiation Protocol).",
+      "MGCP (Media Gateway Control Protocol).",
+      "RTSP (Real Time Streaming Protocol)."
+    ],
+    "correct_index": 2,
+    "explanation": "SIP é um protocolo de sinalização que pode usar a porta 5060 e permite o registro de terminais. RTP, em contraste, transporta fluxos de mídia em tempo real. Gabarito: (C).",
+    "k": "C",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNMAS08-T1-Q073",
+    "subject": "seguranca_informacao",
+    "topic_key": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+    "prompt": "Um departamento da ALE-RO sofreu um incidente de segurança em que vários computadores apresentaram lentidão extrema e exibiram pop-ups com anúncios. A equipe de TI identificou a instalação de uma barra de ferramentas no navegador como ponto comum. O software antivírus não havia bloqueado a instalação. Com base no comportamento descrito, assinale a opção que indica, respectivamente, o tipo de ameaça digital que provavelmente infectou os sistemas e o porquê de o antivírus não ter detectado inicialmente.",
+    "options": [
+      "Ransomware, que criptografa arquivos; o antivírus não detectou porque ele ainda não havia ativado a criptografia.",
+      "Worm, que se propaga pela rede; o antivírus falhou devido a uma assinatura desatualizada.",
+      "Adware, frequentemente embutido em “software gratuito”; o antivírus pode ter considerado legítimo por ser instalado com o consentimento do usuário.",
+      "Trojan disfarçado; o antivírus não o detectou por ser uma variante nova (zero-day).",
+      "Phishing, que explorou uma vulnerabilidade no navegador; o antivírus não protege contra vulnerabilidades de software."
+    ],
+    "correct_index": 2,
+    "explanation": "A exibição persistente de anúncios após a instalação de uma barra de ferramentas sugere adware. Alguns programas potencialmente indesejados podem não ser bloqueados, conforme a configuração da proteção; não é possível confirmar a causa sem investigação. Gabarito: (C).",
+    "k": "C",
+    "file": "cnmas08-assistente-legislativo-tecnico-em-informatica-cnmas08-tipo-1.pdf",
+    "sha": "53bd995ad2edea5c012331111729d054c1f913e0bb3fc709cb95219ac885e533",
+    "page": 5,
+    "exam": "Assistente Legislativo - Técnico em Informática"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q061",
+    "subject": "seguranca_informacao",
+    "topic_key": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+    "prompt": "O Engenheiro de Sistemas de uma empresa de logística identifica que os dados vitais da empresa foram criptografados por um atacante, que exige um pagamento em bitcoin para liberar a chave de descriptografia. O tipo de malware ou ataque que exige um resgate para restabelecer o acesso aos dados é o",
+    "options": [
+      "Phishing.",
+      "Distributed Denial of Service.",
+      "Spyware.",
+      "Ransomware.",
+      "Trojan Horse."
+    ],
+    "correct_index": 3,
+    "explanation": "Ransomware bloqueia ou cifra dados e exige pagamento de resgate. A identificação do tipo de ameaça não implica que pagar o resgate garantirá recuperação. Gabarito: (D).",
+    "k": "D",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q063",
+    "subject": "ciencia_dados_ia",
+    "topic_key": "b85bbdfc-4894-43ea-30ee-e72d3f16967b",
+    "prompt": "Uma equipe de Engenharia de Computação está pré-processando textos de relatórios de falhas de software para análise automática de tendências em processamento de linguagem natural. O primeiro passo no pré-processamento é dividir a frase em unidades menores para que o modelo possa analisá-las individualmente. O processo inicial de PLN que consiste em dividir uma sequência de texto em unidades menores, como palavras, subpalavras ou sentenças é o(a)",
+    "options": [
+      "Stemming.",
+      "Lemmatization.",
+      "Normalização.",
+      "Classificação de Texto.",
+      "Tokenização."
+    ],
+    "correct_index": 4,
+    "explanation": "Tokenização divide o texto em unidades chamadas tokens. Stemming e lematização tratam formas de palavras; classificação atribui categorias ao texto. Gabarito: (E).",
+    "k": "E",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q064",
+    "subject": "ciencia_dados_ia",
+    "topic_key": "b85bbdfc-4894-43ea-30ee-e72d3f16967b",
+    "prompt": "No projeto de um sistema de reconhecimento facial para controle de acesso, a Engenharia de Computação utiliza Redes Neurais Convolucionais (CNNs). O papel principal da camada convolucional em uma CNN na análise de imagens é",
+    "options": [
+      "aplicar funções de ativação não lineares a todo o input.",
+      "reduzir a dimensionalidade da imagem por amostragem",
+      "gerar texto descritivo a partir da imagem.",
+      "calcular a soma ponderada das entradas, tratando a imagem como um vetor plano.",
+      "extrair características locais e espaciais da imagem usando filtros."
+    ],
+    "correct_index": 4,
+    "explanation": "Filtros convolucionais percorrem regiões locais das entradas, produzindo mapas de características que representam padrões espaciais. Pooling e outras operações podem reduzir dimensionalidade. Gabarito: (E).",
+    "k": "E",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q069",
+    "subject": "ciencia_dados_ia",
+    "topic_key": "b85bbdfc-4894-43ea-30ee-e72d3f16967b",
+    "prompt": "Um Engenheiro de Computação precisa desenvolver um Sistema Especialista para auxiliar o Analista Legislativo a classificar a constitucionalidade de novos projetos de lei, com base em centenas de regras e precedentes definidos por especialistas jurídicos. O método primário de Representação do Conhecimento em Sistemas Especialistas que armazena o conhecimento na forma de declarações condicionais é o de",
+    "options": [
+      "Redes Bayesianas.",
+      "Redes Semânticas.",
+      "Regras de Produção.",
+      "Árvores de Decisão.",
+      "Lógica Difusa."
+    ],
+    "correct_index": 2,
+    "explanation": "Regras de produção representam conhecimento em condições e consequências, no formato se-então. Um mecanismo de inferência utiliza essas regras para obter conclusões a partir dos fatos disponíveis. Gabarito: (C).",
+    "k": "C",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q070",
+    "subject": "ciencia_dados_ia",
+    "topic_key": "b85bbdfc-4894-43ea-30ee-e72d3f16967b",
+    "prompt": "Após treinar um modelo de Deep Learning para classificar documentos sigilosos versus documentos públicos, o Engenheiro da Computação precisa avaliar o desempenho do modelo. O custo de classificar erroneamente um documento sigiloso como público (Falso Negativo) é muito maior do que o custo de classificar um documento público como sigiloso (Falso Positivo). A métrica de classificação mais crítica a ser maximizada nesse cenário de alto custo de Falsos Negativos é a(o)",
+    "options": [
+      "Accuracy.",
+      "Recall.",
+      "Especificidade.",
+      "F1-Score.",
+      "Precision."
+    ],
+    "correct_index": 1,
+    "explanation": "Recall ou sensibilidade é VP/(VP+FN). Maximizar essa métrica para a classe sigilosa busca reduzir a proporção de documentos sigilosos que deixam de ser reconhecidos. Gabarito: (B).",
+    "k": "B",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q071",
+    "subject": "seguranca_informacao",
+    "topic_key": "0f0ab17f-7632-0958-c6fa-936248ea31d8",
+    "prompt": "O Engenheiro de Segurança identifica que um atacante está enviando e-mails altamente personalizados a membros-chave da equipe de TI da Assembleia, fazendo-se passar por um fornecedor de software de votação e solicitando credenciais. Assinale a opção que identifica essa técnica de Engenharia Social.",
+    "options": [
+      "Whaling",
+      "Smishing",
+      "Vishing",
+      "Spear Phishing",
+      "Drive-by Download"
+    ],
+    "correct_index": 3,
+    "explanation": "Spear phishing é phishing direcionado e personalizado a pessoas ou grupos determinados. Smishing emprega mensagens de texto, vishing chamadas de voz, e whaling é uma forma direcionada a executivos ou pessoas de alto escalão. Gabarito: (D).",
+    "k": "D",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q072",
+    "subject": "engenharia_software",
+    "topic_key": "f9ecc1ca-41cd-b01e-78da-a3774dbc8659",
+    "prompt": "A Assembleia Legislativa decide desenvolver um novo sistema de controle de orçamento que deve ser liberado em incrementos funcionais. A cada 6 meses, um novo incremento operacional e utilizável deve ser entregue, mas o projeto geral é planejado em uma fase inicial. O modelo de desenvolvimento que combina as características de planejamento inicial do Modelo em Cascata com a entrega e feedback em etapas é o",
+    "options": [
+      "Modelo de Prototipagem.",
+      "Modelo Incremental.",
+      "Modelo Ágil.",
+      "Modelo V.",
+      "Modelo Espiral."
+    ],
+    "correct_index": 1,
+    "explanation": "O modelo incremental entrega funcionalidades em versões sucessivas operacionais, acrescentando capacidades a cada incremento. Pode adotar planejamento geral inicial e incorporar feedback nas entregas. Gabarito: (B).",
+    "k": "B",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q073",
+    "subject": "redes",
+    "topic_key": "f53bb85b-48d9-08a8-0ef3-f690aa92c582",
+    "prompt": "Ao diagnosticar problemas de conectividade na rede da Assembleia, o Engenheiro utiliza os Modelos OSI e TCP/IP como referência conceitual. Assinale a afirmativa correta em relação à correspondência entre as camadas do Modelo OSI (7 camadas) e do Modelo TCP/IP (4 camadas).",
+    "options": [
+      "A camada de Transporte do OSI corresponde à camada de Acesso à Rede do TCP/IP.",
+      "A camada de Apresentação e a camada de Sessão do OSI correspondem à camada de Internet do TCP/IP.",
+      "A camada de Rede do OSI corresponde à camada de Transporte do TCP/IP.",
+      "As camadas de Sessão, Apresentação e Aplicação do OSI são combinadas em uma única camada de Aplicação no Modelo TCP/IP.",
+      "A camada Física do OSI corresponde à camada de Aplicação do TCP/IP."
+    ],
+    "correct_index": 3,
+    "explanation": "No modelo TCP/IP de quatro camadas, a camada de aplicação abrange funções associadas às camadas de sessão, apresentação e aplicação do OSI. A camada de Internet corresponde aproximadamente à camada de rede do OSI. Gabarito: (D).",
+    "k": "D",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q074",
+    "subject": "redes",
+    "topic_key": "e4789204-25f1-f33a-9111-1862bd9fd5b7",
+    "prompt": "O Engenheiro está analisando um ataque de rede. Ele identifica que o endereço de origem do atacante é 192.168.10.50. Assinale a opção que classifica esse endereço IP (versão 4) em termos de classe tradicional e seu escopo de utilização.",
+    "options": [
+      "Classe A, Endereço Público.",
+      "Classe B, Endereço Público.",
+      "Classe C, Endereço Público.",
+      "Classe B, Endereço Privado.",
+      "Classe C, Endereço Privado."
+    ],
+    "correct_index": 4,
+    "explanation": "Pelo endereçamento classful histórico, o primeiro octeto 192 corresponde à classe C. O endereço também pertence ao intervalo privado 192.168.0.0/16. Redes atuais utilizam CIDR, não a classificação histórica como regra de roteamento. Gabarito: (E).",
+    "k": "E",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q075",
+    "subject": "engenharia_software",
+    "topic_key": "ed44b06b-e8c1-ddb9-0ef4-c7f4276250a9",
+    "prompt": "O Modelo V de desenvolvimento de software é uma variação do Cascata que é fundamentalmente utilizado em projetos críticos, como sistemas de controle de voo ou firmware de segurança, devido à sua ênfase na qualidade. Assinale a afirmativa correta acerca do princípio central do Modelo V em relação às fases de teste.",
+    "options": [
+      "Apenas a fase de codificação é essencial, sendo o teste opcional.",
+      "O modelo V é simétrico e as fases de teste são realizadas apenas ao final do ciclo.",
+      "As atividades de verificação e validação são estritamente planejadas em paralelo e correspondem às fases de desenvolvimento.",
+      "O Modelo V é um modelo de desenvolvimento ágil, sem documentação formal.",
+      "O foco está apenas na detecção de ciclos de dependência."
+    ],
+    "correct_index": 2,
+    "explanation": "O modelo V relaciona etapas de desenvolvimento a níveis correspondentes de teste. O planejamento antecipado de verificação e validação é uma de suas características centrais. Gabarito: (C).",
+    "k": "C",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q077",
+    "subject": "engenharia_software",
+    "topic_key": "f9ecc1ca-41cd-b01e-78da-a3774dbc8659",
+    "prompt": "O Rational Unified Process (RUP) é uma abordagem de desenvolvimento de software indicada para a construção de projetos críticos e de alto rigor. A fase do RUP cujo objetivo primário é a definição da linha de base da arquitetura estável e a mitigação dos riscos de maior prioridade é a de",
+    "options": [
+      "concepção.",
+      "elaboração.",
+      "construção.",
+      "transição.",
+      "implantação."
+    ],
+    "correct_index": 1,
+    "explanation": "A elaboração consolida a arquitetura de referência e trata os principais riscos. Concepção define escopo e viabilidade; construção desenvolve o produto; transição prepara sua entrega. Gabarito: (B).",
+    "k": "B",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  },
+  {
+    "source_key": "FGV-ALERO-2026-CNSAL13-T1-Q079",
+    "subject": "redes",
+    "topic_key": "f53bb85b-48d9-08a8-0ef3-f690aa92c582",
+    "prompt": "Um Analista está debugando a conexão entre um cliente e o servidor web da Assembleia. Antes que os dados de aplicação possam ser trocados, a conexão TCP deve ser estabelecida. Assinale a opção que indica o mecanismo utilizado pelo TCP para o estabelecimento de uma conexão confiável.",
+    "options": [
+      "Sliding Window e Go-Back-N.",
+      "Checksum e Timeouts.",
+      "Handshake de Três Vias.",
+      "Utilização do campo TTL.",
+      "Explicit Congestion Notification (ECN)."
+    ],
+    "correct_index": 2,
+    "explanation": "A conexão TCP é estabelecida pelo handshake de três vias, sincronizando números de sequência e confirmando a comunicação entre os dois extremos. Gabarito: (C).",
+    "k": "C",
+    "file": "cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
+    "sha": "1cb196ce895aa775000b39782ade928980e9eaeb174ddd4984cacdab0a82264b",
+    "page": 19,
+    "exam": "Analista Legislativo - Engenharia de Computação"
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q021",
+    "subject": "sistemas_operacionais",
+    "topic_key": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+    "prompt": "Durante a análise de incidentes em servidores heterogêneos, uma equipe identificou três situações distintas. Em um Microsoft Windows Server, um serviço de aplicação parou de responder, mas o sistema permaneceu operacional. O servidor Linux teve um daemon que falhou após alteração de uma biblioteca compartilhada. Por fim, em outro equipamento, a atualização de um driver de armazenamento provocou instabilidade no kernel. O relatório técnico precisava diferenciar corretamente os limites entre processos de usuário, serviços/daemons, chamadas de sistema e componentes executados em modo privilegiado. Com base no enunciado, é correto afirmar que:",
+    "options": [
+      "Serviços do Windows Server e daemons Linux executam sempre em modo kernel, pois precisam permanecer ativos sem interação direta do usuário e, por isso, sua falha tende necessariamente a comprometer todo o núcleo do sistema operacional.",
+      "Drivers de dispositivo, serviços e bibliotecas compartilhadas pertencem à mesma camada operacional, pois todos são carregados pelo sistema durante a inicialização e possuem, por padrão, os mesmos privilégios de acesso à memória física.",
+      "Processos de aplicação, serviços e daemons normalmente executam em modo usuário e interagem com recursos protegidos por meio de chamadas de sistema ou APIs controladas, enquanto drivers e módulos de kernel podem executar em contexto privilegiado, com impacto potencialmente maior sobre a estabilidade do sistema.",
+      "No Linux, daemons gerenciados pelo systemd são incorporados ao kernel após a inicialização, ao passo que, no Windows Server, serviços gerenciados pelo Service Control Manager permanecem isolados em firmware para reduzir falhas de segurança."
+    ],
+    "correct_index": 2,
+    "explanation": "Serviços e daemons em geral são processos de espaço de usuário; o acesso a recursos protegidos ocorre por interfaces controladas pelo sistema. Módulos de kernel podem ter privilégios mais amplos e falhas de drivers podem afetar o núcleo. Serviços não se tornam componentes de firmware ou do kernel por serem iniciados automaticamente. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q022",
+    "subject": "sistemas_operacionais",
+    "topic_key": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+    "prompt": "Em um ambiente de produção com servidores Windows Server e Linux, a equipe de sustentação recebeu chamados informando que uma aplicação interna passou a falhar logo após a reinicialização dos servidores. No Windows Server, o serviço aparece configurado para inicialização automática, mas registra falha por dependência não atendida. No Linux, o daemon correspondente entra em estado de falha no systemd, com mensagens indicando ausência de variável de ambiente exigida pelo processo. Em ambos os casos, a aplicação funciona quando iniciada manualmente por um administrador após o carregamento completo do sistema. Assinale a alternativa correta.",
+    "options": [
+      "A falha indica problema no binário da aplicação, pois serviços configurados para inicialização automática em Windows Server e Linux recebem, obrigatoriamente, o mesmo ambiente de execução disponível em uma sessão interativa de administrador.",
+      "A investigação deve considerar ordem de inicialização, dependências declaradas, contexto de execução, conta de serviço, variáveis de ambiente, permissões e logs do sistema, pois serviços iniciados no boot podem operar em contexto distinto daquele observado na execução manual.",
+      "A solução adequada consiste em configurar os serviços para execução interativa com a conta do administrador local, pois isso iguala o ambiente de inicialização automática ao ambiente da sessão manual e elimina restrições de permissão.",
+      "No Windows Server, dependências de serviço são resolvidas apenas por permissões NTFS. Já no Linux, variáveis de ambiente de daemons são sempre herdadas automaticamente do shell do último usuário autenticado."
+    ],
+    "correct_index": 1,
+    "explanation": "O contexto de execução na inicialização pode diferir da sessão manual quanto a conta, ambiente, dependências e permissões. Logs e configurações são relevantes para identificar a causa. O sucesso da execução manual não comprova defeito no binário nem justifica conceder privilégios administrativos indiscriminadamente. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q023",
+    "subject": "redes",
+    "topic_key": "f94420ed-06c3-3455-590b-d9ef1ee396f4",
+    "prompt": "Em um ambiente institucional que utiliza Microsoft IIS para aplicações internas em ASP.NET e Apache HTTP Server para publicação de portais legados, a equipe técnica revisou mecanismos de isolamento de aplicações e hospedagem virtual. Analise as sentenças. I — No Microsoft IIS, a utilização de application pools distintos pode contribuir para o isolamento operacional entre aplicações, pois permite separar processos de trabalho, identidades de execução, políticas de reciclagem e limites de configuração, reduzindo o impacto de falhas ou consumo excessivo de recursos de uma aplicação sobre outra. PORQUE II — No Apache HTTP Server, a configuração de virtual hosts baseados em nome permite hospedar múltiplos sites no mesmo endereço IP e porta, desde que o servidor consiga distinguir a requisição pelo cabeçalho HTTP adequado enviado pelo cliente.",
+    "options": [
+      "As duas sentenças são verdadeiras, e a segunda é uma justificativa correta da primeira.",
+      "As duas sentenças são verdadeiras, mas a segunda não é uma justificativa correta da primeira.",
+      "A primeira sentença é verdadeira, e a segunda, falsa.",
+      "A primeira sentença é falsa, e a segunda, verdadeira."
+    ],
+    "correct_index": 1,
+    "explanation": "Application pools podem isolar processos e identidades no IIS. Virtual hosts baseados em nome no Apache distinguem sites pelo nome da requisição. Ambas as afirmações são verdadeiras, mas descrevem mecanismos independentes, sem relação de justificativa. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q024",
+    "subject": "banco_dados",
+    "topic_key": "e787ae05-1302-8519-6bb9-3286c5f50def",
+    "prompt": "Em um sistema institucional de controle de alocação de servidores em projetos de TI, foi proposta a relação ALOCACAO_SERVIDOR (MatriculaServidor, NomeServidor, CodUnidade, NomeUnidade, RamalUnidade, CodProjeto, NomeProjeto, PapelNoProjeto). Dependências funcionais: MatriculaServidor → NomeServidor, CodUnidade; CodUnidade → NomeUnidade, RamalUnidade; CodProjeto → NomeProjeto; (MatriculaServidor, CodProjeto) → PapelNoProjeto. Considerando a chave candidata composta por (MatriculaServidor, CodProjeto), analise: I — A relação viola a Segunda Forma Normal, pois existem atributos não chave que dependem apenas de parte da chave composta, como NomeServidor dependente de MatriculaServidor e NomeProjeto dependente de CodProjeto. II — A relação viola a Terceira Forma Normal, pois há dependência transitiva envolvendo dados da unidade, uma vez que MatriculaServidor determina CodUnidade, e CodUnidade determina NomeUnidade e RamalUnidade. III — A relação encontra-se em Forma Normal de Boyce-Codd, pois todas as dependências funcionais identificadas preservam a chave composta como determinante direto dos atributos operacionais. IV — A decomposição da relação em tabelas separadas para servidores, unidades, projetos e alocações eliminaria obrigatoriamente todas as dependências funcionais do modelo, tornando desnecessária a definição de chaves primárias e estrangeiras. Estão corretas apenas:",
+    "options": [
+      "I e II.",
+      "I e III.",
+      "I e IV.",
+      "II e III."
+    ],
+    "correct_index": 0,
+    "explanation": "I e II identificam dependências parciais e transitivas que violam a 2FN e a 3FN. III é falsa, pois há determinantes que não são superchaves. IV é falsa, porque a decomposição não elimina a necessidade de chaves e pode preservar dependências funcionais. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q025",
+    "subject": "banco_dados",
+    "topic_key": "e1601fec-106b-1f00-b60e-a4932df22fbd",
+    "prompt": "Durante a preparação de um script de implantação em Oracle Database, uma equipe incluiu comandos ALTER TABLE, UPDATE, GRANT e ROLLBACK. Considerando a classificação dos comandos SQL e o comportamento transacional típico do Oracle em relação a comandos de definição de dados, assinale corretamente:",
+    "options": [
+      "ALTER TABLE, UPDATE e GRANT são comandos transacionais equivalentes, pois todos podem ser completamente revertidos por ROLLBACK desde que executados na mesma sessão e antes de um COMMIT explícito.",
+      "GRANT é comando DDL, pois cria privilégios como objetos físicos do banco, enquanto o ALTER TABLE é comando DCL, pois controla a estrutura de acesso à tabela, e ROLLBACK desfaz apenas comandos de concessão de privilégios.",
+      "UPDATE e ALTER TABLE são ambos comandos DML, mas apenas o primeiro exige bloqueio de linhas. Já GRANT e ROLLBACK pertencem à DDL, por atuarem sobre metadados do banco de dados.",
+      "ALTER TABLE é comando DDL, UPDATE é comando DML, GRANT é comando DCL e ROLLBACK é comando de controle transacional. Entretanto, no Oracle, comandos DDL realizam confirmação implícita, o que limita a possibilidade de desfazê-los por ROLLBACK comum."
+    ],
+    "correct_index": 3,
+    "explanation": "ALTER TABLE modifica estrutura, UPDATE modifica dados, GRANT concede privilégios e ROLLBACK controla a transação. No Oracle, DDL provoca confirmação implícita, de modo que um ROLLBACK posterior não desfaz simplesmente o DDL já executado. A última opção usa a classificação didática usual dos comandos; as demais confundem categorias ou semântica transacional. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q026",
+    "subject": "banco_dados",
+    "topic_key": "e1601fec-106b-1f00-b60e-a4932df22fbd",
+    "prompt": "Em um sistema corporativo executado sobre Oracle Database, a equipe de desenvolvimento implementou uma rotina em PL/SQL para registrar auditoria de alterações em uma tabela crítica. A rotina deveria gravar informações em uma tabela de log mesmo quando a transação principal fosse posteriormente desfeita por erro de regra de negócio. Durante a revisão técnica, discutiu-se o uso de blocos PL/SQL, tratamento de exceções, controle transacional e possíveis efeitos colaterais de commits dentro de rotinas chamadas por outras transações. É correto afirmar que:",
+    "options": [
+      "Um bloco PL/SQL não pode conter comandos SQL de manipulação de dados, pois sua finalidade é apenas controlar fluxo procedural, cabendo exclusivamente ao SQL externo executar INSERT, UPDATE e DELETE.",
+      "O uso de COMMIT dentro de qualquer procedure PL/SQL é sempre recomendado para garantir atomicidade, pois impede que erros posteriores da aplicação desfaçam alterações já validadas no mesmo contexto transacional.",
+      "O tratamento de exceções em PL/SQL desfaz automaticamente todas as alterações realizadas no bloco, mesmo sem comando explícito de ROLLBACK, pois toda exceção provoca reversão integral da sessão corrente.",
+      "Uma transação autônoma pode ser utilizada em PL/SQL para registrar informações de auditoria com controle transacional independente da transação chamadora, mas seu uso exige cautela para não comprometer consistência lógica, rastreabilidade e semântica esperada da operação principal."
+    ],
+    "correct_index": 3,
+    "explanation": "Transações autônomas têm controle transacional independente, permitindo preservar registros de auditoria mesmo após rollback da transação principal. PL/SQL admite DML; commits indiscriminados podem quebrar atomicidade; exceções não implicam necessariamente reversão integral da sessão. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q027",
+    "subject": "banco_dados",
+    "topic_key": "b4c8076f-c0cf-0a19-ded0-2dbdd68522f4",
+    "prompt": "Em um ambiente corporativo que utiliza Oracle Database e Microsoft SQL Server, a equipe de administração de dados avaliou a migração de rotinas armazenadas entre os dois SGBDs. Analise as sentenças. I — Rotinas escritas em Oracle PL/SQL podem ser executadas diretamente no Microsoft SQL Server, pois PL/SQL e Transact-SQL são implementações equivalentes do padrão SQL/PSM, diferindo apenas na nomenclatura de comandos de criação de objetos. PORQUE II — Oracle Database e Microsoft SQL Server são SGBDs relacionais que suportam objetos programáveis no banco de dados, como procedimentos armazenados, funções, gatilhos e mecanismos de controle transacional, mas possuem dialetos, tipos, funções internas, tratamento de exceções e particularidades semânticas próprias.",
+    "options": [
+      "As duas sentenças são verdadeiras, e a segunda é uma justificativa correta da primeira.",
+      "As duas sentenças são verdadeiras, mas a segunda não é uma justificativa correta da primeira.",
+      "A primeira sentença é verdadeira, e a segunda, falsa.",
+      "A primeira sentença é falsa, e a segunda, verdadeira."
+    ],
+    "correct_index": 3,
+    "explanation": "PL/SQL e T-SQL possuem diferenças de sintaxe e semântica que impedem execução direta geral de rotinas de um SGBD no outro. Ambos suportam objetos programáveis, mas a migração exige análise e adaptação. I é falsa e II é verdadeira. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q032",
+    "subject": "engenharia_software",
+    "topic_key": "b4f7a31e-3aa0-7cee-8d7b-ab0881fe2844",
+    "prompt": "Em um projeto de modernização de um sistema institucional, a equipe de TI recebeu demandas de diferentes áreas usuárias. Parte das solicitações descrevia funcionalidades esperadas, como emissão de relatórios parametrizados e integração com serviços externos, enquanto outra parte descrevia restrições, como tempo máximo de resposta, rastreabilidade das operações, disponibilidade mínima e compatibilidade com determinados navegadores. Durante a revisão do plano de qualidade, discutiu-se a diferença entre verificar se os artefatos foram construídos conforme as especificações e validar se o produto atende às necessidades reais dos usuários. Assinale a alternativa correta.",
+    "options": [
+      "Requisitos funcionais descrevem serviços ou comportamentos esperados do sistema, enquanto requisitos não funcionais expressam restrições ou atributos de qualidade. Já a verificação avalia conformidade com especificações e artefatos definidos, ao passo que validação avalia adequação do produto às necessidades e ao uso pretendido.",
+      "Requisitos não funcionais correspondem apenas a regras de interface gráfica, enquanto requisitos funcionais abrangem exclusivamente desempenho, disponibilidade, segurança e compatibilidade operacional.",
+      "Verificação e validação são atividades equivalentes, ambas realizadas somente após a implantação em produção, sendo incorreto aplicá-las a modelos, protótipos, casos de uso, código-fonte ou casos de teste.",
+      "Testes de software substituem a análise de requisitos, pois defeitos de interpretação das necessidades dos usuários podem ser integralmente corrigidos por testes unitários automatizados ao final do desenvolvimento."
+    ],
+    "correct_index": 0,
+    "explanation": "Requisitos funcionais descrevem comportamentos; não funcionais incluem restrições e qualidades. Verificação analisa conformidade com especificações, validação analisa adequação às necessidades. Testes não substituem análise de requisitos, e verificação e validação podem ocorrer antes da implantação. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q033",
+    "subject": "engenharia_software",
+    "topic_key": "612981d2-cb8e-8527-f57b-61669e272f91",
+    "prompt": "Em um projeto de substituição de um sistema legado, a equipe de análise decidiu utilizar UML para documentar diferentes perspectivas do sistema. Analise: I — A UML não define um único diagrama capaz de representar integralmente todos os aspectos de um sistema de software, de modo que diferentes tipos de diagramas podem ser empregados para modelar perspectivas estruturais e comportamentais distintas do sistema. PORQUE II — O diagrama de classes é classificado como diagrama comportamental, pois seu objetivo principal é representar a ordem temporal das mensagens trocadas entre objetos durante a execução de um cenário de uso.",
+    "options": [
+      "As duas sentenças são verdadeiras, e a segunda é uma justificativa correta da primeira.",
+      "As duas sentenças são verdadeiras, mas a segunda não é uma justificativa correta da primeira.",
+      "A primeira sentença é verdadeira, e a segunda, falsa.",
+      "A primeira sentença é falsa, e a segunda, verdadeira."
+    ],
+    "correct_index": 2,
+    "explanation": "A UML oferece diferentes diagramas para perspectivas distintas, tornando I verdadeira. Diagrama de classes representa estrutura estática; a sequência temporal de mensagens é característica do diagrama de sequência. II é falsa. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q034",
+    "subject": "engenharia_software",
+    "topic_key": "7425d7d1-4c38-664f-3ade-6a1df232ff55",
+    "prompt": "Em uma equipe responsável por evoluir uma aplicação corporativa crítica, foram adotadas práticas de Scrum, XP, Domain-Driven Design, Test-Driven Development, testes automatizados com NUnit e versionamento de código-fonte. Analise: I — Em ferramentas de teste como NUnit, testes unitários substituem a necessidade de versionamento de código-fonte, pois a rastreabilidade das alterações passa a ser garantida exclusivamente pelo histórico de execução dos testes. II — Em TDD, a sequência clássica envolve escrever inicialmente um teste automatizado que falha, implementar o código mínimo para fazê-lo passar e, em seguida, refatorar preservando o comportamento verificado pelos testes. III — No Domain-Driven Design, a adoção de uma linguagem ubíqua dispensa a delimitação de bounded contexts, pois um único vocabulário de domínio deve ser compartilhado integralmente por todos os módulos, subsistemas e equipes da organização. IV — No Scrum, o incremento produzido ao final de uma Sprint deve estar potencialmente utilizável quando atende à Definition of Done, mas isso não significa que cada incremento precise ser obrigatoriamente implantado em produção ao término de toda Sprint. Estão corretas apenas:",
+    "options": [
+      "I e III.",
+      "I e IV.",
+      "II e III.",
+      "II e IV."
+    ],
+    "correct_index": 3,
+    "explanation": "II descreve o ciclo red-green-refactor do TDD. IV distingue incremento utilizável de obrigação de implantação em produção. I é falsa porque testes não substituem versionamento, e III é falsa porque a linguagem ubíqua é contextualizada nos bounded contexts. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q037",
+    "subject": "banco_dados",
+    "topic_key": "d7c317ca-03db-2caa-3d31-71864826d370",
+    "prompt": "Em uma organização que pretende consolidar indicadores gerenciais de áreas distintas, a equipe de TI avaliou a criação de um Data Warehouse corporativo, com Data Marts temáticos para áreas específicas. Analise: I — Em uma arquitetura de Business Intelligence, um Data Warehouse deve substituir integralmente os sistemas transacionais da organização ao registrar operações diárias com alto volume de inserções, atualizações e exclusões em tempo real. PORQUE II — Em modelagem dimensional, tabelas fato armazenam exclusivamente descrições textuais de entidades de negócio, enquanto tabelas dimensão concentram medidas quantitativas, chaves de transações e valores numéricos agregáveis utilizados nas consultas OLAP.",
+    "options": [
+      "As duas sentenças são verdadeiras, mas a segunda não é uma justificativa correta da primeira.",
+      "A primeira sentença é verdadeira, e a segunda, falsa.",
+      "A primeira sentença é falsa, e a segunda, verdadeira.",
+      "Tanto a primeira sentença quanto a segunda são falsas."
+    ],
+    "correct_index": 3,
+    "explanation": "O data warehouse apoia análise e não substitui necessariamente os sistemas transacionais. Em modelagem dimensional, fatos geralmente concentram medidas e chaves das dimensões, enquanto dimensões descrevem o contexto analítico. As duas afirmações invertem os conceitos. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q038",
+    "subject": "banco_dados",
+    "topic_key": "d7c317ca-03db-2caa-3d31-71864826d370",
+    "prompt": "Em uma iniciativa de Business Intelligence, uma instituição consolidou dados provenientes de sistemas transacionais distintos para alimentar painéis gerenciais, análises OLAP e modelos exploratórios de descoberta de padrões. Analise: I — Em processos de ETL, a etapa de transformação pode envolver padronização de formatos, tratamento de valores ausentes, remoção de duplicações, conversão de tipos, aplicação de regras de negócio e conformidade entre dimensões oriundas de fontes distintas. II — A qualidade dos dados em ambientes analíticos depende exclusivamente da ferramenta de visualização utilizada, pois inconsistências de origem, duplicidades, ausência de chaves de integração e divergências semânticas são corrigidas automaticamente durante a renderização dos dashboards. III — Técnicas de Data Mining podem ser utilizadas para identificar padrões, associações, agrupamentos, classificações ou tendências em grandes conjuntos de dados, mas seus resultados exigem interpretação crítica, validação e atenção a vieses, qualidade da amostra e pertinência do modelo. IV — A carga incremental em um Data Warehouse elimina a necessidade de controle temporal dos dados, pois qualquer alteração em sistemas de origem deve sobrescrever integralmente os registros históricos para preservar apenas o estado atual das informações. Estão corretas apenas:",
+    "options": [
+      "I e II.",
+      "I e III.",
+      "I e IV.",
+      "II e III."
+    ],
+    "correct_index": 1,
+    "explanation": "I e III descrevem corretamente transformação de dados e mineração de dados com validação crítica. II é falsa porque visualização não corrige automaticamente problemas de origem. IV é falsa porque cargas incrementais podem preservar histórico e precisam de controle temporal. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q039",
+    "subject": "governanca_ti",
+    "topic_key": "044aa6ca-f807-c2b6-4940-c3077eeb3e04",
+    "prompt": "Em uma organização pública, a área de TI pretende melhorar seus processos de governança, gestão de serviços e maturidade de desenvolvimento. A auditoria interna apontou ausência de alinhamento claro entre objetivos de TI e objetivos institucionais, baixa previsibilidade nos processos de desenvolvimento e manutenção de sistemas e tratamento pouco estruturado de incidentes, mudanças, níveis de serviço e continuidade. A organização discute o emprego de COBIT, CMMI e ITIL. Assinale corretamente:",
+    "options": [
+      "O COBIT é mais adequado para estruturar processos de desenvolvimento de software em níveis de maturidade, enquanto o CMMI orienta prioritariamente a gestão de incidentes e mudanças em serviços de TI, e a ITIL é voltada à definição de objetivos de governança corporativa e métricas de alinhamento estratégico.",
+      "O COBIT, o CMMI e a ITIL possuem foco equivalente em governança corporativa de TI, diferindo apenas na terminologia utilizada para descrever processos, práticas e níveis de maturidade organizacional.",
+      "O COBIT pode apoiar o alinhamento entre objetivos institucionais e objetivos de TI, enquanto o CMMI pode orientar a melhoria da maturidade e capacidade de processos, e a ITIL organiza práticas de gestão de serviços, como incidentes, mudanças, níveis de serviço e continuidade.",
+      "A ITIL é o modelo mais apropriado para medir maturidade de processos de desenvolvimento, enquanto o COBIT define práticas operacionais detalhadas de atendimento e suporte, e o CMMI substitui a governança de TI ao estabelecer diretamente metas estratégicas institucionais."
+    ],
+    "correct_index": 2,
+    "explanation": "COBIT trata da governança e gestão de informação e tecnologia; CMMI apoia melhoria e maturidade de processos; ITIL fornece práticas de gestão de serviços. Os modelos são complementares, não equivalentes nem intercambiáveis. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-015-P01-Q040",
+    "subject": "gestao_projetos",
+    "topic_key": "07ee9a8f-7b2d-a1bf-6c6a-6dbbf2e3a47d",
+    "prompt": "Uma instituição iniciou um programa de modernização administrativa envolvendo revisão de processos, implantação de workflow, organização documental em solução de ECM, prototipação de sistemas, análise funcional e gerenciamento formal do projeto. Durante o planejamento, a equipe decidiu diferenciar atividades de gestão do projeto, gestão de processos de negócio e gestão de conteúdo corporativo. É correto afirmar que:",
+    "options": [
+      "O PMBOK é utilizado para modelar e automatizar diretamente processos de negócio, enquanto o BPM define práticas para gerenciar documentos corporativos e metadados, o workflow concentra-se na estimativa de custos e cronograma, e o ECM descreve grupos de processos de gerenciamento de projetos.",
+      "O ECM e o BPM são equivalentes quando aplicados à transformação digital, pois ambos têm como finalidade principal controlar cronograma, riscos, custos e partes interessadas. Já workflow e PMBOK diferem apenas por utilizarem notações distintas para representar documentos.",
+      "O workflow corresponde à modelagem estratégica de processos de ponta a ponta, enquanto o BPM limita-se à execução automatizada de tarefas previamente cadastradas, o ECM define os critérios de aceite dos requisitos funcionais, e o PMBOK substitui a prototipação durante a análise funcional.",
+      "O BPM trata da análise, modelagem, monitoramento e melhoria de processos de negócio, enquanto o workflow pode automatizar ou coordenar fluxos de atividades, o ECM apoia a gestão de conteúdos, documentos, metadados e ciclo de vida da informação, e o PMBOK organiza práticas de gerenciamento de projetos, como escopo, prazo, custos, riscos, qualidade e partes interessadas."
+    ],
+    "correct_index": 3,
+    "explanation": "BPM envolve o ciclo de gestão de processos; workflow coordena atividades; ECM gere conteúdo corporativo; PMBOK sistematiza conhecimentos de gerenciamento de projetos. As demais alternativas trocam essas responsabilidades ou equiparam conceitos distintos. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q021",
+    "subject": "arquitetura_computadores",
+    "topic_key": "94de1074-c532-86e3-87c2-1b23b7688488",
+    "prompt": "Em relação à arquitetura de computadores e às características dos dispositivos de armazenamento e memória, analise: I — A memória Cache é uma pequena quantidade de memória estática de alta velocidade que visa reduzir o tempo médio de acesso aos dados armazenados na memória principal, otimizando o desempenho do processador. II — Os SSDs utilizam memória flash e oferecem velocidades de leitura e escrita superiores às dos discos rígidos convencionais HDDs. III — A memória ROM é uma memória de acesso aleatório utilizada primordialmente para o armazenamento de dados temporários e arquivos de mídia do usuário. Estão corretas apenas:",
+    "options": [
+      "I e III.",
+      "II e III.",
+      "I e II.",
+      "III."
+    ],
+    "correct_index": 2,
+    "explanation": "I é correta para caches de processador típicas, usualmente baseadas em SRAM. II descreve a vantagem usual dos SSDs de memória flash em relação aos HDDs convencionais. III é falsa: ROM não se destina a armazenar temporariamente dados de usuário. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q022",
+    "subject": "seguranca_informacao",
+    "topic_key": "3af42109-8db5-bade-140e-e7624eafc4f3",
+    "prompt": "A Segurança da Informação baseia-se em diretrizes que visam proteger o valor estratégico dos dados. Sobre as ferramentas e práticas de segurança, determine V ou F: I — O Firewall de rede atua primordialmente no controle do fluxo de tráfego entre diferentes zonas de segurança, não sendo sua função nativa a gestão de processos ou a execução de binários na memória RAM do endpoint. II — Além da detecção por assinaturas de malwares conhecidos, as soluções de Antivírus modernas utilizam análise comportamental para identificar atividades suspeitas de arquivos ainda não catalogados. III — O Múltiplo Fator de Autenticação MFA reforça a segurança ao combinar diferentes categorias de credenciais, como algo que o usuário sabe (senha), algo que ele possui (token) ou algo que ele é (biometria). IV — A detecção por assinatura em sistemas antivírus é uma medida de proteção exaustiva que garante a segurança do sistema contra ataques de exploração de vulnerabilidades desconhecidas (zero-day).",
+    "options": [
+      "V – V – V – F.",
+      "F – F – F – V.",
+      "F – V – F – V.",
+      "V – V – F – F."
+    ],
+    "correct_index": 0,
+    "explanation": "Firewalls controlam tráfego; antivírus podem combinar assinaturas e análise comportamental; MFA combina fatores de categorias diferentes. As três primeiras são verdadeiras. Assinaturas não garantem proteção contra ameaças desconhecidas, tornando IV falsa. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q023",
+    "subject": "redes",
+    "topic_key": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+    "prompt": "Na topologia em __________, todos os nós são conectados a um segmento de transmissão comum, onde o uso de terminadores nas extremidades é obrigatório. Na topologia em __________, cada estação de trabalho é conectada a um nó central (como um switch), que gerencia a comunicação. Na topologia em __________, os dispositivos são conectados em série, formando um circuito fechado onde cada nó atua como um repetidor. Já na topologia em __________, os dispositivos são conectados de forma redundante entre si, permitindo que os dados sigam por múltiplos caminhos até o destino. A alternativa que preenche corretamente as lacunas é:",
+    "options": [
+      "Estrela – Barramento – Malha – Anel.",
+      "Barramento – Estrela – Anel – Malha.",
+      "Anel – Estrela – Barramento – Malha.",
+      "Barramento – Malha – Estrela – Anel."
+    ],
+    "correct_index": 1,
+    "explanation": "O barramento clássico usa meio compartilhado; estrela usa nó central; anel forma circuito fechado; malha oferece enlaces redundantes. Os demais arranjos trocam pelo menos duas topologias. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q024",
+    "subject": "sistemas_operacionais",
+    "topic_key": "b48b7e28-0010-4d7b-ffa4-e6415bd3366a",
+    "prompt": "Em relação às características, licenciamento e operação dos sistemas operacionais Windows e GNU/Linux (como a distribuição Ubuntu), analise: I — O ambiente gráfico GNOME é um software de terceiros não suportado oficialmente pelo Ubuntu Linux, devendo ser instalado como uma emulação de interface para que o sistema suporte o uso de mouse. II — Ambos os sistemas operacionais são multitarefa preemptivos, o que permite ao kernel interromper um processo em execução para alocar o processador a outra tarefa, garantindo o compartilhamento de recursos. III — O Windows utiliza um kernel híbrido e possui um modelo de licenciamento proprietário, sendo desenvolvido e comercializado pela Microsoft. Estão corretas apenas:",
+    "options": [
+      "II.",
+      "III.",
+      "I e II.",
+      "II e III."
+    ],
+    "correct_index": 3,
+    "explanation": "Ubuntu Desktop adota GNOME como ambiente padrão em suas edições atuais; I é falsa. Windows e Linux possuem multitarefa preemptiva, e o Windows usa kernel híbrido e licenciamento proprietário. II e III são verdadeiras. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q028",
+    "subject": "informatica",
+    "topic_key": "dec85a61-08fd-e29b-8e79-5b05fc69c494",
+    "prompt": "Um administrador de sistemas precisa abrir rapidamente o Gerenciador de Tarefas do Windows para analisar o consumo de recursos de um processo que não está respondendo, utilizando apenas o teclado. Nesse caso, a combinação de teclas que executa essa ação diretamente, sem a necessidade de navegar por telas intermediárias, é:",
+    "options": [
+      "Win + R",
+      "Ctrl + Shift + Esc",
+      "Alt + Tab",
+      "Win + E"
+    ],
+    "correct_index": 1,
+    "explanation": "Ctrl + Shift + Esc abre diretamente o Gerenciador de Tarefas. Win + R abre Executar; Alt + Tab alterna janelas; Win + E abre o Explorador de Arquivos. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q031",
+    "subject": "sistemas_operacionais",
+    "topic_key": "0072431f-8b42-eda8-9191-b4e615aee975",
+    "prompt": "Durante a manutenção de um laboratório, um Técnico observou que algumas estações apresentavam lentidão ao alternar entre múltiplos aplicativos, especialmente quando havia navegador, suíte de escritório e software de atualização em execução simultânea. A análise indicou uso elevado de memória, acesso frequente ao disco e aumento perceptível no tempo de resposta, embora o processador não permanecesse constantemente em uso máximo. Considerando a arquitetura e o funcionamento de microcomputadores, a alternativa que apresenta uma solução corretamente adequada para o caso é:",
+    "options": [
+      "A ampliação da memória RAM reduz o uso recorrente de paginação em disco, desde que a lentidão esteja relacionada à insuficiência de memória principal durante a execução simultânea de processos.",
+      "A substituição do barramento SATA por uma interface USB externa elimina a necessidade de memória principal, pois os dados passam a ser processados diretamente no dispositivo de armazenamento.",
+      "A troca da placa de vídeo é a medida prioritária em qualquer lentidão associada à alternância entre aplicativos, uma vez que todo processo em segundo plano depende da GPU para acessar arquivos temporários.",
+      "A ampliação da capacidade total do disco rígido corrige automaticamente a lentidão por falta de memória, pois espaço livre e memória volátil exercem a mesma função durante a execução dos programas."
+    ],
+    "correct_index": 0,
+    "explanation": "Quando a RAM é insuficiente, paginação recorrente pode reduzir o desempenho. Aumentar RAM pode reduzir esse gargalo. Interfaces de disco e armazenamento não substituem memória principal, e GPU não é prioritária em todo problema de paginação. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q032",
+    "subject": "informatica",
+    "topic_key": "b950200b-34af-5ac0-0f4b-59634f90809b",
+    "prompt": "Em uma rotina de manutenção, um Técnico recebeu três microcomputadores com queixas semelhantes de baixo desempenho. Em um deles, o sistema reconhecia toda a memória instalada, mas operava em frequência inferior à especificada pelo módulo. Em outro, o disco rígido apresentava ruídos mecânicos intermitentes e aumento no tempo de inicialização. No terceiro, uma placa de expansão recém-instalada não era reconhecida pelo sistema operacional, embora estivesse fisicamente encaixada no slot. É correto afirmar que:",
+    "options": [
+      "A frequência inferior da memória indica defeito no módulo sempre que a capacidade total é reconhecida. Os ruídos do disco rígido costumam ser corrigidos por reinstalação do sistema operacional. A placa de expansão fisicamente encaixada deve ser reconhecida automaticamente, salvo quando houver falha no monitor.",
+      "A frequência da memória deve ser ajustada apenas pelo sistema operacional após a instalação dos drivers. Os ruídos mecânicos do disco rígido indicam fragmentação severa de arquivos. A placa de expansão não reconhecida deve ser tratada inicialmente como falha de associação de extensão de arquivo.",
+      "A memória operando abaixo da frequência nominal revela incompatibilidade definitiva com a placa-mãe. O disco rígido com ruídos deve ser formatado antes de qualquer avaliação física. A placa de expansão não reconhecida deve ser substituída imediatamente, pois o encaixe físico elimina hipóteses de firmware ou driver.",
+      "A frequência da memória pode estar limitada por parâmetros da placa-mãe, do processador ou do firmware. Os ruídos no disco rígido exigem investigação de possível falha física. A placa de expansão não reconhecida demanda verificação de compatibilidade do slot, alimentação, firmware e drivers."
+    ],
+    "correct_index": 3,
+    "explanation": "Cada sintoma tem diversas causas possíveis. Frequência de RAM pode ser limitada pelo controlador ou configuração; ruídos mecânicos podem indicar falha física, exigindo cautela com os dados; a detecção de placa depende de compatibilidade, energia, firmware e drivers. Não se conclui defeito definitivo apenas pelo sintoma. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q033",
+    "subject": "arquitetura_computadores",
+    "topic_key": "1bc0186a-7aae-1267-3121-2ce284939b01",
+    "prompt": "Durante a manutenção de um microcomputador, o Técnico observou que o equipamento ligava, exibia vídeo, permitia acesso ao firmware UEFI e concluía a etapa inicial de verificação de hardware. Apesar disso, o sistema operacional não era carregado. Analise: I — Em um microcomputador que conclui a verificação inicial de hardware, mas não carrega o sistema operacional, é tecnicamente adequado verificar a ordem de inicialização, a detecção do disco no firmware, o modo de operação do controlador de armazenamento e a integridade dos arquivos ou registros de boot antes de atribuir a falha diretamente à placa-mãe. PORQUE II — O POST executado durante a inicialização valida a estrutura lógica do sistema de arquivos, corrige automaticamente falhas no carregador de boot e restaura registros de inicialização corrompidos em instalações Windows e Linux.",
+    "options": [
+      "As duas sentenças são verdadeiras, e a segunda é uma justificativa correta da primeira.",
+      "As duas sentenças são verdadeiras, mas a segunda não é uma justificativa correta da primeira.",
+      "A primeira sentença é verdadeira, e a segunda, falsa.",
+      "A primeira sentença é falsa, e a segunda, verdadeira."
+    ],
+    "correct_index": 2,
+    "explanation": "A verificação de disco, configuração de inicialização e carregador de boot é adequada ao caso, tornando I verdadeira. POST realiza verificações iniciais de hardware, não repara automaticamente sistemas de arquivos ou carregadores de boot. II é falsa. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q034",
+    "subject": "arquitetura_computadores",
+    "topic_key": "1bc0186a-7aae-1267-3121-2ce284939b01",
+    "prompt": "Em um setor administrativo, usuários relatam falhas recorrentes em dispositivos de entrada e saída. Um scanner USB é reconhecido pelo sistema, mas o aplicativo de digitalização não localiza o equipamento. Uma impressora de rede aparece instalada, porém os trabalhos ficam retidos na fila. Em outro computador, um teclado funciona durante o acesso ao firmware, mas deixa de responder após o carregamento do sistema operacional. Analise: I — Quando um scanner é reconhecido pelo sistema operacional, mas não aparece no aplicativo de digitalização, a investigação deve considerar driver, serviço de aquisição de imagem, compatibilidade do software e permissões de acesso ao dispositivo. II — Quando trabalhos ficam retidos na fila de uma impressora de rede, a causa deve ser atribuída prioritariamente ao cabo USB local, pois impressoras em rede dependem desse cabo para receber trabalhos enviados por outros computadores. III — Quando um teclado funciona no firmware, mas deixa de responder após o carregamento do sistema operacional, a hipótese de falha física deve ser descartada de forma definitiva, pois o funcionamento anterior comprova compatibilidade plena com qualquer driver instalado. IV — Em falhas de impressão, é tecnicamente adequado verificar spooler, driver, porta configurada, endereço IP da impressora, conectividade de rede e estado operacional do equipamento antes de substituir o periférico. Estão corretas apenas:",
+    "options": [
+      "I e II.",
+      "I e III.",
+      "I e IV.",
+      "II e III."
+    ],
+    "correct_index": 2,
+    "explanation": "I e IV propõem diagnósticos que consideram software, configuração e conectividade. II é falsa porque uma impressora de rede não depende obrigatoriamente de cabo USB local. III é falsa porque funcionamento no firmware não garante compatibilidade com todos os drivers nem exclui toda falha física. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q036",
+    "subject": "sistemas_operacionais",
+    "topic_key": "1e0469f4-e465-1b86-92c9-f00ee4552812",
+    "prompt": "Após a instalação do Linux Ubuntu em uma estação de trabalho, o Técnico observou três situações. Um usuário comum não conseguia gravar arquivos em um diretório utilizado por outro setor. A instalação de um pacote pela ferramenta de gerenciamento apresentava erro relacionado ao repositório configurado. Além disso, um serviço necessário para a aplicação interna não era iniciado automaticamente após a reinicialização do sistema. Assinale a abordagem correta.",
+    "options": [
+      "A gravação no diretório deve ser corrigida apenas com a troca do nome do usuário. O erro no repositório indica falha física no disco. O serviço que não inicia automaticamente deve ser tratado pela reinstalação completa do ambiente gráfico.",
+      "A permissão de gravação deve ser analisada com base em proprietário, grupo e permissões do diretório. O erro de instalação pode exigir verificação das fontes de pacotes, conectividade e atualização dos índices. O serviço deve ser verificado quanto ao estado, habilitação na inicialização e registros de log.",
+      "A falha de gravação em diretório compartilhado deve ser resolvida com a alteração da resolução de tela. O erro no repositório decorre necessariamente de incompatibilidade do teclado. O serviço que não inicia deve ser corrigido com a troca do navegador padrão do sistema.",
+      "A permissão de gravação depende exclusivamente da senha do usuário no momento do login. O erro no repositório deve ser ignorado quando há acesso à internet pelo navegador. O serviço interno deve iniciar automaticamente sempre que o pacote estiver instalado, sem necessidade de habilitação ou análise de logs."
+    ],
+    "correct_index": 1,
+    "explanation": "Permissões dependem de propriedade, grupos e modos de acesso; repositórios dependem de fontes, rede e índices; serviços podem precisar de habilitação e diagnóstico pelos logs. As demais alternativas apontam fatores alheios ou conclusões automáticas indevidas. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q038",
+    "subject": "redes",
+    "topic_key": "9f08ca2e-2ff3-5c62-e496-6aa71b2bc254",
+    "prompt": "Em uma repartição, os computadores de um setor foram conectados por cabos de par trançado a um switch central. Todos os equipamentos pertencem à mesma VLAN e utilizam endereçamento IP da mesma rede lógica. É correto afirmar que:",
+    "options": [
+      "A ligação dos computadores ao switch caracteriza topologia física em anel. A comunicação lógica depende da passagem sequencial de um token entre as estações. Nessa configuração, a VLAN define a ordem de transmissão e impede que quadros de broadcast circulem pela rede local.",
+      "A ligação dos computadores ao switch caracteriza topologia física em estrela. A comunicação lógica opera como repetição simultânea para todas as portas, de forma semelhante a um hub. Nessa configuração, cada transmissão unicast ocupa todos os enlaces e mantém um único domínio de colisão para o setor.",
+      "A ligação dos computadores ao switch caracteriza topologia física em malha. A comutação Ethernet utiliza DNS para decidir a porta de saída dos quadros. Nessa configuração, a segmentação por VLAN substitui o endereçamento MAC e elimina a necessidade de análise de broadcasts.",
+      "A ligação dos computadores ao switch caracteriza topologia física em estrela. A comutação Ethernet encaminha quadros com base em endereços MAC aprendidos pelo switch. Nessa configuração, portas distintas reduzem colisões entre enlaces, enquanto os broadcasts continuam alcançando os hosts da mesma VLAN."
+    ],
+    "correct_index": 3,
+    "explanation": "A disposição é estrela. Switches aprendem MACs e encaminham quadros conforme a tabela de comutação; a VLAN delimita o domínio de broadcast. Hubs, tokens e DNS não descrevem essa função de comutação. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-049-P01-Q039",
+    "subject": "redes",
+    "topic_key": "e4789204-25f1-f33a-9111-1862bd9fd5b7",
+    "prompt": "Em uma rede administrativa baseada em TCP/IP, alguns computadores recebem endereços na faixa 169.254.x.x, outros acessam servidores internos pelo endereço IP, mas não pelo nome; além disso, uma aplicação legada ainda depende da resolução de nomes NetBIOS. Analise: I — Um endereço 169.254.x.x indica que o computador recebeu configuração válida do servidor DNS, mas ainda não obteve resposta do gateway padrão para tráfego HTTP. II — O DNS é utilizado para resolução de nomes em endereços IP. Uma falha nesse serviço pode impedir o acesso por nome mesmo quando a comunicação direta por endereço IP permanece funcional. III — O DHCP pode fornecer automaticamente endereço IP, máscara de sub-rede, gateway padrão e servidores DNS aos clientes, utilizando concessões de configuração por tempo determinado. IV — O WINS tem a função de encaminhar pacotes entre redes IP distintas. Em ambientes com aplicações legadas, ele substitui o roteador quando há falha no gateway padrão. Estão corretas apenas:",
+    "options": [
+      "I e II.",
+      "I e III.",
+      "I e IV.",
+      "II e III."
+    ],
+    "correct_index": 3,
+    "explanation": "169.254.0.0/16 é faixa IPv4 link-local e pode ser usada quando DHCP não está disponível, não comprovando configuração DNS válida. DNS resolve nomes e DHCP distribui configurações de rede; WINS resolve nomes NetBIOS e não substitui roteadores. II e III são corretas. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q024",
+    "subject": "pedagogia",
+    "topic_key": "3504acae-488f-8fd3-8d85-33437fd405ac",
+    "prompt": "O Referencial Curricular Nacional para a Educação Infantil (RCNEI) organiza o trabalho pedagógico em âmbitos de experiência, sendo eles:",
+    "options": [
+      "Linguagem oral e escrita; Matemática; Ciências Naturais; História e Geografia.",
+      "Formação Pessoal e Social; Conhecimento de Mundo.",
+      "Artes Visuais; Música; Movimento; Natureza e Sociedade.",
+      "Identidade e Autonomia; Linguagens; Matemática; Natureza."
+    ],
+    "correct_index": 1,
+    "explanation": "O RCNEI de 1998 organiza o trabalho em dois âmbitos: Formação Pessoal e Social e Conhecimento de Mundo. As demais opções enumeram eixos, conteúdos ou agrupamentos que não correspondem a esses dois âmbitos. Trata-se da estrutura histórica do RCNEI, não da organização da BNCC. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q027",
+    "subject": "pedagogia",
+    "topic_key": "324b0005-647c-952f-61d9-7f3605870ba3",
+    "prompt": "O processo de formação de conceitos, conforme estudado por Vygotsky, envolve três estágios fundamentais. O estágio em que a criança agrupa objetos com base em atributos concretos e variáveis, formando \"complexos\", é denominado como:",
+    "options": [
+      "Pensamento por conceitos abstratos.",
+      "Pensamento por complexos.",
+      "Sincretismo primário.",
+      "Inteligência sensório-motora."
+    ],
+    "correct_index": 1,
+    "explanation": "O pensamento por complexos agrupa objetos por vínculos concretos e variáveis, antes da formação conceitual abstrata. Sincretismo remete a agrupamentos iniciais menos organizados; inteligência sensório-motora pertence à teoria de Piaget. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q028",
+    "subject": "pedagogia",
+    "topic_key": "dc8e73b3-4731-892b-0317-08f7da3d30c2",
+    "prompt": "A avaliação da aprendizagem como processo contínuo e formativo, na perspectiva do Ensino Fundamental I, caracteriza-se por:",
+    "options": [
+      "Realizar provas bimestrais como único instrumento de verificação da aprendizagem.",
+      "Classificar os alunos em níveis de desempenho para definir aprovação ou reprovação.",
+      "Acompanhar o percurso de desenvolvimento do aluno por meio de observações, registros e devolutivas, com o objetivo de reorientar a prática pedagógica e promover a aprendizagem.",
+      "Padronizar instrumentos avaliativos para toda a rede de ensino, sem considerar as especificidades da turma."
+    ],
+    "correct_index": 2,
+    "explanation": "Avaliação formativa acompanha a aprendizagem e informa ajustes de ensino por meio de evidências e devolutivas. Não se limita a provas periódicas, classificação ou padronização indiferente ao contexto. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q029",
+    "subject": "pedagogia",
+    "topic_key": "3504acae-488f-8fd3-8d85-33437fd405ac",
+    "prompt": "A prática educativa interdisciplinar no Ensino Fundamental I pressupõe que:",
+    "options": [
+      "A integração entre diferentes áreas do conhecimento em torno de um tema ou problema, superando a fragmentação disciplinar e promovendo uma compreensão mais ampla da realidade.",
+      "A eliminação das disciplinas escolares em favor de um currículo único e indiferenciado.",
+      "O ensino separado de cada disciplina em horários estanques, sem qualquer relação entre os conteúdos.",
+      "A centralidade de uma única disciplina como eixo organizador do currículo."
+    ],
+    "correct_index": 0,
+    "explanation": "Interdisciplinaridade articula contribuições de diferentes áreas para compreender questões comuns. Não exige abolir disciplinas, isolá-las ou subordinar toda aprendizagem a uma única área. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q030",
+    "subject": "didatica",
+    "topic_key": "b2fcea44-41ca-df1d-fc7d-1b49a1c2ce30",
+    "prompt": "Dentre os métodos de alfabetização, destacam-se os métodos sintéticos (que partem das unidades menores para o todo) e os métodos analíticos (que partem do todo para as partes). Assinale a alternativa que apresenta um método de abordagem analítica:",
+    "options": [
+      "Método fônico — parte dos sons das letras para formar sílabas e palavras.",
+      "Método silábico — parte das sílabas para a formação de palavras.",
+      "Método global ou de palavração — parte de palavras ou frases completas para, posteriormente, analisar suas unidades menores.",
+      "Método alfabético — parte da memorização do nome das letras."
+    ],
+    "correct_index": 2,
+    "explanation": "Métodos analíticos partem de unidades significativas maiores para analisar seus componentes. Métodos fônico, silábico e alfabético são classificados como sintéticos no enquadramento da questão. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q031",
+    "subject": "didatica",
+    "topic_key": "b2fcea44-41ca-df1d-fc7d-1b49a1c2ce30",
+    "prompt": "Célestin Freinet, educador francês, propôs uma pedagogia voltada à cooperação, à livre expressão e ao trabalho com a realidade da criança. De acordo com as técnicas pedagógicas por ele desenvolvidas, destaca-se:",
+    "options": [
+      "O uso exclusivo de livros didáticos prontos e uniformes para toda a turma.",
+      "A aula expositiva como principal estratégia de ensino.",
+      "O texto livre, o jornal escolar e a aula-passeio como instrumentos que valorizam a expressão, a comunicação e a investigação da realidade pela criança.",
+      "A avaliação padronizada e classificatória como centro do processo educativo."
+    ],
+    "correct_index": 2,
+    "explanation": "Texto livre, jornal escolar e aula-passeio são técnicas associadas à pedagogia Freinet, centradas em cooperação e expressão. Ensino expositivo exclusivo, uniformização de livros e classificação não são suas técnicas centrais. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q032",
+    "subject": "pedagogia",
+    "topic_key": "2297ce61-b9a0-0608-3c55-0ce40601d912",
+    "prompt": "Jean-Jacques Rousseau, em sua obra Emílio ou Da Educação, defendia uma concepção de educação que:",
+    "options": [
+      "Priorizava a instrução formal e o acúmulo de conteúdos desde a mais tenra idade.",
+      "Considerava a criança como um \"adulto em miniatura\", devendo ser tratada como tal.",
+      "Propunha que a educação deveria seguir a natureza da criança, respeitando seus ritmos, interesses e fases de desenvolvimento, protegendo-a das influências corruptoras da sociedade.",
+      "Defendia a educação bancária e a transmissão vertical de conhecimentos."
+    ],
+    "correct_index": 2,
+    "explanation": "Rousseau propôs respeitar a especificidade da infância e o desenvolvimento natural, criticando a imposição prematura de convenções sociais. As demais opções contradizem sua proposta; educação bancária é conceito da crítica de Paulo Freire. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q035",
+    "subject": "psicologia_educacao",
+    "topic_key": "b66988b8-f4d7-a597-855d-ce18ca5deddb",
+    "prompt": "O desenvolvimento da linguagem oral na criança está diretamente relacionado:",
+    "options": [
+      "À maturação biológica dos órgãos fonadores, sem influência do meio social.",
+      "À imitação mecânica dos adultos, sem envolvimento de processos cognitivos.",
+      "Às interações sociais significativas, em que a criança é exposta à fala em contextos comunicativos reais, mediada por adultos e pares mais experientes.",
+      "Ao treino sistemático de fonemas isolados antes da aquisição vocabular."
+    ],
+    "correct_index": 2,
+    "explanation": "O desenvolvimento da linguagem envolve fatores biológicos, cognitivos e sociais, e as interações comunicativas significativas favorecem sua construção. Não decorre exclusivamente de maturação, imitação mecânica ou treinamento de fonemas isolados. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q038",
+    "subject": "pedagogia",
+    "topic_key": "324b0005-647c-952f-61d9-7f3605870ba3",
+    "prompt": "A criança e o número, segundo a epistemologia genética de Piaget, é um tema fundamental para a compreensão da construção do conhecimento matemático. Para Piaget, a noção de número pela criança:",
+    "options": [
+      "É inata e independe das experiências da criança com objetos e relações.",
+      "Decorre exclusivamente da memorização da sequência numérica falada.",
+      "Constrói-se a partir da síntese de duas operações lógicas: classificação (semelhanças) e seriação (diferenças), que a criança desenvolve por meio de suas ações sobre os objetos.",
+      "É adquirida passivamente pela repetição e cópia de numerais no caderno."
+    ],
+    "correct_index": 2,
+    "explanation": "Na teoria piagetiana, o conceito de número resulta da construção de relações lógico-matemáticas, articulando classificação e seriação. Não é simplesmente inato, memorizado ou copiado. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "CONSULPAM-PINDORAMA-2026-064-P01-Q040",
+    "subject": "didatica",
+    "topic_key": "b3e143a8-6546-fcc6-d6cc-70080cc2abd0",
+    "prompt": "A criança que provém de ambientes pouco estimuladores do ponto de vista cultural pode apresentar defasagens no desenvolvimento escolar. Nesse contexto, a atuação do Professor de Ensino Fundamental I deve:",
+    "options": [
+      "Responsabilizar a família pela defasagem e aguardar que ela se resolva espontaneamente.",
+      "Reduzir as expectativas em relação à aprendizagem dessa criança, considerando sua origem como fator determinante e imutável.",
+      "Oferecer mediação intencional e sistemática, ampliando o repertório cultural da criança por meio de experiências significativas, interações ricas e atividades que promovam a apropriação de conhecimentos diversos.",
+      "Encaminhar a criança imediatamente para avaliação psicológica e/ou neurológica, sem realizar qualquer intervenção pedagógica prévia."
+    ],
+    "correct_index": 2,
+    "explanation": "A resposta pedagógica adequada oferece oportunidades de aprendizagem, mediação e apoio, sem tratar a origem social como limite imutável. Não cabe culpabilizar famílias nem encaminhar automaticamente estudantes a avaliações clínicas. Gabarito: (C).",
+    "k": "C"
+  }
+]

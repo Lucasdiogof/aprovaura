@@ -1,0 +1,1 @@
+SELECT public.content_unpromote_batch('oficial:c137e-epe2024-administracao-rh');

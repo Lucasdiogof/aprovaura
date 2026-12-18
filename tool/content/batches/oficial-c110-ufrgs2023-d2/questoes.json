@@ -1,0 +1,834 @@
+[
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q016",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "A Terra é constantemente atingida por raios cósmicos, que chegam a alcançar energias da ordem de 10^20 eV (1 eV = 1 elétron-volt = 1,6 x 10^-19 J).\n\nAssinale a alternativa abaixo que melhor representa a velocidade com a qual uma bolinha de gude, de 5 gramas de massa, deve se mover para que sua energia cinética seja igual a 10^20 eV.",
+  "options": [
+   "2,5 m/s.",
+   "6,4 m/s.",
+   "80 m/s.",
+   "8,0 m/s.",
+   "64 m/s."
+  ],
+  "correct_index": 2,
+  "explanation": "A energia é 10^20 x 1,6 x 10^-19 = 16 J. Com m = 0,005 kg, Ec = (1/2) m v² dá v² = 2 x 16 / 0,005 = 6.400, logo v = 80 m/s. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q017",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "Um móvel desloca-se em linha reta com aceleração constante. Sua velocidade no instante t0 = 0 é não nula. Entre t0 = 0 e t1 = 5 segundos, o móvel percorre 100 metros. Entre t1 = 5 segundos e t2 = 8 segundos, o móvel percorre 100 metros adicionais.\n\nQual das alternativas abaixo representa corretamente, com algarismos até a primeira casa decimal, o módulo da aceleração desse móvel?",
+  "options": [
+   "2,1 m/s².",
+   "3,3 m/s².",
+   "3,7 m/s².",
+   "9,7 m/s².",
+   "7,6 m/s²."
+  ],
+  "correct_index": 1,
+  "explanation": "De 0 a 5 s: 100 = 5 v0 + 12,5 a. De 0 a 8 s (200 m): 200 = 8 v0 + 32 a. Da primeira, v0 = 20 − 2,5 a. Substituindo: 160 − 20 a + 32 a = 200, então 12 a = 40 e a ≈ 3,3 m/s². Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q018",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "[Figura/imagem transcrita em texto: um bloco de 6 kg apoiado sobre uma superfície plana horizontal, ligado por uma corda que passa por uma roldana na borda da superfície a um bloco de 4 kg suspenso verticalmente.]\n\nUm bloco de 6 kg desliza, sem atrito, sobre uma superfície plana horizontal, tracionado por um bloco de 4 kg que está suspenso por uma corda inextensível e de massa desprezível, que passa por uma roldana, conforme mostra a figura.\n\nDados: Use g = 10 m/s² (módulo da aceleração da gravidade). Considere a roldana sem massa e girando sem atrito.\n\nDe quanto é a força de tração na corda?",
+  "options": [
+   "24,0 N.",
+   "30,0 N.",
+   "20,0 N.",
+   "28,5 N.",
+   "14,5 N."
+  ],
+  "correct_index": 0,
+  "explanation": "Para o sistema, a = m2 g / (m1 + m2) = 40 / 10 = 4 m/s². No bloco de 6 kg, a única força horizontal é a tração: T = 6 x 4 = 24 N. Conferindo no bloco suspenso: 40 − T = 4 x 4, e T = 24 N. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q019",
+  "subject": "fisica",
+  "topic_key": "d5e1ef06-f2ba-f64d-02dc-1a7455fc306f",
+  "prompt": "Dídimo e Dimorfo são um par de asteroides que estão ligados gravitacionalmente, orbitando em torno de seu centro de massa. Recentemente, a NASA fez colidir contra Dimorfo a sonda Dart, em um experimento para testar a viabilidade de desviar a trajetória de asteroides potencialmente perigosos para nosso planeta. Como resultado do impacto, a sonda Dart aderiu à superfície de Dimorfo, que teve sua trajetória alterada.\n\nA respeito dessa colisão, considere as seguintes afirmações.\nI - A colisão foi inelástica.\nII - A trajetória de Dídimo também foi alterada pela colisão.\nIII - A trajetória do centro de massa do sistema binário original de asteroides foi alterada pela colisão.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "correct_index": 4,
+  "explanation": "I é verdadeira: a sonda aderiu a Dimorfo, característica de colisão perfeitamente inelástica. III é verdadeira: o impacto adiciona momento linear ao sistema, então o centro de massa do binário muda de trajetória. II também é verdadeira: como os dois asteroides estão ligados gravitacionalmente e orbitam o centro de massa, a mudança no movimento de Dimorfo e do centro de massa altera também a trajetória de Dídimo. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q021",
+  "subject": "fisica",
+  "topic_key": "6689b539-26ec-cbd2-3809-7bb4471e4d5d",
+  "prompt": "Sejam dois bastões, A e B, feitos de metais diferentes. Seus coeficientes de dilatação térmica linear são tais que o coeficiente de A vale o dobro do coeficiente de B. Inicialmente, A e B têm o mesmo comprimento.\n\nApós sofrerem, simultaneamente, o mesmo aumento de temperatura, a razão entre o novo comprimento de A e o novo comprimento de B será",
+  "options": [
+   "igual a 2.",
+   "igual a 0,5.",
+   "igual a 1.",
+   "dependente do comprimento inicial dos dois bastões.",
+   "maior do que 1 e menor do que 2."
+  ],
+  "correct_index": 4,
+  "explanation": "Os novos comprimentos são L(1 + 2αΔT) para A e L(1 + αΔT) para B. A razão (1 + 2αΔT)/(1 + αΔT) não depende de L e é maior que 1, mas menor que 2 (pois 1 + 2x < 2 + 2x). Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q022",
+  "subject": "fisica",
+  "topic_key": "6689b539-26ec-cbd2-3809-7bb4471e4d5d",
+  "prompt": "Em um dia de primavera, em um laboratório de ciências, um gás que se comporta como gás ideal é mantido confinado em um recipiente de volume constante. Dentro do recipiente, a pressão é de 1 atm, e a temperatura é de 13 °C. Nessas condições, o laboratorista fecha o laboratório e vai para casa. Ao retornar, no dia seguinte, o ambiente está mais aquecido, e o mesmo gás encontra-se a uma temperatura de 26 °C.\n\nNesse momento, a pressão dentro do recipiente é",
+  "options": [
+   "maior do que 1 atm e menor do que 2 atm.",
+   "menor do que 1 atm.",
+   "igual a 1 atm.",
+   "igual a 2 atm.",
+   "maior do que 2 atm."
+  ],
+  "correct_index": 0,
+  "explanation": "A volume constante, P1/T1 = P2/T2 com temperaturas em kelvin: T1 = 286 K e T2 = 299 K. Então P2 = 1 x 299/286 ≈ 1,05 atm, valor entre 1 e 2 atm (a pressão não dobra, porque a temperatura absoluta não dobrou). Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q024",
+  "subject": "fisica",
+  "topic_key": "637941d7-4251-29c4-1e61-53698dc2f07f",
+  "prompt": "[Figura/imagem transcrita em texto: fotografia de uma lupa (lente de aumento) sobre um texto de letras pequenas.]\n\nUm instrumento óptico muito simples e comum é a lupa, também conhecida como lente de aumento, utilizada para visualização de, por exemplo, textos grafados em letras muito pequenas.\n\nAssinale a alternativa que preenche corretamente as lacunas do enunciado abaixo, na ordem em que aparecem.\nA lupa é um instrumento óptico que consiste de uma lente ........ que conjuga com eficiência uma imagem direita e ........ de um objeto colocado entre o foco e o centro óptico.",
+  "options": [
+   "convexa – virtual",
+   "convexa – real",
+   "côncava – virtual",
+   "côncava – real",
+   "côncava – ampliada"
+  ],
+  "correct_index": 0,
+  "explanation": "A lupa é uma lente convergente (convexa, de bordas finas). Com o objeto entre o foco e o centro óptico, a imagem formada é virtual (formada pelo prolongamento dos raios), direita e maior que o objeto. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q025",
+  "subject": "fisica",
+  "topic_key": "0120a5fb-4d29-c008-0534-57054b6db281",
+  "prompt": "Duas esferas condutoras, carregadas, são colocadas em contato, de modo que o potencial elétrico nas suas superfícies fica não nulo e com o mesmo valor em todos os pontos das superfícies. A esfera 1 tem raio R e a esfera 2 tem raio 2R. A seguir, as esferas são separadas até ficarem a grande distância uma da outra.\n\nQual é a razão E1/E2, entre o módulo do campo elétrico na superfície da esfera 1 e o módulo do campo elétrico na superfície da esfera 2, depois da separação?",
+  "options": [
+   "√2.",
+   "√3.",
+   "2.",
+   "3.",
+   "3/2."
+  ],
+  "correct_index": 2,
+  "explanation": "Em contato, as esferas ficam ao mesmo potencial V. Na superfície de uma esfera condutora, o campo é E = V/R (pois V = kQ/R e E = kQ/R²). Assim E1/E2 = (V/R)/(V/2R) = 2. Como as esferas ficam distantes, cada uma mantém sua carga e seu potencial, e o resultado vale. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q026",
+  "subject": "fisica",
+  "topic_key": "0120a5fb-4d29-c008-0534-57054b6db281",
+  "prompt": "[Figura/imagem transcrita em texto: circuito simples com uma fonte de tensão nominal V e resistência interna Ri ligada em série a um resistor de resistência R.]\n\nUma fonte possui tensão nominal (de circuito aberto) V e resistência interna Ri, e é colocada como componente do circuito indicado na figura. A tabela apresenta valores da corrente I que percorre o circuito, para dois valores da resistência R.\n\nR (Ω) | I (A)\n2,5 | 4\n3,5 | 3\n\nA partir desses dados, assinale a alternativa que melhor representa os valores de V (em volts) e de Ri (em ohms), respectivamente.",
+  "options": [
+   "6 e 12.",
+   "12 e 0,5.",
+   "24 e 1.",
+   "8 e 2.",
+   "10 e 4."
+  ],
+  "correct_index": 1,
+  "explanation": "Para a fonte em série com R, V = I (R + Ri). Então 4 (2,5 + Ri) = 3 (3,5 + Ri), ou seja, 10 + 4 Ri = 10,5 + 3 Ri e Ri = 0,5 Ω. Assim V = 4 x (2,5 + 0,5) = 12 V. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q027",
+  "subject": "fisica",
+  "topic_key": "8db05a11-44d7-fc3e-8584-e0888ecae5bc",
+  "prompt": "[Figura/imagem transcrita em texto: um próton é acelerado a partir do repouso por um campo elétrico uniforme ao longo de uma distância L e entra em seguida numa região de campo magnético uniforme, perpendicular ao campo elétrico e à figura, entrando na página, onde descreve um arco circular de raio r.]\n\nUm próton é acelerado, a partir do repouso, por um campo elétrico uniforme, ao longo da distância L. A seguir, o próton entra em uma região do espaço onde há um campo magnético uniforme, ortogonal ao campo elétrico e com a direção perpendicular à figura e entrando na página. Como consequência da interação com o campo magnético, o próton percorre um arco circular de raio r. Todo o sistema encontra-se em ambiente de vácuo.\n\nSe, no lugar do próton, a partícula acelerada a partir do repouso fosse um núcleo de hélio (partícula alfa), a trajetória circular na presença do campo magnético teria, como valor mais próximo para seu raio,",
+  "options": [
+   "1,00 r.",
+   "2,00 r.",
+   "0,71 r.",
+   "1,41 r.",
+   "0,50 r."
+  ],
+  "correct_index": 3,
+  "explanation": "Na aceleração, q E L = (1/2) m v², então v = √(2 q E L / m). No campo magnético, r = m v / (q B) = (1/B) √(2 m E L / q), logo r é proporcional a √(m/q). Para a partícula alfa, m é cerca de 4 vezes a do próton e q é 2 vezes, então m/q dobra e o raio é multiplicado por √2 ≈ 1,41. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q028",
+  "subject": "fisica",
+  "topic_key": "c394b4a0-1d6c-27dd-8ff2-8c500d3ea12a",
+  "prompt": "Assinale a alternativa que preenche corretamente as lacunas do enunciado abaixo, na ordem em que aparecem.\nO fóton, manifestação da luz como partícula, também chamado de quantum da radiação eletromagnética, tem massa ........ e carga ........ .",
+  "options": [
+   "igual à massa do elétron – nula",
+   "igual à massa do elétron – positiva",
+   "igual a zero – negativa",
+   "igual a zero – nula",
+   "igual à massa do elétron – negativa"
+  ],
+  "correct_index": 3,
+  "explanation": "O fóton é uma partícula sem massa de repouso e eletricamente neutra, ou seja, tem massa igual a zero e carga nula. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q029",
+  "subject": "fisica",
+  "topic_key": "c394b4a0-1d6c-27dd-8ff2-8c500d3ea12a",
+  "prompt": "[Figura/imagem transcrita em texto: gráfico da energia de ligação média por núcleon (em MeV) em função do número de núcleons (número de massa) dos núcleos atômicos; a curva sobe rapidamente para núcleos leves, atinge um máximo próximo do ferro (número de massa em torno de 56) e decresce lentamente para núcleos pesados, à direita.]\n\nO gráfico indica o valor da energia de ligação média por núcleon versus o número de núcleons (número de massa), para núcleos atômicos. Por núcleon, entende-se um componente do núcleo atômico, próton ou nêutron. A energia (nas ordenadas) é informada em MeV (10^6 elétron-volts).\n\nObservando o gráfico, pode-se chegar a conclusões sobre reações nucleares que liberam grande quantidade de energia potencialmente aproveitável, as chamadas fissão e fusão nucleares.\n\nAssinale a alternativa que apresenta uma afirmação correta a respeito dessas reações.",
+  "options": [
+   "A fusão nuclear ocorre pela união de determinados núcleos localizados no final da curva (à direita).",
+   "A fissão nuclear ocorre pela quebra de determinados núcleos localizados no início da curva (à esquerda).",
+   "A fusão nuclear ocorre pela quebra de determinados núcleos localizados no final da curva (à direita).",
+   "A fissão nuclear ocorre pela união de determinados núcleos localizados no início da curva (à esquerda).",
+   "A fusão nuclear ocorre pela união de determinados núcleos localizados no início da curva (à esquerda)."
+  ],
+  "correct_index": 4,
+  "explanation": "Reações liberam energia quando os produtos têm maior energia de ligação por núcleon. A fusão une núcleos leves (início da curva, à esquerda), formando núcleos mais ligados. A fissão quebra núcleos pesados (final da curva, à direita), formando núcleos mais ligados. Só a alternativa que descreve a fusão como união de núcleos do início da curva está correta. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q031",
+  "subject": "quimica",
+  "topic_key": "2b857527-8c78-7327-0ca4-c92cc4904cf1",
+  "prompt": "Assinale com V (verdadeiro) ou F (falso) as afirmações abaixo.\n( ) Uma substância que se encontra inicialmente na fase vapor libera calor ao condensar.\n( ) Um líquido incolor é submetido a um aquecimento suave até que entra em ebulição, quando então sua temperatura continua a aumentar gradualmente. Trata-se, portanto, de uma solução.\n( ) A evaporação, uma passagem do estado líquido para o vapor, somente ocorre, para a água, acima de 100 °C, assim como a ebulição.\n( ) A constância da temperatura de fusão de um sólido é um dos critérios usados para estabelecer a pureza dessa substância.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "V – V – F – F.",
+   "V – V – F – V.",
+   "F – F – V – V.",
+   "F – F – V – F.",
+   "F – V – F – V."
+  ],
+  "correct_index": 1,
+  "explanation": "1ª verdadeira: a condensação é exotérmica. 2ª verdadeira: numa substância pura a temperatura de ebulição é constante; se ela aumenta durante a ebulição, trata-se de mistura (solução). 3ª falsa: a evaporação ocorre em qualquer temperatura, na superfície do líquido. 4ª verdadeira: temperatura de fusão constante indica substância pura. Sequência V – V – F – V. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q032",
+  "subject": "quimica",
+  "topic_key": "2b857527-8c78-7327-0ca4-c92cc4904cf1",
+  "prompt": "Assinale a alternativa que apresenta elementos com o mesmo número de nêutrons.\n(Números atômicos: Cr = 24, Mn = 25, Fe = 26, Co = 27, Cu = 29, Zn = 30.)",
+  "options": [
+   "Átomo de cromo com massa 54 e átomo de ferro com massa 57.",
+   "Átomo de cobalto com massa 57 e átomo de cobre com massa 62.",
+   "Átomo de cobalto com massa 57 e átomo de ferro com massa 57.",
+   "Átomo de cromo com massa 54 e átomo de manganês com massa 55.",
+   "Átomo de manganês com massa 55 e átomo de zinco com massa 63."
+  ],
+  "correct_index": 3,
+  "explanation": "Nêutrons = massa − número atômico: Cr-54 tem 30; Fe-57 tem 31; Co-57 tem 30; Cu-62 tem 33; Mn-55 tem 30; Zn-63 tem 33. Cr-54 e Mn-55 têm ambos 30 nêutrons (isótonos); nos demais pares os números diferem. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q033",
+  "subject": "quimica",
+  "topic_key": "67d7046a-f304-fafe-a036-28c1e7cd99fe",
+  "prompt": "Considere as afirmações abaixo, a respeito da geometria molecular e da polaridade de moléculas.\nI - A molécula de CH2Cl2 terá momento de dipolo não nulo.\nII - A molécula de BeH2 é polar, por causa da diferença de eletronegatividade entre Be e H.\nIII - O momento de dipolo do BF3 é maior do que o do BCl3.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 0,
+  "explanation": "I é verdadeira: o CH2Cl2 é tetraédrico e assimétrico, logo polar. II é falsa: o BeH2 é linear, e os dipolos das duas ligações se anulam (molécula apolar). III é falsa: BF3 e BCl3 são trigonais planas simétricas, ambos com momento de dipolo nulo. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q034",
+  "subject": "quimica",
+  "topic_key": "a1e8b288-06e7-1b3b-2306-4e5bf4d6a5e3",
+  "prompt": "Vários métodos têm sido empregados para a captura de CO2 na atmosfera, com o objetivo de diminuir os danos causados pelo efeito estufa, como, por exemplo, a produção de ácido oxálico, o qual pode ser utilizado posteriormente para obtenção de compostos de alto valor agregado. Uma das rotas possíveis é a de um processo eletroquímico cuja reação total é\n2 CO2(g) + H2O(l) → H2C2O4(aq) + 1/2 O2(g)\n\nConsiderando que o CO2 se comporta como um gás ideal nas CNTP, a quantidade de CO2 nessas condições, retirado da atmosfera para produção de 900 g de ácido oxálico, é, em L, aproximadamente de\n(Massas atômicas: H = 1; C = 12; O = 16.)",
+  "options": [
+   "44.",
+   "88.",
+   "224.",
+   "448.",
+   "880."
+  ],
+  "correct_index": 3,
+  "explanation": "A massa molar do H2C2O4 é 2 + 24 + 64 = 90 g/mol, então 900 g correspondem a 10 mol. Pela estequiometria, 2 mol de CO2 geram 1 mol de ácido: são necessários 20 mol de CO2. Nas CNTP, 1 mol ocupa 22,4 L: 20 x 22,4 = 448 L. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q035",
+  "subject": "quimica",
+  "topic_key": "bc8d8ec6-65df-cf2e-ba21-74909000cc28",
+  "prompt": "O gesso (do grego: gypsos) é um material inorgânico produzido a partir da gipsita, um mineral abundante na natureza, constituído majoritariamente pelo sulfato de cálcio di-hidratado.\n\nSobre o sulfato de cálcio di-hidratado, são feitas as seguintes afirmações.\nI - É uma substância composta.\nII - É um oxiácido.\nIII - Apresenta ligações iônica e covalente em sua estrutura.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 2,
+  "explanation": "O sulfato de cálcio di-hidratado, CaSO4·2H2O, é uma substância composta (I verdadeira). Não é um oxiácido, e sim um sal (II falsa). Tem ligação iônica entre Ca2+ e SO4(2−) e ligações covalentes dentro do íon sulfato e nas moléculas de água (III verdadeira). Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q036",
+  "subject": "quimica",
+  "topic_key": "bc8d8ec6-65df-cf2e-ba21-74909000cc28",
+  "prompt": "O BaO2 é um sólido branco acinzentado que é utilizado na pigmentação de fogos de artifício e como agente oxidante e alvejante.\n\nSobre esse composto, são feitas as seguintes afirmações.\nI - É denominado peróxido de bário.\nII - Reage com ácido sulfúrico, produzindo água oxigenada e sulfato de bário.\nIII - Possui, na fórmula molecular, o número de oxidação do oxigênio igual a -2.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 2,
+  "explanation": "I é verdadeira: BaO2 é o peróxido de bário. II é verdadeira: BaO2 + H2SO4 → BaSO4 + H2O2. III é falsa: nos peróxidos o número de oxidação do oxigênio é −1 (e não −2). Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q038",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "[Figura/imagem transcrita em texto: fórmula estrutural simplificada do citronelol, 3,7-dimetiloct-6-en-1-ol, cadeia aberta e ramificada com uma dupla ligação entre os carbonos 6 e 7 e grupo OH no carbono 1.]\n\nAssinale a alternativa que preenche corretamente as lacunas do enunciado abaixo, na ordem em que aparecem.\nO citronelol, composto representado acima, cujo nome oficial pela IUPAC é 3,7-dimetiloct-6-en-1-ol, é um composto orgânico ........ e ........, que apresenta ........ isômeros espaciais encontrados no óleo de citronela, em óleos de rosas e de gerânios, e é empregado em perfumes e como repelente de insetos.",
+  "options": [
+   "de cadeia mista – aromático – quatro",
+   "acíclico – insaturado – dois",
+   "de cadeia aberta – insaturado – quatro",
+   "de cadeia ramificada – saturado – dois",
+   "cíclico – aromático – dois"
+  ],
+  "correct_index": 1,
+  "explanation": "O citronelol não tem anel (acíclico) e tem uma ligação dupla entre C6 e C7 (insaturado). Seu único carbono assimétrico é o C3 (ligado a H, CH3, CH2CH2OH e à cadeia restante), o que gera 2 enantiômeros. A dupla C6=C7 não gera isomeria cis/trans, pois o C7 tem dois grupos metila iguais. Portanto são 2 isômeros espaciais. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q039",
+  "subject": "quimica",
+  "topic_key": "cfba1629-403f-bdbf-bc3c-ecebfd0aacd3",
+  "prompt": "Em função das preocupações ambientais, há uma busca crescente em todo o mundo pela utilização de matérias-primas renováveis na indústria química, em substituição às não-renováveis.\n\nConsiderando que uma matéria-prima renovável é algo inesgotável e que pode ser aproveitada sem preocupação de um dia acabar, assinale a alternativa que apresenta somente matérias-primas de origem renovável.",
+  "options": [
+   "carvão vegetal – gás natural – gás carbônico",
+   "amido – gordura animal – óleo mineral",
+   "hulha – vidro – carvão mineral",
+   "cana de açúcar – celulose – óleo vegetal",
+   "xisto betuminoso – biomassa – ferro velho"
+  ],
+  "correct_index": 3,
+  "explanation": "Cana de açúcar, celulose e óleo vegetal vêm de biomassa renovável. Nas demais alternativas aparecem fontes fósseis ou minerais não renováveis: gás natural, óleo mineral, hulha, carvão mineral, xisto betuminoso. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q040",
+  "subject": "quimica",
+  "topic_key": "9a3b26c6-00ea-aba4-34c5-3769da135593",
+  "prompt": "O prêmio Nobel de Química de 2022 foi concedido para os(as) cientistas Carolyn Bertozzi, Morten Meldal e Barry Sharpless pelo desenvolvimento da química denominada clique (do inglês click) e de sua variante bio-ortogonal aplicada às biomoléculas e aos organismos vivos. Essas reações permitem que as moléculas se juntem para criar novos compostos, através de uma reação de cicloadição.\n\nAssinale a alternativa que apresenta uma reação de adição.",
+  "options": [
+   "CH3CH2OH → CH2=CH2 + H2O",
+   "CH3CH2OH + 1/2 O2 → CH3COOH + H2",
+   "CH3CH2OH + CH3COOH → CH3COOCH2CH3 + H2O",
+   "CH3CH3 + Cl2 → CH3CH2Cl + HCl",
+   "CH2=CH2 + H2 → CH3CH3"
+  ],
+  "correct_index": 4,
+  "explanation": "Na adição, uma molécula se adiciona a uma insaturação, sem perda de átomos: CH2=CH2 + H2 → CH3CH3 (hidrogenação). A primeira reação é eliminação (desidratação), a segunda é oxidação, a terceira é esterificação (condensação) e a quarta é substituição (halogenação de alcano). Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q041",
+  "subject": "quimica",
+  "topic_key": "439a5ca3-9680-e2a4-ee2a-964c9cf6ce7d",
+  "prompt": "Considere a solubilidade do nitrato de prata em função da temperatura.\n\nSolubilidade (g/100 mL) | Temperatura (°C)\n122 | 0\n170 | 10\n256 | 25\n373 | 40\n912 | 100\n\nNos sistemas\n(1) 120 g de AgNO3 em 50 mL de água a 30 °C;\n(2) 300 g de AgNO3 em 50 mL de água a 35 °C;\n(3) 450 g de AgNO3 em 50 mL de água a 100 °C,\napós adição e agitação, o número de fases presentes será, respectivamente,",
+  "options": [
+   "1 fase, 1 fase, 1 fase.",
+   "1 fase, 2 fases, 1 fase.",
+   "1 fase, 1 fase, 2 fases.",
+   "2 fases, 1 fase, 2 fases.",
+   "2 fases, 2 fases, 1 fase."
+  ],
+  "correct_index": 1,
+  "explanation": "Convertendo para 100 mL: (1) 240 g/100 mL a 30 °C, abaixo de 256 g/100 mL (valor a 25 °C, e a solubilidade cresce com a temperatura): tudo dissolvido, 1 fase. (2) 600 g/100 mL a 35 °C, acima do limite (entre 256 e 373): excesso de sólido, 2 fases. (3) 900 g/100 mL a 100 °C, abaixo de 912: tudo dissolvido, 1 fase. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q042",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "A sudorese é uma das formas usadas por alguns mamíferos para a manutenção da temperatura corpórea, mediante troca de calor com o ambiente.\n\nConsiderando que a entalpia padrão de formação da água líquida é de −286,6 kJ mol^-1 e que a entalpia padrão de formação do vapor d'água é de −242,9 kJ mol^-1, assinale a alternativa que apresenta estimativa da energia em forma de calor (em módulo) que um corredor troca com o ambiente quando exala 10 mL de suor (considerar como água pura de densidade 1 g cm^-3), o qual evapora.\n(Massas atômicas: H = 1; O = 16.)",
+  "options": [
+   "24,3 kJ.",
+   "43,7 kJ.",
+   "134,9 kJ.",
+   "242,9 kJ.",
+   "286,6 kJ."
+  ],
+  "correct_index": 0,
+  "explanation": "A entalpia de vaporização é ΔH = (−242,9) − (−286,6) = +43,7 kJ/mol. A massa de 10 mL de água é 10 g, ou 10/18 ≈ 0,556 mol. O calor absorvido é 0,556 x 43,7 ≈ 24,3 kJ. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q044",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "Para o ácido nitroso, HNO2, a constante de acidez vale 4,7 x 10^-4.\n\nA respeito desse ácido, considere as seguintes afirmações.\nI - Uma solução aquosa de ácido nitroso tem pH alcalino.\nII - A adição de nitrito de sódio à solução irá diminuir o seu pH.\nIII - Uma solução 1,0 mol L^-1 de ácido nitroso exibirá uma concentração de H+ de cerca de 21,6 mmol.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 2,
+  "explanation": "I é falsa: é um ácido, e a solução tem pH ácido. II é falsa: o nitrito de sódio fornece o íon comum NO2−, que desloca o equilíbrio para o ácido não dissociado, diminuindo [H+] e aumentando o pH. III é verdadeira: [H+] ≈ √(Ka x C) = √(4,7 x 10^-4 x 1,0) ≈ 2,17 x 10^-2 mol/L, cerca de 21,7 mmol/L (aproximadamente 21,6). Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q045",
+  "subject": "quimica",
+  "topic_key": "6adb982c-0deb-214c-2374-dfea1798067f",
+  "prompt": "Considere a tabela de potenciais padrão de redução abaixo.\nBa2+(aq) + 2e− → Ba(s)   E° = −2,90 V\nMg2+(aq) + 2e− → Mg(s)   E° = −2,36 V\nCo2+(aq) + 2e− → Co(s)   E° = −0,28 V\nCu2+(aq) + 2e− → Cu(s)   E° = +0,34 V\n\nSobre a tabela, considere as afirmações.\nI - A dissolução do bário sólido numa solução de nitrato de magnésio é espontânea.\nII - O cobre é o melhor agente redutor entre os metais acima relacionados.\nIII - Uma pilha com eletrodos de cobre e cobalto teria potencial de 0,06 V.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 0,
+  "explanation": "I é verdadeira: Ba + Mg2+ → Ba2+ + Mg tem E° = −2,36 − (−2,90) = +0,54 V, espontânea. II é falsa: o melhor redutor é o de menor potencial de redução (bário), e o cobre é o pior. III é falsa: a pilha Cu/Co tem ΔE° = 0,34 − (−0,28) = 0,62 V. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q047",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "Assinale a alternativa que preenche corretamente as lacunas do enunciado abaixo, na ordem em que aparecem.\nA Copa do Mundo de 2022 no Qatar é inovadora, pois é a primeira realizada no ........ entre os meses de novembro e dezembro, quando é ........ no hemisfério ........ . Nesse período, o clima é mais ameno em questão de temperaturas, tornando-se viável que se jogue futebol.",
+  "options": [
+   "Oriente Médio – inverno – norte",
+   "Sudeste Asiático – inverno – norte",
+   "Oriente Médio – inverno – sul",
+   "África Austral – verão – norte",
+   "Sudeste Asiático – verão – sul"
+  ],
+  "correct_index": 0,
+  "explanation": "O Qatar fica no Oriente Médio, no hemisfério norte, onde novembro e dezembro são meses de inverno (o que reduz as temperaturas extremas de verão do deserto). As demais combinações erram a região ou a estação, pois dezembro é verão apenas no hemisfério sul. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q048",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "O basalto, o arenito e o quartzito são, respectivamente, exemplos de rochas",
+  "options": [
+   "magmática extrusiva, metamórfica e magmática intrusiva.",
+   "magmática extrusiva, sedimentar e metamórfica.",
+   "metamórfica, sedimentar e plutônica.",
+   "sedimentar, plutônica e metamórfica.",
+   "sedimentar, metamórfica e plutônica."
+  ],
+  "correct_index": 1,
+  "explanation": "O basalto é rocha magmática extrusiva (vulcânica), resultante do resfriamento rápido da lava. O arenito é sedimentar (cimentação de grãos de areia). O quartzito é metamórfico, derivado do arenito por pressão e temperatura. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q049",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "[Figura/imagem transcrita em texto: mapa-múndi das placas tectônicas, com indicação dos limites e do sentido de movimento das placas, incluindo as placas do Pacífico, Norte-Americana, Sul-Americana, de Nazca e a Dorsal Mesoatlântica.]\n\nConsidere as seguintes afirmações sobre a movimentação das placas tectônicas e a formação do relevo terrestre e submarino.\nI - O movimento divergente entre a placa do Pacífico e a Norte-Americana dá origem à formação de cadeias montanhosas submersas no oceano, originando terremotos e vulcões.\nII - O Brasil situa-se no centro da Placa Sul-Americana, que se move para o oeste, afastando-se da Dorsal Mesoatlântica e aproximando-se das Placas de Nazca e do Pacífico.\nIII - A separação das placas continentais pode originar terremotos e formar vulcões e vales em rifte, como aqueles encontrados no nordeste do continente africano.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 3,
+  "explanation": "I é falsa: o contato entre as placas do Pacífico e Norte-Americana é de movimento transformante (lateral, como a falha de San Andreas), e não divergente. II é verdadeira: a Placa Sul-Americana se afasta da Dorsal Mesoatlântica, em direção a oeste, e se aproxima da Placa de Nazca. III é verdadeira: a separação de placas continentais forma riftes, como o Vale do Rift, no nordeste da África, com sismos e vulcões. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q050",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "Considere o segmento abaixo.\nÉ um tipo de clima caracterizado pela grande influência da maritimidade, pelos verões quentes e secos com temperaturas médias nessa estação em torno de 20 °C, e pelos invernos com muitas chuvas e temperaturas amenas, cujas médias são próximas a 10 °C. A vegetação das regiões desse clima é bem peculiar: consiste em plantas xerófilas, que se adaptam às condições de aridez, e ficam separadas uma das outras. Em relação à agricultura, nas áreas desse tipo climático, o trigo, as videiras e as oliveiras desenvolvem-se adequadamente.\n\nAssinale a alternativa que identifica o clima e o local de ocorrência, apresentados no segmento.",
+  "options": [
+   "Equatorial – norte da América do Sul",
+   "Tropical – centro e oeste da África",
+   "Semiárido – Ásia central",
+   "Temperado – leste da Ásia",
+   "Mediterrâneo – sul da Europa"
+  ],
+  "correct_index": 4,
+  "explanation": "Verões quentes e secos, invernos chuvosos e amenos, vegetação xerófila e cultivo de trigo, videiras e oliveiras caracterizam o clima mediterrâneo, típico do sul da Europa (e também de outras áreas ao redor do mar Mediterrâneo). Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q051",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "A ação humana tem alterado o funcionamento e os fluxos naturais do planeta, ao promover intensas mudanças globais. Diversos especialistas afirmam que se está em uma nova época geológica, o Antropoceno.\n\nAssinale com V (verdadeiro) ou F (falso) as afirmações abaixo, com relação às características do Antropoceno.\n( ) O Antropoceno caracteriza-se pelo progresso tecnológico e científico que teve início com a Revolução Verde.\n( ) A acumulação de gases do efeito estufa na atmosfera, que ocorre no Antropoceno, agrava o aquecimento global.\n( ) A intensificação de práticas agrícolas no Antropoceno levou a um aumento nos níveis de metano (CH4) e de óxido nitroso (N2O) na atmosfera.\n( ) O aumento dos processos erosivos, o redirecionamento de rios e as cicatrizes da mineração são algumas das modificações geomorfológicas ligadas ao Antropoceno.\n\nA sequência correta do preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "V – V – F – F.",
+   "F – F – V – V.",
+   "F – V – V – V.",
+   "V – F – F – F.",
+   "F – V – F – V."
+  ],
+  "correct_index": 2,
+  "explanation": "1ª falsa: o Antropoceno é definido pelo impacto humano sobre os sistemas do planeta, não por um progresso tecnológico com início na Revolução Verde. As demais são verdadeiras: o acúmulo de gases de efeito estufa agrava o aquecimento global; a agricultura intensiva aumentou o metano e o óxido nitroso; e erosão, desvio de rios e cicatrizes de mineração são alterações geomorfológicas de origem humana. Sequência F – V – V – V. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q052",
+  "subject": "geografia",
+  "topic_key": "76e84f64-92d1-0c03-0aa9-f9a59ee71fb8",
+  "prompt": "Várias regiões do planeta já estão sentindo os graves efeitos das mudanças climáticas que se traduzem na forma de eventos climáticos extremos (furacões, inundações e incêndios). Esses fenômenos drásticos afetam o mundo inteiro, porém eles são mais sentidos pela população dos países periféricos, muitos deles com altos níveis de pobreza e mal preparados para prevenir tais ameaças ambientais. Considere os textos abaixo que informam sobre a situação de países que enfrentam as preocupantes consequências das mudanças climáticas.\n\nTexto 1 - Em junho de 2021, os termômetros alcançaram a marca de 46,6 °C, temperatura registrada mais elevada da sua história. Em maio de 2019, mais de 4.000 pessoas foram deslocadas por causa de inundações, que afetaram um dos estados da costa oeste. Com o início do verão, uma quantidade enorme de neve derreteu devido às temperaturas muito elevadas, fazendo com que os rios transbordassem. A mesma região sofreu a pior temporada de incêndios florestais já registrada, resultando na evacuação de 16.000 pessoas. Foram mais de 2.000 incêndios, que queimaram a região oeste do país, deixando o céu repleto de fumaça e tornando a qualidade do ar entre as piores do mundo.\n\nTexto 2 - O aumento do nível do mar está causando perda de áreas e escassez de água potável nessa nação insular de baixa altitude, que tem enfrentado ciclones mais fortes e períodos de seca rigorosa. A temperatura mais alta do oceano tornou os recifes de coral embranquecidos. Eles são vitais para a proteção costeira e a reprodução dos peixes. A entrada de água marinha no subsolo em certas áreas afeta os aquíferos, diminuindo a quantidade de água potável, que normalmente é obtida da chuva, mas em algumas ilhas também são cavados poços para acessar as águas subterrâneas. Hoje, isso não é possível devido à intrusão da água do mar. A salinidade dos solos dificulta muito os cultivos, e o país está cada vez mais dependente de produtos importados.\n\nAssinale a alternativa que identifica os países do texto 1 e do texto 2, respectivamente.",
+  "options": [
+   "Canadá e Tuvalu.",
+   "Estados Unidos e Nova Zelândia.",
+   "México e Haiti.",
+   "Japão e Maldivas.",
+   "Austrália e Filipinas."
+  ],
+  "correct_index": 0,
+  "explanation": "O Texto 1 descreve um país de clima frio e grande extensão, com neve derretida, inundações em estados (províncias) da costa oeste e incêndios florestais recordes no oeste: o Canadá (Colúmbia Britânica). O Texto 2 trata de uma nação insular de baixa altitude ameaçada pelo aumento do nível do mar e pela salinização de aquíferos e solos, que depende de importações e de água da chuva: Tuvalu. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q053",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "Desastre natural ou ambiental é o resultado de eventos adversos, naturais ou provocados pelo homem, sobre um ambiente suscetível, causando danos humanos, materiais e/ou ambientais e consequentes prejuízos econômicos e sociais.\n\nSobre os desastres ambientais no Brasil, é correto afirmar que",
+  "options": [
+   "os desastres naturais no Brasil são consequência do intenso processo de urbanização, que levou ao crescimento das cidades em áreas impróprias à ocupação, devido às suas características geológicas e geomorfológicas desfavoráveis.",
+   "os principais fenômenos relacionados a desastres naturais, no Brasil, são derivados da dinâmica interna da Terra, tais como abalos sísmicos, inundações e enchentes.",
+   "os desastres ambientais relacionados aos movimentos de massa (escorregamentos de solo ou de rochas) são mais frequentes nas regiões Norte e Centro-Oeste do Brasil.",
+   "as enxurradas, associadas ao trecho inferior do curso fluvial, onde predominam os processos de deposição, estão relacionadas ao escoamento superficial concentrado e com alta energia de transporte.",
+   "a diminuição significativa das ocorrências de desastres naturais, no Brasil, a partir de 1960, é constatada, devido à implantação de medidas de prevenção, o que segue a tendência mundial."
+  ],
+  "correct_index": 0,
+  "explanation": "Os desastres no Brasil estão ligados à urbanização acelerada, que levou ao crescimento das cidades sobre áreas suscetíveis (encostas, várzeas). Não são derivados principalmente da dinâmica interna da Terra (o país tem baixa atividade sísmica, e inundações são de dinâmica externa); os movimentos de massa são mais frequentes no Sudeste e no Sul, e não no Norte e Centro-Oeste; as enxurradas associam-se a trechos de alta energia (alto curso), e não ao trecho inferior de deposição; e as ocorrências têm aumentado, não diminuído, desde 1960. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q055",
+  "subject": "geografia",
+  "topic_key": "0fe45eed-71d2-3a03-eb80-6cd9909b6096",
+  "prompt": "Assinale a alternativa que preenche corretamente as lacunas do enunciado abaixo, na ordem em que aparecem.\nDesde o começo da Guerra da Rússia-Ucrânia, a ........ recebeu um número significativo de indivíduos que solicitaram asilo no país. Em meados de 2022, o número já havia ultrapassado a quantidade de pedidos durante a crise migratória de 2015, quando milhares de refugiados, vindos principalmente da África e da Ásia, queriam se estabelecer na Europa Ocidental. Esse país que acolheu os imigrantes é juntamente com a ........ candidato a entrar na Organização do Tratado do Atlântico Norte (OTAN), aliança militar intergovernamental cujos Estados-membros concordam com a defesa mútua em resposta a um ataque proveniente de alguma entidade externa à organização. Esses dois países deixaram a sua conhecida neutralidade em razão da Guerra travada entre Rússia e Ucrânia.",
+  "options": [
+   "Moldávia – Romênia",
+   "Islândia – Dinamarca",
+   "Finlândia – Suécia",
+   "Polônia – Hungria",
+   "Sérvia – Croácia"
+  ],
+  "correct_index": 2,
+  "explanation": "Em 2022, a Finlândia e a Suécia, países tradicionalmente neutros, pediram para ingressar na OTAN em razão da guerra entre Rússia e Ucrânia. Os outros pares incluem países que já são membros da OTAN (Islândia, Dinamarca, Romênia, Polônia, Hungria, Croácia) ou que não se candidataram nesse contexto. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q056",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "Considere as seguintes afirmações a respeito da situação atual do saneamento básico no Brasil.\nI - Quase metade da população brasileira não tem acesso à água tratada e cerca de 90% não têm acesso à coleta de esgoto, o que se reflete em milhões de pessoas hospitalizadas por doenças de veiculação hídrica.\nII - Capitais estaduais como Manaus (AM), Macapá (AP) e Porto Velho (RO) têm porcentagem de água perdida nos sistemas de distribuição acima de 60%, ou seja, acima da média brasileira que é de aproximadamente 40%.\nIII - A Região Sul do país é aquela que tem o maior percentual de volume de esgoto tratado, enquanto os habitantes da Região Centro-Oeste são os menos providos de tratamento de esgoto.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "correct_index": 1,
+  "explanation": "Só II é verdadeira (as perdas de água em capitais do Norte superam 60%, acima da média nacional de cerca de 40%). I exagera os números: não é verdade que cerca de 90% da população não tem coleta de esgoto, e o acesso à água tratada é bem maior que metade. III é falsa: a distribuição regional apresentada não corresponde aos dados, e os piores índices de tratamento de esgoto estão na Região Norte. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q057",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "[Figura/imagem transcrita em texto: mapa do Brasil com destaque, no Nordeste e Norte do país, para a região formada por partes do Maranhão (MA), Tocantins (TO), Piauí (PI) e Bahia (BA).]\n\nA área em destaque no território brasileiro é denominada de Matopiba, acrônimo formado pelas siglas de quatro estados: Maranhão (MA), Tocantins (TO), Piauí (PI) e Bahia (BA).\n\nAssinale com V (verdadeiro) ou F (falso) as afirmações relacionadas a essa região.\n( ) O bioma Caatinga é o predominante, totalizando 90% da área, e os restantes 10% correspondem aos biomas Amazônia e Cerrado, encontrados na porção norte da região.\n( ) A região, considerada uma fronteira agrícola recente, tornou-se uma das mais desmatadas do país nos últimos anos, devido à expansão do agronegócio.\n( ) A sua ocupação territorial reproduz um modelo baseado na concentração de terra em grandes propriedades, com pouca mão de obra e monoculturas anuais dependentes de irrigação, fertilizantes e agrotóxicos.\n( ) A extensa área drenada pelo rio São Francisco, as precipitações regulares durante o ano e a inexistência de conflitos de acesso à água são aspectos que garantem à região grandes colheitas de grãos, especialmente soja, milho e algodão.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "V – F – V – V.",
+   "V – F – F – F.",
+   "V – V – V – F.",
+   "F – V – V – F.",
+   "F – F – F – V."
+  ],
+  "correct_index": 3,
+  "explanation": "1ª falsa: o bioma predominante no Matopiba é o Cerrado (cerca de 90% da área), e não a Caatinga. 2ª verdadeira: a região é fronteira agrícola recente e uma das mais desmatadas, devido ao agronegócio. 3ª verdadeira: o modelo é de grandes propriedades, mecanizado, com monoculturas dependentes de insumos. 4ª falsa: há conflitos pelo uso da água e da terra, e a produtividade não se explica por uma ausência de conflitos. Sequência F – V – V – F. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q058",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "A Avaliação de Impacto Ambiental (AIA) é um dos instrumentos da Política Nacional do Meio Ambiente (PNMA), disciplinada pela Lei 6.938/1981. A PNMA objetiva compatibilizar desenvolvimento socioeconômico com preservação ambiental.\n\nConsidere as seguintes afirmações sobre essa temática.\nI - Um dos objetivos do Estudo de Impacto Ambiental (EIA) é identificar e avaliar os impactos ambientais gerados nas fases de implantação e de operação de um empreendimento ou atividade.\nII - O Relatório de Impacto Ambiental (RIMA) é uma espécie de diagnóstico ambiental da área onde vai ser implantado um empreendimento e, diferentemente do EIA, utiliza termos técnicos, além de ter o seu acesso restrito, pois respeita o sigilo industrial.\nIII - A elaboração de EIA/RIMA é de responsabilidade do empreendedor que geralmente contrata uma equipe multidisciplinar encarregada de sua execução, pois as informações provenientes de diversas áreas do conhecimento são importantes para a qualificação desses estudos.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "correct_index": 3,
+  "explanation": "I é verdadeira: o EIA avalia os impactos nas fases de implantação e operação. III é verdadeira: o empreendedor responde pelo estudo e contrata equipe multidisciplinar. II é falsa: o RIMA é o documento que apresenta as conclusões do EIA em linguagem acessível ao público (e não com termos técnicos) e é de acesso público, não restrito. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q059",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "Sobre a Região Hidrográfica do Uruguai (RHU), situada nas porções norte, noroeste e oeste do território gaúcho, é correto afirmar que",
+  "options": [
+   "a área e a população total correspondem a 20% e 70% do território sul-rio-grandense, respectivamente.",
+   "Soledade, Roca Sales e Santa Cruz do Sul são alguns dos mais importantes municípios inseridos na sua área.",
+   "a usina hidrelétrica de Passo Real, o maior lago artificial do Estado, e ponto turístico de destaque, alterou significativamente a socioeconomia dos municípios do seu entorno.",
+   "a relevante atividade industrial, desenvolvida ao longo do alto curso do rio Uruguai, é responsável pela sua poluição térmica.",
+   "a cultura do arroz irrigado, praticada em bacias hidrográficas como as dos rios Quaraí e Ibicuí, é uma de suas principais atividades econômicas."
+  ],
+  "correct_index": 4,
+  "explanation": "O arroz irrigado é uma das principais atividades econômicas da Região Hidrográfica do Uruguai, em bacias como as do Quaraí e do Ibicuí. As demais trazem erros: os percentuais de área e de população não correspondem à região; Soledade, Roca Sales e Santa Cruz do Sul pertencem a outras regiões hidrográficas (Guaíba), e não à RHU; a usina de Passo Real está no rio Jacuí, também na Região do Guaíba; e não se atribui à indústria do alto Uruguai poluição térmica relevante. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q060",
+  "subject": "geografia",
+  "topic_key": "46ffb2d6-28ba-0e7d-7926-1f13856b1bef",
+  "prompt": "Considere as seguintes afirmações sobre o bioma Pampa.\nI - O bioma Pampa é encontrado apenas no estado do Rio Grande do Sul e representa cerca de 65% do seu território.\nII - A substituição da formação campestre pela agricultura favorece a perda de biodiversidade e de uma vocação econômica natural do Pampa (pecuária).\nIII - A expansão da monocultura do eucalipto e do cultivo de arroz irrigado está entre as principais causas do desmatamento sofrido pelo bioma.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "correct_index": 4,
+  "explanation": "As três são verdadeiras: no Brasil, o Pampa ocorre apenas no Rio Grande do Sul, onde ocupa cerca de dois terços do território; a conversão dos campos em lavouras reduz a biodiversidade e a pecuária sobre campo nativo, vocação do bioma; e a silvicultura de eucalipto e o arroz irrigado estão entre as causas da perda de vegetação nativa. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q061",
+  "subject": "biologia",
+  "topic_key": "da36234b-02a8-f120-082f-114279c6e7f8",
+  "prompt": "A varíola dos macacos é transmitida pelo vírus monkeypox, que pertence ao gênero orthopoxvirus. Esta doença é considerada uma zoonose viral (o vírus é transmitido aos seres humanos a partir de animais) com sintomas muito semelhantes aos observados em pacientes com varíola, embora seja clinicamente menos grave. O período de incubação da varíola dos macacos é geralmente de seis a 13 dias, mas pode variar de cinco a 21 dias, segundo a Organização Mundial da Saúde (OMS).\n\nCom relação a zoonoses e ao risco de emergência ou de reemergência de doenças infecciosas em populações humanas, considere as seguintes afirmações.\nI - O aquecimento global pode afetar o meio ambiente, levando a uma maior taxa de descongelamento de glaciares e do permafrost, fenômenos estes que aumentam o risco de emergência de doenças infecciosas.\nII - Os altos índices de cobertura vacinal em uma população estão relacionados a um menor risco de epidemias, devido à redução na circulação do patógeno e à menor chance de surgimento de novas variantes.\nIII - Os animais domésticos de companhia, como cães e gatos, por estarem adaptados ao contato com seres humanos, ao contrário de animais selvagens, não apresentam risco de transmissão de zoonoses.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 2,
+  "explanation": "I é verdadeira: o degelo pode liberar micro-organismos antes congelados e alterar a distribuição de vetores e hospedeiros. II é verdadeira: a alta cobertura vacinal reduz a circulação do patógeno e, com isso, as chances de epidemias e de surgimento de variantes. III é falsa: cães e gatos também podem transmitir zoonoses (raiva, toxoplasmose, leptospirose, entre outras). Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q062",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "[Figura/imagem transcrita em texto: rota metabólica hipotética em um organismo procarionte: substrato → (enzima A) → produto intermediário 1 → (enzima B) → produto intermediário 2 → (enzima C) → produto final.]\n\nConsidere a rota metabólica hipotética ilustrada acima, que ocorre em um organismo procarionte de genoma de cópia única.\n\nAssinale a alternativa que corresponde a uma afirmação correta, quando aplicada à rota metabólica ilustrada.",
+  "options": [
+   "Uma mutação silenciosa de troca de um nucleotídeo no gene que codifica a enzima C impossibilitará a formação do produto final.",
+   "A alteração de um nucleotídeo na cauda poliA da enzima A impedirá o processamento do substrato.",
+   "Uma mutação de inserção no íntron do gene que codifica a enzima A provocará aceleração na transformação do substrato em produto intermediário 1.",
+   "Uma mutação de perda de função no gene que codifica a enzima B levará a um acúmulo do produto intermediário 1.",
+   "A alteração de um único aminoácido no sítio ativo da enzima B afetará o códon de terminação do gene que codifica o produto intermediário 2."
+  ],
+  "correct_index": 3,
+  "explanation": "Se a enzima B perde a função, o produto intermediário 1 não é convertido em intermediário 2 e se acumula. As outras estão erradas: uma mutação silenciosa não altera o aminoácido nem a enzima; procariontes não têm íntrons nem cauda poli-A; e a alteração de um aminoácido no sítio ativo da enzima B não afeta o códon de terminação de outro gene (os intermediários não são genes). Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q063",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "Embora o tratamento da Esclerose Lateral Amiotrófica (ELA) consiga reduzir um pouco a velocidade de progressão do quadro e melhorar a qualidade de vida do paciente, não há uma cura para a doença, que leva a pessoa à morte geralmente de três a cinco anos após o diagnóstico, segundo informações do Ministério da Saúde. Por isso, pesquisadores do Centro Médico Cedars-Sinai, nos Estados Unidos, desenvolvem uma terapia genética com células-tronco para preservar a função das pernas de pacientes com ELA e evitar a paralisia motora característica do diagnóstico, que afeta o sistema nervoso de forma degenerativa.\n\nConsidere as seguintes afirmações a respeito de células-tronco de mamíferos.\nI - As células-tronco hematopoiéticas da medula óssea são células totipotentes, pois podem dar origem a diferentes tipos de células sanguíneas.\nII - Os espermatozoides e os óvulos são exemplos de células-tronco encontradas em indivíduos adultos.\nIII - Uma célula-tronco contém o genoma completo do organismo, mas nem todos os genes são expressos nessa célula, devido a mecanismos de regulação da expressão gênica.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 1,
+  "explanation": "I é falsa: as células-tronco hematopoiéticas são multipotentes (originam tipos celulares do sangue), e não totipotentes. II é falsa: espermatozoides e óvulos são gametas, células diferenciadas, não células-tronco. III é verdadeira: toda célula somática tem o genoma completo, e a regulação da expressão gênica determina quais genes são ativos. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q064",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "A herança de características genéticas influenciadas pelo sexo deve-se a genes cujo padrão de dominância ou recessividade depende do sexo do indivíduo. A calvície, por exemplo, é uma característica fenotípica determinada por um alelo c' que se comporta como dominante nos homens e recessivo nas mulheres.\n\nAssinale a alternativa correta, referente às probabilidades genotípicas e/ou fenotípicas dos descendentes de um cruzamento entre um homem não calvo e uma mulher calva.",
+  "options": [
+   "Todos os descendentes, sejam homens ou mulheres, serão calvos, pois herdarão o alelo c' da mãe, que é dominante.",
+   "50% dos filhos homens e 50% da filhas mulheres serão calvos, devido à presença do alelo c', enquanto os demais serão não calvos, pois nestes o alelo se comportará como recessivo.",
+   "Todos os filhos homens serão calvos e todas as filhas mulheres serão não calvas, devido à heterozigose do genótipo.",
+   "50% dos filhos homens serão calvos e 50% serão não calvos; todas as filhas mulheres serão não calvas.",
+   "Todos os descendentes homens serão calvos, mas apenas 50% das mulheres apresentarão esse fenótipo, devido à expressividade variada da característica."
+  ],
+  "correct_index": 2,
+  "explanation": "O homem não calvo é homozigoto cc (o alelo c' dominante nele o tornaria calvo) e a mulher calva é c'c' (só calva em homozigose, pois o alelo é recessivo nas mulheres). Todos os filhos serão c'c, heterozigotos. Nos filhos homens, c' é dominante e eles serão calvos; nas filhas, c' é recessivo e elas serão não calvas. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q065",
+  "subject": "biologia",
+  "topic_key": "8d6ebf5d-7a8b-8d4a-2b7d-5a964fc3a9a0",
+  "prompt": "Em uma recente coluna jornalística que discutia os benefícios do exercício físico, a pesquisadora e professora Cristina Bonorino definiu certas abordagens metodológicas muito utilizadas em pesquisas genéticas e de biologia molecular: 'As ômicas (genômica, transcriptômica, proteômica) são maneiras altamente tecnológicas de estudar um problema: se faz uma varredura de tudo o que está sendo produzido e se analisa isso com o uso de inteligência artificial. Usamos muito hoje essa abordagem, gerando quantidades de dados gigantescas'.\n\nAssinale com V (verdadeiro) ou F (falso) as afirmações abaixo, sobre conceitos básicos da biologia molecular.\n( ) A transcrição de um gene, em organismos eucariotos, envolve a geração de um transcrito primário heterogêneo no núcleo, que deverá ser processado e transportado para o citoplasma da célula.\n( ) As proteínas são moléculas poliméricas, cujas unidades monoméricas consistem de aminoácidos.\n( ) O código genético é dito redundante (ou degenerado), pois independentemente do organismo avaliado, um determinado códon (combinação de três nucleotídeos) corresponde sempre ao mesmo aminoácido.\n( ) O genoma é o conjunto das informações hereditárias de um organismo, contidas nas regiões gênicas e intergênicas dos cromossomos, mitocôndrias e plastídeos.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "V – V – F – V.",
+   "V – F – V – F.",
+   "F – V – F – V.",
+   "F – F – V – V.",
+   "F – V – V – F."
+  ],
+  "correct_index": 0,
+  "explanation": "1ª verdadeira: em eucariotos o transcrito primário é gerado no núcleo, processado e exportado ao citoplasma. 2ª verdadeira: proteínas são polímeros de aminoácidos. 3ª falsa: a redundância significa que vários códons codificam o mesmo aminoácido; a afirmação descreve a universalidade do código. 4ª verdadeira: o genoma inclui regiões gênicas e intergênicas de cromossomos, mitocôndrias e plastídeos. Sequência V – V – F – V. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q066",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "A continuidade da vida se baseia na reprodução das células ou divisão celular. Rudolph Virchow, um médico alemão, afirmou em 1855: 'Onde existe uma célula deve ter havido uma célula preexistente, assim como o animal somente surge de um animal e a planta somente de uma planta'. Nos seres eucariontes, a divisão celular se dá por mitose ou meiose. (Adaptado de: CAMPBELL et al. Biologia. 8. ed. Porto Alegre: Artmed, 2010.)\n\nAssinale com V (verdadeiro) ou F (falso) as afirmações abaixo, referentes aos processos de divisão celular em eucariontes.\n( ) A segregação aleatória de cromossomos homólogos ajuda a gerar variação genética nos descendentes de espécies de reprodução sexuada.\n( ) O final da mitose resulta em duas células haploides e duas diploides.\n( ) O pareamento dos cromossomos possibilita o crossing-over entre cromátides não homólogas.\n( ) Através da mitose, as células mortas são substituídas por células novas, geneticamente diferentes.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "V – V – V – F.",
+   "V – F – F – V.",
+   "V – F – F – F.",
+   "F – V – V – F.",
+   "F – F – F – V."
+  ],
+  "correct_index": 2,
+  "explanation": "1ª verdadeira: a segregação independente de homólogos na meiose gera variabilidade. 2ª falsa: a mitose produz duas células geneticamente idênticas, com a mesma ploidia da célula-mãe. 3ª falsa: o crossing-over ocorre entre cromátides não irmãs de cromossomos homólogos pareados, e não entre cromátides de cromossomos não homólogos. 4ª falsa: as células-filhas da mitose são geneticamente idênticas à original. Sequência V – F – F – F. Gabarito: (C).",
+  "k": "C"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q068",
+  "subject": "biologia",
+  "topic_key": "2aebdb5a-2491-3e3a-9a33-fbf20dca5e71",
+  "prompt": "Considere as seguintes afirmações sobre a produtividade e o fluxo de energia nas cadeias e teias alimentares.\nI - Algumas atividades humanas, como a conversão de florestas em pastagens e o desenvolvimento urbano, podem interferir na produtividade primária.\nII - Os consumidores primários incorporam a totalidade da energia solar captada pelos produtores.\nIII - A transferência de energia em uma cadeia alimentar é bidirecional: inicia nos produtores e segue rumo aos consumidores terciários, retornando através da ação dos decompositores.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "correct_index": 0,
+  "explanation": "I é verdadeira: a conversão de florestas e a urbanização alteram a produtividade primária. II é falsa: os consumidores primários aproveitam apenas parte da energia dos produtores (cerca de 10%), pois o restante se perde em respiração, calor e material não consumido. III é falsa: o fluxo de energia é unidirecional (a energia não retorna, ao contrário da matéria, que é reciclada). Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q069",
+  "subject": "biologia",
+  "topic_key": "bd42bf6b-861b-f8c9-6296-37d63273b085",
+  "prompt": "Considere o segmento abaixo.\nO bioma Pampa brasileiro é caracterizado por vegetação gramínea e cobre metade do Rio Grande do Sul, o estado mais meridional do Brasil, na fronteira com a Argentina e o Uruguai. O Pampa é o bioma em maior risco no Brasil, de acordo com o índice de Risco de Conservação, e dados recentes apontam um aumento alarmante de 92% na perda da vegetação do Pampa brasileiro em 2021, em comparação com os dados de 2020. O Brasil deve aumentar os esforços de conservação nesse bioma esquecido. (Adaptado de: ELLWANGER et al. Protect Brazil's overlooked Pampa biome. Science, v. 377, n. 6607, 2022.)\n\nAs plantas que caracterizam o bioma do Pampa mencionado acima fazem parte do grupo das angiospermas.\n\nAssinale a alternativa correta a respeito desse grupo de seres vivos.",
+  "options": [
+   "As angiospermas, diferentemente das gimnospermas, não apresentam alternância de gerações no seu ciclo de vida.",
+   "O grão de pólen, após ser depositado no estigma, forma o tubo polínico, pelo qual os gametas masculinos são transportados em direção ao óvulo.",
+   "A seiva bruta, nesse grupo de plantas, é transportada da raiz até as folhas pelos elementos crivados do xilema.",
+   "A nutrição orgânica da planta é proveniente das raízes.",
+   "As folhas possuem estômatos, que são responsáveis pelo acúmulo de água por transporte ativo."
+  ],
+  "correct_index": 1,
+  "explanation": "Nas angiospermas, o grão de pólen que chega ao estigma emite o tubo polínico, que conduz os gametas masculinos até o óvulo (fecundação dupla). As demais estão erradas: todas as plantas têm alternância de gerações; a seiva bruta sobe pelos vasos do xilema (os elementos crivados pertencem ao floema); a nutrição orgânica vem da fotossíntese nas folhas; e os estômatos regulam trocas gasosas e a perda de água, e não acumulam água por transporte ativo. Gabarito: (B).",
+  "k": "B"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q070",
+  "subject": "biologia",
+  "topic_key": "12595126-24ed-6947-a2fb-d29bfdebaa15",
+  "prompt": "A maior parte das células requer um aporte contínuo de oxigênio e uma remoção também contínua de dióxido de carbono. Esses gases respiratórios são trocados por difusão entre os fluidos corporais e o ambiente, o que requer adaptações dos sistemas orgânicos para permitir essas trocas em diferentes ambientes.\n\nConsidere as seguintes afirmações sobre a respiração nos vertebrados.\nI - Os peixes têm poucas áreas de trocas gasosas nas brânquias, ventiladas continuamente pela água.\nII - Os sacos aéreos, uma das adaptações que facilita o voo das aves, comunicam-se com o pulmão, mas não realizam trocas gasosas.\nIII - O aumento da área de trocas gasosas nos pulmões de seres humanos deve-se aos milhões de alvéolos.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 3,
+  "explanation": "I é falsa: as brânquias dos peixes têm grande área de trocas, com muitas lamelas, e não poucas áreas. II é verdadeira: os sacos aéreos das aves se comunicam com os pulmões, ajudam na ventilação e na leveza, mas não realizam trocas gasosas. III é verdadeira: os milhões de alvéolos ampliam a superfície de trocas nos pulmões humanos. Gabarito: (D).",
+  "k": "D"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q071",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "[Figura/imagem transcrita em texto: gráfico da concentração de açúcares (que diminui) e de etanol (que aumenta) em função do tempo de fermentação do vinho, mostrando relação inversa entre as duas curvas.]\n\nO gráfico mostra a relação inversamente proporcional entre concentração de açúcares e etanol, em função do tempo de fermentação do vinho.\n\nCom relação ao processo de fermentação representado, considere as seguintes afirmações.\nI - O aumento gradual da concentração de etanol é resultado do consumo gradual dos açúcares pelos microrganismos.\nII - A fermentação alcoólica é o processo celular responsável pela conversão dos açúcares em etanol.\nIII - A fermentação ocorre no citosol da célula, e a síntese de ATP é um dos resultados finais.\n\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "correct_index": 4,
+  "explanation": "As três são verdadeiras: os microrganismos (leveduras) consomem os açúcares e produzem etanol, de modo que a concentração de etanol cresce enquanto a de açúcares cai; a fermentação alcoólica é o processo que converte açúcares em etanol e CO2; e ocorre no citosol, com produção líquida de ATP pela glicólise. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q072",
+  "subject": "biologia",
+  "topic_key": "12595126-24ed-6947-a2fb-d29bfdebaa15",
+  "prompt": "Em um artigo publicado na revista eLife (2020), pesquisadores marcaram células embrionárias com diferentes sondas fluorescentes, a fim de rastrear o processo de diferenciação celular. As células do endoderma embrionário foram marcadas com uma sonda fluorescente vermelha; já as células do mesoderma e do ectoderma foram marcadas com sondas azul e verde, respectivamente.\n\nCom relação aos resultados observados nos animais adultos, assinale a alternativa correta.",
+  "options": [
+   "As células do sistema nervoso estavam marcadas com a sonda verde.",
+   "As células musculares estavam marcadas com a sonda vermelha.",
+   "As células do epitélio do sistema digestório estavam marcadas com a sonda azul.",
+   "As células ósseas estavam marcadas com a sonda verde.",
+   "As células do sangue estavam marcadas com a sonda vermelha."
+  ],
+  "correct_index": 0,
+  "explanation": "O sistema nervoso deriva do ectoderma (sonda verde). Músculos, ossos e sangue derivam do mesoderma (sonda azul), e o epitélio do sistema digestório deriva do endoderma (sonda vermelha). Só a primeira alternativa é compatível. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q073",
+  "subject": "biologia",
+  "topic_key": "50134ab8-9e30-5e70-150a-c3a1374d31ea",
+  "prompt": "Recentemente, pesquisadores da Universidade de Berkeley, na Califórnia, identificaram a maior espécie de bactéria conhecida até o momento, denominada Thiomargarita magnifica. Diferentemente das bactérias comuns, além de poder ser visualizada a olho nu, essa bactéria tem material genético (DNA) e ribossomos estocados em organelas.\n\nCom relação aos ribossomos, assinale a alternativa correta.",
+  "options": [
+   "Estão localizados, em bactérias, no retículo endoplasmático rugoso.",
+   "São formados por três subunidades.",
+   "São responsáveis por armazenar a informação gênica em códons funcionais.",
+   "São organelas formadas exclusivamente por cadeias de RNA ribossomal.",
+   "São responsáveis pela síntese de proteínas, juntamente com os RNAs mensageiro e transportadores."
+  ],
+  "correct_index": 4,
+  "explanation": "Os ribossomos realizam a tradução (síntese de proteínas), em conjunto com o RNA mensageiro e os RNAs transportadores. As outras estão erradas: bactérias não têm retículo endoplasmático; os ribossomos têm duas subunidades; a informação gênica é armazenada no DNA, e não nos ribossomos; e são formados por RNA ribossomal e proteínas. Gabarito: (E).",
+  "k": "E"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q074",
+  "subject": "biologia",
+  "topic_key": "bd42bf6b-861b-f8c9-6296-37d63273b085",
+  "prompt": "Com relação às plantas com metabolismo C4, assinale a alternativa correta.",
+  "options": [
+   "Elas minimizam a fotorrespiração ao separar a fixação inicial de CO2 e o ciclo de Calvin.",
+   "As células do mesófilo possuem cloroplastos sem a presença de grana.",
+   "A enzima RubisCo é insensível à inibição por O2, o que minimiza a fotorrespiração.",
+   "As plantas possuem estômatos em apenas uma das faces da folha.",
+   "A enzima RubisCo está presente majoritariamente nas células do mesófilo."
+  ],
+  "correct_index": 0,
+  "explanation": "Nas plantas C4, a fixação inicial do CO2 (pela PEP carboxilase, no mesófilo) é separada espacialmente do ciclo de Calvin (nas células da bainha do feixe), o que concentra CO2 em torno da RubisCo e minimiza a fotorrespiração. A RubisCo continua sensível ao O2 e está majoritariamente nas células da bainha, não no mesófilo; os cloroplastos do mesófilo têm grana, e os estômatos não se restringem a uma face da folha. Gabarito: (A).",
+  "k": "A"
+ },
+ {
+  "source_key": "UFRGS-2023-F1-D2-Q075",
+  "subject": "biologia",
+  "topic_key": "a5e876bb-a1a0-ac50-b91e-dfd6c32da056",
+  "prompt": "Em um artigo intitulado 'Frugivoria sustenta o ciclo do nitrogênio' (Frugivory underpins the nitrogen cycle), pesquisadores da UNESP constataram, pela primeira vez, que animais herbívoros (como a anta e o queixada) são fundamentais para o ciclo do nitrogênio nas florestas brasileiras. Segundo os pesquisadores, as áreas florestais livres desses animais apresentaram uma quantidade de nitrogênio no solo 95% menor em relação às áreas com a presença deles. (Adaptado de: VILLAR et al. Frugivory underpins the nitrogen cycle. Functional Ecology 35(2):357-368.)\n\nCom relação às diferentes formas de excreção de nitrogênio em animais, assinale a alternativa correta.",
+  "options": [
+   "As diferentes formas de excreção de nitrogênio em animais estão relacionadas ao habitat das espécies: animais terrestres excretam ureia; enquanto espécies aquáticas excretam somente amônia.",
+   "A amônia é altamente tóxica para os animais, pois interfere em processos metabólicos como a respiração celular. Animais que excretam amônia são, na sua maioria, espécies aquáticas, pois dessa forma ela pode ser dissolvida em grandes volumes de água.",
+   "A excreção de ureia por espécies terrestres, como mamíferos, tem como vantagens sua baixa toxicidade e reduzida solubilidade em água.",
+   "Muitos répteis e aves excretam nitrogênio na forma de ácido úrico, um composto nitrogenado relativamente não tóxico e com alta solubilidade em água.",
+   "As diferentes formas de excreção de nitrogênio estão inversamente relacionadas com a demanda energética das espécies: espécies com alta demanda energética, como mamíferos, excretam compostos nitrogenados mais simples como ureia."
+  ],
+  "correct_index": 1,
+  "explanation": "A amônia é muito tóxica e exige muita água para ser diluída, por isso é excretada principalmente por animais aquáticos. As outras afirmações são incorretas: nem todos os terrestres excretam ureia (aves e muitos répteis excretam ácido úrico) nem as espécies aquáticas excretam somente amônia; a ureia tem baixa toxicidade, mas é solúvel em água; o ácido úrico é pouco solúvel em água (o que economiza água); e a relação com a demanda energética não é a descrita. Gabarito: (B).",
+  "k": "B"
+ }
+]

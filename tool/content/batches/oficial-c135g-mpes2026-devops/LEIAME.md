@@ -1,0 +1,1 @@
+C135-G. 20 aprovadas de 26 candidatas. Reutilização staging CNS109 e CNS110; originais locais e gabarito definitivo páginas 19,20. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases.

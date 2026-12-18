@@ -1,0 +1,1 @@
+select public.content_promote_batch('oficial:c105-ufrgs2025-d1-geo2', '{"76e84f64-92d1-0c03-0aa9-f9a59ee71fb8":"3d8ed012-2fd0-49b8-b238-294f80dcec07","bbe1a37e-c8c3-b011-70c6-e67b6a984cfd":"6ef525e5-6426-4cef-8f65-52f84fde3162"}'::jsonb);

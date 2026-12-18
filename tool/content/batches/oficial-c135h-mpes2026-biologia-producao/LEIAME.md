@@ -1,0 +1,1 @@
+C135-H. 26 aprovadas de 27 candidatas. Reutilização staging CNS107, CNS114, CNS116; originais locais com SHA-256 confrontados com inventário e gabarito definitivo páginas 17,24,26 renderizadas. Itens clínicos e normativos não selecionados. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases.

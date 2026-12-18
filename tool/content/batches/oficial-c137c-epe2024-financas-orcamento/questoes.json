@@ -1,0 +1,306 @@
+[
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q036",
+    "subject": "contabilidade_geral",
+    "topic_key": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+    "prompt": "As técnicas de Avaliação de Ativos (Valuation) são bastante utilizadas, por exemplo, em movimentos de fusões e aquisições de empresas. Em relação a tais técnicas, assinale a afirmativa correta.",
+    "options": [
+      "O Valuation é uma busca objetiva pelo valor “verdadeiro” do ativo, onde sabe-se que inexistirá viés.",
+      "Uma boa avaliação fornece uma estimativa precisa do valor, pois nestes processos de fusões e aquisições é desejável não haver margem para imprecisão.",
+      "Nas técnicas ou modelos de Valuation a quantidade de atributos quantitativos do modelo não determina uma menor chance de viés na avaliação.",
+      "A qualidade da avaliação independe de premissas acerca do setor econômico do qual a empresa não faz parte diretamente.",
+      "O payoff (retorno) do Valuation independe da imprecisão da estimativa de valor gerada pelo modelo."
+    ],
+    "correct_index": 2,
+    "explanation": "A qualidade da avaliação depende das premissas, dos dados e da adequação do modelo. Acrescentar variáveis quantitativas não elimina automaticamente vieses nem garante precisão. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q037",
+    "subject": "contabilidade_geral",
+    "topic_key": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+    "prompt": "Os modelos de Valuation podem ser agrupados em pelo menos três grandes grupos: Valor Absoluto, Valor Relativo e Avaliação por Opções. Sobre esse tema, assinale a afirmativa correta.",
+    "options": [
+      "A avaliação por Fluxo de Caixa Descontado é um modelo de Valor Relativo, com uma estimativa de valor obtida a partir de comparáveis.",
+      "O ferramental da avaliação por Fluxo de Caixa Descontado em ativos reais, como para uma empresa, foca na geração de caixa, sendo inócuo para estimativa de valor o nível de endividamento da mesma.",
+      "Nos modelos de Valor Relativo, como em uma avaliação por Fluxo de Caixa Descontado, o custo do capital é que permitirá projetar os fluxos futuros que irão compor o valor do ativo.",
+      "A Avaliação por Múltiplos é um modelo de Valor Relativo que pode ser aplicável mesmo sem séries históricas disponíveis para as métricas das empresas ditas comparáveis.",
+      "A avaliação por Opções é uma técnica mais flexível, indicada apenas para ativos financeiros."
+    ],
+    "correct_index": 3,
+    "explanation": "A avaliação relativa pode utilizar múltiplos contemporâneos ou prospectivos de empresas comparáveis. O fluxo de caixa descontado, diferentemente, calcula valor intrínseco a partir dos fluxos esperados e da taxa de desconto. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q038",
+    "subject": "matematica_financeira",
+    "topic_key": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+    "prompt": "Sobre a relação entre o Investimento realizado para compra de determinado ativo (I0), o Valor Presente Líquido (VPL) e a Taxa Interna de Retorno (TIR) no seu processo de Avaliação (Valuation), assinale a afirmativa correta.",
+    "options": [
+      "Quanto maior I0, tudo mais constante, menor o VPL.",
+      "Quanto menor I0, tudo mais constante, menor o VPL.",
+      "Não há relação entre I0 e VPL.",
+      "A TIR é a taxa que maximiza o Valuation.",
+      "A TIR é a taxa que permite projetar os fluxos de caixa para o futuro."
+    ],
+    "correct_index": 0,
+    "explanation": "O VPL é a soma dos fluxos futuros descontados menos o investimento inicial. Mantidos constantes os fluxos e a taxa, aumentar o investimento inicial reduz o VPL. A TIR é a taxa que zera o VPL. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q041",
+    "subject": "gestao_projetos",
+    "topic_key": "3ebace5a-e12d-1cd7-2720-ef136f763653",
+    "prompt": "No processo de Estruturação e Avaliação de Projetos existem algumas regras de decisão para qualificar um processo como financeiramente viável ou não. Sobre esse tema, analise as afirmativas a seguir. I. Independente da técnica de avaliação, apenas os projetos com Valor Presente Líquido positivo devem ser considerados como opção de investimento. II. A construção da Estrutura Analítica do Projeto (EAP) não deve considerar EAPs anteriores, para evitar o “viés de construção”. III. A Estrutura Analítica do Projeto (EAP) deve explicitar todos os subprodutos. O subproduto que não estiver na EAP não faz parte do escopo do projeto. Está correto o que se afirma em",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "III, apenas.",
+      "I e II, apenas",
+      "II e III, apenas."
+    ],
+    "correct_index": 2,
+    "explanation": "A EAP representa o escopo total do trabalho mediante decomposição das entregas. Modelos e EAPs anteriores podem servir de referência, e o VPL não é a única consideração possível em decisões de projetos. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q042",
+    "subject": "contabilidade_geral",
+    "topic_key": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+    "prompt": "Sobre o Capital Asset Pricing Model (CAPM), assinale a afirmativa incorreta.",
+    "options": [
+      "Permite calcular o retorno esperado ao se investir em determinado ativo.",
+      "Tem como parâmetro para aferição de risco um beta para cada ativo que, quanto maior, maior a exposição ao risco à qual se está incorrendo quando se aloca recursos no referido ativo.",
+      "Pressupõe a existência de uma carteira de mercado, cujo retorno determina o prêmio de risco para cada ativo.",
+      "Permite estimar o custo do capital próprio, em um processo de captação de recursos.",
+      "Não incorpora a possibilidade de um fator de risco sistêmico negativo."
+    ],
+    "correct_index": 4,
+    "explanation": "O beta pode ser negativo quando a covariância dos retornos do ativo com o mercado é negativa. O CAPM admite essa possibilidade, de modo que E é a afirmativa incorreta. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q043",
+    "subject": "contabilidade_geral",
+    "topic_key": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+    "prompt": "Considere que a Energy Enterprises (EE) seja uma empresa brasileira que almeja captar recursos financeiros para ampliar sua estrutura de produção. Para tanto, os princípios de Finanças Corporativas sinalizam como variável chave a ser considerada o custo do capital, que pode ser aferido a partir da(o)",
+    "options": [
+      "estimativa do Custo Médio Ponderado do Capital (CMPC) que, quanto maior for, menor será a taxa a ser paga pela EE para captar os recursos necessários ao seu investimento.",
+      "custo de Oportunidade do Capital, que independe da taxa livre de risco no Brasil.",
+      "da taxa de câmbio no Brasil, independente da fonte de captação.",
+      "Selic, independentemente da aversão ao risco dos tomadores de decisão da EE.",
+      "estimativa do Custo Médio Ponderado do Capital (CMPC), que envolve no cálculo o custo do capital próprio, este obtido via estimativa de um Capital Asset Pricing Model (CAPM)."
+    ],
+    "correct_index": 4,
+    "explanation": "O CMPC pondera os custos do capital próprio e da dívida conforme sua participação na estrutura de financiamento, considerando o efeito tributário da dívida quando aplicável. O CAPM é uma forma de estimar o custo do capital próprio. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q046",
+    "subject": "afo",
+    "topic_key": "7546642f-f6e5-55ca-8867-a6c88d20c7bb",
+    "prompt": "No que diz respeito à classificação orçamentária da despesa, temos diversas possibilidades, a saber: I. a classificação que permite identificar o programa de trabalho do governo segundo Órgãos e Unidades Orçamentárias (UO's). II. a classificação que permite identificar as áreas nas quais as despesas ocorrem; ou ainda. III. a classificação que possibilita a obtenção de informações macroeconômicas sobre os efeitos dos gastos do setor público na economia. O texto caracteriza, respectivamente, as seguintes classificações da despesa pública:",
+    "options": [
+      "institucional, funcional e por natureza da despesa.",
+      "por natureza da despesa, institucional e funcional.",
+      "funcional, institucional e por natureza da despesa.",
+      "institucional, por natureza da despesa e funcional.",
+      "esfera orçamentária, funcional e institucional."
+    ],
+    "correct_index": 0,
+    "explanation": "A classificação institucional identifica órgãos e unidades; a funcional identifica áreas de atuação; a natureza da despesa discrimina características econômicas e objetos de gasto. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q049",
+    "subject": "afo",
+    "topic_key": "32efa7a5-6e73-6913-354b-2cf037b12d27",
+    "prompt": "Depósitos em Caução, Fianças, Operações de Crédito por Antecipação de Receita Orçamentária (ARO) são exemplos de recursos financeiros que apresentam caráter temporário, classificados no orçamento como",
+    "options": [
+      "Receita de Serviços.",
+      "Receita Intraorçamentária.",
+      "Ingressos Extraorçamentários.",
+      "Receita Corrente.",
+      "Receita Patrimonial."
+    ],
+    "correct_index": 2,
+    "explanation": "Esses ingressos têm caráter temporário e não representam receita orçamentária definitiva. Depósitos e cauções geram obrigações de devolução; operações ARO têm tratamento extraorçamentário. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q050",
+    "subject": "afo",
+    "topic_key": "32efa7a5-6e73-6913-354b-2cf037b12d27",
+    "prompt": "Sobre a Receita Orçamentária do setor público e suas classificações, analise as afirmativas a seguir. I. A classificação da receita orçamentária, a exemplo do que ocorre na despesa, é de utilização obrigatória por todos os entes da Federação. II. É facultado o desdobramento da classificação da receita orçamentária para atendimento das necessidades dos entes públicos. III. Por natureza de receita e indicador de resultado primário são exemplos de critérios para classificação da receita orçamentária do setor público. Está coreto o que se afirma em",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct_index": 4,
+    "explanation": "Na estrutura examinada em 2024, as classificações comuns são obrigatórias, admitindo-se detalhamentos pelos entes conforme suas necessidades. Natureza da receita e indicador de resultado primário são critérios distintos. As três afirmativas estão corretas. Gabarito: (E).",
+    "k": "E"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q051",
+    "subject": "afo",
+    "topic_key": "32efa7a5-6e73-6913-354b-2cf037b12d27",
+    "prompt": "Considerando a classificação orçamentária por natureza de receita do setor público federal, o agrupamento “3.01.1” no código a seguir Receita: 1.1.1.3.01.1.1 refere-se à(ao)",
+    "options": [
+      "Categoria Econômica.",
+      "Origem.",
+      "Desdobramento para identificação de peculiaridades.",
+      "Tipo.",
+      "Espécie."
+    ],
+    "correct_index": 2,
+    "explanation": "Na codificação adotada na prova de 2024, os três primeiros dígitos indicam categoria econômica, origem e espécie. Os quatro seguintes detalham peculiaridades da receita; o último representa seu tipo. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q053",
+    "subject": "afo",
+    "topic_key": "32efa7a5-6e73-6913-354b-2cf037b12d27",
+    "prompt": "Considerando o modelo de orçamento existente no Brasil, tem-se, pela ordem de ocorrência dos fenômenos econômicos, as seguintes etapas da receita orçamentária:",
+    "options": [
+      "Lançamento – Previsão – Recolhimento – Arrecadação.",
+      "Lançamento – Previsão – Arrecadação – Recolhimento.",
+      "Previsão – Lançamento – Arrecadação – Recolhimento.",
+      "Previsão – Lançamento – Arrecadação – Avaliação.",
+      "Lançamento – Previsão – Arrecadação – Avaliação."
+    ],
+    "correct_index": 2,
+    "explanation": "Primeiro estima-se a receita; em seguida ocorre o lançamento, quando cabível, a arrecadação pelos agentes arrecadadores e o recolhimento dos valores ao caixa do Tesouro. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q054",
+    "subject": "afo",
+    "topic_key": "7546642f-f6e5-55ca-8867-a6c88d20c7bb",
+    "prompt": "A Secretaria do Tesouro Nacional (STN) afere a capacidade de pagamento do setor público subnacional a partir de, entre outros, um indicador de poupança que se utiliza da despesa empenhada em relação a um componente de receita pública. Quando opta por essa etapa da despesa para aferir um indicador de poupança, a STN está",
+    "options": [
+      "agindo com menor rigor, pois a despesa empenhada é igual ou inferior à despesa efetivamente paga.",
+      "sendo mais rigorosa, pois, desse modo, tende a subestimar o resultado do indicador de poupança.",
+      "adotando um critério inócuo para aferir poupança, pois qualquer que seja a componente de despesa, a estimativa do referido indicador não se altera.",
+      "sobrestimando o indicador de poupança, por subestimar a despesa.",
+      "afrontando os princípios da LRF, já que empenhos podem ser anulados e/ou cancelados."
+    ],
+    "correct_index": 1,
+    "explanation": "No cenário descrito, usar a despesa empenhada, que inclui compromissos ainda não pagos, tende a considerar uma despesa maior do que a efetivamente paga. Isso torna a medida de poupança mais conservadora. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q056",
+    "subject": "afo",
+    "topic_key": "7546642f-f6e5-55ca-8867-a6c88d20c7bb",
+    "prompt": "A etapa da despesa pública que verifica o direito adquirido pelo credor tendo por base os títulos e documentos comprobatórios do respectivo crédito é denominada",
+    "options": [
+      "empenho, que tem por fim apurar a origem e o objeto do que se deve pagar; a importância exata a pagar e a quem se deve pagar a importância para extinguir a obrigação.",
+      "empenho, que tem por fim quitar a Nota de Empenho para extinguir a obrigação.",
+      "liquidação, etapa na qual se apura a origem e o objeto do que se deve pagar, a importância exata a pagar e a quem se deve pagar a importância para extinguir a obrigação.",
+      "liquidação, etapa na qual se apura a origem e o objeto do que se deve pagar; a importância aproximada a pagar para posterior atualização e a quem se deve pagar o valor atualizado para extinguir a obrigação.",
+      "pagamento, em que o direito adquirido corresponde ao crédito a ser efetivado a partir de despacho exarado por autoridade competente."
+    ],
+    "correct_index": 2,
+    "explanation": "A liquidação verifica o direito do credor com base nos documentos comprobatórios e determina a origem, o valor exato e o destinatário do pagamento. É distinta do empenho e do pagamento. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q059",
+    "subject": "afo",
+    "topic_key": "4759f8b3-7c5f-4a79-1c57-b5dd59c24d43",
+    "prompt": "Considere uma classificação útil com duas opções para efeito de análise do processo de evolução conceitual e técnica do orçamento público: tradicional e moderno. No Brasil, a idealização do orçamento moderno ainda está representada no chamado Orçamento-Programa. Nessa linha, associe (1) Orçamento Tradicional e (2) Orçamento-Programa às afirmativas a seguir. ( ) Inexistem sistemas de acompanhamento e medição do trabalho, assim como dos resultados. ( ) As decisões orçamentárias são tomadas tendo em vista as necessidades das unidades organizacionais. ( ) As decisões orçamentárias são tomadas com base em avaliações e análises técnicas das alternativas possíveis. ( ) Utilização sistemática de indicadores e padrões de medição do trabalho e dos resultados. Assinale a opção que apresenta a associação correta, na ordem apresentada.",
+    "options": [
+      "1 – 1 – 2 – 2.",
+      "2 – 2 – 1 – 1.",
+      "1 – 2 – 1 – 2.",
+      "1 – 2 – 2 – 1.",
+      "2 – 1 – 2 – 1."
+    ],
+    "correct_index": 0,
+    "explanation": "O orçamento tradicional concentra-se em insumos e necessidades das unidades. O orçamento-programa articula recursos, objetivos, alternativas e indicadores de desempenho. A sequência é 1, 1, 2, 2. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q064",
+    "subject": "contabilidade_geral",
+    "topic_key": "17cf44dd-6d5b-843a-b724-ff9a5852d605",
+    "prompt": "As opções a seguir apresentam premissas inerentes ao modelo CAPM de precificação de ativos, à exceção de uma. Assinale-a.",
+    "options": [
+      "Investidores otimizam a razão retorno/variância.",
+      "Há um horizonte de planejamento de um único período.",
+      "Todos possuem os mesmos insumos e informações.",
+      "As expectativas são heterogêneas.",
+      "Todos os ativos são negociados publicamente."
+    ],
+    "correct_index": 3,
+    "explanation": "Na formulação clássica do CAPM, pressupõem-se expectativas homogêneas dos investidores sobre os retornos, riscos e covariâncias. A alternativa D contraria essa hipótese. Gabarito: (D).",
+    "k": "D"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q070",
+    "subject": "matematica_financeira",
+    "topic_key": "22a3c3fe-5f54-cae6-99c7-671fb97c9414",
+    "prompt": "Para definir um Plano de Cargos e Carreiras com duração de 10 anos, o gestor deve optar entre o Plano A: propor um salário inicial de R$ 10 mil, com incrementos sucessivos e cumulativos de 5% ao ano, e o Plano B: propor um teto de R$ 15 mil no fim da carreira de 10 anos. O valor inicial será calculado, descontando-se 5% do valor final, cumulativamente, a cada ano. A respeito das duas possibilidades, assinale a afirmativa correta.",
+    "options": [
+      "Os dois planos de carreiras são equivalentes no salário inicial e no final.",
+      "O Plano A é mais vantajoso para o empregado.",
+      "O Plano B gera maior custo ao empregador.",
+      "O salário inicial do Plano B será R$7.500,00.",
+      "O salário final do Plano A será igual a R$ 15.000,00."
+    ],
+    "correct_index": 1,
+    "explanation": "Com dez acréscimos de 5%, o plano A atinge aproximadamente R$16.289. Com dez reduções sucessivas de 5%, o plano B parte de aproximadamente R$8.981 e chega a R$15.000. O plano A oferece valores superiores no início e no final do horizonte descrito. Gabarito: (B).",
+    "k": "B"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q072",
+    "subject": "matematica_financeira",
+    "topic_key": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+    "prompt": "A fim de avaliar o impacto financeiro líquido advindo de uma estratégia de política que implicou em renúncia fiscal, o gestor considera I. a estimativa da renúncia como o investimento inicial; II. o valor presente dos fluxos esperados para o incremento da arrecadação do setor beneficiado a partir da renúncia, como a geração de valor daquela ação. Nesse caso, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O gestor está avaliando a estratégia da renúncia fiscal segundo o que estabelece a metodologia do Valor Presente Líquido. ( ) Se I é maior que II, a estratégia pode ser considerada bem sucedida. ( ) Não há como se falar em Valor Presente Líquido, quando é incerto o fluxo futuro de um incremento de arrecadação. ( ) Um valor positivo para II implica em uma política de renúncia fiscal bem sucedida para promoção do equilíbrio financeiro do ente público. As afirmativas são, respetivamente,",
+    "options": [
+      "V – F – F – F.",
+      "F – V – F – F.",
+      "F – F – V – F.",
+      "F – F – F – V.",
+      "F – F – F – F."
+    ],
+    "correct_index": 0,
+    "explanation": "Na metodologia proposta, VPL = II − I. Se I supera II, o VPL é negativo; estimativas incertas podem ser avaliadas com cenários. II positivo isoladamente não garante resultado líquido favorável. Sequência V, F, F, F. Gabarito: (A).",
+    "k": "A"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q074",
+    "subject": "matematica_financeira",
+    "topic_key": "2b5af494-a6d5-b5ff-ad26-32e43678806d",
+    "prompt": "No processo de análise de viabilidade técnica e econômico-financeira de projetos, temos diversas componentes que devem ser consideradas para aferição de valor. A esse respeito, assinale a afirmativa correta.",
+    "options": [
+      "A métrica chave para a análise de viabilidade econômico-financeira é o Investimento Inicial, que, quanto maior for, menor será o Valor Presente Líquido.",
+      "As premissas para definição do fluxo de caixa não devem se estender aos fatores utilizados na sua projeção.",
+      "Sob a ótica econômico-financeira, os gastos com capital (CAPEX) e os custos operacionais (OPEX) são elementos-chaves para definição e projeção do Fluxo de Caixa.",
+      "Uma lacuna a ser preenchida pelas metodologias de avaliação é a inexistência de uma métrica que permita estimar o tempo para recuperação do capital investido.",
+      "A taxa de desconto para trazer a valor presente o fluxo de caixa não pode ser superior à utilizada para projetá-lo."
+    ],
+    "correct_index": 2,
+    "explanation": "CAPEX e OPEX são relevantes para a projeção dos fluxos de caixa. O payback estima o prazo de recuperação, e o investimento inicial sozinho não determina a viabilidade. Gabarito: (C).",
+    "k": "C"
+  },
+  {
+    "source_key": "FGV-EPE-2024-CNS009-T1-Q078",
+    "subject": "afo",
+    "topic_key": "7546642f-f6e5-55ca-8867-a6c88d20c7bb",
+    "prompt": "A programação orçamentária e financeira, com a definição de limites para movimentação e empenho e para as liberações financeiras, procura garantir a integração entre as duas respectivas execuções. Nesse aspecto, considere os seguintes elementos: Atributo/Elemento — Execução: Quadro Detalhamento das Despesas — 1; Limites para Empenhos — 2; Etapa de Liquidação da Despesa — 3. Os números 1, 2 e 3 referem-se à programação",
+    "options": [
+      "Orçamentária – Orçamentária – Orçamentária.",
+      "Orçamentária – Financeira – Financeira.",
+      "Financeira – Orçamentária – Orçamentária.",
+      "Financeira – Financeira – Financeira.",
+      "Financeira – Orçamentária – Financeira."
+    ],
+    "correct_index": 0,
+    "explanation": "O detalhamento das despesas, os limites para empenho e a liquidação estão associados à execução orçamentária. A programação financeira trata dos recursos disponíveis e dos desembolsos. Gabarito: (A).",
+    "k": "A"
+  }
+]

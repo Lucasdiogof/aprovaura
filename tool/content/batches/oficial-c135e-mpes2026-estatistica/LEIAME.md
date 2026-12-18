@@ -1,0 +1,1 @@
+C135-E. 20 aprovadas de 23 candidatas. Reutilização staging Work; originais e gabaritos Done.rar. Sem revisão humana; autorização declarada sem verificação independente. Deduplicação textual e alternativas; não garante paráfrases.
