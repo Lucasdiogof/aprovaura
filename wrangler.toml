@@ -1,9 +1,12 @@
 name = "aura"
 compatibility_date = "2026-01-01"
 account_id = "70b6ccb1877549c1c290d18664a7c7cb"
+main = "worker/index.mjs"
 workers_dev = true   # keep the workers.dev URL alive next to the custom domain
 
 [assets]
+binding = "ASSETS"
+run_worker_first = ["/baixar", "/baixar/*"]
 directory = "build/web"
 not_found_handling = "single-page-application"
 
