@@ -588,38 +588,48 @@ class _FinishedViewState extends State<_FinishedView> {
     return Column(
       children: [
         Expanded(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.symmetric(vertical: 12),
-            child: Center(
+          // Tela espaçosa: o conteúdo desce para o centro e o mascote cresce um
+          // pouco. Tela apertada: tamanho base, do topo, com rolagem.
+          child: LayoutBuilder(
+            builder: (context, box) => SingleChildScrollView(
+              padding: const EdgeInsets.symmetric(vertical: 12),
               child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 480),
-                child: AurudoReactionStage(
-                  mascotSize: 128,
-                  reaction: reaction,
-                  instant: _instant,
-                  headline: _FinishedHeadline(
-                    strings: strings,
-                    type: reaction.type,
-                    tier: tier,
-                    percent: (fraction * 100).round(),
-                    totalCount: widget.totalCount,
-                    isCorrectionMode: widget.isCorrectionMode,
+                constraints: BoxConstraints(minHeight: box.maxHeight - 24),
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 480),
+                    child: AurudoReactionStage(
+                      mascotSize: (128 + (box.maxHeight - 440) * 0.25).clamp(
+                        128.0,
+                        176.0,
+                      ),
+                      reaction: reaction,
+                      instant: _instant,
+                      headline: _FinishedHeadline(
+                        strings: strings,
+                        type: reaction.type,
+                        tier: tier,
+                        percent: (fraction * 100).round(),
+                        totalCount: widget.totalCount,
+                        isCorrectionMode: widget.isCorrectionMode,
+                      ),
+                      content: _ResultStatsCard(
+                        correctCount: widget.correctCount,
+                        totalCount: widget.totalCount,
+                        percent: (fraction * 100).round(),
+                        xpEarned: xpEarned,
+                        showXp: widget.awardsRewards,
+                        strings: strings,
+                        instant: _instant,
+                      ),
+                      stats: reaction.secondary.isEmpty
+                          ? null
+                          : _SecondaryBadgesRow(
+                              achievements: reaction.secondary,
+                              strings: strings,
+                            ),
+                    ),
                   ),
-                  content: _ResultStatsCard(
-                    correctCount: widget.correctCount,
-                    totalCount: widget.totalCount,
-                    percent: (fraction * 100).round(),
-                    xpEarned: xpEarned,
-                    showXp: widget.awardsRewards,
-                    strings: strings,
-                    instant: _instant,
-                  ),
-                  stats: reaction.secondary.isEmpty
-                      ? null
-                      : _SecondaryBadgesRow(
-                          achievements: reaction.secondary,
-                          strings: strings,
-                        ),
                 ),
               ),
             ),

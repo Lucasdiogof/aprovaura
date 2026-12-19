@@ -370,6 +370,28 @@ void main() {
       verify(() => streakRepository.registerActivityCompletion()).called(1);
     });
 
+    testWidgets('result screen: tall screens grow the mascot, short ones keep '
+        'the base size, buttons always stay on screen', (tester) async {
+      addTearDown(tester.view.reset);
+      final mascot = <double>[];
+      for (final h in [600.0, 700.0, 900.0]) {
+        tester.view.physicalSize = Size(360, h);
+        tester.view.devicePixelRatio = 1;
+        await tester.pumpWidget(const SizedBox());
+        await pumpQuiz(tester);
+        await answerAll(tester, correct: [false, false]);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull, reason: 'altura $h');
+        mascot.add(tester.getSize(find.byType(AurudoIllustration)).width);
+        for (final label in ['Tentar novamente', 'Sair']) {
+          final r = tester.getRect(find.text(label));
+          expect(r.bottom, lessThanOrEqualTo(h), reason: '$label em $h');
+        }
+      }
+      expect(mascot[2], greaterThan(mascot[0]));
+      expect(mascot[2], lessThanOrEqualTo(176 * 1.01));
+    });
+
     testWidgets('a non-perfect result never claims perfectFarmAura', (
       tester,
     ) async {
