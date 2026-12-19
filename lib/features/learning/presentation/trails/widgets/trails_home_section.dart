@@ -67,18 +67,27 @@ class TrailsHomeSection extends StatelessWidget {
           onTap: () => onContinue(d),
           child: LearningFocusRing(
             child: Material(
-              color: colors.surface,
+              color: Color.alphaBlend(
+                colors.primary.withValues(alpha: .06),
+                colors.surface,
+              ),
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppRadius.md),
-                side: BorderSide(color: colors.border),
+                borderRadius: BorderRadius.circular(AppRadius.lg),
+                side: BorderSide(color: colors.primary.withValues(alpha: .22)),
               ),
               child: InkWell(
-                borderRadius: BorderRadius.circular(AppRadius.md),
+                borderRadius: BorderRadius.circular(AppRadius.lg),
                 onTap: () => onContinue(d),
                 child: Padding(
                   padding: const EdgeInsets.all(AppSpacing.lg),
                   child: Row(
                     children: [
+                      _Badge(
+                        icon: isSheet
+                            ? Icons.menu_book_rounded
+                            : Icons.layers_rounded,
+                      ),
+                      const SizedBox(width: AppSpacing.md),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -89,6 +98,8 @@ class TrailsHomeSection extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 fontWeight: FontWeight.w700,
+                                fontSize: 15,
+                                height: 1.25,
                                 color: colors.textPrimary,
                               ),
                             ),
@@ -97,7 +108,10 @@ class TrailsHomeSection extends StatelessWidget {
                               subtitle,
                               maxLines: lines,
                               overflow: TextOverflow.ellipsis,
-                              style: TextStyle(color: colors.textSecondary),
+                              style: TextStyle(
+                                color: colors.textSecondary,
+                                fontSize: 13,
+                              ),
                             ),
                             const SizedBox(height: AppSpacing.md),
                             ClipRRect(
@@ -106,8 +120,10 @@ class TrailsHomeSection extends StatelessWidget {
                               ),
                               child: LinearProgressIndicator(
                                 value: value,
-                                minHeight: 6,
-                                backgroundColor: colors.border,
+                                minHeight: 8,
+                                backgroundColor: colors.primary.withValues(
+                                  alpha: .16,
+                                ),
                                 color: colors.primary,
                               ),
                             ),
@@ -123,7 +139,11 @@ class TrailsHomeSection extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: AppSpacing.md),
-                      Icon(Icons.arrow_forward, color: colors.primary),
+                      Icon(
+                        Icons.arrow_forward_rounded,
+                        size: 20,
+                        color: colors.primary,
+                      ),
                     ],
                   ),
                 ),
@@ -132,6 +152,27 @@ class TrailsHomeSection extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+/// Selo do ícone da trilha: quadrado arredondado com o tom da marca.
+class _Badge extends StatelessWidget {
+  const _Badge({required this.icon});
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    return Container(
+      width: 44,
+      height: 44,
+      decoration: BoxDecoration(
+        color: c.primary.withValues(alpha: .14),
+        borderRadius: BorderRadius.circular(AppRadius.md),
+        border: Border.all(color: c.primary.withValues(alpha: .28)),
+      ),
+      child: Icon(icon, size: 22, color: c.primary),
     );
   }
 }
