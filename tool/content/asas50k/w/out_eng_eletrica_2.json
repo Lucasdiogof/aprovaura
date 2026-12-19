@@ -1,0 +1,52 @@
+[
+ {
+  "i": 258,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa C está correta: no ensaio a vazio a corrente é pequena (só excitação), então as perdas no cobre são desprezíveis e a potência medida representa basicamente as perdas no núcleo, por histerese e correntes parasitas. A) falha porque no curto-circuito a tensão aplicada é reduzida, apenas o suficiente para circular a corrente nominal. B) e D) trocam os ensaios: a impedância de dispersão e as perdas no cobre vêm do curto-circuito, e o ramo de magnetização (shunt) vem do ensaio a vazio. E) falha porque no curto-circuito predominam as perdas ôhmicas, não as do ferro."
+ },
+ {
+  "i": 259,
+  "subject": "eng_seg_trabalho",
+  "topic": "nrs_legislacao",
+  "explanation": "A alternativa E está correta: atividades no SEP exigem trabalhador capacitado e autorizado formalmente, além de procedimentos de coordenação e comunicação entre as equipes envolvidas. A) falha porque a análise de risco não é dispensada pelo uso de seccionadora. B) falha porque a comunicação é requisito de segurança, não facultativa. C) falha porque a NR 10 não admite serviços de pessoas não autorizadas no SEP. D) falha porque o curso complementar do SEP não se restringe a tensões acima de 138 kV."
+ },
+ {
+  "i": 260,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa B está correta: o fator de carga é a razão entre a demanda média e a demanda máxima, então a demanda média é 0,50 × 75 kW = 37,5 kW. Em 30 dias são 720 horas, e a energia é 37,5 kW × 720 h = 27.000 kWh, ou seja, 27,0 MWh. As demais alternativas resultam de erros de conversão de unidade ou de período."
+ },
+ {
+  "i": 261,
+  "drop": "ambigua_enunciado_confuso"
+ },
+ {
+  "i": 262,
+  "drop": "ambigua_gabarito_duvidoso"
+ },
+ {
+  "i": 263,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa A está correta: a sequência positiva é um conjunto trifásico equilibrado, com fasores de mesma magnitude defasados de 120° e com a mesma sequência de fases do sistema original. C) falha porque a sequência zero só circula se houver caminho de retorno pelo neutro ou terra. D) falha porque no curto trifásico simétrico só existe a rede de sequência positiva; a ligação em série das três redes é característica do monofásico à terra. E) falha porque no transformador delta-estrela aterrado a corrente de sequência zero circula no lado estrela, mas fica circulando no delta e não é transferida. B) atribui ao componente de sequência negativa uma magnitude igual à da sequência positiva, o que não é uma propriedade geral."
+ },
+ {
+  "i": 264,
+  "subject": "eng_eletrica",
+  "topic": "instalacoes_eletricas",
+  "explanation": "A alternativa E está correta: a corrente de 30 kA excede a capacidade de ruptura de DB (25 kA), que não consegue interrompê-la com segurança, e também supera o disparo magnético de DA (3.000 A). Assim ambos veem o defeito e DA atua como proteção de retaguarda (backup), sem seletividade. A) e B) ignoram que, com corrente muito acima dos ajustes magnéticos de ambos, a atuação passa a ser simultânea. C) inverte o raciocínio, pois exceder a capacidade de ruptura é um problema, não uma garantia de atuação. D) falha porque a capacidade de DA não protege DB de exceder seu próprio limite."
+ },
+ {
+  "i": 265,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa E está correta: no rotor bobinado, os terminais dos enrolamentos vão a anéis coletores isolados do eixo, onde resistências externas podem ser inseridas para alterar a resistência do rotor e o torque de partida. A) e D) atribuem à gaiola de esquilo características do rotor bobinado, mas a gaiola não tem anéis coletores nem acesso externo ao rotor. B) e C) descrevem o rotor em gaiola (barras curto-circuitadas por anéis terminais) e erram ao associá-lo ao rotor bobinado."
+ },
+ {
+  "i": 266,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa C está correta: o rotor cilíndrico é usado em turbogeradores, de alta rotação, e por isso tem poucos polos, já que a frequência depende de polos × rotação. O rotor de polos salientes é típico de hidrogeradores, de baixa rotação e muitos polos. A) e B) atribuem poucos polos ou alta rotação ao rotor saliente, invertendo a relação. D) e E) atribuem muitos polos ao rotor cilíndrico, o que é incompatível com a alta velocidade que ele opera."
+ }
+]

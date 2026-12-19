@@ -1,0 +1,310 @@
+[
+ {
+  "i": 10162,
+  "subject": "ciencia_dados_ia",
+  "kw": "objetivo do aprendizado de máquina",
+  "explanation": "A alternativa A está correta: um modelo de aprendizado de máquina busca padrões nos dados de treinamento para generalizar e prever ou decidir sobre dados novos. B descreve armazenamento, C descreve visualização e D descreve automação por regras fixas, que não envolvem aprendizado. E trata de transmissão de dados, tema alheio ao objetivo do modelo."
+ },
+ {
+  "i": 3159,
+  "subject": "ciencia_dados_ia",
+  "kw": "aprendizado supervisionado",
+  "explanation": "A letra B está certa: no aprendizado supervisionado o treinamento usa exemplos com entradas e saídas corretas (rótulos). A descreve o aprendizado não supervisionado e C o aprendizado por reforço. D restringe-se ao agrupamento (clustering) e E ignora a fase de treinamento, o que contradiz o conceito."
+ },
+ {
+  "i": 3160,
+  "subject": "engenharia_software",
+  "kw": "modelo em cascata",
+  "explanation": "A alternativa D está correta: o modelo em cascata é sequencial e linear, com cada fase concluída antes de iniciar a seguinte. Os modelos ágil, espiral e incremental (B, C, E) são iterativos, e o modelo em V (A) é uma variação que associa fases de teste às de desenvolvimento, mas o enunciado descreve a cascata clássica."
+ },
+ {
+  "i": 10163,
+  "subject": "computacao_nuvem",
+  "kw": "Dockerfile WORKDIR",
+  "explanation": "A letra A está certa: a instrução WORKDIR define o diretório de trabalho para as instruções seguintes no Dockerfile. FROM (B) define a imagem base, e CD, SETDIR e RUNFROM (C, D, E) não são instruções válidas do Dockerfile."
+ },
+ {
+  "i": 10164,
+  "drop": "numero_versao_incerto"
+ },
+ {
+  "i": 3161,
+  "subject": "sistemas_operacionais",
+  "kw": "vSwitch Hyper-V",
+  "explanation": "A alternativa E está correta: o Hyper-V oferece switches virtuais dos tipos externo, interno e privado. As demais opções misturam termos que não correspondem aos tipos de vSwitch, como local, global, WAN, camada 2/3 ou público."
+ },
+ {
+  "i": 10165,
+  "subject": "sistemas_operacionais",
+  "kw": "VSS Volume Shadow Copy",
+  "explanation": "A letra C está certa: o VSS (Volume Shadow Copy Service) coordena aplicações e o sistema para obter cópias consistentes de volumes durante backups online, sem interromper serviços. As siglas das demais alternativas (VPS, VSC, SVB, SRW) não correspondem a serviços reais do Windows."
+ },
+ {
+  "i": 10166,
+  "subject": "sistemas_operacionais",
+  "kw": "PowerShell equivalente ao ipconfig",
+  "explanation": "A alternativa E é a mais adequada: Get-NetIPConfiguration exibe a configuração de IP, DNS e gateway das interfaces, equivalente funcional ao ipconfig. Get-NetIPAddress (B) lista apenas endereços IP, e os cmdlets A, C e D não existem no PowerShell."
+ },
+ {
+  "i": 10167,
+  "subject": "sistemas_operacionais",
+  "kw": "Enable-ADAccount PowerShell",
+  "explanation": "A letra A está certa: Enable-ADAccount, do módulo Active Directory, habilita contas de usuário, computador ou serviço. Enable-ADUser, Enable-User, Enable-AuthUser e Enable-AuthAccount (B, C, D, E) não são cmdlets existentes."
+ },
+ {
+  "i": 10168,
+  "subject": "seguranca_informacao",
+  "kw": "NIST CSF 2.0 funções",
+  "explanation": "A alternativa B está correta: o NIST CSF 2.0 tem seis funções: Governar, Identificar, Proteger, Detectar, Responder e Recuperar (1, 3, 4, 5, 6 e 7). 'Prevenir' (2) e 'Monitorar' (8) não são funções do framework, o que elimina as demais opções."
+ },
+ {
+  "i": 3162,
+  "subject": "engenharia_software",
+  "kw": "analista de negócios",
+  "explanation": "A letra A está certa: a competência central do analista de negócios é elicitar, analisar, especificar, validar e gerenciar requisitos das partes interessadas. B, C, D e E descrevem competências de programação de baixo nível, administração de banco de dados, redes e automação de infraestrutura, que pertencem a outros perfis."
+ },
+ {
+  "i": 10169,
+  "subject": "engenharia_software",
+  "kw": "heurísticas de Nielsen",
+  "explanation": "A alternativa D está correta: 'visibilidade do status do sistema' é a heurística de Nielsen que manda manter o usuário informado com feedback em tempo hábil. Prevenção de erros, consistência, controle e liberdade e correspondência com o mundo real (A, B, C, E) são outras heurísticas, com focos distintos."
+ },
+ {
+  "i": 10170,
+  "subject": "gestao_processos_qualidade",
+  "kw": "modelagem de processos BPM",
+  "explanation": "A letra E está certa: modelar processos é criar uma representação visual compreensível, com atividades, decisões e responsáveis, para análise e comunicação. A, B, C e D confundem a modelagem com codificação, definição de KPIs, testes de estresse em produção ou contratação de pessoal."
+ },
+ {
+  "i": 10171,
+  "subject": "engenharia_software",
+  "kw": "git merge",
+  "explanation": "A alternativa E está correta: git merge integra o histórico de um branch em outro, combinando as modificações. Enviar ao remoto é git push (A), listar branches é git branch (B), criar branch a partir de um commit é git branch/checkout (C) e descartar alterações locais é git restore/reset (D)."
+ },
+ {
+  "i": 10172,
+  "subject": "engenharia_software",
+  "kw": "HTML e CSS",
+  "explanation": "A letra A está certa: o HTML estrutura o conteúdo (títulos, parágrafos, links) e o CSS cuida da apresentação visual (cores, fontes, layout). B e C invertem os papéis, D atribui ao HTML requisições ao servidor e ao CSS o comportamento, e E nega a separação de responsabilidades."
+ },
+ {
+  "i": 3163,
+  "subject": "banco_dados",
+  "kw": "DML SQL",
+  "explanation": "A alternativa E está correta: INSERT INTO manipula dados e pertence à DML. DROP VIEW, ALTER TABLE e CREATE TABLE (A, B, D) são DDL, e GRANT SELECT (C) é DCL, de controle de permissões."
+ },
+ {
+  "i": 10173,
+  "subject": "engenharia_software",
+  "kw": "engenharia de requisitos",
+  "explanation": "A letra D está certa: a engenharia de requisitos envolve elicitação, análise, especificação, validação e gerenciamento dos requisitos. Treinamento de usuários, codificação, elaboração de testes e implantação (A, B, C, E) são atividades de outras fases do ciclo de vida."
+ },
+ {
+  "i": 10174,
+  "subject": "engenharia_software",
+  "kw": "AJAX",
+  "explanation": "A alternativa D está correta: AJAX permite atualizar partes da página sem recarregá-la, com requisições assíncronas, tornando a experiência mais fluida. A, B, C e E contradizem o conceito: AJAX não é exclusivamente offline, não é síncrono, não substitui JavaScript por XML e não elimina o CSS."
+ },
+ {
+  "i": 10175,
+  "subject": "logica_programacao",
+  "kw": "C# em desenvolvimento web",
+  "explanation": "A letra E está certa: o C# é usado no back-end web com a plataforma .NET (ASP.NET). Não substitui JavaScript no navegador (A), não é linguagem de banco NoSQL (B), seu uso web não se resume a testes com Selenium (C) e não substitui configurações de orquestração do Kubernetes (D)."
+ },
+ {
+  "i": 3164,
+  "subject": "engenharia_software",
+  "kw": "TDD e BDD",
+  "explanation": "A alternativa B está correta: o TDD escreve testes unitários antes do código para guiar a implementação, e o BDD descreve o comportamento esperado do ponto de vista do usuário em linguagem natural. As demais invertem ou distorcem os conceitos, como dizer que o TDD testa após o código (D) ou é manual (C)."
+ },
+ {
+  "i": 10176,
+  "subject": "contabilidade_geral",
+  "kw": "representação fidedigna",
+  "explanation": "A letra B está certa: para ser perfeitamente fidedigna, a informação deve ser completa, neutra e isenta de erros, conforme a estrutura conceitual. As combinações das demais alternativas (composta, global, consolidada, absoluta, integral etc.) não são atributos previstos na estrutura conceitual."
+ },
+ {
+  "i": 10177,
+  "subject": "contabilidade_geral",
+  "kw": "reconhecimento de receita ao longo do tempo",
+  "explanation": "A alternativa A está correta: o serviço é prestado de forma contínua ao longo dos doze meses de 2026, de modo que a receita é reconhecida à medida que a obrigação de desempenho é satisfeita, mensalmente (R$ 50.000 por mês); o valor recebido antecipadamente é passivo de contrato. B e C ignoram a prestação progressiva, e D e E vinculam o reconhecimento a eventos (imposto, dividendos) que não definem a receita."
+ },
+ {
+  "i": 3165,
+  "subject": "afo",
+  "kw": "estágios da receita pública",
+  "explanation": "A letra D está correta: o recolhimento é o estágio em que os valores arrecadados são transferidos à conta do Tesouro, observando o princípio da unidade de tesouraria. A cobrança e o arrecadamento (A, E) referem-se à obtenção do valor do contribuinte, e a liquidação (B) é estágio da despesa; o recebimento (C) não é o estágio descrito."
+ },
+ {
+  "i": 10178,
+  "subject": "contabilidade_publica",
+  "kw": "Balanço Financeiro",
+  "explanation": "A alternativa A está correta: o Balanço Financeiro evidencia ingressos e dispêndios de caixa e equivalentes no exercício, permitindo apurar o resultado financeiro. O superávit financeiro (B) é apurado no Balanço Patrimonial, o resultado econômico (C) na DVP, e capital circulante líquido e liquidez corrente (D, E) são indicadores analíticos, não resultado do Balanço Financeiro."
+ },
+ {
+  "i": 10179,
+  "subject": "dir_trabalho",
+  "kw": "décimo terceiro salário",
+  "explanation": "A letra E está certa: o décimo terceiro corresponde a 1/12 da remuneração devida em dezembro, por mês de serviço do ano correspondente. A, B, C e D trazem datas ou critérios que não definem a base de cálculo da gratificação."
+ },
+ {
+  "i": 10180,
+  "subject": "dir_previdenciario",
+  "kw": "contribuição patronal e FGTS",
+  "explanation": "A alternativa A está correta: a contribuição patronal considerada é de 20% sobre R$ 3.000, ou seja, R$ 600, e o FGTS é de 8% sobre o salário, R$ 240. As demais combinações usam percentuais que não correspondem a 20% e 8% sobre o salário."
+ },
+ {
+  "i": 3166,
+  "subject": "auditoria",
+  "kw": "papéis de trabalho",
+  "explanation": "A letra E está certa: papéis de trabalho são os documentos e registros de fatos, informações e provas obtidos na auditoria, que evidenciam os exames e sustentam a opinião e as recomendações. Guias, triagens, roteiros e procedimentos analíticos (A, B, C, D) são instrumentos ou técnicas diferentes, não o conjunto de registros da evidência."
+ },
+ {
+  "i": 10181,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10182,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10183,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10184,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10185,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10186,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10187,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10188,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10189,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10190,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10191,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10192,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10193,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10194,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10195,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10196,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10197,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10198,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10199,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10200,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10201,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10202,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10203,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 10204,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 2685,
+  "subject": "eng_florestal",
+  "topic": "legislacao_florestal",
+  "explanation": "A alternativa A está correta: no Código Florestal, para imóveis de mais de 1 e até 2 módulos fiscais com área rural consolidada em APP de lagoa natural, a recomposição mínima é de 8 metros. 5 m aplica-se a imóveis de até 1 módulo fiscal, e 6 e 3 metros (B, D) não correspondem a faixas previstas para esse caso."
+ },
+ {
+  "i": 2686,
+  "subject": "agronomia",
+  "topic": "fitotecnia_culturas",
+  "explanation": "A letra B está certa: a palma forrageira (Opuntia ficus-indica) é multiplicada vegetativamente por raquetes (cladódios). Sementes (A) não são a forma usual de propagação, e raízes e folhas (C, D) não são empregadas, pois a planta não tem folhas típicas e a propagação ocorre pelos cladódios."
+ },
+ {
+  "i": 2687,
+  "drop": "ambigua"
+ },
+ {
+  "i": 2688,
+  "subject": "agronomia",
+  "topic": "solos_nutricao",
+  "explanation": "A alternativa A está correta: como o fósforo tem baixa mobilidade e é fortemente adsorvido nos solos tropicais, a adubação fosfatada é aplicada no plantio, perto das raízes em formação, ficando disponível quando a planta mais precisa. Aplicar depois (B, C, D) reduz o aproveitamento, pois o nutriente não se desloca até a zona radicular."
+ },
+ {
+  "i": 2689,
+  "subject": "agronomia",
+  "topic": "irrigacao_mecanizacao",
+  "explanation": "A letra A está certa: a cascata aeradora oxigena a água, oxidando o ferro dissolvido para que precipite e seja retido em decantação e filtragem, evitando entupimento de emissores. O separador ciclônico (B) remove areia, e condensador de fluxo e evaporador hidráulico (C, D) não são equipamentos usuais de tratamento de água em irrigação."
+ },
+ {
+  "i": 2690,
+  "subject": "agronomia",
+  "topic": "irrigacao_mecanizacao",
+  "explanation": "A alternativa B está correta: o vertedor é a estrutura de descarga mais importante da barragem, dimensionada para escoar com segurança a cheia máxima esperada e evitar o galgamento. O dreno (A) controla percolação interna, e os taludes de jusante e montante (C, D) são as faces do maciço, não estruturas de descarga."
+ },
+ {
+  "i": 2691,
+  "subject": "agronomia",
+  "topic": "fitotecnia_culturas",
+  "explanation": "A letra A está certa: a combinação de componentes agrícola, pecuário e florestal na mesma unidade é o sistema de integração (lavoura-pecuária-floresta). Monocultura (B) é o cultivo de uma só espécie, e rotação e sucessão de culturas (C, D) tratam de sequências de cultivos agrícolas, sem integrar pecuária e floresta."
+ },
+ {
+  "i": 2692,
+  "subject": "zootecnia",
+  "topic": "sistemas_producao",
+  "explanation": "A alternativa B está correta: o eixo longitudinal do aviário deve ficar no sentido leste-oeste, reduzindo a incidência direta do sol nas laterais e mantendo a temperatura interna mais estável. A orientação norte-sul (A) expõe as laterais ao sol da manhã e da tarde; as demais (C, D) não oferecem esse benefício."
+ },
+ {
+  "i": 2693,
+  "subject": "agronomia",
+  "topic": "fitossanidade",
+  "explanation": "A letra D está certa: o manejo integrado de viroses se baseia em interromper o ciclo epidemiológico, controlando fontes de inóculo e vetores. Defensivos sistêmicos intensivos (A) não curam viroses, a erradicação total do vírus (B) é inviável e mais fertilização (C) não confere resistência."
+ }
+]

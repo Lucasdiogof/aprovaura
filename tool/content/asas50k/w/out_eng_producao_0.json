@@ -1,0 +1,56 @@
+[
+ {
+  "i": 2029,
+  "subject": "eng_mecanica",
+  "topic": "processos_fabricacao",
+  "explanation": "A força de corte na estampagem é F = perímetro cortado × espessura × resistência ao cisalhamento. O perímetro da peça retangular é 2×(50+100) = 300 mm; assim F = 300 mm × 2,0 mm × 300 MPa = 180.000 N, a alternativa C. As demais valores resultam de perímetro ou área calculados de forma errada, como usar só parte dos lados."
+ },
+ {
+  "i": 2030,
+  "subject": "eng_mecanica",
+  "topic": "manutencao_projeto",
+  "explanation": "Dependabilidade é o termo coletivo que descreve o desempenho da disponibilidade e seus fatores de influência (confiabilidade, mantenabilidade e suporte logístico de manutenção), alternativa B. A alternativa A define a própria disponibilidade, não o termo coletivo. A C descreve a confiabilidade e a D não corresponde a nenhuma dessas definições de forma adequada."
+ },
+ {
+  "i": 2031,
+  "subject": "eng_mecanica",
+  "topic": "manutencao_projeto",
+  "explanation": "A disponibilidade intrínseca é A = MTBF/(MTBF+MTTR). Em julho, 114,2/(114,2+10,3) ≈ 0,917; em dezembro, 88,5/(88,5+8,5) ≈ 0,912, ou seja, ela diminuiu (alternativa A). A B é falsa porque não há aumento de 17,5%. A C inverte a relação, pois reduzir o tempo de reparo eleva a disponibilidade. A D também erra, pois maior tempo entre paradas indica maior confiabilidade."
+ },
+ {
+  "i": 2032,
+  "subject": "eng_mecanica",
+  "topic": "termodinamica_fluidos",
+  "explanation": "Considerando motor de quatro tempos, cada cilindro injeta uma vez a cada duas rotações. Em 40 s há 2500/60×40 ≈ 1667 rotações, ou ≈ 833 ciclos por cilindro. O combustível é 500 g/0,80 kg/L = 0,625 L = 625.000 mm³; por cilindro são 125.000 mm³, e dividindo por 833 ciclos resultam 150 mm³ (alternativa A). Os demais valores decorrem de erro no número de ciclos ou de cilindros."
+ },
+ {
+  "i": 2033,
+  "subject": "eng_mecanica",
+  "topic": "termodinamica_fluidos",
+  "explanation": "No motor diesel o ar é comprimido até alta pressão e temperatura, e o combustível pulverizado se inflama espontaneamente ao entrar em contato com esse ar (alternativa B). A A descreve pré-mistura, típica de ciclo Otto, e nem ocorre no PMI. A C cita expansão, que não inicia a combustão. A D cita a vela de ignição, própria dos motores a gasolina."
+ },
+ {
+  "i": 2034,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 2035,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 2036,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 6058,
+  "subject": "eng_seg_trabalho",
+  "topic": "riscos_ocupacionais",
+  "explanation": "Erros sob pressão temporal são problemas cognitivos de percepção, decisão e resposta. A intervenção coerente é reestruturar o painel segundo a compatibilidade estímulo-resposta, reduzindo a carga mental e o tempo de decisão (alternativa C). As alternativas A, D e E tratam de aspectos físicos ou ambientais que não são a causa descrita, e a B, reduzir pausas, aumentaria a fadiga e os erros."
+ },
+ {
+  "i": 6059,
+  "subject": "eng_producao",
+  "topic": "planejamento_controle_producao",
+  "explanation": "O tempo normal é TC × V = 1,20 × 1,05 = 1,26 min. Aplicando tolerâncias totais de 15% (10% + 5%), o tempo padrão é 1,26 × 1,15 ≈ 1,449 min. Em 7 h = 420 min, produzem-se 420/1,449 ≈ 290 peças, alternativa A. Os valores maiores resultam de ignorar o fator de ritmo ou as tolerâncias."
+ }
+]

@@ -1,0 +1,340 @@
+[
+ {
+  "i": 1964,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa D está correta: um FPGA é um circuito reconfigurável formado por blocos lógicos configuráveis e interconexões, o que permite implementar funções distintas em hardware. A A trata de endereçamento de memória e a B de comunicação entre módulos, que não são o diferencial da tecnologia. A C confunde a configuração do hardware com a escolha de linguagens de programação."
+ },
+ {
+  "i": 1965,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa B está correta: o watchdog é um temporizador que o programa precisa reinicializar periodicamente. Se a contagem terminar sem a reinicialização, a CPU provavelmente travou e o CLP aciona a ação de segurança. As demais descrevem falhas de comunicação, de alimentação ou de consistência de dados, que são monitoradas por outros mecanismos de diagnóstico."
+ },
+ {
+  "i": 1952,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa B está correta: a divisão de potência ativa entre geradores em paralelo depende da curva de velocidade (droop) dos reguladores, e a resposta inicial da frequência depende da inércia dos conjuntos. A A trata de quedas de tensão e fluxos, que não definem a repartição de potência ativa. A C cita proteções, que o enunciado diz não terem atuado. A D descreve o controle de reativos e tensão, não o de frequência e potência ativa."
+ },
+ {
+  "i": 1953,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa C está correta: na seletividade, a falta deve ser eliminada pelo dispositivo mais próximo a montante dela, graças à coordenação tempo-corrente. Assim o restante do sistema segue em operação e as cargas essenciais são preservadas. A A descreve atuação em cascata, o que é falta de seletividade. A B inibe a proteção automática, o que não é aceitável. A D faz o disjuntor geral atuar antes de o dispositivo local isolar a falta."
+ },
+ {
+  "i": 1966,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa A está correta: o BJT é controlado pela corrente de base, enquanto o CMOS (MOSFET) é controlado pela tensão no gate. A B inverte essa relação. A C inverte as impedâncias de entrada, pois o CMOS tem impedância de entrada muito alta. A D está invertida, já que o CMOS é bastante sensível a descargas eletrostáticas."
+ },
+ {
+  "i": 1954,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: a laminação do núcleo reduz as correntes parasitas, e o aço silício reduz as perdas por histerese, aumentando a eficiência. A A e a B atribuem ao núcleo funções térmicas e de limitação de curto-circuito que não são seu objetivo. A C confunde o núcleo com o isolamento entre enrolamentos, que é feito por materiais isolantes."
+ },
+ {
+  "i": 1967,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa B está correta: JFET e MOSFET são dispositivos controlados por tensão aplicada ao gate. A A é falsa, pois o JFET tem junção PN entre gate e canal. A C é falsa, pois ruído e distorção diferem entre os dois. A D é falsa, pois o MOSFET, com gate isolado por óxido, é bem mais sensível a descargas eletrostáticas."
+ },
+ {
+  "i": 1968,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa C está correta: o BOOST só eleva tensão (ganho maior que 1), enquanto o SEPIC pode elevar ou abaixar. Por isso só o SEPIC atende ganho menor que 1. As alternativas A e D estão erradas porque o BOOST não abaixa tensão, e a SEPIC também eleva. A B está errada porque o SEPIC também serve para ganho maior que 1."
+ },
+ {
+  "i": 1969,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa C está correta: no MOSFET canal N de depleção existe canal com Vgs = 0, e para cortá-lo é preciso aplicar Vgs igual ou menor que a tensão de corte, que é negativa. As alternativas A e B não garantem o corte, já que Vds ou Vgs diferentes de zero podem coexistir com condução. A D usa a tensão gate-dreno, que não é a referência de corte."
+ },
+ {
+  "i": 1955,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa A está correta: o sensor mede a variável física e a converte em um sinal, geralmente elétrico. A B descreve o comparador (detector de erro), a C descreve o atuador e a D descreve o amplificador de potência ou o controlador."
+ },
+ {
+  "i": 1956,
+  "drop": "ambigua_controle_DP"
+ },
+ {
+  "i": 1957,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa D está correta: a servoválvula recebe o sinal elétrico do controlador e regula a vazão e o sentido do fluido enviado aos atuadores do leme. A A descreve a bomba. A B descreve o sensor de posição (transmissor de ângulo do leme). A C descreve o acumulador hidráulico."
+ },
+ {
+  "i": 1970,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa C está correta: com ganho de malha aberta muito alto, a realimentação negativa força a tensão diferencial a ficar próxima de zero. Com a entrada não inversora aterrada, a entrada inversora passa a ser um terra virtual. O tipo de fonte (A e B) é irrelevante, e a realimentação positiva (D) leva à saturação."
+ },
+ {
+  "i": 1971,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa A está correta: a parcela derivativa é proporcional à taxa de variação do erro. Com erro constante, a derivada é nula e D não atua. As demais supõem relações com P ou I que não existem, pois D age sobre a variação do erro e não sobre seu valor."
+ },
+ {
+  "i": 1972,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa C está correta: nos parâmetros híbridos do BJT, costuma-se desprezar o ganho reverso de tensão (h12) e a admitância de saída (h22). O ganho direto de corrente (h21) e a impedância de entrada (h11) são os parâmetros principais e não são ignorados, o que elimina A, B e D."
+ },
+ {
+  "i": 1973,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa D está correta: o loop de corrente, como 4-20 mA, é pouco sensível a ruído e queda em cabo longo, e o valor mínimo acima de zero permite distinguir sinal mínimo de rompimento do cabo. Níveis de tensão (A e C) sofrem queda e interferência no cabo. O loop com mínimo zero (B) não distingue o sinal mínimo de falha."
+ },
+ {
+  "i": 1958,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 1974,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa A está correta: os termopares J (ferro-constantan) e K (cromel-alumel) usam ligas diferentes e ambos geram tensão (efeito Seebeck). B, C e D estão erradas porque atribuem variação de resistência a termopares, o que é característica de RTDs como o PT100."
+ },
+ {
+  "i": 1959,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 1975,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa B está correta: um conversor de 10 bits tem 1024 níveis. O valor 256 corresponde a 256/1024 = 1/4 da escala, ou seja, 0,25 x 200 = 50 °C. As demais representam frações incorretas da escala."
+ },
+ {
+  "i": 1960,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 1961,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 1962,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 1976,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa A está correta: a parcela derivativa atua sobre a taxa de variação do erro, antecipando a tendência e amortecendo a resposta. O erro de regime permanente (B) é tratado pelo integrador. A D descreve o ganho proporcional e a C não é função do derivativo, que na verdade amplifica ruídos."
+ },
+ {
+  "i": 1977,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa B está correta: o BJT tem coletor e emissor como terminais de potência, e o IGBT também (coletor e emissor). A diferença está na entrada: base no BJT e gate no IGBT. O MOSFET usa dreno e fonte, o que invalida C e D. A A está errada porque as entradas têm nomes diferentes."
+ },
+ {
+  "i": 1978,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa C está correta: o PT100 é um sensor resistivo (RTD) cuja resistência varia com a temperatura. Como o conversor AD mede tensão, a resistência é primeiro convertida em tensão, por exemplo com excitação por corrente constante ou divisor. As alternativas A, B e D invertem o sentido da conversão ou tratam a corrente como a grandeza final."
+ },
+ {
+  "i": 1963,
+  "drop": "ambigua"
+ },
+ {
+  "i": 1979,
+  "subject": "eng_eletrica",
+  "topic": "eletronica_controle",
+  "explanation": "A alternativa B está correta. Em (AC+AD)BA, como A.A = A, resulta ABC + ABD. Em (AB+AC)CB resulta ABC. A soma é ABC + ABD. Multiplicando por AD, o termo ABC.AD vira ABCD, que é absorvido por ABD, restando E = ABD."
+ },
+ {
+  "i": 2819,
+  "subject": "eng_eletrica",
+  "topic": "instalacoes_eletricas",
+  "explanation": "A alternativa C está correta: o fusível Diazed é cilíndrico, com tampa de porcelana rosqueada e indicador visual (espoleta) que se solta ao queimar. O NH tem formato retangular com facas de contato e é extraído com punho. O cartucho tem tampas metálicas, sem a rosca descrita. O automotivo é de lâmina, de uso em veículos."
+ },
+ {
+  "i": 2820,
+  "drop": "fora_taxonomia"
+ },
+ {
+  "i": 2821,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: no transformador, a corrente do primário produz fluxo magnético variável no núcleo, que induz tensão no secundário. Não há contato elétrico entre os enrolamentos (A) nem circulação da mesma corrente (C). O aquecimento do núcleo (B) é perda, não o meio de transferência."
+ },
+ {
+  "i": 2822,
+  "subject": "eng_eletrica",
+  "topic": "instalacoes_eletricas",
+  "explanation": "A alternativa C está correta: a ferramenta com isolação danificada deve ser substituída, pois já não protege contra choque elétrico. A fita adesiva (A) não repõe a isolação adequada. A baixa tensão (B) não elimina o risco. Luvas comuns ou calçado de borracha (D) não substituem a isolação da ferramenta."
+ },
+ {
+  "i": 3359,
+  "subject": "raciocinio_logico",
+  "explanation": "A alternativa C está correta: cada termo é o dobro do anterior somado a um número que cresce de 1 em 1. Assim 2x2+1=5, 5x2+2=12, 12x2+3=27 e 27x2+4=58. O próximo é 58x2+5 = 121. As demais não seguem esse padrão.",
+  "kw": "sequências numéricas"
+ },
+ {
+  "i": 3360,
+  "subject": "informatica",
+  "explanation": "A alternativa C está correta: a RAM é a memória de trabalho temporária onde programas e dados em uso ficam disponíveis ao processador, sendo volátil. SSD e HDD (A e B) são armazenamento permanente. A ULA (D) é um componente do processador, não memória de programas. A ROM (E) guarda instruções permanentes de inicialização.",
+  "kw": "memória RAM"
+ },
+ {
+  "i": 3361,
+  "subject": "informatica",
+  "explanation": "A alternativa E está correta: o backup em dispositivo externo ou na nuvem mantém cópia independente dos arquivos, permitindo recuperação após falha, exclusão ou malware. Manter tudo no disco interno (A) ou em pastas do mesmo computador (C) não protege contra falha do equipamento. O antivírus (B) não substitui a cópia, e a Lixeira (D) não é mecanismo permanente.",
+  "kw": "backup"
+ },
+ {
+  "i": 3362,
+  "subject": "informatica",
+  "explanation": "A alternativa A está correta: o Pincel de Formatação copia a formatação de um trecho e a aplica a outros sem alterar o conteúdo. A Configuração de Página (B) trata de margens e orientação. A Mala Direta (C) personaliza documentos a partir de dados. Limpar Formatação (D) e Colar Somente Texto (E) removem formatação em vez de replicá-la.",
+  "kw": "Pincel de Formatação"
+ },
+ {
+  "i": 3363,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa A está correta: a regulação do serviço de distribuição garante ao consumidor ser informado previamente sobre interrupções programadas, com antecedência mínima definida pela ANEEL. A B é incorreta, pois a troca do medidor segue regras da distribuidora e da regulamentação. A C e a D criam prazos e isenções gerais que não existem. A E é incorreta, pois a distribuidora é definida pela área de concessão."
+ },
+ {
+  "i": 3364,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa D está correta: a Lei 12.783/2013 admite prorrogar as concessões de geração hidrelétrica, a critério do poder concedente, uma única vez, por até 30 anos. A A é falsa, pois não revogou integralmente a Lei 9.074. A B é falsa, pois as cotas alcançam as distribuidoras. A C é falsa, pois a prorrogação exige aceitação das condições. A E é falsa, pois não veda a prorrogação nas distribuições."
+ },
+ {
+  "i": 3365,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa E está correta: o ONS coordena e controla a operação de geração e transmissão no SIN e planeja a operação dos sistemas isolados. A CCEE (A) cuida da comercialização, não da regulação. O CNPE (B) formula políticas e não outorga concessões. A ANEEL (C) regula e fiscaliza, sem exclusividade do planejamento. O MME (D) formula políticas e não é meramente consultivo."
+ },
+ {
+  "i": 3366,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa A está correta: cabe à distribuidora operar e manter sua rede, respeitando os padrões de qualidade e continuidade. A B é falsa, pois a medição fica sob responsabilidade da distribuidora. A C é falsa, pois as regras valem também para permissionárias. A D é falsa, pois a conexão segue procedimentos regulados. A E é falsa, pois os indicadores de qualidade são informados ao consumidor."
+ },
+ {
+  "i": 3367,
+  "drop": "desatualizada"
+ },
+ {
+  "i": 10731,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: pela lei de Ohm, I = V/R = 220/10 = 22 A. A potência é P = V.I = 220 x 22 = 4.840 W, igual a V²/R = 48.400/10. As demais usam corrente ou potência erradas."
+ },
+ {
+  "i": 10732,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: a energia é potência vezes tempo. Com 2.000 W = 2 kW e 5 h, E = 2 x 5 = 10 kWh. As demais resultam de erro de conversão de unidade ou de operação."
+ },
+ {
+  "i": 10733,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa E está correta: o fator de potência é a razão entre a potência ativa (kW) e a potência aparente (kVA), igual ao cosseno do ângulo entre tensão e corrente em regime senoidal. As alternativas A, B, C e D descrevem outras relações que não definem o fator de potência."
+ },
+ {
+  "i": 10734,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa C está correta: 15 minutos equivalem a 0,25 h, e 5,5 kW x 0,25 h = 1,375 kWh. A 0,1375 erra a vírgula, a B usa 0,375 e a D e a E ignoram a conversão de minutos e unidades."
+ },
+ {
+  "i": 10735,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa B está correta: em série, a resistência total é 2+4+6 = 12 Ω, logo I = 24/12 = 2 A. A tensão no resistor de 4 Ω é 4 x 2 = 8 V. As demais usam corrente ou queda de tensão incompatíveis."
+ },
+ {
+  "i": 10736,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa A está correta: isolantes têm resistividade muito alta e dificultam a passagem de corrente, por isso revestem condutores. Condutores (B) a facilitam, semicondutores (C) têm comportamento intermediário e supercondutores (D) têm resistência nula em condições especiais."
+ },
+ {
+  "i": 10737,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: o amperímetro mede a corrente que o atravessa, por isso é ligado em série com o elemento. Em paralelo (A) ele provocaria curto-circuito, pois tem resistência muito baixa. As alternativas B, C e E propõem ligações que causariam curto ou não medem a corrente."
+ },
+ {
+  "i": 10738,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa C está correta: para medir resistência, o circuito deve estar desenergizado e o componente isolado, evitando erro e dano ao instrumento. Energizado (A), tensão alternada (B), em paralelo com a fonte (D) ou corrente contínua (E) não são procedimentos corretos."
+ },
+ {
+  "i": 10739,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa E está correta: o alicate amperímetro mede a corrente pelo campo magnético induzido no condutor, sem abrir o circuito. Ele não é o instrumento adequado para medir resistência (B) nem para as demais finalidades listadas, que exigem outros instrumentos."
+ },
+ {
+  "i": 7873,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa A está correta: a potência média em tensão alternada senoidal é igual à de uma fonte contínua quando a tensão eficaz (RMS) é igual ao valor contínuo, 100 V. A tensão de pico de 100 V (B) daria eficaz menor. A média de uma senoide (C e E) é nula em ciclo completo. A D é imprecisa, pois o conceito correto é o valor eficaz."
+ },
+ {
+  "i": 7874,
+  "subject": "eng_eletrica",
+  "topic": "sistemas_potencia",
+  "explanation": "A alternativa C está correta: a eficiência dos módulos fotovoltaicos cai com a temperatura, e por isso a ventilação do arranjo é desejável. A A é falsa, pois o módulo tem tensão em circuito aberto, com risco elétrico. A B está errada porque no Brasil a orientação é para o norte. A D está errada porque o alumínio não é indicado e a seção citada não é a exigida. A E está errada porque a corrente de curto-circuito é proporcional à irradiância."
+ },
+ {
+  "i": 7875,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa D está correta: P = raiz de 3 x V x I x cos(fi). Então V = 20.000 / (1,732 x 37,98 x 0,8) = 20.000 / 52,6, que dá cerca de 380 V. As demais tensões não reproduzem essa corrente com a potência e o fator de potência dados."
+ },
+ {
+  "i": 7876,
+  "drop": "desatualizada"
+ },
+ {
+  "i": 7877,
+  "subject": "eng_eletrica",
+  "topic": "instalacoes_eletricas",
+  "explanation": "A alternativa D está correta: pela NR-10, o trabalhador habilitado é o qualificado, com formação específica no sistema oficial de ensino, que também tem registro no respectivo conselho de classe. Treinamento interno (A), curso de 40 horas (B), tempo de experiência (C) e exame médico (E) não definem o habilitado."
+ },
+ {
+  "i": 7878,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa C está correta: o inversor de frequência controla velocidade e torque do motor de indução variando a frequência e a amplitude da tensão aplicada ao estator. A A é falsa, pois ele controla a velocidade. A B e a D atribuem o controle ao rotor, o que não ocorre no motor de indução com rotor de gaiola. A E cita uma excitação que não existe nessa máquina."
+ },
+ {
+  "i": 7879,
+  "drop": "desatualizada"
+ },
+ {
+  "i": 7880,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa A está correta: num motor de 220/380 V, cada enrolamento suporta 220 V. Em 380 V de linha, a ligação estrela aplica 380/raiz de 3 = 220 V a cada enrolamento, operando em condição nominal. A triângulo em 380 V (B) aplicaria 380 V e o danificaria. A estrela em 220 V (C) e a triângulo em 127 V (D) subalimentam os enrolamentos. A E cita uma ligação que não corresponde à placa."
+ },
+ {
+  "i": 10620,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa B está correta: a corrente eficaz é 21,2/raiz de 2 = 15 A. A potência ativa é P = V x I x cos(45°) = 220 x 15 x 0,707, ou seja, cerca de 2.333 W. A C seria o valor sem o fator de potência (3.300 W), e as demais têm erros de conversão."
+ },
+ {
+  "i": 10621,
+  "subject": "eng_eletrica",
+  "topic": "circuitos_maquinas",
+  "explanation": "A alternativa C está correta: a indutância do toroide é L = mu x N² x A / l. Com mu = 0,1 H/m, N² = 400, A = 10 x 10^-4 m² e l = 0,2 m, L = 0,1 x 400 x 10^-3 / 0,2 = 0,2 H = 200 mH. As demais ignoram a conversão de unidades ou o fator N²."
+ }
+]

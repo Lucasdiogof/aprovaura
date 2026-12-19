@@ -1,0 +1,336 @@
+[
+ {
+  "i": 9652,
+  "drop": "desatualizada"
+ },
+ {
+  "i": 9653,
+  "subject": "eng_seg_trabalho",
+  "topic": "nrs_legislacao",
+  "explanation": "A alternativa C está correta: a NR-10 exige que os trabalhadores autorizados a intervir em instalações elétricas tenham treinamento específico sobre os riscos da energia elétrica. A alternativa A falha porque a norma exige sinalização de segurança; a B inventa uma exigência de experiência mínima de um ano; a D confunde o limite de extra-baixa tensão com o de alta tensão, que é muito superior; a E ignora a exigência de vestimentas adequadas e a restrição a adornos condutores."
+ },
+ {
+  "i": 9654,
+  "subject": "eng_ambiental",
+  "topic": "saneamento_agua",
+  "explanation": "A alternativa A está correta: no hidrômetro taquimétrico (velocimétrico, de jato único) o fluxo de água incide sobre uma turbina ou hélice, e a velocidade do escoamento move esse órgão móvel, que aciona o mecanismo de contagem. A B inventa um ângulo de instalação; a C trata de água quente, o que não define o tipo; D e E citam princípios (indução elétrica, refração térmica) que não correspondem a esse medidor mecânico."
+ },
+ {
+  "i": 9655,
+  "subject": "eng_ambiental",
+  "topic": "hidrologia_drenagem",
+  "explanation": "A alternativa C está correta: perda de carga é a energia dissipada pelo escoamento ao longo da tubulação (atrito) e nos acessórios, como curvas e registros. A A erra ao dizer que se mede em quilograma-força, pois é uma altura de energia (metros de coluna de água); a B inverte a relação, já que tubos mais lisos perdem menos; a D ignora que incrustações aumentam a perda com os anos; a E confunde com perdas por vazamento."
+ },
+ {
+  "i": 9656,
+  "drop": "texto_base_ausente"
+ },
+ {
+  "i": 3084,
+  "drop": "texto_base_ausente"
+ },
+ {
+  "i": 9657,
+  "subject": "engenharia_software",
+  "kw": "atributos de formulário HTML",
+  "explanation": "A alternativa C está correta: method, action, target e novalidate são atributos da tag <form>. A A traz tipos de <input> (text, number, radio) e um elemento (button); a B mistura elementos e valores com atributos; a D também inclui elementos; a E cita get e post, que são valores do atributo method, e set, que não existe em HTML."
+ },
+ {
+  "i": 9658,
+  "subject": "logica_programacao",
+  "kw": "template literals JavaScript",
+  "explanation": "A alternativa E está correta: template literals, escritos entre crases, permitem interpolar variáveis e expressões com ${...} dentro de strings. As funções sub() e substitute() não existem nativamente no JavaScript para isso, e 'Nested Strings' e 'Assignments' não são o recurso de interpolação."
+ },
+ {
+  "i": 3085,
+  "drop": "ambigua"
+ },
+ {
+  "i": 9659,
+  "subject": "redes",
+  "kw": "endereçamento IP CIDR",
+  "explanation": "A alternativa B está correta: com /18 a máscara é 255.255.192.0, e os blocos do terceiro octeto têm tamanho 64 (0, 64, 128, 192). Como 190 está entre 128 e 191, a rede é 178.160.128.0 e o broadcast é 178.160.191.255. A, C, D e E usam início de bloco ou fim de bloco que não correspondem a esse intervalo."
+ },
+ {
+  "i": 9660,
+  "drop": "gabarito_diverge"
+ },
+ {
+  "i": 3086,
+  "drop": "versao_incerta"
+ },
+ {
+  "i": 9661,
+  "subject": "engenharia_software",
+  "kw": "elementos HTML semânticos",
+  "explanation": "A alternativa D está correta: <form>, <table> e <section> descrevem o significado do conteúdo e são considerados semânticos. <div> e <span> são contêineres genéricos, sem significado próprio, e por isso as alternativas A, B, C e E, que incluem 1 ou 5, estão erradas."
+ },
+ {
+  "i": 3087,
+  "subject": "redes",
+  "kw": "modelo OSI camadas",
+  "explanation": "A alternativa A está correta: a camada de enlace transforma o canal físico em um enlace que parece livre de erros, usando quadros e controle de erros. A B descreve a camada de transporte de forma incorreta, ao dizer que ela recebe dados da rede; a C atribui à apresentação o controle de diálogo, que é da sessão; a D atribui à rede a divisão em quadros, que é do enlace; a E erra porque quadro é a unidade do enlace, não da sessão."
+ },
+ {
+  "i": 3088,
+  "subject": "seguranca_informacao",
+  "kw": "DMZ zona desmilitarizada",
+  "explanation": "A alternativa E está correta: a região de menor proteção que abriga servidores acessíveis externamente, como o servidor Web, é a DMZ (zona desmilitarizada), situada entre a rede interna e a externa. As demais denominações (rede protegida, zona protegida, zona militarizada, zona desprotegida) não são termos consagrados para essa arquitetura."
+ },
+ {
+  "i": 9662,
+  "subject": "banco_dados",
+  "kw": "operações OLAP",
+  "explanation": "A alternativa E está correta: slice, dice, roll-up, drill-down e pivot (rotação) são operações clássicas sobre cubos OLAP. As demais alternativas misturam termos inexistentes, como fragmentation, association, roll-down e transform, ou combinações que não correspondem ao conjunto de operações típicas."
+ },
+ {
+  "i": 9663,
+  "subject": "banco_dados",
+  "kw": "OLAP slice",
+  "explanation": "A alternativa B está correta: slice seleciona um único valor de uma dimensão, resultando em um sub-cubo. O dice seleciona intervalos em duas ou mais dimensões; roll-up e drill-up alteram o nível de agregação; roll-across não é a operação de fatiar uma dimensão."
+ },
+ {
+  "i": 9664,
+  "drop": "norma_tecnica_nao_verificada"
+ },
+ {
+  "i": 9665,
+  "subject": "gestao_ambiental",
+  "topic": "avaliacao_impacto",
+  "explanation": "A alternativa D está correta: o RIMA é o relatório que resume as conclusões do EIA em linguagem acessível, de modo que a população compreenda vantagens, desvantagens e consequências do projeto. O PCA trata de controle ambiental, o EIV avalia vizinhança urbana, e os demais documentos não têm essa função de síntese pública do EIA."
+ },
+ {
+  "i": 9666,
+  "subject": "eng_civil",
+  "topic": "construcao_orcamento",
+  "explanation": "A alternativa C está correta: na escala 1:1000, cada centímetro no desenho equivale a 1000 cm no terreno. Assim, 17,5 cm correspondem a 17.500 cm, ou seja, 175 m. As outras alternativas erram a conversão de unidades por fatores de 10 ou 100."
+ },
+ {
+  "i": 9667,
+  "subject": "arquitetura",
+  "topic": "projeto_arquitetonico",
+  "explanation": "A alternativa D está correta: a planta de implantação mostra a edificação no lote, com dimensões do terreno, recuos, projeção da cobertura e áreas permeáveis e impermeáveis. A planta de situação localiza o terreno em relação ao entorno; a de pavimento representa cada andar; a chave localiza o terreno de forma esquemática; a de compatibilização sobrepõe disciplinas."
+ },
+ {
+  "i": 9668,
+  "subject": "eng_civil",
+  "topic": "construcao_orcamento",
+  "explanation": "A alternativa A está correta: o erro de catenária decorre da curvatura (barriga) que a trena forma sob o próprio peso entre dois apoios ou balizas. As demais opções descrevem outras fontes de erro, como leitura do zero da trena, balizas fora do prumo, desvio do alinhamento ou trena fora da horizontal, que não correspondem a essa curva."
+ },
+ {
+  "i": 9669,
+  "subject": "arquitetura",
+  "topic": "projeto_arquitetonico",
+  "explanation": "A alternativa B está correta: o brise (brise-soleil) é o elemento de proteção solar que controla a insolação nas aberturas. Capitel é o topo de uma coluna, cornija é um acabamento de coroamento, frechal é uma peça de madeira do telhado e pináculo é um ornamento de remate, nenhum com função de controle solar."
+ },
+ {
+  "i": 9670,
+  "subject": "arquitetura",
+  "topic": "projeto_arquitetonico",
+  "explanation": "A alternativa B está correta: no AutoCAD o comando SNAP restringe o movimento do cursor a intervalos definidos. Script executa arquivos de comandos, spline desenha curvas, tilemode alterna espaço modelo e layout, e thickness define espessura de objetos, sem restringir o cursor."
+ },
+ {
+  "i": 9671,
+  "drop": "norma_tecnica_nao_verificada"
+ },
+ {
+  "i": 9672,
+  "subject": "dir_proc_civil",
+  "kw": "prova pericial: exame, vistoria, avaliação",
+  "explanation": "A alternativa D está correta: a avaliação consiste em fixar o valor de coisas ou direitos em moeda, conforme conhecimento técnico do avaliador. Vistoria é a inspeção de bens imóveis e exame é a inspeção de pessoas, coisas móveis ou animais, o que torna erradas as alternativas C e E, que os trocam. A A e a B também falham, pois vistoria não é arbitramento e exame e vistoria têm objetos distintos."
+ },
+ {
+  "i": 9673,
+  "subject": "arquitetura",
+  "topic": "tecnologia_construcao_arq",
+  "explanation": "A alternativa B está correta: BIM (Modelagem da Informação da Construção) é a metodologia que integra dados do projeto, da construção e da operação em um modelo colaborativo. Revit é um software que implementa BIM, não a metodologia; CAD 2D e 3D são ferramentas de desenho; PERT/CPM é técnica de planejamento de cronograma."
+ },
+ {
+  "i": 9674,
+  "subject": "eng_civil",
+  "topic": "construcao_orcamento",
+  "explanation": "A alternativa E está correta: duas salas de 5,00 x 4,60 m somam 46 m², e com acréscimo de 20% resultam em 55,2 m². Três salas de 4,50 x 6,00 m somam 81 m², e com 30% resultam em 105,3 m². O total é 160,5 m². As demais alternativas ignoram um dos acréscimos ou somam áreas incorretamente."
+ },
+ {
+  "i": 9675,
+  "subject": "arquitetura",
+  "topic": "projeto_arquitetonico",
+  "explanation": "A alternativa D está correta: grandes panos de vidro favorecem a luz natural, mas ampliam os ganhos térmicos e frequentemente causam ofuscamento. Por isso não são energeticamente eficientes em nosso clima (B), são mais leves e vibram mais que paredes opacas (A e C) e tendem a piorar, não melhorar, o desempenho acústico (E)."
+ },
+ {
+  "i": 9676,
+  "subject": "arquitetura",
+  "topic": "projeto_arquitetonico",
+  "explanation": "A alternativa C está correta: plantas baixas, planta de cobertura, cálculo de áreas e fachadas já aparecem no anteprojeto. As especificações técnicas de materiais e serviços são o complemento detalhado característico do projeto executivo, necessário para a execução e a contratação da obra."
+ },
+ {
+  "i": 9677,
+  "subject": "gestao_processos_qualidade",
+  "kw": "gestão pela qualidade",
+  "explanation": "A alternativa C está correta: a gestão pela qualidade baseia-se no controle do processo produtivo e na avaliação do produto, buscando conformidade e melhoria contínua. As demais alternativas citam indicadores financeiros ou comerciais (fluxo de caixa, vendas, endividamento, redes sociais) que não definem a gestão da qualidade."
+ },
+ {
+  "i": 9678,
+  "subject": "adm_geral",
+  "kw": "funções da administração",
+  "explanation": "A alternativa A está correta: direção é uma das funções clássicas da administração, ao lado de planejamento, organização e controle. Democracia, espiritualidade, autoritarismo e improvisação não são funções administrativas consagradas na literatura."
+ },
+ {
+  "i": 9679,
+  "subject": "adm_geral",
+  "kw": "organizações e pessoas",
+  "explanation": "A alternativa C está correta: toda organização é formada por pessoas, que são o elemento comum a todas. Tecnologia avançada, inteligência artificial, muitos computadores e recursos abundantes variam de uma organização para outra e não são características universais."
+ },
+ {
+  "i": 9680,
+  "subject": "adm_geral",
+  "kw": "estrutura organizacional",
+  "explanation": "A alternativa B está correta: hierarquia, a ordenação de níveis de autoridade, é um conceito central da estrutura organizacional. Licitação, exportação, capital de giro e incentivos tributários pertencem a outros campos, como compras públicas, comércio exterior e finanças."
+ },
+ {
+  "i": 9681,
+  "subject": "gestao_pessoas",
+  "kw": "assédio moral no trabalho",
+  "explanation": "A alternativa C está correta: o assédio moral é um problema recorrente nas organizações que prejudica as relações humanas. Lucro, benefícios, capital de giro e balanço patrimonial são conceitos econômico-financeiros ou de gestão, não problemas de relacionamento."
+ },
+ {
+  "i": 9682,
+  "subject": "gestao_pessoas",
+  "kw": "conflito no trabalho",
+  "explanation": "A alternativa A está correta: o bullying é uma prática hostil que alimenta conflitos no ambiente de trabalho. Resiliência, capacitação, preparação e comunicação tendem a prevenir ou reduzir conflitos, não a causá-los."
+ },
+ {
+  "i": 9683,
+  "subject": "adm_geral",
+  "kw": "administração financeira: ações",
+  "explanation": "A alternativa B está correta: ações são títulos nominativos negociáveis que representam frações do capital social de uma empresa. A A e a C atribuem as frações ao capital do governo, o que é incorreto em termos gerais, e a D e a E tratam de criptomoedas, que não são ações."
+ },
+ {
+  "i": 9684,
+  "subject": "adm_geral",
+  "kw": "administração financeira",
+  "explanation": "A alternativa A está correta: a administração financeira tem a dupla responsabilidade de captar recursos e alocá-los de forma adequada. Vender produtos financeiros, organizar contabilidade, pesquisas de mercado e definir estrutura ou cargos pertencem a outras áreas."
+ },
+ {
+  "i": 9685,
+  "subject": "adm_geral",
+  "kw": "administração financeira: dividendos",
+  "explanation": "A alternativa D está correta: dividendos, a parcela do lucro distribuída aos acionistas, são conceito próprio da administração financeira. Coaching, manufatura, publicidade e pesquisa de mercado pertencem a outras áreas, como pessoas, produção e marketing."
+ },
+ {
+  "i": 9686,
+  "subject": "gestao_pessoas",
+  "kw": "educação corporativa",
+  "explanation": "A alternativa E está correta: as empresas que criaram suas próprias instituições de educação para desenvolver colaboradores deram a elas o nome de universidades corporativas. Os adjetivos público, federal, estadual e municipal referem-se a esferas do poder público, não a instituições mantidas por empresas."
+ },
+ {
+  "i": 3089,
+  "subject": "etica_servico_publico",
+  "kw": "Código de Ética do servidor federal",
+  "explanation": "A alternativa A está correta: o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal destaca dignidade, decoro e zelo como primados maiores. As demais alternativas trazem termos opostos ou pejorativos, como insolência, descaso, ardileza e sordidez, que contrariam os valores do serviço público."
+ },
+ {
+  "i": 3090,
+  "subject": "gestao_pessoas",
+  "kw": "desenvolvimento de recursos humanos",
+  "explanation": "A alternativa D está correta: o desenvolvimento de pessoas existe para que os funcionários desenvolvam habilidades e contribuam para que a organização alcance seus objetivos. As demais direcionam o benefício a clientes, fornecedores ou concorrentes, o que contraria o propósito da área."
+ },
+ {
+  "i": 3091,
+  "subject": "gestao_pessoas",
+  "kw": "desenvolvimento de pessoas",
+  "explanation": "A alternativa E está correta: orientação dos servidores, ligada a treinamento e acompanhamento, é atividade típica de desenvolvimento de pessoas. Comércio exterior, apuração de lucros e pagamento de dividendos não pertencem à área, e a contratação de pessoal é recrutamento e seleção, etapa anterior ao desenvolvimento."
+ },
+ {
+  "i": 3092,
+  "subject": "dir_administrativo",
+  "kw": "Lei 13.460/2017 usuário de serviços públicos",
+  "explanation": "A alternativa E está correta: a Lei 13.460/2017 prevê entre as diretrizes a urbanidade, a presunção de boa-fé do usuário e a cortesia. Impaciência, pressa, opacidade e linguagem rebuscada contrariam as diretrizes de respeito, acessibilidade, transparência e linguagem simples."
+ },
+ {
+  "i": 9687,
+  "subject": "adm_geral",
+  "kw": "controle orçamentário",
+  "explanation": "A alternativa D está correta: um dos objetivos do controle orçamentário é evitar desequilíbrios entre receitas e despesas, comparando o previsto com o realizado. Treinamento, exportações, bolsa de valores e manutenção de máquinas não são objetivos desse controle."
+ },
+ {
+  "i": 9688,
+  "drop": "ambigua"
+ },
+ {
+  "i": 9689,
+  "subject": "servico_social",
+  "topic": "fundamentos_ss",
+  "explanation": "A alternativa B é a que melhor expressa a questão social como objeto do Serviço Social, ligada às determinações do capital sobre o trabalho. A A restringe a questão social a desigualdades; a C a reduz a um conflito entre Estado e burguesia; a D a prende à ditadura pós-64; a E traz o termo 'exclusivamente', que a torna incompleta."
+ },
+ {
+  "i": 9690,
+  "subject": "servico_social",
+  "topic": "fundamentos_ss",
+  "explanation": "A alternativa D está correta: a intervenção ética e competente exige compreender a dinâmica das relações sociais, como a questão social se manifesta e como a classe trabalhadora se organiza. A A, a C e a E reduzem a atuação a abrandar conflitos, cumprir tarefas burocráticas ou dar respostas compensatórias, e a B propõe punição pelo Estado, em desacordo com o projeto profissional."
+ },
+ {
+  "i": 9691,
+  "subject": "saude_publica_sus",
+  "kw": "objetivos do SUS Lei 8.080",
+  "explanation": "A alternativa A está correta: identificar e divulgar os fatores condicionantes e determinantes da saúde é um dos objetivos do SUS na Lei 8.080. Universalidade, integralidade, preservação da autonomia e igualdade da assistência são princípios e diretrizes do sistema, não seus objetivos."
+ },
+ {
+  "i": 9692,
+  "subject": "servico_social",
+  "topic": "fundamentos_ss",
+  "explanation": "A alternativa B está correta: a Lei 8.662/1993 inclui entre as competências do assistente social encaminhar providências e prestar orientação social a indivíduos, grupos e população. A A erra a jornada, que não é de 40 horas; a C e a E atribuem decisões exclusivamente à diretoria; a D limita indevidamente as penalidades do conselho regional."
+ },
+ {
+  "i": 9693,
+  "drop": "ambigua"
+ },
+ {
+  "i": 9694,
+  "subject": "servico_social",
+  "topic": "fundamentos_ss",
+  "explanation": "A alternativa D está correta: o Serviço Social é regulamentado como profissão liberal, com relativa autonomia na condução do exercício e estatuto próprio, embora atue como assalariado em instituições. A A fala em projeto individual, a B se apoia na consciência dos agentes, a C nega as pressões por rotinas e metas, e a E afirma uma facilidade que a realidade contraria."
+ },
+ {
+  "i": 9695,
+  "subject": "servico_social",
+  "topic": "instrumentos_pesquisa_ss",
+  "explanation": "A alternativa C está correta: o estudo social é o instrumento pelo qual o assistente social conhece e analisa criticamente situações e expressões da questão social, inclusive nos aspectos socioeconômicos. Laudo, perícia e relatório são produtos ou formas de registro e parecer, e a observação participante é técnica de coleta."
+ },
+ {
+  "i": 9696,
+  "subject": "servico_social",
+  "topic": "fundamentos_ss",
+  "explanation": "A alternativa E está correta: projetos profissionais apresentam a autoimagem da profissão, seus valores, objetivos, requisitos de exercício, normas de conduta e relações com usuários, outras profissões e instituições. A A exige identificação partidária, a B restringe a reflexão aos profissionais de campo, a C exalta o ecletismo e a D limita o projeto a apenas dois componentes."
+ },
+ {
+  "i": 9697,
+  "subject": "servico_social",
+  "topic": "instrumentos_pesquisa_ss",
+  "explanation": "A alternativa B está correta: o relatório social expõe as informações obtidas e as intervenções realizadas em determinada atividade. O parecer social traz análise e opinião técnica, o diário de campo é registro pessoal, a ata registra reuniões e o livro de registros é controle administrativo."
+ },
+ {
+  "i": 9698,
+  "subject": "servico_social",
+  "topic": "instrumentos_pesquisa_ss",
+  "explanation": "A alternativa A está correta: a unidade entre teoria e prática é um dos princípios que orientam a Política Nacional de Estágio. A B e a D citam articulações com entidades que não correspondem a princípio; a C fala em 'dissolubilidade', quando o princípio é a indissociabilidade entre estágio e supervisão; a E restringe a articulação a duas dimensões."
+ },
+ {
+  "i": 9699,
+  "drop": "ambigua"
+ },
+ {
+  "i": 9700,
+  "subject": "servico_social",
+  "topic": "suas_assistencia",
+  "explanation": "A alternativa A está correta: a Comissão Intergestores Bipartite (CIB) é a instância de pactuação entre gestores estadual e municipais no SUAS. CNAS, CEAS e CMAS são conselhos, instâncias de deliberação e controle social, e a secretaria municipal é órgão gestor, não instância de pactuação."
+ },
+ {
+  "i": 9701,
+  "drop": "ambigua"
+ },
+ {
+  "i": 9702,
+  "drop": "ambigua"
+ }
+]
