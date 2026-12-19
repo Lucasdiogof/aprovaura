@@ -1,0 +1,7 @@
+# Asas de Águia 50K — R09 — 19/12/2026
+Publicação confirmada: 29.897 servíveis / 30.356 brutas (+6 vs R08); 85 disciplinas completas. Engenharia Elétrica 3→7, Mecânica 5→6, Segurança da Informação +1. Faltam 103 para 30K e 20.103 para 50K.
+Lote oficial:a50kr09enadeeng, SQL commit e55620955b8d517bb8671ddbe5e8867c498fe34b, branch feat/asas-50k-disciplinas, sem merge. RPC content_promote_batch retornou 6; consulta posterior confirmou 6 servíveis.
+Fonte: cadernos ENADE 2023 Engenharia de Controle e Automação e Engenharia de Computação, PDFs e gabaritos definitivos do acervo original conferidos por SHA-256. Texto e alternativas confrontados na mesma página de cada PDF; nenhum elemento visual necessário para os selecionados. Não houve inspeção visual integral. Explicações editoriais, sem revisão humana especializada. 
+12 itens examinados, 6 sinais de duplicidade em produção, 6 selecionados (controle/automação 11,18,30,33; computação 33,37). Deduplicação por prefixo de 60 caracteres normalizados ou 3 alternativas normalizadas >=20 caracteres contra produção e 2.200 WB–WF; índice C166–C169 por prefixo. Não garante duplicatas semânticas.
+Autorização de reutilização do responsável em 19/12/2026 registrada, documentação independente não anexada. Zero questões/alternativas inventadas, zero traduções.
+Fontes para próxima rodada: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade/provas-e-gabaritos/2019 (Odontologia e Medicina Veterinária, ainda não importadas). Priorizar novas fontes oficiais, ampliar lotes.
