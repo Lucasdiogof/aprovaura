@@ -5,8 +5,9 @@ import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/l10n/trails_strings.dart';
 import 'package:aura/features/learning/presentation/widgets/learning_focus_ring.dart';
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 
-/// "Continue estudando" da Home. [data] nulo ⇒ não renderiza nada.
+/// Seção "TRILHAS" da Home. [data] nulo ⇒ não renderiza nada.
 class TrailsHomeSection extends StatelessWidget {
   const TrailsHomeSection({
     required this.language,
@@ -46,33 +47,19 @@ class TrailsHomeSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Row(
-          children: [
-            Expanded(
-              child: Semantics(
-                header: true,
-                child: Text(
-                  isSheet ? t.homeReadingTitle : t.homeTitle,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.w700,
-                    color: colors.textPrimary,
-                  ),
-                ),
-              ),
-            ),
-            // Flexible: com fonte 3.0 o botão não cabe ao lado do título.
-            if (onSeeAll != null)
-              Flexible(
-                child: Align(
-                  alignment: AlignmentDirectional.centerEnd,
-                  child: TextButton(
-                    onPressed: onSeeAll,
-                    child: Text(t.homeSeeAll, textAlign: TextAlign.end),
-                  ),
-                ),
-              ),
-          ],
+        // O próprio título leva à lista completa de trilhas (sem botão extra).
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: SectionEyebrow(
+            icon: isSheet ? Icons.menu_book_outlined : Icons.layers_outlined,
+            label: isSheet ? t.homeReadingTitle : t.homeTitle,
+            onTap: onSeeAll,
+            semanticLabel: onSeeAll == null
+                ? null
+                : '${isSheet ? t.homeReadingTitle : t.homeTitle}. ${t.homeSeeAll}',
+          ),
         ),
+        const SizedBox(height: AppSpacing.xs),
         Semantics(
           button: true,
           excludeSemantics: true,

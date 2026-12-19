@@ -27,11 +27,16 @@ class AuraAnimatedBorder extends StatefulWidget {
     required this.borderRadius,
     required this.child,
     super.key,
+    this.colors,
   });
 
   final bool active;
   final double borderRadius;
   final Widget child;
+
+  /// Tail, middle and head of the band. Null = the brand purple -> violet ->
+  /// cyan; the streak card passes its fire / ice palette.
+  final List<Color>? colors;
 
   static const loopDuration = Duration(milliseconds: 3600);
   static const fadeDuration = Duration(milliseconds: 300);
@@ -129,7 +134,9 @@ class _AuraAnimatedBorderState extends State<AuraAnimatedBorder>
               : loop,
           intensity: _intensity,
           radius: widget.borderRadius,
-          colors: [colors.primary, colors.auraViolet, colors.auraCyan],
+          colors:
+              widget.colors ??
+              [colors.primary, colors.auraViolet, colors.auraCyan],
           // Light theme: a softer halo so it doesn't smear on white.
           haloOpacity: isDark ? 0.30 : 0.20,
         ),

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 
 /// Atalhos de prática que podem ocupar o destaque da Home. O destaque muda de
 /// conteúdo conforme o contexto do aluno; a estrutura da tela não muda.
@@ -80,9 +81,9 @@ class PracticeHero extends StatelessWidget {
   const PracticeHero({
     required this.icon,
     required this.eyebrow,
-    required this.body,
     required this.cta,
     required this.onTap,
+    this.body,
     this.value,
     this.unit,
     this.title,
@@ -91,7 +92,7 @@ class PracticeHero extends StatelessWidget {
 
   final IconData icon;
   final String eyebrow;
-  final String body;
+  final String? body;
   final String cta;
   final VoidCallback onTap;
 
@@ -106,7 +107,7 @@ class PracticeHero extends StatelessWidget {
     final label = [
       eyebrow,
       if (value != null) '$value $unit' else ?title,
-      body,
+      ?body,
     ].join('. ');
     return _Pressable(
       onTap: onTap,
@@ -123,21 +124,7 @@ class PracticeHero extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: [
-                  Icon(icon, size: 18, color: c.primary),
-                  const SizedBox(width: 8),
-                  Text(
-                    eyebrow.toUpperCase(),
-                    style: TextStyle(
-                      color: c.primary,
-                      fontSize: 12,
-                      fontWeight: FontWeight.w700,
-                      letterSpacing: 1.1,
-                    ),
-                  ),
-                ],
-              ),
+              SectionEyebrow(icon: icon, label: eyebrow),
               const SizedBox(height: 8),
               if (value != null)
                 Row(
@@ -179,16 +166,18 @@ class PracticeHero extends StatelessWidget {
                     letterSpacing: -.5,
                   ),
                 ),
-              const SizedBox(height: 4),
-              Text(
-                body,
-                style: TextStyle(
-                  color: c.textSecondary,
-                  fontSize: 14,
-                  height: 1.35,
+              if (body case final body?) ...[
+                const SizedBox(height: 4),
+                Text(
+                  body,
+                  style: TextStyle(
+                    color: c.textSecondary,
+                    fontSize: 14,
+                    height: 1.35,
+                  ),
                 ),
-              ),
-              const SizedBox(height: 12),
+              ],
+              SizedBox(height: body == null ? 10 : 12),
               Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
