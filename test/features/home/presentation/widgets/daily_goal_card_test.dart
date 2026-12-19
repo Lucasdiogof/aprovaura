@@ -127,8 +127,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 150));
     expect(isAnimating(tester), isTrue);
 
-    // Done well within ~350 ms, then nothing keeps running.
-    await tester.pump(const Duration(milliseconds: 200));
+    // Fade ~300 ms, ring fill 700 ms; then nothing keeps running.
+    await tester.pump(const Duration(milliseconds: 600));
     await tester.pump();
     expect(find.text('Meta batida!'), findsOneWidget);
     expect(isAnimating(tester), isFalse);

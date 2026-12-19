@@ -164,12 +164,21 @@ class _Ring extends StatelessWidget {
           alignment: Alignment.center,
           children: [
             SizedBox.expand(
-              child: CircularProgressIndicator(
-                value: progress,
-                strokeWidth: 5,
-                strokeCap: StrokeCap.round,
-                backgroundColor: c.primary.withValues(alpha: .16),
-                valueColor: AlwaysStoppedAnimation(c.primary),
+              // Só o anel anima (preenche ao abrir e a cada questão nova); com
+              // movimento reduzido pula direto para o valor.
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: progress),
+                duration: MediaQuery.disableAnimationsOf(context)
+                    ? Duration.zero
+                    : const Duration(milliseconds: 700),
+                curve: Curves.easeOutCubic,
+                builder: (_, v, _) => CircularProgressIndicator(
+                  value: v,
+                  strokeWidth: 5,
+                  strokeCap: StrokeCap.round,
+                  backgroundColor: c.primary.withValues(alpha: .16),
+                  valueColor: AlwaysStoppedAnimation(c.primary),
+                ),
               ),
             ),
             Column(
