@@ -249,7 +249,13 @@ class _QuestionNavBar extends StatelessWidget {
       context,
     ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600);
     final canPrev = !state.isFirstQuestion && !busy;
-    final canNext = state.hasAnswered && !busy;
+    // Salvar a resposta roda em segundo plano: só trava o fim da sessão e a
+    // busca de mais questões, não a passagem para uma já carregada.
+    final hasLoadedNext = state.currentIndex + 1 < state.questions.length;
+    final canNext =
+        state.hasAnswered &&
+        !state.isLoadingMore &&
+        (!state.isPersisting || (!state.isLastQuestion && hasLoadedNext));
     return IntrinsicHeight(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -80,6 +80,11 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   Future<void>? _inflight;
   int _epoch = 0;
 
+  /// Answers whose save is still in flight. [MultipleChoicePlaying.isPersisting]
+  /// is true while this is above zero, so a slow save of question 1 can't
+  /// clear the flag of question 2.
+  int _pendingSaves = 0;
+
   Future<void> load() async {
     _attemptId = attemptIdGenerator();
     emit(const MultipleChoiceLoading());
@@ -180,12 +185,11 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
 
   // Emits the answer immediately (so tapping an option always feels
   // instant), then awaits the persist call before clearing isPersisting.
-  // next() refuses to run while isPersisting is true, so the earliest a
-  // question can change -- and the earliest the deck can finish and hand
-  // control back to something that reloads (quick practice's "Mais
-  // questões") -- is strictly after this answer is confirmed saved. No
-  // artificial delay: it's a real wait on the real call, just one that
-  // can no longer be raced.
+  // next() moves on at once to a question that is already loaded (the save
+  // finishes in the background), but refuses to FINISH the deck or fetch
+  // another block while a save is in flight, so the end of the session --
+  // and whatever reloads after it (quick practice's "Mais questões") --
+  // is still strictly after every answer is confirmed saved.
   Future<void> selectOption(int index) async {
     final current = state;
     if (current is! MultipleChoicePlaying || current.hasAnswered) return;
@@ -201,16 +205,18 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
     );
     if (!trackProgress) return;
 
+    _pendingSaves++;
     final saved = await _progressRepository.registerQuestionAnswered(
       questionId: questionId,
       isCorrect: isCorrect,
     );
+    _pendingSaves--;
     if (isClosed) return;
     final settled = state;
     if (settled is MultipleChoicePlaying) {
       emit(
         settled.copyWith(
-          isPersisting: false,
+          isPersisting: _pendingSaves > 0,
           queuedAnswerCount:
               saved is Error && saved.failure is QueuedOfflineFailure
               ? settled.queuedAnswerCount + 1
@@ -227,7 +233,10 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
   void next() {
     final current = state;
     if (current is! MultipleChoicePlaying || !current.hasAnswered) return;
-    if (current.isPersisting) return;
+    final hasLoadedNext = current.currentIndex + 1 < current.questions.length;
+    if (current.isPersisting && (current.isLastQuestion || !hasLoadedNext)) {
+      return;
+    }
 
     if (current.isLastQuestion) {
       emit(

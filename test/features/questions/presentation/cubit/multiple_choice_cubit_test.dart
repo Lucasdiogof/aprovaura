@@ -598,19 +598,15 @@ void main() {
         expect((cubit.state as MultipleChoicePlaying).hasAnswered, isTrue);
         expect((cubit.state as MultipleChoicePlaying).isPersisting, isTrue);
 
-        // A tap on "Próxima" while the save is still in flight (or a
-        // duplicate tap) must be a no-op: still on question 0.
+        // "Próxima" is instant when the next question is already loaded: the
+        // save keeps running in the background.
         cubit.next();
-        cubit.next();
-        expect((cubit.state as MultipleChoicePlaying).currentIndex, 0);
+        expect((cubit.state as MultipleChoicePlaying).currentIndex, 1);
         expect((cubit.state as MultipleChoicePlaying).isPersisting, isTrue);
 
-        // Only once the save actually resolves does next() take effect.
         persistGate.complete(const Success(null));
         await selecting;
         expect((cubit.state as MultipleChoicePlaying).isPersisting, isFalse);
-        cubit.next();
-        expect((cubit.state as MultipleChoicePlaying).currentIndex, 1);
       });
 
       blocTest<MultipleChoiceCubit, MultipleChoiceState>(
