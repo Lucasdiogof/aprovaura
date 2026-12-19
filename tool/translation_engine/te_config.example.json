@@ -1,0 +1,22 @@
+{
+ "db": "state/te.sqlite",
+ "workers": 4,
+ "providers": {
+  "azure": {
+   "key_env": "AZURE_TRANSLATOR_KEY",
+   "region_env": "AZURE_TRANSLATOR_REGION",
+   "safety": 0.9
+  },
+  "google": {
+   "key_env": "GOOGLE_TRANSLATE_API_KEY",
+   "safety": 0.9
+  },
+  "libre": {
+   "url": "http://localhost:5000"
+  },
+  "ollama": {
+   "url": "http://localhost:11434",
+   "model": "gemma3:12b"
+  }
+ }
+}
