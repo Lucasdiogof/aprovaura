@@ -1,0 +1,20 @@
+# Asas de Águia 50K — checkpoint retomada ChatGPT R01 (18/12/2026)
+## Estado de produção confirmado (somente leitura)
+- 29.698 servíveis / 30.157 brutas; 59,396% da meta 50.000; faltam 20.302.
+- 92 disciplinas cadastradas; 83 >=100; 69,167% da meta 120 completas.
+- Lacunas: arquitetura 96, eng_civil 14, veterinaria 2, medicina 1; eng_eletrica, eng_mecanica, fisioterapia, odontologia e servico_social 0.
+- Lote oficial:a50kwa: 440 staging, 440 promovidas, 440 servíveis. wb..wf não aparecem em content_batches. Não reaplicar WA.
+- Snapshot da branch feat/asas-50k-disciplinas confirmado idêntico a 4405147ee101bdbb798c215dfd018c172635b324, 4 commits à frente da main antes deste checkpoint. Nenhum merge.
+## Arquivos recuperados e auditoria
+- Quatro anexos lidos/inventariados: RETOMADA(1).md, aprovaura-asas-50k-120-disciplinas-2026-12-18(1).md, Done(2).rar, AprovAura_Operacao_Asas_de_Aguia_50K_120_Disciplinas(1).zip.
+- RAR: 415 entradas, 411 PDFs, 392 hashes SHA-256 distintos; 384 textuais segundo as páginas iniciais; 97 sinalizados como gabaritos (heurística, não uma confirmação de gabarito definitivo).
+- Recuperados do GitHub todos os 5 SQLs wb..wf (440 itens cada) e scripts RETOMADA, build_new, taxonomy, c166dup, nodes_sql. Não executados. Recuperados 8 SQLs da branch feat/questoes-oficiais-c166-ufpr (C166–C169, 495 registros extraídos das seções $data$).
+- 2.200/2.200 passam checagem estrutural: alternativas 4/5 não repetidas no item, índice válido e letra correspondente ao campo official_key, enunciado e explicação não vazios; isso não confirma correção individual.
+- 206 pares distintos de hashes prova/gabarito. 54 itens em cinco pares têm ambos os PDFs locais; 2.146 não têm o PDF de prova local com o SHA registrado (14 deles têm somente gabarito local). Comparação normalizada encontrou enunciado e todas as opções no texto do PDF e letra no gabarito definitivo correspondente para os 54; ainda não é revisão visual de fidelidade, imagens/contexto, classificação ou explicação.
+- 54 itens por disciplina: medicina 26, fisioterapia 25, eng_eletrica 1, eng_mecanica 1, computacao_nuvem 1. Fontes: MPES/FGV 2026 e ENADE/INEP 2023 (Eng. Civil, Computação, Controle e Automação). Página oficial MPES: https://conhecimento.fgv.br/concursos/mpes26; ENADE: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade/provas-e-gabaritos/2023.
+- Deduplicação read-only de 2.200 contra tabela questions inteira (brutas): nenhum hit por enunciado normalizado, prefixo de 60 alfanuméricos ou conjunto ordenado de alternativas normalizadas >30 caracteres. Não é garantia semântica nem auditoria de traduções/staging externo. C166–C169: nenhum hit por mesmos critérios de enunciado, prefixo e alternativas (normalização Python). Entre os 2.200: nenhum enunciado normalizado idêntico; dois itens têm alternativas iguais e precisam revisão (A50K-0c18f534-37-d0afed e A50K-0c18f534-39-cfa426).
+- Todos os 2.200 carregam license_status=autorizacao_declarada_pelo_responsavel_sem_verificacao_independente. Não há comprovação independente da permissão de reutilização no material recuperado. A pesquisa encontrou páginas oficiais de provas/gabaritos, não licença específica que libere os itens. Acesso público não é licença. Nenhuma publicação autorizada por esta auditoria.
+- Retidos: 2.200 (não rejeitados definitivamente). Questões criadas, publicadas e descartadas definitivamente: zero. Explicações ainda não validadas individualmente. Nenhum conteúdo traduzido ou mudança de produção.
+## Próximo passo
+Verificar autorização/licença por fonte, recuperar PDFs originais pelos links e hashes (inventário de 206 pares), priorizar as nove disciplinas incompletas e revisar 54 correspondências locais individualmente enquanto se obtém evidências dos demais. Corrigir metadados de proveniência somente com evidência, revisar colisões e retomar publicação de lotes de 300–500 elegíveis por fluxo autorizado. Não aplicar lotes rascunho p–v, não criar questões, não publicar matérias vazias, não iniciar traduções.
+
