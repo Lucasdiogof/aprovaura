@@ -53,7 +53,7 @@ class SectionEyebrow extends StatelessWidget {
         onTap: onTap,
         borderRadius: BorderRadius.circular(8),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 40),
+          constraints: const BoxConstraints(minHeight: 48),
           child: Align(alignment: AlignmentDirectional.centerStart, child: row),
         ),
       ),

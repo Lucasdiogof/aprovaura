@@ -658,7 +658,7 @@ void main() {
       final box = tester.getSize(
         find.ancestor(of: find.text('TRILHAS'), matching: find.byType(InkWell)),
       );
-      expect(box.height, greaterThanOrEqualTo(40));
+      expect(box.height, greaterThanOrEqualTo(48));
       await tester.tap(find.text('TRILHAS'));
       expect(seeAll, 1);
     });

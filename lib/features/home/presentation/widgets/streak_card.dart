@@ -89,6 +89,8 @@ class StreakCard extends StatelessWidget {
               active: true,
               borderRadius: AppRadius.lg,
               colors: palette.band,
+              strokeWidth: 2,
+              beams: 2,
               child: card,
             ),
     );

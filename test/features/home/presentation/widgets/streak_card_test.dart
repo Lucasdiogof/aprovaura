@@ -6,6 +6,7 @@ import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/features/home/l10n/home_strings.dart';
 import 'package:aura/features/home/presentation/widgets/streak_card.dart';
 import 'package:aura/features/streak/domain/entities/streak.dart';
+import 'package:aura/shared/widgets/aura/aura_animated_border.dart';
 
 Widget _host(
   StreakStatus status, {
@@ -162,6 +163,40 @@ void main() {
         }
       });
     }
+
+    testWidgets('a animação da borda não reconstrói o conteúdo do card', (
+      t,
+    ) async {
+      var builds = 0;
+      await t.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.dark,
+          home: Scaffold(
+            body: AuraAnimatedBorder(
+              active: true,
+              borderRadius: 16,
+              beams: 2,
+              child: Builder(
+                builder: (_) {
+                  builds++;
+                  return const SizedBox(width: 200, height: 60);
+                },
+              ),
+            ),
+          ),
+        ),
+      );
+      final first = builds;
+      for (var i = 0; i < 60; i++) {
+        await t.pump(const Duration(milliseconds: 50));
+      }
+      expect(
+        builds,
+        first,
+        reason: 'só o painter repinta; o filho não rebuilda',
+      );
+      expect(t.takeException(), isNull);
+    });
 
     testWidgets('movimento reduzido: sem animação em andamento', (t) async {
       await t.pumpWidget(
