@@ -592,9 +592,10 @@ class _FinishedViewState extends State<_FinishedView> {
           // pouco. Tela apertada: tamanho base, do topo, com rolagem.
           child: LayoutBuilder(
             builder: (context, box) => SingleChildScrollView(
-              padding: const EdgeInsets.symmetric(vertical: 12),
+              // Embaixo 10 dp a mais que em cima: o centro óptico sobe 5 dp.
+              padding: const EdgeInsets.only(top: 12, bottom: 22),
               child: ConstrainedBox(
-                constraints: BoxConstraints(minHeight: box.maxHeight - 24),
+                constraints: BoxConstraints(minHeight: box.maxHeight - 34),
                 child: Center(
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 480),
