@@ -59,7 +59,7 @@ class TrailsHomeSection extends StatelessWidget {
                 : '${isSheet ? t.homeReadingTitle : t.homeTitle}. ${t.homeSeeAll}',
           ),
         ),
-        const SizedBox(height: AppSpacing.xs),
+        SizedBox(height: AppSpacing.xs + 1),
         Semantics(
           button: true,
           excludeSemantics: true,
