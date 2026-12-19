@@ -27,11 +27,27 @@ class AuraAnimatedBorder extends StatefulWidget {
     required this.borderRadius,
     required this.child,
     super.key,
+    this.colors,
+    this.strokeWidth = 1.5,
+    this.beams = 1,
+    this.bandFraction = 0.2,
   });
 
   final bool active;
   final double borderRadius;
   final Widget child;
+
+  /// Tail, middle and head of the band. Null = the brand purple -> violet ->
+  /// cyan; the streak card passes its fire / ice palette.
+  final List<Color>? colors;
+
+  /// Thickness of the light line, and how many bands run at once (evenly
+  /// spaced around the outline). The streak card uses 2 slightly thicker ones.
+  final double strokeWidth;
+  final int beams;
+
+  /// Share of the outline each band covers (0.5 x 2 beams = light all round).
+  final double bandFraction;
 
   static const loopDuration = Duration(milliseconds: 3600);
   static const fadeDuration = Duration(milliseconds: 300);
@@ -129,7 +145,12 @@ class _AuraAnimatedBorderState extends State<AuraAnimatedBorder>
               : loop,
           intensity: _intensity,
           radius: widget.borderRadius,
-          colors: [colors.primary, colors.auraViolet, colors.auraCyan],
+          strokeWidth: widget.strokeWidth,
+          beams: widget.beams,
+          bandFraction: widget.bandFraction,
+          colors:
+              widget.colors ??
+              [colors.primary, colors.auraViolet, colors.auraCyan],
           // Light theme: a softer halo so it doesn't smear on white.
           haloOpacity: isDark ? 0.30 : 0.20,
         ),
@@ -148,6 +169,9 @@ class _RunningLightPainter extends CustomPainter {
     required this.radius,
     required this.colors,
     required this.haloOpacity,
+    required this.strokeWidth,
+    required this.beams,
+    required this.bandFraction,
   }) : super(repaint: Listenable.merge([phase, intensity]));
 
   final Animation<double> phase;
@@ -157,10 +181,10 @@ class _RunningLightPainter extends CustomPainter {
   /// Tail to head: brand purple, violet, then a touch of cyan at the tip.
   final List<Color> colors;
   final double haloOpacity;
+  final double strokeWidth;
+  final int beams;
+  final double bandFraction;
 
-  /// How much of the outline the band covers at once.
-  static const bandFraction = 0.2;
-  static const strokeWidth = 1.5;
   static const _pieces = 24;
 
   // Per painter, not static: Home and Profile both keep a border alive
@@ -188,11 +212,6 @@ class _RunningLightPainter extends CustomPainter {
     final metric = _metricFor(size);
     final length = metric.length;
     final band = length * bandFraction;
-    final head = phase.value * length;
-
-    // Path.addRRect starts on the left edge, just under the top-left
-    // corner; shifting by that corner puts phase 0 at the top edge.
-    final start = head - band + radius * (math.pi / 2);
 
     Path extract(double from, double to) {
       final span = to - from;
@@ -203,34 +222,41 @@ class _RunningLightPainter extends CustomPainter {
         ..addPath(metric.extractPath(0, to - length), Offset.zero);
     }
 
-    // Halo: the whole band once, blurred and faint.
-    canvas.drawPath(
-      extract(start + band * 0.35, start + band),
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 5
-        ..strokeCap = StrokeCap.round
-        ..color = colors[1].withValues(alpha: haloOpacity * strength)
-        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4),
-    );
-
-    // Line: faint at the tail, brightest just before the head.
-    // Butt caps: the pieces meet edge to edge. Round caps overlapped at
-    // every joint and read as a dashed line.
-    final line = Paint()
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = strokeWidth
-      ..strokeCap = StrokeCap.butt;
-    final step = band / _pieces;
-    for (var i = 0; i < _pieces; i++) {
-      final t = (i + 0.5) / _pieces;
-      final alpha = math.sin(t * math.pi / 2) * (t > 0.92 ? (1 - t) / 0.08 : 1);
-      line.color = _colorAt(t).withValues(alpha: 0.9 * alpha * strength);
-      // A hair of overlap hides the anti-aliasing seam between pieces.
+    for (var beam = 0; beam < beams; beam++) {
+      // Path.addRRect starts on the left edge, just under the top-left
+      // corner; shifting by that corner puts phase 0 at the top edge.
+      final start =
+          (phase.value + beam / beams) * length - band + radius * (math.pi / 2);
+      // Halo: the whole band once, blurred and faint.
       canvas.drawPath(
-        extract(start + i * step, start + (i + 1) * step + 0.4),
-        line,
+        extract(start + band * 0.35, start + band),
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 5
+          ..strokeCap = StrokeCap.round
+          ..color = colors[1].withValues(alpha: haloOpacity * strength)
+          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4),
       );
+
+      // Line: faint at the tail, brightest just before the head.
+      // Butt caps: the pieces meet edge to edge. Round caps overlapped at
+      // every joint and read as a dashed line.
+      final line = Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = strokeWidth
+        ..strokeCap = StrokeCap.butt;
+      final step = band / _pieces;
+      for (var i = 0; i < _pieces; i++) {
+        final t = (i + 0.5) / _pieces;
+        final alpha =
+            math.sin(t * math.pi / 2) * (t > 0.92 ? (1 - t) / 0.08 : 1);
+        line.color = _colorAt(t).withValues(alpha: 0.9 * alpha * strength);
+        // A hair of overlap hides the anti-aliasing seam between pieces.
+        canvas.drawPath(
+          extract(start + i * step, start + (i + 1) * step + 0.4),
+          line,
+        );
+      }
     }
   }
 
@@ -244,6 +270,9 @@ class _RunningLightPainter extends CustomPainter {
       old.intensity != intensity ||
       old.radius != radius ||
       old.haloOpacity != haloOpacity ||
+      old.strokeWidth != strokeWidth ||
+      old.beams != beams ||
+      old.bandFraction != bandFraction ||
       !_sameColors(old.colors, colors);
 
   static bool _sameColors(List<Color> a, List<Color> b) =>

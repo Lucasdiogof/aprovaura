@@ -158,7 +158,6 @@ class _Body extends StatelessWidget {
         eyebrow: PracticeOption.reviewMistakes.title(language),
         value: pending,
         unit: home.errorsUnit(pending ?? 0),
-        body: home.errorsTagline,
         cta: home.reviewNow,
         onTap: go(PracticeOption.reviewMistakes),
       ),

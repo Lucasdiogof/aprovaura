@@ -249,7 +249,13 @@ class _QuestionNavBar extends StatelessWidget {
       context,
     ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600);
     final canPrev = !state.isFirstQuestion && !busy;
-    final canNext = state.hasAnswered && !busy;
+    // Salvar a resposta roda em segundo plano: só trava o fim da sessão e a
+    // busca de mais questões, não a passagem para uma já carregada.
+    final hasLoadedNext = state.currentIndex + 1 < state.questions.length;
+    final canNext =
+        state.hasAnswered &&
+        !state.isLoadingMore &&
+        (!state.isPersisting || (!state.isLastQuestion && hasLoadedNext));
     return IntrinsicHeight(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -582,38 +588,49 @@ class _FinishedViewState extends State<_FinishedView> {
     return Column(
       children: [
         Expanded(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.symmetric(vertical: 12),
-            child: Center(
+          // Tela espaçosa: o conteúdo desce para o centro e o mascote cresce um
+          // pouco. Tela apertada: tamanho base, do topo, com rolagem.
+          child: LayoutBuilder(
+            builder: (context, box) => SingleChildScrollView(
+              // Embaixo 10 dp a mais que em cima: o centro óptico sobe 5 dp.
+              padding: const EdgeInsets.only(top: 12, bottom: 22),
               child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 480),
-                child: AurudoReactionStage(
-                  mascotSize: 128,
-                  reaction: reaction,
-                  instant: _instant,
-                  headline: _FinishedHeadline(
-                    strings: strings,
-                    type: reaction.type,
-                    tier: tier,
-                    percent: (fraction * 100).round(),
-                    totalCount: widget.totalCount,
-                    isCorrectionMode: widget.isCorrectionMode,
+                constraints: BoxConstraints(minHeight: box.maxHeight - 34),
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 480),
+                    child: AurudoReactionStage(
+                      mascotSize: (128 + (box.maxHeight - 440) * 0.25).clamp(
+                        128.0,
+                        176.0,
+                      ),
+                      reaction: reaction,
+                      instant: _instant,
+                      headline: _FinishedHeadline(
+                        strings: strings,
+                        type: reaction.type,
+                        tier: tier,
+                        percent: (fraction * 100).round(),
+                        totalCount: widget.totalCount,
+                        isCorrectionMode: widget.isCorrectionMode,
+                      ),
+                      content: _ResultStatsCard(
+                        correctCount: widget.correctCount,
+                        totalCount: widget.totalCount,
+                        percent: (fraction * 100).round(),
+                        xpEarned: xpEarned,
+                        showXp: widget.awardsRewards,
+                        strings: strings,
+                        instant: _instant,
+                      ),
+                      stats: reaction.secondary.isEmpty
+                          ? null
+                          : _SecondaryBadgesRow(
+                              achievements: reaction.secondary,
+                              strings: strings,
+                            ),
+                    ),
                   ),
-                  content: _ResultStatsCard(
-                    correctCount: widget.correctCount,
-                    totalCount: widget.totalCount,
-                    percent: (fraction * 100).round(),
-                    xpEarned: xpEarned,
-                    showXp: widget.awardsRewards,
-                    strings: strings,
-                    instant: _instant,
-                  ),
-                  stats: reaction.secondary.isEmpty
-                      ? null
-                      : _SecondaryBadgesRow(
-                          achievements: reaction.secondary,
-                          strings: strings,
-                        ),
                 ),
               ),
             ),

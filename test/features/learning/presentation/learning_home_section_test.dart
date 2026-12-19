@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:mocktail/mocktail.dart';
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
@@ -61,14 +62,14 @@ void main() {
     serve();
     await pump(t);
     expect(find.text('Trilhas de estudo'), findsNothing);
-    expect(find.text('Continue estudando'), findsNothing);
+    expect(find.text('TRILHAS'), findsNothing);
   });
 
   testWidgets('falha/offline sem cópia: esconde em silêncio', (t) async {
     serve(fail: true);
     await pump(t);
     expect(find.text('Trilhas de estudo'), findsNothing);
-    expect(find.text('Continue estudando'), findsNothing);
+    expect(find.text('TRILHAS'), findsNothing);
   });
 
   testWidgets('com trilhas e nada a continuar: atalho Explorar', (t) async {
@@ -80,16 +81,31 @@ void main() {
   testWidgets('concluída com etapas novas volta ao Continuar', (t) async {
     serve(data: _continue, hasTracks: true);
     await pump(t);
-    expect(find.text('Continue estudando'), findsOneWidget);
+    expect(find.text('TRILHAS'), findsOneWidget);
+    expect(find.text('Continue estudando'), findsNothing);
     expect(find.text('4 de 5 etapas · 1 etapa nova'), findsOneWidget);
-    expect(find.text('Ver trilhas'), findsOneWidget);
+    // O título é o atalho para a lista completa (sem botão "Ver trilhas").
+    expect(find.text('Ver trilhas'), findsNothing);
+    expect(
+      find.descendant(
+        of: find.byType(SectionEyebrow),
+        matching: find.byType(GestureDetector),
+      ),
+      findsOneWidget,
+    );
   });
 
-  testWidgets('continuar sem trilhas publicadas: sem "Ver trilhas"', (t) async {
+  testWidgets('continuar sem trilhas publicadas: título sem atalho', (t) async {
     serve(data: _continue);
     await pump(t);
-    expect(find.text('Continue estudando'), findsOneWidget);
-    expect(find.text('Ver trilhas'), findsNothing);
+    expect(find.text('TRILHAS'), findsOneWidget);
+    expect(
+      find.descendant(
+        of: find.byType(SectionEyebrow),
+        matching: find.byType(GestureDetector),
+      ),
+      findsNothing,
+    );
   });
 
   testWidgets('fonte 2.0: título da trilha ganha linhas em vez de cortar', (

@@ -37,15 +37,6 @@ class HomeStrings {
     AppLanguage.spanish => '¿Listo para avanzar un poco más?',
   };
 
-  /// Heading right above the practice shortcuts (quick practice, review
-  /// mistakes, favorites, mock exam) -- deliberately a different question
-  /// from [homeSubtitle] so the two don't read as the same line twice.
-  String get homeActionsHeading => switch (language) {
-    AppLanguage.portuguese => 'Como você quer estudar?',
-    AppLanguage.english => 'How do you want to study?',
-    AppLanguage.spanish => '¿Cómo quieres estudiar?',
-  };
-
   String streakDaysCount(int days) => switch (language) {
     AppLanguage.portuguese =>
       days == 0
@@ -59,34 +50,14 @@ class HomeStrings {
           : 'Racha de $days ${days == 1 ? 'día' : 'días'} estudiando',
   };
 
-  String get streakSubtitle => switch (language) {
+  /// Ice state: consecutive full days without studying (always >= 1).
+  String streakIceCount(int days) => switch (language) {
     AppLanguage.portuguese =>
-      'Faça uma atividade hoje para manter sua sequência!',
-    AppLanguage.english => 'Complete an activity today to keep your streak!',
+      'Sequência de $days ${days == 1 ? 'dia' : 'dias'} sem estudar',
+    AppLanguage.english =>
+      '$days ${days == 1 ? 'day' : 'days'} without studying',
     AppLanguage.spanish =>
-      '¡Completa una actividad hoy para mantener tu racha!',
-  };
-
-  /// Today already counts: celebrates the habit, never closes the day.
-  String streakDoneTodaySubtitle(int days) => switch (language) {
-    AppLanguage.portuguese => switch (days) {
-      <= 1 => 'Um ótimo começo para o seu hábito de estudo.',
-      < 7 => 'Você está mantendo sua sequência de estudos.',
-      < 30 => 'Seu ritmo está consistente.',
-      _ => 'Sua consistência está fazendo a diferença.',
-    },
-    AppLanguage.english => switch (days) {
-      <= 1 => 'A great start to your study habit.',
-      < 7 => "You're keeping your study streak going.",
-      < 30 => 'Your rhythm is consistent.',
-      _ => 'Your consistency is making a difference.',
-    },
-    AppLanguage.spanish => switch (days) {
-      <= 1 => 'Un gran comienzo para tu hábito de estudio.',
-      < 7 => 'Estás manteniendo tu racha de estudio.',
-      < 30 => 'Tu ritmo es constante.',
-      _ => 'Tu constancia está marcando la diferencia.',
-    },
+      'Racha de $days ${days == 1 ? 'día' : 'días'} sin estudiar',
   };
 
   String get chooseSubjectHeading => switch (language) {
@@ -99,6 +70,31 @@ class HomeStrings {
     AppLanguage.portuguese => 'Meta de hoje',
     AppLanguage.english => "Today's goal",
     AppLanguage.spanish => 'Meta de hoy',
+  };
+
+  String get dailyGoalEyebrow => switch (language) {
+    AppLanguage.portuguese => 'Meta diária',
+    AppLanguage.english => 'Daily goal',
+    AppLanguage.spanish => 'Meta diaria',
+  };
+
+  /// Muted tail after the big count: "13 / 10 questões".
+  String dailyGoalOutOf(int target) => switch (language) {
+    AppLanguage.portuguese => '/ $target questões',
+    AppLanguage.english => '/ $target questions',
+    AppLanguage.spanish => '/ $target preguntas',
+  };
+
+  String get dailyGoalRingCaption => switch (language) {
+    AppLanguage.portuguese => 'da meta',
+    AppLanguage.english => 'of goal',
+    AppLanguage.spanish => 'de la meta',
+  };
+
+  String get dailyGoalSurpassed => switch (language) {
+    AppLanguage.portuguese => 'Meta superada!',
+    AppLanguage.english => 'Goal exceeded!',
+    AppLanguage.spanish => '¡Meta superada!',
   };
 
   String dailyGoalProgress(int answered, int target) => switch (language) {

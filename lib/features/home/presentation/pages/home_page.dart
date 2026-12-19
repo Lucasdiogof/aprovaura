@@ -14,6 +14,7 @@ import 'package:aura/features/home/presentation/widgets/streak_card.dart';
 import 'package:aura/features/learning/presentation/widgets/learning_home_section.dart';
 import 'package:aura/features/practice/presentation/widgets/practice_options_list.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
+import 'package:aura/features/streak/domain/entities/streak.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_state.dart';
 import 'package:aura/features/streak/presentation/widgets/streak_lost_bottom_sheet.dart';
@@ -51,9 +52,9 @@ class _HomePageState extends State<HomePage> {
           );
     final streakState = context.watch<StreakCubit>().state;
     final xpState = context.watch<XpCubit>().state;
-    final streakDays = switch (streakState) {
-      StreakLoaded(:final streak) => streak.currentStreak,
-      _ => 0,
+    final streakStatus = switch (streakState) {
+      StreakLoaded(:final streak) => streak.statusAt(),
+      _ => StreakStatus.none,
     };
     final summaryState = context.watch<HomeSummaryCubit>().state;
     // Null while loading: the goal card waits for the real state before
@@ -103,26 +104,12 @@ class _HomePageState extends State<HomePage> {
                     const SizedBox(height: AppSpacing.lg),
                     if (!goalFailed) ...[
                       DailyGoalCard(strings: t, goal: dailyGoal),
-                      const SizedBox(height: AppSpacing.sm),
+                      const SizedBox(height: AppSpacing.md),
                     ],
-                    StreakCard(
-                      strings: t,
-                      streakDays: streakDays,
-                      activeToday: switch (streakState) {
-                        StreakLoaded(:final streak) => streak.isActiveToday(),
-                        _ => false,
-                      },
-                    ),
-                    const SizedBox(height: AppSpacing.xxl),
+                    StreakCard(strings: t, status: streakStatus),
+                    // Ritmo único: 12 dp entre cards. O espaço acima de um título de
+                    // seção vem do próprio alvo de toque de 48 dp dele.
                     const LearningHomeSection(),
-                    Text(
-                      t.homeActionsHeading,
-                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.w700,
-                        color: context.colors.textPrimary,
-                      ),
-                    ),
-                    const SizedBox(height: AppSpacing.md),
                     const PracticeOptionsList(),
                   ],
                 ),

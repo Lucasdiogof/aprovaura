@@ -41,18 +41,16 @@ void main() {
   /// A running border keeps asking for frames; a still card doesn't.
   bool isAnimating(WidgetTester tester) => tester.binding.hasScheduledFrame;
 
-  double barValue(WidgetTester tester) => tester
-      .widget<LinearProgressIndicator>(find.byType(LinearProgressIndicator))
-      .value!;
-
   testWidgets('0 / 10: incomplete, the border light is running', (
     tester,
   ) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 0)));
     await tester.pump(const Duration(milliseconds: 500));
 
-    expect(find.text('Meta de hoje'), findsOneWidget);
+    expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(find.text('0 / 10 questões'), findsOneWidget);
+    expect(find.text('0%'), findsOneWidget);
+    expect(find.text('da meta'), findsOneWidget);
     expect(isAnimating(tester), isTrue);
   });
 
@@ -60,7 +58,7 @@ void main() {
     await tester.pumpWidget(host(const DailyGoal(answered: 9)));
     await tester.pump(const Duration(milliseconds: 500));
 
-    expect(find.text('Meta de hoje'), findsOneWidget);
+    expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(find.text('Meta batida!'), findsNothing);
     expect(isAnimating(tester), isTrue);
   });
@@ -70,21 +68,20 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Meta batida!'), findsOneWidget);
-    expect(find.text('Meta de hoje'), findsNothing);
-    expect(find.text('10 questões hoje'), findsOneWidget);
-    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+    expect(find.text('10 / 10 questões'), findsOneWidget);
+    expect(find.byIcon(Icons.check_circle_outline_rounded), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
 
-  testWidgets('14 / 10: complete, real count shown, bar capped at 100%', (
+  testWidgets('14 / 10: complete, real count shown, ring full, 140%', (
     tester,
   ) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 14)));
     await tester.pumpAndSettle();
 
-    expect(find.text('14 questões hoje'), findsOneWidget);
-    expect(find.text('Você passou da meta de hoje!'), findsOneWidget);
-    expect(barValue(tester), 1.0);
+    expect(find.text('14 / 10 questões'), findsOneWidget);
+    expect(find.text('Meta superada!'), findsOneWidget);
+    expect(find.text('140%'), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
 
@@ -106,7 +103,7 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('Meta de hoje'), findsOneWidget);
+    expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
 
@@ -114,7 +111,7 @@ void main() {
     await tester.pumpWidget(host(null));
     await tester.pump();
 
-    expect(find.text('Meta de hoje'), findsOneWidget);
+    expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
 
@@ -130,11 +127,10 @@ void main() {
     await tester.pump(const Duration(milliseconds: 150));
     expect(isAnimating(tester), isTrue);
 
-    // Done well within ~350 ms, then nothing keeps running.
-    await tester.pump(const Duration(milliseconds: 200));
+    // Fade ~300 ms, ring fill 700 ms; then nothing keeps running.
+    await tester.pump(const Duration(milliseconds: 600));
     await tester.pump();
     expect(find.text('Meta batida!'), findsOneWidget);
-    expect(find.text('Meta de hoje'), findsNothing);
     expect(isAnimating(tester), isFalse);
   });
 
@@ -146,14 +142,14 @@ void main() {
     await tester.pumpWidget(host(const DailyGoal(answered: 9)));
     await tester.pump(const Duration(milliseconds: 500));
 
-    expect(find.text('Meta de hoje'), findsOneWidget);
+    expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(isAnimating(tester), isTrue);
   });
 
   testWidgets('title is not cut short', (tester) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 4)));
     final title = tester.renderObject<RenderParagraph>(
-      find.text('Meta de hoje'),
+      find.text('META DIÁRIA'),
     );
     expect(title.didExceedMaxLines, isFalse);
   });

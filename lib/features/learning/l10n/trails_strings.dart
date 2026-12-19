@@ -555,9 +555,9 @@ class TrailsStrings {
   // ---- home ----
 
   String get homeTitle => switch (language) {
-    AppLanguage.portuguese => 'Continue estudando',
-    AppLanguage.english => 'Keep studying',
-    AppLanguage.spanish => 'Sigue estudiando',
+    AppLanguage.portuguese => 'Trilhas',
+    AppLanguage.english => 'Trails',
+    AppLanguage.spanish => 'Rutas',
   };
 
   String get homeReadingTitle => switch (language) {

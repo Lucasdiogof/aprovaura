@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/presentation/trails/widgets/trail_detail_view.dart';
@@ -578,7 +579,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('Continue estudando'), findsNothing);
+      expect(find.text('TRILHAS'), findsNothing);
     });
 
     testWidgets('ficha aberta sem trilha: "Continue lendo" com % lido', (
@@ -604,7 +605,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('Continue lendo'), findsOneWidget);
+      expect(find.text('CONTINUE LENDO'), findsOneWidget);
       expect(find.text('40% lido'), findsOneWidget);
       expect(find.textContaining('etapas'), findsNothing);
       await tester.tap(find.text('Juros compostos'));
@@ -630,8 +631,40 @@ void main() {
         ),
       );
       expect(find.text('2 de 5 etapas'), findsOneWidget);
+      expect(find.text('TRILHAS'), findsOneWidget);
       await tester.tap(find.text('Etapa X'));
       expect(got?.trackSlug, 't');
+    });
+
+    testWidgets('tocar no título TRILHAS abre a lista completa', (
+      tester,
+    ) async {
+      var seeAll = 0;
+      await tester.pumpApp(
+        Scaffold(
+          body: TrailsHomeSection(
+            language: _pt,
+            data: const ContinueLearning(
+              trackSlug: 't',
+              trackTitle: 'Trilha T',
+              stepTitle: 'Etapa X',
+              completedSteps: 2,
+              stepCount: 5,
+            ),
+            onContinue: (_) {},
+            onSeeAll: () => seeAll++,
+          ),
+        ),
+      );
+      final box = tester.getSize(
+        find.descendant(
+          of: find.byType(SectionEyebrow),
+          matching: find.byType(GestureDetector),
+        ),
+      );
+      expect(box.height, greaterThanOrEqualTo(48));
+      await tester.tap(find.text('TRILHAS'));
+      expect(seeAll, 1);
     });
 
     testWidgets('trilha concluída com etapas novas volta; sem trilhas some '
@@ -654,7 +687,13 @@ void main() {
         ),
       );
       expect(find.text('4 de 6 etapas · 2 etapas novas'), findsOneWidget);
-      expect(find.text('Ver trilhas'), findsNothing);
+      expect(
+        find.descendant(
+          of: find.byType(SectionEyebrow),
+          matching: find.byType(GestureDetector),
+        ),
+        findsNothing,
+      );
     });
   });
 
