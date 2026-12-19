@@ -1,0 +1,11 @@
+@import url('base.css');
+body{padding:0}
+.abs{position:absolute}
+.logo{position:absolute;top:50px;left:50%;transform:translateX(-50%);height:78px}
+.hl{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-4px;line-height:.98}
+.mas{position:absolute;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55));z-index:2}
+.chip{position:absolute;z-index:3;font-weight:800;font-size:40px;padding:16px 38px;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#22d3ee);box-shadow:0 10px 36px rgba(34,211,238,.35)}
+.chip.o{background:rgba(124,58,237,.35);border:3px solid rgba(126,240,255,.8);color:#fff;box-shadow:0 0 30px rgba(34,211,238,.25)}
+.strip{position:absolute;left:60px;right:60px;z-index:3;text-align:center;border-radius:34px;padding:24px 28px;background:linear-gradient(135deg,rgba(124,58,237,.6),rgba(34,211,238,.25));border:3px solid rgba(34,211,238,.8);box-shadow:0 0 50px rgba(34,211,238,.3)}
+.plat{position:absolute;left:72px;right:72px;bottom:34px;margin:0}
+.ring{position:absolute;border-radius:50%;filter:blur(90px);z-index:0}
