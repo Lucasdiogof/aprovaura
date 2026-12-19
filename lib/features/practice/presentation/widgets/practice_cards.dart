@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
-import 'package:aura/shared/widgets/section_eyebrow.dart';
 
 /// Atalhos de prática que podem ocupar o destaque da Home. O destaque muda de
 /// conteúdo conforme o contexto do aluno; a estrutura da tela não muda.
@@ -109,90 +108,77 @@ class PracticeHero extends StatelessWidget {
       if (value != null) '$value $unit' else ?title,
       ?body,
     ].join('. ');
+    final sub = TextStyle(color: c.textSecondary, fontSize: 13, height: 1.3);
     return _Pressable(
       onTap: onTap,
       label: label,
       radius: _radius,
       child: Ink(
         decoration: BoxDecoration(
-          color: c.primary.withValues(alpha: .08),
+          color: c.surface,
           borderRadius: BorderRadius.circular(_radius),
-          border: Border.all(color: c.primary.withValues(alpha: .22)),
+          border: Border.all(color: c.border.withValues(alpha: .7)),
         ),
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+          padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+          child: Row(
             children: [
-              SectionEyebrow(icon: icon, label: eyebrow),
-              const SizedBox(height: 8),
-              if (value != null)
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.baseline,
-                  textBaseline: TextBaseline.alphabetic,
+              Container(
+                width: 44,
+                height: 44,
+                decoration: BoxDecoration(
+                  color: c.primary.withValues(alpha: .14),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(icon, size: 22, color: c.primary),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '$value',
+                      eyebrow,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         color: c.textPrimary,
-                        fontSize: 30,
-                        height: 1,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: -.5,
-                        fontFeatures: const [FontFeature.tabularFigures()],
+                        fontSize: 15,
+                        height: 1.25,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
-                    const SizedBox(width: 10),
-                    Flexible(
-                      child: Text(
-                        unit ?? '',
-                        style: TextStyle(
-                          color: c.textPrimary,
-                          fontSize: 14,
-                          fontWeight: FontWeight.w600,
+                    const SizedBox(height: 2),
+                    if (value != null)
+                      Text.rich(
+                        TextSpan(
+                          children: [
+                            TextSpan(
+                              text: '$value',
+                              style: TextStyle(
+                                color: c.primary,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                            TextSpan(text: ' ${unit ?? ''}'),
+                          ],
                         ),
+                        style: sub,
+                      )
+                    else
+                      Text(title ?? '', style: sub),
+                    if (body case final body?) ...[
+                      const SizedBox(height: 2),
+                      Text(
+                        body,
+                        style: sub.copyWith(color: c.textHint, fontSize: 12),
                       ),
-                    ),
+                    ],
                   ],
-                )
-              else
-                Text(
-                  title ?? '',
-                  style: TextStyle(
-                    color: c.textPrimary,
-                    fontSize: 24,
-                    height: 1.1,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: -.5,
-                  ),
                 ),
-              if (body case final body?) ...[
-                const SizedBox(height: 4),
-                Text(
-                  body,
-                  style: TextStyle(
-                    color: c.textSecondary,
-                    fontSize: 14,
-                    height: 1.35,
-                  ),
-                ),
-              ],
-              SizedBox(height: body == null ? 10 : 12),
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    cta,
-                    style: TextStyle(
-                      color: c.primary,
-                      fontWeight: FontWeight.w700,
-                      fontSize: 14,
-                    ),
-                  ),
-                  const SizedBox(width: 6),
-                  Icon(Icons.arrow_forward_rounded, size: 18, color: c.primary),
-                ],
               ),
+              const SizedBox(width: 8),
+              Icon(Icons.chevron_right_rounded, size: 24, color: c.textHint),
             ],
           ),
         ),

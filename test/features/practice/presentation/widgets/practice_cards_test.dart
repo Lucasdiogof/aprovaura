@@ -5,72 +5,69 @@ import 'package:aura/features/practice/presentation/widgets/practice_cards.dart'
 import '../../../../helpers/pump_app.dart';
 
 void main() {
-  testWidgets('o herÃ³i mostra o nÃºmero real como protagonista', (
-    tester,
-  ) async {
+  testWidgets('o herói mostra o número real como protagonista', (tester) async {
     await tester.pumpApp(
       Scaffold(
         body: PracticeHero(
           icon: Icons.bolt_rounded,
           eyebrow: 'Revisar erros',
           value: 239,
-          unit: 'questÃµes para revisar',
+          unit: 'questões para revisar',
           body: 'Transforme seus erros em aprendizado.',
           cta: 'Revisar agora',
           onTap: () {},
         ),
       ),
     );
-    expect(find.text('239'), findsOneWidget);
-    expect(find.text('questÃµes para revisar'), findsOneWidget);
-    expect(find.text('Revisar agora'), findsOneWidget);
+    expect(find.text('Revisar erros'), findsOneWidget);
+    expect(find.textContaining('239'), findsOneWidget);
+    expect(find.textContaining('questões para revisar'), findsOneWidget);
+    expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
   });
 
-  testWidgets(
-    'herÃ³i de erros sem tagline Ã© mais baixo e mantÃ©m o essencial',
-    (tester) async {
-      Widget hero({String? body}) => Scaffold(
-        body: SingleChildScrollView(
-          child: PracticeHero(
-            key: ValueKey(body),
-            icon: Icons.published_with_changes_rounded,
-            eyebrow: 'Revisar erros',
-            value: 154,
-            unit: 'questÃµes para revisar',
-            body: body,
-            cta: 'Revisar agora',
-            onTap: () {},
-          ),
+  testWidgets('herói de erros sem tagline é mais baixo e mantém o essencial', (
+    tester,
+  ) async {
+    Widget hero({String? body}) => Scaffold(
+      body: SingleChildScrollView(
+        child: PracticeHero(
+          key: ValueKey(body),
+          icon: Icons.published_with_changes_rounded,
+          eyebrow: 'Revisar erros',
+          value: 154,
+          unit: 'questões para revisar',
+          body: body,
+          cta: 'Revisar agora',
+          onTap: () {},
         ),
-      );
-      await tester.pumpApp(hero(body: 'Transforme seus erros em aprendizado.'));
-      final withBody = tester.getSize(find.byType(PracticeHero)).height;
-      await tester.pumpApp(hero());
-      final without = tester.getSize(find.byType(PracticeHero)).height;
-      expect(without, lessThan(withBody - 15));
-      expect(find.text('REVISAR ERROS'), findsOneWidget);
-      expect(find.text('154'), findsOneWidget);
-      expect(find.text('Revisar agora'), findsOneWidget);
-      expect(find.byIcon(Icons.arrow_forward_rounded), findsOneWidget);
-      expect(find.textContaining('Transforme'), findsNothing);
-    },
-  );
+      ),
+    );
+    await tester.pumpApp(hero(body: 'Transforme seus erros em aprendizado.'));
+    final withBody = tester.getSize(find.byType(PracticeHero)).height;
+    await tester.pumpApp(hero());
+    final without = tester.getSize(find.byType(PracticeHero)).height;
+    expect(without, lessThan(withBody));
+    expect(without, lessThan(72));
+    expect(find.text('Revisar erros'), findsOneWidget);
+    expect(find.textContaining('154'), findsOneWidget);
+    expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
+    expect(find.textContaining('Transforme'), findsNothing);
+  });
 
-  testWidgets('o herÃ³i sem nÃºmero usa o tÃ­tulo', (tester) async {
+  testWidgets('o herói sem número usa o título', (tester) async {
     await tester.pumpApp(
       Scaffold(
         body: PracticeHero(
           icon: Icons.bolt_rounded,
-          eyebrow: 'PrÃ¡tica rÃ¡pida',
+          eyebrow: 'Prática rápida',
           title: 'Treine agora',
-          body: 'QuestÃµes variadas.',
-          cta: 'ComeÃ§ar',
+          body: 'Questões variadas.',
+          cta: 'Começar',
           onTap: () {},
         ),
       ),
     );
     expect(find.text('Treine agora'), findsOneWidget);
-    expect(find.text('ComeÃ§ar'), findsOneWidget);
   });
 
   testWidgets('o tile responde ao toque', (tester) async {
@@ -80,7 +77,7 @@ void main() {
         body: PracticeTile(
           icon: Icons.style_rounded,
           title: 'Flashcards',
-          subtitle: 'RevisÃ£o espaÃ§ada',
+          subtitle: 'Revisão espaçada',
 
           onTap: () => taps++,
         ),

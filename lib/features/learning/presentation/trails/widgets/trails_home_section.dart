@@ -67,27 +67,18 @@ class TrailsHomeSection extends StatelessWidget {
           onTap: () => onContinue(d),
           child: LearningFocusRing(
             child: Material(
-              color: Color.alphaBlend(
-                colors.primary.withValues(alpha: .06),
-                colors.surface,
-              ),
+              color: colors.surface,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppRadius.lg),
-                side: BorderSide(color: colors.primary.withValues(alpha: .22)),
+                borderRadius: BorderRadius.circular(AppRadius.md),
+                side: BorderSide(color: colors.border.withValues(alpha: .7)),
               ),
               child: InkWell(
-                borderRadius: BorderRadius.circular(AppRadius.lg),
+                borderRadius: BorderRadius.circular(AppRadius.md),
                 onTap: () => onContinue(d),
                 child: Padding(
-                  padding: const EdgeInsets.all(AppSpacing.lg),
+                  padding: const EdgeInsets.fromLTRB(16, 12, 12, 12),
                   child: Row(
                     children: [
-                      _Badge(
-                        icon: isSheet
-                            ? Icons.menu_book_rounded
-                            : Icons.layers_rounded,
-                      ),
-                      const SizedBox(width: AppSpacing.md),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -97,13 +88,13 @@ class TrailsHomeSection extends StatelessWidget {
                               maxLines: lines,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
-                                fontWeight: FontWeight.w700,
+                                color: colors.textPrimary,
                                 fontSize: 15,
                                 height: 1.25,
-                                color: colors.textPrimary,
+                                fontWeight: FontWeight.w700,
                               ),
                             ),
-                            const SizedBox(height: AppSpacing.xs),
+                            const SizedBox(height: 2),
                             Text(
                               subtitle,
                               maxLines: lines,
@@ -113,36 +104,22 @@ class TrailsHomeSection extends StatelessWidget {
                                 fontSize: 13,
                               ),
                             ),
-                            const SizedBox(height: AppSpacing.md),
-                            ClipRRect(
-                              borderRadius: BorderRadius.circular(
-                                AppRadius.pill,
-                              ),
-                              child: LinearProgressIndicator(
-                                value: value,
-                                minHeight: 8,
-                                backgroundColor: colors.primary.withValues(
-                                  alpha: .16,
-                                ),
-                                color: colors.primary,
-                              ),
-                            ),
-                            const SizedBox(height: AppSpacing.xs),
-                            Text(
-                              progressLabel,
-                              style: TextStyle(
-                                color: colors.textSecondary,
-                                fontSize: 12,
-                              ),
+                            const SizedBox(height: 10),
+                            _Progress(
+                              value: value,
+                              label: progressLabel,
+                              // Ficha em leitura não tem etapas: fio contínuo.
+                              steps: isSheet ? 0 : d.stepCount,
+                              done: d.completedSteps,
                             ),
                           ],
                         ),
                       ),
-                      const SizedBox(width: AppSpacing.md),
+                      const SizedBox(width: AppSpacing.sm),
                       Icon(
-                        Icons.arrow_forward_rounded,
-                        size: 20,
-                        color: colors.primary,
+                        Icons.chevron_right_rounded,
+                        size: 24,
+                        color: colors.textHint,
                       ),
                     ],
                   ),
@@ -156,23 +133,106 @@ class TrailsHomeSection extends StatelessWidget {
   }
 }
 
-/// Selo do ícone da trilha: quadrado arredondado com o tom da marca.
-class _Badge extends StatelessWidget {
-  const _Badge({required this.icon});
-  final IconData icon;
+/// Jornada: um segmento por etapa (concluída = cor cheia, atual = mais alta
+/// com halo, pendente = apagada). Sem etapas ou acima de [_maxSegments], fio
+/// contínuo. O contador fica ao lado, na mesma linha.
+class _Progress extends StatelessWidget {
+  const _Progress({
+    required this.value,
+    required this.label,
+    required this.steps,
+    required this.done,
+  });
+  final double value;
+  final String label;
+  final int steps;
+  final int done;
+
+  static const _maxSegments = 16;
 
   @override
   Widget build(BuildContext context) {
     final c = context.colors;
-    return Container(
-      width: 44,
-      height: 44,
-      decoration: BoxDecoration(
-        color: c.primary.withValues(alpha: .14),
-        borderRadius: BorderRadius.circular(AppRadius.md),
-        border: Border.all(color: c.primary.withValues(alpha: .28)),
+    final segmented = steps > 0 && steps <= _maxSegments;
+    // Fonte grande: o contador desce para baixo da barra em vez de estourar.
+    final stacked = MediaQuery.textScalerOf(context).scale(10) > 13;
+    final bar = segmented
+        ? SizedBox(
+            height: 10,
+            child: Row(
+              children: [
+                for (var i = 0; i < steps; i++) ...[
+                  if (i > 0) const SizedBox(width: 3),
+                  Expanded(
+                    child: _Segment(c, current: i == done, filled: i < done),
+                  ),
+                ],
+              ],
+            ),
+          )
+        : ClipRRect(
+            borderRadius: BorderRadius.circular(AppRadius.pill),
+            child: LinearProgressIndicator(
+              value: value,
+              minHeight: 3,
+              backgroundColor: c.border,
+              color: c.primary,
+            ),
+          );
+    final text = Text(
+      label,
+      maxLines: stacked ? 2 : 1,
+      overflow: TextOverflow.ellipsis,
+      style: TextStyle(
+        color: c.textSecondary,
+        fontSize: 12,
+        fontWeight: FontWeight.w600,
+        fontFeatures: const [FontFeature.tabularFigures()],
       ),
-      child: Icon(icon, size: 22, color: c.primary),
+    );
+    if (stacked) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [bar, const SizedBox(height: 6), text],
+      );
+    }
+    return Row(
+      children: [
+        Expanded(child: bar),
+        const SizedBox(width: 10),
+        Flexible(flex: 0, child: text),
+      ],
     );
   }
+}
+
+class _Segment extends StatelessWidget {
+  const _Segment(this.c, {required this.current, required this.filled});
+  final AppColors c;
+  final bool current;
+  final bool filled;
+
+  @override
+  Widget build(BuildContext context) => Align(
+    child: Container(
+      height: current ? 8 : 4,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(AppRadius.pill),
+        color: filled
+            ? c.primary
+            : current
+            ? c.primary.withValues(alpha: .35)
+            : c.border,
+        border: current ? Border.all(color: c.primary, width: 1.5) : null,
+        boxShadow: current
+            ? [
+                BoxShadow(
+                  color: c.primary.withValues(alpha: .45),
+                  blurRadius: 6,
+                ),
+              ]
+            : null,
+      ),
+    ),
+  );
 }
