@@ -20,7 +20,7 @@ class StreakCard extends StatelessWidget {
   final HomeStrings strings;
   final StreakStatus status;
 
-  static const _fontSize = 20.0;
+  static const _fontSize = 16.0;
   static const _wrapAboveScale = 1.6;
 
   @override
@@ -39,7 +39,7 @@ class StreakCard extends StatelessWidget {
     };
     final style = TextStyle(
       fontSize: _fontSize,
-      fontWeight: FontWeight.w800,
+      fontWeight: FontWeight.w700,
       color: colors.textPrimary,
     );
     final extremeScale =
@@ -91,6 +91,7 @@ class StreakCard extends StatelessWidget {
               colors: palette.band,
               strokeWidth: 2,
               beams: 2,
+              bandFraction: 0.5,
               child: card,
             ),
     );

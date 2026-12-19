@@ -135,10 +135,10 @@ class PracticeHero extends StatelessWidget {
                       '$value',
                       style: TextStyle(
                         color: c.textPrimary,
-                        fontSize: 40,
+                        fontSize: 30,
                         height: 1,
                         fontWeight: FontWeight.w800,
-                        letterSpacing: -1,
+                        letterSpacing: -.5,
                         fontFeatures: const [FontFeature.tabularFigures()],
                       ),
                     ),
@@ -148,7 +148,7 @@ class PracticeHero extends StatelessWidget {
                         unit ?? '',
                         style: TextStyle(
                           color: c.textPrimary,
-                          fontSize: 15,
+                          fontSize: 14,
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -185,8 +185,8 @@ class PracticeHero extends StatelessWidget {
                     cta,
                     style: TextStyle(
                       color: c.primary,
-                      fontWeight: FontWeight.w800,
-                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 14,
                     ),
                   ),
                   const SizedBox(width: 6),

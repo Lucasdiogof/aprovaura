@@ -30,6 +30,7 @@ class AuraAnimatedBorder extends StatefulWidget {
     this.colors,
     this.strokeWidth = 1.5,
     this.beams = 1,
+    this.bandFraction = 0.2,
   });
 
   final bool active;
@@ -44,6 +45,9 @@ class AuraAnimatedBorder extends StatefulWidget {
   /// spaced around the outline). The streak card uses 2 slightly thicker ones.
   final double strokeWidth;
   final int beams;
+
+  /// Share of the outline each band covers (0.5 x 2 beams = light all round).
+  final double bandFraction;
 
   static const loopDuration = Duration(milliseconds: 3600);
   static const fadeDuration = Duration(milliseconds: 300);
@@ -143,6 +147,7 @@ class _AuraAnimatedBorderState extends State<AuraAnimatedBorder>
           radius: widget.borderRadius,
           strokeWidth: widget.strokeWidth,
           beams: widget.beams,
+          bandFraction: widget.bandFraction,
           colors:
               widget.colors ??
               [colors.primary, colors.auraViolet, colors.auraCyan],
@@ -166,6 +171,7 @@ class _RunningLightPainter extends CustomPainter {
     required this.haloOpacity,
     required this.strokeWidth,
     required this.beams,
+    required this.bandFraction,
   }) : super(repaint: Listenable.merge([phase, intensity]));
 
   final Animation<double> phase;
@@ -177,9 +183,8 @@ class _RunningLightPainter extends CustomPainter {
   final double haloOpacity;
   final double strokeWidth;
   final int beams;
+  final double bandFraction;
 
-  /// How much of the outline the band covers at once.
-  static const bandFraction = 0.2;
   static const _pieces = 24;
 
   // Per painter, not static: Home and Profile both keep a border alive
@@ -267,6 +272,7 @@ class _RunningLightPainter extends CustomPainter {
       old.haloOpacity != haloOpacity ||
       old.strokeWidth != strokeWidth ||
       old.beams != beams ||
+      old.bandFraction != bandFraction ||
       !_sameColors(old.colors, colors);
 
   static bool _sameColors(List<Color> a, List<Color> b) =>

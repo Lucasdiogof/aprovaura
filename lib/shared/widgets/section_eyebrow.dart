@@ -53,8 +53,9 @@ class SectionEyebrow extends StatelessWidget {
         onTap: onTap,
         borderRadius: BorderRadius.circular(8),
         child: ConstrainedBox(
+          // 48 dp de alvo; o texto fica rente à base, então o espaço extra sobe e não afasta o card.
           constraints: const BoxConstraints(minHeight: 48),
-          child: Align(alignment: AlignmentDirectional.centerStart, child: row),
+          child: Align(alignment: AlignmentDirectional.bottomStart, child: row),
         ),
       ),
     );
