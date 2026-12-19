@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:mocktail/mocktail.dart';
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
@@ -86,7 +87,10 @@ void main() {
     // O título é o atalho para a lista completa (sem botão "Ver trilhas").
     expect(find.text('Ver trilhas'), findsNothing);
     expect(
-      find.ancestor(of: find.text('TRILHAS'), matching: find.byType(InkWell)),
+      find.descendant(
+        of: find.byType(SectionEyebrow),
+        matching: find.byType(GestureDetector),
+      ),
       findsOneWidget,
     );
   });
@@ -96,7 +100,10 @@ void main() {
     await pump(t);
     expect(find.text('TRILHAS'), findsOneWidget);
     expect(
-      find.ancestor(of: find.text('TRILHAS'), matching: find.byType(InkWell)),
+      find.descendant(
+        of: find.byType(SectionEyebrow),
+        matching: find.byType(GestureDetector),
+      ),
       findsNothing,
     );
   });

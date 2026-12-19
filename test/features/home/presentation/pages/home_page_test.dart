@@ -203,7 +203,7 @@ void main() {
     await pumpHome(tester);
     await settleBaseline(tester);
 
-    expect(find.text('Meta de hoje'), findsNothing);
+    expect(find.text('META DIÁRIA'), findsNothing);
     expect(find.textContaining('0 de'), findsNothing);
 
     when(
@@ -211,7 +211,7 @@ void main() {
     ).thenAnswer((_) async => const Success(3));
     await summaryCubit.load();
     await settle(tester);
-    expect(find.text('Meta de hoje'), findsWidgets);
+    expect(find.text('META DIÁRIA'), findsWidgets);
   });
 
   testWidgets('Home never puts Aurudo over the screen, even for a goal '
@@ -227,7 +227,7 @@ void main() {
     await settle(tester);
 
     // The card shows it; nothing pops up in the middle of the screen.
-    expect(find.text('Meta batida!'), findsWidgets);
+    expect(find.text('Meta superada!'), findsWidgets);
     expect(find.byType(AurudoMascotView), findsNothing);
   });
 }

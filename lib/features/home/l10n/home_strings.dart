@@ -72,6 +72,31 @@ class HomeStrings {
     AppLanguage.spanish => 'Meta de hoy',
   };
 
+  String get dailyGoalEyebrow => switch (language) {
+    AppLanguage.portuguese => 'Meta diária',
+    AppLanguage.english => 'Daily goal',
+    AppLanguage.spanish => 'Meta diaria',
+  };
+
+  /// Muted tail after the big count: "13 / 10 questões".
+  String dailyGoalOutOf(int target) => switch (language) {
+    AppLanguage.portuguese => '/ $target questões',
+    AppLanguage.english => '/ $target questions',
+    AppLanguage.spanish => '/ $target preguntas',
+  };
+
+  String get dailyGoalRingCaption => switch (language) {
+    AppLanguage.portuguese => 'da meta',
+    AppLanguage.english => 'of goal',
+    AppLanguage.spanish => 'de la meta',
+  };
+
+  String get dailyGoalSurpassed => switch (language) {
+    AppLanguage.portuguese => 'Meta superada!',
+    AppLanguage.english => 'Goal exceeded!',
+    AppLanguage.spanish => '¡Meta superada!',
+  };
+
   String dailyGoalProgress(int answered, int target) => switch (language) {
     AppLanguage.portuguese => '$answered / $target questões',
     AppLanguage.english => '$answered / $target questions',

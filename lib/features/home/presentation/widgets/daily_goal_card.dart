@@ -32,86 +32,106 @@ class DailyGoalCard extends StatelessWidget {
     final reduced = MediaQuery.disableAnimationsOf(context);
     final switchDuration = reduced ? Duration.zero : _switch;
 
+    final pct = goal.target <= 0
+        ? 0
+        : (goal.answered * 100 / goal.target).round();
+    final status = goal.isExceeded
+        ? (goal.timesReached >= 2
+              ? strings.dailyGoalExceeded(goal.timesReached)
+              : strings.dailyGoalSurpassed)
+        : done
+        ? strings.dailyGoalCompleteBadge
+        : null;
+
     return AuraAnimatedBorder(
       active: animate,
       borderRadius: AppRadius.lg,
       child: AnimatedContainer(
         duration: switchDuration,
-        padding: const EdgeInsets.all(AppSpacing.lg),
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.lg,
+          14,
+          AppSpacing.lg,
+          14,
+        ),
         decoration: BoxDecoration(
-          color: colors.primary.withValues(alpha: 0.08),
+          color: colors.surface,
           borderRadius: BorderRadius.circular(AppRadius.lg),
-          // Same width in both states (no layout shift): a whisper while
-          // the light runs over it, a touch firmer once it's done.
+          // Same width in both states (no layout shift): a touch firmer once done.
           border: Border.all(
-            color: colors.primary.withValues(alpha: done ? 0.28 : 0.12),
+            color: done
+                ? colors.primary.withValues(alpha: .4)
+                : colors.border.withValues(alpha: .8),
           ),
         ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+        child: Row(
           children: [
-            AnimatedSwitcher(
-              duration: switchDuration,
-              layoutBuilder: (current, previous) => Stack(
-                alignment: Alignment.centerLeft,
-                children: [...previous, ?current],
-              ),
-              child: _Header(
-                key: ValueKey(done),
-                icon: done
-                    ? Icons.check_circle_rounded
-                    : Icons.track_changes_rounded,
-                iconColor: done ? colors.success : colors.primary,
-                title: done
-                    ? strings.dailyGoalCompleteBadge
-                    : strings.dailyGoalTitle,
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    strings.dailyGoalEyebrow.toUpperCase(),
+                    style: TextStyle(
+                      color: colors.primary,
+                      fontSize: 12,
+                      fontWeight: FontWeight.w700,
+                      letterSpacing: 1.1,
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.xs),
+                  Text.rich(
+                    TextSpan(
+                      children: [
+                        TextSpan(
+                          text: '${goal.answered}',
+                          style: TextStyle(
+                            color: colors.textPrimary,
+                            fontSize: 24,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        TextSpan(
+                          text: ' ${strings.dailyGoalOutOf(goal.target)}',
+                          style: TextStyle(
+                            color: colors.textSecondary,
+                            fontSize: 14,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  if (status != null) ...[
+                    const SizedBox(height: 4),
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.check_circle_outline_rounded,
+                          size: 16,
+                          color: colors.success,
+                        ),
+                        const SizedBox(width: 6),
+                        Flexible(
+                          child: Text(
+                            status,
+                            style: TextStyle(
+                              color: colors.success,
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ],
               ),
             ),
-            const SizedBox(height: AppSpacing.sm),
-            // Pending: count against the target. Done: the real count of the
-            // day alone ("49 questões hoje"), the target as a quiet line.
-            Text(
-              done
-                  ? strings.dailyGoalDoneCount(goal.answered)
-                  : strings.dailyGoalProgress(goal.answered, goal.target),
-              style: TextStyle(
-                fontWeight: FontWeight.w800,
-                fontSize: 20,
-                color: colors.textPrimary,
-              ),
-            ),
-            if (done) ...[
-              const SizedBox(height: 2),
-              Text(
-                strings.dailyGoalTargetLine(goal.target),
-                style: TextStyle(fontSize: 13, color: colors.textSecondary),
-              ),
-            ],
-            if (goal.isExceeded) ...[
-              const SizedBox(height: 2),
-              Text(
-                strings.dailyGoalExceeded(goal.timesReached),
-                style: TextStyle(
-                  fontWeight: FontWeight.w600,
-                  fontSize: 13,
-                  color: colors.success,
-                ),
-              ),
-            ],
-            const SizedBox(height: AppSpacing.md),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(AppRadius.pill),
-              child: LinearProgressIndicator(
-                // Clamped to 1 by DailyGoal: 14 / 10 is a full bar.
-                value: goal.progress,
-                minHeight: 8,
-                // Not colors.surface: on this card's own subtle primary
-                // tint, a plain surface track was nearly invisible in both
-                // themes. A stronger tint of the same primary keeps the
-                // empty track visible without an unrelated gray.
-                backgroundColor: colors.primary.withValues(alpha: 0.18),
-                valueColor: AlwaysStoppedAnimation(colors.primary),
-              ),
+            const SizedBox(width: AppSpacing.md),
+            _Ring(
+              progress: goal.progress,
+              label: '$pct%',
+              caption: strings.dailyGoalRingCaption,
             ),
           ],
         ),
@@ -120,38 +140,60 @@ class DailyGoalCard extends StatelessWidget {
   }
 }
 
-class _Header extends StatelessWidget {
-  const _Header({
-    required this.icon,
-    required this.iconColor,
-    required this.title,
-    super.key,
+/// Anel de progresso: trilho fraco, arco na cor da marca, % e legenda dentro.
+class _Ring extends StatelessWidget {
+  const _Ring({
+    required this.progress,
+    required this.label,
+    required this.caption,
   });
-
-  final IconData icon;
-  final Color iconColor;
-  final String title;
+  final double progress;
+  final String label;
+  final String caption;
 
   @override
   Widget build(BuildContext context) {
-    final colors = context.colors;
-    return Row(
-      children: [
-        Icon(icon, color: iconColor, size: 18),
-        const SizedBox(width: AppSpacing.sm),
-        Expanded(
-          child: Text(
-            title,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              fontWeight: FontWeight.w700,
-              fontSize: 13,
-              color: colors.primary,
+    final c = context.colors;
+    return Semantics(
+      label: '$label $caption',
+      excludeSemantics: true,
+      child: SizedBox(
+        width: 68,
+        height: 68,
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            SizedBox.expand(
+              child: CircularProgressIndicator(
+                value: progress,
+                strokeWidth: 5,
+                strokeCap: StrokeCap.round,
+                backgroundColor: c.primary.withValues(alpha: .16),
+                valueColor: AlwaysStoppedAnimation(c.primary),
+              ),
             ),
-          ),
+            Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  label,
+                  maxLines: 1,
+                  style: TextStyle(
+                    color: c.textPrimary,
+                    fontSize: 15,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                Text(
+                  caption,
+                  maxLines: 1,
+                  style: TextStyle(color: c.textHint, fontSize: 9),
+                ),
+              ],
+            ),
+          ],
         ),
-      ],
+      ),
     );
   }
 }

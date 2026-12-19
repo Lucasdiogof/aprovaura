@@ -22,7 +22,8 @@ class LearningHomeSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Sem o repositório (ex.: testes de Home isolada) a seção simplesmente some.
-    if (!sl.isRegistered<LearningRepository>()) return const SizedBox.shrink();
+    if (!sl.isRegistered<LearningRepository>())
+      return const SizedBox(height: AppSpacing.md);
     return MultiBlocProvider(
       providers: [
         BlocProvider(
@@ -60,10 +61,11 @@ class _Body extends StatelessWidget {
     return BlocBuilder<ContinueLearningCubit, ContinueLearningState>(
       builder: (context, state) {
         final data = state is ContinueLearningLoaded ? state.data : null;
-        if (state is ContinueLearningLoading) return const SizedBox.shrink();
+        if (state is ContinueLearningLoading)
+          return const SizedBox(height: AppSpacing.md);
         if (data != null) {
           return Padding(
-            padding: const EdgeInsets.only(bottom: AppSpacing.xxl),
+            padding: const EdgeInsets.only(bottom: AppSpacing.md),
             child: TrailsHomeSection(
               language: language,
               data: data,
@@ -82,11 +84,11 @@ class _Body extends StatelessWidget {
             ),
           );
         }
-        if (!hasTracks) return const SizedBox.shrink();
+        if (!hasTracks) return const SizedBox(height: AppSpacing.md);
         void explore() =>
             _open(context, () => LearningNavigation.openTrailsList(context));
         return Padding(
-          padding: const EdgeInsets.only(bottom: AppSpacing.xxl),
+          padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
           child: Semantics(
             button: true,
             label: '${t.exploreTrailsTitle}. ${t.exploreTrailsBody}',

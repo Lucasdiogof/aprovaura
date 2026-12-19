@@ -104,10 +104,11 @@ class _HomePageState extends State<HomePage> {
                     const SizedBox(height: AppSpacing.lg),
                     if (!goalFailed) ...[
                       DailyGoalCard(strings: t, goal: dailyGoal),
-                      const SizedBox(height: AppSpacing.sm),
+                      const SizedBox(height: AppSpacing.md),
                     ],
                     StreakCard(strings: t, status: streakStatus),
-                    const SizedBox(height: AppSpacing.xxl),
+                    // Ritmo único: 12 dp entre cards. O espaço acima de um título de
+                    // seção vem do próprio alvo de toque de 48 dp dele.
                     const LearningHomeSection(),
                     const PracticeOptionsList(),
                   ],

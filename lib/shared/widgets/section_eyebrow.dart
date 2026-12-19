@@ -49,9 +49,10 @@ class SectionEyebrow extends StatelessWidget {
       label: semanticLabel ?? label,
       excludeSemantics: true,
       onTap: onTap,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(8),
+      // Sem InkWell: o respingo pintaria os 48 dp inteiros (uma faixa cinza
+      // acima do texto). O retorno do toque é só o texto ficar mais claro.
+      child: _Pressable(
+        onTap: onTap!,
         child: ConstrainedBox(
           // 48 dp de alvo; o texto fica rente à base, então o espaço extra sobe e não afasta o card.
           constraints: const BoxConstraints(minHeight: 48),
@@ -60,4 +61,33 @@ class SectionEyebrow extends StatelessWidget {
       ),
     );
   }
+}
+
+class _Pressable extends StatefulWidget {
+  const _Pressable({required this.onTap, required this.child});
+  final VoidCallback onTap;
+  final Widget child;
+
+  @override
+  State<_Pressable> createState() => _PressableState();
+}
+
+class _PressableState extends State<_Pressable> {
+  bool _down = false;
+
+  void _set(bool v) => setState(() => _down = v);
+
+  @override
+  Widget build(BuildContext context) => GestureDetector(
+    behavior: HitTestBehavior.opaque,
+    onTap: widget.onTap,
+    onTapDown: (_) => _set(true),
+    onTapUp: (_) => _set(false),
+    onTapCancel: () => _set(false),
+    child: AnimatedOpacity(
+      duration: const Duration(milliseconds: 90),
+      opacity: _down ? .55 : 1,
+      child: widget.child,
+    ),
+  );
 }

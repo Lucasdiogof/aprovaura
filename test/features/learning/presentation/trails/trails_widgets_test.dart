@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/shared/widgets/section_eyebrow.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/presentation/trails/widgets/trail_detail_view.dart';
@@ -656,7 +657,10 @@ void main() {
         ),
       );
       final box = tester.getSize(
-        find.ancestor(of: find.text('TRILHAS'), matching: find.byType(InkWell)),
+        find.descendant(
+          of: find.byType(SectionEyebrow),
+          matching: find.byType(GestureDetector),
+        ),
       );
       expect(box.height, greaterThanOrEqualTo(48));
       await tester.tap(find.text('TRILHAS'));
@@ -684,7 +688,10 @@ void main() {
       );
       expect(find.text('4 de 6 etapas · 2 etapas novas'), findsOneWidget);
       expect(
-        find.ancestor(of: find.text('TRILHAS'), matching: find.byType(InkWell)),
+        find.descendant(
+          of: find.byType(SectionEyebrow),
+          matching: find.byType(GestureDetector),
+        ),
         findsNothing,
       );
     });
