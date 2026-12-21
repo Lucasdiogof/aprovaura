@@ -59,7 +59,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 500));
 
     expect(find.text('META DIÁRIA'), findsOneWidget);
-    expect(find.text('Meta batida!'), findsNothing);
+    expect(find.text('90%'), findsOneWidget);
     expect(isAnimating(tester), isTrue);
   });
 
@@ -67,9 +67,9 @@ void main() {
     await tester.pumpWidget(host(const DailyGoal(answered: 10)));
     await tester.pumpAndSettle();
 
-    expect(find.text('Meta batida!'), findsOneWidget);
     expect(find.text('10 / 10 questões'), findsOneWidget);
-    expect(find.byIcon(Icons.check_circle_outline_rounded), findsOneWidget);
+    expect(find.text('100%'), findsOneWidget);
+    expect(find.byIcon(Icons.check_circle_outline_rounded), findsNothing);
     expect(isAnimating(tester), isFalse);
   });
 
@@ -80,19 +80,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('14 / 10 questões'), findsOneWidget);
-    expect(find.text('Meta superada!'), findsOneWidget);
     expect(find.text('140%'), findsOneWidget);
     expect(isAnimating(tester), isFalse);
-  });
-
-  testWidgets('past the goal, how many times over', (tester) async {
-    await tester.pumpWidget(host(const DailyGoal(answered: 20)));
-    expect(find.text('Você dobrou a meta de hoje!'), findsOneWidget);
-    await tester.pumpWidget(host(const DailyGoal(answered: 35)));
-    expect(find.text('Você triplicou a meta de hoje!'), findsOneWidget);
-    await tester.pumpWidget(host(const DailyGoal(answered: 80)));
-    expect(find.text('Você fez 8 vezes a meta de hoje!'), findsOneWidget);
-    await tester.pumpAndSettle();
   });
 
   testWidgets('reduced motion: a still highlight, no continuous animation', (
@@ -130,7 +119,7 @@ void main() {
     // Fade ~300 ms, ring fill 700 ms; then nothing keeps running.
     await tester.pump(const Duration(milliseconds: 600));
     await tester.pump();
-    expect(find.text('Meta batida!'), findsOneWidget);
+    expect(find.text('10 / 10 questões'), findsOneWidget);
     expect(isAnimating(tester), isFalse);
   });
 

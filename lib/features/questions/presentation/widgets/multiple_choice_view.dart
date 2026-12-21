@@ -583,6 +583,10 @@ class _FinishedViewState extends State<_FinishedView> {
         : widget.correctCount / widget.totalCount;
     final tier = QuizResultTier.fromFraction(fraction);
     final xpEarned = widget.correctCount * UserXp.auraPerCorrectAnswer;
+    // A sequência já aparece na Home; aqui só ocupava espaço.
+    final secondary = reaction.secondary
+        .where((a) => a.type != AurudoSecondaryAchievementType.streakMilestone)
+        .toList();
 
     // Botões fixos embaixo (fora da rolagem): "Revisar erros" e "Sair" nunca ficam fora da tela.
     return Column(
@@ -623,10 +627,10 @@ class _FinishedViewState extends State<_FinishedView> {
                         strings: strings,
                         instant: _instant,
                       ),
-                      stats: reaction.secondary.isEmpty
+                      stats: secondary.isEmpty
                           ? null
                           : _SecondaryBadgesRow(
-                              achievements: reaction.secondary,
+                              achievements: secondary,
                               strings: strings,
                             ),
                     ),

@@ -178,7 +178,7 @@ void main() {
 
       // Goal complete, streak and Aura from the real cubits -- no reload,
       // no pull-to-refresh, no app restart needed.
-      expect(find.text('Meta batida!'), findsWidgets);
+      expect(find.text('100%'), findsWidgets);
       expect(find.textContaining('7'), findsWidgets);
       expect(find.textContaining('720'), findsWidgets);
     });
@@ -227,7 +227,7 @@ void main() {
     await settle(tester);
 
     // The card shows it; nothing pops up in the middle of the screen.
-    expect(find.text('Meta superada!'), findsWidgets);
+    expect(find.text('120%'), findsWidgets);
     expect(find.byType(AurudoMascotView), findsNothing);
   });
 }

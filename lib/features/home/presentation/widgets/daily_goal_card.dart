@@ -35,13 +35,6 @@ class DailyGoalCard extends StatelessWidget {
     final pct = goal.target <= 0
         ? 0
         : (goal.answered * 100 / goal.target).round();
-    final status = goal.isExceeded
-        ? (goal.timesReached >= 2
-              ? strings.dailyGoalExceeded(goal.timesReached)
-              : strings.dailyGoalSurpassed)
-        : done
-        ? strings.dailyGoalCompleteBadge
-        : null;
 
     return AuraAnimatedBorder(
       active: animate,
@@ -101,29 +94,6 @@ class DailyGoalCard extends StatelessWidget {
                       ],
                     ),
                   ),
-                  if (status != null) ...[
-                    const SizedBox(height: 4),
-                    Row(
-                      children: [
-                        Icon(
-                          Icons.check_circle_outline_rounded,
-                          size: 16,
-                          color: colors.success,
-                        ),
-                        const SizedBox(width: 6),
-                        Flexible(
-                          child: Text(
-                            status,
-                            style: TextStyle(
-                              color: colors.success,
-                              fontSize: 13,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ],
                 ],
               ),
             ),
@@ -189,7 +159,8 @@ class _Ring extends StatelessWidget {
                   maxLines: 1,
                   style: TextStyle(
                     color: c.textPrimary,
-                    fontSize: 15,
+                    // 100%+ ocupa mais largura; reduz para caber com folga no anel.
+                    fontSize: label.length > 3 ? 12.5 : 15,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
