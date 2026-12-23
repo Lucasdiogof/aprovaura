@@ -3,18 +3,14 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/home/domain/entities/daily_goal.dart';
 import 'package:aura/features/home/l10n/home_strings.dart';
-import 'package:aura/shared/widgets/aura/aura_animated_border.dart';
 
 /// How many questions the user has answered today versus the daily target.
 ///
-/// Two looks, both read straight from [DailyGoal.isComplete] (no rule of
-/// its own):
-/// - still to do: a band of light runs around the outline
-///   ([AuraAnimatedBorder]); everything inside stays still;
-/// - done: fully static, "Meta batida!", a slightly firmer border.
+/// Reads straight from [DailyGoal.isComplete] (no rule of its own): done
+/// gets a slightly firmer border, "Meta batida!".
 ///
-/// [goal] is null while it loads: the card shows its shell but doesn't
-/// start any animation until the real state is known.
+/// [goal] is null while it loads: the card shows its shell until the real
+/// state is known.
 class DailyGoalCard extends StatelessWidget {
   const DailyGoalCard({required this.strings, required this.goal, super.key});
 
@@ -28,7 +24,6 @@ class DailyGoalCard extends StatelessWidget {
     final colors = context.colors;
     final goal = this.goal ?? const DailyGoal(answered: 0);
     final done = this.goal != null && goal.isComplete;
-    final animate = this.goal != null && !done;
     final reduced = MediaQuery.disableAnimationsOf(context);
     final switchDuration = reduced ? Duration.zero : _switch;
 
@@ -36,75 +31,66 @@ class DailyGoalCard extends StatelessWidget {
         ? 0
         : (goal.answered * 100 / goal.target).round();
 
-    return AuraAnimatedBorder(
-      active: animate,
-      borderRadius: AppRadius.lg,
-      child: AnimatedContainer(
-        duration: switchDuration,
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.lg,
-          14,
-          AppSpacing.lg,
-          14,
+    return AnimatedContainer(
+      duration: switchDuration,
+      padding: const EdgeInsets.fromLTRB(AppSpacing.lg, 14, AppSpacing.lg, 14),
+      decoration: BoxDecoration(
+        color: colors.surface,
+        borderRadius: BorderRadius.circular(AppRadius.lg),
+        // Same width in both states (no layout shift): a touch firmer once done.
+        border: Border.all(
+          color: done
+              ? colors.primary.withValues(alpha: .4)
+              : colors.border.withValues(alpha: .8),
         ),
-        decoration: BoxDecoration(
-          color: colors.surface,
-          borderRadius: BorderRadius.circular(AppRadius.lg),
-          // Same width in both states (no layout shift): a touch firmer once done.
-          border: Border.all(
-            color: done
-                ? colors.primary.withValues(alpha: .4)
-                : colors.border.withValues(alpha: .8),
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  strings.dailyGoalEyebrow.toUpperCase(),
+                  style: TextStyle(
+                    color: colors.primary,
+                    fontSize: 12,
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 1.1,
+                  ),
+                ),
+                const SizedBox(height: AppSpacing.xs),
+                Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(
+                        text: '${goal.answered}',
+                        style: TextStyle(
+                          color: colors.textPrimary,
+                          fontSize: 24,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                      TextSpan(
+                        text: ' ${strings.dailyGoalOutOf(goal.target)}',
+                        style: TextStyle(
+                          color: colors.textSecondary,
+                          fontSize: 14,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
           ),
-        ),
-        child: Row(
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    strings.dailyGoalEyebrow.toUpperCase(),
-                    style: TextStyle(
-                      color: colors.primary,
-                      fontSize: 12,
-                      fontWeight: FontWeight.w700,
-                      letterSpacing: 1.1,
-                    ),
-                  ),
-                  const SizedBox(height: AppSpacing.xs),
-                  Text.rich(
-                    TextSpan(
-                      children: [
-                        TextSpan(
-                          text: '${goal.answered}',
-                          style: TextStyle(
-                            color: colors.textPrimary,
-                            fontSize: 24,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                        TextSpan(
-                          text: ' ${strings.dailyGoalOutOf(goal.target)}',
-                          style: TextStyle(
-                            color: colors.textSecondary,
-                            fontSize: 14,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(width: AppSpacing.md),
-            _Ring(
-              progress: goal.progress,
-              label: '$pct%',
-              caption: strings.dailyGoalRingCaption,
-            ),
-          ],
-        ),
+          const SizedBox(width: AppSpacing.md),
+          _Ring(
+            progress: goal.progress,
+            label: '$pct%',
+            caption: strings.dailyGoalRingCaption,
+          ),
+        ],
       ),
     );
   }

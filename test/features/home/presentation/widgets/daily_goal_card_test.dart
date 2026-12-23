@@ -38,12 +38,10 @@ void main() {
     ),
   );
 
-  /// A running border keeps asking for frames; a still card doesn't.
+  /// The ring's own fill animation settles; nothing then keeps running.
   bool isAnimating(WidgetTester tester) => tester.binding.hasScheduledFrame;
 
-  testWidgets('0 / 10: incomplete, the border light is running', (
-    tester,
-  ) async {
+  testWidgets('0 / 10: incomplete, no border light', (tester) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 0)));
     await tester.pump(const Duration(milliseconds: 500));
 
@@ -51,16 +49,16 @@ void main() {
     expect(find.text('0 / 10 questões'), findsOneWidget);
     expect(find.text('0%'), findsOneWidget);
     expect(find.text('da meta'), findsOneWidget);
-    expect(isAnimating(tester), isTrue);
+    expect(isAnimating(tester), isFalse);
   });
 
-  testWidgets('9 / 10: still incomplete and animated', (tester) async {
+  testWidgets('9 / 10: still incomplete, fully static', (tester) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 9)));
-    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pumpAndSettle();
 
     expect(find.text('META DIÁRIA'), findsOneWidget);
     expect(find.text('90%'), findsOneWidget);
-    expect(isAnimating(tester), isTrue);
+    expect(isAnimating(tester), isFalse);
   });
 
   testWidgets('10 / 10: complete and fully static', (tester) async {
@@ -84,9 +82,7 @@ void main() {
     expect(isAnimating(tester), isFalse);
   });
 
-  testWidgets('reduced motion: a still highlight, no continuous animation', (
-    tester,
-  ) async {
+  testWidgets('reduced motion: no continuous animation', (tester) async {
     await tester.pumpWidget(
       host(const DailyGoal(answered: 3), reducedMotion: true),
     );
@@ -108,8 +104,8 @@ void main() {
     tester,
   ) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 9)));
-    await tester.pump(const Duration(milliseconds: 500));
-    expect(isAnimating(tester), isTrue);
+    await tester.pumpAndSettle();
+    expect(isAnimating(tester), isFalse);
 
     await tester.pumpWidget(host(const DailyGoal(answered: 10)));
     // Mid-transition: still fading, both headers cross-fading.
@@ -123,16 +119,16 @@ void main() {
     expect(isAnimating(tester), isFalse);
   });
 
-  testWidgets('10 -> 9 (e.g. a new day): the light comes back without error', (
+  testWidgets('10 -> 9 (e.g. a new day): goes back without error', (
     tester,
   ) async {
     await tester.pumpWidget(host(const DailyGoal(answered: 10)));
     await tester.pumpAndSettle();
     await tester.pumpWidget(host(const DailyGoal(answered: 9)));
-    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pumpAndSettle();
 
     expect(find.text('META DIÁRIA'), findsOneWidget);
-    expect(isAnimating(tester), isTrue);
+    expect(isAnimating(tester), isFalse);
   });
 
   testWidgets('title is not cut short', (tester) async {
