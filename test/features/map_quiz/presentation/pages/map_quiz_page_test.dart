@@ -348,7 +348,7 @@ void main() {
       expect(find.text('Nível 8'), findsOneWidget);
     });
 
-    testWidgets('the daily goal completing rides along as a badge', (
+    testWidgets('the daily goal completing never shows a badge here', (
       tester,
     ) async {
       // Under the goal before the map, over it after.
@@ -363,7 +363,8 @@ void main() {
       await pumpMap(tester);
       await finishPerfect(tester);
 
-      expect(find.text('Meta batida'), findsOneWidget);
+      // The Home already shows the daily goal; no badge here.
+      expect(find.text('Meta batida'), findsNothing);
       expect(find.text('Perfeito!'), findsOneWidget);
     });
 
@@ -403,7 +404,9 @@ void main() {
       await finishPerfect(tester);
 
       expect(find.byType(AurudoFarmHandsAnimation), findsOneWidget);
-      expect(find.byType(AurudoAchievementBadge), findsNWidgets(3));
+      // Level-up and streak badges ride along; the daily goal does not (the
+      // Home already shows it).
+      expect(find.byType(AurudoAchievementBadge), findsNWidgets(2));
       expect(find.text('Perfeito!'), findsOneWidget);
     });
   });

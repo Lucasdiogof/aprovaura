@@ -364,6 +364,12 @@ class _FinishedViewState extends State<_FinishedView> {
     if (reaction == null) {
       return const Center(child: AppAuraLoader.medium());
     }
+    // A meta diária já aparece na Home; aqui só ocupava espaço.
+    final secondaryBadges = reaction.secondary
+        .where(
+          (a) => a.type != AurudoSecondaryAchievementType.dailyGoalComplete,
+        )
+        .toList();
 
     final strings = widget.strings;
     final tier = QuizResultTier.fromFraction(
@@ -397,10 +403,10 @@ class _FinishedViewState extends State<_FinishedView> {
             ],
           ),
         ),
-        stats: reaction.secondary.isEmpty
+        stats: secondaryBadges.isEmpty
             ? null
             : _SecondaryBadgesRow(
-                achievements: reaction.secondary,
+                achievements: secondaryBadges,
                 strings: strings,
               ),
         cta: Padding(

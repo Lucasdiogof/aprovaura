@@ -583,9 +583,13 @@ class _FinishedViewState extends State<_FinishedView> {
         : widget.correctCount / widget.totalCount;
     final tier = QuizResultTier.fromFraction(fraction);
     final xpEarned = widget.correctCount * UserXp.auraPerCorrectAnswer;
-    // A sequência já aparece na Home; aqui só ocupava espaço.
+    // A sequência e a meta diária já aparecem na Home; aqui só ocupavam espaço.
     final secondary = reaction.secondary
-        .where((a) => a.type != AurudoSecondaryAchievementType.streakMilestone)
+        .where(
+          (a) =>
+              a.type != AurudoSecondaryAchievementType.streakMilestone &&
+              a.type != AurudoSecondaryAchievementType.dailyGoalComplete,
+        )
         .toList();
 
     // Botões fixos embaixo (fora da rolagem): "Revisar erros" e "Sair" nunca ficam fora da tela.
