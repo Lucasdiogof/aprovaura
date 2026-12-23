@@ -393,7 +393,7 @@ class _PracticePageState extends State<PracticePage> {
                               side - _sectionMargin,
                               sections.length > 1 ? 0 : 8,
                               side - _sectionMargin,
-                              24 + AuraBottomNavBar.clearance(context),
+                              AuraBottomNavBar.clearance(context),
                             ),
                             sliver: SliverToBoxAdapter(
                               child: Column(

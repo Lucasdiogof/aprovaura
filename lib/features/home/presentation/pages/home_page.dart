@@ -95,7 +95,7 @@ class _HomePageState extends State<HomePage> {
                   AppSpacing.pageHorizontal,
                   AppSpacing.xxl,
                   AppSpacing.pageHorizontal,
-                  AppSpacing.xxl + AuraBottomNavBar.clearance(context),
+                  AuraBottomNavBar.clearance(context),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

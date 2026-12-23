@@ -94,7 +94,7 @@ class FlashcardHubPage extends StatelessWidget {
                     appHorizontalPadding(context),
                     20,
                     appHorizontalPadding(context),
-                    20 + AuraBottomNavBar.clearance(context),
+                    AuraBottomNavBar.clearance(context),
                   ),
                   children: [
                     Text(

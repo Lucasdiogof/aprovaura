@@ -148,7 +148,7 @@ class TrailsListView extends StatelessWidget {
           ),
         SliverToBoxAdapter(
           child: SizedBox(
-            height: AppSpacing.xxl + AuraBottomNavBar.clearance(context),
+            height: AuraBottomNavBar.clearance(context),
           ),
         ),
       ],
