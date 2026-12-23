@@ -1,0 +1,17 @@
+{
+  "batch": "oficial:a50kp18c",
+  "published": 3,
+  "servable": 30192,
+  "raw": 30651,
+  "disciplines": 92,
+  "disciplines_at_least_100": 85,
+  "verified_on": "2026-12-23",
+  "preflight_manifest_commit": "71d8fc500e0790acf9db8d29cfeba03c43610b6e",
+  "p18a_bulk_pretriage": {
+    "total": 588,
+    "clear": 578,
+    "conflicts": 10,
+    "warning": "3 das 578 publicadas neste lote; as restantes exigem validação de fonte, tópicos e texto completo."
+  },
+  "concurrency": "content_promote_batch only locks a batch; global dedup not enforced between official batches; serialize promotion and recheck production."
+}
