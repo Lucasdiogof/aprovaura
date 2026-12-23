@@ -8,11 +8,12 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/router/app_router.dart' show rootNavigatorKey;
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:go_router/go_router.dart';
-import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/paywall/presentation/widgets/paywall_common.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
+import 'package:aura/shared/widgets/app_splash.dart';
 
 /// Bloqueios (versão mínima / autorização offline vencida): desloga, leva ao login
 /// e mostra o aviso como bottom sheet sobre o login. O sheet não depende desta página
@@ -67,16 +68,22 @@ class _AccessResolvingPageState extends State<AccessResolvingPage> {
   @override
   Widget build(BuildContext context) {
     final t = PortalStrings.watch(context);
-    return Scaffold(
-      backgroundColor: context.colors.background,
-      body: Center(
-        child: Semantics(
-          label: t(
-            'Verificando seu acesso',
-            'Checking your access',
-            'Verificando tu acceso',
+    // Mesma tela da splash (fundo e tema fixos): a preferência de tema do
+    // usuário ainda não carregou nesse ponto do boot, e ThemeMode.system
+    // num aparelho claro mostraria um flash branco atrás do loader escuro.
+    return Theme(
+      data: AppTheme.dark,
+      child: Scaffold(
+        backgroundColor: AppSplash.background,
+        body: Center(
+          child: Semantics(
+            label: t(
+              'Verificando seu acesso',
+              'Checking your access',
+              'Verificando tu acceso',
+            ),
+            child: const AppAuraLoader.large(),
           ),
-          child: const AppAuraLoader.large(),
         ),
       ),
     );

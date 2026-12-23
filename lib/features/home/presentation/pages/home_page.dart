@@ -19,6 +19,7 @@ import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_state.dart';
 import 'package:aura/features/streak/presentation/widgets/streak_lost_bottom_sheet.dart';
 import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
+import 'package:aura/shared/widgets/aura_shimmer.dart';
 
 /// Home is where a session starts without having to decide on a subject
 /// first: the streak, then the three shortcuts that pick the questions for
@@ -68,6 +69,10 @@ class _HomePageState extends State<HomePage> {
       HomeSummaryLoaded(:final dailyGoal) => dailyGoal,
       _ => null,
     };
+    // Enquanto a meta e a sequência ainda não chegaram, um esqueleto evita
+    // mostrar "0/10" e "sem sequência" por um instante antes do real.
+    final waitingGoalAndStreak =
+        summaryState is HomeSummaryLoading && streakState is! StreakLoaded;
 
     return BlocListener<StreakCubit, StreakState>(
       listenWhen: (previous, current) =>
@@ -107,11 +112,23 @@ class _HomePageState extends State<HomePage> {
                       onProfileTap: widget.onProfileTap,
                     ),
                     const SizedBox(height: AppSpacing.lg),
-                    if (!goalFailed) ...[
-                      DailyGoalCard(strings: t, goal: dailyGoal),
-                      const SizedBox(height: AppSpacing.md),
+                    if (waitingGoalAndStreak)
+                      const AuraShimmer(
+                        child: Column(
+                          children: [
+                            AuraSkeleton(height: 78, radius: 20),
+                            SizedBox(height: AppSpacing.md),
+                            AuraSkeleton(height: 56, radius: 20),
+                          ],
+                        ),
+                      )
+                    else ...[
+                      if (!goalFailed) ...[
+                        DailyGoalCard(strings: t, goal: dailyGoal),
+                        const SizedBox(height: AppSpacing.md),
+                      ],
+                      StreakCard(strings: t, status: streakStatus),
                     ],
-                    StreakCard(strings: t, status: streakStatus),
                     // Ritmo único: 12 dp entre cards, igual acima e abaixo do
                     // card de sequência.
                     const SizedBox(height: AppSpacing.md),
