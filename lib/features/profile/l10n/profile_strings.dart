@@ -345,6 +345,18 @@ class ProfileStrings {
     },
   };
 
+  String get themeToggleTapForDark => switch (language) {
+    AppLanguage.portuguese => 'Toque para ficar escuro',
+    AppLanguage.english => 'Tap to go dark',
+    AppLanguage.spanish => 'Toca para oscurecer',
+  };
+
+  String get themeToggleTapForLight => switch (language) {
+    AppLanguage.portuguese => 'Toque para ficar claro',
+    AppLanguage.english => 'Tap for daylight',
+    AppLanguage.spanish => 'Toca para aclarar',
+  };
+
   String get languagePageTitle => switch (language) {
     AppLanguage.portuguese => 'Idioma',
     AppLanguage.english => 'Language',

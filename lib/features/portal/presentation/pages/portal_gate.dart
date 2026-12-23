@@ -696,73 +696,77 @@ class PortalShell extends StatelessWidget {
 
     final themeMode = context.watch<ThemeCubit>().state;
     final language = context.watch<LocaleCubit>().state;
-    final header = Container(
-      constraints: const BoxConstraints(minHeight: 56),
-      padding: const EdgeInsets.symmetric(horizontal: 12),
-      decoration: BoxDecoration(
-        color: c.surface,
-        border: Border(bottom: BorderSide(color: c.border)),
-      ),
-      child: Row(
-        children: [
-          if (!wide)
-            Builder(
-              builder: (ctx) => IconButton(
-                tooltip: t('Menu', 'Menu', 'Menú'),
-                icon: const Icon(LucideIcons.menu),
-                onPressed: () => Scaffold.of(ctx).openDrawer(),
+    final header = SafeArea(
+      bottom: false,
+      child: Container(
+        constraints: const BoxConstraints(minHeight: 56),
+        padding: const EdgeInsets.symmetric(horizontal: 12),
+        decoration: BoxDecoration(
+          color: c.surface,
+          border: Border(bottom: BorderSide(color: c.border)),
+        ),
+        child: Row(
+          children: [
+            if (!wide)
+              Builder(
+                builder: (ctx) => IconButton(
+                  tooltip: t('Menu', 'Menu', 'Menú'),
+                  icon: const Icon(LucideIcons.menu),
+                  onPressed: () => Scaffold.of(ctx).openDrawer(),
+                ),
               ),
-            ),
-          // Sobra de espaço vazia à esquerda; em telas estreitas o grupo
-          // encolhe em vez de estourar a barra.
-          Expanded(
-            child: Align(
-              alignment: Alignment.centerRight,
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
+            // Sobra de espaço vazia à esquerda; em telas estreitas o grupo
+            // encolhe em vez de estourar a barra.
+            Expanded(
+              child: Align(
                 alignment: Alignment.centerRight,
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    DropdownButtonHideUnderline(
-                      child: DropdownButton<AppLanguage>(
-                        value: language,
-                        isDense: true,
-                        items: [
-                          for (final l in AppLanguage.values)
-                            DropdownMenuItem(value: l, child: Text(l.label)),
-                        ],
-                        onChanged: (l) {
-                          if (l != null)
-                            context.read<LocaleCubit>().setLanguage(l);
-                        },
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerRight,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      DropdownButtonHideUnderline(
+                        child: DropdownButton<AppLanguage>(
+                          value: language,
+                          isDense: true,
+                          items: [
+                            for (final l in AppLanguage.values)
+                              DropdownMenuItem(value: l, child: Text(l.label)),
+                          ],
+                          onChanged: (l) {
+                            if (l != null)
+                              context.read<LocaleCubit>().setLanguage(l);
+                          },
+                        ),
                       ),
-                    ),
-                    IconButton(
-                      tooltip: t(
-                        'Alternar tema',
-                        'Toggle theme',
-                        'Cambiar tema',
+                      IconButton(
+                        tooltip: t(
+                          'Alternar tema',
+                          'Toggle theme',
+                          'Cambiar tema',
+                        ),
+                        icon: Icon(
+                          Theme.of(context).brightness == Brightness.dark
+                              ? LucideIcons.sun
+                              : LucideIcons.moon,
+                        ),
+                        onPressed: () => context.read<ThemeCubit>().setMode(
+                          Theme.of(context).brightness == Brightness.dark
+                              ? ThemeMode.light
+                              : ThemeMode.dark,
+                        ),
                       ),
-                      icon: Icon(
-                        Theme.of(context).brightness == Brightness.dark
-                            ? LucideIcons.sun
-                            : LucideIcons.moon,
-                      ),
-                      onPressed: () => context.read<ThemeCubit>().setMode(
-                        Theme.of(context).brightness == Brightness.dark
-                            ? ThemeMode.light
-                            : ThemeMode.dark,
-                      ),
-                    ),
-                    if (themeMode == ThemeMode.system) const SizedBox.shrink(),
-                    AccountMenu(admin: admin, signOut: signOut),
-                  ],
+                      if (themeMode == ThemeMode.system)
+                        const SizedBox.shrink(),
+                      AccountMenu(admin: admin, signOut: signOut),
+                    ],
+                  ),
                 ),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
 

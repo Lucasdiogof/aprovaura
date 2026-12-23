@@ -7,6 +7,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/core/loading/app_blocking_loading_cubit.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
@@ -181,7 +182,15 @@ class _ProfileBody extends StatelessWidget {
           backgroundColor: context.colors.background,
           body: Column(
             children: [
-              ModernAppBar(title: t.profilePageTitle),
+              ModernAppBar(
+                title: t.profilePageTitle,
+                showBackButton: true,
+                trailing: IconButton(
+                  icon: const Icon(Icons.settings_outlined),
+                  tooltip: t.settingsRowLabel,
+                  onPressed: () => _openSettings(context),
+                ),
+              ),
               Expanded(
                 child: ListView(
                   padding: const EdgeInsets.fromLTRB(
@@ -191,56 +200,58 @@ class _ProfileBody extends StatelessWidget {
                     AppSpacing.md,
                   ),
                   children: [
-                    Container(
-                      padding: const EdgeInsets.all(AppSpacing.md),
-                      decoration: BoxDecoration(
-                        color: context.colors.surface,
-                        borderRadius: BorderRadius.circular(AppRadius.lg),
-                        border: Border.all(color: context.colors.border),
-                      ),
-                      child: Row(
+                    Center(
+                      child: Column(
                         children: [
-                          CircleAvatar(
-                            radius: 28,
-                            backgroundColor: context.colors.primary.withValues(
-                              alpha: 0.14,
+                          Container(
+                            padding: const EdgeInsets.all(3),
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: context.colors.primary,
+                                width: 2,
+                              ),
                             ),
-                            child: Icon(
-                              Icons.person_outline,
-                              color: context.colors.primary,
-                              size: 28,
+                            child: CircleAvatar(
+                              radius: 36,
+                              backgroundColor: context.colors.primary
+                                  .withValues(alpha: 0.14),
+                              backgroundImage:
+                                  (profile?.avatarUrl ?? '').isNotEmpty
+                                  ? NetworkImage(profile!.avatarUrl!)
+                                  : null,
+                              child: (profile?.avatarUrl ?? '').isNotEmpty
+                                  ? null
+                                  : Icon(
+                                      Icons.person_outline,
+                                      color: context.colors.primary,
+                                      size: 32,
+                                    ),
                             ),
                           ),
-                          const SizedBox(width: AppSpacing.md),
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  (profile?.name.isNotEmpty ?? false)
-                                      ? profile!.name
-                                      : t.namePlaceholder,
-                                  style: TextStyle(
-                                    fontWeight: FontWeight.w700,
-                                    fontSize: 16,
-                                    color: context.colors.textPrimary,
-                                  ),
-                                ),
-                                if ((profile?.username ?? '').isNotEmpty)
-                                  Text(
-                                    '@${profile!.username}',
-                                    style: TextStyle(
-                                      color: context.colors.textSecondary,
-                                    ),
-                                  ),
-                                Text(
-                                  state.authUser.email,
-                                  style: TextStyle(
-                                    fontSize: 12,
-                                    color: context.colors.textSecondary,
-                                  ),
-                                ),
-                              ],
+                          const SizedBox(height: AppSpacing.md),
+                          Text(
+                            (profile?.name.isNotEmpty ?? false)
+                                ? profile!.name
+                                : t.namePlaceholder,
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 19,
+                              color: context.colors.textPrimary,
+                            ),
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            [
+                              if ((profile?.username ?? '').isNotEmpty)
+                                '@${profile!.username}',
+                              state.authUser.email,
+                            ].join(' · '),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: context.colors.textSecondary,
                             ),
                           ),
                         ],
@@ -275,7 +286,8 @@ class _ProfileBody extends StatelessWidget {
                         ),
                       ],
                     ),
-                    const TeacherAccountSection(onlyIfUnlinked: true),
+                    if (!context.watch<AccessCubit>().state.status.isStaff)
+                      const TeacherAccountSection(onlyIfUnlinked: true),
                     const SizedBox(height: AppSpacing.lg),
                     SectionLabel(t.accountSectionLabel),
                     SettingsGroup(
@@ -285,12 +297,6 @@ class _ProfileBody extends StatelessWidget {
                           title: t.myAccountRowLabel,
                           subtitle: t.myAccountRowSubtitle,
                           onTap: () => _openMyAccount(context, state),
-                        ),
-                        SettingsTile(
-                          icon: Icons.settings_outlined,
-                          title: t.settingsRowLabel,
-                          subtitle: t.settingsRowSubtitle,
-                          onTap: () => _openSettings(context),
                         ),
                         const MySubscriptionTile(),
                       ],

@@ -18,12 +18,15 @@ import 'package:aura/features/streak/domain/entities/streak.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_state.dart';
 import 'package:aura/features/streak/presentation/widgets/streak_lost_bottom_sheet.dart';
+import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
 
 /// Home is where a session starts without having to decide on a subject
 /// first: the streak, then the three shortcuts that pick the questions for
 /// you. Browsing the catalog by subject lives on the Practice tab.
 class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+  const HomePage({this.onProfileTap, super.key});
+
+  final VoidCallback? onProfileTap;
 
   @override
   State<HomePage> createState() => _HomePageState();
@@ -83,11 +86,11 @@ class _HomePageState extends State<HomePage> {
           children: [
             SafeArea(
               child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(
+                padding: EdgeInsets.fromLTRB(
                   AppSpacing.pageHorizontal,
                   AppSpacing.xxl,
                   AppSpacing.pageHorizontal,
-                  AppSpacing.xxl,
+                  AppSpacing.xxl + AuraBottomNavBar.clearance(context),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -100,6 +103,8 @@ class _HomePageState extends State<HomePage> {
                         XpLoaded(:final xp) => xp.totalXp,
                         _ => null,
                       },
+                      avatarUrl: profileState.profile?.avatarUrl,
+                      onProfileTap: widget.onProfileTap,
                     ),
                     const SizedBox(height: AppSpacing.lg),
                     if (!goalFailed) ...[
@@ -107,8 +112,9 @@ class _HomePageState extends State<HomePage> {
                       const SizedBox(height: AppSpacing.md),
                     ],
                     StreakCard(strings: t, status: streakStatus),
-                    // Ritmo único: 12 dp entre cards. O espaço acima de um título de
-                    // seção vem do próprio alvo de toque de 48 dp dele.
+                    // Ritmo único: 12 dp entre cards, igual acima e abaixo do
+                    // card de sequência.
+                    const SizedBox(height: AppSpacing.md),
                     const LearningHomeSection(),
                     const PracticeOptionsList(),
                   ],

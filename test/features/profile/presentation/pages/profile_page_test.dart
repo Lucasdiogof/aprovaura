@@ -171,12 +171,11 @@ void main() {
 
     testWidgets('each row says what is behind it', (tester) async {
       await pumpProfile(tester);
-      await tester.scrollUntilVisible(find.text('Configurações'), 200);
+      await tester.scrollUntilVisible(find.text('Nome, usuário e e-mail'), 200);
 
       // The current value, not just the row's name.
       expect(find.text('ENEM'), findsOneWidget);
       expect(find.text('Nome, usuário e e-mail'), findsOneWidget);
-      expect(find.text('Tema, idioma e preferências'), findsOneWidget);
     });
 
     testWidgets('the goal row opens the goal screen', (tester) async {
@@ -222,10 +221,11 @@ void main() {
       expect(find.byType(MyAccountPage), findsOneWidget);
     });
 
-    testWidgets('the settings row opens settings', (tester) async {
+    testWidgets('the settings gear in the app bar opens settings', (
+      tester,
+    ) async {
       await pumpProfile(tester);
-      await tester.scrollUntilVisible(find.text('Configurações'), 200);
-      await tester.tap(find.text('Configurações'));
+      await tester.tap(find.byIcon(Icons.settings_outlined));
       await tester.pumpAndSettle();
 
       expect(find.byType(SettingsPage), findsOneWidget);

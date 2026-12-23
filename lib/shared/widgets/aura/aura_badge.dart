@@ -17,7 +17,9 @@ class AuraBadge extends StatelessWidget {
   }
 }
 
-/// "150 Aura" -- a running Aura total (e.g. Home's header).
+/// "150 Aura" -- a running Aura total (e.g. Home's header). Plain text, no
+/// pill around it: the glyph's own travelling light is what marks it as
+/// live, not a chip.
 class AuraCounter extends StatelessWidget {
   const AuraCounter({required this.total, super.key});
 
@@ -25,7 +27,26 @@ class AuraCounter extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return _AuraPill(label: AuraStrings.amount(total), emphasized: false);
+    final label = AuraStrings.amount(total);
+    return Semantics(
+      label: label,
+      excludeSemantics: true,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const AuraGlowingGlyph(size: 16),
+          const SizedBox(width: AppSpacing.xs + 2),
+          Text(
+            label,
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: context.colors.textPrimary,
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }
 

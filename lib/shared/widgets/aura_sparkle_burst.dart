@@ -24,13 +24,16 @@ class AuraSparkleBurst extends StatelessWidget {
   /// follows the palette instead of carrying colours of its own.
   final List<Color> colors;
 
-  /// Three, of different sizes, leaving in different directions. Four was
-  /// the ceiling and three already reads as a burst; more turns a tab
-  /// change into confetti.
+  /// Seven, of different sizes, leaving in every direction -- a fuller
+  /// burst than three, still gone well before the slide finishes.
   static const _sparkles = [
-    (angle: -0.6, distance: 13.0, size: 4.6, delay: 0.00),
-    (angle: -2.4, distance: 11.0, size: 3.2, delay: 0.14),
-    (angle: 1.1, distance: 9.0, size: 3.8, delay: 0.24),
+    (angle: -0.6, distance: 15.0, size: 4.8, delay: 0.00),
+    (angle: -2.4, distance: 12.0, size: 3.4, delay: 0.10),
+    (angle: 1.1, distance: 10.0, size: 4.0, delay: 0.18),
+    (angle: 2.5, distance: 14.0, size: 3.0, delay: 0.06),
+    (angle: 0.2, distance: 11.0, size: 3.6, delay: 0.22),
+    (angle: -1.4, distance: 9.0, size: 2.8, delay: 0.16),
+    (angle: 3.0, distance: 13.0, size: 3.8, delay: 0.12),
   ];
 
   @override

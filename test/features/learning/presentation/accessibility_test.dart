@@ -621,7 +621,6 @@ void main() {
                     stepCount: 5,
                   ),
                   onContinue: (_) {},
-                  onSeeAll: () {},
                 ),
               ),
             ),

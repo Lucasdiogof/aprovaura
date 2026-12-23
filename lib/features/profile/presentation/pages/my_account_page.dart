@@ -7,6 +7,7 @@ import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/partners/presentation/widgets/teacher_account_section.dart';
@@ -209,7 +210,9 @@ class _MyAccountPageState extends State<MyAccountPage> {
                           ),
                         ),
                         const SizedBox(height: 16),
-                        const TeacherAccountSection(),
+                        // Professor/admin não escolhe "professor indicador": ela própria já é a professora.
+                        if (!context.watch<AccessCubit>().state.status.isStaff)
+                          const TeacherAccountSection(),
                         const SizedBox(height: 16),
                         const StudySharingSection(),
                         const AccountSecuritySection(),

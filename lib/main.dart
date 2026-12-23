@@ -39,8 +39,8 @@ void main() async {
   // Links antigos '#/rota' continuam funcionando (ver _initialLocation).
   usePathUrlStrategy();
   WidgetsFlutterBinding.ensureInitialized();
-  // Splash animada enquanto o app inicializa; dura no mínimo 1,8 s.
-  final splashUntil = DateTime.now().add(const Duration(milliseconds: 1800));
+  // Mesmo loader usado em AccessResolvingPage: splash só até o bootstrap
+  // terminar, sem atraso artificial (ela some assim que o app está pronto).
   runApp(const AppSplash());
 
   EnvConfig.validate();
@@ -104,7 +104,5 @@ void main() async {
     ),
   );
 
-  final left = splashUntil.difference(DateTime.now());
-  if (!left.isNegative) await Future<void>.delayed(left);
   runApp(const App());
 }

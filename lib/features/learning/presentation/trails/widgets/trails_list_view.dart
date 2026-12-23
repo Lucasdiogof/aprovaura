@@ -8,6 +8,7 @@ import 'package:aura/features/learning/presentation/widgets/learning_focus_ring.
 import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/shared/widgets/app_button.dart';
+import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 
 /// Lista de trilhas: usada como aba "Trilhas" da matéria (o chamador já
@@ -145,7 +146,11 @@ class TrailsListView extends StatelessWidget {
             list0.isEmpty ? t.sectionAvailable : t.sectionOtherCategories,
             otherTracks,
           ),
-        const SliverToBoxAdapter(child: SizedBox(height: AppSpacing.xxl)),
+        SliverToBoxAdapter(
+          child: SizedBox(
+            height: AppSpacing.xxl + AuraBottomNavBar.clearance(context),
+          ),
+        ),
       ],
     );
   }

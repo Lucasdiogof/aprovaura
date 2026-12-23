@@ -93,8 +93,18 @@ class _AppAuraLoaderState extends State<AppAuraLoader>
       _controller ??= AnimationController(
         vsync: this,
         duration: AppAuraLoader.lapDuration,
+        // Synced to wall-clock time, not 0: a fresh instance (new screen,
+        // new widget tree after the splash) picks up the loop exactly
+        // where any other instance would be right now, instead of visibly
+        // snapping the sparkles back to their start position.
+        value: _wallClockPhase(),
       )..repeat();
     }
+  }
+
+  static double _wallClockPhase() {
+    final lapMs = AppAuraLoader.lapDuration.inMilliseconds;
+    return (DateTime.now().millisecondsSinceEpoch % lapMs) / lapMs;
   }
 
   @override

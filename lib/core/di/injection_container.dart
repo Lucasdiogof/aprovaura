@@ -55,6 +55,7 @@ import 'package:aura/features/profile/data/profile_repository_impl.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/progress/data/progress_repository_impl.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
+import 'package:aura/features/progress/presentation/cubit/profile_stats_cubit.dart';
 import 'package:aura/features/questions/data/question_report_repository_impl.dart';
 import 'package:aura/features/questions/data/question_repository_impl.dart';
 import 'package:aura/features/questions/data/quick_practice_question_repository_impl.dart';
@@ -280,6 +281,7 @@ void wireAccessSupport() {
         }
       case AuthChangeEvent.signedOut:
         unawaited(cubit.reset());
+        ProfileStatsCubit.clearCache();
       default:
         break;
     }

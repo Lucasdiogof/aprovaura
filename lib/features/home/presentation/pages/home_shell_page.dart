@@ -8,7 +8,12 @@ import 'package:aura/features/home/l10n/home_strings.dart';
 import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_shell_state.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_cubit.dart';
+import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_hub_cubit.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_hub_page.dart';
 import 'package:aura/features/home/presentation/pages/home_page.dart';
+import 'package:aura/features/learning/presentation/learning_navigation.dart';
+import 'package:aura/features/learning/presentation/trails/pages/trails_pages.dart';
 import 'package:aura/features/practice/presentation/pages/practice_page.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
@@ -47,6 +52,15 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
     sl<HomeSummaryCubit>().refresh();
   }
 
+  // Perfil saiu da barra inferior: agora é o ícone no topo da Home.
+  void _openProfile(BuildContext context) => Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      settings: const RouteSettings(name: 'profile'),
+      builder: (_) =>
+          BlocProvider.value(value: _profileCubit, child: const ProfilePage()),
+    ),
+  );
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
@@ -81,8 +95,22 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
       ],
       child: BlocBuilder<HomeShellCubit, HomeShellState>(
         builder: (context, shellState) {
-          const pages = [HomePage(), PracticePage(), ProfilePage()];
+          final pages = [
+            HomePage(onProfileTap: () => _openProfile(context)),
+            const PracticePage(),
+            const TrailsListPage(
+              onOpenTrail: LearningNavigation.openTrail,
+              showBackButton: false,
+            ),
+            BlocProvider(
+              create: (_) => FlashcardHubCubit(sl<FlashcardRuntime>())..load(),
+              child: const FlashcardHubPage(showBackButton: false),
+            ),
+          ];
           return Scaffold(
+            // The pill floats over the page instead of pushing it up: its
+            // own blur is what lets scrolled content show through.
+            extendBody: true,
             body: ActiveTabStack(index: shellState.index, children: pages),
             bottomNavigationBar: AuraBottomNavBar(
               currentIndex: shellState.index,
@@ -99,9 +127,14 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
                   label: t.navPractice,
                 ),
                 AuraNavDestination(
-                  icon: Icons.person_outline,
-                  selectedIcon: Icons.person_rounded,
-                  label: t.navProfile,
+                  icon: Icons.route_outlined,
+                  selectedIcon: Icons.route_rounded,
+                  label: t.navTrails,
+                ),
+                AuraNavDestination(
+                  icon: Icons.style_outlined,
+                  selectedIcon: Icons.style_rounded,
+                  label: t.navFlashcards,
                 ),
               ],
             ),

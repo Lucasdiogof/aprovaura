@@ -75,12 +75,6 @@ class _Body extends StatelessWidget {
                     ? LearningNavigation.openSheet(context, d.sheetSlug!)
                     : LearningNavigation.openTrail(context, d.trackSlug),
               ),
-              onSeeAll: hasTracks
-                  ? () => _open(
-                      context,
-                      () => LearningNavigation.openTrailsList(context),
-                    )
-                  : null,
             ),
           );
         }

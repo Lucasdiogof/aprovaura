@@ -17,6 +17,7 @@ void main() {
 
     setUp(() {
       repository = _MockProgressRepository();
+      ProfileStatsCubit.clearCache();
     });
 
     test('settles on $ProfileStatsLoaded when the call succeeds', () async {
@@ -40,5 +41,26 @@ void main() {
 
       expect(cubit.state, const ProfileStatsError());
     });
+
+    test(
+      'a new instance starts from the last loaded stats, not loading',
+      () async {
+        when(
+          () => repository.getProfileStats(),
+        ).thenAnswer((_) async => const Success(stats));
+        ProfileStatsCubit(repository);
+        await pumpEventQueue();
+
+        const stats2 = ProfileStats(totalAnswered: 300, correctAnswered: 250);
+        when(
+          () => repository.getProfileStats(),
+        ).thenAnswer((_) async => const Success(stats2));
+        final second = ProfileStatsCubit(repository);
+
+        expect(second.state, const ProfileStatsLoaded(stats));
+        await pumpEventQueue();
+        expect(second.state, const ProfileStatsLoaded(stats2));
+      },
+    );
   });
 }

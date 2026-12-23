@@ -73,7 +73,6 @@ class _Preview extends StatelessWidget {
             TrailsHomeSection(
               language: lang,
               onContinue: (_) {},
-              onSeeAll: () {},
               data: const ContinueLearning(
                 trackSlug: 'dc',
                 trackTitle:

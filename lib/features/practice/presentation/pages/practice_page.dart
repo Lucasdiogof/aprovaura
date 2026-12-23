@@ -26,6 +26,7 @@ import 'package:aura/features/home/l10n/home_strings.dart';
 import 'package:aura/features/practice/l10n/practice_strings.dart';
 import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/features/subjects/presentation/widgets/subject_card.dart';
+import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
 
 /// One block of the list: an area of the objective and its subjects.
 typedef _Section = ({String id, String label, List<String> subjects});
@@ -392,7 +393,7 @@ class _PracticePageState extends State<PracticePage> {
                               side - _sectionMargin,
                               sections.length > 1 ? 0 : 8,
                               side - _sectionMargin,
-                              24,
+                              24 + AuraBottomNavBar.clearance(context),
                             ),
                             sliver: SliverToBoxAdapter(
                               child: Column(

@@ -8,9 +8,7 @@ import '../../../../helpers/pump_app.dart';
 
 void main() {
   group(HomeHero, () {
-    testWidgets('shows the time-of-day greeting and the name, no emoji', (
-      tester,
-    ) async {
+    testWidgets('shows the name, no greeting and no emoji', (tester) async {
       await tester.pumpApp(
         const HomeHero(
           strings: HomeStrings(AppLanguage.portuguese),
@@ -19,9 +17,10 @@ void main() {
       );
 
       expect(find.text('Ana'), findsOneWidget);
+      // No time-of-day line above the name: just the name now.
       expect(
         find.textContaining(RegExp('Bom dia|Boa tarde|Boa noite')),
-        findsOneWidget,
+        findsNothing,
       );
       // Never a stray emoji next to the name -- the point of this redesign.
       expect(find.textContaining('👋'), findsNothing);

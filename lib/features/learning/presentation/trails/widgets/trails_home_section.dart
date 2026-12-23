@@ -13,16 +13,12 @@ class TrailsHomeSection extends StatelessWidget {
     required this.language,
     required this.onContinue,
     super.key,
-    this.onSeeAll,
     this.data,
   });
 
   final AppLanguage language;
   final ContinueLearning? data;
   final ValueChanged<ContinueLearning> onContinue;
-
-  /// Null ⇒ sem trilhas publicadas: o atalho "Ver trilhas" some.
-  final VoidCallback? onSeeAll;
 
   @override
   Widget build(BuildContext context) {
@@ -47,16 +43,12 @@ class TrailsHomeSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        // O próprio título leva à lista completa de trilhas (sem botão extra).
+        // Não clicável: quem quiser ver todas as trilhas usa a aba do menu.
         Align(
           alignment: AlignmentDirectional.centerStart,
           child: SectionEyebrow(
             icon: isSheet ? Icons.menu_book_outlined : Icons.layers_outlined,
             label: isSheet ? t.homeReadingTitle : t.homeTitle,
-            onTap: onSeeAll,
-            semanticLabel: onSeeAll == null
-                ? null
-                : '${isSheet ? t.homeReadingTitle : t.homeTitle}. ${t.homeSeeAll}',
           ),
         ),
         SizedBox(height: AppSpacing.xs + 1),

@@ -194,6 +194,7 @@ class FakeLearningRepository implements LearningRepository {
   @override
   Future<Result<List<LearningTrackSummary>>> listTracks({
     String? subject,
+    bool allCategories = false,
   }) async {
     await _delay();
     if (offline) return Error(NetworkFailure());

@@ -77,9 +77,16 @@ class _TrailsTabBody extends StatelessWidget {
 
 /// Tela geral de trilhas (todas as matérias), aberta pela Home.
 class TrailsListPage extends StatelessWidget {
-  const TrailsListPage({this.onOpenTrail, super.key});
+  const TrailsListPage({
+    this.onOpenTrail,
+    this.showBackButton = true,
+    super.key,
+  });
 
   final OpenTrail? onOpenTrail;
+
+  /// False when this is a bottom-nav tab instead of a pushed screen.
+  final bool showBackButton;
 
   @override
   Widget build(BuildContext context) {
@@ -88,7 +95,7 @@ class TrailsListPage extends StatelessWidget {
       backgroundColor: context.colors.background,
       body: Column(
         children: [
-          ModernAppBar(title: t.listTitle, showBackButton: true),
+          ModernAppBar(title: t.listTitle, showBackButton: showBackButton),
           Expanded(child: TrailsTab(onOpenTrail: onOpenTrail)),
         ],
       ),

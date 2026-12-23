@@ -1,7 +1,9 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:aura/shared/utils/external_link.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -152,7 +154,11 @@ class _PortalEntryState extends State<_PortalEntry> {
             Icons.chevron_right,
             color: context.colors.textSecondary,
           ),
-          onTap: () => context.go('/partners'),
+          // O portal é feito pra tela de navegador (chrome próprio de admin);
+          // dentro do app nativo ele fica com a barra de cima quebrada.
+          onTap: () => kIsWeb
+              ? context.go('/partners')
+              : openExternalLink(context, 'https://aprovaura.lucksrei.com/partners'),
         ),
         const SizedBox(height: AppSpacing.xl),
       ],

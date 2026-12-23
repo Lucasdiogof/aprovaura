@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -44,6 +46,31 @@ class AuraBottomNavBar extends StatefulWidget {
   /// Called only for a tab that is not already selected.
   final ValueChanged<int> onTap;
 
+  /// Height of the lane the pill lives in, above the labels.
+  static const _pillHeight = 34.0;
+  static const _pillWidth = 62.0;
+  static const _pillTop = 6.0;
+  static const _labelSize = 11.5;
+  static const _labelGap = AppSpacing.xs;
+
+  /// Gap between the pill and the screen edges / the home indicator.
+  static const _floatMargin = 12.0;
+
+  /// The pill lane, the gap, and however tall one line of label is at the
+  /// reader's font size.
+  static double _barHeight(BuildContext context) {
+    final labelHeight = MediaQuery.textScalerOf(
+      context,
+    ).scale(_labelSize * 1.3);
+    return _pillTop + _pillHeight + _labelGap + labelHeight + _pillTop;
+  }
+
+  /// What a page's own scrollable must add at the bottom so its last
+  /// content can clear the floating pill instead of staying hidden under
+  /// it forever (only the part still scrolling past should show blurred).
+  static double clearance(BuildContext context) =>
+      _barHeight(context) + _floatMargin * 2;
+
   @override
   State<AuraBottomNavBar> createState() => _AuraBottomNavBarState();
 }
@@ -52,13 +79,6 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
     with SingleTickerProviderStateMixin {
   static const _slide = Duration(milliseconds: 280);
   static const _burst = Duration(milliseconds: 450);
-
-  /// Height of the lane the pill lives in, above the labels.
-  static const _pillHeight = 34.0;
-  static const _pillWidth = 62.0;
-  static const _pillTop = 6.0;
-  static const _labelSize = 11.5;
-  static const _labelGap = AppSpacing.xs;
 
   late final _burstController = AnimationController(
     vsync: this,
@@ -90,96 +110,105 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
     widget.onTap(index);
   }
 
-  /// The pill lane, the gap, and however tall one line of label is at the
-  /// reader's font size.
-  static double _barHeight(BuildContext context) {
-    final labelHeight = MediaQuery.textScalerOf(
-      context,
-    ).scale(_labelSize * 1.3);
-    return _pillTop + _pillHeight + _labelGap + labelHeight + _pillTop;
-  }
-
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
     final reduced = _animationsOff;
+    final dark = Theme.of(context).brightness == Brightness.dark;
 
-    return Container(
-      decoration: BoxDecoration(
-        color: colors.surface,
-        // Just enough of a curve to lift the bar off the content; a heavy
-        // shadow would make it float over a page it belongs to.
-        borderRadius: const BorderRadius.vertical(
-          top: Radius.circular(AppRadius.lg),
-        ),
-        border: Border(top: BorderSide(color: colors.border)),
+    return Padding(
+      padding: EdgeInsets.fromLTRB(
+        AuraBottomNavBar._floatMargin,
+        0,
+        AuraBottomNavBar._floatMargin,
+        AuraBottomNavBar._floatMargin + MediaQuery.paddingOf(context).bottom,
       ),
-      child: SafeArea(
-        top: false,
-        child: SizedBox(
-          // Grows with the label instead of clipping it: at a large system
-          // font size a fixed 64 cut the text off by a few pixels.
-          height: _barHeight(context),
-          child: LayoutBuilder(
-            builder: (context, constraints) {
-              final slotWidth =
-                  constraints.maxWidth / widget.destinations.length;
-              final pillLeft =
-                  slotWidth * widget.currentIndex +
-                  (slotWidth - _pillWidth) / 2;
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(AppRadius.pill),
+        child: BackdropFilter(
+          filter: ImageFilter.blur(sigmaX: 9, sigmaY: 9),
+          child: Container(
+            decoration: BoxDecoration(
+              // Glass: content still shows through the blur, dimmed, not
+              // hidden -- too much alpha here and the bar reads as solid.
+              color: colors.surface.withValues(alpha: dark ? 0.46 : 0.34),
+              borderRadius: BorderRadius.circular(AppRadius.pill),
+              border: Border.all(color: colors.border.withValues(alpha: 0.9)),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withValues(alpha: 0.12),
+                  blurRadius: 20,
+                  offset: const Offset(0, 8),
+                ),
+              ],
+            ),
+            child: SizedBox(
+              // Grows with the label instead of clipping it: at a large
+              // system font size a fixed 64 cut the text off by a few
+              // pixels.
+              height: AuraBottomNavBar._barHeight(context),
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final slotWidth =
+                      constraints.maxWidth / widget.destinations.length;
+                  final pillLeft =
+                      slotWidth * widget.currentIndex +
+                      (slotWidth - AuraBottomNavBar._pillWidth) / 2;
 
-              return Stack(
-                children: [
-                  // The pill travels between tabs on its own layer, so it
-                  // slides instead of appearing somewhere else.
-                  AnimatedPositioned(
-                    duration: reduced ? Duration.zero : _slide,
-                    curve: Curves.easeOutCubic,
-                    left: pillLeft,
-                    top: _pillTop,
-                    width: _pillWidth,
-                    height: _pillHeight,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: colors.primary.withValues(alpha: 0.14),
-                        borderRadius: BorderRadius.circular(AppRadius.pill),
-                      ),
-                    ),
-                  ),
-                  // The burst lands on the destination immediately -- it is
-                  // an arrival, not something dragged across the bar.
-                  if (!reduced)
-                    Positioned(
-                      left: pillLeft,
-                      top: _pillTop,
-                      width: _pillWidth,
-                      height: _pillHeight,
-                      child: AuraSparkleBurst(
-                        controller: _burstController,
-                        colors: [
-                          colors.primary,
-                          colors.auraCyan,
-                          colors.auraViolet,
-                        ],
-                      ),
-                    ),
-                  Row(
+                  return Stack(
                     children: [
-                      for (final (index, destination)
-                          in widget.destinations.indexed)
-                        Expanded(
-                          child: _NavItem(
-                            destination: destination,
-                            selected: index == widget.currentIndex,
-                            reduced: reduced,
-                            onTap: () => _handleTap(index),
+                      // The pill travels between tabs on its own layer, so it
+                      // slides instead of appearing somewhere else.
+                      AnimatedPositioned(
+                        duration: reduced ? Duration.zero : _slide,
+                        curve: Curves.easeOutCubic,
+                        left: pillLeft,
+                        top: AuraBottomNavBar._pillTop,
+                        width: AuraBottomNavBar._pillWidth,
+                        height: AuraBottomNavBar._pillHeight,
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: colors.primary.withValues(alpha: 0.14),
+                            borderRadius: BorderRadius.circular(AppRadius.pill),
                           ),
                         ),
+                      ),
+                      // The burst lands on the destination immediately -- it is
+                      // an arrival, not something dragged across the bar.
+                      if (!reduced)
+                        Positioned(
+                          left: pillLeft,
+                          top: AuraBottomNavBar._pillTop,
+                          width: AuraBottomNavBar._pillWidth,
+                          height: AuraBottomNavBar._pillHeight,
+                          child: AuraSparkleBurst(
+                            controller: _burstController,
+                            colors: [
+                              colors.primary,
+                              colors.auraCyan,
+                              colors.auraViolet,
+                            ],
+                          ),
+                        ),
+                      Row(
+                        children: [
+                          for (final (index, destination)
+                              in widget.destinations.indexed)
+                            Expanded(
+                              child: _NavItem(
+                                destination: destination,
+                                selected: index == widget.currentIndex,
+                                reduced: reduced,
+                                onTap: () => _handleTap(index),
+                              ),
+                            ),
+                        ],
+                      ),
                     ],
-                  ),
-                ],
-              );
-            },
+                  );
+                },
+              ),
+            ),
           ),
         ),
       ),
@@ -214,12 +243,12 @@ class _NavItem extends StatelessWidget {
         child: Padding(
           // Same top inset as the pill lane, so the pill sits exactly
           // behind the icon rather than half a pixel off it.
-          padding: const EdgeInsets.only(top: _AuraBottomNavBarState._pillTop),
+          padding: const EdgeInsets.only(top: AuraBottomNavBar._pillTop),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               SizedBox(
-                height: _AuraBottomNavBarState._pillHeight,
+                height: AuraBottomNavBar._pillHeight,
                 child: Center(
                   child: AnimatedScale(
                     // A touch bigger, not a pop: the pill already says
@@ -237,7 +266,7 @@ class _NavItem extends StatelessWidget {
                   ),
                 ),
               ),
-              const SizedBox(height: _AuraBottomNavBarState._labelGap),
+              const SizedBox(height: AuraBottomNavBar._labelGap),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: Text(
@@ -246,7 +275,7 @@ class _NavItem extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    fontSize: _AuraBottomNavBarState._labelSize,
+                    fontSize: AuraBottomNavBar._labelSize,
                     fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
                     color: tone,
                   ),

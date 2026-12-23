@@ -5,30 +5,6 @@ class HomeStrings {
 
   final AppLanguage language;
 
-  /// "Bom dia" / "Boa tarde" / "Boa noite", by the device's current hour --
-  /// the hero's context line, above the name. No name and no punctuation:
-  /// the name carries its own line and weight.
-  String timeGreeting({DateTime? now}) {
-    final hour = (now ?? DateTime.now()).hour;
-    return switch (hour) {
-      >= 5 && < 12 => switch (language) {
-        AppLanguage.portuguese => 'Bom dia',
-        AppLanguage.english => 'Good morning',
-        AppLanguage.spanish => 'Buenos días',
-      },
-      >= 12 && < 18 => switch (language) {
-        AppLanguage.portuguese => 'Boa tarde',
-        AppLanguage.english => 'Good afternoon',
-        AppLanguage.spanish => 'Buenas tardes',
-      },
-      _ => switch (language) {
-        AppLanguage.portuguese => 'Boa noite',
-        AppLanguage.english => 'Good evening',
-        AppLanguage.spanish => 'Buenas noches',
-      },
-    };
-  }
-
   /// The hero's subtitle -- a low-key nudge to start, not a motivational
   /// slogan and not a repeat of [homeActionsHeading] below it.
   String get homeSubtitle => switch (language) {
@@ -173,5 +149,17 @@ class HomeStrings {
     AppLanguage.portuguese => 'Perfil',
     AppLanguage.english => 'Profile',
     AppLanguage.spanish => 'Perfil',
+  };
+
+  String get navTrails => switch (language) {
+    AppLanguage.portuguese => 'Trilhas',
+    AppLanguage.english => 'Trails',
+    AppLanguage.spanish => 'Rutas',
+  };
+
+  String get navFlashcards => switch (language) {
+    AppLanguage.portuguese => 'Flashcards',
+    AppLanguage.english => 'Flashcards',
+    AppLanguage.spanish => 'Tarjetas',
   };
 }

@@ -11,6 +11,7 @@ import 'package:aura/features/flashcards/presentation/flashcard_hub_cubit.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_widgets.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
+import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -25,7 +26,10 @@ IconData flashcardCategoryIcon(ContentCategory c) => switch (c) {
 
 /// Tela inicial: só a escolha do conteúdo, na mesma estrutura do Praticar.
 class FlashcardHubPage extends StatelessWidget {
-  const FlashcardHubPage({super.key});
+  const FlashcardHubPage({this.showBackButton = true, super.key});
+
+  /// False when this is a bottom-nav tab instead of a pushed screen.
+  final bool showBackButton;
 
   @override
   Widget build(BuildContext context) {
@@ -40,7 +44,7 @@ class FlashcardHubPage extends StatelessWidget {
           BlocBuilder<FlashcardHubCubit, FlashcardHubState>(
             builder: (context, s) => ModernAppBar(
               title: t.hub,
-              showBackButton: true,
+              showBackButton: showBackButton,
               trailing: s.loading
                   ? null
                   : IconButton(
@@ -86,9 +90,11 @@ class FlashcardHubPage extends StatelessWidget {
                   );
                 }
                 return ListView(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: appHorizontalPadding(context),
-                    vertical: 20,
+                  padding: EdgeInsets.fromLTRB(
+                    appHorizontalPadding(context),
+                    20,
+                    appHorizontalPadding(context),
+                    20 + AuraBottomNavBar.clearance(context),
                   ),
                   children: [
                     Text(
