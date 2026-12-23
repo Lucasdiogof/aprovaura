@@ -1,0 +1,27 @@
+{
+  "batch": "oficial:a50kp17c",
+  "date": "2026-12-23",
+  "status": "promovido",
+  "manifest_commit": "f2c0ebf566ede91962208c2585ce08de75485f81",
+  "servable_before": 30153,
+  "servable_after": 30170,
+  "raw_after": 30629,
+  "promoted": 17,
+  "explained": 17,
+  "subjects_added": {
+    "artes": 2,
+    "biologia": 1,
+    "filosofia": 1,
+    "fisioterapia": 3,
+    "geografia": 2,
+    "historia": 1,
+    "matematica": 3,
+    "quimica": 4
+  },
+  "partition": "P16 sorted pretriagem_ok first 926",
+  "limitations": "Cache textual P15 verified; no visual PDF validation or human specialist review. Medical explanations checked against external references.",
+  "withheld_examples": [
+    "ENEM 2022 D2 CD7 Q145: apparent arithmetic discrepancy",
+    "ENEM 2023 D2 CD5 Q149,158: truncated numeric alternatives"
+  ]
+}
