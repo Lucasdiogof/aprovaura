@@ -1,7 +1,6 @@
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'dart:async';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
@@ -23,7 +22,7 @@ class UserDetailPage extends StatelessWidget {
         Align(
           alignment: Alignment.centerLeft,
           child: TextButton.icon(
-            onPressed: () => context.go('/partners/users'),
+            onPressed: () => portalGo(context, '/partners/users'),
             icon: const Icon(LucideIcons.arrowLeft, size: 18),
             label: Text(t('Usuários', 'Users', 'Usuarios')),
           ),

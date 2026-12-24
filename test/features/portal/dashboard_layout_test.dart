@@ -10,6 +10,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/core/theme/theme_cubit.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
+import 'package:aura/features/portal/presentation/pages/admin_pages.dart';
 import 'package:aura/features/portal/presentation/pages/dashboard_page.dart';
 import 'package:aura/features/portal/presentation/pages/portal_gate.dart';
 
@@ -146,6 +147,63 @@ void main() {
       });
     }
   }
+
+  testWidgets('commercial settings show their fields on a phone', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    tester.view.physicalSize = const Size(411, 923);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final session = _MockSession();
+    when(
+      () => session.state,
+    ).thenReturn(const PortalSessionState(PortalRole.admin, email: 'a@b.c'));
+    final api = _MockApi();
+    when(api.config).thenAnswer(
+      (_) async => {
+        'enforcement_enabled': true,
+        'emergency_disable': false,
+        'launch_marker': '2026-12-23T15:44:20Z',
+        'trial_hours': 72,
+        'essay_min_interval_seconds': 20,
+        'offline_ttl_hours_user': 168,
+        'offline_ttl_hours_staff': 24,
+        'default_commission_bps': 5000,
+        'email_verification_required': false,
+        'prices': {'monthly_cents': 1990, 'annual_cents': 18990},
+        'payout_day': 1,
+      },
+    );
+    await tester.pumpWidget(
+      MultiBlocProvider(
+        providers: [
+          BlocProvider<LocaleCubit>(create: (_) => _Loc()),
+          BlocProvider<ThemeCubit>(create: (_) => ThemeCubit()),
+          RepositoryProvider<PortalApi>.value(value: api),
+          BlocProvider<PortalSession>.value(value: session),
+        ],
+        child: MaterialApp(
+          theme: AppTheme.light,
+          home: PortalShell(
+            location: '/partners/settings',
+            admin: true,
+            signOut: () async {},
+            child: const SettingsPage(),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.text('Comissão padrão'), findsOneWidget);
+    expect(
+      tester
+          .getSize(find.widgetWithText(ElevatedButton, 'Salvar alterações'))
+          .width,
+      lessThan(300),
+    );
+  });
 
   testWidgets('overview inside a bounded height scrolls instead of '
       'overflowing', (tester) async {

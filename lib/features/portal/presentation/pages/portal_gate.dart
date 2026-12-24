@@ -2,6 +2,7 @@ import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -9,13 +10,16 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/theme_cubit.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/features/portal/presentation/widgets/account_menu.dart';
 import 'package:aura/features/portal/presentation/widgets/portal_widgets.dart';
+import 'package:aura/shared/widgets/modern_app_bar.dart';
 
 enum PortalRole { loading, admin, partner, denied, error }
 
@@ -64,14 +68,14 @@ class PortalSession extends Cubit<PortalSessionState> {
         ),
       );
     try {
-      final me = await api.me();
+      final me = await api.me().withRequestTimeout();
       final roles = Map<String, dynamic>.from(me['roles'] as Map);
       final email = _client.auth.currentUser?.email;
       final name = await _profileName();
       if (roles['admin'] == true) {
         var pending = 0;
         try {
-          pending = await api.pendingRequests();
+          pending = await api.pendingRequests().withRequestTimeout();
         } catch (_) {}
         emit(
           PortalSessionState(
@@ -84,7 +88,8 @@ class PortalSession extends Cubit<PortalSessionState> {
       } else if (roles['partner'] == true) {
         var active = true;
         try {
-          active = (await api.partnerMe())['active'] == true;
+          active =
+              (await api.partnerMe().withRequestTimeout())['active'] == true;
         } catch (_) {}
         emit(
           PortalSessionState(
@@ -111,7 +116,8 @@ class PortalSession extends Cubit<PortalSessionState> {
           .from('profiles')
           .select('name')
           .eq('id', uid)
-          .maybeSingle();
+          .maybeSingle()
+          .withRequestTimeout();
       final n = (row?['name'] as String?)?.trim();
       return n == null || n.isEmpty ? null : n;
     } catch (_) {
@@ -181,6 +187,30 @@ class _PortalGateState extends State<PortalGate> {
   late final PortalSession _session;
   late final PortalApi _api;
 
+  /// Páginas já visitadas (só no app; na web quem guarda é o navegador).
+  final _history = <String>[];
+
+  @override
+  void didUpdateWidget(PortalGate old) {
+    super.didUpdateWidget(old);
+    if (old.location == widget.location) return;
+    final seen = _history.indexOf(widget.location);
+    if (seen < 0) {
+      _history.add(old.location);
+    } else {
+      _history.removeRange(seen, _history.length);
+    }
+  }
+
+  void _back() =>
+      _history.isEmpty ? _leave() : portalGo(context, _history.last);
+
+  /// Fecha o portal e devolve a tela de baixo (Perfil), com a mesma sessão.
+  void _leave() {
+    final navigator = Navigator.of(context);
+    navigator.canPop() ? navigator.pop() : context.go('/home');
+  }
+
   @override
   void initState() {
     super.initState();
@@ -196,9 +226,35 @@ class _PortalGateState extends State<PortalGate> {
   Future<void> _signOut() async {
     if (sl<AuthRepository>().currentUser == null) return;
     await sl<AuthRepository>().signOut();
-    if (mounted)
-      context.go('/login?next=${Uri.encodeComponent(widget.location)}');
+    if (!mounted) return;
+    // No app o login volta à Home: outra conta não deve cair no portal da anterior.
+    context.go(
+      kIsWeb ? '/login?next=${Uri.encodeComponent(widget.location)}' : '/login',
+    );
   }
+
+  /// Carregando, sem conexão e sem permissão: no app também têm barra e voltar.
+  /// O voltar do sistema é tratado aqui porque o go_router supõe montado o Navigator das
+  /// páginas do portal, que só existe depois de confirmado o papel.
+  Widget _framed(Widget page) => kIsWeb
+      ? page
+      : BackButtonListener(
+          onBackButtonPressed: () async {
+            _leave();
+            return true;
+          },
+          child: Scaffold(
+            body: Column(
+              children: [
+                _AppBar(
+                  admin: sl<AccessCubit>().state.status.isAdmin,
+                  onBack: _leave,
+                ),
+                Expanded(child: page),
+              ],
+            ),
+          ),
+        );
 
   @override
   void dispose() {
@@ -216,60 +272,66 @@ class _PortalGateState extends State<PortalGate> {
           builder: (context, s) {
             switch (s.role) {
               case PortalRole.loading:
-                return const Scaffold(
-                  body: Center(child: AppAuraLoader.large()),
+                return _framed(
+                  const Scaffold(body: Center(child: AppAuraLoader.large())),
                 );
               case PortalRole.error:
-                return _Message(
-                  icon: LucideIcons.cloudOff,
-                  title: PortalStrings.watch(context)(
-                    'Sem conexão',
-                    'No connection',
-                    'Sin conexión',
+                return _framed(
+                  _Message(
+                    icon: LucideIcons.cloudOff,
+                    title: PortalStrings.watch(context)(
+                      'Sem conexão',
+                      'No connection',
+                      'Sin conexión',
+                    ),
+                    body: PortalStrings.watch(context)(
+                      'Não foi possível confirmar suas permissões no servidor.',
+                      'Could not confirm your permissions with the server.',
+                      'No se pudieron confirmar tus permisos con el servidor.',
+                    ),
+                    actionLabel: PortalStrings.watch(context)(
+                      'Tentar de novo',
+                      'Try again',
+                      'Reintentar',
+                    ),
+                    onAction: _session.refresh,
                   ),
-                  body: PortalStrings.watch(context)(
-                    'Não foi possível confirmar suas permissões no servidor.',
-                    'Could not confirm your permissions with the server.',
-                    'No se pudieron confirmar tus permisos con el servidor.',
-                  ),
-                  actionLabel: PortalStrings.watch(context)(
-                    'Tentar de novo',
-                    'Try again',
-                    'Reintentar',
-                  ),
-                  onAction: _session.refresh,
                 );
               case PortalRole.denied:
-                return _Message(
-                  icon: LucideIcons.lock,
-                  title: PortalStrings.watch(context)(
-                    'Acesso restrito',
-                    'Restricted access',
-                    'Acceso restringido',
+                return _framed(
+                  _Message(
+                    icon: LucideIcons.lock,
+                    title: PortalStrings.watch(context)(
+                      'Acesso restrito',
+                      'Restricted access',
+                      'Acceso restringido',
+                    ),
+                    body: PortalStrings.watch(context)(
+                      'Esta conta não tem permissão para o portal. O aplicativo continua disponível normalmente.',
+                      'This account has no portal permission. The app remains available as usual.',
+                      'Esta cuenta no tiene permiso para el portal. La aplicación sigue disponible con normalidad.',
+                    ),
+                    actionLabel: PortalStrings.watch(context)(
+                      'Abrir o aplicativo',
+                      'Open the app',
+                      'Abrir la aplicación',
+                    ),
+                    onAction: () async =>
+                        kIsWeb ? context.go('/home') : _leave(),
+                    secondaryLabel: PortalStrings.watch(context)(
+                      'Sair',
+                      'Sign out',
+                      'Salir',
+                    ),
+                    // No app, sair da conta fica no Perfil.
+                    onSecondary: kIsWeb ? _signOut : null,
                   ),
-                  body: PortalStrings.watch(context)(
-                    'Esta conta não tem permissão para o portal. O aplicativo continua disponível normalmente.',
-                    'This account has no portal permission. The app remains available as usual.',
-                    'Esta cuenta no tiene permiso para el portal. La aplicación sigue disponible con normalidad.',
-                  ),
-                  actionLabel: PortalStrings.watch(context)(
-                    'Abrir o aplicativo',
-                    'Open the app',
-                    'Abrir la aplicación',
-                  ),
-                  onAction: () async => context.go('/home'),
-                  secondaryLabel: PortalStrings.watch(context)(
-                    'Sair',
-                    'Sign out',
-                    'Salir',
-                  ),
-                  onSecondary: _signOut,
                 );
               case PortalRole.partner:
                 // Professor só tem as telas dele: páginas administrativas por URL direta voltam ao início (o servidor já nega os dados).
                 if (!partnerMayOpen(widget.location)) {
                   WidgetsBinding.instance.addPostFrameCallback((_) {
-                    if (mounted) context.go('/partners');
+                    if (mounted) portalGo(context, '/partners');
                   });
                   return const Scaffold(body: SizedBox.shrink());
                 }
@@ -277,6 +339,9 @@ class _PortalGateState extends State<PortalGate> {
                   location: widget.location,
                   admin: false,
                   signOut: _signOut,
+                  onBack: kIsWeb ? null : _back,
+                  onLeave: _leave,
+                  atRoot: _history.isEmpty,
                   child: widget.child,
                 );
               case PortalRole.admin:
@@ -284,6 +349,9 @@ class _PortalGateState extends State<PortalGate> {
                   location: widget.location,
                   admin: true,
                   signOut: _signOut,
+                  onBack: kIsWeb ? null : _back,
+                  onLeave: _leave,
+                  atRoot: _history.isEmpty,
                   child: widget.child,
                 );
             }
@@ -292,6 +360,23 @@ class _PortalGateState extends State<PortalGate> {
       ),
     );
   }
+}
+
+/// Barra do app no topo do portal (só no app; na web o portal tem o próprio cabeçalho).
+class _AppBar extends StatelessWidget {
+  const _AppBar({required this.admin, required this.onBack, this.trailing});
+  final bool admin;
+  final VoidCallback onBack;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) => ModernAppBar(
+    title: PortalStrings.watch(context).portalName(admin: admin),
+    compact: true,
+    showBackButton: true,
+    onBack: onBack,
+    trailing: trailing,
+  );
 }
 
 class _Message extends StatelessWidget {
@@ -341,7 +426,7 @@ class _Message extends StatelessWidget {
                 ),
                 const SizedBox(height: 20),
                 ElevatedButton(onPressed: onAction, child: Text(actionLabel)),
-                if (secondaryLabel != null)
+                if (onSecondary != null)
                   TextButton(
                     onPressed: onSecondary,
                     child: Text(secondaryLabel!),
@@ -375,6 +460,9 @@ class PortalShell extends StatelessWidget {
     required this.admin,
     required this.signOut,
     required this.child,
+    this.onBack,
+    this.onLeave,
+    this.atRoot = true,
     super.key,
   });
   final String location;
@@ -382,7 +470,33 @@ class PortalShell extends StatelessWidget {
   final Future<void> Function() signOut;
   final Widget child;
 
-  List<Object> _items(PortalStrings t, bool partnerActive) => admin
+  /// Dentro do app: a barra do app assume o topo e [onBack] volta uma página (ou ao Perfil).
+  /// null = web, com o cabeçalho próprio do portal.
+  final VoidCallback? onBack;
+  final VoidCallback? onLeave;
+
+  /// Sem página anterior no portal: voltar (botão, gesto ou sistema) fecha o portal.
+  final bool atRoot;
+
+  List<Object> _items(PortalStrings t, bool partnerActive) => [
+    ..._pages(t, partnerActive),
+    // Na web estes dois ficam no menu da conta, no cabeçalho.
+    if (onBack != null) ...[
+      _NavGroup(t('Conta', 'Account', 'Cuenta')),
+      _NavItem(
+        '/partners/profile',
+        LucideIcons.user,
+        t('Meu perfil', 'My profile', 'Mi perfil'),
+      ),
+      _NavItem(
+        '/partners/password',
+        LucideIcons.keyRound,
+        t('Alterar senha', 'Change password', 'Cambiar contraseña'),
+      ),
+    ],
+  ];
+
+  List<Object> _pages(PortalStrings t, bool partnerActive) => admin
       ? [
           _NavGroup(t('Gestão', 'Management', 'Gestión')),
           _NavItem(
@@ -519,7 +633,7 @@ class PortalShell extends StatelessWidget {
             hoverColor: c.primary.withValues(alpha: 0.07),
             onTap: () {
               if (inDrawer) Navigator.pop(context);
-              context.go(i.path);
+              portalGo(context, i.path);
             },
             child: SizedBox(
               height: 40,
@@ -667,14 +781,22 @@ class PortalShell extends StatelessWidget {
                   Align(
                     alignment: Alignment.centerLeft,
                     child: TextButton.icon(
-                      onPressed: () => context.go('/home'),
+                      onPressed: onBack == null
+                          ? () => context.go('/home')
+                          : onLeave,
                       icon: const Icon(LucideIcons.externalLink, size: 18),
                       label: Text(
-                        t(
-                          'Abrir o aplicativo',
-                          'Open the app',
-                          'Abrir la aplicación',
-                        ),
+                        onBack == null
+                            ? t(
+                                'Abrir o aplicativo',
+                                'Open the app',
+                                'Abrir la aplicación',
+                              )
+                            : t(
+                                'Voltar ao aplicativo',
+                                'Back to the app',
+                                'Volver a la aplicación',
+                              ),
                       ),
                     ),
                   ),
@@ -683,7 +805,11 @@ class PortalShell extends StatelessWidget {
                     child: TextButton.icon(
                       onPressed: signOut,
                       icon: const Icon(LucideIcons.logOut, size: 18),
-                      label: Text(t('Sair', 'Sign out', 'Salir')),
+                      label: Text(
+                        onBack == null
+                            ? t('Sair', 'Sign out', 'Salir')
+                            : t('Sair da conta', 'Sign out', 'Cerrar sesión'),
+                      ),
                     ),
                   ),
                 ],
@@ -696,103 +822,90 @@ class PortalShell extends StatelessWidget {
 
     final themeMode = context.watch<ThemeCubit>().state;
     final language = context.watch<LocaleCubit>().state;
-    final header = SafeArea(
-      bottom: false,
-      child: Container(
-        constraints: const BoxConstraints(minHeight: 56),
-        padding: const EdgeInsets.symmetric(horizontal: 12),
-        decoration: BoxDecoration(
-          color: c.surface,
-          border: Border(bottom: BorderSide(color: c.border)),
-        ),
-        child: Row(
-          children: [
-            if (!wide)
-              Builder(
-                builder: (ctx) => IconButton(
-                  tooltip: t('Menu', 'Menu', 'Menú'),
-                  icon: const Icon(LucideIcons.menu),
-                  onPressed: () => Scaffold.of(ctx).openDrawer(),
-                ),
-              ),
-            // Sobra de espaço vazia à esquerda; em telas estreitas o grupo
-            // encolhe em vez de estourar a barra.
-            Expanded(
-              child: Align(
-                alignment: Alignment.centerRight,
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  alignment: Alignment.centerRight,
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      DropdownButtonHideUnderline(
-                        child: DropdownButton<AppLanguage>(
-                          value: language,
-                          isDense: true,
-                          items: [
-                            for (final l in AppLanguage.values)
-                              DropdownMenuItem(value: l, child: Text(l.label)),
-                          ],
-                          onChanged: (l) {
-                            if (l != null)
-                              context.read<LocaleCubit>().setLanguage(l);
-                          },
-                        ),
-                      ),
-                      IconButton(
-                        tooltip: t(
-                          'Alternar tema',
-                          'Toggle theme',
-                          'Cambiar tema',
-                        ),
-                        icon: Icon(
-                          Theme.of(context).brightness == Brightness.dark
-                              ? LucideIcons.sun
-                              : LucideIcons.moon,
-                        ),
-                        onPressed: () => context.read<ThemeCubit>().setMode(
-                          Theme.of(context).brightness == Brightness.dark
-                              ? ThemeMode.light
-                              : ThemeMode.dark,
-                        ),
-                      ),
-                      if (themeMode == ThemeMode.system)
-                        const SizedBox.shrink(),
-                      AccountMenu(admin: admin, signOut: signOut),
-                    ],
+    final header = onBack != null
+        ? _AppBar(
+            admin: admin,
+            onBack: onBack!,
+            trailing: wide
+                ? null
+                : Builder(
+                    builder: (ctx) => IconButton(
+                      tooltip: t('Menu', 'Menu', 'Menú'),
+                      icon: const Icon(LucideIcons.menu),
+                      onPressed: () => Scaffold.of(ctx).openDrawer(),
+                    ),
                   ),
-                ),
+          )
+        : SafeArea(
+            bottom: false,
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 56),
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              decoration: BoxDecoration(
+                color: c.surface,
+                border: Border(bottom: BorderSide(color: c.border)),
               ),
-            ),
-          ],
-        ),
-      ),
-    );
-
-    return Theme(
-      data: portalTheme(context),
-      child: Scaffold(
-        backgroundColor: c.background,
-        drawer: wide ? null : Drawer(child: nav(inDrawer: true)),
-        body: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            if (wide) nav(inDrawer: false),
-            Expanded(
-              child: Column(
+              child: Row(
                 children: [
-                  header,
+                  if (!wide)
+                    Builder(
+                      builder: (ctx) => IconButton(
+                        tooltip: t('Menu', 'Menu', 'Menú'),
+                        icon: const Icon(LucideIcons.menu),
+                        onPressed: () => Scaffold.of(ctx).openDrawer(),
+                      ),
+                    ),
+                  // Sobra de espaço vazia à esquerda; em telas estreitas o grupo
+                  // encolhe em vez de estourar a barra.
                   Expanded(
-                    child: SingleChildScrollView(
-                      padding: EdgeInsets.all(wide ? 28 : 16),
-                      child: Align(
-                        alignment: Alignment.topCenter,
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(
-                            maxWidth: kContentMax,
-                          ),
-                          child: child,
+                    child: Align(
+                      alignment: Alignment.centerRight,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerRight,
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            DropdownButtonHideUnderline(
+                              child: DropdownButton<AppLanguage>(
+                                value: language,
+                                isDense: true,
+                                items: [
+                                  for (final l in AppLanguage.values)
+                                    DropdownMenuItem(
+                                      value: l,
+                                      child: Text(l.label),
+                                    ),
+                                ],
+                                onChanged: (l) {
+                                  if (l != null)
+                                    context.read<LocaleCubit>().setLanguage(l);
+                                },
+                              ),
+                            ),
+                            IconButton(
+                              tooltip: t(
+                                'Alternar tema',
+                                'Toggle theme',
+                                'Cambiar tema',
+                              ),
+                              icon: Icon(
+                                Theme.of(context).brightness == Brightness.dark
+                                    ? LucideIcons.sun
+                                    : LucideIcons.moon,
+                              ),
+                              onPressed: () =>
+                                  context.read<ThemeCubit>().setMode(
+                                    Theme.of(context).brightness ==
+                                            Brightness.dark
+                                        ? ThemeMode.light
+                                        : ThemeMode.dark,
+                                  ),
+                            ),
+                            if (themeMode == ThemeMode.system)
+                              const SizedBox.shrink(),
+                            AccountMenu(admin: admin, signOut: signOut),
+                          ],
                         ),
                       ),
                     ),
@@ -800,8 +913,98 @@ class PortalShell extends StatelessWidget {
                 ],
               ),
             ),
-          ],
+          );
+
+    return Theme(
+      data: portalTheme(context),
+      child: Scaffold(
+        backgroundColor: c.background,
+        drawer: wide ? null : Drawer(child: nav(inDrawer: true)),
+        // No app a borda esquerda é do gesto de voltar; o menu abre pelo botão.
+        drawerEnableOpenDragGesture: onBack == null,
+        body: _BackScope(
+          onBack: onBack,
+          atRoot: atRoot,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (wide) nav(inDrawer: false),
+              Expanded(
+                child: Column(
+                  children: [
+                    header,
+                    Expanded(
+                      child: SingleChildScrollView(
+                        // Cada página começa do topo, sem herdar a rolagem da anterior.
+                        key: ValueKey(location),
+                        padding: EdgeInsets.all(wide ? 28 : 16).add(
+                          EdgeInsets.only(
+                            bottom: MediaQuery.paddingOf(context).bottom,
+                          ),
+                        ),
+                        child: Align(
+                          alignment: Alignment.topCenter,
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              maxWidth: kContentMax,
+                            ),
+                            child: child,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
         ),
+      ),
+    );
+  }
+}
+
+/// Voltar do sistema (botão ou gesto) dentro do app: fecha o menu, volta uma página do
+/// portal e só então sai dele. Na web ([onBack] nulo) quem cuida é o navegador.
+class _BackScope extends StatelessWidget {
+  const _BackScope({
+    required this.onBack,
+    required this.atRoot,
+    required this.child,
+  });
+  final VoidCallback? onBack;
+  final bool atRoot;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final back = onBack;
+    if (back == null) return child;
+    return PopScope(
+      canPop: atRoot,
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) return;
+        final scaffold = Scaffold.of(context);
+        scaffold.isDrawerOpen ? scaffold.closeDrawer() : back();
+      },
+      child: Stack(
+        children: [
+          child,
+          // canPop false desliga o gesto nativo do iOS: aqui ele volta uma página.
+          if (!atRoot && defaultTargetPlatform == TargetPlatform.iOS)
+            Positioned(
+              left: 0,
+              top: 0,
+              bottom: 0,
+              width: 20,
+              child: GestureDetector(
+                behavior: HitTestBehavior.translucent,
+                onHorizontalDragEnd: (d) {
+                  if ((d.primaryVelocity ?? 0) > 300) back();
+                },
+              ),
+            ),
+        ],
       ),
     );
   }

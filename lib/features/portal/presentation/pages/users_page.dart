@@ -1,6 +1,5 @@
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
@@ -340,7 +339,8 @@ class _UsersPageState extends State<UsersPage> {
                       t('Último estudo', 'Last study', 'Último estudio'),
                     ),
                   ],
-                  onTap: (i) => context.go('/partners/users/${rows[i]['id']}'),
+                  onTap: (i) =>
+                      portalGo(context, '/partners/users/${rows[i]['id']}'),
                   rows: [
                     for (final r in rows)
                       [

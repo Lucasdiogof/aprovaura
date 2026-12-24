@@ -299,7 +299,10 @@ class _Drop<T> extends StatelessWidget {
   final ValueChanged<T?> onChanged;
   @override
   Widget build(BuildContext context) => ConstrainedBox(
-    constraints: const BoxConstraints(minWidth: 180, maxWidth: 260),
+    constraints: BoxConstraints(
+      minWidth: 180,
+      maxWidth: isNarrow(context) ? double.infinity : 260,
+    ),
     child: DropdownButtonFormField<T>(
       key: Key(keyName),
       initialValue: value,

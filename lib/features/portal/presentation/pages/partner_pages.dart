@@ -1,7 +1,6 @@
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
@@ -230,11 +229,7 @@ class _OverviewState extends State<PartnerOverviewPage> with PeriodState {
                   ],
                 ),
                 _section(
-                  t(
-                    'Estudo (alunos que compartilham)',
-                    'Study (sharing students)',
-                    'Estudio (alumnos que comparten)',
-                  ),
+                  t('Estudo', 'Study', 'Estudio'),
                   shared
                       ? [
                           StatCard(
@@ -597,8 +592,10 @@ class _StudentsState extends State<PartnerStudentsPage> {
                           PortalColumn(t('Questões', 'Questions', 'Preguntas')),
                           PortalColumn(t('Acertos', 'Accuracy', 'Aciertos')),
                         ],
-                        onTap: (i) =>
-                            context.go('/partners/students/${rows[i]['id']}'),
+                        onTap: (i) => portalGo(
+                          context,
+                          '/partners/students/${rows[i]['id']}',
+                        ),
                         rows: [
                           for (final r in rows)
                             [
@@ -653,9 +650,9 @@ class _StudentsState extends State<PartnerStudentsPage> {
                         alignment: Alignment.centerLeft,
                         child: Text(
                           t(
-                            'Dados de estudo só aparecem para alunos que autorizaram o compartilhamento. "Atividade recente" = estudo ou uso do app nos últimos 14 dias.',
-                            'Study data only shows for students who allowed sharing. "Recent activity" = study or app use in the last 14 days.',
-                            'Los datos de estudio solo aparecen para alumnos que autorizaron compartir. "Actividad reciente" = estudio o uso de la app en los últimos 14 días.',
+                            '"Atividade recente" = estudo ou uso do app nos últimos 14 dias.',
+                            '"Recent activity" = study or app use in the last 14 days.',
+                            '"Actividad reciente" = estudio o uso de la app en los últimos 14 días.',
                           ),
                           style: const TextStyle(fontSize: 11),
                         ),
@@ -691,7 +688,7 @@ class PartnerStudentDetailPage extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         TextButton.icon(
-          onPressed: () => context.go('/partners/students'),
+          onPressed: () => portalGo(context, '/partners/students'),
           icon: const Icon(LucideIcons.arrowLeft, size: 18),
           label: Text(t('Meus alunos', 'My students', 'Mis alumnos')),
         ),
@@ -946,11 +943,6 @@ class _StatsState extends State<PartnerStatsPage> with PeriodState {
                     ),
                     value:
                         '${t.number(consented)} / ${t.number(_n(u, 'total'))}',
-                    hint: t(
-                      'Só entram alunos que autorizaram o compartilhamento',
-                      'Only students who allowed sharing are counted',
-                      'Solo entran alumnos que autorizaron compartir',
-                    ),
                   ),
                   StatCard(
                     label: t(

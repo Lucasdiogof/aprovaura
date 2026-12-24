@@ -1,9 +1,12 @@
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:go_router/go_router.dart';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
@@ -13,6 +16,9 @@ const double kWide = 900;
 
 /// Largura máxima do conteúdo (monitores grandes aproveitam a área; abaixo disso ocupa tudo).
 const double kContentMax = 1680;
+
+/// Celular em pé: campos e cartões de largura fixa passam a ocupar a linha toda.
+bool isNarrow(BuildContext context) => MediaQuery.sizeOf(context).width < 480;
 
 /// Tokens do portal derivados do tema (nunca cores fixas): texto auxiliar legível e borda discreta.
 extension PortalTokens on AppColors {
@@ -578,6 +584,9 @@ class Loader<T> extends StatefulWidget {
 }
 
 class _LoaderState<T> extends State<Loader<T>> {
+  /// Relatórios são mais pesados que o conteúdo do app, por isso o limite maior.
+  static const _readTimeout = Duration(seconds: 30);
+
   T? _data;
   Object? _error;
   bool _loading = true;
@@ -612,7 +621,7 @@ class _LoaderState<T> extends State<Loader<T>> {
       });
     }
     try {
-      final d = await widget.loader();
+      final d = await widget.loader().withRequestTimeout(_readTimeout);
       if (mounted && seq == _seq) {
         setState(() {
           _data = d;
@@ -942,7 +951,7 @@ class _SearchBoxState extends State<SearchBox> {
 
   @override
   Widget build(BuildContext context) => SizedBox(
-    width: widget.width,
+    width: isNarrow(context) ? null : widget.width,
     height: kControlH,
     child: TextField(
       controller: _ctrl,
@@ -983,8 +992,7 @@ class Select<T> extends StatelessWidget {
     // Em tela estreita o item mais largo estourava a linha: ocupa o espaço disponível e trunca.
     // Texto grande também conta: o rótulo cresce e a linha estoura.
     final narrow =
-        MediaQuery.sizeOf(context).width < 480 ||
-        MediaQuery.textScalerOf(context).scale(1) > 1.3;
+        isNarrow(context) || MediaQuery.textScalerOf(context).scale(1) > 1.3;
     final dropdown = DropdownButtonHideUnderline(
       child: DropdownButton<T>(
         value: value,
@@ -1716,7 +1724,12 @@ String providerLabel(String p) => switch (p) {
   _ => p,
 };
 
-/// Exporta CSV: baixa no navegador (web) ou copia para a área de transferência.
+/// Troca a página do portal. Na web, a URL. No app o portal fica por cima do Perfil:
+/// substitui só a página de cima (`go` descartaria a Home e o Perfil de baixo).
+void portalGo(BuildContext context, String path) =>
+    kIsWeb ? context.go(path) : context.pushReplacement(path);
+
+/// Exporta CSV: baixa no navegador (web) ou abre o compartilhamento do sistema (app).
 Future<void> exportCsv(
   BuildContext context,
   Future<String> Function() fetch,
@@ -1724,9 +1737,13 @@ Future<void> exportCsv(
 ) async {
   final t = PortalStrings.read(context);
   final messenger = ScaffoldMessenger.of(context);
+  final box = context.findRenderObject() as RenderBox?;
+  final origin = box == null || !box.hasSize
+      ? null
+      : box.localToGlobal(Offset.zero) & box.size;
   try {
     final csv = await fetch();
-    if (await downloadCsv(name, csv)) return;
+    if (await downloadCsv(name, csv, origin: origin)) return;
     await Clipboard.setData(ClipboardData(text: csv));
     messenger.showSnackBar(
       SnackBar(content: Text(t('CSV copiado.', 'CSV copied.', 'CSV copiado.'))),
@@ -1745,19 +1762,22 @@ ThemeData portalTheme(BuildContext context) {
     RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
   );
   ButtonStyle refine(ButtonStyle? s, {double h = kControlH}) =>
-      (s ?? const ButtonStyle()).merge(
-        ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(Size(0, h)),
-          shape: shape,
-          elevation: const WidgetStatePropertyAll(0),
-          textStyle: const WidgetStatePropertyAll(
-            TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
-          ),
-          padding: const WidgetStatePropertyAll(
-            EdgeInsets.symmetric(horizontal: 18),
-          ),
-        ),
-      );
+      // merge() só preenche o que falta: sem o copyWith, a largura mínima infinita do
+      // botão do app vence e o botão some dentro de uma Row.
+      (s ?? const ButtonStyle())
+          .copyWith(minimumSize: WidgetStatePropertyAll(Size(0, h)))
+          .merge(
+            ButtonStyle(
+              shape: shape,
+              elevation: const WidgetStatePropertyAll(0),
+              textStyle: const WidgetStatePropertyAll(
+                TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+              ),
+              padding: const WidgetStatePropertyAll(
+                EdgeInsets.symmetric(horizontal: 18),
+              ),
+            ),
+          );
   OutlineInputBorder border(Color color, [double w = 1]) => OutlineInputBorder(
     borderRadius: BorderRadius.circular(10),
     borderSide: BorderSide(color: color, width: w),

@@ -55,7 +55,8 @@ class PortalApi {
         onSessionLost?.call();
       throw PortalException(e.code, e.message);
     } on AuthException catch (e) {
-      onSessionLost?.call();
+      // Sem rede para renovar o token não é sessão perdida: só avisa e deixa tentar de novo.
+      if (e is! AuthRetryableFetchException) onSessionLost?.call();
       throw PortalException('auth', e.message);
     }
   }

@@ -372,8 +372,12 @@ class AuthRepositoryImpl implements AuthRepository {
     String? next,
   }) async {
     try {
-      if (next != null && GetIt.instance.isRegistered<SharedPreferences>()) {
-        await GetIt.instance<SharedPreferences>().setString(oauthNextKey, next);
+      if (GetIt.instance.isRegistered<SharedPreferences>()) {
+        final prefs = GetIt.instance<SharedPreferences>();
+        // Um destino deixado por uma tentativa cancelada não vale para o login de agora.
+        await (next == null
+            ? prefs.remove(oauthNextKey)
+            : prefs.setString(oauthNextKey, next));
       }
       return Success(await _social.signIn(provider));
     } on AuthException catch (e) {

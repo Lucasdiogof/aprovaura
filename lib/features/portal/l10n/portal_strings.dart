@@ -24,6 +24,11 @@ class PortalStrings {
     AppLanguage.spanish => es,
   };
 
+  /// Nome do portal conforme o papel (atalho em Configurações e barra no app).
+  String portalName({required bool admin}) => admin
+      ? call('Portal administrativo', 'Admin portal', 'Portal administrativo')
+      : call('Portal do professor', 'Teacher portal', 'Portal del profesor');
+
   bool get _en => language == AppLanguage.english;
 
   String date(DateTime? d) {

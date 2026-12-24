@@ -3,7 +3,6 @@ import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
@@ -1117,7 +1116,8 @@ class _PaymentsTabState extends State<_PaymentsTab> {
                       PortalColumn(t('Lucksrei', 'Lucksrei', 'Lucksrei')),
                       PortalColumn(t('Situação', 'Status', 'Estado'), flex: 2),
                     ],
-                    onTap: (i) => context.go(
+                    onTap: (i) => portalGo(
+                      context,
                       '/partners/finance/payments/${rows[i]['id']}',
                     ),
                     rows: [
@@ -1339,7 +1339,7 @@ class PaymentDetailPage extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         TextButton.icon(
-          onPressed: () => context.go('/partners/finance'),
+          onPressed: () => portalGo(context, '/partners/finance'),
           icon: const Icon(LucideIcons.arrowLeft, size: 18),
           label: Text(t('Financeiro', 'Finance', 'Finanzas')),
         ),
@@ -1912,7 +1912,8 @@ class _PayoutsTabState extends State<_PayoutsTab> {
                                       ),
                                     ),
                                   TextButton(
-                                    onPressed: () => context.go(
+                                    onPressed: () => portalGo(
+                                      context,
                                       '/partners/finance/teachers/${r['id']}',
                                     ),
                                     child: Text(
@@ -2334,7 +2335,7 @@ class _PartnerCommissionsState extends State<PartnerCommissionsPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         TextButton.icon(
-          onPressed: () => context.go('/partners/finance'),
+          onPressed: () => portalGo(context, '/partners/finance'),
           icon: const Icon(LucideIcons.arrowLeft, size: 18),
           label: Text(t('Financeiro', 'Finance', 'Finanzas')),
         ),
@@ -2515,7 +2516,10 @@ class _PartnerCommissionsState extends State<PartnerCommissionsPage> {
                               onTap: (i) {
                                 final id = ledger[i]['payment_id'];
                                 if (id != null)
-                                  context.go('/partners/finance/payments/$id');
+                                  portalGo(
+                                    context,
+                                    '/partners/finance/payments/$id',
+                                  );
                               },
                               rows: [
                                 for (final r in ledger)

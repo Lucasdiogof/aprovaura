@@ -1,7 +1,6 @@
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -441,8 +440,10 @@ class _TeachersPageState extends State<TeachersPage> {
                             flex: 2,
                           ),
                         ],
-                        onTap: (i) =>
-                            context.go('/partners/teachers/${rows[i]['id']}'),
+                        onTap: (i) => portalGo(
+                          context,
+                          '/partners/teachers/${rows[i]['id']}',
+                        ),
                         rows: [
                           for (final r in rows)
                             [
@@ -735,7 +736,7 @@ class _TeacherDetailPageState extends State<TeacherDetailPage> {
         Align(
           alignment: Alignment.centerLeft,
           child: TextButton.icon(
-            onPressed: () => context.go('/partners/teachers'),
+            onPressed: () => portalGo(context, '/partners/teachers'),
             icon: const Icon(LucideIcons.arrowLeft, size: 18),
             label: Text(t('Professores', 'Teachers', 'Profesores')),
           ),
@@ -898,7 +899,7 @@ class _TeacherBody extends StatelessWidget {
                   alignment: Alignment.centerLeft,
                   child: TextButton(
                     onPressed: () =>
-                        context.go('/partners/users/${p['user_id']}'),
+                        portalGo(context, '/partners/users/${p['user_id']}'),
                     child: Text(
                       t('Abrir conta', 'Open account', 'Abrir cuenta'),
                     ),
@@ -1067,7 +1068,7 @@ class _TeacherBody extends StatelessWidget {
                     PortalColumn(t('Origem', 'Source', 'Origen')),
                   ],
                   onTap: (i) =>
-                      context.go('/partners/users/${students[i]['id']}'),
+                      portalGo(context, '/partners/users/${students[i]['id']}'),
                   rows: [
                     for (final s in students)
                       [

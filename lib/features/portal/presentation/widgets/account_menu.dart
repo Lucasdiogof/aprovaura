@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/features/portal/presentation/pages/portal_gate.dart';
+import 'package:aura/features/portal/presentation/widgets/portal_widgets.dart';
 
 /// Iniciais para o avatar: primeira letra do primeiro e do último nome; sem nome, a do e-mail.
 String portalInitials(String? name, String? email) {
@@ -83,9 +83,9 @@ class AccountMenu extends StatelessWidget {
       onSelected: (v) {
         switch (v) {
           case 'profile':
-            context.go('/partners/profile');
+            portalGo(context, '/partners/profile');
           case 'password':
-            context.go('/partners/password');
+            portalGo(context, '/partners/password');
           case 'signout':
             signOut();
         }

@@ -1,5 +1,4 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/l10n/app_language.dart';
@@ -418,7 +417,7 @@ class _ProfileBodyState extends State<_ProfileBody> {
         Align(
           alignment: Alignment.centerLeft,
           child: OutlinedButton.icon(
-            onPressed: () => context.go('/partners/password'),
+            onPressed: () => portalGo(context, '/partners/password'),
             icon: const Icon(LucideIcons.keyRound, size: 18),
             label: Text(
               t('Alterar senha', 'Change password', 'Cambiar contraseña'),

@@ -2,7 +2,6 @@ import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'dart:convert';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
@@ -247,7 +246,8 @@ class _RequestsPageState extends State<RequestsPage> {
                             ),
                           },
                           TextButton(
-                            onPressed: () => context.go(
+                            onPressed: () => portalGo(
+                              context,
                               '/partners/users/${r['student_id']}',
                             ),
                             child: Text('${r['student_name'] ?? '—'}'),
@@ -499,8 +499,10 @@ class _SubscriptionsPageState extends State<SubscriptionsPage> {
                           ),
                           PortalColumn(t('Renovação', 'Renewal', 'Renovación')),
                         ],
-                        onTap: (i) =>
-                            context.go('/partners/users/${rows[i]['user_id']}'),
+                        onTap: (i) => portalGo(
+                          context,
+                          '/partners/users/${rows[i]['user_id']}',
+                        ),
                         rows: [
                           for (final r in rows)
                             [
@@ -1309,14 +1311,14 @@ class _SettingsBodyState extends State<_SettingsBody> {
                         color: colors.textSecondary,
                       ),
                     ),
-              Row(
-                mainAxisSize: MainAxisSize.min,
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
                 children: [
                   OutlinedButton(
                     onPressed: dirty && !_busy ? _discard : null,
                     child: Text(t('Descartar', 'Discard', 'Descartar')),
                   ),
-                  const SizedBox(width: 8),
                   ElevatedButton(
                     onPressed: dirty && !_busy && _valid ? _save : null,
                     child: _busy

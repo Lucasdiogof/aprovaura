@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
 
@@ -18,7 +17,9 @@ class AppSplash extends StatelessWidget {
       title: 'AprovAura',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.dark,
-      home: const Scaffold(
+      // `builder`, sem `home`: um Navigator aqui trocaria a URL do navegador por '/'
+      // antes de o roteador ler a rota pedida (/partners, /convite, ?ref=...).
+      builder: (_, _) => const Scaffold(
         backgroundColor: background,
         body: Center(child: AppAuraLoader.large()),
       ),

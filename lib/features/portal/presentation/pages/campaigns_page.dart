@@ -231,7 +231,7 @@ class _CampaignsPageState extends State<CampaignsPage> {
                       ),
                     ])
                       SizedBox(
-                        width: 220,
+                        width: isNarrow(context) ? double.infinity : 220,
                         child: StatCard(label: c.$1, value: c.$2, icon: c.$3),
                       ),
                   ],
