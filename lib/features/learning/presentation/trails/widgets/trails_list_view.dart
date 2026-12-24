@@ -72,7 +72,20 @@ class TrailsListView extends StatelessWidget {
     final available = list0
         .where((e) => !e.inProgress && !e.completed)
         .toList();
-    final pad = appHorizontalPadding(context);
+    // Mesma margem do Início e do Praticar: a lista ocupa a largura toda e as
+    // colunas evitam cartões esticados em telas largas.
+    const pad = AppSpacing.pageHorizontal;
+    final columns = (MediaQuery.sizeOf(context).width / 480).floor().clamp(
+      1,
+      3,
+    );
+
+    Widget card(LearningTrackSummary track) => TrailCard(
+      track: track,
+      language: language,
+      selected: track.slug == selectedSlug,
+      onTap: () => onOpen(track),
+    );
 
     Widget section(String title, List<LearningTrackSummary> items) =>
         SliverMainAxisGroup(
@@ -81,7 +94,7 @@ class TrailsListView extends StatelessWidget {
               child: Semantics(
                 header: true,
                 child: Padding(
-                  padding: EdgeInsets.fromLTRB(
+                  padding: const EdgeInsets.fromLTRB(
                     pad,
                     AppSpacing.xl,
                     pad,
@@ -98,17 +111,29 @@ class TrailsListView extends StatelessWidget {
               ),
             ),
             SliverPadding(
-              padding: EdgeInsets.symmetric(horizontal: pad),
+              padding: const EdgeInsets.symmetric(horizontal: pad),
               sliver: SliverList.separated(
-                itemCount: items.length,
+                itemCount: (items.length / columns).ceil(),
                 separatorBuilder: (_, _) =>
                     const SizedBox(height: AppSpacing.md),
-                itemBuilder: (_, i) => TrailCard(
-                  track: items[i],
-                  language: language,
-                  selected: items[i].slug == selectedSlug,
-                  onTap: () => onOpen(items[i]),
-                ),
+                itemBuilder: (_, row) {
+                  if (columns == 1) return card(items[row]);
+                  final first = row * columns;
+                  return IntrinsicHeight(
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      spacing: AppSpacing.md,
+                      children: [
+                        for (var i = first; i < first + columns; i++)
+                          Expanded(
+                            child: i < items.length
+                                ? card(items[i])
+                                : const SizedBox.shrink(),
+                          ),
+                      ],
+                    ),
+                  );
+                },
               ),
             ),
           ],
@@ -119,7 +144,7 @@ class TrailsListView extends StatelessWidget {
         if (isOffline)
           SliverToBoxAdapter(
             child: Padding(
-              padding: EdgeInsets.fromLTRB(pad, AppSpacing.md, pad, 0),
+              padding: const EdgeInsets.fromLTRB(pad, AppSpacing.md, pad, 0),
               child: Row(
                 children: [
                   Icon(
@@ -147,9 +172,7 @@ class TrailsListView extends StatelessWidget {
             otherTracks,
           ),
         SliverToBoxAdapter(
-          child: SizedBox(
-            height: AuraBottomNavBar.clearance(context),
-          ),
+          child: SizedBox(height: AuraBottomNavBar.clearance(context)),
         ),
       ],
     );

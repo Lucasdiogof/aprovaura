@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/presentation/trails/widgets/trail_detail_view.dart';
@@ -100,6 +101,30 @@ void main() {
       expect(find.text('Concluídas'), findsOneWidget);
       expect(find.textContaining('ENEM'), findsOneWidget);
       expect(find.text('1 de 4 etapas'), findsOneWidget);
+    });
+
+    testWidgets('tela larga: ocupa a largura toda em colunas', (tester) async {
+      _size(tester, 1900);
+      await tester.pumpApp(
+        Scaffold(
+          body: TrailsListView(
+            language: _pt,
+            onOpen: (_) {},
+            tracks: [for (final s in 'abcd'.split('')) _track(s)],
+          ),
+        ),
+      );
+      final cards = find.byType(TrailCard);
+      expect(cards, findsNWidgets(4));
+      expect(tester.getTopLeft(cards.at(0)).dx, AppSpacing.pageHorizontal);
+      expect(
+        tester.getTopRight(cards.at(2)).dx,
+        closeTo(1900 - AppSpacing.pageHorizontal, 0.1),
+      );
+      expect(
+        tester.getTopLeft(cards.at(3)).dy,
+        greaterThan(tester.getBottomLeft(cards.at(0)).dy),
+      );
     });
 
     for (final w in [360.0, 800.0, 1200.0]) {
