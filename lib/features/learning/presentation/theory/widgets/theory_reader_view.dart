@@ -114,7 +114,7 @@ class _TheoryReaderViewState extends State<TheoryReaderView> {
     final sheet = widget.sheet;
     final s = sheet.summary;
     final colors = context.colors;
-    final h = appHorizontalPadding(context);
+    const h = AppSpacing.pageHorizontal;
     final now = widget.now ?? DateTime.now();
     final outdated = sheet.expiresAt != null && sheet.expiresAt!.isBefore(now);
 
@@ -185,7 +185,7 @@ class _TheoryReaderViewState extends State<TheoryReaderView> {
                 },
                 child: SingleChildScrollView(
                   controller: _scroll,
-                  padding: EdgeInsets.fromLTRB(h, AppSpacing.lg, h, 40),
+                  padding: const EdgeInsets.fromLTRB(h, AppSpacing.lg, h, 40),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
@@ -219,28 +219,38 @@ class _TheoryReaderViewState extends State<TheoryReaderView> {
                       if (s.isRead)
                         _StudiedLabel(t.studied)
                       else
-                        AppButton(
-                          label: t.markStudied,
-                          onPressed: widget.onMarkStudied,
+                        AppActionWidth(
+                          child: AppButton(
+                            label: t.markStudied,
+                            onPressed: widget.onMarkStudied,
+                          ),
                         ),
                       if (widget.onPractice != null &&
                           sheet.questionCount > 0) ...[
                         const SizedBox(height: AppSpacing.md),
-                        OutlinedButton(
-                          onPressed: () => widget.onPractice!(s.catalogNodeId),
-                          child: Text(t.practice, textAlign: TextAlign.center),
+                        AppActionWidth(
+                          child: OutlinedButton(
+                            onPressed: () =>
+                                widget.onPractice!(s.catalogNodeId),
+                            child: Text(
+                              t.practice,
+                              textAlign: TextAlign.center,
+                            ),
+                          ),
                         ),
                       ],
                       if (widget.memorizeAvailable != null &&
                           widget.onMemorize != null)
-                        _MemorizeButton(
-                          key: ValueKey(s.catalogNodeId),
-                          check: () =>
-                              widget.memorizeAvailable!(s.catalogNodeId),
-                          label: t.memorize,
-                          onTap: () => widget.onMemorize!(
-                            s.catalogNodeId,
-                            sheet.nodeTitle,
+                        AppActionWidth(
+                          child: _MemorizeButton(
+                            key: ValueKey(s.catalogNodeId),
+                            check: () =>
+                                widget.memorizeAvailable!(s.catalogNodeId),
+                            label: t.memorize,
+                            onTap: () => widget.onMemorize!(
+                              s.catalogNodeId,
+                              sheet.nodeTitle,
+                            ),
                           ),
                         ),
                       if (sheet.previousSlug != null ||

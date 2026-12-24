@@ -95,10 +95,10 @@ class _ThemeView extends StatelessWidget {
     final colors = context.colors;
     final textTheme = Theme.of(context).textTheme;
     return ListView(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.md,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
       children: [
@@ -147,11 +147,13 @@ class _ThemeView extends StatelessWidget {
           ],
         ],
         const SizedBox(height: AppSpacing.xxl),
-        AppButton(
-          label: ctaLabel,
-          onPressed: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(
-              builder: (_) => EssayEditorPage(theme: theme),
+        AppActionWidth(
+          child: AppButton(
+            label: ctaLabel,
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => EssayEditorPage(theme: theme),
+              ),
             ),
           ),
         ),

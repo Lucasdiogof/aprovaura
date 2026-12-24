@@ -44,25 +44,40 @@ class TheorySheetList extends StatelessWidget {
         body: t.listEmptyBody,
       );
     }
-    final h = appHorizontalPadding(context);
     final ordered = [...sheets]
       ..sort((a, b) => a.orderIndex.compareTo(b.orderIndex));
-    final children = <Widget>[
-      if (savedContent) _SavedBanner(t: t, onRetry: onRetry),
-    ];
+    // Uma célula por assunto (título + fichas), para as colunas não ficarem
+    // vazias quando cada assunto tem uma ficha só.
+    final cells = <List<Widget>>[];
     String? lastTopic;
     for (final s in ordered) {
-      if (groupByTopic && s.catalogNodeId != lastTopic) {
-        lastTopic = s.catalogNodeId;
-        final title = topicTitles[s.catalogNodeId];
-        if (title != null) children.add(_TopicHeader(title));
+      final tile = _SheetTile(sheet: s, t: t, onTap: () => onOpen(s));
+      if (groupByTopic && s.catalogNodeId == lastTopic) {
+        cells.last.add(tile);
+        continue;
       }
-      children.add(_SheetTile(sheet: s, t: t, onTap: () => onOpen(s)));
+      final title = groupByTopic ? topicTitles[s.catalogNodeId] : null;
+      lastTopic = s.catalogNodeId;
+      cells.add([if (title != null) _TopicHeader(title), tile]);
     }
+    final children = <Widget>[
+      if (savedContent) _SavedBanner(t: t, onRetry: onRetry),
+      ...appColumnRows(context, [
+        for (final cell in cells)
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: AppSpacing.sm,
+            children: cell,
+          ),
+      ]),
+    ];
     return ListView.separated(
       shrinkWrap: shrinkWrap,
       physics: shrinkWrap ? const NeverScrollableScrollPhysics() : null,
-      padding: EdgeInsets.symmetric(horizontal: h, vertical: AppSpacing.lg),
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.pageHorizontal,
+        vertical: AppSpacing.lg,
+      ),
       itemCount: children.length,
       separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.sm),
       itemBuilder: (_, i) => children[i],

@@ -225,10 +225,10 @@ class _SubmissionViewState extends State<_SubmissionView> {
     final colors = context.colors;
     final textTheme = Theme.of(context).textTheme;
     return ListView(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.md,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
       children: [
@@ -335,10 +335,12 @@ class _SubmissionViewState extends State<_SubmissionView> {
                 (submission.status == EssaySubmissionStatus.submitted &&
                     failure != null))) ...[
           const SizedBox(height: AppSpacing.md),
-          AppButton(
-            label: strings.retryEvaluationAction,
-            onPressed: () =>
-                context.read<EssaySubmissionCubit>().requestEvaluation(),
+          AppActionWidth(
+            child: AppButton(
+              label: strings.retryEvaluationAction,
+              onPressed: () =>
+                  context.read<EssaySubmissionCubit>().requestEvaluation(),
+            ),
           ),
         ],
         // With a scene playing, the text and the actions wait for the
@@ -379,16 +381,20 @@ class _SubmissionViewState extends State<_SubmissionView> {
             ),
             const SizedBox(height: AppSpacing.md),
             if (widget.closesFlow)
-              AppButton(
-                label: strings.backButton,
-                onPressed: () => Navigator.of(context).popUntil(
-                  (r) => r.settings.name == essayThemesRouteName || r.isFirst,
+              AppActionWidth(
+                child: AppButton(
+                  label: strings.backButton,
+                  onPressed: () => Navigator.of(context).popUntil(
+                    (r) => r.settings.name == essayThemesRouteName || r.isFirst,
+                  ),
                 ),
               )
             else
-              _WriteAnotherButton(
-                themeId: submission.themeId,
-                strings: strings,
+              AppActionWidth(
+                child: _WriteAnotherButton(
+                  themeId: submission.themeId,
+                  strings: strings,
+                ),
               ),
           ],
         ],

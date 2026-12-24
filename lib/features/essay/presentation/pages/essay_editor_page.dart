@@ -294,15 +294,13 @@ class _Editor extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
-    // Writing a full-bleed line across a tablet is miserable; the padding
-    // grows instead, and on a phone this is the usual page padding.
-    final horizontal = appHorizontalPadding(context);
+    const horizontal = AppSpacing.pageHorizontal;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Expanded(
           child: Padding(
-            padding: EdgeInsets.fromLTRB(
+            padding: const EdgeInsets.fromLTRB(
               horizontal,
               AppSpacing.sm,
               horizontal,
@@ -354,7 +352,7 @@ class _Editor extends StatelessWidget {
             border: Border(top: BorderSide(color: colors.border)),
           ),
           child: Padding(
-            padding: EdgeInsets.fromLTRB(
+            padding: const EdgeInsets.fromLTRB(
               horizontal,
               AppSpacing.sm,
               horizontal,
@@ -396,13 +394,15 @@ class _Editor extends StatelessWidget {
                     // Full width on its own line: "Enviar para correção"
                     // does not fit beside the counter at 360px, and this is
                     // the screen's main action anyway -- it earns the row.
-                    AppButton(
-                      label: strings.submitAction,
-                      isLoading: isSubmitting,
-                      // The same floor the server enforces, so the obvious
-                      // refusal never costs a round trip -- and the sheet
-                      // never opens on something that cannot be sent.
-                      onPressed: shortOfMinimum ? null : onSubmit,
+                    AppActionWidth(
+                      child: AppButton(
+                        label: strings.submitAction,
+                        isLoading: isSubmitting,
+                        // The same floor the server enforces, so the obvious
+                        // refusal never costs a round trip -- and the sheet
+                        // never opens on something that cannot be sent.
+                        onPressed: shortOfMinimum ? null : onSubmit,
+                      ),
                     ),
                   ],
                 );

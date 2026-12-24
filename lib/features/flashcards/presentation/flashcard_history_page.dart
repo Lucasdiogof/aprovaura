@@ -3,16 +3,17 @@ import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
 import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/shared/widgets/app_button.dart';
-import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/shared/widgets/content_width.dart';
 
 class FlashcardHistoryPage extends StatefulWidget {
   const FlashcardHistoryPage({required this.runtime, super.key});
@@ -114,8 +115,8 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
           ModernAppBar(title: t.history, showBackButton: true),
           Expanded(
             child: ListView.builder(
-              padding: EdgeInsets.symmetric(
-                horizontal: appHorizontalPadding(context),
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.pageHorizontal,
                 vertical: 16,
               ),
               itemCount: _rows.length + 1,
@@ -146,9 +147,11 @@ class _FlashcardHistoryPageState extends State<FlashcardHistoryPage> {
                     if (_rows.isEmpty && _failure == null && !_more)
                       Text(t.noHistory),
                     if (_more && !_revoked)
-                      AppButton(
-                        label: _failure == null ? t.more : t.retry,
-                        onPressed: _load,
+                      AppActionWidth(
+                        child: AppButton(
+                          label: _failure == null ? t.more : t.retry,
+                          onPressed: _load,
+                        ),
                       ),
                   ],
                 );

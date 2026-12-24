@@ -14,7 +14,6 @@ import 'package:aura/features/mock_exam/presentation/cubit/mock_exam_review_stat
 import 'package:aura/features/questions/presentation/widgets/quiz_answer_option.dart';
 import 'package:aura/features/subjects/presentation/subject_style.dart';
 import 'package:aura/shared/widgets/app_button.dart';
-import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 
 /// Read-only review of one finished mock exam: every wrong or blank
@@ -94,10 +93,10 @@ class _ReviewList extends StatelessWidget {
         .where((item) => item.isCorrect == false || item.wasBlank)
         .toList();
     return ListView.separated(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.lg,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
       itemCount: missed.length,

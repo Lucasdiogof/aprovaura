@@ -75,14 +75,22 @@ class _ThemeList extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final rows = appColumnRows(context, [
+      for (final summary in themes)
+        EssayThemeCard(
+          summary: summary,
+          strings: strings,
+          onTap: () => _open(context, summary),
+        ),
+    ]);
     return ListView.separated(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.md,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
-      itemCount: themes.length + 1,
+      itemCount: rows.length + 1,
       separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.md),
       itemBuilder: (context, index) {
         if (index == 0) {
@@ -94,12 +102,7 @@ class _ThemeList extends StatelessWidget {
             ),
           );
         }
-        final summary = themes[index - 1];
-        return EssayThemeCard(
-          summary: summary,
-          strings: strings,
-          onTap: () => _open(context, summary),
-        );
+        return rows[index - 1];
       },
     );
   }

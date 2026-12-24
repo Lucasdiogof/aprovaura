@@ -244,10 +244,10 @@ class _ResultBodyState extends State<_ResultBody> {
         ? ('', '')
         : _headlineFor(reaction);
     return ListView(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.lg,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
       children: [
@@ -321,39 +321,43 @@ class _ResultBodyState extends State<_ResultBody> {
                 // review (blanks never are -- they were never answered). This
                 // exam's own wrong questions, not the cross-topic "Revisar erros"
                 // (that one re-quizzes; this one only shows what happened).
-                AppButton(
-                  label: hasErrors
-                      ? t.reviewMockExamButton
-                      : t.anotherExamButton,
-                  onPressed: () => hasErrors
-                      ? Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) => MockExamReviewPage(
-                              mockExamId: result.mockExamId,
+                AppActionWidth(
+                  child: AppButton(
+                    label: hasErrors
+                        ? t.reviewMockExamButton
+                        : t.anotherExamButton,
+                    onPressed: () => hasErrors
+                        ? Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => MockExamReviewPage(
+                                mockExamId: result.mockExamId,
+                              ),
+                            ),
+                          )
+                        : Navigator.of(context).pushReplacement(
+                            MaterialPageRoute<void>(
+                              builder: (_) => const MockExamSetupPage(),
                             ),
                           ),
-                        )
-                      : Navigator.of(context).pushReplacement(
-                          MaterialPageRoute<void>(
-                            builder: (_) => const MockExamSetupPage(),
-                          ),
-                        ),
+                  ),
                 ),
                 if (hasErrors) ...[
                   const SizedBox(height: AppSpacing.sm),
-                  OutlinedButton(
-                    onPressed: () => Navigator.of(context).pushReplacement(
-                      MaterialPageRoute<void>(
-                        builder: (_) => const MockExamSetupPage(),
+                  AppActionWidth(
+                    child: OutlinedButton(
+                      onPressed: () => Navigator.of(context).pushReplacement(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const MockExamSetupPage(),
+                        ),
                       ),
-                    ),
-                    style: OutlinedButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(vertical: 14),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(AppRadius.md),
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(vertical: 14),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(AppRadius.md),
+                        ),
                       ),
+                      child: Text(t.anotherExamButton),
                     ),
-                    child: Text(t.anotherExamButton),
                   ),
                 ],
                 TextButton(

@@ -62,58 +62,53 @@ class SubjectSectionTabs extends StatelessWidget {
       SubjectSection.theory: t.tabTheory,
       SubjectSection.trails: t.tabTrails,
     };
-    final bar = Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 640),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 4),
-          child: Container(
-            padding: const EdgeInsets.all(3),
-            decoration: BoxDecoration(
-              color: colors.surface,
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: colors.border),
-            ),
-            // Todas as abas na mesma altura, mesmo com fonte grande.
-            child: IntrinsicHeight(
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  for (final (i, s) in sections.indexed)
-                    Expanded(
-                      child: Semantics(
-                        button: true,
-                        selected: s == selected,
-                        label: labels[s],
-                        excludeSemantics: true,
-                        // Sem isto o excludeSemantics descarta o toque do
-                        // InkWell e o leitor de tela não ativa a aba.
-                        onTap: () => onChanged(s),
-                        child: CallbackShortcuts(
-                          bindings: {
-                            const SingleActivator(
-                              LogicalKeyboardKey.arrowLeft,
-                            ): () =>
-                                _move(i - 1, forward: false),
-                            const SingleActivator(
-                              LogicalKeyboardKey.arrowRight,
-                            ): () =>
-                                _move(i + 1, forward: true),
-                          },
-                          child: LearningFocusRing(
-                            radius: 9,
-                            child: InkWell(
-                              borderRadius: BorderRadius.circular(9),
-                              onTap: () => onChanged(s),
-                              child: _tab(s, labels[s]!, colors),
-                            ),
-                          ),
+    final bar = Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 4),
+      child: Container(
+        padding: const EdgeInsets.all(3),
+        decoration: BoxDecoration(
+          color: colors.surface,
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(color: colors.border),
+        ),
+        // Todas as abas na mesma altura, mesmo com fonte grande.
+        child: IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (final (i, s) in sections.indexed)
+                Expanded(
+                  child: Semantics(
+                    button: true,
+                    selected: s == selected,
+                    label: labels[s],
+                    excludeSemantics: true,
+                    // Sem isto o excludeSemantics descarta o toque do
+                    // InkWell e o leitor de tela não ativa a aba.
+                    onTap: () => onChanged(s),
+                    child: CallbackShortcuts(
+                      bindings: {
+                        const SingleActivator(
+                          LogicalKeyboardKey.arrowLeft,
+                        ): () =>
+                            _move(i - 1, forward: false),
+                        const SingleActivator(
+                          LogicalKeyboardKey.arrowRight,
+                        ): () =>
+                            _move(i + 1, forward: true),
+                      },
+                      child: LearningFocusRing(
+                        radius: 9,
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(9),
+                          onTap: () => onChanged(s),
+                          child: _tab(s, labels[s]!, colors),
                         ),
                       ),
                     ),
-                ],
-              ),
-            ),
+                  ),
+                ),
+            ],
           ),
         ),
       ),

@@ -107,113 +107,98 @@ class _PrivacyPageState extends State<PrivacyPage> {
           Expanded(
             child: _loading
                 ? const Center(child: AppAuraLoader.large())
-                : Center(
-                    child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 640),
-                      child: ListView(
-                        padding: const EdgeInsets.all(
-                          AppSpacing.pageHorizontal,
+                : ListView(
+                    padding: const EdgeInsets.all(AppSpacing.pageHorizontal),
+                    children: [
+                      if (_failed)
+                        ListTile(
+                          leading: const Icon(Icons.wifi_off_rounded),
+                          title: Text(
+                            t(
+                              'Sem conexão. Toque para tentar de novo.',
+                              'No connection. Tap to retry.',
+                              'Sin conexión. Toca para reintentar.',
+                            ),
+                          ),
+                          onTap: _load,
                         ),
-                        children: [
-                          if (_failed)
-                            ListTile(
-                              leading: const Icon(Icons.wifi_off_rounded),
-                              title: Text(
-                                t(
-                                  'Sem conexão. Toque para tentar de novo.',
-                                  'No connection. Tap to retry.',
-                                  'Sin conexión. Toca para reintentar.',
-                                ),
-                              ),
-                              onTap: _load,
-                            ),
-                          ListTile(
-                            leading: const Icon(Icons.description_outlined),
-                            title: Text(
-                              t(
-                                'Termos de Uso',
-                                'Terms of Use',
-                                'Términos de Uso',
-                              ),
-                            ),
-                            onTap: () => openExternalLink(context, _termsUrl),
-                          ),
-                          ListTile(
-                            leading: const Icon(Icons.privacy_tip_outlined),
-                            title: Text(
-                              t(
-                                'Política de Privacidade',
-                                'Privacy Policy',
-                                'Política de Privacidad',
-                              ),
-                            ),
-                            onTap: () => openExternalLink(context, _privacyUrl),
-                          ),
-                          ListTile(
-                            leading: const Icon(Icons.copyright_outlined),
-                            title: Text(
-                              t(
-                                'Créditos e licenças',
-                                'Credits and licenses',
-                                'Créditos y licencias',
-                              ),
-                            ),
-                            onTap: () {
-                              registerContentLicenses();
-                              showLicensePage(
-                                context: context,
-                                applicationName: 'AprovAura',
-                              );
-                            },
-                          ),
-                          for (final d in _pending)
-                            Card(
-                              child: ListTile(
-                                leading: const Icon(Icons.info_outline),
-                                title: Text(
-                                  t(
-                                    'Nova versão: ${d['kind']} ${d['version']}',
-                                    'New version: ${d['kind']} ${d['version']}',
-                                    'Nueva versión: ${d['kind']} ${d['version']}',
-                                  ),
-                                ),
-                                subtitle: Text(
-                                  t(
-                                    'Leia o documento e aceite para continuar usando o app com a versão vigente.',
-                                    'Read the document and accept it to keep using the current version.',
-                                    'Lee el documento y acéptalo para seguir con la versión vigente.',
-                                  ),
-                                ),
-                                trailing: TextButton(
-                                  onPressed: _busy
-                                      ? null
-                                      : () => _act(
-                                          () => _db
-                                              .rpc<dynamic>(
-                                                'record_legal_acceptance',
-                                                params: {
-                                                  'p_kind': d['kind'],
-                                                  'p_version': d['version'],
-                                                  'p_platform':
-                                                      defaultTargetPlatform
-                                                          .name,
-                                                  'p_language':
-                                                      sl<LocaleCubit>()
-                                                          .state
-                                                          .legalCode,
-                                                },
-                                              )
-                                              .withRequestTimeout(),
-                                        ),
-                                  child: Text(
-                                    t('Aceitar', 'Accept', 'Aceptar'),
-                                  ),
-                                ),
-                              ),
-                            ),
-                        ],
+                      ListTile(
+                        leading: const Icon(Icons.description_outlined),
+                        title: Text(
+                          t('Termos de Uso', 'Terms of Use', 'Términos de Uso'),
+                        ),
+                        onTap: () => openExternalLink(context, _termsUrl),
                       ),
-                    ),
+                      ListTile(
+                        leading: const Icon(Icons.privacy_tip_outlined),
+                        title: Text(
+                          t(
+                            'Política de Privacidade',
+                            'Privacy Policy',
+                            'Política de Privacidad',
+                          ),
+                        ),
+                        onTap: () => openExternalLink(context, _privacyUrl),
+                      ),
+                      ListTile(
+                        leading: const Icon(Icons.copyright_outlined),
+                        title: Text(
+                          t(
+                            'Créditos e licenças',
+                            'Credits and licenses',
+                            'Créditos y licencias',
+                          ),
+                        ),
+                        onTap: () {
+                          registerContentLicenses();
+                          showLicensePage(
+                            context: context,
+                            applicationName: 'AprovAura',
+                          );
+                        },
+                      ),
+                      for (final d in _pending)
+                        Card(
+                          child: ListTile(
+                            leading: const Icon(Icons.info_outline),
+                            title: Text(
+                              t(
+                                'Nova versão: ${d['kind']} ${d['version']}',
+                                'New version: ${d['kind']} ${d['version']}',
+                                'Nueva versión: ${d['kind']} ${d['version']}',
+                              ),
+                            ),
+                            subtitle: Text(
+                              t(
+                                'Leia o documento e aceite para continuar usando o app com a versão vigente.',
+                                'Read the document and accept it to keep using the current version.',
+                                'Lee el documento y acéptalo para seguir con la versión vigente.',
+                              ),
+                            ),
+                            trailing: TextButton(
+                              onPressed: _busy
+                                  ? null
+                                  : () => _act(
+                                      () => _db
+                                          .rpc<dynamic>(
+                                            'record_legal_acceptance',
+                                            params: {
+                                              'p_kind': d['kind'],
+                                              'p_version': d['version'],
+                                              'p_platform':
+                                                  defaultTargetPlatform.name,
+                                              'p_language': sl<LocaleCubit>()
+                                                  .state
+                                                  .legalCode,
+                                            },
+                                          )
+                                          .withRequestTimeout(),
+                                    ),
+                              child: Text(t('Aceitar', 'Accept', 'Aceptar')),
+                            ),
+                          ),
+                        ),
+                    ],
                   ),
           ),
         ],

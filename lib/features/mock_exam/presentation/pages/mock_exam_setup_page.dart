@@ -131,10 +131,10 @@ class _MockExamSetupView extends StatelessWidget {
                     onRetry: cubit.load,
                   ),
                   MockExamSetupStatus.ready => ListView(
-                    padding: EdgeInsets.fromLTRB(
-                      appHorizontalPadding(context),
+                    padding: const EdgeInsets.fromLTRB(
+                      AppSpacing.pageHorizontal,
                       AppSpacing.lg,
-                      appHorizontalPadding(context),
+                      AppSpacing.pageHorizontal,
                       AppSpacing.xxl,
                     ),
                     children: [
@@ -143,20 +143,20 @@ class _MockExamSetupView extends StatelessWidget {
                         style: TextStyle(color: context.colors.textSecondary),
                       ),
                       const SizedBox(height: AppSpacing.lg),
-                      for (final subject in state.subjects) ...[
-                        MockExamSubjectTile(
-                          key: ValueKey(subject),
-                          subject: subject,
-                          state: state,
-                          language: language,
-                          onToggle: () => cubit.toggleSubject(subject),
-                          onDifficultyChanged: (difficulty) =>
-                              cubit.setDifficulty(subject, difficulty),
-                          onIncrease: () => cubit.increase(subject),
-                          onDecrease: () => cubit.decrease(subject),
-                        ),
-                        const SizedBox(height: AppSpacing.sm),
-                      ],
+                      for (final row in appColumnRows(context, [
+                        for (final subject in state.subjects)
+                          MockExamSubjectTile(
+                            key: ValueKey(subject),
+                            subject: subject,
+                            state: state,
+                            language: language,
+                            onToggle: () => cubit.toggleSubject(subject),
+                            onDifficultyChanged: (difficulty) =>
+                                cubit.setDifficulty(subject, difficulty),
+                            onIncrease: () => cubit.increase(subject),
+                            onDecrease: () => cubit.decrease(subject),
+                          ),
+                      ])) ...[row, const SizedBox(height: AppSpacing.sm)],
                     ],
                   ),
                 },
@@ -199,10 +199,10 @@ class _SummaryBar extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: EdgeInsets.fromLTRB(
-            appHorizontalPadding(context),
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.pageHorizontal,
             AppSpacing.md,
-            appHorizontalPadding(context),
+            AppSpacing.pageHorizontal,
             AppSpacing.md,
           ),
           child: Column(
@@ -241,10 +241,12 @@ class _SummaryBar extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: AppSpacing.sm),
-              AppButton(
-                label: strings.startButton,
-                isLoading: state.isSubmitting,
-                onPressed: state.canStart ? onStart : null,
+              AppActionWidth(
+                child: AppButton(
+                  label: strings.startButton,
+                  isLoading: state.isSubmitting,
+                  onPressed: state.canStart ? onStart : null,
+                ),
               ),
             ],
           ),

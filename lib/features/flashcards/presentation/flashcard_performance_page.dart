@@ -1,6 +1,7 @@
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/flashcards/domain/flashcard_sm2.dart';
 import 'package:aura/features/flashcards/domain/flashcard_summary.dart';
 import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
@@ -124,8 +125,8 @@ class _PerformanceState extends State<FlashcardPerformancePage> {
                 final studied = n('studied');
                 final activeDays = d.days.where((x) => x > 0).length;
                 return ListView(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: appHorizontalPadding(context),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpacing.pageHorizontal,
                     vertical: 16,
                   ),
                   children: [
@@ -156,37 +157,39 @@ class _PerformanceState extends State<FlashcardPerformancePage> {
                     ] else ...[
                       const SizedBox(height: 20),
                       _Heading(t.progressBySubject),
-                      for (final s in subjects)
-                        Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 7),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                children: [
-                                  Expanded(
-                                    child: Text(
-                                      subjectFromKey(s.subject).label(lang),
-                                      style: TextStyle(
-                                        fontWeight: FontWeight.w600,
-                                        color: c.textPrimary,
+                      ...appColumnRows(context, gap: AppSpacing.xl, [
+                        for (final s in subjects)
+                          Padding(
+                            padding: const EdgeInsets.symmetric(vertical: 7),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        subjectFromKey(s.subject).label(lang),
+                                        style: TextStyle(
+                                          fontWeight: FontWeight.w600,
+                                          color: c.textPrimary,
+                                        ),
                                       ),
                                     ),
-                                  ),
-                                  Text(
-                                    '${s.studied}/${s.total}',
-                                    style: TextStyle(
-                                      fontSize: 13,
-                                      color: c.textSecondary,
+                                    Text(
+                                      '${s.studied}/${s.total}',
+                                      style: TextStyle(
+                                        fontSize: 13,
+                                        color: c.textSecondary,
+                                      ),
                                     ),
-                                  ),
-                                ],
-                              ),
-                              const SizedBox(height: 6),
-                              FcProgressBar(s.studied / s.total, height: 5),
-                            ],
+                                  ],
+                                ),
+                                const SizedBox(height: 6),
+                                FcProgressBar(s.studied / s.total, height: 5),
+                              ],
+                            ),
                           ),
-                        ),
+                      ]),
                     ],
                     if (d.complete && activeDays >= 2) ...[
                       const SizedBox(height: 20),
@@ -254,14 +257,20 @@ class _Grid extends StatelessWidget {
   final List<Widget> children;
   @override
   Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, box) => Wrap(
-      spacing: 10,
-      runSpacing: 10,
-      children: [
-        for (final c in children)
-          SizedBox(width: (box.maxWidth - 10) / 2, child: c),
-      ],
-    ),
+    builder: (context, box) {
+      final columns = box.maxWidth >= 640 ? children.length : 2;
+      return Wrap(
+        spacing: 10,
+        runSpacing: 10,
+        children: [
+          for (final c in children)
+            SizedBox(
+              width: (box.maxWidth - 10 * (columns - 1)) / columns,
+              child: c,
+            ),
+        ],
+      );
+    },
   );
 }
 

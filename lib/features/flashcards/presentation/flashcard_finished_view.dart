@@ -7,6 +7,7 @@ import 'package:aura/features/flashcards/presentation/flashcard_session_cubit.da
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 
 /// Resultado da sessão: só números da própria sessão.
 class FlashcardFinishedView extends StatelessWidget {
@@ -37,8 +38,8 @@ class FlashcardFinishedView extends StatelessWidget {
     };
     final top = s.grades.values.fold(0, math.max);
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(
-        horizontal: appHorizontalPadding(context),
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.pageHorizontal,
         vertical: 16,
       ),
       child: Column(
@@ -163,15 +164,22 @@ class FlashcardFinishedView extends StatelessWidget {
           ),
           const SizedBox(height: 20),
           if (state.canContinue == true) ...[
-            AppButton(label: t.continueStudying, onPressed: onContinue),
+            AppActionWidth(
+              child: AppButton(
+                label: t.continueStudying,
+                onPressed: onContinue,
+              ),
+            ),
             const SizedBox(height: 8),
           ],
-          OutlinedButton(
-            onPressed: onBack,
-            style: OutlinedButton.styleFrom(
-              minimumSize: const Size.fromHeight(50),
+          AppActionWidth(
+            child: OutlinedButton(
+              onPressed: onBack,
+              style: OutlinedButton.styleFrom(
+                minimumSize: const Size.fromHeight(50),
+              ),
+              child: Text(t.backToSubject),
             ),
-            child: Text(t.backToSubject),
           ),
         ],
       ),

@@ -75,11 +75,6 @@ class TrailsListView extends StatelessWidget {
     // Mesma margem do Início e do Praticar: a lista ocupa a largura toda e as
     // colunas evitam cartões esticados em telas largas.
     const pad = AppSpacing.pageHorizontal;
-    final columns = (MediaQuery.sizeOf(context).width / 480).floor().clamp(
-      1,
-      3,
-    );
-
     Widget card(LearningTrackSummary track) => TrailCard(
       track: track,
       language: language,
@@ -87,57 +82,41 @@ class TrailsListView extends StatelessWidget {
       onTap: () => onOpen(track),
     );
 
-    Widget section(String title, List<LearningTrackSummary> items) =>
-        SliverMainAxisGroup(
-          slivers: [
-            SliverToBoxAdapter(
-              child: Semantics(
-                header: true,
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                    pad,
-                    AppSpacing.xl,
-                    pad,
-                    AppSpacing.sm,
-                  ),
-                  child: Text(
-                    title,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      fontWeight: FontWeight.w700,
-                      color: context.colors.textPrimary,
-                    ),
+    Widget section(String title, List<LearningTrackSummary> items) {
+      final rows = appColumnRows(context, items.map(card).toList());
+      return SliverMainAxisGroup(
+        slivers: [
+          SliverToBoxAdapter(
+            child: Semantics(
+              header: true,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  pad,
+                  AppSpacing.xl,
+                  pad,
+                  AppSpacing.sm,
+                ),
+                child: Text(
+                  title,
+                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                    fontWeight: FontWeight.w700,
+                    color: context.colors.textPrimary,
                   ),
                 ),
               ),
             ),
-            SliverPadding(
-              padding: const EdgeInsets.symmetric(horizontal: pad),
-              sliver: SliverList.separated(
-                itemCount: (items.length / columns).ceil(),
-                separatorBuilder: (_, _) =>
-                    const SizedBox(height: AppSpacing.md),
-                itemBuilder: (_, row) {
-                  if (columns == 1) return card(items[row]);
-                  final first = row * columns;
-                  return IntrinsicHeight(
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      spacing: AppSpacing.md,
-                      children: [
-                        for (var i = first; i < first + columns; i++)
-                          Expanded(
-                            child: i < items.length
-                                ? card(items[i])
-                                : const SizedBox.shrink(),
-                          ),
-                      ],
-                    ),
-                  );
-                },
-              ),
+          ),
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: pad),
+            sliver: SliverList.separated(
+              itemCount: rows.length,
+              separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.md),
+              itemBuilder: (_, i) => rows[i],
             ),
-          ],
-        );
+          ),
+        ],
+      );
+    }
 
     return CustomScrollView(
       slivers: [

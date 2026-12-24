@@ -336,10 +336,10 @@ class _QuestionView extends StatelessWidget {
     return Column(
       children: [
         Container(
-          padding: EdgeInsets.fromLTRB(
-            appHorizontalPadding(context),
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.pageHorizontal,
             AppSpacing.lg,
-            appHorizontalPadding(context),
+            AppSpacing.pageHorizontal,
             AppSpacing.lg,
           ),
           decoration: BoxDecoration(
@@ -401,10 +401,10 @@ class _QuestionView extends StatelessWidget {
         Expanded(
           child: SingleChildScrollView(
             key: ValueKey(item.position),
-            padding: EdgeInsets.fromLTRB(
-              appHorizontalPadding(context),
+            padding: const EdgeInsets.fromLTRB(
+              AppSpacing.pageHorizontal,
               AppSpacing.xl,
-              appHorizontalPadding(context),
+              AppSpacing.pageHorizontal,
               AppSpacing.xl,
             ),
             child: Column(
@@ -444,46 +444,48 @@ class _QuestionView extends StatelessWidget {
           child: SafeArea(
             top: false,
             child: Padding(
-              padding: EdgeInsets.fromLTRB(
-                appHorizontalPadding(context),
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.pageHorizontal,
                 AppSpacing.md,
-                appHorizontalPadding(context),
+                AppSpacing.pageHorizontal,
                 AppSpacing.md,
               ),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: OutlinedButton.icon(
-                      onPressed: state.isFirst || state.isBusy
-                          ? null
-                          : cubit.previous,
-                      icon: const Icon(Icons.chevron_left_rounded),
-                      label: Text(strings.previousButton),
-                      // Same height as the filled button next to it, so the
-                      // footer reads as one pair of equal buttons.
-                      style: OutlinedButton.styleFrom(
-                        minimumSize: const Size.fromHeight(52),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(AppRadius.md),
+              child: AppActionWidth(
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: OutlinedButton.icon(
+                        onPressed: state.isFirst || state.isBusy
+                            ? null
+                            : cubit.previous,
+                        icon: const Icon(Icons.chevron_left_rounded),
+                        label: Text(strings.previousButton),
+                        // Same height as the filled button next to it, so the
+                        // footer reads as one pair of equal buttons.
+                        style: OutlinedButton.styleFrom(
+                          minimumSize: const Size.fromHeight(52),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(AppRadius.md),
+                          ),
                         ),
                       ),
                     ),
-                  ),
-                  const SizedBox(width: AppSpacing.md),
-                  Expanded(
-                    child: AppButton(
-                      label: state.isLast
-                          ? strings.submitShortButton
-                          : strings.nextButton,
-                      // Nothing to move on to until this one is answered.
-                      onPressed: state.isBusy || selected == null
-                          ? null
-                          : state.isLast
-                          ? onSubmit
-                          : cubit.next,
+                    const SizedBox(width: AppSpacing.md),
+                    Expanded(
+                      child: AppButton(
+                        label: state.isLast
+                            ? strings.submitShortButton
+                            : strings.nextButton,
+                        // Nothing to move on to until this one is answered.
+                        onPressed: state.isBusy || selected == null
+                            ? null
+                            : state.isLast
+                            ? onSubmit
+                            : cubit.next,
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),

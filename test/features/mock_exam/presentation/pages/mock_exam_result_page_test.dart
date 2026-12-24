@@ -396,7 +396,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('tablet: content stays at a readable width', (tester) async {
+  testWidgets('tablet: content spans the window', (tester) async {
     tester.view.physicalSize = const Size(1024, 1400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -405,6 +405,6 @@ void main() {
 
     final bars = find.byType(LinearProgressIndicator);
     expect(bars, findsWidgets);
-    expect(tester.getSize(bars.first).width, lessThanOrEqualTo(640));
+    expect(tester.getSize(bars.first).width, greaterThan(640));
   });
 }

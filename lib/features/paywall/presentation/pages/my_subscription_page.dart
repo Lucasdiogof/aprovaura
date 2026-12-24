@@ -5,6 +5,7 @@ import 'package:aura/features/paywall/presentation/widgets/how_it_works_sheet.da
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -207,8 +208,7 @@ class _ViewState extends State<_View> {
                   AppSpacing.pageHorizontal,
                   AppSpacing.lg,
                 ),
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 640),
+                child: AppActionWidth(
                   child: AuraGlowButton(
                     label: t(
                       'Gerenciar assinatura',
@@ -234,242 +234,238 @@ class _ViewState extends State<_View> {
                 context.canPop() ? context.pop() : context.go('/home'),
           ),
           Expanded(
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 640),
-                child: ListView(
-                  padding: const EdgeInsets.all(AppSpacing.pageHorizontal),
-                  children: [
-                    // Status geral.
-                    if (st.enforced)
-                      PaywallCard(
-                        highlighted: st.allowed,
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              st.allowed
-                                  ? t(
-                                      'Premium ativo',
-                                      'Premium active',
-                                      'Premium activo',
-                                    )
-                                  : t(
-                                      'Sem Premium ativo',
-                                      'No active Premium',
-                                      'Sin Premium activo',
-                                    ),
-                              style: TextStyle(
-                                fontSize: 18,
-                                fontWeight: FontWeight.w800,
-                                color: context.colors.textPrimary,
-                              ),
-                            ),
-                            if (st.enforced &&
-                                st.allowed &&
-                                st.accessUntil != null &&
-                                !st.indefinite)
-                              _row(
-                                context,
-                                t('Acesso até', 'Access until', 'Acceso hasta'),
-                                t.dateTime(st.accessUntil),
-                              ),
-                            if (st.enforced && st.allowed && st.indefinite)
-                              _row(
-                                context,
-                                t('Validade', 'Validity', 'Vigencia'),
-                                t(
-                                  'Sem data de término',
-                                  'No end date',
-                                  'Sin fecha de fin',
+            child: ListView(
+              padding: const EdgeInsets.all(AppSpacing.pageHorizontal),
+              children: [
+                // Status geral.
+                if (st.enforced)
+                  PaywallCard(
+                    highlighted: st.allowed,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          st.allowed
+                              ? t(
+                                  'Premium ativo',
+                                  'Premium active',
+                                  'Premium activo',
+                                )
+                              : t(
+                                  'Sem Premium ativo',
+                                  'No active Premium',
+                                  'Sin Premium activo',
                                 ),
-                              ),
-                            if (st.fromOfflineGrant)
-                              Padding(
-                                padding: const EdgeInsets.only(top: 6),
-                                child: Text(
-                                  t(
-                                    'Você está offline: mostrando a última autorização verificada.',
-                                    'You are offline: showing the last verified authorization.',
-                                    'Estás sin conexión: mostrando la última autorización verificada.',
-                                  ),
-                                  style: TextStyle(
-                                    fontSize: 12,
-                                    color: context.colors.textSecondary,
-                                  ),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                    if (st.enforced &&
-                        st.allowed &&
-                        st.trialOnly &&
-                        st.accessUntil != null) ...[
-                      const SizedBox(height: AppSpacing.md),
-                      TrialSummaryCard(status: st),
-                    ],
-                    for (final w in origins) ...[
-                      const SizedBox(height: AppSpacing.md),
-                      w,
-                    ],
-                    for (final sub in live) ...[
-                      const SizedBox(height: AppSpacing.md),
-                      _SubscriptionCard(
-                        t: t,
-                        sub: sub,
-                        here: here,
-                        stateLabel: _stateLabel(t, sub.state),
-                        plan: _plan(t, sub.plan),
-                        row: _row,
-                        cancelling: _busy == 'cancel',
-                        onCancelCard: _busy != null
-                            ? null
-                            : () => unawaited(_confirmCancel(context, pay, t)),
-                      ),
-                    ],
-                    if (live.length > 1)
-                      Padding(
-                        padding: const EdgeInsets.only(top: AppSpacing.sm),
-                        child: Text(
-                          t(
-                            'Você tem mais de uma fonte de acesso. Elas não se cancelam: o acesso vale enquanto qualquer uma estiver vigente.',
-                            'You have more than one source of access. They do not cancel each other: access holds while any one is active.',
-                            'Tienes más de una fuente de acceso. No se cancelan entre sí: el acceso vale mientras alguna esté vigente.',
-                          ),
                           style: TextStyle(
-                            fontSize: 12,
-                            color: context.colors.textSecondary,
+                            fontSize: 18,
+                            fontWeight: FontWeight.w800,
+                            color: context.colors.textPrimary,
                           ),
                         ),
-                      ),
-                    if (live.isEmpty && !st.isStaff) ...[
-                      const SizedBox(height: AppSpacing.lg),
-                      AppButton(
-                        label: t('Ver planos', 'See plans', 'Ver planes'),
-                        onPressed: () => context.push('/assinatura'),
-                      ),
-                    ],
-                    if (here != PayProvider.mercadopago)
-                      TextButton(
-                        onPressed: _busy != null
-                            ? null
-                            : () => unawaited(_restore(context, pay, t)),
-                        style: TextButton.styleFrom(
-                          disabledForegroundColor: context.colors.textSecondary,
-                        ),
-                        child: _busy == 'restore'
-                            ? LoadingLabel(
-                                t('Restaurando…', 'Restoring…', 'Restaurando…'),
-                              )
-                            : Text(
-                                t(
-                                  'Restaurar compras',
-                                  'Restore purchases',
-                                  'Restaurar compras',
-                                ),
-                              ),
-                      ),
-                    if (s.restoreEmpty)
-                      Text(
-                        t(
-                          'Nenhuma compra encontrada para restaurar.',
-                          'No purchases found to restore.',
-                          'No se encontraron compras para restaurar.',
-                        ),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: context.colors.textSecondary,
-                        ),
-                      ),
-                    // Sem pagamentos a seção some; em erro mostra mensagem e "Tentar de novo".
-                    FutureBuilder(
-                      future: _history,
-                      builder: (context, snap) {
-                        final r = snap.data;
-                        if (r is Error<List<PaymentRecord>>) {
-                          return Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              const SizedBox(height: AppSpacing.xl),
-                              Text(
-                                t(
-                                  'Histórico de pagamentos',
-                                  'Payment history',
-                                  'Historial de pagos',
-                                ),
-                                style: Theme.of(context).textTheme.titleMedium
-                                    ?.copyWith(fontWeight: FontWeight.w700),
-                              ),
-                              const SizedBox(height: AppSpacing.sm),
-                              Text(
-                                t(
-                                  'Não foi possível carregar o histórico.',
-                                  'Could not load the history.',
-                                  'No se pudo cargar el historial.',
-                                ),
-                                style: TextStyle(
-                                  fontSize: 13,
-                                  color: context.colors.textSecondary,
-                                ),
-                              ),
-                              TextButton(
-                                onPressed: () => setState(
-                                  () => _history = sl<PaymentsRepository>()
-                                      .history(),
-                                ),
-                                child: Text(
-                                  t(
-                                    'Tentar de novo',
-                                    'Try again',
-                                    'Intentar de nuevo',
-                                  ),
-                                ),
-                              ),
-                            ],
-                          );
-                        }
-                        if (r is! Success<List<PaymentRecord>> ||
-                            r.data.isEmpty) {
-                          return const SizedBox.shrink();
-                        }
-                        final items = r.data;
-                        return Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            const SizedBox(height: AppSpacing.xl),
-                            Text(
-                              t(
-                                'Histórico de pagamentos',
-                                'Payment history',
-                                'Historial de pagos',
-                              ),
-                              style: Theme.of(context).textTheme.titleMedium
-                                  ?.copyWith(fontWeight: FontWeight.w700),
+                        if (st.enforced &&
+                            st.allowed &&
+                            st.accessUntil != null &&
+                            !st.indefinite)
+                          _row(
+                            context,
+                            t('Acesso até', 'Access until', 'Acceso hasta'),
+                            t.dateTime(st.accessUntil),
+                          ),
+                        if (st.enforced && st.allowed && st.indefinite)
+                          _row(
+                            context,
+                            t('Validade', 'Validity', 'Vigencia'),
+                            t(
+                              'Sem data de término',
+                              'No end date',
+                              'Sin fecha de fin',
                             ),
-                            const SizedBox(height: AppSpacing.sm),
-                            for (final p in items)
-                              ListTile(
-                                contentPadding: EdgeInsets.zero,
-                                title: Text(
-                                  '${_plan(t, p.plan)} · ${t.money(p.amountCents)}',
-                                ),
-                                subtitle: Text(
-                                  '${t.date(p.paidAt)} · ${providerName(t, p.provider)}',
-                                ),
-                                trailing: Text(
-                                  _payStatus(t, p.status),
-                                  style: const TextStyle(fontSize: 12),
-                                ),
+                          ),
+                        if (st.fromOfflineGrant)
+                          Padding(
+                            padding: const EdgeInsets.only(top: 6),
+                            child: Text(
+                              t(
+                                'Você está offline: mostrando a última autorização verificada.',
+                                'You are offline: showing the last verified authorization.',
+                                'Estás sin conexión: mostrando la última autorización verificada.',
                               ),
-                          ],
-                        );
-                      },
+                              style: TextStyle(
+                                fontSize: 12,
+                                color: context.colors.textSecondary,
+                              ),
+                            ),
+                          ),
+                      ],
                     ),
-                  ],
+                  ),
+                if (st.enforced &&
+                    st.allowed &&
+                    st.trialOnly &&
+                    st.accessUntil != null) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  TrialSummaryCard(status: st),
+                ],
+                for (final w in origins) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  w,
+                ],
+                for (final sub in live) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  _SubscriptionCard(
+                    t: t,
+                    sub: sub,
+                    here: here,
+                    stateLabel: _stateLabel(t, sub.state),
+                    plan: _plan(t, sub.plan),
+                    row: _row,
+                    cancelling: _busy == 'cancel',
+                    onCancelCard: _busy != null
+                        ? null
+                        : () => unawaited(_confirmCancel(context, pay, t)),
+                  ),
+                ],
+                if (live.length > 1)
+                  Padding(
+                    padding: const EdgeInsets.only(top: AppSpacing.sm),
+                    child: Text(
+                      t(
+                        'Você tem mais de uma fonte de acesso. Elas não se cancelam: o acesso vale enquanto qualquer uma estiver vigente.',
+                        'You have more than one source of access. They do not cancel each other: access holds while any one is active.',
+                        'Tienes más de una fuente de acceso. No se cancelan entre sí: el acceso vale mientras alguna esté vigente.',
+                      ),
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: context.colors.textSecondary,
+                      ),
+                    ),
+                  ),
+                if (live.isEmpty && !st.isStaff) ...[
+                  const SizedBox(height: AppSpacing.lg),
+                  AppActionWidth(
+                    child: AppButton(
+                      label: t('Ver planos', 'See plans', 'Ver planes'),
+                      onPressed: () => context.push('/assinatura'),
+                    ),
+                  ),
+                ],
+                if (here != PayProvider.mercadopago)
+                  TextButton(
+                    onPressed: _busy != null
+                        ? null
+                        : () => unawaited(_restore(context, pay, t)),
+                    style: TextButton.styleFrom(
+                      disabledForegroundColor: context.colors.textSecondary,
+                    ),
+                    child: _busy == 'restore'
+                        ? LoadingLabel(
+                            t('Restaurando…', 'Restoring…', 'Restaurando…'),
+                          )
+                        : Text(
+                            t(
+                              'Restaurar compras',
+                              'Restore purchases',
+                              'Restaurar compras',
+                            ),
+                          ),
+                  ),
+                if (s.restoreEmpty)
+                  Text(
+                    t(
+                      'Nenhuma compra encontrada para restaurar.',
+                      'No purchases found to restore.',
+                      'No se encontraron compras para restaurar.',
+                    ),
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: context.colors.textSecondary,
+                    ),
+                  ),
+                // Sem pagamentos a seção some; em erro mostra mensagem e "Tentar de novo".
+                FutureBuilder(
+                  future: _history,
+                  builder: (context, snap) {
+                    final r = snap.data;
+                    if (r is Error<List<PaymentRecord>>) {
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const SizedBox(height: AppSpacing.xl),
+                          Text(
+                            t(
+                              'Histórico de pagamentos',
+                              'Payment history',
+                              'Historial de pagos',
+                            ),
+                            style: Theme.of(context).textTheme.titleMedium
+                                ?.copyWith(fontWeight: FontWeight.w700),
+                          ),
+                          const SizedBox(height: AppSpacing.sm),
+                          Text(
+                            t(
+                              'Não foi possível carregar o histórico.',
+                              'Could not load the history.',
+                              'No se pudo cargar el historial.',
+                            ),
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: context.colors.textSecondary,
+                            ),
+                          ),
+                          TextButton(
+                            onPressed: () => setState(
+                              () =>
+                                  _history = sl<PaymentsRepository>().history(),
+                            ),
+                            child: Text(
+                              t(
+                                'Tentar de novo',
+                                'Try again',
+                                'Intentar de nuevo',
+                              ),
+                            ),
+                          ),
+                        ],
+                      );
+                    }
+                    if (r is! Success<List<PaymentRecord>> || r.data.isEmpty) {
+                      return const SizedBox.shrink();
+                    }
+                    final items = r.data;
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const SizedBox(height: AppSpacing.xl),
+                        Text(
+                          t(
+                            'Histórico de pagamentos',
+                            'Payment history',
+                            'Historial de pagos',
+                          ),
+                          style: Theme.of(context).textTheme.titleMedium
+                              ?.copyWith(fontWeight: FontWeight.w700),
+                        ),
+                        const SizedBox(height: AppSpacing.sm),
+                        for (final p in items)
+                          ListTile(
+                            contentPadding: EdgeInsets.zero,
+                            title: Text(
+                              '${_plan(t, p.plan)} · ${t.money(p.amountCents)}',
+                            ),
+                            subtitle: Text(
+                              '${t.date(p.paidAt)} · ${providerName(t, p.provider)}',
+                            ),
+                            trailing: Text(
+                              _payStatus(t, p.status),
+                              style: const TextStyle(fontSize: 12),
+                            ),
+                          ),
+                      ],
+                    );
+                  },
                 ),
-              ),
+              ],
             ),
           ),
         ],

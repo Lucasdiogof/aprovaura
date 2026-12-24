@@ -64,10 +64,10 @@ class TrailDetailView extends StatelessWidget {
         .toList();
 
     return ListView(
-      padding: EdgeInsets.fromLTRB(
-        appHorizontalPadding(context),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal,
         AppSpacing.lg,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         AppSpacing.xxl,
       ),
       children: [
@@ -156,12 +156,14 @@ class TrailDetailView extends StatelessWidget {
         ],
         if (!finished) ...[
           const SizedBox(height: AppSpacing.lg),
-          AppButton(
-            label: s.enrolled || s.completedSteps > 0
-                ? t.continueLabel
-                : t.start,
-            isLoading: busy,
-            onPressed: next == null ? null : onPrimary,
+          AppActionWidth(
+            child: AppButton(
+              label: s.enrolled || s.completedSteps > 0
+                  ? t.continueLabel
+                  : t.start,
+              isLoading: busy,
+              onPressed: next == null ? null : onPrimary,
+            ),
           ),
         ],
         if (detail.objectives.isNotEmpty) ...[

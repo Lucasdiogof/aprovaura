@@ -1,5 +1,6 @@
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/domain/subject_area.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
@@ -87,8 +88,8 @@ class _FlashcardCategoryPageState extends State<FlashcardCategoryPage> {
                 }
                 final headers = groups.length > 1 || groups.first.$1 != null;
                 return ListView(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: appHorizontalPadding(context),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpacing.pageHorizontal,
                     vertical: 16,
                   ),
                   children: [
@@ -133,27 +134,30 @@ class _FlashcardCategoryPageState extends State<FlashcardCategoryPage> {
                             ),
                           ),
                         ),
-                      for (final x in xs)
-                        FcRow(
-                          icon: subjectFromKey(x.subject).icon,
-                          title: labelOf(x),
-                          subtitle: t.cardsAndStudied(x.total, x.studied),
-                          progress: x.total == 0 ? 0 : x.studied / x.total,
-                          onTap: () => Navigator.of(context).push(
-                            MaterialPageRoute<void>(
-                              settings: RouteSettings(
-                                name: 'flashcards/${cat.dbValue}/${x.subject}',
-                              ),
-                              builder: (_) => BlocProvider.value(
-                                value: context.read<FlashcardHubCubit>(),
-                                child: FlashcardSubjectPage(
-                                  category: cat,
-                                  subject: x.subject,
+                      ...appColumnRows(context, gap: AppSpacing.xl, [
+                        for (final x in xs)
+                          FcRow(
+                            icon: subjectFromKey(x.subject).icon,
+                            title: labelOf(x),
+                            subtitle: t.cardsAndStudied(x.total, x.studied),
+                            progress: x.total == 0 ? 0 : x.studied / x.total,
+                            onTap: () => Navigator.of(context).push(
+                              MaterialPageRoute<void>(
+                                settings: RouteSettings(
+                                  name:
+                                      'flashcards/${cat.dbValue}/${x.subject}',
+                                ),
+                                builder: (_) => BlocProvider.value(
+                                  value: context.read<FlashcardHubCubit>(),
+                                  child: FlashcardSubjectPage(
+                                    category: cat,
+                                    subject: x.subject,
+                                  ),
                                 ),
                               ),
                             ),
                           ),
-                        ),
+                      ]),
                     ],
                   ],
                 );
@@ -203,8 +207,8 @@ class FlashcardSubjectPage extends StatelessWidget {
                 final topics = [...x.topics]
                   ..sort((a, b) => a.nodeTitle.compareTo(b.nodeTitle));
                 return ListView(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: appHorizontalPadding(context),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpacing.pageHorizontal,
                     vertical: 16,
                   ),
                   children: [
@@ -247,16 +251,18 @@ class FlashcardSubjectPage extends StatelessWidget {
                             ),
                           ),
                           const SizedBox(height: 14),
-                          AppButton(
-                            label: t.studySubject,
-                            onPressed: () => FlashcardStart.run(
-                              context,
-                              hub,
-                              base: FlashcardScope(
-                                subject: subject,
-                                category: category.dbValue,
+                          AppActionWidth(
+                            child: AppButton(
+                              label: t.studySubject,
+                              onPressed: () => FlashcardStart.run(
+                                context,
+                                hub,
+                                base: FlashcardScope(
+                                  subject: subject,
+                                  category: category.dbValue,
+                                ),
+                                title: label,
                               ),
-                              title: label,
                             ),
                           ),
                         ],
@@ -272,26 +278,28 @@ class FlashcardSubjectPage extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 4),
-                    for (final topic in topics)
-                      FcRow(
-                        icon: Icons.style_outlined,
-                        title: topic.nodeTitle,
-                        subtitle: t.studiedOf(topic.studied, topic.total),
-                        progress: topic.total == 0
-                            ? 0
-                            : topic.studied / topic.total,
-                        onTap: () => FlashcardStart.run(
-                          context,
-                          hub,
-                          base: FlashcardScope(
-                            nodeId: topic.nodeId,
-                            subject: subject,
-                            category: category.dbValue,
-                          ),
+                    ...appColumnRows(context, gap: AppSpacing.xl, [
+                      for (final topic in topics)
+                        FcRow(
+                          icon: Icons.style_outlined,
                           title: topic.nodeTitle,
-                          subtitle: label,
+                          subtitle: t.studiedOf(topic.studied, topic.total),
+                          progress: topic.total == 0
+                              ? 0
+                              : topic.studied / topic.total,
+                          onTap: () => FlashcardStart.run(
+                            context,
+                            hub,
+                            base: FlashcardScope(
+                              nodeId: topic.nodeId,
+                              subject: subject,
+                              category: category.dbValue,
+                            ),
+                            title: topic.nodeTitle,
+                            subtitle: label,
+                          ),
                         ),
-                      ),
+                    ]),
                   ],
                 );
               },

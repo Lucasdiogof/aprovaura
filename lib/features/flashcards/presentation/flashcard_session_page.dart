@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
@@ -18,6 +16,7 @@ import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 
 /// Requires a route-scoped FlashcardSessionCubit and the existing LocaleCubit.
 class FlashcardSessionPage extends StatelessWidget {
@@ -191,10 +190,10 @@ class _Header extends StatelessWidget {
     final subject = subjectFromKey(card.subject).label(lang);
     final topic = page.topics[card.nodeId] ?? page.title;
     return Padding(
-      padding: EdgeInsets.fromLTRB(
-        math.max(8, appHorizontalPadding(context) - 8),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pageHorizontal - 8,
         4,
-        appHorizontalPadding(context),
+        AppSpacing.pageHorizontal,
         8,
       ),
       child: Column(
@@ -274,13 +273,13 @@ class _Deck extends StatelessWidget {
     final colors = context.colors;
     final card = state.card;
     final now = DateTime.now().toUtc();
-    final pad = appHorizontalPadding(context);
+    const pad = AppSpacing.pageHorizontal;
     return Column(
       children: [
         Expanded(
           child: LayoutBuilder(
             builder: (context, box) => SingleChildScrollView(
-              padding: EdgeInsets.symmetric(horizontal: pad, vertical: 8),
+              padding: const EdgeInsets.symmetric(horizontal: pad, vertical: 8),
               child: Container(
                 width: double.infinity,
                 constraints: BoxConstraints(minHeight: box.maxHeight - 16),
@@ -401,71 +400,74 @@ class _Deck extends StatelessWidget {
             ),
           ),
         Padding(
-          padding: EdgeInsets.fromLTRB(pad, 12, pad, 12),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              if (!state.revealed) ...[
-                AppButton(label: t.reveal, onPressed: onReveal),
-                const SizedBox(height: 8),
-                Text(
-                  t.tryRecall,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(fontSize: 13, color: colors.textSecondary),
-                ),
-              ] else ...[
-                LayoutBuilder(
-                  builder: (context, box) {
-                    final tall =
-                        MediaQuery.textScalerOf(context).scale(10) > 13 ||
-                        box.maxWidth < 300;
-                    final w = tall ? box.maxWidth : (box.maxWidth - 8) / 2;
-                    return Wrap(
-                      spacing: 8,
-                      runSpacing: 8,
-                      children: [
-                        for (final g in FlashcardGrade.values)
-                          SizedBox(
-                            width: w,
-                            child: _GradeButton(
-                              grade: g,
-                              label: t.grade(g),
-                              interval: t.interval(
-                                FlashcardSm2.review(
-                                  cardId: card.id,
-                                  previous: card.schedule,
-                                  grade: g,
-                                  reviewedAt: now,
-                                ).dueAt!.difference(now),
-                              ),
-                              loading: state.saving && state.pendingGrade == g,
-                              onPressed:
-                                  state.saving ||
-                                      (state.pendingGrade != null &&
-                                          state.pendingGrade != g)
-                                  ? null
-                                  : () {
-                                      HapticFeedback.selectionClick();
-                                      onGrade(g);
-                                    },
-                            ),
-                          ),
-                      ],
-                    );
-                  },
-                ),
-              ],
-              if (state.failure != null)
-                Padding(
-                  padding: const EdgeInsets.only(top: 8),
-                  child: Text(
-                    state.failure!.message,
+          padding: const EdgeInsets.fromLTRB(pad, 12, pad, 12),
+          child: AppActionWidth(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (!state.revealed) ...[
+                  AppButton(label: t.reveal, onPressed: onReveal),
+                  const SizedBox(height: 8),
+                  Text(
+                    t.tryRecall,
                     textAlign: TextAlign.center,
-                    style: TextStyle(color: colors.error),
+                    style: TextStyle(fontSize: 13, color: colors.textSecondary),
                   ),
-                ),
-            ],
+                ] else ...[
+                  LayoutBuilder(
+                    builder: (context, box) {
+                      final tall =
+                          MediaQuery.textScalerOf(context).scale(10) > 13 ||
+                          box.maxWidth < 300;
+                      final w = tall ? box.maxWidth : (box.maxWidth - 8) / 2;
+                      return Wrap(
+                        spacing: 8,
+                        runSpacing: 8,
+                        children: [
+                          for (final g in FlashcardGrade.values)
+                            SizedBox(
+                              width: w,
+                              child: _GradeButton(
+                                grade: g,
+                                label: t.grade(g),
+                                interval: t.interval(
+                                  FlashcardSm2.review(
+                                    cardId: card.id,
+                                    previous: card.schedule,
+                                    grade: g,
+                                    reviewedAt: now,
+                                  ).dueAt!.difference(now),
+                                ),
+                                loading:
+                                    state.saving && state.pendingGrade == g,
+                                onPressed:
+                                    state.saving ||
+                                        (state.pendingGrade != null &&
+                                            state.pendingGrade != g)
+                                    ? null
+                                    : () {
+                                        HapticFeedback.selectionClick();
+                                        onGrade(g);
+                                      },
+                              ),
+                            ),
+                        ],
+                      );
+                    },
+                  ),
+                ],
+                if (state.failure != null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: Text(
+                      state.failure!.message,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: colors.error),
+                    ),
+                  ),
+              ],
+            ),
           ),
         ),
       ],
