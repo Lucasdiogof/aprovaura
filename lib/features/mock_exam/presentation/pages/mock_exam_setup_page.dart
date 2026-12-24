@@ -161,11 +161,12 @@ class _MockExamSetupView extends StatelessWidget {
                   ),
                 },
               ),
-              _SummaryBar(
-                state: state,
-                strings: t,
-                onStart: () => _start(context, language),
-              ),
+              if (state.status == MockExamSetupStatus.ready)
+                _SummaryBar(
+                  state: state,
+                  strings: t,
+                  onStart: () => _start(context, language),
+                ),
             ],
           );
         },
@@ -175,8 +176,8 @@ class _MockExamSetupView extends StatelessWidget {
 }
 
 /// Sticky footer: live "N matérias · M questões" and the start button,
-/// disabled whenever the config can't be sent (nothing selected, still
-/// loading, submitting, or anything out of range).
+/// disabled whenever the config can't be sent (nothing selected,
+/// submitting, or anything out of range).
 class _SummaryBar extends StatelessWidget {
   const _SummaryBar({
     required this.state,

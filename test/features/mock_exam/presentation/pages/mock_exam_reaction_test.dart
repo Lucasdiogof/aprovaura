@@ -217,24 +217,7 @@ void main() {
       expect(find.text('Vale revisar alguns pontos'), findsOneWidget);
     });
 
-    testWidgets('a level up earned by handing in rides along as a badge', (
-      tester,
-    ) async {
-      useTallScreen(tester);
-      stubResult(_result(correct: 10));
-      xpCubit.emit(const XpLoaded(UserXp(totalXp: 720)));
-      await pumpResult(
-        tester,
-        before: const AurudoRewardsSnapshot(xp: UserXp(totalXp: 690)),
-      );
-
-      // Perfect stays the scene; the level is a badge beside it.
-      expect(find.byType(AurudoFarmHandsAnimation), findsOneWidget);
-      expect(find.text('Perfeito!'), findsOneWidget);
-      expect(find.text('Nível 8'), findsOneWidget);
-    });
-
-    testWidgets('a level and a streak milestone are one scene, not two', (
+    testWidgets('a level and a streak milestone add no badge to the result', (
       tester,
     ) async {
       useTallScreen(tester);
@@ -250,9 +233,8 @@ void main() {
       );
 
       expect(find.byType(AurudoFarmHandsAnimation), findsOneWidget);
-      expect(find.byType(AurudoAchievementBadge), findsNWidgets(2));
-      expect(find.text('Nível 8'), findsOneWidget);
-      expect(find.text('7 dias seguidos'), findsOneWidget);
+      expect(find.text('Perfeito!'), findsOneWidget);
+      expect(find.byType(AurudoAchievementBadge), findsNothing);
     });
 
     testWidgets('the daily goal is never claimed by handing in', (

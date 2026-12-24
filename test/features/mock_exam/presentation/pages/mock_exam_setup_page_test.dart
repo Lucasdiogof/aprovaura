@@ -8,6 +8,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_theme.dart';
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_availability.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_difficulty.dart';
 import 'package:aura/features/mock_exam/domain/repositories/mock_exam_repository.dart';
@@ -47,6 +48,18 @@ void main() {
 
     ElevatedButton startButton(WidgetTester tester) =>
         tester.widget(find.widgetWithText(ElevatedButton, 'Iniciar simulado'));
+
+    testWidgets('the footer only shows once the subjects have loaded', (
+      tester,
+    ) async {
+      await tester.pumpApp(const MockExamSetupPage());
+      expect(find.byType(AppAuraLoader), findsOneWidget);
+      expect(find.text('Iniciar simulado'), findsNothing);
+      expect(find.text('Selecione ao menos uma matéria'), findsNothing);
+
+      await tester.pumpAndSettle();
+      expect(find.text('Iniciar simulado'), findsOneWidget);
+    });
 
     testWidgets('lists subjects collapsed with the start button disabled', (
       tester,

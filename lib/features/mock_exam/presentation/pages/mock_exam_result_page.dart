@@ -7,8 +7,6 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction.dart';
-import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_secondary_achievement.dart';
-import 'package:aura/features/aurudo_reaction/presentation/aurudo_achievement_badge.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_activity_completion.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_result.dart';
@@ -263,12 +261,6 @@ class _ResultBodyState extends State<_ResultBody> {
               description: headlineDescription,
             ),
             content: _ScoreCard(result: result, strings: t),
-            stats: reaction.secondary.isEmpty
-                ? null
-                : _SecondaryBadgesRow(
-                    achievements: reaction.secondary,
-                    strings: t,
-                  ),
             onSequenceCompleted: () {
               if (mounted && !_reportVisible) {
                 setState(() => _reportVisible = true);
@@ -403,51 +395,6 @@ class _Headline extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-/// What handing this exam in earned, beyond the score. Perfect stays the
-/// main reaction, so these are always badges beside it.
-///
-/// The daily goal is never here: an exam's answers count toward it while
-/// the exam is being taken, so hand-in is the wrong moment to claim it.
-class _SecondaryBadgesRow extends StatelessWidget {
-  const _SecondaryBadgesRow({
-    required this.achievements,
-    required this.strings,
-  });
-
-  final List<AurudoSecondaryAchievement> achievements;
-  final MockExamStrings strings;
-
-  String _labelFor(AurudoSecondaryAchievement achievement) =>
-      switch (achievement.type) {
-        AurudoSecondaryAchievementType.levelUp => strings.levelUpBadge(
-          achievement.value ?? 0,
-        ),
-        AurudoSecondaryAchievementType.streakMilestone =>
-          strings.streakMilestoneBadge(achievement.value ?? 0),
-        AurudoSecondaryAchievementType.dailyGoalComplete => '',
-      };
-
-  @override
-  Widget build(BuildContext context) {
-    final badges = [
-      for (final achievement in achievements)
-        if (achievement.type !=
-            AurudoSecondaryAchievementType.dailyGoalComplete)
-          AurudoAchievementBadge(
-            achievement: achievement,
-            label: _labelFor(achievement),
-          ),
-    ];
-    if (badges.isEmpty) return const SizedBox.shrink();
-    return Wrap(
-      alignment: WrapAlignment.center,
-      spacing: 8,
-      runSpacing: 8,
-      children: badges,
     );
   }
 }

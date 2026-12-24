@@ -476,18 +476,6 @@ class MockExamStrings {
         _ => fallback,
       };
 
-  String levelUpBadge(int level) => switch (language) {
-    AppLanguage.portuguese => 'Nível $level',
-    AppLanguage.english => 'Level $level',
-    AppLanguage.spanish => 'Nivel $level',
-  };
-
-  String streakMilestoneBadge(int days) => switch (language) {
-    AppLanguage.portuguese => '$days dias seguidos',
-    AppLanguage.english => '$days-day streak',
-    AppLanguage.spanish => '$days días seguidos',
-  };
-
   String get tierReviewTitle => switch (language) {
     AppLanguage.portuguese => 'Vale revisar alguns pontos',
     AppLanguage.english => 'Worth reviewing a few topics',
