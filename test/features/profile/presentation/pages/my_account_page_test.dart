@@ -8,6 +8,7 @@ import 'package:mocktail/mocktail.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/auth/domain/entities/app_user.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
@@ -27,9 +28,12 @@ class _MockProfileRepository extends Mock implements ProfileRepository {}
 class _MockProfileCubit extends MockCubit<ProfileState>
     implements ProfileCubit {}
 
+class _MockAccessCubit extends MockCubit<AccessState> implements AccessCubit {}
+
 void main() {
   late ProfileRepository profiles;
   late ProfileCubit profileCubit;
+  late AccessCubit accessCubit;
 
   const taken = 'Esse nome de usuário já está em uso.';
   const length = 'Use de 3 a 20 caracteres.';
@@ -49,6 +53,8 @@ void main() {
     sl.registerSingleton<ProfileRepository>(profiles);
     sl.registerSingleton<AuthRepository>(FakeAuthRepository());
     sl.registerSingleton<PartnersRepository>(FakePartnersRepository());
+    accessCubit = _MockAccessCubit();
+    when(() => accessCubit.state).thenReturn(const AccessState());
     profileCubit = _MockProfileCubit();
     when(() => profileCubit.state).thenReturn(
       const ProfileState(
@@ -77,8 +83,11 @@ void main() {
                 body: TextButton(
                   onPressed: () => Navigator.of(context).push(
                     MaterialPageRoute<void>(
-                      builder: (_) => BlocProvider<ProfileCubit>.value(
-                        value: profileCubit,
+                      builder: (_) => MultiBlocProvider(
+                        providers: [
+                          BlocProvider<ProfileCubit>.value(value: profileCubit),
+                          BlocProvider<AccessCubit>.value(value: accessCubit),
+                        ],
                         child: MyAccountPage(
                           initialName: 'Lucas Diogo',
                           initialUsername: username,
