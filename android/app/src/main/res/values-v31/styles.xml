@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No Android 12+ (API 31) o sistema desenha sua própria splash screen
+         antes do motor Flutter iniciar, usando por padrão o ícone do launcher.
+         Aqui ela fica só com o mesmo fundo navy do AppSplash (sem o "A"), para
+         a pessoa ver uma única splash contínua, não duas. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_blank</item>
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>
