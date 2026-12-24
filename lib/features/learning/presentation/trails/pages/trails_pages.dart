@@ -6,6 +6,8 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/l10n/trails_strings.dart';
@@ -37,18 +39,34 @@ class TrailsTab extends StatelessWidget {
         subject: subject,
         monitor: sl<ConnectionMonitor>(),
       ),
-      child: _TrailsTabBody(onOpenTrail: onOpenTrail),
+      child: _TrailsTabBody(
+        onOpenTrail: onOpenTrail,
+        categoryCubit: subject == null ? sl<ContentCategoryCubit>() : null,
+      ),
     );
   }
 }
 
 class _TrailsTabBody extends StatelessWidget {
-  const _TrailsTabBody({this.onOpenTrail});
+  const _TrailsTabBody({this.onOpenTrail, this.categoryCubit});
 
   final OpenTrail? onOpenTrail;
 
+  /// O mesmo objetivo do Praticar: trocar em uma tela vale na outra.
+  final ContentCategoryCubit? categoryCubit;
+
   @override
   Widget build(BuildContext context) {
+    final categories = categoryCubit;
+    if (categories == null) return _list(context, null);
+    return BlocConsumer<ContentCategoryCubit, ContentCategory>(
+      bloc: categories,
+      listener: (context, _) => context.read<TrackListCubit>().load(),
+      builder: _list,
+    );
+  }
+
+  Widget _list(BuildContext context, ContentCategory? category) {
     final language = context.watch<LocaleCubit>().state;
     final cubit = context.read<TrackListCubit>();
     return BlocBuilder<TrackListCubit, TrackListState>(
@@ -58,7 +76,8 @@ class _TrailsTabBody extends StatelessWidget {
         hasError: state is TrackListError,
         isOffline: state is TrackListLoaded && state.offlineReason != null,
         tracks: state is TrackListLoaded ? state.tracks : null,
-        otherTracks: state is TrackListLoaded ? state.otherTracks : const [],
+        category: category,
+        onCategoryChanged: categoryCubit?.select,
         onRetry: cubit.load,
         onOpen: (t) async {
           await (onOpenTrail?.call(context, t.slug) ??

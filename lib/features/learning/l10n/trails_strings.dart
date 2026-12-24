@@ -43,10 +43,10 @@ class TrailsStrings {
     AppLanguage.spanish => 'Completaste esta ruta. ¡Felicidades!',
   };
 
-  String get sectionOtherCategories => switch (language) {
-    AppLanguage.portuguese => 'Outras categorias',
-    AppLanguage.english => 'Other categories',
-    AppLanguage.spanish => 'Otras categorías',
+  String get sectionSeveralAreas => switch (language) {
+    AppLanguage.portuguese => 'Várias áreas',
+    AppLanguage.english => 'Several areas',
+    AppLanguage.spanish => 'Varias áreas',
   };
 
   String get sectionCompleted => switch (language) {

@@ -28,10 +28,7 @@ abstract class LearningRepository {
   Future<Result<void>> markSheetRead(String sheetId);
   Future<Result<void>> setSheetFavorite(String sheetId, {required bool value});
 
-  Future<Result<List<LearningTrackSummary>>> listTracks({
-    String? subject,
-    bool allCategories = false,
-  });
+  Future<Result<List<LearningTrackSummary>>> listTracks({String? subject});
   Future<Result<LearningTrackDetail>> getTrack(String slug);
   Future<Result<void>> startTrack(String trackId);
 

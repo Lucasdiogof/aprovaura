@@ -18,23 +18,15 @@ class TrackListLoading extends TrackListState {
 }
 
 class TrackListLoaded extends TrackListState {
-  const TrackListLoaded(
-    this.tracks, {
-    this.offlineReason,
-    this.otherTracks = const [],
-  });
+  const TrackListLoaded(this.tracks, {this.offlineReason});
 
   final List<LearningTrackSummary> tracks;
-
-  /// Trilhas de outras categorias (só na tela geral), para quem escolheu uma
-  /// categoria sem trilhas não achar a lista vazia.
-  final List<LearningTrackSummary> otherTracks;
 
   /// Não nulo quando a recarga falhou e [tracks] é o que já estava na tela.
   final LearningErrorKind? offlineReason;
 
   @override
-  List<Object?> get props => [tracks, offlineReason, otherTracks];
+  List<Object?> get props => [tracks, offlineReason];
 }
 
 class TrackListError extends TrackListState {
@@ -82,29 +74,16 @@ class TrackListCubit extends Cubit<TrackListState> {
     final id = ++_requestId;
     if (showLoading) emit(const TrackListLoading());
     final result = await _repository.listTracks(subject: subject);
-    // Tela geral: as outras categorias vêm separadas. Falha aqui não derruba
-    // a lista principal.
-    final all = subject == null && result is Success
-        ? await _repository.listTracks(allCategories: true)
-        : null;
     if (isClosed || id != _requestId) return;
     switch (result) {
       case Success(:final data):
-        final mine = {for (final t in data) t.id};
-        final others = all is Success<List<LearningTrackSummary>>
-            ? [
-                for (final t in all.data)
-                  if (!mine.contains(t.id)) t,
-              ]
-            : const <LearningTrackSummary>[];
-        emit(TrackListLoaded(data, otherTracks: others));
+        emit(TrackListLoaded(data));
       case Error(:final failure):
         final kind = LearningErrorKind.from(failure);
         emit(switch (state) {
-          TrackListLoaded(:final tracks, :final otherTracks) => TrackListLoaded(
+          TrackListLoaded(:final tracks) => TrackListLoaded(
             tracks,
             offlineReason: kind,
-            otherTracks: otherTracks,
           ),
           _ => TrackListError(kind),
         });

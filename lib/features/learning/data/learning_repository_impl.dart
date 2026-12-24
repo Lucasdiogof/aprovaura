@@ -285,22 +285,13 @@ class LearningRepositoryImpl implements LearningRepository {
   }
 
   @override
-  Future<Result<List<LearningTrackSummary>>> listTracks({
-    String? subject,
-    bool allCategories = false,
-  }) => _userRead(
-    'learning.tracks.$_locale.${subject ?? 'all'}.${allCategories ? 'any' : _category}',
-    'learning.tracks.',
-    () => allCategories
-        ? _client
-              .rpc<Object?>(
-                'list_learning_tracks',
-                params: {'p_subject': subject, 'p_locale': _locale},
-              )
-              .withRequestTimeout()
-        : _rpc('list_learning_tracks', {'p_subject': subject}),
-    (raw) => _parseRows(_rows(raw), trackSummaryFromJson),
-  );
+  Future<Result<List<LearningTrackSummary>>> listTracks({String? subject}) =>
+      _userRead(
+        'learning.tracks.$_locale.${subject ?? 'all'}.$_category',
+        'learning.tracks.',
+        () => _rpc('list_learning_tracks', {'p_subject': subject}),
+        (raw) => _parseRows(_rows(raw), trackSummaryFromJson),
+      );
 
   @override
   Future<Result<LearningTrackDetail>> getTrack(String slug) => _userRead(

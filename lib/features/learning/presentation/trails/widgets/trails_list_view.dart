@@ -2,6 +2,9 @@ import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/domain/subject_area.dart';
+import 'package:aura/features/content_category/presentation/widgets/content_category_tab_bar.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/l10n/trails_strings.dart';
 import 'package:aura/features/learning/presentation/widgets/learning_focus_ring.dart';
@@ -19,7 +22,8 @@ class TrailsListView extends StatelessWidget {
     required this.onOpen,
     super.key,
     this.tracks,
-    this.otherTracks = const [],
+    this.category,
+    this.onCategoryChanged,
     this.isLoading = false,
     this.hasError = false,
     this.isOffline = false,
@@ -30,8 +34,11 @@ class TrailsListView extends StatelessWidget {
   final AppLanguage language;
   final List<LearningTrackSummary>? tracks;
 
-  /// Trilhas de outras categorias, num bloco à parte no fim da tela geral.
-  final List<LearningTrackSummary> otherTracks;
+  /// Tela geral: mostra o seletor de objetivo do Praticar no topo e agrupa as
+  /// trilhas por área. Nulo na aba da matéria, que já é um recorte só.
+  final ContentCategory? category;
+  final ValueChanged<ContentCategory>? onCategoryChanged;
+
   final bool isLoading;
   final bool hasError;
 
@@ -46,27 +53,52 @@ class TrailsListView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = TrailsStrings(language);
-    final list = tracks;
-    if ((list == null || list.isEmpty) && otherTracks.isEmpty) {
-      if (isLoading) return const Center(child: AppAuraLoader.medium());
-      if (hasError) {
-        return _Notice(
-          icon: Icons.cloud_off_outlined,
-          title: t.errorTitle,
-          body: t.errorBody,
-          action: onRetry == null
-              ? null
-              : AppButton(label: t.retry, onPressed: onRetry),
-        );
-      }
-      return _Notice(
-        icon: Icons.route_outlined,
-        title: t.emptyTitle,
-        body: t.emptyBody,
-      );
+    final category = this.category;
+    final tabs = category == null
+        ? null
+        : SliverPadding(
+            padding: const EdgeInsets.fromLTRB(
+              AppSpacing.pageHorizontal,
+              AppSpacing.lg,
+              AppSpacing.pageHorizontal,
+              0,
+            ),
+            sliver: SliverToBoxAdapter(
+              child: ContentCategoryTabBar(
+                selected: category,
+                language: language,
+                onChanged: onCategoryChanged ?? (_) {},
+              ),
+            ),
+          );
+    final list0 = tracks ?? const <LearningTrackSummary>[];
+    if (list0.isEmpty) {
+      final notice = isLoading
+          ? const Center(child: AppAuraLoader.medium())
+          : hasError
+          ? _Notice(
+              icon: Icons.cloud_off_outlined,
+              title: t.errorTitle,
+              body: t.errorBody,
+              action: onRetry == null
+                  ? null
+                  : AppButton(label: t.retry, onPressed: onRetry),
+            )
+          : _Notice(
+              icon: Icons.route_outlined,
+              title: t.emptyTitle,
+              body: t.emptyBody,
+            );
+      return tabs == null
+          ? notice
+          : CustomScrollView(
+              slivers: [
+                tabs,
+                SliverFillRemaining(child: notice),
+              ],
+            );
     }
 
-    final list0 = list ?? const <LearningTrackSummary>[];
     final running = list0.where((e) => e.inProgress).toList();
     final completed = list0.where((e) => e.completed).toList();
     final available = list0
@@ -120,6 +152,7 @@ class TrailsListView extends StatelessWidget {
 
     return CustomScrollView(
       slivers: [
+        ?tabs,
         if (isOffline)
           SliverToBoxAdapter(
             child: Padding(
@@ -143,18 +176,41 @@ class TrailsListView extends StatelessWidget {
             ),
           ),
         if (running.isNotEmpty) section(t.sectionInProgress, running),
-        if (available.isNotEmpty) section(t.sectionAvailable, available),
+        if (category == null) ...[
+          if (available.isNotEmpty) section(t.sectionAvailable, available),
+        ] else
+          for (final (title, items) in _byArea(category, available, t))
+            section(title, items),
         if (completed.isNotEmpty) section(t.sectionCompleted, completed),
-        if (otherTracks.isNotEmpty)
-          section(
-            list0.isEmpty ? t.sectionAvailable : t.sectionOtherCategories,
-            otherTracks,
-          ),
         SliverToBoxAdapter(
           child: SizedBox(height: AuraBottomNavBar.clearance(context)),
         ),
       ],
     );
+  }
+
+  /// Áreas do Praticar, na mesma ordem; trilha que passa por mais de uma área
+  /// (ou por nenhuma conhecida) vai para "Várias áreas", no fim.
+  List<(String, List<LearningTrackSummary>)> _byArea(
+    ContentCategory category,
+    List<LearningTrackSummary> items,
+    TrailsStrings t,
+  ) {
+    final rest = [...items];
+    final groups = <(String, List<LearningTrackSummary>)>[];
+    for (final area in SubjectArea.of(category)) {
+      final mine = [
+        for (final track in rest)
+          if (track.subjects.isNotEmpty &&
+              area.subjects.containsAll(track.subjects))
+            track,
+      ];
+      if (mine.isEmpty) continue;
+      rest.removeWhere(mine.contains);
+      groups.add((area.label(language), mine));
+    }
+    if (rest.isNotEmpty) groups.add((t.sectionSeveralAreas, rest));
+    return groups;
   }
 }
 
