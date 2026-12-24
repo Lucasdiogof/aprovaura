@@ -9,10 +9,15 @@ import 'package:aura/features/flashcards/data/flashcard_runtime.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/domain/flashcard_repository.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_hub_cubit.dart';
+import 'package:aura/features/flashcards/presentation/flashcard_hub_page.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+
+import '../../../helpers/pump_app.dart';
 
 class _Client extends Mock implements SupabaseClient {}
 
@@ -112,5 +117,25 @@ void main() {
     await hub.load();
     await pumpEventQueue();
     expect(hub.state.failure, isA<UnexpectedFailure>());
+  });
+
+  testWidgets('configurações de estudo abrem num bottom sheet e salvam', (
+    t,
+  ) async {
+    await t.runAsync(() => hub.load());
+    await t.pumpApp(
+      BlocProvider.value(value: hub, child: const FlashcardHubPage()),
+    );
+    final before = hub.state.prefs.limit;
+    await t.tap(find.byIcon(Icons.tune));
+    await t.pumpAndSettle();
+    expect(find.byType(BottomSheet), findsOneWidget);
+    expect(find.byType(AlertDialog), findsNothing);
+    await t.tap(find.byIcon(Icons.add_circle_outline));
+    await t.pump();
+    await t.tap(find.text('Salvar'));
+    await t.pumpAndSettle();
+    expect(find.byType(BottomSheet), findsNothing);
+    expect(hub.state.prefs.limit, before + 5);
   });
 }

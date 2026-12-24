@@ -12,6 +12,7 @@ import 'package:aura/features/flashcards/presentation/flashcard_hub_cubit.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
 import 'package:aura/features/flashcards/presentation/flashcard_widgets.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
+import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -198,34 +199,44 @@ class FlashcardHubPage extends StatelessWidget {
     FlashcardPrefs current,
   ) async {
     var value = current;
-    final saved = await showDialog<FlashcardPrefs>(
+    final saved = await showModalBottomSheet<FlashcardPrefs>(
       context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      backgroundColor: context.colors.surface,
       builder: (ctx) => StatefulBuilder(
-        builder: (ctx, set) => AlertDialog(
-          title: Text(t.settings),
-          content: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              _Stepper(
-                label: t.perSession,
-                value: value.limit,
-                min: FlashcardPrefs.limitRange.min,
-                max: FlashcardPrefs.limitRange.max,
-                step: 5,
-                onChanged: (v) => set(() => value = value.copyWith(limit: v)),
-              ),
-            ],
+        builder: (ctx, set) => SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  t.settings,
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w800,
+                    color: ctx.colors.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 16),
+                _Stepper(
+                  label: t.perSession,
+                  value: value.limit,
+                  min: FlashcardPrefs.limitRange.min,
+                  max: FlashcardPrefs.limitRange.max,
+                  step: 5,
+                  onChanged: (v) => set(() => value = value.copyWith(limit: v)),
+                ),
+                const SizedBox(height: 12),
+                AppButton(
+                  label: t.save,
+                  onPressed: () => Navigator.of(ctx).pop(value),
+                ),
+              ],
+            ),
           ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(ctx).pop(),
-              child: Text(t.cancel),
-            ),
-            TextButton(
-              onPressed: () => Navigator.of(ctx).pop(value),
-              child: Text(t.save),
-            ),
-          ],
         ),
       ),
     );
