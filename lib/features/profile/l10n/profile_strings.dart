@@ -12,6 +12,53 @@ class ProfileStrings {
     AppLanguage.spanish => 'Perfil',
   };
 
+  String get photoTitle => switch (language) {
+    AppLanguage.portuguese => 'Foto de perfil',
+    AppLanguage.english => 'Profile photo',
+    AppLanguage.spanish => 'Foto de perfil',
+  };
+
+  String get photoAdd => switch (language) {
+    AppLanguage.portuguese => 'Adicionar foto de perfil',
+    AppLanguage.english => 'Add profile photo',
+    AppLanguage.spanish => 'Agregar foto de perfil',
+  };
+
+  String get photoDescription => switch (language) {
+    AppLanguage.portuguese => 'A sua foto aparece só para você.',
+    AppLanguage.english => 'Your photo is shown only to you.',
+    AppLanguage.spanish => 'Tu foto solo se te muestra a ti.',
+  };
+
+  String get photoChange => switch (language) {
+    AppLanguage.portuguese => 'Escolher outra foto',
+    AppLanguage.english => 'Choose another photo',
+    AppLanguage.spanish => 'Elegir otra foto',
+  };
+
+  String get photoRemove => switch (language) {
+    AppLanguage.portuguese => 'Remover foto',
+    AppLanguage.english => 'Remove photo',
+    AppLanguage.spanish => 'Quitar foto',
+  };
+
+  String get photoInvalid => switch (language) {
+    AppLanguage.portuguese =>
+      'Não deu para usar essa imagem. Escolha outra foto.',
+    AppLanguage.english =>
+      'That image could not be used. Choose another photo.',
+    AppLanguage.spanish => 'No se pudo usar esa imagen. Elige otra foto.',
+  };
+
+  String get photoSaveFailed => switch (language) {
+    AppLanguage.portuguese =>
+      'Não foi possível salvar a foto. Verifique sua conexão e tente de novo.',
+    AppLanguage.english =>
+      'Could not save the photo. Check your connection and try again.',
+    AppLanguage.spanish =>
+      'No se pudo guardar la foto. Revisa tu conexión e inténtalo de nuevo.',
+  };
+
   String get notInformedLabel => switch (language) {
     AppLanguage.portuguese => 'Não informado',
     AppLanguage.english => 'Not informed',
@@ -69,12 +116,6 @@ class ProfileStrings {
     AppLanguage.spanish => 'Cerrar sesión',
   };
 
-  String get studiesSectionLabel => switch (language) {
-    AppLanguage.portuguese => 'Estudos',
-    AppLanguage.english => 'Studies',
-    AppLanguage.spanish => 'Estudios',
-  };
-
   String get accountSectionLabel => switch (language) {
     AppLanguage.portuguese => 'Conta',
     AppLanguage.english => 'Account',
@@ -90,9 +131,9 @@ class ProfileStrings {
   };
 
   String get settingsRowSubtitle => switch (language) {
-    AppLanguage.portuguese => 'Tema, idioma e preferências',
-    AppLanguage.english => 'Theme, language and preferences',
-    AppLanguage.spanish => 'Tema, idioma y preferencias',
+    AppLanguage.portuguese => 'Conta, assinatura, tema e idioma',
+    AppLanguage.english => 'Account, subscription, theme and language',
+    AppLanguage.spanish => 'Cuenta, suscripción, tema e idioma',
   };
 
   String get signOutConfirmTitle => switch (language) {
@@ -242,9 +283,9 @@ class ProfileStrings {
   };
 
   String get settingsPageSubtitle => switch (language) {
-    AppLanguage.portuguese => 'Aparência e idioma do app',
-    AppLanguage.english => 'App appearance and language',
-    AppLanguage.spanish => 'Apariencia e idioma de la app',
+    AppLanguage.portuguese => 'Conta, aparência e idioma',
+    AppLanguage.english => 'Account, appearance and language',
+    AppLanguage.spanish => 'Cuenta, apariencia e idioma',
   };
 
   String get themeRowLabel => switch (language) {

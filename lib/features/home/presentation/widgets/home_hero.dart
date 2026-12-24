@@ -2,12 +2,12 @@ import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/home/l10n/home_strings.dart';
+import 'package:aura/features/profile/presentation/widgets/profile_photo.dart';
+import 'package:aura/shared/widgets/app_back_button.dart';
 import 'package:aura/shared/widgets/aura/aura_badge.dart';
 
 /// Home's compact hero: the person's name, their running Aura total below
-/// it, the profile icon alongside both, and a low-key subtitle. Its own
-/// widget so the composition reads as one deliberate block instead of a
-/// bare greeting bolted onto the page.
+/// it, and the profile icon alongside both.
 class HomeHero extends StatelessWidget {
   const HomeHero({
     required this.strings,
@@ -32,60 +32,41 @@ class HomeHero extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    final photo = profilePhoto(avatarUrl);
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.center,
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    displayName,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.w800,
-                      color: colors.textPrimary,
-                    ),
-                  ),
-                  if (auraTotal != null) ...[
-                    const SizedBox(height: AppSpacing.xs),
-                    AuraCounter(total: auraTotal!),
-                  ],
-                ],
-              ),
-            ),
-            if (onProfileTap != null) ...[
-              const SizedBox(width: AppSpacing.sm),
-              Semantics(
-                button: true,
-                label: strings.navProfile,
-                child: InkWell(
-                  onTap: onProfileTap,
-                  customBorder: const CircleBorder(),
-                  child: CircleAvatar(
-                    radius: 18,
-                    backgroundColor: colors.primary.withValues(alpha: 0.14),
-                    backgroundImage: (avatarUrl?.isNotEmpty ?? false)
-                        ? NetworkImage(avatarUrl!)
-                        : null,
-                    child: (avatarUrl?.isNotEmpty ?? false)
-                        ? null
-                        : Icon(Icons.person_outline, color: colors.primary),
-                  ),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                displayName,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                  fontWeight: FontWeight.w800,
+                  color: colors.textPrimary,
                 ),
               ),
+              if (auraTotal != null) ...[
+                const SizedBox(height: AppSpacing.xs),
+                AuraCounter(total: auraTotal!),
+              ],
             ],
-          ],
+          ),
         ),
-        const SizedBox(height: AppSpacing.xs),
-        Text(
-          strings.homeSubtitle,
-          style: TextStyle(color: colors.textSecondary),
-        ),
+        if (onProfileTap != null) ...[
+          const SizedBox(width: AppSpacing.sm),
+          AppRingButton(
+            label: strings.navProfile,
+            onTap: onProfileTap,
+            size: 36,
+            child: photo == null
+                ? const Icon(Icons.person_outline, size: 20)
+                : CircleAvatar(backgroundImage: photo),
+          ),
+        ],
       ],
     );
   }

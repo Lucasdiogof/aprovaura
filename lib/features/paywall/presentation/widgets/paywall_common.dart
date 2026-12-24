@@ -330,9 +330,9 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
       return ManageInfo(
         sub.autoRenew == true
             ? t(
-                'Gerencie em Perfil → Minha assinatura, no app ou em aprovaura.lucksrei.com.',
-                'Manage it in Profile → My subscription, in the app or at aprovaura.lucksrei.com.',
-                'Gestiónala en Perfil → Mi suscripción, en la app o en aprovaura.lucksrei.com.',
+                'Gerencie em Perfil → Configurações → Minha assinatura, no app ou em aprovaura.lucksrei.com.',
+                'Manage it in Profile → Settings → My subscription, in the app or at aprovaura.lucksrei.com.',
+                'Gestiónala en Perfil → Configuración → Mi suscripción, en la app o en aprovaura.lucksrei.com.',
               )
             : t(
                 'Pix avulso: não renova. Para continuar, faça uma nova compra ao fim do período.',

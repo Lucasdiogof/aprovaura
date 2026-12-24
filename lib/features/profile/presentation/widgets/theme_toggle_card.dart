@@ -51,22 +51,22 @@ class _ThemeToggleCardState extends State<ThemeToggleCard>
     final colors = context.colors;
     return Material(
       color: colors.surface,
-      borderRadius: BorderRadius.circular(AppRadius.lg),
+      borderRadius: BorderRadius.circular(AppRadius.md),
       child: InkWell(
-        borderRadius: BorderRadius.circular(AppRadius.lg),
+        borderRadius: BorderRadius.circular(AppRadius.md),
         onTap: _handleTap,
         child: Container(
           padding: const EdgeInsets.all(AppSpacing.md),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppRadius.lg),
+            borderRadius: BorderRadius.circular(AppRadius.md),
             border: Border.all(color: colors.border),
           ),
           child: Row(
             children: [
               AnimatedContainer(
                 duration: const Duration(milliseconds: 300),
-                width: 44,
-                height: 44,
+                width: 36,
+                height: 36,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   color: (widget.isDark ? colors.auraViolet : _sunColor)
@@ -77,6 +77,7 @@ class _ThemeToggleCardState extends State<ThemeToggleCard>
                       ? Icons.nightlight_round
                       : Icons.wb_sunny_rounded,
                   color: widget.isDark ? colors.auraViolet : _sunColor,
+                  size: 18,
                 ),
               ),
               const SizedBox(width: AppSpacing.md),
@@ -88,7 +89,6 @@ class _ThemeToggleCardState extends State<ThemeToggleCard>
                       widget.title,
                       style: TextStyle(
                         fontWeight: FontWeight.w700,
-                        fontSize: 16,
                         color: colors.textPrimary,
                       ),
                     ),
@@ -96,7 +96,7 @@ class _ThemeToggleCardState extends State<ThemeToggleCard>
                     Text(
                       widget.subtitle,
                       style: TextStyle(
-                        fontSize: 13,
+                        fontSize: 12,
                         color: colors.textSecondary,
                       ),
                     ),
@@ -154,6 +154,7 @@ class _ThemeSwitch extends StatelessWidget {
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(_height / 2),
               color: isDark ? _trackDark : _trackLight,
+              border: Border.all(color: isDark ? Colors.white : Colors.black),
             ),
           ),
           // A couple of stars that only show once the track has gone dark.
@@ -183,6 +184,8 @@ class _ThemeSwitch extends StatelessWidget {
                       ),
                     ),
                     Container(
+                      width: _thumbSize,
+                      height: _thumbSize,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
                         color: isDark ? context.colors.auraViolet : _sunColor,
@@ -191,7 +194,7 @@ class _ThemeSwitch extends StatelessWidget {
                         isDark
                             ? Icons.nightlight_round
                             : Icons.wb_sunny_rounded,
-                        size: 14,
+                        size: 18,
                         color: Colors.white,
                       ),
                     ),

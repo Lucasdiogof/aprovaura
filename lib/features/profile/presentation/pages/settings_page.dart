@@ -3,23 +3,45 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:aura/shared/utils/external_link.dart';
+import 'package:aura/core/router/app_route_observer.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/core/theme/theme_cubit.dart';
 import 'package:aura/core/theme/theme_mode_label.dart';
+import 'package:aura/features/portal/l10n/portal_strings.dart';
+import 'package:aura/features/paywall/presentation/widgets/my_subscription_tile.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
+import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/pages/about_page.dart';
 import 'package:aura/features/profile/presentation/pages/language_settings_page.dart';
+import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/features/profile/presentation/pages/theme_settings_page.dart';
-import 'package:aura/features/profile/presentation/widgets/profile_row.dart';
+import 'package:aura/features/profile/presentation/widgets/settings_group.dart';
+import 'package:aura/features/profile/presentation/widgets/settings_tile.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:aura/shared/widgets/section_label.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
+
+  void _openMyAccount(BuildContext context) {
+    final cubit = context.read<ProfileCubit>();
+    final state = cubit.state;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => BlocProvider.value(
+          value: cubit,
+          child: MyAccountPage(
+            initialName: state.profile?.name ?? '',
+            initialUsername: state.profile?.username,
+            email: state.authUser.email,
+          ),
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -38,50 +60,57 @@ class SettingsPage extends StatelessWidget {
               padding: const EdgeInsets.all(AppSpacing.pageHorizontal),
               children: [
                 _PortalEntry(language: t.language),
+                SectionLabel(t.accountSectionLabel),
+                SettingsGroup(
+                  child: SettingsTile(
+                    icon: Icons.person_outline,
+                    title: t.myAccountRowLabel,
+                    subtitle: t.myAccountRowSubtitle,
+                    onTap: () => _openMyAccount(context),
+                  ),
+                ),
+                const MySubscriptionTile(),
+                const SizedBox(height: AppSpacing.xl),
                 SectionLabel(t.appearanceSectionLabel),
                 BlocBuilder<ThemeCubit, ThemeMode>(
-                  builder: (context, mode) => ProfileRow(
-                    icon: Icons.palette_outlined,
-                    label: t.themeRowLabel,
-                    value: themeModeLabel(mode, t.language),
-                    trailing: Icon(
-                      Icons.chevron_right,
-                      color: context.colors.textSecondary,
-                    ),
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute<void>(
-                        builder: (_) => const ThemeSettingsPage(),
+                  builder: (context, mode) => SettingsGroup(
+                    child: SettingsTile(
+                      icon: Icons.palette_outlined,
+                      title: t.themeRowLabel,
+                      subtitle: themeModeLabel(mode, t.language),
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const ThemeSettingsPage(),
+                        ),
                       ),
                     ),
                   ),
                 ),
                 const SizedBox(height: AppSpacing.xl),
                 SectionLabel(t.languageSectionLabel),
-                ProfileRow(
-                  icon: Icons.translate,
-                  label: t.languageRowLabel,
-                  value: t.language.label,
-                  trailing: Icon(
-                    Icons.chevron_right,
-                    color: context.colors.textSecondary,
-                  ),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => const LanguageSettingsPage(),
+                SettingsGroup(
+                  child: SettingsTile(
+                    icon: Icons.translate,
+                    title: t.languageRowLabel,
+                    subtitle: t.language.label,
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const LanguageSettingsPage(),
+                      ),
                     ),
                   ),
                 ),
                 const SizedBox(height: AppSpacing.xl),
                 SectionLabel(t.aboutSectionLabel),
-                ProfileRow(
-                  icon: Icons.info_outline,
-                  label: t.aboutRowLabel,
-                  trailing: Icon(
-                    Icons.chevron_right,
-                    color: context.colors.textSecondary,
-                  ),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(builder: (_) => const AboutPage()),
+                SettingsGroup(
+                  child: SettingsTile(
+                    icon: Icons.info_outline,
+                    title: t.aboutRowLabel,
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const AboutPage(),
+                      ),
+                    ),
                   ),
                 ),
               ],
@@ -103,7 +132,7 @@ class _PortalEntry extends StatefulWidget {
   State<_PortalEntry> createState() => _PortalEntryState();
 }
 
-class _PortalEntryState extends State<_PortalEntry> {
+class _PortalEntryState extends State<_PortalEntry> with RouteAware {
   bool? _admin; // null = sem acesso ao portal
 
   @override
@@ -112,16 +141,33 @@ class _PortalEntryState extends State<_PortalEntry> {
     _load();
   }
 
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final route = ModalRoute.of(context);
+    if (route is PageRoute<void>) appRouteObserver.subscribe(this, route);
+  }
+
+  /// Voltou do portal: a permissão pode ter sido retirada enquanto ele estava aberto.
+  @override
+  void didPopNext() => _load();
+
+  @override
+  void dispose() {
+    appRouteObserver.unsubscribe(this);
+    super.dispose();
+  }
+
   Future<void> _load() async {
     try {
       final me = await Supabase.instance.client.rpc<dynamic>('get_my_access');
       final roles = (me as Map)['roles'] as Map;
       if (!mounted) return;
-      if (roles['admin'] == true) {
-        setState(() => _admin = true);
-      } else if (roles['partner'] == true) {
-        setState(() => _admin = false);
-      }
+      setState(
+        () => _admin = roles['admin'] == true
+            ? true
+            : (roles['partner'] == true ? false : null),
+      );
     } catch (_) {}
   }
 
@@ -129,36 +175,19 @@ class _PortalEntryState extends State<_PortalEntry> {
   Widget build(BuildContext context) {
     final admin = _admin;
     if (admin == null) return const SizedBox.shrink();
-    final (section, label) = switch (widget.language) {
-      AppLanguage.portuguese => (
-        'Portal',
-        admin ? 'Portal administrativo' : 'Portal do professor',
-      ),
-      AppLanguage.english => (
-        'Portal',
-        admin ? 'Admin portal' : 'Teacher portal',
-      ),
-      AppLanguage.spanish => (
-        'Portal',
-        admin ? 'Portal administrativo' : 'Portal del profesor',
-      ),
-    };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionLabel(section),
-        ProfileRow(
-          icon: Icons.dashboard_outlined,
-          label: label,
-          trailing: Icon(
-            Icons.chevron_right,
-            color: context.colors.textSecondary,
+        const SectionLabel('Portal'),
+        SettingsGroup(
+          child: SettingsTile(
+            icon: Icons.dashboard_outlined,
+            title: PortalStrings(widget.language).portalName(admin: admin),
+            // No app o portal abre por cima do Perfil, com a sessão atual.
+            onTap: () => kIsWeb
+                ? context.go('/partners')
+                : context.push<void>('/partners'),
           ),
-          // O portal é feito pra tela de navegador (chrome próprio de admin);
-          // dentro do app nativo ele fica com a barra de cima quebrada.
-          onTap: () => kIsWeb
-              ? context.go('/partners')
-              : openExternalLink(context, 'https://aprovaura.lucksrei.com/partners'),
         ),
         const SizedBox(height: AppSpacing.xl),
       ],

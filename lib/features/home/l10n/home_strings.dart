@@ -5,14 +5,6 @@ class HomeStrings {
 
   final AppLanguage language;
 
-  /// The hero's subtitle -- a low-key nudge to start, not a motivational
-  /// slogan and not a repeat of [homeActionsHeading] below it.
-  String get homeSubtitle => switch (language) {
-    AppLanguage.portuguese => 'Pronto para avançar mais um pouco?',
-    AppLanguage.english => 'Ready to make a little more progress?',
-    AppLanguage.spanish => '¿Listo para avanzar un poco más?',
-  };
-
   String streakDaysCount(int days) => switch (language) {
     AppLanguage.portuguese =>
       days == 0

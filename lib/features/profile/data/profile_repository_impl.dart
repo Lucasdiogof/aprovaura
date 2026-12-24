@@ -74,6 +74,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
     String? username,
     Goal? goal,
     String? examYear,
+    String? avatarUrl,
   }) async {
     try {
       final patch = <String, dynamic>{
@@ -81,6 +82,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
         'username': ?username,
         'goal': ?goal?.name,
         'exam_year': ?examYear,
+        'avatar_url': ?avatarUrl,
       };
       if (patch.isEmpty) return const Success(null);
       await _client.from('profiles').update(patch).eq('id', _userId);

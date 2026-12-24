@@ -50,16 +50,5 @@ void main() {
 
       expect(find.byType(AuraCounter), findsOneWidget);
     });
-
-    testWidgets('subtitle follows the selected language', (tester) async {
-      await tester.pumpApp(
-        const HomeHero(
-          strings: HomeStrings(AppLanguage.spanish),
-          displayName: 'Ana',
-        ),
-      );
-
-      expect(find.text('¿Listo para avanzar un poco más?'), findsOneWidget);
-    });
   });
 }

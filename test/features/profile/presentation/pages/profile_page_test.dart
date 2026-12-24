@@ -1,7 +1,11 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:image_picker_platform_interface/image_picker_platform_interface.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
@@ -12,6 +16,7 @@ import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/loading/app_blocking_loading_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/core/theme/theme_cubit.dart';
 import 'package:aura/features/auth/domain/entities/app_user.dart';
@@ -26,6 +31,7 @@ import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/features/profile/presentation/pages/profile_page.dart';
 import 'package:aura/features/profile/presentation/pages/settings_page.dart';
 import 'package:aura/features/profile/presentation/widgets/delete_account_tile.dart';
+import 'package:aura/features/profile/presentation/widgets/profile_photo.dart';
 import 'package:aura/features/profile/presentation/widgets/settings_group.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
 import 'package:aura/features/streak/domain/repositories/streak_repository.dart';
@@ -33,9 +39,22 @@ import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/shared/widgets/app_loading_overlay.dart';
+import 'package:aura/features/access/domain/entities/access_status.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import '../../../../helpers/fakes.dart';
 import 'package:aura/features/partners/domain/repositories/partners_repository.dart';
+
+class _FakePicker extends ImagePickerPlatform {
+  _FakePicker(this.bytes);
+
+  final Uint8List? bytes;
+
+  @override
+  Future<XFile?> getImageFromSource({
+    required ImageSource source,
+    ImagePickerOptions options = const ImagePickerOptions(),
+  }) async => bytes == null ? null : XFile.fromData(bytes!);
+}
 
 class _MockProfileRepository extends Mock implements ProfileRepository {}
 
@@ -95,6 +114,7 @@ void main() {
     ThemeData? theme,
     Size size = const Size(390, 844),
     double textScale = 1,
+    AccessCubit? access,
   }) async {
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
@@ -119,7 +139,7 @@ void main() {
     await tester.pumpWidget(
       MultiBlocProvider(
         providers: [
-          BlocProvider<AccessCubit>(create: (_) => fakeAccessCubit()),
+          BlocProvider<AccessCubit>(create: (_) => access ?? fakeAccessCubit()),
           BlocProvider<LocaleCubit>(
             create: (_) => LocaleCubit()..emit(AppLanguage.portuguese),
           ),
@@ -154,8 +174,87 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
   }
 
+  group('foto de perfil', () {
+    // PNG 1x1.
+    final png = base64Decode(
+      'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
+    );
+
+    void stubSave(Result<void> result) => when(
+      () => profileRepository.updateProfile(avatarUrl: any(named: 'avatarUrl')),
+    ).thenAnswer((_) async => result);
+
+    ImageProvider? shown(WidgetTester tester) =>
+        tester.widget<CircleAvatar>(find.byType(CircleAvatar)).backgroundImage;
+
+    testWidgets('escolher mostra e salva; tocar de novo permite remover', (
+      tester,
+    ) async {
+      ImagePickerPlatform.instance = _FakePicker(png);
+      stubSave(const Success(null));
+      await pumpProfile(tester);
+      expect(shown(tester), isNull);
+
+      await tester.tap(find.bySemanticsLabel('Adicionar foto de perfil'));
+      await tester.pumpAndSettle();
+      expect(shown(tester), isA<MemoryImage>());
+      final saved = verify(
+        () => profileRepository.updateProfile(
+          avatarUrl: captureAny(named: 'avatarUrl'),
+        ),
+      ).captured.single;
+      expect(saved, startsWith('data:image/png;base64,'));
+
+      await tester.tap(find.bySemanticsLabel('Foto de perfil'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Remover foto'));
+      await tester.pumpAndSettle();
+      expect(shown(tester), isNull);
+      verify(() => profileRepository.updateProfile(avatarUrl: '')).called(1);
+    });
+
+    testWidgets('falha ao salvar avisa e volta ao que era', (tester) async {
+      ImagePickerPlatform.instance = _FakePicker(png);
+      stubSave(Error(ServerFailure()));
+      await pumpProfile(tester);
+      await tester.tap(find.bySemanticsLabel('Adicionar foto de perfil'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Não foi possível salvar'), findsOneWidget);
+      expect(shown(tester), isNull);
+    });
+
+    testWidgets('arquivo que não é imagem não é salvo; cancelar não avisa', (
+      tester,
+    ) async {
+      ImagePickerPlatform.instance = _FakePicker(utf8.encode('<svg></svg>'));
+      await pumpProfile(tester);
+      await tester.tap(find.bySemanticsLabel('Adicionar foto de perfil'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Não deu para usar'), findsOneWidget);
+      await tester.tap(find.text('Entendi'));
+      await tester.pumpAndSettle();
+
+      ImagePickerPlatform.instance = _FakePicker(null);
+      await tester.tap(find.bySemanticsLabel('Adicionar foto de perfil'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Não deu para usar'), findsNothing);
+      verifyNever(
+        () =>
+            profileRepository.updateProfile(avatarUrl: any(named: 'avatarUrl')),
+      );
+    });
+
+    test('recusa arquivo grande demais e texto inválido', () {
+      final big = Uint8List(301 * 1024)..setAll(0, [0xFF, 0xD8, 0xFF]);
+      expect(encodeProfilePhoto(big), isNull);
+      expect(profilePhoto('data:image/png;base64,***'), isNull);
+      expect(profilePhoto(''), isNull);
+      expect(profilePhoto('https://x.com/a.png'), isA<NetworkImage>());
+    });
+  });
+
   group(ProfilePage, () {
-    testWidgets('the settings half is grouped, not five loose cards', (
+    testWidgets('one card per row, and none without a subscription to show', (
       tester,
     ) async {
       await pumpProfile(tester);
@@ -163,19 +262,40 @@ void main() {
       await tester.ensureVisible(find.text('Excluir minha conta'));
       await tester.pumpAndSettle();
 
-      // Estudos, Conta, Sair -- "Excluir minha conta" is plain text.
+      // Objetivo, Configurações, Sair -- "Excluir minha conta" is plain text.
       expect(find.byType(SettingsGroup), findsNWidgets(3));
-      expect(find.text('Estudos'), findsOneWidget);
-      expect(find.text('Conta'), findsOneWidget);
+      expect(find.text('Estudos'), findsNothing);
+      expect(find.text('Minha conta'), findsNothing);
+    });
+
+    testWidgets('account and subscription are separate cards with a gap', (
+      tester,
+    ) async {
+      final access = fakeAccessCubit(
+        const AccessStatus(enforced: true, allowed: true, isAdmin: true),
+      );
+      await access.refresh();
+      await pumpProfile(tester, size: const Size(390, 1600), access: access);
+      await tester.tap(find.text('Configurações'));
+      await tester.pumpAndSettle();
+      Finder card(String title) => find.ancestor(
+        of: find.text(title),
+        matching: find.byType(SettingsGroup),
+      );
+      expect(
+        tester.getTopLeft(card('Minha assinatura')).dy -
+            tester.getBottomLeft(card('Minha conta')).dy,
+        AppSpacing.md,
+      );
     });
 
     testWidgets('each row says what is behind it', (tester) async {
       await pumpProfile(tester);
-      await tester.scrollUntilVisible(find.text('Nome, usuário e e-mail'), 200);
+      await tester.scrollUntilVisible(find.text('Configurações'), 200);
 
       // The current value, not just the row's name.
       expect(find.text('ENEM'), findsOneWidget);
-      expect(find.text('Nome, usuário e e-mail'), findsOneWidget);
+      expect(find.text('Conta, assinatura, tema e idioma'), findsOneWidget);
     });
 
     testWidgets('the goal row opens the goal screen', (tester) async {
@@ -214,7 +334,9 @@ void main() {
 
     testWidgets('the account row opens the account screen', (tester) async {
       await pumpProfile(tester);
-      await tester.scrollUntilVisible(find.text('Minha conta'), 200);
+      await tester.scrollUntilVisible(find.text('Configurações'), 200);
+      await tester.tap(find.text('Configurações'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Minha conta'));
       await tester.pumpAndSettle();
 
@@ -225,7 +347,7 @@ void main() {
       tester,
     ) async {
       await pumpProfile(tester);
-      await tester.tap(find.byIcon(Icons.settings_outlined));
+      await tester.tap(find.bySemanticsLabel('Configurações').first);
       await tester.pumpAndSettle();
 
       expect(find.byType(SettingsPage), findsOneWidget);

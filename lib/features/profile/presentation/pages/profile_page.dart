@@ -11,14 +11,13 @@ import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
-import 'package:aura/features/paywall/presentation/widgets/my_subscription_tile.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_state.dart';
 import 'package:aura/features/profile/presentation/pages/goal_settings_page.dart';
-import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/features/profile/presentation/pages/settings_page.dart';
 import 'package:aura/features/profile/presentation/widgets/delete_account_tile.dart';
+import 'package:aura/features/profile/presentation/widgets/profile_photo.dart';
 import 'package:aura/features/profile/presentation/widgets/profile_stats_row.dart';
 import 'package:aura/features/profile/presentation/widgets/settings_group.dart';
 import 'package:aura/features/profile/presentation/widgets/settings_tile.dart';
@@ -32,8 +31,8 @@ import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/features/partners/presentation/widgets/teacher_account_section.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
+import 'package:aura/shared/widgets/app_back_button.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
-import 'package:aura/shared/widgets/section_label.dart';
 
 class ProfilePage extends StatelessWidget {
   const ProfilePage({super.key});
@@ -129,25 +128,6 @@ class _ProfileBody extends StatelessWidget {
     }
   }
 
-  void _openMyAccount(BuildContext context, ProfileState state) {
-    final profileCubit = context.read<ProfileCubit>();
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        // ProfileCubit lives above HomeShellPage, and a route pushed via
-        // Navigator is not a descendant of that provider -- so it is
-        // re-provided by .value here.
-        builder: (_) => BlocProvider.value(
-          value: profileCubit,
-          child: MyAccountPage(
-            initialName: state.profile?.name ?? '',
-            initialUsername: state.profile?.username,
-            email: state.authUser.email,
-          ),
-        ),
-      ),
-    );
-  }
-
   void _openGoal(BuildContext context) {
     final cubit = context.read<ProfileCubit>();
     Navigator.of(context).push(
@@ -159,9 +139,15 @@ class _ProfileBody extends StatelessWidget {
   }
 
   void _openSettings(BuildContext context) {
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => const SettingsPage()));
+    // ProfileCubit lives above HomeShellPage, and a route pushed via Navigator
+    // is not a descendant of that provider -- so it is re-provided here.
+    final cubit = context.read<ProfileCubit>();
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            BlocProvider.value(value: cubit, child: const SettingsPage()),
+      ),
+    );
   }
 
   @override
@@ -185,10 +171,11 @@ class _ProfileBody extends StatelessWidget {
               ModernAppBar(
                 title: t.profilePageTitle,
                 showBackButton: true,
-                trailing: IconButton(
-                  icon: const Icon(Icons.settings_outlined),
-                  tooltip: t.settingsRowLabel,
-                  onPressed: () => _openSettings(context),
+                trailing: AppRingButton(
+                  label: t.settingsRowLabel,
+                  onTap: () => _openSettings(context),
+                  size: 36,
+                  child: const Icon(Icons.tune, size: 18),
                 ),
               ),
               Expanded(
@@ -203,32 +190,7 @@ class _ProfileBody extends StatelessWidget {
                     Center(
                       child: Column(
                         children: [
-                          Container(
-                            padding: const EdgeInsets.all(3),
-                            decoration: BoxDecoration(
-                              shape: BoxShape.circle,
-                              border: Border.all(
-                                color: context.colors.primary,
-                                width: 2,
-                              ),
-                            ),
-                            child: CircleAvatar(
-                              radius: 36,
-                              backgroundColor: context.colors.primary
-                                  .withValues(alpha: 0.14),
-                              backgroundImage:
-                                  (profile?.avatarUrl ?? '').isNotEmpty
-                                  ? NetworkImage(profile!.avatarUrl!)
-                                  : null,
-                              child: (profile?.avatarUrl ?? '').isNotEmpty
-                                  ? null
-                                  : Icon(
-                                      Icons.person_outline,
-                                      color: context.colors.primary,
-                                      size: 32,
-                                    ),
-                            ),
-                          ),
+                          ProfilePhotoButton(url: profile?.avatarUrl),
                           const SizedBox(height: AppSpacing.md),
                           Text(
                             (profile?.name.isNotEmpty ?? false)
@@ -273,47 +235,38 @@ class _ProfileBody extends StatelessWidget {
                       ),
                     ],
                     const SizedBox(height: AppSpacing.xl),
-                    SectionLabel(t.studiesSectionLabel),
                     SettingsGroup(
-                      children: [
-                        SettingsTile(
-                          icon: Icons.flag_outlined,
-                          title: t.goalRowLabel,
-                          subtitle:
-                              profile?.goal?.label(language) ??
-                              t.notInformedLabel,
-                          onTap: () => _openGoal(context),
-                        ),
-                      ],
+                      child: SettingsTile(
+                        icon: Icons.flag_outlined,
+                        title: t.goalRowLabel,
+                        subtitle:
+                            profile?.goal?.label(language) ??
+                            t.notInformedLabel,
+                        onTap: () => _openGoal(context),
+                      ),
                     ),
                     if (!context.watch<AccessCubit>().state.status.isStaff)
                       const TeacherAccountSection(onlyIfUnlinked: true),
                     const SizedBox(height: AppSpacing.lg),
-                    SectionLabel(t.accountSectionLabel),
                     SettingsGroup(
-                      children: [
-                        SettingsTile(
-                          icon: Icons.person_outline,
-                          title: t.myAccountRowLabel,
-                          subtitle: t.myAccountRowSubtitle,
-                          onTap: () => _openMyAccount(context, state),
-                        ),
-                        const MySubscriptionTile(),
-                      ],
+                      child: SettingsTile(
+                        icon: Icons.tune,
+                        title: t.settingsRowLabel,
+                        subtitle: t.settingsRowSubtitle,
+                        onTap: () => _openSettings(context),
+                      ),
                     ),
                     const SizedBox(height: AppSpacing.lg),
                     SettingsGroup(
-                      children: [
-                        SettingsTile(
-                          icon: Icons.logout_rounded,
-                          title: t.signOutButtonLabel,
-                          // Acts here instead of opening a screen, and is
-                          // toned down to say so.
-                          showChevron: false,
-                          tone: SettingsTileTone.muted,
-                          onTap: () => _confirmSignOut(context, t),
-                        ),
-                      ],
+                      child: SettingsTile(
+                        icon: Icons.logout_rounded,
+                        title: t.signOutButtonLabel,
+                        // Acts here instead of opening a screen, and is
+                        // toned down to say so.
+                        showChevron: false,
+                        tone: SettingsTileTone.muted,
+                        onTap: () => _confirmSignOut(context, t),
+                      ),
                     ),
                     const SizedBox(height: AppSpacing.lg),
                     // Apart from everything else: ending the account is not

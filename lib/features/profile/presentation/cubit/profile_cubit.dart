@@ -47,6 +47,7 @@ class ProfileCubit extends Cubit<ProfileState> {
     String? username,
     Goal? goal,
     String? examYear,
+    String? avatarUrl,
   }) async {
     // Optimistic: the choice shows up the instant it's tapped instead of
     // after the round trip, which on a slow connection read as "the screen
@@ -60,6 +61,7 @@ class ProfileCubit extends Cubit<ProfileState> {
             username: username,
             goal: goal,
             examYear: examYear,
+            avatarUrl: avatarUrl,
           ),
         ),
       );
@@ -69,6 +71,7 @@ class ProfileCubit extends Cubit<ProfileState> {
       username: username,
       goal: goal,
       examYear: examYear,
+      avatarUrl: avatarUrl,
     );
     switch (result) {
       case Success():

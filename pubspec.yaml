@@ -70,6 +70,7 @@ dependencies:
   flutter_math_fork: ^0.7.4
   markdown: ^7.3.1
   flutter_tts: ^4.2.5
+  image_picker: ^1.2.4
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -88,6 +89,7 @@ dev_dependencies:
   # Só para os harnesses de performance (integration_test/perf); não entra no build.
   integration_test:
     sdk: flutter
+  image_picker_platform_interface: ^2.11.2
 
 # Launcher icons (so o icone de instalacao) vem de tool/gen_app_icon.py: o "A"
 # oficial sobre degrade escuro sutil, sem cantos (cada SO aplica a mascara).

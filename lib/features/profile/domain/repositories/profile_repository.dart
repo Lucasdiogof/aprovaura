@@ -20,5 +20,6 @@ abstract class ProfileRepository {
     String? username,
     Goal? goal,
     String? examYear,
+    String? avatarUrl,
   });
 }

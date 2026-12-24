@@ -4,6 +4,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/router/app_route_observer.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/features/auth/domain/entities/app_user.dart';
+import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/home/l10n/home_strings.dart';
 import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_shell_state.dart';
@@ -56,8 +57,15 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
   void _openProfile(BuildContext context) => Navigator.of(context).push(
     MaterialPageRoute<void>(
       settings: const RouteSettings(name: 'profile'),
-      builder: (_) =>
-          BlocProvider.value(value: _profileCubit, child: const ProfilePage()),
+      builder: (_) => MultiBlocProvider(
+        providers: [
+          BlocProvider.value(value: _profileCubit),
+          // A rota empilhada não enxerga o provider de /home: sem ele "Sair" e
+          // "Excluir minha conta" falham.
+          BlocProvider.value(value: context.read<AuthCubit>()),
+        ],
+        child: const ProfilePage(),
+      ),
     ),
   );
 
