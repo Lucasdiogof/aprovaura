@@ -10,7 +10,7 @@ import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
 import 'package:aura/features/favorites/presentation/pages/favorites_list_page.dart';
-import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart';
+import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_state.dart';
 import 'package:aura/features/mock_exam/domain/entities/active_mock_exam.dart';
@@ -49,7 +49,10 @@ class PracticeOptionsList extends StatelessWidget {
           ? context.read<FlashcardHomeCubit>()
           : null;
       unawaited(
-        FlashcardNavigation.openHub(context).then((_) => cards?.load()),
+        context
+            .read<HomeShellCubit>()
+            .openFromHome(HomeShellCubit.flashcardsTab)
+            .then((_) => cards?.load()),
       );
       return;
     }
@@ -288,4 +291,3 @@ class _Body extends StatelessWidget {
     );
   }
 }
-

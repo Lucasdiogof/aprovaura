@@ -74,6 +74,19 @@ void main() {
   Color iconColour(WidgetTester tester, IconData icon) =>
       tester.widget<Icon>(find.byIcon(icon)).color!;
 
+  // The label's weight and color live on the AnimatedDefaultTextStyle that
+  // wraps it, not on the Text itself -- that is what makes the crossfade
+  // between selected and unselected possible.
+  TextStyle labelStyle(WidgetTester tester, String label) => tester
+      .widgetList<AnimatedDefaultTextStyle>(
+        find.ancestor(
+          of: find.text(label),
+          matching: find.byType(AnimatedDefaultTextStyle),
+        ),
+      )
+      .first
+      .style;
+
   group(AuraBottomNavBar, () {
     testWidgets('every tab keeps its label', (tester) async {
       await pumpBar(tester);
@@ -104,11 +117,11 @@ void main() {
       expect(iconColour(tester, Icons.bolt_rounded), colors.primary);
       expect(iconColour(tester, Icons.home_outlined), colors.textSecondary);
 
-      final selectedLabel = tester.widget<Text>(find.text('Praticar'));
-      final otherLabel = tester.widget<Text>(find.text('Início'));
-      expect(selectedLabel.style?.fontWeight, FontWeight.w700);
-      expect(otherLabel.style?.fontWeight, FontWeight.w500);
-      expect(selectedLabel.style?.color, colors.primary);
+      final selectedLabel = labelStyle(tester, 'Praticar');
+      final otherLabel = labelStyle(tester, 'Início');
+      expect(selectedLabel.fontWeight, FontWeight.w700);
+      expect(otherLabel.fontWeight, FontWeight.w500);
+      expect(selectedLabel.color, colors.primary);
     });
 
     testWidgets('tapping another tab reports it once', (tester) async {
@@ -169,10 +182,7 @@ void main() {
       expect(taps, [1]);
       // The active state does not depend on the animation.
       expect(find.byIcon(Icons.bolt_rounded), findsOneWidget);
-      expect(
-        tester.widget<Text>(find.text('Praticar')).style?.fontWeight,
-        FontWeight.w700,
-      );
+      expect(labelStyle(tester, 'Praticar').fontWeight, FontWeight.w700);
       expect(tester.takeException(), isNull);
     });
   });

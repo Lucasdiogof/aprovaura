@@ -7,6 +7,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/features/error_review/domain/repositories/error_review_repository.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
 import 'package:aura/features/home/domain/repositories/daily_goal_repository.dart';
+import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/home/presentation/cubit/home_summary_cubit.dart';
 import 'package:aura/features/mock_exam/domain/entities/active_mock_exam.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_item.dart';
@@ -132,6 +133,28 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Montar outro'), findsNothing);
+  });
+
+  testWidgets('Flashcards switches to its tab instead of pushing a page', (
+    tester,
+  ) async {
+    final shell = HomeShellCubit();
+    addTearDown(shell.close);
+    await tester.pumpApp(
+      const Scaffold(body: SingleChildScrollView(child: PracticeOptionsList())),
+      providers: [
+        BlocProvider<HomeSummaryCubit>.value(value: summaryCubit),
+        BlocProvider<HomeShellCubit>.value(value: shell),
+      ],
+    );
+    await tester.pumpAndSettle();
+
+    await tester.ensureVisible(find.text('Flashcards'));
+    await tester.tap(find.text('Flashcards'));
+    await tester.pumpAndSettle();
+
+    expect(shell.state.index, HomeShellCubit.flashcardsTab);
+    expect(find.byType(PracticeOptionsList), findsOneWidget);
   });
 
   testWidgets('Home progress count updates after answering', (tester) async {

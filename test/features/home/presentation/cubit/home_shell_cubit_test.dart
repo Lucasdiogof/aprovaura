@@ -16,6 +16,24 @@ void main() {
       expect: () => [const HomeShellState(index: 2)],
     );
 
+    test('openFromHome switches tab and completes back on Home', () async {
+      final cubit = HomeShellCubit();
+      var back = false;
+      final opened = cubit
+          .openFromHome(HomeShellCubit.flashcardsTab)
+          .then((_) => back = true);
+
+      expect(cubit.state.index, HomeShellCubit.flashcardsTab);
+      cubit.navigateToTab(HomeShellCubit.trailsTab);
+      await pumpEventQueue();
+      expect(back, isFalse);
+
+      cubit.navigateToTab(HomeShellCubit.homeTab);
+      await opened;
+      expect(back, isTrue);
+      await cubit.close();
+    });
+
     blocTest<HomeShellCubit, HomeShellState>(
       'navigateToTab called repeatedly emits one state per call',
       build: HomeShellCubit.new,

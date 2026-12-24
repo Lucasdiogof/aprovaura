@@ -308,6 +308,9 @@ class _PracticePageState extends State<PracticePage> {
           Expanded(
             child: SafeArea(
               top: false,
+              // The shell reports the floating bar as bottom inset: applying
+              // it here would cut the list above the glass.
+              bottom: false,
               child: LayoutBuilder(
                 builder: (context, box) {
                   // Mesma margem lateral do Início e do Perfil: a tela ocupa a largura toda.

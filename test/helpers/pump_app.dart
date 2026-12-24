@@ -24,6 +24,13 @@ LocaleCubit _testLocaleCubit() {
   return _TestLocaleCubit();
 }
 
+// Hosts [page] the way the shell does: under a bar that floats over it.
+Widget behindFloatingBar(Widget page) => Scaffold(
+  extendBody: true,
+  body: page,
+  bottomNavigationBar: const SizedBox(height: 100),
+);
+
 extension PumpApp on WidgetTester {
   // Wraps [child] with the providers/theme every page needs to render on
   // its own in a widget test, without booting the real app/router.

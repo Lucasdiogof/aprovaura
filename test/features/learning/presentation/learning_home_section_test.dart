@@ -1,9 +1,11 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:mocktail/mocktail.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/presentation/widgets/learning_home_section.dart';
@@ -75,6 +77,27 @@ void main() {
     serve(hasTracks: true);
     await pump(t);
     expect(find.text('Trilhas de estudo'), findsOneWidget);
+  });
+
+  testWidgets('Explorar troca para a aba Trilhas e atualiza ao voltar', (
+    t,
+  ) async {
+    serve(hasTracks: true);
+    final shell = HomeShellCubit();
+    addTearDown(shell.close);
+    await t.pumpApp(
+      const Scaffold(body: LearningHomeSection()),
+      providers: [BlocProvider<HomeShellCubit>.value(value: shell)],
+    );
+    await t.pumpAndSettle();
+    await t.tap(find.text('Trilhas de estudo'));
+    await t.pumpAndSettle();
+    expect(shell.state.index, HomeShellCubit.trailsTab);
+
+    serve(data: _continue, hasTracks: true);
+    shell.navigateToTab(HomeShellCubit.homeTab);
+    await t.pumpAndSettle();
+    expect(find.text('TRILHAS'), findsOneWidget);
   });
 
   testWidgets('concluída com etapas novas volta ao Continuar', (t) async {

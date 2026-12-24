@@ -90,6 +90,9 @@ class _HomePageState extends State<HomePage> {
         body: Stack(
           children: [
             SafeArea(
+              // The shell reports the floating bar as bottom inset: applying
+              // it here would cut the page above the glass.
+              bottom: false,
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(
                   AppSpacing.pageHorizontal,

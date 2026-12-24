@@ -31,6 +31,7 @@ import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import '../../../../helpers/fakes.dart';
+import '../../../../helpers/pump_app.dart';
 
 class _MockDailyGoalRepository extends Mock implements DailyGoalRepository {}
 
@@ -146,8 +147,9 @@ void main() {
     WidgetTester tester, {
     ThemeData? theme,
     Widget home = const HomePage(),
+    Size size = const Size(400, 1400),
   }) async {
-    tester.view.physicalSize = const Size(400, 1400);
+    tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(
@@ -192,6 +194,17 @@ void main() {
 
       expect(find.textContaining('14'), findsWidgets);
     });
+  });
+
+  testWidgets('the page scrolls behind the floating bar', (tester) async {
+    await pumpHome(
+      tester,
+      home: behindFloatingBar(const HomePage()),
+      size: const Size(400, 600),
+    );
+    await settleBaseline(tester);
+
+    expect(tester.getRect(find.byType(SingleChildScrollView)).bottom, 600);
   });
 
   testWidgets('the goal card is hidden, not 0, when the count fails', (

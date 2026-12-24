@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/shared/widgets/aura_sliding_pill.dart';
 import 'package:aura/shared/widgets/aura_sparkle_burst.dart';
 
 /// One tab in [AuraBottomNavBar].
@@ -56,10 +57,6 @@ class AuraBottomNavBar extends StatefulWidget {
   /// Gap between the pill and the screen edges / the home indicator.
   static const _floatMargin = 12.0;
 
-  /// Strip above the pill where scrolled content melts into glass (blurred,
-  /// fading out) instead of ending in a flat, unblurred gap.
-  static const _fadeAbove = 28.0;
-
   /// The pill lane, the gap, and however tall one line of label is at the
   /// reader's font size.
   static double _barHeight(BuildContext context) {
@@ -72,8 +69,10 @@ class AuraBottomNavBar extends StatefulWidget {
   /// What a page's own scrollable must add at the bottom so its last
   /// content can clear the floating pill instead of staying hidden under
   /// it forever (only the part still scrolling past should show blurred).
+  /// The shell's `extendBody` already reports the bar, its margin and the
+  /// system inset as the page's bottom padding.
   static double clearance(BuildContext context) =>
-      _barHeight(context) + _floatMargin * 2 + _fadeAbove;
+      MediaQuery.paddingOf(context).bottom + _floatMargin;
 
   @override
   State<AuraBottomNavBar> createState() => _AuraBottomNavBarState();
@@ -120,7 +119,7 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
     final reduced = _animationsOff;
     final dark = Theme.of(context).brightness == Brightness.dark;
 
-    final glassTint = colors.surface.withValues(alpha: dark ? 0.46 : 0.34);
+    final glassTint = colors.surface.withValues(alpha: dark ? 0.38 : 0.26);
 
     return Padding(
       padding: EdgeInsets.fromLTRB(
@@ -132,29 +131,10 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          // Scrolled content melts into the pill's glass instead of ending in
-          // a flat, unblurred gap above it.
-          IgnorePointer(
-            child: ClipRect(
-              child: BackdropFilter(
-                filter: ImageFilter.blur(sigmaX: 4, sigmaY: 4),
-                child: Container(
-                  height: AuraBottomNavBar._fadeAbove,
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      colors: [glassTint.withValues(alpha: 0), glassTint],
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
           ClipRRect(
             borderRadius: BorderRadius.circular(AppRadius.pill),
             child: BackdropFilter(
-              filter: ImageFilter.blur(sigmaX: 9, sigmaY: 9),
+              filter: ImageFilter.blur(sigmaX: 7, sigmaY: 7),
               child: Container(
                 decoration: BoxDecoration(
                   // Glass: content still shows through the blur, dimmed, not
@@ -164,13 +144,6 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
                   border: Border.all(
                     color: colors.border.withValues(alpha: 0.9),
                   ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.black.withValues(alpha: 0.12),
-                      blurRadius: 20,
-                      offset: const Offset(0, 8),
-                    ),
-                  ],
                 ),
                 child: SizedBox(
                   // Grows with the label instead of clipping it: at a large
@@ -188,22 +161,25 @@ class _AuraBottomNavBarState extends State<AuraBottomNavBar>
                       return Stack(
                         children: [
                           // The pill travels between tabs on its own layer, so it
-                          // slides instead of appearing somewhere else.
-                          AnimatedPositioned(
-                            duration: reduced ? Duration.zero : _slide,
-                            curve: Curves.easeOutCubic,
-                            left: pillLeft,
-                            top: AuraBottomNavBar._pillTop,
-                            width: AuraBottomNavBar._pillWidth,
-                            height: AuraBottomNavBar._pillHeight,
-                            child: DecoratedBox(
-                              decoration: BoxDecoration(
-                                color: colors.primary.withValues(alpha: 0.14),
-                                borderRadius: BorderRadius.circular(
-                                  AppRadius.pill,
-                                ),
-                              ),
+                          // slides instead of appearing somewhere else. It
+                          // stretches toward the destination tab and settles
+                          // back into shape on arrival, and only drifts from
+                          // violet towards cyan while actually in flight.
+                          AuraSlidingPill(
+                            index: widget.currentIndex,
+                            slotWidth: slotWidth,
+                            size: const Size(
+                              AuraBottomNavBar._pillWidth,
+                              AuraBottomNavBar._pillHeight,
                             ),
+                            top: AuraBottomNavBar._pillTop,
+                            duration: reduced ? Duration.zero : _slide,
+                            reducedMotion: reduced,
+                            colors: [
+                              colors.primary.withValues(alpha: 0.14),
+                              colors.auraCyan.withValues(alpha: 0.14),
+                            ],
+                            borderRadius: BorderRadius.circular(AppRadius.pill),
                           ),
                           // The burst lands on the destination immediately -- it is
                           // an arrival, not something dragged across the bar.
@@ -292,10 +268,20 @@ class _NavItem extends StatelessWidget {
                         ? Duration.zero
                         : const Duration(milliseconds: 220),
                     curve: Curves.easeOutCubic,
-                    child: Icon(
-                      selected ? destination.selectedIcon : destination.icon,
-                      size: 24,
-                      color: tone,
+                    // A tween of its own, not just a conditional color: the
+                    // icon eases into the new tone instead of snapping the
+                    // instant the pill starts moving.
+                    child: TweenAnimationBuilder<Color?>(
+                      tween: ColorTween(end: tone),
+                      duration: reduced
+                          ? Duration.zero
+                          : const Duration(milliseconds: 220),
+                      curve: Curves.easeOutCubic,
+                      builder: (context, color, _) => Icon(
+                        selected ? destination.selectedIcon : destination.icon,
+                        size: 24,
+                        color: color,
+                      ),
                     ),
                   ),
                 ),
@@ -303,15 +289,21 @@ class _NavItem extends StatelessWidget {
               const SizedBox(height: AuraBottomNavBar._labelGap),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
-                child: Text(
-                  destination.label,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.center,
+                child: AnimatedDefaultTextStyle(
+                  duration: reduced
+                      ? Duration.zero
+                      : const Duration(milliseconds: 220),
+                  curve: Curves.easeOutCubic,
                   style: TextStyle(
                     fontSize: AuraBottomNavBar._labelSize,
                     fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
                     color: tone,
+                  ),
+                  child: Text(
+                    destination.label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    textAlign: TextAlign.center,
                   ),
                 ),
               ),

@@ -95,6 +95,16 @@ void main() {
       expect(find.text('Redação'), findsOneWidget);
     });
 
+    testWidgets('the list scrolls behind the floating bar', (tester) async {
+      await tester.pumpApp(behindFloatingBar(const PracticePage()));
+      await tester.pumpAndSettle();
+
+      expect(
+        tester.getRect(find.byType(CustomScrollView)).bottom,
+        tester.getRect(find.byType(PracticePage)).bottom,
+      );
+    });
+
     testWidgets('Redação opens its own route, not the catalog', (tester) async {
       await tester.pumpApp(const PracticePage());
       await tester.pumpAndSettle();

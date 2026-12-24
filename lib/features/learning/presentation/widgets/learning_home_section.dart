@@ -4,6 +4,7 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/features/home/presentation/cubit/home_shell_cubit.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/l10n/learning_strings.dart';
@@ -79,8 +80,12 @@ class _Body extends StatelessWidget {
           );
         }
         if (!hasTracks) return const SizedBox(height: AppSpacing.md);
-        void explore() =>
-            _open(context, () => LearningNavigation.openTrailsList(context));
+        void explore() => _open(
+          context,
+          () => context.read<HomeShellCubit>().openFromHome(
+            HomeShellCubit.trailsTab,
+          ),
+        );
         return Padding(
           padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
           child: Semantics(

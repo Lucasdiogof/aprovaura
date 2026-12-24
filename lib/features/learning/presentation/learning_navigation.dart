@@ -122,16 +122,6 @@ class LearningNavigation {
       ),
     );
   }
-
-  static Future<void> openTrailsList(BuildContext context) {
-    if (openPaywallIfBlocked(context)) return Future<void>.value();
-    return Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        settings: const RouteSettings(name: 'trails'),
-        builder: (_) => const TrailsListPage(onOpenTrail: openTrail),
-      ),
-    );
-  }
 }
 
 class _PracticePage extends StatelessWidget {
