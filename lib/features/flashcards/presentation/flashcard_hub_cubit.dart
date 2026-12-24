@@ -52,6 +52,7 @@ class FlashcardHubState {
 class FlashcardHubCubit extends Cubit<FlashcardHubState> {
   FlashcardHubCubit(this.runtime)
     : _owner = runtime.repository.userId,
+      _wasOpen = runtime.access.gate == AccessGate.open,
       super(const FlashcardHubState(loading: true)) {
     _accounts = runtime.repository.accountChanges.listen((id) {
       if (id != _owner) {
@@ -69,6 +70,7 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
   final String? _owner;
   bool _revoked = false;
   bool _loading = false;
+  bool _wasOpen;
   int _generation = 0;
   late final StreamSubscription<String?> _accounts;
   late final StreamSubscription<AccessState> _access;
@@ -89,9 +91,15 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
       _clear();
       return;
     }
-    if (!s.loading &&
-        (runtime.access.gate != AccessGate.open || s.legalPending.isNotEmpty))
+    if (s.loading) return;
+    final open = runtime.access.gate == AccessGate.open;
+    final reopened = open && !_wasOpen;
+    _wasOpen = open;
+    if (!open) {
       _clear();
+    } else if (reopened) {
+      unawaited(load());
+    }
   }
 
   void _onConnection() {
@@ -134,7 +142,14 @@ class FlashcardHubCubit extends Cubit<FlashcardHubState> {
         _owner!,
         offline: !runtime.monitor.isOnline,
       )) {
-        if (valid()) _clear();
+        if (!valid()) return;
+        // Só é falta de plano quando o portão central diz isso; o resto é
+        // falha técnica e precisa oferecer "tentar de novo".
+        if (runtime.access.gate == AccessGate.open) {
+          emit(FlashcardHubState(failure: UnexpectedFailure()));
+        } else {
+          _clear();
+        }
         return;
       }
       final store = runtime.storeForCurrentUser();

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
 import 'package:aura/features/flashcards/l10n/flashcard_strings.dart';
@@ -12,7 +13,6 @@ import 'package:aura/features/flashcards/presentation/flashcard_navigation.dart'
 import 'package:aura/features/flashcards/presentation/flashcard_widgets.dart';
 import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
-import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -91,9 +91,9 @@ class FlashcardHubPage extends StatelessWidget {
                 }
                 return ListView(
                   padding: EdgeInsets.fromLTRB(
-                    appHorizontalPadding(context),
+                    AppSpacing.pageHorizontal,
                     20,
-                    appHorizontalPadding(context),
+                    AppSpacing.pageHorizontal,
                     AuraBottomNavBar.clearance(context),
                   ),
                   children: [

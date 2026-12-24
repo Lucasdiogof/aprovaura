@@ -41,7 +41,6 @@ class FlashcardRuntime {
     if (repository.userId != owner ||
         _authorizedOwner != owner ||
         access.gate != AccessGate.open ||
-        s.legalPending.isNotEmpty ||
         !s.status.allowed ||
         verified == null ||
         !verified.allowed ||
