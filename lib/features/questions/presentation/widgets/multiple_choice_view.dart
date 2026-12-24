@@ -9,13 +9,10 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
-import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
-import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_secondary_achievement.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_sequence.dart';
-import 'package:aura/features/aurudo_reaction/presentation/aurudo_achievement_badge.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_activity_completion.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
@@ -583,14 +580,6 @@ class _FinishedViewState extends State<_FinishedView> {
         : widget.correctCount / widget.totalCount;
     final tier = QuizResultTier.fromFraction(fraction);
     final xpEarned = widget.correctCount * UserXp.auraPerCorrectAnswer;
-    // A sequência e a meta diária já aparecem na Home; aqui só ocupavam espaço.
-    final secondary = reaction.secondary
-        .where(
-          (a) =>
-              a.type != AurudoSecondaryAchievementType.streakMilestone &&
-              a.type != AurudoSecondaryAchievementType.dailyGoalComplete,
-        )
-        .toList();
 
     // Botões fixos embaixo (fora da rolagem): "Revisar erros" e "Sair" nunca ficam fora da tela.
     return Column(
@@ -631,12 +620,6 @@ class _FinishedViewState extends State<_FinishedView> {
                         strings: strings,
                         instant: _instant,
                       ),
-                      stats: secondary.isEmpty
-                          ? null
-                          : _SecondaryBadgesRow(
-                              achievements: secondary,
-                              strings: strings,
-                            ),
                     ),
                   ),
                 ),
@@ -837,46 +820,6 @@ class _CountUp extends StatelessWidget {
         curve: Curves.easeOutCubic,
       ),
       builder: (_, n, _) => builder(n),
-    );
-  }
-}
-
-class _SecondaryBadgesRow extends StatelessWidget {
-  const _SecondaryBadgesRow({
-    required this.achievements,
-    required this.strings,
-  });
-
-  final List<AurudoSecondaryAchievement> achievements;
-  final MultipleChoiceStrings strings;
-
-  String _labelFor(AurudoSecondaryAchievement achievement) =>
-      switch (achievement.type) {
-        AurudoSecondaryAchievementType.levelUp => strings.levelUpBadge(
-          achievement.value!,
-        ),
-        AurudoSecondaryAchievementType.streakMilestone =>
-          strings.streakMilestoneBadge(achievement.value!),
-        AurudoSecondaryAchievementType.dailyGoalComplete =>
-          strings.dailyGoalBadge,
-      };
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 24),
-      child: Wrap(
-        alignment: WrapAlignment.center,
-        spacing: AppSpacing.sm,
-        runSpacing: AppSpacing.sm,
-        children: [
-          for (final achievement in achievements)
-            AurudoAchievementBadge(
-              achievement: achievement,
-              label: _labelFor(achievement),
-            ),
-        ],
-      ),
     );
   }
 }

@@ -329,7 +329,7 @@ void main() {
   });
 
   group('$MapQuizPage achievements', () {
-    testWidgets('a level up rides along as a badge, perfect stays the scene', (
+    testWidgets('a level up never shows a badge, perfect stays the scene', (
       tester,
     ) async {
       when(
@@ -345,7 +345,7 @@ void main() {
 
       expect(find.byType(AurudoFarmHandsAnimation), findsOneWidget);
       expect(find.text('Perfeito!'), findsOneWidget);
-      expect(find.text('Nível 8'), findsOneWidget);
+      expect(find.text('Nível 8'), findsNothing);
     });
 
     testWidgets('the daily goal completing never shows a badge here', (
@@ -404,9 +404,9 @@ void main() {
       await finishPerfect(tester);
 
       expect(find.byType(AurudoFarmHandsAnimation), findsOneWidget);
-      // Level-up and streak badges ride along; the daily goal does not (the
-      // Home already shows it).
-      expect(find.byType(AurudoAchievementBadge), findsNWidgets(2));
+      // Only the streak badge rides along: not the level, not the daily goal.
+      expect(find.byType(AurudoAchievementBadge), findsOneWidget);
+      expect(find.text('7 dias seguidos'), findsOneWidget);
       expect(find.text('Perfeito!'), findsOneWidget);
     });
   });

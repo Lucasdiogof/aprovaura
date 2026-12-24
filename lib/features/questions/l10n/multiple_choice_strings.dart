@@ -241,24 +241,6 @@ class MultipleChoiceStrings {
     _ => percent == null ? finishedTitle(tier) : resultTitle(percent),
   };
 
-  String levelUpBadge(int level) => switch (language) {
-    AppLanguage.portuguese => 'Nível $level',
-    AppLanguage.english => 'Level $level',
-    AppLanguage.spanish => 'Nivel $level',
-  };
-
-  String streakMilestoneBadge(int days) => switch (language) {
-    AppLanguage.portuguese => '$days dias seguidos',
-    AppLanguage.english => '$days-day streak',
-    AppLanguage.spanish => '$days días seguidos',
-  };
-
-  String get dailyGoalBadge => switch (language) {
-    AppLanguage.portuguese => 'Meta batida',
-    AppLanguage.english => 'Goal reached',
-    AppLanguage.spanish => 'Meta alcanzada',
-  };
-
   String get correctionTitle => switch (language) {
     AppLanguage.portuguese => 'Revisão concluída!',
     AppLanguage.english => 'Review complete!',

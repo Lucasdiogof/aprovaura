@@ -364,11 +364,9 @@ class _FinishedViewState extends State<_FinishedView> {
     if (reaction == null) {
       return const Center(child: AppAuraLoader.medium());
     }
-    // A meta diária já aparece na Home; aqui só ocupava espaço.
+    // O nível e a meta diária só ocupavam espaço aqui.
     final secondaryBadges = reaction.secondary
-        .where(
-          (a) => a.type != AurudoSecondaryAchievementType.dailyGoalComplete,
-        )
+        .where((a) => a.type == AurudoSecondaryAchievementType.streakMilestone)
         .toList();
 
     final strings = widget.strings;

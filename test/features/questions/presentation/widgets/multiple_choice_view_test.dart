@@ -421,9 +421,7 @@ void main() {
       );
     });
 
-    testWidgets('perfect + level up shows the level-up badge alongside it', (
-      tester,
-    ) async {
+    testWidgets('perfect + level up shows no level badge', (tester) async {
       when(
         () => xpRepository.awardQuizXp(
           attemptId: any(named: 'attemptId'),
@@ -437,7 +435,7 @@ void main() {
       await answerAll(tester, correct: [true, true]);
 
       expect(find.text('Perfeito!'), findsOneWidget);
-      expect(find.text('Nível 8'), findsOneWidget);
+      expect(find.text('Nível 8'), findsNothing);
     });
 
     testWidgets(
