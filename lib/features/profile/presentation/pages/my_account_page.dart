@@ -11,7 +11,6 @@ import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/partners/presentation/widgets/teacher_account_section.dart';
-import 'package:aura/features/partners/presentation/widgets/study_sharing_section.dart';
 import 'package:aura/features/profile/presentation/widgets/account_security_section.dart';
 import 'package:aura/features/profile/presentation/cubit/account_form_cubit.dart';
 import 'package:aura/features/profile/presentation/cubit/account_form_state.dart';
@@ -214,7 +213,6 @@ class _MyAccountPageState extends State<MyAccountPage> {
                         if (!context.watch<AccessCubit>().state.status.isStaff)
                           const TeacherAccountSection(),
                         const SizedBox(height: 16),
-                        const StudySharingSection(),
                         const AccountSecuritySection(),
                         const SizedBox(height: 20),
                         AppButton(

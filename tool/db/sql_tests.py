@@ -213,22 +213,13 @@ try:
     ok("comissão liberada só após conciliar (845)", one("select coalesce(sum(l.amount_cents),0) from commission_ledger l join payments p on p.id=l.payment_id where p.external_id='GPA.QA1'") == 845)
     ok("divergência não alterou o pagamento", one("select gross_cents from payments where external_id='GPA.QA1' and provider='google'") == 1990)
 
-    # ------------------------------------------------------------------ Idade e compartilhamento
+    # ------------------------------------------------------------------ Acompanhamento pelo professor
     minor = new_user("minor")
     as_user(minor)
-    raises("menor/desconhecido não ativa compartilhamento", "select set_study_sharing(true, 'v1')", code="P0051")
-    q("select set_my_age_band('adult')")
-    raises("autodeclaração de adulto NÃO basta para compartilhar", "select set_study_sharing(true, 'v1')", code="P0051")
-    as_service()
-    q("insert into study_sharing_eligibility (user_id, status, method, note) values (%s, 'verified', 'admin_review', 'teste') on conflict (user_id) do update set status='verified'", minor)
-    as_user(minor)
-    q("select set_study_sharing(true, 'v1')")
-    as_service()
-    ok("adulto com elegibilidade verificada e consentimento compartilha", one("select _student_shares(%s)", minor) is True)
-    as_user(minor)
+    raises("aluno não liga nem desliga o acompanhamento", "select set_study_sharing(false, 'v1')", code="42501")
     q("select set_my_age_band('13_15')")
     as_service()
-    ok("declarar-se menor encerra o compartilhamento", one("select _student_shares(%s)", minor) is False)
+    ok("professor acompanha todo aluno, inclusive menor", one("select _student_shares(%s)", minor) is True)
 
     # ------------------------------------------------------------------ Permissões (negativas)
     for who, setter in (("anônimo", anon), ("usuário comum", lambda: as_user(plain))):

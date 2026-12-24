@@ -30,6 +30,6 @@ if __name__ == "__main__":
         print("testes cadastro social: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])
 
         r = subprocess.run(["docker", "exec", "-i", PG, "psql", "-U", "postgres", "-v", "ON_ERROR_STOP=1"],
-                           input=open(os.path.join(AQUI, "test_study_sharing.sql"), "rb").read(), capture_output=True)
+                           input=open(os.path.join(AQUI, "test_partner_monitoring.sql"), "rb").read(), capture_output=True)
         out = (r.stdout + r.stderr).decode("utf-8", "replace")
-        print("testes compartilhamento: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])
+        print("testes acompanhamento: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])
