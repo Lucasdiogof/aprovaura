@@ -145,11 +145,7 @@ class _SummaryRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = MockExamStrings(language);
-    final style = subjectStyle(
-      entry.subject,
-      language,
-      fallbackColor: context.colors.primary,
-    );
+    final style = subjectStyle(entry.subject, language);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: AppSpacing.xs + 2),
       child: Row(

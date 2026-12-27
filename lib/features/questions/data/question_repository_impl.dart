@@ -6,6 +6,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/content_category/data/category_rpc.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/questions/data/question_json.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -46,7 +47,7 @@ class QuestionRepositoryImpl implements QuestionRepository {
     if (raw is! List || raw.isEmpty) return null;
     try {
       return raw
-          .map((row) => _fromJson(Map<String, dynamic>.from(row as Map)))
+          .map((row) => questionFromJson(Map<String, dynamic>.from(row as Map)))
           .toList(growable: false);
     } catch (_) {
       return null;
@@ -66,7 +67,7 @@ class QuestionRepositoryImpl implements QuestionRepository {
       }, _categorySource()).withRequestTimeout(const Duration(seconds: 8));
       final questions = rows
           .cast<Map<String, dynamic>>()
-          .map(_fromJson)
+          .map(questionFromJson)
           .toList(growable: false);
       if (rows.isNotEmpty) {
         await _cache.writeBounded(
@@ -124,7 +125,7 @@ class QuestionRepositoryImpl implements QuestionRepository {
   QuestionPage _toPage(List<Map<String, dynamic>> rows, int total, int limit) {
     final last = rows.isEmpty ? null : rows.last;
     return QuestionPage(
-      questions: rows.map(_fromJson).toList(growable: false),
+      questions: rows.map(questionFromJson).toList(growable: false),
       totalCount: total,
       next: rows.length < limit || last == null
           ? null
@@ -214,13 +215,4 @@ class QuestionRepositoryImpl implements QuestionRepository {
     }
     return Error(failure);
   }
-
-  Question _fromJson(Map<String, dynamic> json) => Question(
-    id: json['id'] as String,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List<dynamic>).cast<String>(),
-    correctIndex: json['correct_index'] as int,
-    explanation: json['explanation'] as String?,
-    difficulty: QuestionDifficulty.fromDb(json['difficulty'] as String?),
-  );
 }

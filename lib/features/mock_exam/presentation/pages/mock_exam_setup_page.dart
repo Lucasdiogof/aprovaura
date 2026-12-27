@@ -6,6 +6,7 @@ import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/core/utils/fold_text.dart';
 import 'package:aura/features/mock_exam/domain/mock_exam_failure.dart';
 import 'package:aura/features/mock_exam/domain/repositories/mock_exam_repository.dart';
 import 'package:aura/features/mock_exam/l10n/mock_exam_strings.dart';
@@ -20,6 +21,7 @@ import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
+import 'package:aura/shared/widgets/subject_search_field.dart';
 
 class MockExamSetupPage extends StatelessWidget {
   const MockExamSetupPage({super.key});
@@ -27,14 +29,27 @@ class MockExamSetupPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (_) => MockExamSetupCubit(sl<MockExamRepository>()),
+      create: (_) => MockExamSetupCubit(
+        sl<MockExamRepository>(),
+        language: context.read<LocaleCubit>().state,
+      ),
       child: const _MockExamSetupView(),
     );
   }
 }
 
-class _MockExamSetupView extends StatelessWidget {
+class _MockExamSetupView extends StatefulWidget {
   const _MockExamSetupView();
+
+  @override
+  State<_MockExamSetupView> createState() => _MockExamSetupViewState();
+}
+
+class _MockExamSetupViewState extends State<_MockExamSetupView> {
+  /// Above the built-in subjects, scrolling alone is no longer enough.
+  static const _searchAbove = 16;
+
+  String _query = '';
 
   Future<void> _start(BuildContext context, AppLanguage language) async {
     final cubit = context.read<MockExamSetupCubit>();
@@ -100,11 +115,7 @@ class _MockExamSetupView extends StatelessWidget {
       failure,
       subjectLabel: subject == null
           ? null
-          : subjectStyle(
-              subject,
-              language,
-              fallbackColor: context.colors.primary,
-            ).label,
+          : subjectStyle(subject, language).label,
       difficultyLabel: failure.difficulty?.label(language),
     );
   }
@@ -118,6 +129,11 @@ class _MockExamSetupView extends StatelessWidget {
       body: BlocBuilder<MockExamSetupCubit, MockExamSetupState>(
         builder: (context, state) {
           final cubit = context.read<MockExamSetupCubit>();
+          final query = foldText(_query.trim());
+          final shown = [
+            for (final s in state.subjects)
+              if (foldText(subjectStyle(s, language).label).contains(query)) s,
+          ];
           return Column(
             children: [
               ModernAppBar(title: t.setupTitle, showBackButton: true),
@@ -143,8 +159,23 @@ class _MockExamSetupView extends StatelessWidget {
                         style: TextStyle(color: context.colors.textSecondary),
                       ),
                       const SizedBox(height: AppSpacing.lg),
+                      if (state.subjects.length > _searchAbove) ...[
+                        SubjectSearchField(
+                          hint: t.searchSubject,
+                          onChanged: (v) => setState(() => _query = v),
+                        ),
+                        const SizedBox(height: AppSpacing.md),
+                        if (shown.isEmpty)
+                          Text(
+                            t.noSubjectFound,
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              color: context.colors.textSecondary,
+                            ),
+                          ),
+                      ],
                       for (final row in appColumnRows(context, [
-                        for (final subject in state.subjects)
+                        for (final subject in shown)
                           MockExamSubjectTile(
                             key: ValueKey(subject),
                             subject: subject,

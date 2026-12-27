@@ -168,8 +168,10 @@ class MultipleChoiceCubit extends Cubit<MultipleChoiceState> {
 
   // Most of the question bank has correct_index hardcoded to the same
   // position in the database, so the on-screen order is re-randomized here
-  // on every load instead of trusting the stored order.
+  // on every load instead of trusting the stored order -- except for the
+  // questions whose options depend on it.
   Question _withShuffledOptions(Question question) {
+    if (question.preserveOptionOrder) return question;
     final order = List<int>.generate(question.options.length, (i) => i)
       ..shuffle();
     return Question(

@@ -57,6 +57,7 @@ class TrailsStrings {
 
   String categoryLabel(String category) => switch (category) {
     'enem' => 'ENEM',
+    'enade' => 'ENADE',
     'vestibular' => switch (language) {
       AppLanguage.portuguese => 'Vestibular',
       AppLanguage.english => 'University entrance',

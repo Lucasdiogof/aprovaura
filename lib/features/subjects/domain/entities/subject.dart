@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/l10n/app_language.dart';
+import 'package:aura/core/utils/fold_text.dart';
+import 'package:aura/features/subjects/domain/entities/server_subject.dart';
+import 'package:aura/features/subjects/domain/entities/subject_icons.dart';
 import 'package:aura/features/subjects/domain/entities/subject_names.dart';
 
 /// What every screen needs from a subject. [Subject] is the fixed set the app
@@ -13,8 +16,8 @@ abstract class SubjectLike {
   String description(AppLanguage language);
 }
 
-/// A subject the client has no entry for: icon, color and label are derived
-/// from the key so it still renders.
+/// A subject outside the enum: described by the server, else by the metadata
+/// shipped with the app, else derived from the key so it still renders.
 class DynamicSubject implements SubjectLike {
   const DynamicSubject(this.key);
 
@@ -35,25 +38,45 @@ class DynamicSubject implements SubjectLike {
   SubjectMeta? get _meta => catalogSubjectMeta[key];
 
   @override
-  IconData get icon => _meta?.icon ?? Icons.bookmark_outline_rounded;
+  IconData get icon {
+    final server = serverSubject(key);
+    return subjectIcon(server?.icon) ??
+        _meta?.icon ??
+        areaIcon(server?.area) ??
+        Icons.bookmark_outline_rounded;
+  }
 
   // Sum of code units, not hashCode: stable across runs and SDK versions.
   @override
   Color get accentColor =>
+      _parseColor(serverSubject(key)?.color) ??
       _meta?.color ??
       _palette[key.codeUnits.fold<int>(0, (a, b) => a + b) % _palette.length];
+
+  /// '#4C7CD1' -> opaque color; null for anything else.
+  static Color? _parseColor(String? hex) {
+    final match = RegExp(
+      r'^(?:#|0x[fF]{2})([0-9a-fA-F]{6})$',
+    ).firstMatch(hex ?? '');
+    if (match == null) return null;
+    return Color(0xFF000000 | int.parse(match[1]!, radix: 16));
+  }
 
   /// 'direito_constitucional' -> 'Direito constitucional'.
   @override
   String label(AppLanguage language) {
-    final meta = _meta;
-    if (meta != null) return meta.name(language);
+    final name =
+        serverSubjects[language]?[key]?.name ??
+        _meta?.name(language) ??
+        serverSubject(key)?.name;
+    if (name != null) return name;
     final words = key.replaceAll('_', ' ').trim();
     return words.isEmpty ? key : words[0].toUpperCase() + words.substring(1);
   }
 
   @override
   String description(AppLanguage language) =>
+      serverSubjects[language]?[key]?.description ??
       _meta?.description(language) ??
       switch (language) {
         AppLanguage.portuguese => 'Questões e tópicos desta matéria.',
@@ -71,6 +94,29 @@ class DynamicSubject implements SubjectLike {
 /// The built-in [Subject] for [key], else a [DynamicSubject].
 SubjectLike subjectFromKey(String key) =>
     Subject.fromKey(key) ?? DynamicSubject(key);
+
+/// Every subject this build can describe, in the app's usual order.
+List<String> knownSubjectKeys(AppLanguage language) => sortedSubjectKeys([
+  for (final s in Subject.values) s.key,
+  ...catalogSubjectMeta.keys,
+  for (final m in serverSubjects.values) ...m.keys,
+], language);
+
+/// The app's usual order for a set of keys, each once: the built-in subjects
+/// first (enum order), then the others by name.
+List<String> sortedSubjectKeys(Iterable<String> keys, AppLanguage language) {
+  final all = keys.toSet();
+  final others = [
+    for (final k in all)
+      if (Subject.fromKey(k) == null)
+        (k, foldText(DynamicSubject(k).label(language))),
+  ]..sort((a, b) => a.$2.compareTo(b.$2));
+  return [
+    for (final s in Subject.values)
+      if (all.contains(s.key)) s.key,
+    for (final o in others) o.$1,
+  ];
+}
 
 enum Subject implements SubjectLike {
   matematica,

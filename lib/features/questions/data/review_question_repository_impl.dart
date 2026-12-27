@@ -4,6 +4,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/content_category/data/category_rpc.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/questions/data/question_json.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -57,18 +58,9 @@ class ReviewQuestionRepositoryImpl implements QuestionRepository {
     );
     return switch (result) {
       Success(:final data) => Success(
-        data.map(_fromJson).toList(growable: false),
+        data.map(questionFromJson).toList(growable: false),
       ),
       Error(:final failure) => Error(failure),
     };
   }
-
-  Question _fromJson(Map<String, dynamic> json) => Question(
-    id: json['id'] as String,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List<dynamic>).cast<String>(),
-    correctIndex: json['correct_index'] as int,
-    explanation: json['explanation'] as String?,
-    difficulty: QuestionDifficulty.fromDb(json['difficulty'] as String?),
-  );
 }

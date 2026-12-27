@@ -117,35 +117,21 @@ class _GroupedTopicList extends StatelessWidget {
   final List<ErrorTopic> topics;
   final AppLanguage language;
 
-  /// Subjects in the app's usual order -- topics arrive subject-major
-  /// already, but grouping is stable regardless of the server's order.
-  List<String> get _orderedSubjectKeys {
-    int rank(String key) {
-      final index = Subject.values.indexWhere((s) => s.key == key);
-      return index < 0 ? Subject.values.length : index;
-    }
-
-    final keys = topics.map((t) => t.subject).toSet().toList()
-      ..sort((a, b) => rank(a).compareTo(rank(b)));
-    return keys;
-  }
-
   @override
   Widget build(BuildContext context) {
-    final subjectKeys = _orderedSubjectKeys;
+    // Topics arrive subject-major already, but grouping is stable regardless
+    // of the server's order.
+    final subjectKeys = sortedSubjectKeys(
+      topics.map((t) => t.subject),
+      language,
+    );
     return ListView(
       padding: const EdgeInsets.all(24),
       children: [
         for (final subjectKey in subjectKeys) ...[
           if (subjectKey != subjectKeys.first)
             const SizedBox(height: AppSpacing.lg),
-          SectionLabel(
-            subjectStyle(
-              subjectKey,
-              language,
-              fallbackColor: context.colors.primary,
-            ).label,
-          ),
+          SectionLabel(subjectStyle(subjectKey, language).label),
           for (final MapEntry(key: index, value: topic)
               in topics
                   .where((t) => t.subject == subjectKey)

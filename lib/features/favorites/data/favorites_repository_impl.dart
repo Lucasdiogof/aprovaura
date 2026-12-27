@@ -11,8 +11,7 @@ import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/favorites/domain/entities/favorite_question.dart';
 import 'package:aura/features/favorites/domain/entities/favorite_topic.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
-import 'package:aura/features/questions/domain/entities/question.dart';
-import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
+import 'package:aura/features/questions/data/question_json.dart';
 
 class FavoritesRepositoryImpl implements FavoritesRepository {
   FavoritesRepositoryImpl(
@@ -152,7 +151,7 @@ class FavoritesRepositoryImpl implements FavoritesRepository {
         Success(:final data) => data,
         Error(:final failure) => throw _Refused(failure),
       };
-      final questions = rows.map(_questionFromJson).toList(growable: false);
+      final questions = rows.map(questionFromJson).toList(growable: false);
       if (questions.isEmpty) return const Success([]);
 
       // Offline, the answered/wrong marks cannot be read; they show as
@@ -190,15 +189,6 @@ class FavoritesRepositoryImpl implements FavoritesRepository {
       return Error(UnexpectedFailure());
     }
   }
-
-  Question _questionFromJson(Map<String, dynamic> json) => Question(
-    id: json['id'] as String,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List<dynamic>).cast<String>(),
-    correctIndex: json['correct_index'] as int,
-    explanation: json['explanation'] as String?,
-    difficulty: QuestionDifficulty.fromDb(json['difficulty'] as String?),
-  );
 
   FavoriteTopic _fromJson(Map<String, dynamic> json) => FavoriteTopic(
     catalogNodeId: json['catalog_node_id'] as String,

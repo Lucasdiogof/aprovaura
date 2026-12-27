@@ -2,6 +2,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/features/questions/data/question_json.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -37,7 +38,7 @@ class DossierQuestionRepositoryImpl implements QuestionRepository {
       return Success(
         rows
             .cast<Map<String, dynamic>>()
-            .map(_fromJson)
+            .map(questionFromJson)
             .toList(growable: false),
       );
     } on PostgrestException {
@@ -46,12 +47,4 @@ class DossierQuestionRepositoryImpl implements QuestionRepository {
       return Error(UnexpectedFailure());
     }
   }
-
-  Question _fromJson(Map<String, dynamic> json) => Question(
-    id: json['id'] as String,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List<dynamic>).cast<String>(),
-    correctIndex: json['correct_index'] as int,
-    explanation: json['explanation'] as String?,
-  );
 }

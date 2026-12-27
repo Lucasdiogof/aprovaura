@@ -13,6 +13,8 @@ import 'package:aura/features/mock_exam/domain/entities/mock_exam_availability.d
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_difficulty.dart';
 import 'package:aura/features/mock_exam/domain/repositories/mock_exam_repository.dart';
 import 'package:aura/features/mock_exam/presentation/pages/mock_exam_setup_page.dart';
+import 'package:aura/features/mock_exam/presentation/widgets/mock_exam_subject_tile.dart';
+import 'package:aura/features/subjects/domain/entities/subject_names.dart';
 
 import '../../../../helpers/pump_app.dart';
 
@@ -48,6 +50,30 @@ void main() {
 
     ElevatedButton startButton(WidgetTester tester) =>
         tester.widget(find.widgetWithText(ElevatedButton, 'Iniciar simulado'));
+
+    testWidgets('a long catalog can be searched without losing the pick', (
+      tester,
+    ) async {
+      when(() => repository.getAvailability()).thenAnswer(
+        (_) async => Success(
+          MockExamAvailability({
+            for (final k in catalogSubjectMeta.keys)
+              k: const {MockExamDifficulty.misto: 50},
+          }),
+        ),
+      );
+      await tester.pumpApp(const MockExamSetupPage());
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'orcamentaria');
+      await tester.pumpAndSettle();
+      expect(find.byType(MockExamSubjectTile), findsOneWidget);
+      await tester.tap(find.byType(MockExamSubjectTile));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'xyz');
+      await tester.pumpAndSettle();
+      expect(find.text('Nenhuma matéria encontrada.'), findsOneWidget);
+      expect(find.text('1 matéria · 5 questões'), findsOneWidget);
+    });
 
     testWidgets('the footer only shows once the subjects have loaded', (
       tester,

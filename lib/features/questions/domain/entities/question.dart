@@ -10,6 +10,7 @@ class Question extends Equatable {
     this.explanation,
     this.difficulty = QuestionDifficulty.medio,
     this.subject,
+    this.preserveOptionOrder = false,
   });
 
   final String id;
@@ -23,6 +24,10 @@ class Question extends Equatable {
   // one it's from; a topic's own questions don't need it.
   final String? subject;
 
+  /// The options only make sense in the stored order ("todas as anteriores",
+  /// ordered values...), so they are never shuffled.
+  final bool preserveOptionOrder;
+
   @override
   List<Object?> get props => [
     id,
@@ -32,5 +37,6 @@ class Question extends Equatable {
     explanation,
     difficulty,
     subject,
+    preserveOptionOrder,
   ];
 }

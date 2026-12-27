@@ -4,6 +4,7 @@ enum Goal {
   enem,
   vestibular,
   concurso,
+  enade,
   escola,
   contaPropria;
 
@@ -23,6 +24,7 @@ enum Goal {
       AppLanguage.english => 'Civil service exam',
       AppLanguage.spanish => 'Oposición',
     },
+    Goal.enade => 'ENADE',
     Goal.escola => switch (language) {
       AppLanguage.portuguese => 'Escola',
       AppLanguage.english => 'School',

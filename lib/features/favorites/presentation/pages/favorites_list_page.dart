@@ -86,11 +86,7 @@ class _FavoritesListPageState extends State<FavoritesListPage> with RouteAware {
                             const SizedBox(height: AppSpacing.md),
                         itemBuilder: (context, index) {
                           final group = subjects[index];
-                          final style = subjectStyle(
-                            group.subject,
-                            language,
-                            fallbackColor: context.colors.primary,
-                          );
+                          final style = subjectStyle(group.subject, language);
                           return FavoriteNavCard(
                             icon: style.icon,
                             accentColor: style.color,

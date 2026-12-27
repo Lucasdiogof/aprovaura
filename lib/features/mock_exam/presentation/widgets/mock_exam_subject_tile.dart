@@ -34,11 +34,7 @@ class MockExamSubjectTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = MockExamStrings(language);
-    final style = subjectStyle(
-      subject,
-      language,
-      fallbackColor: context.colors.primary,
-    );
+    final style = subjectStyle(subject, language);
     final entry = state.selections[subject];
     final isSelected = entry != null;
     final canToggle = state.canSelect(subject) && !state.isSubmitting;

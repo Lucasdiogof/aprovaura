@@ -185,12 +185,9 @@ class _PracticePageState extends State<PracticePage> {
     PracticeStrings t,
   ) => [
     for (final a in SubjectArea.of(category))
-      if (keys.any(a.subjects.contains))
-        (
-          id: a.id,
-          label: a.label(language),
-          subjects: SubjectArea.filter(category, keys, a.id),
-        ),
+      if (SubjectArea.filter(category, keys, a.id) case final mine
+          when mine.isNotEmpty)
+        (id: a.id, label: a.label(language), subjects: mine),
     if (SubjectArea.filter(category, keys, SubjectArea.otherId) case final other
         when other.isNotEmpty)
       (id: SubjectArea.otherId, label: t.otherAreas, subjects: other),

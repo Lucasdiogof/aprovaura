@@ -54,11 +54,7 @@ class _FavoriteSubjectPageState extends State<FavoriteSubjectPage>
   Widget build(BuildContext context) {
     final language = context.watch<LocaleCubit>().state;
     final t = FavoritesStrings(language);
-    final style = subjectStyle(
-      widget.subjectKey,
-      language,
-      fallbackColor: context.colors.primary,
-    );
+    final style = subjectStyle(widget.subjectKey, language);
 
     return BlocProvider.value(
       value: _cubit,

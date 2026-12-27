@@ -126,11 +126,7 @@ class _ReviewItemCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = strings;
-    final style = subjectStyle(
-      item.subject,
-      language,
-      fallbackColor: context.colors.primary,
-    );
+    final style = subjectStyle(item.subject, language);
     return Container(
       padding: const EdgeInsets.all(AppSpacing.lg),
       decoration: BoxDecoration(

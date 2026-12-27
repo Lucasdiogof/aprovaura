@@ -8,6 +8,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/content_category/data/category_rpc.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/questions/data/question_json.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -79,7 +80,9 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
       if (raw is! List) continue;
       for (final row in raw) {
         try {
-          final question = _fromJson(Map<String, dynamic>.from(row as Map));
+          final question = questionFromJson(
+            Map<String, dynamic>.from(row as Map),
+          );
           if (!skip.contains(question.id)) byId[question.id] = question;
         } catch (_) {}
       }
@@ -106,7 +109,7 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
       }, _categorySource()).withRequestTimeout(const Duration(seconds: 8));
       final questions = rows
           .cast<Map<String, dynamic>>()
-          .map(_fromJson)
+          .map(questionFromJson)
           .toList(growable: false);
       return Success(questions);
     } catch (error) {
@@ -118,14 +121,4 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
       return Error(failure);
     }
   }
-
-  Question _fromJson(Map<String, dynamic> json) => Question(
-    id: json['id'] as String,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List<dynamic>).cast<String>(),
-    correctIndex: json['correct_index'] as int,
-    explanation: json['explanation'] as String?,
-    difficulty: QuestionDifficulty.fromDb(json['difficulty'] as String?),
-    subject: json['subject'] as String?,
-  );
 }

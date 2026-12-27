@@ -51,6 +51,18 @@ class MockExamStrings {
 
   String get setupTitle => homeTitle;
 
+  String get searchSubject => switch (language) {
+    AppLanguage.portuguese => 'Buscar matéria',
+    AppLanguage.english => 'Search subject',
+    AppLanguage.spanish => 'Buscar materia',
+  };
+
+  String get noSubjectFound => switch (language) {
+    AppLanguage.portuguese => 'Nenhuma matéria encontrada.',
+    AppLanguage.english => 'No subjects found.',
+    AppLanguage.spanish => 'No se encontraron materias.',
+  };
+
   String get setupDescription => switch (language) {
     AppLanguage.portuguese =>
       'Escolha as matérias, o nível e quantas questões deseja.',

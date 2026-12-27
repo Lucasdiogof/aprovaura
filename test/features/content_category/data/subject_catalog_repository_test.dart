@@ -112,9 +112,12 @@ void main() {
       repo.subjectKeys(ContentCategory.enem),
     ]);
     expect(r[0], r[1]);
-    // One read fetches the objective plus the other two (raw lists): 3 calls,
-    // however many callers asked at once.
-    expect(net.calls['content_category_subjects'], 3);
+    // One read fetches every objective (raw lists), however many callers asked
+    // at once.
+    expect(
+      net.calls['content_category_subjects'],
+      ContentCategory.values.length,
+    );
     expect(net.calls['my_subject_activity'], 1);
   });
 

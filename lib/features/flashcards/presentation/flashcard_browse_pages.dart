@@ -1,6 +1,7 @@
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/core/utils/fold_text.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/domain/subject_area.dart';
 import 'package:aura/features/flashcards/domain/flashcard_models.dart';
@@ -13,21 +14,9 @@ import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/content_width.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
+import 'package:aura/shared/widgets/subject_search_field.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-
-String _fold(String s) {
-  const from = 'áàâãäéèêëíìîïóòôõöúùûüç';
-  const to = 'aaaaaeeeeiiiiooooouuuuc';
-  final lower = s.toLowerCase();
-  final b = StringBuffer();
-  for (final r in lower.runes) {
-    final ch = String.fromCharCode(r);
-    final i = from.indexOf(ch);
-    b.write(i < 0 ? ch : to[i]);
-  }
-  return b.toString();
-}
 
 /// Matérias de uma categoria, agrupadas pelas áreas do Praticar (sem nível
 /// extra). Busca só aparece quando a lista é longa.
@@ -59,10 +48,10 @@ class _FlashcardCategoryPageState extends State<FlashcardCategoryPage> {
                 final all = s.subjectsOf(cat);
                 String labelOf(FlashcardSubjectSummary x) =>
                     subjectFromKey(x.subject).label(lang);
-                final q = _fold(_query.trim());
+                final q = foldText(_query.trim());
                 final shown = [
                   for (final x in all)
-                    if (q.isEmpty || _fold(labelOf(x)).contains(q)) x,
+                    if (q.isEmpty || foldText(labelOf(x)).contains(q)) x,
                 ]..sort((a, b) => labelOf(a).compareTo(labelOf(b)));
                 final byKey = {for (final x in shown) x.subject: x};
                 final groups = <(String?, List<FlashcardSubjectSummary>)>[];
@@ -71,7 +60,7 @@ class _FlashcardCategoryPageState extends State<FlashcardCategoryPage> {
                   for (final a in SubjectArea.of(cat)) {
                     final xs = [
                       for (final x in shown)
-                        if (a.subjects.contains(x.subject)) x,
+                        if (a == SubjectArea.areaOf(cat, x.subject)) x,
                     ];
                     if (xs.isNotEmpty) {
                       groups.add((a.label(lang), xs));
@@ -94,21 +83,8 @@ class _FlashcardCategoryPageState extends State<FlashcardCategoryPage> {
                   ),
                   children: [
                     if (all.length > 8) ...[
-                      TextField(
-                        decoration: InputDecoration(
-                          hintText: t.searchSubject,
-                          prefixIcon: const Icon(Icons.search_rounded),
-                          filled: true,
-                          fillColor: colors.surface,
-                          border: OutlineInputBorder(
-                            borderRadius: BorderRadius.circular(16),
-                            borderSide: BorderSide(color: colors.border),
-                          ),
-                          enabledBorder: OutlineInputBorder(
-                            borderRadius: BorderRadius.circular(16),
-                            borderSide: BorderSide(color: colors.border),
-                          ),
-                        ),
+                      SubjectSearchField(
+                        hint: t.searchSubject,
                         onChanged: (v) => setState(() => _query = v),
                       ),
                       const SizedBox(height: 16),

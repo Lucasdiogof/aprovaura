@@ -181,6 +181,11 @@ class FlashcardStrings {
       'Study to get into university',
       'Estudia para ingresar a la universidad',
     ),
+    'enade' => _t(
+      'Prepare-se para o ENADE do seu curso',
+      'Get ready for the ENADE of your degree',
+      'Prepárate para el ENADE de tu carrera',
+    ),
     _ => _t(
       'Prepare-se para concursos públicos',
       'Get ready for civil service exams',

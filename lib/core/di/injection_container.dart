@@ -61,6 +61,7 @@ import 'package:aura/features/questions/data/review_question_repository_impl.dar
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
 import 'package:aura/features/questions/domain/repositories/question_report_repository.dart';
 import 'package:aura/features/streak/data/streak_repository_impl.dart';
+import 'package:aura/features/subjects/data/server_subjects_loader.dart';
 import 'package:aura/features/streak/domain/repositories/streak_repository.dart';
 import 'package:aura/features/xp/data/xp_repository_impl.dart';
 import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
@@ -78,7 +79,14 @@ void registerSupabaseDependencies() {
     ),
   );
   sl.registerLazySingleton<SubjectCatalogRepository>(
-    () => SubjectCatalogRepositoryImpl(sl(), sl<OfflineCache>()),
+    () => SubjectCatalogRepositoryImpl(
+      sl(),
+      sl<OfflineCache>(),
+      describe: sl<ServerSubjectsLoader>().load,
+    ),
+  );
+  sl.registerLazySingleton<ServerSubjectsLoader>(
+    () => ServerSubjectsLoader(sl(), sl()),
   );
   sl.registerLazySingleton<OfflineCache>(() => OfflineCache(sl()));
   sl.registerLazySingleton<FlashcardRepository>(
@@ -347,6 +355,7 @@ void wireOfflineSupport() {
     if (change.event == AuthChangeEvent.signedIn ||
         change.event == AuthChangeEvent.initialSession) {
       queue.flush();
+      sl<ServerSubjectsLoader>().load();
     }
   });
 }

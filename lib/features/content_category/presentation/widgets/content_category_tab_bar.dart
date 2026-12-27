@@ -4,8 +4,8 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 
-/// Three goal-selection cards (ENEM | Vestibulares | Concursos): icon over a
-/// one-line label. The selected card gets a lit border (violet -> cyan), a soft
+/// Goal-selection cards (ENEM | Vestibulares | Concursos | ENADE): icon over a
+/// one-line label, in one row or, where the labels would shrink, two. The selected card gets a lit border (violet -> cyan), a soft
 /// glow and a tinted fill. No "Todas", no chips.
 class ContentCategoryTabBar extends StatelessWidget {
   const ContentCategoryTabBar({
@@ -23,26 +23,38 @@ class ContentCategoryTabBar extends StatelessWidget {
     ContentCategory.enem => Icons.school_rounded,
     ContentCategory.vestibular => Icons.menu_book_rounded,
     ContentCategory.concurso => Icons.account_balance_rounded,
+    ContentCategory.enade => Icons.workspace_premium_rounded,
   };
 
   @override
   Widget build(BuildContext context) {
     return Material(
       type: MaterialType.transparency,
-      child: Row(
-        children: [
-          for (final (i, category) in ContentCategory.values.indexed) ...[
-            if (i > 0) const SizedBox(width: AppSpacing.sm),
-            Expanded(
-              child: _GoalCard(
-                label: category.label(language),
-                icon: _icon(category),
-                active: category == selected,
-                onTap: () => onChanged(category),
-              ),
-            ),
-          ],
-        ],
+      child: LayoutBuilder(
+        builder: (context, box) {
+          const values = ContentCategory.values;
+          final perRow = box.maxWidth < 440 ? 2 : values.length;
+          return Column(
+            spacing: AppSpacing.sm,
+            children: [
+              for (var first = 0; first < values.length; first += perRow)
+                Row(
+                  spacing: AppSpacing.sm,
+                  children: [
+                    for (final category in values.skip(first).take(perRow))
+                      Expanded(
+                        child: _GoalCard(
+                          label: category.label(language),
+                          icon: _icon(category),
+                          active: category == selected,
+                          onTap: () => onChanged(category),
+                        ),
+                      ),
+                  ],
+                ),
+            ],
+          );
+        },
       ),
     );
   }

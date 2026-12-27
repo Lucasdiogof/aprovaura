@@ -202,7 +202,9 @@ class TrailsListView extends StatelessWidget {
       final mine = [
         for (final track in rest)
           if (track.subjects.isNotEmpty &&
-              area.subjects.containsAll(track.subjects))
+              track.subjects.every(
+                (s) => SubjectArea.areaOf(category, s) == area,
+              ))
             track,
       ];
       if (mine.isEmpty) continue;

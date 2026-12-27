@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/mock_exam/domain/entities/active_mock_exam.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_availability.dart';
 import 'package:aura/features/mock_exam/domain/entities/mock_exam_difficulty.dart';
@@ -39,11 +40,15 @@ class MockExamSubmitFailed extends MockExamSubmitResult {
 }
 
 class MockExamSetupCubit extends Cubit<MockExamSetupState> {
-  MockExamSetupCubit(this._repository) : super(const MockExamSetupState()) {
+  MockExamSetupCubit(this._repository, {this.language = AppLanguage.portuguese})
+    : super(const MockExamSetupState()) {
     load();
   }
 
   final MockExamRepository _repository;
+
+  /// Only to sort the subjects by the name shown.
+  final AppLanguage language;
 
   Future<void> load() async {
     emit(state.copyWith(status: MockExamSetupStatus.loading));
@@ -57,15 +62,16 @@ class MockExamSetupCubit extends Cubit<MockExamSetupState> {
     }
   }
 
-  /// Only subjects the app knows how to draw (icon/color/label), minus
-  /// Atualidades and Redação, and only if they have at least one question.
-  static List<String> _offeredSubjects(MockExamAvailability availability) => [
-    for (final subject in Subject.values)
-      if (subject != Subject.atualidades &&
-          subject.hasQuestions &&
-          availability.countFor(subject.key, MockExamDifficulty.misto) > 0)
-        subject.key,
-  ];
+  /// Every subject the server has questions for, known to this build or not,
+  /// minus Atualidades and Redação.
+  List<String> _offeredSubjects(MockExamAvailability availability) =>
+      sortedSubjectKeys([
+        for (final key in availability.subjects)
+          if (key != Subject.atualidades.key &&
+              key != Subject.redacao.key &&
+              availability.countFor(key, MockExamDifficulty.misto) > 0)
+            key,
+      ], language);
 
   /// Installs fresh availability and pulls every existing selection back
   /// inside it: a level that now has 0 falls back to Misto, a count above

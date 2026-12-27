@@ -1,5 +1,6 @@
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/subjects/domain/entities/server_subject.dart';
 
 /// Agrupamento visual das matérias de um objetivo (filtro da tela Praticar).
 /// Só organiza o que já vem do servidor; matéria sem grupo aparece em "Outras".
@@ -212,20 +213,54 @@ class SubjectArea {
         'biologia',
         'quimica',
         'fisica',
-        'saude_publica_sus',
-        'psicologia',
       },
+    ),
+    SubjectArea('saude', 'Saúde', 'Health', 'Salud', {
+      'saude_publica_sus',
+      'psicologia',
+      'medicina',
+      'enfermagem',
+      'odontologia',
+      'fisioterapia',
+      'veterinaria',
+    }),
+    SubjectArea(
+      'engenharias',
+      'Engenharias e arquitetura',
+      'Engineering and architecture',
+      'Ingenierías y arquitectura',
+      {'arquitetura', 'eng_civil', 'eng_eletrica', 'eng_mecanica'},
+    ),
+    SubjectArea(
+      'agrarias_ambientais',
+      'Agrárias e ambientais',
+      'Agricultural and environmental',
+      'Agrarias y ambientales',
+      {},
+    ),
+    SubjectArea(
+      'sociais_aplicadas',
+      'Sociais aplicadas',
+      'Applied social sciences',
+      'Ciencias sociales aplicadas',
+      {'servico_social'},
     ),
   ];
 
   static List<SubjectArea> of(ContentCategory category) => switch (category) {
     ContentCategory.enem => _enem,
     ContentCategory.vestibular => _vestibular,
-    ContentCategory.concurso => _concurso,
+    ContentCategory.concurso || ContentCategory.enade => _concurso,
   };
 
   static SubjectArea? byId(ContentCategory category, String? id) =>
       of(category).where((a) => a.id == id).firstOrNull;
+
+  /// A área de [key] em [category]: a que o app já define, senão a que o
+  /// servidor publica. Null = "Outras".
+  static SubjectArea? areaOf(ContentCategory category, String key) =>
+      of(category).where((a) => a.subjects.contains(key)).firstOrNull ??
+      byId(category, serverSubject(key)?.area);
 
   /// Matérias de [keys] que o filtro [id] mostra (null/"outras" tratados fora).
   static List<String> filter(
@@ -234,19 +269,11 @@ class SubjectArea {
     String? id,
   ) {
     if (id == null) return keys;
-    if (id == otherId) {
-      final all = of(category).expand((a) => a.subjects).toSet();
-      return [
-        for (final k in keys)
-          if (!all.contains(k)) k,
-      ];
-    }
     final area = byId(category, id);
-    return area == null
-        ? keys
-        : [
-            for (final k in keys)
-              if (area.subjects.contains(k)) k,
-          ];
+    if (area == null && id != otherId) return keys;
+    return [
+      for (final k in keys)
+        if (areaOf(category, k) == area) k,
+    ];
   }
 }

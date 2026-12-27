@@ -327,11 +327,7 @@ class _QuestionView extends StatelessWidget {
     final cubit = context.read<MockExamRunnerCubit>();
     final item = state.currentItem;
     final selected = state.currentAnswer;
-    final subjectLabel = subjectStyle(
-      item.subject,
-      language,
-      fallbackColor: context.colors.primary,
-    ).label;
+    final subjectLabel = subjectStyle(item.subject, language).label;
 
     return Column(
       children: [

@@ -23,6 +23,7 @@ IconData flashcardCategoryIcon(ContentCategory c) => switch (c) {
   ContentCategory.enem => Icons.school_rounded,
   ContentCategory.vestibular => Icons.menu_book_rounded,
   ContentCategory.concurso => Icons.work_outline_rounded,
+  ContentCategory.enade => Icons.workspace_premium_rounded,
 };
 
 /// Tela inicial: só a escolha do conteúdo, na mesma estrutura do Praticar.

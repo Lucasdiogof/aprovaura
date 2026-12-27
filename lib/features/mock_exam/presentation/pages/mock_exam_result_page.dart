@@ -186,21 +186,14 @@ class _ResultBodyState extends State<_ResultBody> {
 
   /// Subjects in the app's usual order (the server sorts alphabetically).
   List<MockExamResultLine> get _subjectsInAppOrder {
-    int rank(String key) {
-      final index = Subject.values.indexWhere((s) => s.key == key);
-      return index < 0 ? Subject.values.length : index;
-    }
-
-    return [...result.bySubject]
-      ..sort((a, b) => rank(a.key).compareTo(rank(b.key)));
+    final byKey = {for (final line in result.bySubject) line.key: line};
+    return [
+      for (final key in sortedSubjectKeys(byKey.keys, language)) byKey[key]!,
+    ];
   }
 
   _LineData _subjectLine(BuildContext context, MockExamResultLine line) {
-    final style = subjectStyle(
-      line.key,
-      language,
-      fallbackColor: context.colors.primary,
-    );
+    final style = subjectStyle(line.key, language);
     return _LineData(
       line: line,
       label: style.label,

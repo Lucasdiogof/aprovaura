@@ -22,7 +22,11 @@ abstract class SubjectCatalogRepository {
 }
 
 class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
-  SubjectCatalogRepositoryImpl(this._client, this._cache);
+  SubjectCatalogRepositoryImpl(this._client, this._cache, {this.describe});
+
+  /// Loads what the server says about its subjects (name, icon, area), so a new
+  /// one is already described when it first shows up in a list.
+  final Future<void> Function()? describe;
 
   final SupabaseClient _client;
   final OfflineCache _cache;
@@ -89,15 +93,13 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
       _cache.publicKey('category_subjects.${c.dbValue}');
 
   /// Without server data: the 16 classics for ENEM and Vestibulares,
-  /// nothing for Concursos (no silent fallback across objectives).
+  /// nothing for the others (no silent fallback across objectives).
   static List<String> fallback(ContentCategory category) =>
-      category == ContentCategory.concurso
-      ? const []
-      : [for (final s in Subject.values) s.key];
+      category.isSchool ? [for (final s in Subject.values) s.key] : const [];
 
   /// Known subjects first (enum order), then new ones as the server sent them.
   static List<String> ordered(ContentCategory category, List<String> keys) {
-    final all = {...keys, if (category != ContentCategory.concurso) ..._extras};
+    final all = {...keys, if (category.isSchool) ..._extras};
     final known = [
       for (final s in Subject.values)
         if (all.contains(s.key)) s.key,
@@ -230,12 +232,16 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
   Future<List<String>> _fetch(ContentCategory category, {required bool force}) {
     final pending = _inflight[category];
     if (pending != null) return pending;
-    final run = _compute(category, force: force);
+    final run = Future.wait([
+      _compute(category, force: force),
+      if (describe case final describe?)
+        describe().then((_) => const <String>[]),
+    ]).then((r) => r.first);
     _inflight[category] = run;
     return run.whenComplete(() => _inflight.remove(category));
   }
 
-  /// `practice_overview` answers the three objectives and the person's
+  /// `practice_overview` answers all objectives and the person's
   /// activity in one request; false once the server turned out not to have it
   /// (older deployment), so the legacy calls below are used without retrying.
   bool _overviewSupported = true;

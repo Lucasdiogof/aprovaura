@@ -108,6 +108,27 @@ void main() {
       },
     );
 
+    test('offers subjects this build has no entry for, once each', () async {
+      when(() => repository.getAvailability()).thenAnswer(
+        (_) async => Success(
+          MockExamAvailability({
+            'zz_nova_materia': _counts(5, 5, 5),
+            'dir_penal': _counts(9, 9, 9),
+            'fisica': _counts(9, 9, 9),
+            'vazia': _counts(0, 0, 0),
+          }),
+        ),
+      );
+      when(
+        () => repository.createMockExam(any()),
+      ).thenAnswer((_) async => const Success('exam'));
+      final cubit = await loadedCubit();
+      expect(cubit.state.subjects, ['fisica', 'dir_penal', 'zz_nova_materia']);
+      cubit.toggleSubject('zz_nova_materia');
+      expect(cubit.state.canStart, isTrue);
+      expect(await cubit.submit(), isA<MockExamCreated>());
+    });
+
     test('a failed load shows the error state, and retry recovers', () async {
       when(() => repository.getAvailability()).thenAnswer(
         (_) async => Error(MockExamFailure(MockExamFailureKind.network)),

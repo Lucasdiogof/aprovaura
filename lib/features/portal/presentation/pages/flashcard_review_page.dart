@@ -225,7 +225,8 @@ class _FlashcardReviewPageState extends State<FlashcardReviewPage> {
               value: _subject,
               items: {
                 null: t('Todas', 'All', 'Todas'),
-                for (final s in Subject.values) s.key: s.label(lang),
+                for (final key in knownSubjectKeys(lang))
+                  key: subjectFromKey(key).label(lang),
               },
               onChanged: (v) {
                 _subject = v;

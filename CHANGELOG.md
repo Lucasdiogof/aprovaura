@@ -4,6 +4,20 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+## [1.9.0+29] - preparada, não publicada
+
+### Added
+- ENADE como categoria própria: aba e filtros próprios, questões de 4 e 5 alternativas, sem aparecer em ENEM, Vestibulares ou Concursos.
+- 120 disciplinas dinâmicas vindas do servidor (`catalog_subjects`/`list_catalog_subjects`), com nomes em português, inglês e espanhol; 28 disciplinas novas e 197 tópicos novos.
+- Questões marcadas com ordem fixa (`preserve_option_order`) não são embaralhadas na prática nem no simulado.
+
+### Changed
+- Explicações das questões existentes reescritas para não depender da letra ou da posição das alternativas (o app embaralha), aplicadas no banco.
+- Banco de questões ampliado para 58.475 servíveis; questões de 5 alternativas só chegam a apps que enviam `x-aura-options-max: 5`.
+
+### Database (aplicado em produção em 27/12/2026, antes do app)
+- `20270120000100_f14_enade_preserve_option_order`, `20270120000200_f14_catalog_subjects`, `20270120000300_f14_catalog_nodes`, `20270120000400_f14_protect_catalog_nodes` (rollbacks em `supabase/rollbacks`).
+
 ## [1.5.1+18] - 2026-12-09
 
 ### Changed (question screen)
