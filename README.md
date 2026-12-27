@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <sub>Version 1.9.0+29 · question bank, catalog and release notes: <a href="docs/OPERACAO_ASAS_50K_ENCERRAMENTO.md">docs/OPERACAO_ASAS_50K_ENCERRAMENTO.md</a> · iOS build: <a href="docs/RELEASE_IOS.md">docs/RELEASE_IOS.md</a></sub>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter">
   <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase">
