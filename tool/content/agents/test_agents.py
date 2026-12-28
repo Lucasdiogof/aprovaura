@@ -23,7 +23,7 @@ class Agentes(unittest.TestCase):
     def test_um_agente_por_materia(self):
         for s in SLUGS: self.assertTrue(os.path.exists(os.path.join(AG, f"esp-{s}.md")), f"falta esp-{s}")
     def test_sem_agentes_orfaos(self):
-        esperados = {f"esp-{s}.md" for s in SLUGS} | {f"{t}.md" for t in TRANSV}
+        esperados = {f"esp-{s}.md" for s in SLUGS} | {f"{t}.md" for t in TRANSV} | {f for f in os.listdir(AG) if f.startswith("aura-") or f == "revisor-enade.md"}  # agentes do plano docs/AGENTES_POR_FUNCIONALIDADE.md
         self.assertEqual(set(os.listdir(AG)) - esperados, set())
     def test_frontmatter_e_isolamento(self):
         for f in os.listdir(AG):
@@ -38,6 +38,25 @@ class Agentes(unittest.TestCase):
             t = open(os.path.join(AG, f"esp-{s}.md"), encoding="utf-8").read()
             corpos[s] = t.split("## Seu conhecimento específico")[1].split("## O que você faz")[0]
         self.assertEqual(len(set(corpos.values())), len(SLUGS), "há agentes com especialização idêntica")
+    def test_disciplinas_cobrem_o_catalogo(self):
+        """120 disciplinas do catálogo F14 em disciplinas.json, com categorias válidas (inclui enade) e módulo de validação conhecido."""
+        import re, sys; sys.path.insert(0, D)
+        from especializacoes import MOD, ESPEC
+        mig = open(os.path.join(ROOT, "supabase", "migrations", "20270120000200_f14_catalog_subjects.sql"), encoding="utf-8").read()
+        cat = set(re.findall(r"\('([a-z0-9_]+)', '[a-z0-9_]+', '[^']*', '#[0-9A-Fa-f]{6}', \d+\)", mig))
+        dis = json.load(open(os.path.join(D, "..", "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"]
+        self.assertEqual(len(cat), 120); self.assertEqual(set(dis), cat)
+        self.assertTrue(set(ESPEC) <= set(dis), "esp-* fora do catálogo")
+        for k, v in dis.items():
+            self.assertTrue(v["categorias"] and set(v["categorias"]) <= {"enem", "vestibular", "concurso", "enade"}, k)
+            self.assertIn(v["modulo_validacao"], MOD, k); self.assertTrue(v["cuidados"].strip(), k)
+        self.assertGreater(sum("enade" in v["categorias"] for v in dis.values()), 0)
+    def test_ctx_120_e_categoria(self):
+        import subprocess, sys
+        env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+        for s, c, rc in (("medicina", "enade", 0), ("turismo", "concurso", 0), ("dir_penal", "enade", 0), ("medicina", "enem", 1), ("medicina", "xx", 1)):
+            r = subprocess.run([sys.executable, os.path.join(D, "ctx.py"), s, "--categoria", c], capture_output=True, text=True, encoding="utf-8", env=env)
+            self.assertEqual(r.returncode, rc, f"{s} {c}: {r.stderr[-200:]}")
     def test_ctx_funciona(self):
         import subprocess, sys
         for s in ("matematica", "dir_penal", "redes"):
