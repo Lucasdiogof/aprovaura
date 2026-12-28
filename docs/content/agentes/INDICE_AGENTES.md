@@ -2,7 +2,7 @@
 
 Gerado por `python tool/content/agents/gen_agents.py` — **não edite à mão**: altere `tool/content/agents/especializacoes.py` ou o gerador e rode de novo. Definições versionadas em `.claude/agents/`.
 
-Total: **82 especialistas de matéria** + **10 transversais**.
+Total: **82 especialistas de matéria** + **11 transversais**.
 
 ## Como acionar
 
@@ -21,7 +21,8 @@ Total: **82 especialistas de matéria** + **10 transversais**.
 | `coordenador-pedagogico` | Coordenador pedagógico do acervo do AprovaAura. Use para pedidos que envolvem várias matérias, lotes ou validações (ex.: 'adicione 500 questões de Matemática', 'revise todo Direito Constitucional', 'ache matérias com baixa cobertura em Concursos'). Planeja o lote, escolhe especialistas e validadores, consolida resultados. |
 | `revisor-enem` | Revisor específico de ENEM: confere adequação à Matriz de Referência do INEP (competências e habilidades), estilo de situação-problema, interdisciplinaridade e contextualização das questões classificadas como `enem`. |
 | `revisor-vestibulares` | Revisor específico de Vestibulares: confere aprofundamento, programas de vestibulares próprios, questões dissertativas/objetivas conforme o app e adequação por nível; classifica a categoria `vestibular`. |
-| `revisor-concursos` | Revisor específico de Concursos: confere aderência a conteúdos programáticos de bancas, rigor técnico/normativo, vigência e estilo de múltipla escolha de 4 alternativas; classifica a categoria `concurso`. |
+| `revisor-concursos` | Revisor específico de Concursos: confere aderência a conteúdos programáticos de bancas, rigor técnico/normativo, vigência e estilo de múltipla escolha (4 alternativas por padrão; o banco aceita 5); classifica a categoria `concurso`. |
+| `revisor-enade` | Revisor específico de ENADE: confere aderência às Diretrizes Curriculares e matrizes do curso, estudo de caso/situação profissional, 4 ou 5 alternativas, ordem fixa e isolamento da categoria `enade` (nunca compartilhada com ENEM, Vestibular ou Concurso). |
 | `valida-gabaritos` | Validador independente de gabaritos: resolve as questões SEM ver o gabarito (arquivo *_cego.jsonl), usa python/sympy/sqlite/ipaddress para cálculo e registra divergências e ambiguidades. Nunca o autor do lote. |
 | `revisor-pedagogico` | Revisor pedagógico: avalia clareza, nível, qualidade dos distratores e das explicações (devem ensinar e justificar as alternativas erradas pelo conteúdo, não pela posição), coerência da dificuldade e ausência de viés (correta mais longa). |
 | `auditor-duplicidades` | Auditor de duplicidades: detecta questões iguais ou quase iguais (hash, normalização, n-gramas/MinHash locais) dentro do lote, entre lotes e contra o acervo; nunca apaga questão com histórico. |
