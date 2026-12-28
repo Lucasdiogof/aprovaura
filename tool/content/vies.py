@@ -6,7 +6,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 IN, OUT = os.path.join(D, "state", "vies", "in"), os.path.join(D, "state", "vies", "out")
 BIN, BOUT = os.path.join(D, "state", "vies", "blind", "in"), os.path.join(D, "state", "vies", "blind", "out")
 REG = os.path.join(D, "registro", "vies_propostas.jsonl")
-POS = re.compile(r"\b(alternativa|letra|op[cç][aã]o)\s+[A-D]\b|\b[A-D]\)|\b(primeira|segunda|terceira|quarta)\s+(alternativa|op[cç][aã]o)\b", re.I)
+POS = re.compile(r"\b(alternativa|letra|op[cç][aã]o)\s+[A-E]\b|\b[A-E]\)|\b(primeira|segunda|terceira|quarta)\s+(alternativa|op[cç][aã]o)\b", re.I)
 
 
 def lines(p): return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
@@ -18,11 +18,12 @@ norm = lambda s: re.sub(r"\s+", " ", s.strip().lower()).rstrip(".;")
 def validar(old, new):
     e = []
     a = new.get("alternativas")
-    if not (isinstance(a, list) and len(a) == 4 and all(isinstance(x, str) and x.strip() for x in a)): return ["alternativas_invalidas"]
+    n = len(old.get("options") or old.get("alternativas_antes") or []) or 4  # 4 ou 5: a proposta mantém o total da questão
+    if n not in (4, 5) or not (isinstance(a, list) and len(a) == n and all(isinstance(x, str) and x.strip() for x in a)): return ["alternativas_invalidas"]
     c = old["correct_index"]
     if new.get("correct_index") != c: e.append("gabarito_indice_mudou")
-    if len({norm(x) for x in a}) < 4: e.append("alternativas_repetidas")
-    if any(POS.search(x) for x in a): e.append("referencia_posicional")
+    if len({norm(x) for x in a}) < n: e.append("alternativas_repetidas")
+    if not old.get("preserve_option_order") and any(POS.search(x) for x in a): e.append("referencia_posicional")  # ordem fixa: "alternativa C" é legítimo
     if mais_longa(a, c) and razao(a, c) > 1.2: e.append(f"correta_ainda_mais_longa_razao_{razao(a, c):.2f}")
     if razao(a, c) > 1.35: e.append(f"razao_alta_{razao(a, c):.2f}")
     if not str(new.get("racional", "")).strip(): e.append("sem_racional")
@@ -40,7 +41,7 @@ def merge():
         for i, n in out.items():
             e = validar(rows[i], n)
             regs.append({"id": i, "materia": rows[i]["materia"], "alternativas_antes": rows[i]["options"], "alternativas": n.get("alternativas"),
-                         "correct_index": rows[i]["correct_index"], "racional": n.get("racional", ""), "erros_deterministicos": e,
+                         "correct_index": rows[i]["correct_index"], **({"preserve_option_order": True} if rows[i].get("preserve_option_order") else {}), "racional": n.get("racional", ""), "erros_deterministicos": e,
                          "status": "rejeitada_deterministica" if e else "aguardando_validacao_cega"})
             rej += bool(e)
         ok += 1
@@ -67,7 +68,7 @@ def merge_req():
             r.setdefault("tentativas_anteriores", []).append({"alternativas": r["alternativas"], "status": r["status"], "erros": r.get("erros_deterministicos")})
             if n.get("descartar"):
                 r["status"] = "descartada_requer_revisao_humana"; r["nota_descarte"] = n.get("nota", ""); c[r["status"]] += 1; continue
-            e = validar({"correct_index": r["correct_index"]}, n)
+            e = validar({"correct_index": r["correct_index"], "options": r["alternativas_antes"], "preserve_option_order": r.get("preserve_option_order")}, n)
             r.update(alternativas=n["alternativas"], racional=n.get("racional", ""), erros_deterministicos=e, resolucao_cega=None,
                      status="rejeitada_deterministica" if e else "aguardando_validacao_cega")
             done.discard(n["id"]); c[r["status"]] += 1

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tradução de TEMPLATES (zero tokens para o que já está na memória). Cada texto é reduzido a um esqueleto com os números mascarados (⟦0⟧…);
+"""Tradução de TEMPLATES de famílias geradoras, com 4 ou 5 alternativas (zero tokens para o que já está na memória). Cada texto é reduzido a um esqueleto com os números mascarados (⟦0⟧…);
 o esqueleto é traduzido UMA vez (agente) e a memória (traducao/memoria.jsonl) renderiza EN/ES para qualquer semente com os mesmos valores.
   coletar <fam1,fam2> <n>   -> traducao/pendentes.jsonl (esqueletos sem tradução)
   ingest <saida.jsonl>      -> valida (marcadores/ordem/letras) e grava na memória; linhas {"k","skel","en","es"}
@@ -94,7 +94,8 @@ def trio(f, seed, tipo=0):
         for campo, t in textos(q):
             sk, nums = esqueleto(t)
             d[campo] = t if loc == "pt" else (render(sk, nums, loc, mem) if re.search(r"[A-Za-zÀ-ú]{3,}", MARC.sub("", sk)) else skel_para_txt(sk, nums, loc))
-        out[loc] = {"enunciado": d["enunciado"], "alternativas": [d[f"alt{i}"] for i in range(4)], "gabarito": q["gabarito"], "explicacao": d["explicacao"]}
+        out[loc] = {"enunciado": d["enunciado"], "alternativas": [d[f"alt{i}"] for i in range(len(q["alternativas"]))], "gabarito": q["gabarito"], "explicacao": d["explicacao"]}
+        if q.get("preserve_option_order"): out[loc]["preserve_option_order"] = True  # a tradução nunca reordena: só troca o texto de cada posição
     return out
 
 
@@ -119,7 +120,7 @@ def cmd_validar(fams, n):
         except KeyError: falta += 1; continue
         pt = t["pt"]
         for loc in ("en", "es"):
-            x = t[loc]; ruim = x["gabarito"] != pt["gabarito"] or len(x["alternativas"]) != 4
+            x = t[loc]; ruim = x["gabarito"] != pt["gabarito"] or len(x["alternativas"]) != len(pt["alternativas"]) or x.get("preserve_option_order") != pt.get("preserve_option_order")
             for campo in ("enunciado", "explicacao"): ruim |= valores(x[campo], loc) != valores(pt[campo], "pt")
             for a, b in zip(pt["alternativas"], x["alternativas"]): ruim |= valores(b, loc) != valores(a, "pt")
             if ruim: erro += 1; ex.append((f, s, loc))
