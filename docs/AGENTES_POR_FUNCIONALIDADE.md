@@ -1,6 +1,6 @@
 # Agentes por funcionalidade — mapa real e plano (28/12/2026)
 
-Estado (28/12/2026): E0 a E4 feitas (seção 4); E6 bloqueada. A análise das seções 1 a 3 descreve o ponto de partida. Caminhos marcados `[novo]` na época da escrita já existem, exceto os das etapas pendentes; todos os outros foram conferidos no repositório em 28/12/2026 (HEAD `ac226cb3`).
+Estado (28/12/2026): **E0 a E7 concluídas** (seção 4); 21 agentes ativos, zero `esp-*`. A análise das seções 1 a 3 descreve o ponto de partida (antes da E6); a seção 6 traz o estado final de cada risco. Caminhos marcados `[novo]` na época da escrita já existem, exceto os das etapas pendentes; todos os outros foram conferidos no repositório em 28/12/2026 (HEAD `ac226cb3`).
 
 ## 1. Ponto de partida (o que o repo já tem)
 
@@ -131,17 +131,19 @@ Contagem final: 92 → **21** arquivos de agente (82 `esp-*` saem; entram 9 `aur
 | E5h | piloto isolado de 5 questões medicina/ENADE (`lote-9010`, modo assinatura, US$ 0 de API) e migration + rollback + checkup do vínculo ENADE dos nós de medicina (não aplicada); relatório em `docs/content/agentes/PILOTO_E5H.md` | feito (3 aprovadas aguardam revisão humana; 2 a reescrever) | commit "E5h" |
 | E5i | pacote de revisão humana do lote de medicina, `PLANO_E6.md` (arquivos exatos e ordem), `migrar_fila_e6.py` (plano reversível da fila, só leitura); relatório em `docs/content/agentes/PILOTO_E5I.md` | feito no que não depende de gente (revisão humana, reescrita de 001/003 e migration ENADE seguem pendentes) | commit "E5i" |
 | E6 | **Aposentar os 82 `esp-*`**: orquestrador, `preparar_*`, auditoria, testes e `coordenador-pedagogico` migrados; fila com 309 tarefas em `aura-conteudo` (`agente_legado` guarda o original); 82 arquivos removidos por `git rm`; docs regerados. Rollback: `git revert` do commit dos 82, `migrar_fila_e6.reverter` e tag local `e6-antes` | feito (3 commits locais, sem push; migration do vínculo ENADE continua **não aplicada**) | commits "E6" |
-| E7 | Fechamento: rodar o conjunto e atualizar `docs/content/agentes/` | pendente | — |
+| E7 | Fechamento: contagem final conferida (21 arquivos em `.claude/agents/`, 21 versionados, 0 `esp-*`; fila com 0 `esp-*` e 309 `agente_legado`; 120 disciplinas; auditoria 83/83 sem lacuna) e `docs/content/agentes/FECHAMENTO_E7.md` | feito | commit "E7" |
 
-Contagem de agentes: hoje 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). Depois de E6: 21.
+Contagem de agentes: antes da E6, 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). **Depois da E6 (conferido na E7): 21** = 10 transversais + 9 `aura-*` funcionais + `aura-conteudo` + `revisor-enade`.
 
-Enquanto E6 estiver bloqueada, `auditoria_agentes.py` ainda exige os 82 `esp-*` e não enxerga as 38 disciplinas sem agente; quem cobre essas 38 é o `aura-conteudo`.
+Desde a E6, `auditoria_agentes.py` exige que toda matéria esteja no catálogo de 120 e atendida pelo `aura-conteudo`; os 82 `esp-*` não existem mais.
 
 ## 5. Decisões do dossiê respeitadas neste documento
 
 Sem 120+ agentes por matéria; sem WebView no portal; termos nunca bloqueiam; monitoramento do professor sempre ativo; i18n pt-BR canônico; sem credenciais; acesso/paywall congelado (agente somente leitura); nada de push, deploy, migration ou cobrança.
 
 ## 6. Riscos e divergências encontrados
+
+> **Estado final (E7, 28/12/2026):** 1 resolvido na E0/E6 (regra do `esp-<slug>` trocada pelo catálogo de 120); 2 e 3 resolvidos (E5c/E6: auditoria e `ctx.py` leem as 120 e o ENADE); 4 corrigido na E3; 6 resolvido (de ~5,3 mil tokens de descrições para 21 agentes). **Seguem abertos:** 5 (`p_locale`, decisão do dono), 7, 8, 9, 10, 11 e, vindos do piloto de medicina, a revisão humana de saúde e a decisão sobre a migration `20270121000100_e5h_medicina_nodes_enade.sql` (não aplicada). Detalhe em `docs/content/agentes/FECHAMENTO_E7.md`.
 
 1. **Regra antiga × dossiê.** "Um `esp-<slug>` por matéria" é regra permanente testada (`AGRUPAMENTOS_AUTORIZADOS` só aceita agrupamento com autorização expressa do dono). O dossiê é essa autorização, mas convém registrar em E0; E6 não roda sem ela.
 2. **A auditoria atual não enxerga a lacuna.** `auditoria_agentes.py` cruza o currículo de 82 matérias, não `catalog_subjects`: passa verde com 38 de 120 disciplinas sem agente. Se alguém ampliar o currículo para 120, o teste passa a exigir +38 agentes.
