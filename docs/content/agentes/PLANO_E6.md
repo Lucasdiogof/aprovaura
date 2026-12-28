@@ -1,4 +1,4 @@
-# Plano da E6 — aposentar os 82 `esp-*` (28/12/2026) · **E6 BLOQUEADA, nada disto foi executado**
+# Plano da E6 — aposentar os 82 `esp-*` (28/12/2026) · **EXECUTADA em 3 commits locais (código/fila, docs, git rm)**; o texto abaixo é o plano original
 
 Condição para começar: autorização expressa do dono, mais o fim da E5i (revisão humana do lote de medicina). Ordem pensada para cada passo ser testável e reversível por `git revert`.
 

@@ -20,7 +20,7 @@ class Agentes(unittest.TestCase):
         for f in os.listdir(AG): self.assertLessEqual(os.path.getsize(os.path.join(AG, f)), 9000, f)
     def test_sem_agentes_orfaos(self):
         esperados = {f"{t}.md" for t in TRANSV} | {f for f in os.listdir(AG) if f.startswith("aura-") or f == "revisor-enade.md"}  # agentes do plano docs/AGENTES_POR_FUNCIONALIDADE.md
-        self.assertEqual({f for f in os.listdir(AG) if not f.startswith("esp-")} - esperados, set())
+        self.assertEqual(set(os.listdir(AG)) - esperados, set())  # inclui: nenhum esp-* (aposentados na E6)
     def test_frontmatter_e_isolamento(self):
         for f in os.listdir(AG):
             t = open(os.path.join(AG, f), encoding="utf-8").read()
