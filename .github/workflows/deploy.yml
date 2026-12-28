@@ -8,6 +8,12 @@ name: Deploy web to Cloudflare Workers
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '.claude/**'
+      - 'tool/**'
+      - 'docs/**'
+      - 'supabase/**'
+      - 'CLAUDE.md'
   workflow_dispatch:
 concurrency:
   group: deploy-web
