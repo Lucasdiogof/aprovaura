@@ -3,7 +3,7 @@
 Decisão do dono (01/12/2026): a revisão humana individual de cada questão pode ser substituída por revisão rigorosa de agentes especialistas, **sem aprovação em massa** e **sem nunca rotular como revisão humana**. Todo registro leva `revisor_tipo = "agente_ia"`. Código: `tool/content/revisao_agentes/revisao_agentes.py` (testes: `test_revisao_agentes.py`). Registro versionado: `tool/content/registro/revisao_agentes.jsonl`.
 
 ## Papéis (cada questão passa por pelo menos dois agentes distintos)
-- **R1 especialista** (agente da disciplina, `.claude/agents/esp-<materia>.md`): vê tudo (enunciado, alternativas, gabarito, explicação, referências, parecer anterior). Resolve a questão por conta própria ANTES de olhar o gabarito, confere fonte local, corrige o que for corrigível e classifica.
+- **R1 especialista** (`aura-conteudo`, com a disciplina e a categoria no pedido; até a E6 era o `esp-<materia>`): vê tudo (enunciado, alternativas, gabarito, explicação, referências, parecer anterior). Resolve a questão por conta própria ANTES de olhar o gabarito, confere fonte local, corrige o que for corrigível e classifica.
 - **R2 independente e cego**: recebe só enunciado + alternativas do texto FINAL (já corrigido pelo R1). Não vê gabarito, explicação nem parecer do R1. Responde, aponta ambiguidade, qualidade dos distratores, vigência.
 - **R3 desempate**: só em divergência (R2 discorda do gabarito, vê ambiguidade, dúvida de vigência ou distratores fracos). Também cego. Persistindo a divergência: **bloqueada** (`revisao_humana`).
 
@@ -19,7 +19,7 @@ Decisão do dono (01/12/2026): a revisão humana individual de cada questão pod
 `aprovada` (nada a mudar) · `corrigida_aprovada` (você corrigiu e o texto final está correto) · `reescrita` (defeito que exige nova autoria) · `revisao_humana` (não dá para verificar com fonte local confiável, ambiguidade que você não resolve, vigência incerta) · `rejeitada` (errada, artificial, duplicata ou indefensável). **Aprovar é exceção justificada, não padrão**: cada decisão traz parecer específico da questão (não genérico).
 
 ## Formatos (JSONL, uma linha por questão; salvar em `tool/content/state/revisao_agentes/<r1|r2|r3>/<bloco>.jsonl`)
-R1: `{"id","agente":"esp-<materia>#<bloco>","classificacao","correcao":{"enunciado"?,"alternativas"?,"gabarito"?,"explicacao"?},"dificuldade","gabarito_resolvido":<int 0-based, SUA resolução cega>,"ambiguidade":bool,"distratores":"bons|fracos","vigencia":"ok|nao_verificavel|desatualizado|n/a","fontes_verificadas":[{"fonte","dispositivo","texto_conferido"}],"parecer":"…"}`
+R1: `{"id","agente":"aura-conteudo:<materia>#<bloco>","classificacao","correcao":{"enunciado"?,"alternativas"?,"gabarito"?,"explicacao"?},"dificuldade","gabarito_resolvido":<int 0-based, SUA resolução cega>,"ambiguidade":bool,"distratores":"bons|fracos","vigencia":"ok|nao_verificavel|desatualizado|n/a","fontes_verificadas":[{"fonte","dispositivo","texto_conferido"}],"parecer":"…"}`
 Se mudar `alternativas`, informe também `gabarito` (índice 0-based no novo vetor) e corrija a explicação.
 R2/R3: `{"id","agente":"r2#<bloco>","resposta":<int 0-based>,"ambigua":bool,"distratores":"bons|fracos","dificuldade","vigencia":"ok|duvida|desatualizado|n/a","parecer":"…"}`
 

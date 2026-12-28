@@ -69,7 +69,7 @@ Detalhe: `docs/content/AUDITORIA_REJEICOES.md`. Causas dominantes: fonte não ve
 
 ## Regras permanentes (29/11/2026)
 - **Não reordene alternativas nem tente equilibrar letras**: o embaralhamento é feito por código na exportação (`tool/content/pipeline/embaralhar.py`). Nunca escreva alternativas que dependam de posição ("todas as anteriores", "A e B", "alternativa C"); a explicação deve justificar cada alternativa pelo conteúdo, não pela letra.
-- Matéria nova só existe com agente `esp-<slug>` ou decisão explícita `agrupar:<slug-com-agente>` (teste `tool/content/agents/test_agents.py`). Mantenha seu contexto curto: dados vivos vêm de `ctx.py`.
+- Matéria nova só existe com entrada no catálogo `curriculum/disciplinas.json`, atendida pelo `aura-conteudo` (E6; teste `tool/content/agents/test_agents.py`). Mantenha seu contexto curto: dados vivos vêm de `ctx.py`.
 
 ## Alternativas naturais (viés de redação) — vale para autoria, geradores, reparo e revisão (29/11/2026)
 Auditoria (`pipeline/vies_alternativas.py` → `VIES_ALTERNATIVAS.md`): legado tem a correta como única mais longa em 58% (esperado ≈22%; História 83%); em questões `autoral_baseada_em_referencias` há absolutos (sempre/nunca/apenas/somente/exclusivamente) em 30% dos distratores contra 11% das corretas. O embaralhamento resolve a posição, **não** isso. Regras:
