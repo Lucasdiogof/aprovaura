@@ -8,7 +8,7 @@ CONTENT = os.path.abspath(os.path.join(D, ".."))
 INFRA = "infra:sandbox_indisponivel"  # falha de infraestrutura: nunca rejeita a questão
 ESTADOS = ("rascunho", "aguardando_revisao", "em_revisao", "aprovada_validacao_automatizada",
            "revisao_especializada_pendente", "rejeitada", "desatualizada", "publicavel", "bloqueado_infra")
-CATEGORIAS = ("enem", "vestibular", "concurso")
+CATEGORIAS = ("enem", "vestibular", "concurso", "enade")
 DIFICULDADES = ("facil", "medio", "dificil")
 ORIGENS = ("autoral", "autoral_baseada_em_referencias", "oficial_autorizada", "licenciada_aberta")
 FONTE_LICENCIADA_CAMPOS = ("source_id", "source_version", "source_locale", "source_item_id", "license", "attribution")
@@ -23,6 +23,20 @@ NORMATIVAS = {"dir_constitucional", "dir_administrativo", "dir_penal", "dir_proc
 # Dentre elas, as que exigem revisão especializada humana antes de 'publicavel'.
 ESPECIALISTA = NORMATIVAS - {"arquivologia"}  # Redação Oficial: manual só conferido em cópia secundária
 MUTAVEIS = NORMATIVAS | {"atualidades", "economia", "conhecimentos_bancarios"}  # mat. financeira/educação financeira usam taxas hipotéticas
+
+
+def carregar_catalogo():
+    """As 120 disciplinas do catálogo (tool/content/curriculum/disciplinas.json): {código: {nome, area, categorias, modulo_validacao, origem_cuidados, ...}}. {} se o arquivo não existir."""
+    try: return json.load(open(os.path.join(CONTENT, "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"]
+    except OSError: return {}
+
+
+# Disciplinas só do catálogo (as 38 sem `esp-*` nem matriz em curriculum.json) entram nas mesmas regras de rigor das existentes:
+# módulo normativo => referência verificável, data e revisão humana; saúde => data de referência e revisão humana por conselho profissional.
+for _c, _d in carregar_catalogo().items():
+    if _d["origem_cuidados"] == "perfil_da_area":
+        if _d["modulo_validacao"] == "normativo": NORMATIVAS.add(_c)
+        if _d["modulo_validacao"] == "normativo" or _d["area"] == "saude": ESPECIALISTA.add(_c); MUTAVEIS.add(_c)
 IDIOMA_MATERIA = {"ingles": "en", "espanhol": "es"}
 BANCAS = r"\b(cespe|cebraspe|fgv|fcc|vunesp|cesgranrio|idecan|ibfc|quadrix|fuvest|unicamp|unesp|uerj|ufrgs|enem\s*20\d\d|inep)\b"
 PROIBIDOS = [r"todas as (anteriores|alternativas)", r"nenhuma das (anteriores|alternativas)", r"\b[abcd]\s*e\s*[abcd]\s+(est[aã]o|s[aã]o)\s+corret",
@@ -45,8 +59,9 @@ def normalizar(q):
     return q
 
 def content_hash(q):
-    base = json.dumps({k: q.get(k) for k in ("materia", "topico", "categorias", "idioma", "dificuldade", "enunciado", "alternativas",
-                                              "gabarito", "explicacao", "referencias", "data_referencia", "verificacao")}, sort_keys=True, ensure_ascii=False)
+    campos = ["materia", "topico", "categorias", "idioma", "dificuldade", "enunciado", "alternativas", "gabarito", "explicacao", "referencias", "data_referencia", "verificacao"]
+    if q.get("preserve_option_order"): campos.append("preserve_option_order")  # só entra no hash quando verdadeiro: hashes antigos não mudam
+    base = json.dumps({k: q.get(k) for k in campos}, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(base.encode()).hexdigest()[:16]
 
 def carregar_curriculo():
@@ -89,9 +104,17 @@ def estrutura(q, mats=None, fontes=None):
     for k in ("id", "materia", "topico", "categorias", "dificuldade", "enunciado", "alternativas", "gabarito", "explicacao", "origem"):
         if k not in q or q[k] in (None, "", []): e.append(f"campo_ausente:{k}")
     if e: return e, w
+    cat_srv = carregar_catalogo().get(q["materia"])  # catálogo do servidor (120 disciplinas, com ENADE)
     m = mats.get(q["materia"])
+    if not m and cat_srv:  # disciplina só do catálogo: sem matriz de tópicos em arquivo (ficam no servidor)
+        m = dict(categorias=set(cat_srv["categorias"]), topicos=None, existente=False)
+    elif m and cat_srv and "enade" in cat_srv["categorias"]:
+        m = dict(m, categorias=set(m["categorias"]) | {"enade"})  # curriculum.json não conhece ENADE
     if not m: return [f"materia_desconhecida:{q['materia']}"], w
-    if q["materia"] == "atualidades" and q["topico"].startswith("atualidades."):
+    if m["topicos"] is None:
+        if not q["topico"].startswith(q["materia"] + ".") or len(q["topico"]) <= len(q["materia"]) + 1: e.append(f"topico_desconhecido:{q['topico']}")
+        else: w.append("topico_nao_conferido:matriz_no_servidor")
+    elif q["materia"] == "atualidades" and q["topico"].startswith("atualidades."):
         w.append("tema_atualidades_a_mapear_para_dossie")  # Atualidades não tem nós de catálogo (é por dossiê)
     elif q["topico"] not in m["topicos"]: e.append(f"topico_desconhecido:{q['topico']}")
     cats = q["categorias"]
@@ -99,14 +122,16 @@ def estrutura(q, mats=None, fontes=None):
     else:
         permitidas = {CAT_MAP.get(c, c) for c in m["categorias"]}
         if not set(cats) <= permitidas: e.append(f"categoria_fora_da_materia:{sorted(set(cats) - permitidas)}")
+    if isinstance(cats, list) and "enade" in cats and len(cats) > 1: e.append("enade_nao_compartilha")  # ENADE nunca aparece em outra categoria
+    if "preserve_option_order" in q and not isinstance(q["preserve_option_order"], bool): e.append("preserve_option_order_invalido")
     if q["dificuldade"] not in DIFICULDADES: e.append("dificuldade_invalida")
     if q["origem"] not in ORIGENS: e.append("origem_invalida")
     if q["origem"] == "oficial_autorizada": e.append("oficial_autorizada_exige_documentacao_manual")
     alts = q["alternativas"]
-    if not isinstance(alts, list) or len(alts) != 4 or not all(isinstance(a, str) and a.strip() for a in alts): e.append("alternativas_nao_4")
+    if not isinstance(alts, list) or len(alts) not in (4, 5) or not all(isinstance(a, str) and a.strip() for a in alts): e.append("alternativas_nao_4_ou_5")
     else:
-        if len({re.sub(r"\s+", " ", a.strip().lower()).rstrip(".;") for a in alts}) != 4: e.append("alternativas_duplicadas")
-        if not isinstance(q["gabarito"], int) or isinstance(q["gabarito"], bool) or not 0 <= q["gabarito"] < 4: e.append("gabarito_fora_do_intervalo")
+        if len({re.sub(r"\s+", " ", a.strip().lower()).rstrip(".;") for a in alts}) != len(alts): e.append("alternativas_duplicadas")
+        if not isinstance(q["gabarito"], int) or isinstance(q["gabarito"], bool) or not 0 <= q["gabarito"] < len(alts): e.append("gabarito_fora_do_intervalo")
     if len(q["enunciado"]) < ENUNCIADO_MIN_ABSOLUTO: e.append("enunciado_curto")
     elif len(q["enunciado"]) < ENUNCIADO_MIN: w.append("enunciado_curto:confirmar_completude_na_revisao")
     if q["origem"] == "licenciada_aberta":

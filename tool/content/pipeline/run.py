@@ -219,8 +219,8 @@ def cmd_export_sql(lote):
     for q in sorted((embaralhar.aplicar(x) for x in qs), key=lambda x: x["id"]):
         prov = {"origin": q["origem"], "refs": q.get("referencias", []), "ordem_original": q.get("ordem_original"), "embaralhada": q.get("embaralhada", False)}
         if q["origem"] == "licenciada_aberta": prov.update(q["fonte_licenciada"])  # proveniência exigida pela constraint de staging
-        out.append("insert into content_question_staging (batch_id, source_key, subject, topic_key, categories, locale, prompt, options, correct_index, explanation, difficulty, provenance, validation_state, reference_date, expires_at) "
-                   f"select b.id, {sql_str(q['id'])}, {sql_str(q['materia'])}, {sql_str(q['topico'])}, {sql_arr(q['categorias'])}, {sql_str(q.get('idioma', 'pt-BR'))}, {sql_str(q['enunciado'])}, {sql_arr(q['alternativas'])}, {q['gabarito']}, {sql_str(q['explicacao'])}, {sql_str(q['dificuldade'])}, {sql_str(json.dumps(prov, ensure_ascii=False))}::jsonb, 'publicavel', "
+        out.append("insert into content_question_staging (batch_id, source_key, subject, topic_key, categories, locale, prompt, options, correct_index, explanation, difficulty, preserve_option_order, provenance, validation_state, reference_date, expires_at) "
+                   f"select b.id, {sql_str(q['id'])}, {sql_str(q['materia'])}, {sql_str(q['topico'])}, {sql_arr(q['categorias'])}, {sql_str(q.get('idioma', 'pt-BR'))}, {sql_str(q['enunciado'])}, {sql_arr(q['alternativas'])}, {q['gabarito']}, {sql_str(q['explicacao'])}, {sql_str(q['dificuldade'])}, {'true' if q.get('preserve_option_order') else 'false'}, {sql_str(json.dumps(prov, ensure_ascii=False))}::jsonb, 'publicavel', "
                    f"{sql_str(q['data_referencia']) + '::date' if q.get('data_referencia') else 'null'}, {sql_str(q['expira_em']) + '::date' if q.get('expira_em') else 'null'} from content_batches b where b.code = {sql_str(lote)} on conflict (batch_id, source_key) do nothing;")
     out.append("commit;")
     p = os.path.join(bdir(lote), "export", f"staging_{lote}.sql"); os.makedirs(os.path.dirname(p), exist_ok=True)

@@ -47,6 +47,7 @@ def remapear_letras(txt, perm):
 def aplicar(q):
     """Cópia da questão com alternativas/gabarito/explicação coerentes; sem efeito se já embaralhada ou posicional."""
     if q.get("embaralhada"): return q
+    if q.get("preserve_option_order"): return dict(q, embaralhada=False, embaralhar_motivo="ordem_fixa")  # a ordem faz parte da questão (ex.: "I e II apenas")
     perm = permutacao(q)
     if perm is None: return dict(q, embaralhada=False, embaralhar_motivo="dependente_de_posicao" if (q.get("alternativas") or q.get("options")) else "n_alternativas")
     k = "alternativas" if "alternativas" in q else "options"; gk = "gabarito" if "gabarito" in q else "correct_index"; ek = "explicacao" if "explicacao" in q else "explanation"

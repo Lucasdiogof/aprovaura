@@ -10,12 +10,13 @@ O pipeline (`python tool/content/pipeline/run.py ...`) é quem muda `estado`; **
 | `id` | `<lote>-<area>-NNN` único (ex.: `L1-dirI-007`) |
 | `materia` | slug de `curriculum/curriculum.json` (novas: `novas[].slug`; existentes: chaves de `existentes`) |
 | `topico` | matérias novas: id de `novas[].topicos[].id` (ex.: `dir_penal.penas`). Existentes: `<slug>.<tema de 1º nível exatamente como em state/inventory_topics_l1.json>` |
-| `categorias` | subconjunto de `["enem","vestibular","concurso"]`, conforme a matriz da matéria; individual por questão |
+| `categorias` | subconjunto de `["enem","vestibular","concurso"]`, conforme a matriz da matéria; individual por questão. **`["enade"]` vale sozinha**: ENADE nunca divide questão com outra categoria. A matéria pode ser qualquer das 120 do catálogo (`curriculum/disciplinas.json`); para as 38 sem matriz em arquivo o `topico` é `<disciplina>.<tema>` e a matriz fica no servidor (o `qc` só avisa `topico_nao_conferido`) |
 | `idioma` | idioma do enunciado: `pt-BR`, `en` ou `es` (só para Inglês/Espanhol; explicação sempre em pt-BR). Não traduzir texto jurídico nem questões de língua |
 | `dificuldade` | `facil` \| `medio` \| `dificil` |
 | `enunciado` | texto completo e autocontido (mín. 40 caracteres), texto simples, sem HTML, sem imagem/figura/gráfico ("na figura abaixo"). Se precisar de dados, coloque a tabela em texto |
-| `alternativas` | exatamente 4 strings (A–D), distintas, plausíveis, de tamanho parecido |
-| `gabarito` | índice 0–3 da correta. Sem padrão previsível; o equilíbrio A–D só se confere em conjuntos grandes (≥100). **Não force** quotas por letra em grupos pequenos |
+| `alternativas` | **4 (A–D) ou 5 (A–E)** strings, distintas, plausíveis, de tamanho parecido. 5 só para o app com `x-aura-options-max: 5` (ex.: ENADE e concursos que usam 5); na dúvida, 4 |
+| `gabarito` | índice da correta (0–3 com 4 alternativas, 0–4 com 5). Sem padrão previsível; o equilíbrio A–D só se confere em conjuntos grandes (≥100). **Não force** quotas por letra em grupos pequenos |
+| `preserve_option_order` | opcional, booleano (padrão `false`). `true` impede o embaralhamento da visão exportada (a ordem faz parte da questão, ex.: "I e II apenas", "somente a alternativa C"); vai para `content_question_staging.preserve_option_order` no `export-sql` |
 | `explicacao` | ensina o raciocínio e diz **por que cada alternativa errada está errada** (mín. 200 caracteres) |
 | `origem` | `autoral` (criada do zero) ou `autoral_baseada_em_referencias` (criada a partir do estudo de fonte oficial). **Nunca** copie/parafraseie prova, banco comercial ou questão de banca; nunca atribua a banca/instituição/ano |
 | `referencias` | lista de `{"fonte": "<id de curriculum/sources.json>", "citacao": "art. 5º, LXVIII, CF/88"}`. **Obrigatória** para Direito, Legislação, Ética, Licitações, LDB, AFO/Contab. Pública, Redação Oficial, Saúde/SUS: sem citação exata e verificável a questão será rejeitada |

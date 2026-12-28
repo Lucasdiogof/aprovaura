@@ -41,6 +41,7 @@ TIPOS = {
     "resolucao_cega": ("valida-gabaritos", "validacao", False, False), "ambiguidade": ("valida-gabaritos", "validacao", False, False),
     "revisao_pedagogica": ("revisor-pedagogico", "revisao_explicacao", False, False),
     "revisao_distratores": ("revisor-pedagogico", "revisao_explicacao", False, False),
+    "revisao_enade": ("revisor-enade", "revisao_explicacao", False, True),  # só categoria enade; mesmo formato de saída da revisão pedagógica (ingest-review)
     "classificacao": ("revisor-pedagogico", "classificacao", False, False),
     "revisao_normativa": ("auditor-legislacao", "validacao", False, True),
     "revisao_fontes": ("auditor-fontes-licencas", "validacao", False, True),
@@ -154,7 +155,7 @@ def estimar_tarefa(t, c=None):
     t["estimativa_usd"] = round(cal[0] * (0.5 + 0.5 * n / cal[1]) * 1.25, 3) if cal else bruta
 
 # tipo -> (custo médio real por tarefa US$, qtd média por tarefa) · fila 2026-11-27: 178 tarefas, US$ 32,41
-CALIBRACAO = {"producao": (0.59, 40), "resolucao_cega": (0.08, 39), "revisao_pedagogica": (0.224, 38), "revisao_fontes": (0.184, 41), "revisao_distratores": (0.11, 40),
+CALIBRACAO = {"producao": (0.59, 40), "resolucao_cega": (0.08, 39), "revisao_pedagogica": (0.224, 38), "revisao_enade": (0.224, 38), "revisao_fontes": (0.184, 41), "revisao_distratores": (0.11, 40),
               "revisao_normativa": (0.19, 40), "teoria": (0.109, 3), "reparo": (0.098, 2), "recuperacao": (0.45, 25), "teoria_compl": (0.25, 5), "revisao_teoria": (0.15, 10), "fontes_dossie": (0.35, 20)}
 
 def agente_existe(a): return os.path.exists(os.path.join(ROOT, ".claude", "agents", a + ".md"))
@@ -217,11 +218,12 @@ def prompt(t):
         "revisao_teoria": f"Revise as fichas de {e}: grave em {s[0]} {{\"id\",\"parecer\":\"aprovado|ajustar|rejeitar\",\"topico_ok\":bool,\"referencias_ok\":true|false|null,\"nota\",\"motivos\":[...]}}. Confira correção do conteúdo, tópico na matriz, referências reais (WebFetch em fonte oficial quando normativa), ausência de enchimento. Parecer de IA não substitui revisão humana.",
         "fontes_dossie": f"DOSSIÊ DE FONTES: para {t['materia']}, abra por WebFetch os textos oficiais listados no bloco de fontes e grave em {s[0]} um JSON {{\"materia\",\"consultado_em\",\"fontes\":[{{\"fonte\",\"url\",\"acessivel\":bool,\"dispositivos\":[{{\"topico\",\"citacao\",\"resumo\":\"parafrase curta do conteúdo lido\",\"vigente\":true|false|null}}]}}]}} com 8-15 dispositivos estáveis e relevantes por fonte, SÓ o que você leu. Se a página não abrir, `acessivel`=false e nenhum dispositivo. Sem memória.",
         "trilha": f"Produza a trilha de estudo (tópicos, subtópicos, pré-requisitos, ordem) em {s[0]} (JSON).",
-        "resolucao_cega": f"RESOLUÇÃO CEGA: leia SOMENTE {', '.join('`' + z + '`' for z in e)}. NÃO abra autoria/, estado/, revisao/ nem qualquer arquivo com o gabarito da área. Para cada questão grave em {s[0]} uma linha (schema v2, evidência proporcional; concordância sem evidência NÃO vale): {{\"id\",\"resposta\":0-3,\"confianca\":\"alta|media|baixa\",\"ambigua\":bool,\"analise\":[uma justificativa por alternativa, distintas, mínimo 20/30/45 caracteres para fácil/média/difícil],\"evidencia\":{{\"tipo\":\"calculo|conceito|dispositivo|interpretacao\",\"texto\":\">=40 caracteres\",\"calculo\":\"código/expressão Python realmente executado (obrigatório se numérica)\",\"dispositivo\":\"art. N + norma (obrigatório se tipo=dispositivo)\"}},\"duvidas\":[{{\"alternativa\":0-3,\"tipo\":\"ambiguidade|fonte|calculo|enunciado\",\"descricao\"}}]}} ([] se nenhuma). Resolva de verdade, uma a uma; em cálculo execute Python; marque dúvidas em vez de forçar uma resposta.",
+        "resolucao_cega": f"RESOLUÇÃO CEGA: leia SOMENTE {', '.join('`' + z + '`' for z in e)}. NÃO abra autoria/, estado/, revisao/ nem qualquer arquivo com o gabarito da área. Para cada questão grave em {s[0]} uma linha (schema v2, evidência proporcional; concordância sem evidência NÃO vale): {{\"id\",\"resposta\":0-3 (0-4 se a questão tiver 5 alternativas),\"confianca\":\"alta|media|baixa\",\"ambigua\":bool,\"analise\":[uma justificativa por alternativa, distintas, mínimo 20/30/45 caracteres para fácil/média/difícil],\"evidencia\":{{\"tipo\":\"calculo|conceito|dispositivo|interpretacao\",\"texto\":\">=40 caracteres\",\"calculo\":\"código/expressão Python realmente executado (obrigatório se numérica)\",\"dispositivo\":\"art. N + norma (obrigatório se tipo=dispositivo)\"}},\"duvidas\":[{{\"alternativa\":0-3 (0-4 se 5 alternativas),\"tipo\":\"ambiguidade|fonte|calculo|enunciado\",\"descricao\"}}]}} ([] se nenhuma). Resolva de verdade, uma a uma; em cálculo execute Python; marque dúvidas em vez de forçar uma resposta.",
         "ambiguidade": f"Para cada questão de {e} aponte ambiguidade/duas corretas/enunciado incompleto em {s[0]} ({{\"id\",\"ambigua\",\"motivo\"}}).",
         "revisao_pedagogica": f"Revise cada questão de {e}: grave em {s[0]} {{\"id\",\"parecer\":\"aprovado|ajustar|rejeitar\",\"qualidade_explicacao\":1-5,\"distratores\":\"bons|aceitaveis|fracos\",\"fonte_verificada\":true|false|null,\"fonte_nota\",\"motivos\":[...]}}. Seja crítico; confira dificuldade, categoria, tópico e explicação.",
+        "revisao_enade": f"REVISÃO ENADE (use o seu arquivo de agente e `docs/content/categorias/enade.md`): revise cada questão de {e} e grave em {s[0]} {{\"id\",\"parecer\":\"aprovado|ajustar|rejeitar\",\"qualidade_explicacao\":1-5,\"distratores\":\"bons|aceitaveis|fracos\",\"fonte_verificada\":true|false|null,\"fonte_nota\",\"motivos\":[...]}}. Confira aderência às Diretrizes Curriculares do curso, situação profissional/estudo de caso, 4 ou 5 alternativas, `preserve_option_order` quando a ordem importa e que a questão NÃO sirva a outra categoria. Conteúdo de saúde ou normativo exige revisão humana por conselho profissional: não declare `fonte_verificada=true` sem fonte oficial consultada. Seja crítico.",
         "revisao_distratores": f"Avalie {e} (plausibilidade dos distratores, viés da correta mais longa, enchimento genérico em explicações/distratores feito só para atingir tamanho mínimo); grave em {s[0]} {{\"id\",\"problema\",\"proposta\"}} só para itens com problema, sem alterar IDs nem aprovar nada. Proposta nunca usa frase genérica para ganhar tamanho.",
-        "classificacao": f"Reavalie dificuldade e categorias (enem/vestibular/concurso) de {e}; grave {{\"id\",\"dificuldade\",\"categorias\",\"motivo\"}} em {s[0]}.",
+        "classificacao": f"Reavalie dificuldade e categorias (enem/vestibular/concurso/enade; enade nunca junto de outra categoria) de {e}; grave {{\"id\",\"dificuldade\",\"categorias\",\"motivo\"}} em {s[0]}.",
         "revisao_normativa": f"Confira dispositivos/normas citados em {e}; só conclua `fonte_verificada=true` com fonte oficial consultada; grave em {s[0]}.",
         "revisao_fontes": f"Confira as referências de {e} contra fontes oficiais e grave em {s[0]} ({{\"id\",\"fonte_verificada\":true|false|null,\"nota\"}}). Não invente.",
     }[t["tipo"]]
@@ -332,7 +334,7 @@ def triagem(t, ts):
         mudar(t, "concluida", "saida preexistente reconhecida sem chamada (autoria; sem aprovação pedagógica)")
         if v.get("parcial"): _complemento(t, ts, v["parcial"])
         return True
-    if t["tipo"] in ("resolucao_cega", "revisao_pedagogica") and t["entradas"]:
+    if t["tipo"] in ("resolucao_cega", "revisao_pedagogica", "revisao_enade") and t["entradas"]:
         n = itens_elegiveis(t)
         if n == 0:
             mudar(t, "sem_itens_elegiveis", f"nenhuma questão elegível em {t['area']} (todas rejeitadas no ingest/etapa anterior); nada a resolver")
@@ -545,7 +547,7 @@ def relatorio():
     for l in sorted({t["lote"] for t in ts}):
         tl = [t for t in ts if t["lote"] == l]; custo = g["lote"].get(l, 0.0); okv = lambda t: t.get("validacao") and t["validacao"].get("ok")
         prod = sum(t["validacao"].get("linhas", 0) for t in tl if t["tipo"] in ("producao", "reparo") and okv(t))
-        ev = sum(t["validacao"].get("linhas", 0) for t in tl if t["tipo"] in ("resolucao_cega", "revisao_pedagogica") and okv(t))
+        ev = sum(t["validacao"].get("linhas", 0) for t in tl if t["tipo"] in ("resolucao_cega", "revisao_pedagogica", "revisao_enade") and okv(t))
         st = _lote_state(l); c = collections.Counter(q["estado"] for q in st); un = len({q["id"] for q in st if q.get("resolucao")})
         andamento = sum(c[e] for e in ("rascunho", "aguardando_revisao", "em_revisao", "aprovada_validacao_automatizada"))
         d = lambda a, b: f"{a / b:.4f}" if b else "n/d"
