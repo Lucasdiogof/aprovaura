@@ -73,6 +73,23 @@ class Agentes(unittest.TestCase):
                 self.check_caminho(tok)
         for cat in ("enem", "vestibular", "concurso", "enade"):
             self.assertTrue(os.path.exists(os.path.join(ROOT, "docs", "content", "categorias", cat + ".md")), cat)
+    def test_tabela_do_claude_md(self):
+        """Toda pasta e todo agente da tabela pasta -> agente do CLAUDE.md existem (pastas relativas resolvem pelo prefixo da linha)."""
+        import glob
+        claude = open(os.path.join(ROOT, "CLAUDE.md"), encoding="utf-8").read()
+        linhas = [l for l in claude.split("## Roteamento")[1].split("Conteúdo:")[0].splitlines() if l.startswith("| ") and not l.startswith(("| Pasta", "|---"))]
+        self.assertGreaterEqual(len(linhas), 11)
+        globais = {"supabase-postgres-engineer"}
+        for l in linhas:
+            pastas, agente = [c.strip() for c in l.strip("|").split("|", 1)]
+            prefixo = ""
+            for tok in re.findall(r"`([^`]+)`", pastas):
+                for alvo in ([tok] if not prefixo or glob.glob(os.path.join(ROOT, tok)) else [tok, prefixo + tok]):
+                    if glob.glob(os.path.join(ROOT, alvo.rstrip("/"))): break
+                else: self.fail(f"pasta inexistente na tabela do CLAUDE.md: {tok}")
+                if "/" in tok.rstrip("/") and glob.glob(os.path.join(ROOT, tok.rstrip("/"))) : prefixo = tok.rstrip("/").rsplit("/", 1)[0] + "/"
+            for ag in re.findall(r"`([^`]+)`", agente):
+                self.assertTrue(os.path.exists(os.path.join(AG, ag + ".md")) or ag in globais, f"agente inexistente: {ag}")
     def check_caminho(self, tok):
         import glob
         if not re.search(r"/|\.(py|md|json|sql|dart|ts|mjs|toml|yml|sh)$", tok) or any(c in tok for c in "<$|") or tok.startswith(("--", "http", "python", "x-aura")): return
