@@ -1,6 +1,6 @@
 # Agentes por funcionalidade — mapa real e plano (28/12/2026)
 
-Estado: **proposta**. Nenhum arquivo de agente, código, migration ou configuração foi alterado. Caminhos marcados `[novo]` ainda não existem; todos os outros foram conferidos no repositório em 28/12/2026 (HEAD `ac226cb3`).
+Estado (28/12/2026): E0 a E4 feitas (seção 4); E6 bloqueada. A análise das seções 1 a 3 descreve o ponto de partida. Caminhos marcados `[novo]` na época da escrita já existem, exceto os das etapas pendentes; todos os outros foram conferidos no repositório em 28/12/2026 (HEAD `ac226cb3`).
 
 ## 1. Ponto de partida (o que o repo já tem)
 
@@ -71,7 +71,7 @@ Cada um carrega: escopo de pastas, decisões fechadas daquela área, comando de 
 | `aura-redacao` [novo] | `lib/features/essay/` | `supabase/functions/evaluate-essay/`, `_shared/essay_ai/`, `_shared/essay_provider.ts`; `20261207000100_essay_ai_providers.sql`, `20270102000100_essay_ai_minors_gate_and_reports.sql`, `20270104000100_essay_no_daily_limit.sql`; `tool/db/essay_ai_sql_tests.sql`; `docs/qa/IA_CORRECAO_MULTIPROVEDOR.md` | IA de correção desligada (`ESSAY_AI_PROVIDER=disabled`); ver risco 5 sobre `p_locale` |
 | `aura-aurudo` [novo] | `aurudo_character/`, `aurudo_lab/`, `aurudo_reaction/`, `streak/`, `xp/`, as 4 `lib/main_aurudo_*.dart` | `tool/aurudo2/`, `docs/aurudo-2/` | Sem teste em `aurudo_lab`; selo de sequência já removido do simulado |
 | `aura-portal` [novo] | `lib/features/portal/` | `20261126000100_admin_portal.sql`, `20261127000100_partner_portal.sql`, `20261231000600_portal_profile.sql`; `test_portal_profile.sql`; `tool/qa/ui_portais_lib.py` | **Sem WebView** (portal dentro do app, decisão do dono); autorização administrativa validada no servidor |
-| `aura-release-web` [novo] | `android/`, `ios/`, `web/`, `worker/`, `wrangler.toml`, `scripts/`, `.github/workflows/`, `tool/release/`, `docs/release/`, `docs/store-listings/`, `CHANGELOG.md` | `scripts/smoke-test.sh`, `scripts/check-bundle-secrets.sh` | Nada de loja, deploy ou Actions sem autorização; push na `main` já publica a web (Cloudflare Workers Builds); próximo build ≥ 29 |
+| `aura-release-web` [novo] | `android/`, `ios/`, `web/`, `worker/`, `wrangler.toml`, `scripts/`, `.github/workflows/`, `tool/release/`, `docs/release/`, `docs/store-listings/`, `CHANGELOG.md` | `scripts/smoke-test.sh`, `scripts/check-bundle-secrets.sh` | Nada de loja, deploy ou Actions sem autorização; push na `main` já publica a web (Cloudflare Workers Builds); próximo build ≥ 30 (1.9.0+29 é o atual) |
 
 Banco (migrations, RLS, `tool/db/`): continua com o agente global `supabase-postgres-engineer` + skill `migration-rls-check`, com as regras do projeto no `CLAUDE.md`: `tool/db/apply_migration.py dry|apply`, nunca `supabase db push`, produção só com autorização.
 
@@ -112,20 +112,22 @@ Pasta tocada → agente: `lib/features/<x>/` conforme a seção 2 e a tabela 3.1
 
 Contagem final: 92 → **21** arquivos de agente (82 `esp-*` saem; entram 9 `aura-*`, `aura-conteudo` e `revisor-enade`; 10 transversais ficam).
 
-## 4. Plano em etapas independentes (criação dos arquivos fica para fase posterior)
+## 4. Plano em etapas independentes (numeração vigente)
 
-| Etapa | O que cria/altera | Depende de | Pronto quando | Validação |
-|---|---|---|---|---|
-| E0 | Decisões do dono (seção 6): aposentar `esp-*`, esclarecer `p_locale` da redação | — | resposta registrada | — |
-| E1 | `CLAUDE.md` [novo] com tabela pasta → agente, decisões fechadas, comandos de teste | E0 (só a parte de `p_locale`) | arquivo curto, sem segredo | conferência estática de caminhos |
-| E2 | Os 9 `.claude/agents/aura-*.md` [novos]; `aura-acesso-pagamentos` sem `Edit`/`Write` | E1 | frontmatter válido (`name` = nome do arquivo, sem `mcp__`) | script de conferência de caminhos e frontmatter |
-| E3 | `tool/content/curriculum/disciplinas.json` [novo] com os 120; `ctx.py` passa a ler os 120 e aceitar `--categoria`; campo `enade` | — | `ctx.py` roda para as 120 sem erro (hoje falha nas 38) | `python -m unittest discover -s tool/content/agents` + teste novo cobrindo as 120 |
-| E4 | `aura-conteudo.md`, `revisor-enade.md`, `docs/content/categorias/*.md` [novos]; corrigir "o app usa 4 alternativas" em `revisor-enem.md` e `revisor-concursos.md` | E3 | agente lê só a regra da categoria pedida | revisão do texto + teste de frontmatter |
-| E5 | Piloto em 3 disciplinas, só em arquivos, sem banco: `dir_penal` (normativo), `fisica` (cálculo), `medicina` (nova) | E4 | relatório de cobertura igual ou melhor que o do `esp-*` equivalente | comparação com `esp-dir_penal`, `esp-fisica` |
-| E6 | Aposentar os 82 `esp-*`: `gen_agents.py` deixa de gerar `esp-*`; `auditoria_agentes.py` e `test_agents.py` passam a exigir "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `Agent(aura-conteudo, …)`; `docs/content/agentes/INDICE_AGENTES.md` e `MAPA_MATERIA_ESPECIALISTA.md` regerados; `git rm` dos 82 | E5 + autorização do dono | testes novos verdes; nada referencia `esp-*` | `python -m unittest discover -s tool/content/agents`; reversão = `git revert` |
-| E7 | Fechamento: rodar o conjunto, atualizar `docs/content/agentes/` | E6 | tudo verde | testes dos agentes + `ftest.ps1` direcionado só se algum `.dart` for tocado (previsto: nenhum) |
+| Etapa | O que cria/altera | Estado | Commit |
+|---|---|---|---|
+| E0 | Este documento commitado | feito | `5e5eb8c3` |
+| E1 | `tool/content/curriculum/disciplinas.json` (120, com ENADE), `categorias_snapshot.json`, `gen_disciplinas.py`; `ctx.py` lê as 120 e aceita `--categoria` | feito | `fd4a7987` |
+| E2 | Testes do catálogo e do `ctx.py`; gerador convive com `aura-*` sem apagar `esp-*` | feito | `36f7869e` |
+| E3 | `aura-conteudo`, `revisor-enade`, `docs/content/categorias/{enem,vestibular,concurso,enade}.md`; revisores aceitam 4 ou 5 alternativas | feito | `463342d0` |
+| E4 | `CLAUDE.md` (pasta → agente + decisões fechadas), 9 agentes `aura-*` (acesso/pagamentos sem `Edit`/`Write`), teste de roteamento e de caminhos | feito | `36a55630` |
+| E5 | Piloto em 3 disciplinas, só em arquivos: `dir_penal` (normativo), `fisica` (cálculo), `medicina` (nova), comparando com os `esp-*` | pendente | — |
+| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5 e da autorização do dono | — |
+| E7 | Fechamento: rodar o conjunto e atualizar `docs/content/agentes/` | pendente | — |
 
-E1+E2, E3+E4 e a parte de código de E6 são trilhas separadas; E5 e E6 são sequenciais.
+Contagem de agentes: hoje 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). Depois de E6: 21.
+
+Enquanto E6 estiver bloqueada, `auditoria_agentes.py` ainda exige os 82 `esp-*` e não enxerga as 38 disciplinas sem agente; quem cobre essas 38 é o `aura-conteudo`.
 
 ## 5. Decisões do dossiê respeitadas neste documento
 
@@ -136,11 +138,11 @@ Sem 120+ agentes por matéria; sem WebView no portal; termos nunca bloqueiam; mo
 1. **Regra antiga × dossiê.** "Um `esp-<slug>` por matéria" é regra permanente testada (`AGRUPAMENTOS_AUTORIZADOS` só aceita agrupamento com autorização expressa do dono). O dossiê é essa autorização, mas convém registrar em E0; E6 não roda sem ela.
 2. **A auditoria atual não enxerga a lacuna.** `auditoria_agentes.py` cruza o currículo de 82 matérias, não `catalog_subjects`: passa verde com 38 de 120 disciplinas sem agente. Se alguém ampliar o currículo para 120, o teste passa a exigir +38 agentes.
 3. **`ctx.py` falha nas 38 novas** (`matéria desconhecida: medicina`), e `curriculum.json` não tem a categoria ENADE (só `C`, `E`, `V`). Os agentes atuais não conseguem trabalhar ENADE com o contexto vivo.
-4. **Texto desatualizado nos revisores.** `revisor-enem` e `revisor-concursos` mandam manter 4 alternativas ("o app usa 4"); a produção tem 37.340 de 58.517 questões com 5 alternativas e o ENADE usa 4 ou 5.
+4. **(Corrigido na E3)** Texto desatualizado nos revisores. `revisor-enem` e `revisor-concursos` mandam manter 4 alternativas ("o app usa 4"); a produção tem 37.340 de 58.517 questões com 5 alternativas e o ENADE usa 4 ou 5.
 5. **`p_locale` na redação.** O dossiê fecha "redação sem `p_locale`", mas o repo usa: `lib/features/essay/data/essay_repository_impl.dart` (linhas 53, 75, 223), RPCs em `supabase/i18n_essay_rpcs.sql` e `locale` no corpo da `evaluate-essay` (`supabase/functions/evaluate-essay/index.ts:66`). Não alterei nada; preciso saber se a decisão vale só para a correção por IA ou se o código ainda precisa mudar.
 6. **Custo de contexto.** As 82 descrições `esp-*` somam ~21 mil caracteres (~5,3 mil tokens) em toda sessão; 120 agentes seriam ~7,7 mil.
 7. **Sem rede de segurança de teste** em `partners`, `intro` e `aurudo_lab` (sem pasta em `test/features/`); os agentes dessas áreas não têm teste direcionado para rodar.
 8. **Arquivo gigante no portal**: `lib/features/portal/presentation/pages/finance_pages.dart` (2.944 linhas) concentra o financeiro; mudanças ali pedem teste do portal inteiro.
 9. **i18n do catálogo novo.** `catalog_subject_translations` guarda o nome pt-BR na tabela de traduções (`check (locale in ('pt-BR','en','es'))`), diferente do padrão documentado em `docs/learning/_inv_supabase.md` (pt-BR na coluna base, traduções só `en`/`es`). Funciona; só é uma exceção à regra "pt-BR canônico na tabela principal".
 10. **O que o roteamento por pasta não resolve:** o Claude Code não força o agente certo; se a sessão principal ignorar o `CLAUDE.md`, o roteamento falha. A única trava real é a ausência de `Edit`/`Write` no agente de acesso/pagamentos.
-11. **Não verificado:** se esta versão do Claude Code aceita regras por caminho em `.claude/rules/` (o que daria um 4º nível de roteamento). Confirmar na documentação antes de E1.
+11. **Não verificado:** se esta versão do Claude Code aceita regras por caminho em `.claude/rules/` (o que daria um 4º nível de roteamento). Confirmar na documentação antes de ampliar o roteamento.
