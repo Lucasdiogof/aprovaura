@@ -48,8 +48,8 @@ def _exec(t, **kw): t.setdefault("execucoes", []).append({"modo": "assinatura", 
 def _prompt_completo(t):
     papel = f"Leia `.claude/agents/{t['agente']}.md` e atue como esse agente permanente. " if t.get("agente") and o.agente_existe(t["agente"]) else ""
     extra = ""
-    if t["tipo"] in TIPOS_AUTORIA and (t.get("agente") or "").startswith("esp-"):
-        extra = ("\n\nFONTES LOCAIS (preflight já aprovado): rode `python tool/content/agents/ctx.py " + t["agente"][4:] + "` e leia a seção FONTES LOCAIS. Consulte as normas com `python tool/content/fontes/fontes.py trecho <id> <termo|art:N>` "
+    if t["tipo"] in TIPOS_AUTORIA and o.e_agente_autor(t.get("agente")):
+        extra = ("\n\nFONTES LOCAIS (preflight já aprovado): rode `python tool/content/agents/ctx.py " + o.slug_do_agente(t) + (" --categoria " + t["categoria"] if t.get("categoria") else "") + "` e leia a seção FONTES LOCAIS. Consulte as normas com `python tool/content/fontes/fontes.py trecho <id> <termo|art:N>` "
                  "(cache SQLite; NÃO use WebFetch para essas normas). Em `referencias[]` use `fonte` = id do registro (ex.: cf88, lei4320, viena_tratados) e `citacao` = 'art. N ...' que exista no texto local. "
                  "Respeite a força jurídica do registro (tratado_em_vigor ≠ projeto_artigos ≠ costume ≠ doutrina): nunca atribua força de tratado a projeto de artigos. "
                  "Sem frases de enchimento nos distratores, sem letras/posições nas explicações, sem alternativa correta sistematicamente mais longa ou mais técnica que as demais; distratores plausíveis e de estrutura gramatical parecida. Ao terminar, rode `python tool/content/fontes/fontes.py verificar <sua saída>` e corrija os problemas.")
@@ -69,9 +69,9 @@ TIPOS_AUTORIA = ("producao", "teoria", "trilha", "reparo", "recuperacao", "teori
 
 def bloqueio_fonte(t):
     """Preflight de fontes ANTES de gastar tokens com autoria normativa: devolve motivos (lista) se as fontes exigidas não estão prontas, senão []."""
-    if t["tipo"] not in TIPOS_AUTORIA or not (t.get("agente") or "").startswith("esp-"): return []
+    if t["tipo"] not in TIPOS_AUTORIA or not o.e_agente_autor(t.get("agente")): return []
     sys.path.insert(0, os.path.join(os.path.dirname(AQUI), "fontes")); import fontes as F
-    slug = t["agente"][4:]
+    slug = o.slug_do_agente(t)
     if slug not in json.load(open(F.EXIG, encoding="utf-8")): return []  # matéria sem exigência = não normativa
     ok, mot = F.preflight(slug); return [] if ok else mot
 

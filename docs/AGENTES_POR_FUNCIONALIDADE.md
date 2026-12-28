@@ -122,8 +122,9 @@ Contagem final: 92 → **21** arquivos de agente (82 `esp-*` saem; entram 9 `aur
 | E3 | `aura-conteudo`, `revisor-enade`, `docs/content/categorias/{enem,vestibular,concurso,enade}.md`; revisores aceitam 4 ou 5 alternativas | feito | `463342d0` |
 | E4 | `CLAUDE.md` (pasta → agente + decisões fechadas), 9 agentes `aura-*` (acesso/pagamentos sem `Edit`/`Write`), teste de roteamento e de caminhos | feito | `36a55630` |
 | E5 | Piloto comparativo em `dir_penal`, `fisica` e `medicina` (relatório em `docs/content/agentes/PILOTO_E5.md`); teste da tabela do `CLAUDE.md` | feito (comparação de dados; sem produção de questões) | commit "piloto E5" |
-| E5b | **Nova**: adaptar `tool/content/api/orquestrador.py`, `assinatura.py`, `estimativa_grupos.py` e `orq/fila.json` (309 tarefas `esp-*`) para `aura-conteudo`, com testes; piloto de lote pequeno (`medicina`/ENADE) | pendente | — |
-| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5b e da autorização do dono | — |
+| E5b | `orquestrador.py`, `assinatura.py`, `estimativa_grupos.py` aceitam `aura-conteudo` (disciplina, categoria, tarefa) sem quebrar `esp-*` nem a fila; dry-run `medicina`/ENADE em `docs/content/agentes/PILOTO_E5B.md` | feito (orquestração; sem lote real) | commit "E5b" |
+| E5c | **Nova**: `tool/content/pipeline/qc.py` para as 120 disciplinas e a categoria `enade`, 4 ou 5 alternativas, `preserve_option_order` (exige alterar `SCHEMA.md`), tópicos das 38 novas, tarefa de revisão ENADE no orquestrador; depois um lote real pequeno de `medicina`/ENADE | pendente | —
+| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5c, de um lote real validado e da autorização do dono | — |
 | E7 | Fechamento: rodar o conjunto e atualizar `docs/content/agentes/` | pendente | — |
 
 Contagem de agentes: hoje 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). Depois de E6: 21.
