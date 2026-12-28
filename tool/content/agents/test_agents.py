@@ -1,9 +1,7 @@
-"""python -m unittest discover -s tool/content/agents  — garante 1 agente por matéria, frontmatter válido e especialização própria."""
+"""python -m unittest discover -s tool/content/agents  — garante que toda matéria é atendida pelo aura-conteudo (catálogo de 120), frontmatter válido e cuidados próprios por disciplina."""
 import json, os, re, unittest
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, "..", "..", ".."))
 AG = os.path.join(ROOT, ".claude", "agents")
-cur = json.load(open(os.path.join(D, "..", "curriculum", "curriculum.json"), encoding="utf-8"))
-SLUGS = list(cur["existentes"]) + [m["slug"] for m in cur["novas"] if not m["decisao"].startswith("agrupar")]  # incluir + adiar; agrupar = associação explícita (auditoria_agentes)
 TRANSV = ["coordenador-pedagogico", "revisor-enem", "revisor-vestibulares", "revisor-concursos", "valida-gabaritos",
           "revisor-pedagogico", "auditor-duplicidades", "auditor-fontes-licencas", "auditor-legislacao", "gestor-acervo"]
 
@@ -12,19 +10,17 @@ import auditoria_agentes as AA
 
 class Agentes(unittest.TestCase):
     def test_nenhuma_materia_sem_especialista(self):
-        """Currículo, lotes, legado, famílias geradoras, app e planos: toda matéria tem agente (próprio ou agrupar:<slug>)."""
+        """Currículo, lotes, legado, famílias geradoras, app e planos: toda matéria está no catálogo e tem o aura-conteudo."""
         self.assertEqual(AA.problemas(), [])
-    def test_especialista_exclusivo_e_totais(self):
-        m, falta, f, tem = AA.mapa()
-        self.assertTrue(all(v == f"esp-{k}" or (v == "aura-conteudo" and k in AA.CATALOGO and k not in tem) for k, v in m.items() if k not in AA.AGRUPAMENTOS_AUTORIZADOS), "matéria agrupada sem autorização")
-        self.assertGreaterEqual(len(tem), 78); self.assertGreaterEqual(len(os.listdir(AG)), AA.TOTAL_MIN)
+    def test_toda_materia_e_do_aura_conteudo(self):
+        m, falta, f = AA.mapa()
+        self.assertEqual(falta, []); self.assertTrue(m and set(m.values()) == {"aura-conteudo"})
+        self.assertGreaterEqual(len(m), 83); self.assertGreaterEqual(len(os.listdir(AG)), AA.TOTAL_MIN)
     def test_contexto_reduzido(self):
         for f in os.listdir(AG): self.assertLessEqual(os.path.getsize(os.path.join(AG, f)), 9000, f)
-    def test_um_agente_por_materia(self):
-        for s in SLUGS: self.assertTrue(os.path.exists(os.path.join(AG, f"esp-{s}.md")), f"falta esp-{s}")
     def test_sem_agentes_orfaos(self):
-        esperados = {f"esp-{s}.md" for s in SLUGS} | {f"{t}.md" for t in TRANSV} | {f for f in os.listdir(AG) if f.startswith("aura-") or f == "revisor-enade.md"}  # agentes do plano docs/AGENTES_POR_FUNCIONALIDADE.md
-        self.assertEqual(set(os.listdir(AG)) - esperados, set())
+        esperados = {f"{t}.md" for t in TRANSV} | {f for f in os.listdir(AG) if f.startswith("aura-") or f == "revisor-enade.md"}  # agentes do plano docs/AGENTES_POR_FUNCIONALIDADE.md
+        self.assertEqual({f for f in os.listdir(AG) if not f.startswith("esp-")} - esperados, set())
     def test_frontmatter_e_isolamento(self):
         for f in os.listdir(AG):
             t = open(os.path.join(AG, f), encoding="utf-8").read()
@@ -32,12 +28,10 @@ class Agentes(unittest.TestCase):
             self.assertTrue(m, f); self.assertEqual(m.group(1), f[:-3])
             self.assertNotIn("mcp__", m.group(3), f"{f}: sem MCP (banco/credenciais)")
             if f != "coordenador-pedagogico.md": self.assertNotIn("Agent", m.group(3), f"{f}: só o coordenador aciona agentes")
-    def test_especializacao_nao_generica(self):
-        corpos = {}
-        for s in SLUGS:
-            t = open(os.path.join(AG, f"esp-{s}.md"), encoding="utf-8").read()
-            corpos[s] = t.split("## Seu conhecimento específico")[1].split("## O que você faz")[0]
-        self.assertEqual(len(set(corpos.values())), len(SLUGS), "há agentes com especialização idêntica")
+    def test_cuidados_proprios_por_disciplina(self):
+        dis = json.load(open(os.path.join(D, "..", "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"]
+        from especializacoes import ESPEC
+        self.assertEqual(len({ESPEC[k][0] for k in ESPEC}), len(ESPEC), "há disciplinas com cuidados idênticos")
     def test_disciplinas_cobrem_o_catalogo(self):
         """120 disciplinas do catálogo F14 em disciplinas.json, com categorias válidas (inclui enade) e módulo de validação conhecido."""
         import re, sys; sys.path.insert(0, D)
@@ -46,7 +40,7 @@ class Agentes(unittest.TestCase):
         cat = set(re.findall(r"\('([a-z0-9_]+)', '[a-z0-9_]+', '[^']*', '#[0-9A-Fa-f]{6}', \d+\)", mig))
         dis = json.load(open(os.path.join(D, "..", "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"]
         self.assertEqual(len(cat), 120); self.assertEqual(set(dis), cat)
-        self.assertTrue(set(ESPEC) <= set(dis), "esp-* fora do catálogo")
+        self.assertTrue(set(ESPEC) <= set(dis), "especialização fora do catálogo")
         for k, v in dis.items():
             self.assertTrue(v["categorias"] and set(v["categorias"]) <= {"enem", "vestibular", "concurso", "enade"}, k)
             self.assertIn(v["modulo_validacao"], MOD, k); self.assertTrue(v["cuidados"].strip(), k)

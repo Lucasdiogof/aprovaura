@@ -224,7 +224,8 @@
    }
   },
   {
-   "agente": "esp-arquivologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquivologia",
    "area": "adm_arq",
    "checkpoint": null,
    "consumo": {
@@ -261,7 +262,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_educacional",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_educacional",
    "area": "educ_redoficial",
    "checkpoint": null,
    "consumo": {
@@ -298,7 +300,8 @@
    }
   },
   {
-   "agente": "esp-portugues",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-portugues",
    "area": "linguagens_ex",
    "checkpoint": null,
    "consumo": {
@@ -335,7 +338,8 @@
    }
   },
   {
-   "agente": "esp-fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-fisica",
    "area": "natureza_ex",
    "checkpoint": null,
    "consumo": {
@@ -2709,7 +2713,8 @@
    }
   },
   {
-   "agente": "esp-adm_materiais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_materiais",
    "area": "adm_materiais",
    "checkpoint": null,
    "consumo": {
@@ -2744,7 +2749,8 @@
    }
   },
   {
-   "agente": "esp-arquitetura_computadores",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquitetura_computadores",
    "area": "arquitetura_computadores",
    "checkpoint": null,
    "consumo": {
@@ -2779,7 +2785,8 @@
    }
   },
   {
-   "agente": "esp-auditoria",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-auditoria",
    "area": "auditoria",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -2828,7 +2835,8 @@
    }
   },
   {
-   "agente": "esp-ciencia_dados_ia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ciencia_dados_ia",
    "area": "ciencia_dados_ia",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -2877,7 +2885,8 @@
    }
   },
   {
-   "agente": "esp-computacao_nuvem",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-computacao_nuvem",
    "area": "computacao_nuvem",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -2926,7 +2935,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -2975,7 +2985,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_custos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_custos",
    "area": "contabilidade_custos",
    "checkpoint": null,
    "consumo": {
@@ -3010,8 +3021,11 @@
    }
   },
   {
-   "agente": "esp-dir_eleitoral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_eleitoral",
    "area": "dir_eleitoral",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 82302,
@@ -3045,7 +3059,8 @@
    }
   },
   {
-   "agente": "esp-dir_empresarial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_empresarial",
    "area": "dir_empresarial",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3094,7 +3109,8 @@
    }
   },
   {
-   "agente": "esp-dir_internacional_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_internacional_publico",
    "area": "dir_internacional_publico",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3143,7 +3159,8 @@
    }
   },
   {
-   "agente": "esp-dir_previdenciario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_previdenciario",
    "area": "dir_previdenciario",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3192,7 +3209,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_trabalho",
    "area": "dir_proc_trabalho",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3241,7 +3259,8 @@
    }
   },
   {
-   "agente": "esp-educacao_inclusiva",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_inclusiva",
    "area": "educacao_inclusiva",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3290,7 +3309,8 @@
    }
   },
   {
-   "agente": "esp-engenharia_software",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-engenharia_software",
    "area": "engenharia_software",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3339,8 +3359,11 @@
    }
   },
   {
-   "agente": "esp-gestao_escolar",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_escolar",
    "area": "gestao_escolar",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
     "nota": "saida preexistente reconhecida sem chamada (autoria; sem aprovação pedagógica)"
@@ -3388,7 +3411,8 @@
    }
   },
   {
-   "agente": "esp-gestao_processos_qualidade",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_processos_qualidade",
    "area": "gestao_processos_qualidade",
    "checkpoint": null,
    "consumo": {
@@ -3423,7 +3447,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3472,7 +3497,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_especifica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_especifica",
    "area": "legislacao_especifica",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3521,7 +3547,8 @@
    }
   },
   {
-   "agente": "esp-logistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-logistica",
    "area": "logistica",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3570,7 +3597,8 @@
    }
   },
   {
-   "agente": "esp-politicas_publicas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politicas_publicas",
    "area": "politicas_publicas",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3619,7 +3647,8 @@
    }
   },
   {
-   "agente": "esp-psicologia_educacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-psicologia_educacao",
    "area": "psicologia_educacao",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3668,7 +3697,8 @@
    }
   },
   {
-   "agente": "esp-redacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redacao",
    "area": "redacao",
    "checkpoint": null,
    "consumo": {
@@ -3703,7 +3733,8 @@
    }
   },
   {
-   "agente": "esp-saude_publica_sus",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-saude_publica_sus",
    "area": "saude_publica_sus",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -3752,7 +3783,8 @@
    }
   },
   {
-   "agente": "esp-sistemas_operacionais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sistemas_operacionais",
    "area": "sistemas_operacionais",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -6445,7 +6477,8 @@
    }
   },
   {
-   "agente": "esp-adm_materiais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_materiais",
    "area": "adm_materiais",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -6494,7 +6527,8 @@
    }
   },
   {
-   "agente": "esp-arquitetura_computadores",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquitetura_computadores",
    "area": "arquitetura_computadores",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -6543,7 +6577,8 @@
    }
   },
   {
-   "agente": "esp-auditoria",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-auditoria",
    "area": "auditoria",
    "checkpoint": null,
    "consumo": {
@@ -6580,7 +6615,8 @@
    }
   },
   {
-   "agente": "esp-ciencia_dados_ia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ciencia_dados_ia",
    "area": "ciencia_dados_ia",
    "checkpoint": null,
    "consumo": {
@@ -6617,7 +6653,8 @@
    }
   },
   {
-   "agente": "esp-computacao_nuvem",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-computacao_nuvem",
    "area": "computacao_nuvem",
    "checkpoint": null,
    "consumo": {
@@ -6654,7 +6691,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios",
    "checkpoint": null,
    "consumo": {
@@ -6691,7 +6729,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_custos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_custos",
    "area": "contabilidade_custos",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -6740,8 +6779,11 @@
    }
   },
   {
-   "agente": "esp-dir_eleitoral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_eleitoral",
    "area": "dir_eleitoral",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
     "nota": "saida preexistente reconhecida sem chamada (autoria; sem aprovação pedagógica)"
@@ -6789,7 +6831,8 @@
    }
   },
   {
-   "agente": "esp-dir_empresarial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_empresarial",
    "area": "dir_empresarial",
    "checkpoint": null,
    "consumo": {
@@ -6826,7 +6869,8 @@
    }
   },
   {
-   "agente": "esp-dir_internacional_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_internacional_publico",
    "area": "dir_internacional_publico",
    "checkpoint": null,
    "consumo": {
@@ -6863,7 +6907,8 @@
    }
   },
   {
-   "agente": "esp-dir_previdenciario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_previdenciario",
    "area": "dir_previdenciario",
    "checkpoint": null,
    "consumo": {
@@ -6900,7 +6945,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_trabalho",
    "area": "dir_proc_trabalho",
    "checkpoint": null,
    "consumo": {
@@ -6937,7 +6983,8 @@
    }
   },
   {
-   "agente": "esp-educacao_inclusiva",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_inclusiva",
    "area": "educacao_inclusiva",
    "checkpoint": null,
    "consumo": {
@@ -6974,7 +7021,8 @@
    }
   },
   {
-   "agente": "esp-engenharia_software",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-engenharia_software",
    "area": "engenharia_software",
    "checkpoint": null,
    "consumo": {
@@ -7011,8 +7059,11 @@
    }
   },
   {
-   "agente": "esp-gestao_escolar",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_escolar",
    "area": "gestao_escolar",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 13036,
@@ -7048,7 +7099,8 @@
    }
   },
   {
-   "agente": "esp-gestao_processos_qualidade",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_processos_qualidade",
    "area": "gestao_processos_qualidade",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -7097,7 +7149,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti",
    "checkpoint": null,
    "consumo": {
@@ -7134,7 +7187,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_especifica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_especifica",
    "area": "legislacao_especifica",
    "checkpoint": null,
    "consumo": {
@@ -7171,7 +7225,8 @@
    }
   },
   {
-   "agente": "esp-logistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-logistica",
    "area": "logistica",
    "checkpoint": null,
    "consumo": {
@@ -7208,7 +7263,8 @@
    }
   },
   {
-   "agente": "esp-politicas_publicas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politicas_publicas",
    "area": "politicas_publicas",
    "checkpoint": null,
    "consumo": {
@@ -7245,7 +7301,8 @@
    }
   },
   {
-   "agente": "esp-psicologia_educacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-psicologia_educacao",
    "area": "psicologia_educacao",
    "checkpoint": null,
    "consumo": {
@@ -7282,7 +7339,8 @@
    }
   },
   {
-   "agente": "esp-redacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redacao",
    "area": "redacao",
    "checkpoint": {
     "em": "2026-11-27T16:06:07",
@@ -7331,7 +7389,8 @@
    }
   },
   {
-   "agente": "esp-saude_publica_sus",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-saude_publica_sus",
    "area": "saude_publica_sus",
    "checkpoint": null,
    "consumo": {
@@ -7368,7 +7427,8 @@
    }
   },
   {
-   "agente": "esp-sistemas_operacionais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sistemas_operacionais",
    "area": "sistemas_operacionais",
    "checkpoint": null,
    "consumo": {
@@ -7952,7 +8012,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-adm_geral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_geral",
    "area": "adm_geral_rec1",
    "checkpoint": null,
    "consumo": {
@@ -7992,7 +8053,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8032,7 +8094,8 @@
    }
   },
   {
-   "agente": "esp-afo",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-afo",
    "area": "afo_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8072,7 +8135,8 @@
    }
   },
   {
-   "agente": "esp-arquivologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquivologia",
    "area": "arquivologia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8116,7 +8180,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8156,7 +8221,8 @@
    }
   },
   {
-   "agente": "esp-atualidades",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-atualidades",
    "area": "atualidades_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8196,7 +8262,8 @@
    }
   },
   {
-   "agente": "esp-banco_dados",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-banco_dados",
    "area": "banco_dados_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8236,7 +8303,8 @@
    }
   },
   {
-   "agente": "esp-biologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-biologia",
    "area": "biologia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8276,7 +8344,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_geral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_geral",
    "area": "contabilidade_geral_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8316,7 +8385,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_publica",
    "area": "contabilidade_publica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8356,7 +8426,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8396,7 +8467,8 @@
    }
   },
   {
-   "agente": "esp-dir_administrativo",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_administrativo",
    "area": "dir_administrativo_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8436,7 +8508,8 @@
    }
   },
   {
-   "agente": "esp-dir_civil",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_civil",
    "area": "dir_civil_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8476,7 +8549,8 @@
    }
   },
   {
-   "agente": "esp-dir_constitucional",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_constitucional",
    "area": "dir_constitucional_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8516,7 +8590,8 @@
    }
   },
   {
-   "agente": "esp-dir_penal",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_penal",
    "area": "dir_penal_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8556,7 +8631,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_civil",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_civil",
    "area": "dir_proc_civil_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8598,7 +8674,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_penal",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_penal",
    "area": "dir_proc_penal_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8638,7 +8715,8 @@
    }
   },
   {
-   "agente": "esp-dir_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_trabalho",
    "area": "dir_trabalho_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8682,7 +8760,8 @@
    }
   },
   {
-   "agente": "esp-dir_tributario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_tributario",
    "area": "dir_tributario_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8726,7 +8805,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8766,7 +8846,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8806,7 +8887,8 @@
    }
   },
   {
-   "agente": "esp-espanhol",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-espanhol",
    "area": "espanhol_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8846,7 +8928,8 @@
    }
   },
   {
-   "agente": "esp-estatistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-estatistica",
    "area": "estatistica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8890,7 +8973,8 @@
    }
   },
   {
-   "agente": "esp-etica_servico_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-etica_servico_publico",
    "area": "etica_servico_publico_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8930,7 +9014,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -8970,7 +9055,8 @@
    }
   },
   {
-   "agente": "esp-fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-fisica",
    "area": "fisica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9014,7 +9100,8 @@
    }
   },
   {
-   "agente": "esp-geografia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-geografia",
    "area": "geografia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9054,7 +9141,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9094,7 +9182,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9134,7 +9223,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9174,7 +9264,8 @@
    }
   },
   {
-   "agente": "esp-historia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-historia",
    "area": "historia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9214,7 +9305,8 @@
    }
   },
   {
-   "agente": "esp-informatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-informatica",
    "area": "informatica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9254,7 +9346,8 @@
    }
   },
   {
-   "agente": "esp-ingles",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ingles",
    "area": "ingles_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9294,7 +9387,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_educacional",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_educacional",
    "area": "legislacao_educacional_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9338,7 +9432,8 @@
    }
   },
   {
-   "agente": "esp-licitacoes_contratos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-licitacoes_contratos",
    "area": "licitacoes_contratos_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9378,7 +9473,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9422,7 +9518,8 @@
    }
   },
   {
-   "agente": "esp-logica_programacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-logica_programacao",
    "area": "logica_programacao_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9462,7 +9559,8 @@
    }
   },
   {
-   "agente": "esp-matematica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-matematica",
    "area": "matematica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9502,7 +9600,8 @@
    }
   },
   {
-   "agente": "esp-matematica_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-matematica_financeira",
    "area": "matematica_financeira_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9542,7 +9641,8 @@
    }
   },
   {
-   "agente": "esp-pedagogia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-pedagogia",
    "area": "pedagogia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9582,7 +9682,8 @@
    }
   },
   {
-   "agente": "esp-portugues",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-portugues",
    "area": "portugues_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9622,7 +9723,8 @@
    }
   },
   {
-   "agente": "esp-quimica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-quimica",
    "area": "quimica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9662,8 +9764,11 @@
    }
   },
   {
-   "agente": "esp-raciocinio_logico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-raciocinio_logico",
    "area": "raciocinio_logico_rec1",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 19437,
@@ -9702,8 +9807,11 @@
    }
   },
   {
-   "agente": "esp-redacao_oficial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redacao_oficial",
    "area": "redacao_oficial_rec1",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 19353,
@@ -9744,7 +9852,8 @@
    }
   },
   {
-   "agente": "esp-redes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redes",
    "area": "redes_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9784,7 +9893,8 @@
    }
   },
   {
-   "agente": "esp-seguranca_informacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-seguranca_informacao",
    "area": "seguranca_informacao_rec1",
    "checkpoint": null,
    "consumo": {
@@ -9824,7 +9934,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -11991,7 +12102,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-adm_materiais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_materiais",
    "area": "adm_materiais_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12035,7 +12147,8 @@
    }
   },
   {
-   "agente": "esp-arquitetura_computadores",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquitetura_computadores",
    "area": "arquitetura_computadores_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12075,7 +12188,8 @@
    }
   },
   {
-   "agente": "esp-auditoria",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-auditoria",
    "area": "auditoria_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12115,7 +12229,8 @@
    }
   },
   {
-   "agente": "esp-ciencia_dados_ia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ciencia_dados_ia",
    "area": "ciencia_dados_ia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12155,7 +12270,8 @@
    }
   },
   {
-   "agente": "esp-computacao_nuvem",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-computacao_nuvem",
    "area": "computacao_nuvem_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12195,7 +12311,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12239,7 +12356,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_custos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_custos",
    "area": "contabilidade_custos_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12283,8 +12401,11 @@
    }
   },
   {
-   "agente": "esp-dir_eleitoral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_eleitoral",
    "area": "dir_eleitoral_rec1",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 34374,
@@ -12323,7 +12444,8 @@
    }
   },
   {
-   "agente": "esp-dir_empresarial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_empresarial",
    "area": "dir_empresarial_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12363,7 +12485,8 @@
    }
   },
   {
-   "agente": "esp-dir_internacional_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_internacional_publico",
    "area": "dir_internacional_publico_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12405,7 +12528,8 @@
    }
   },
   {
-   "agente": "esp-dir_previdenciario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_previdenciario",
    "area": "dir_previdenciario_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12449,7 +12573,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_trabalho",
    "area": "dir_proc_trabalho_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12491,7 +12616,8 @@
    }
   },
   {
-   "agente": "esp-educacao_inclusiva",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_inclusiva",
    "area": "educacao_inclusiva_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12535,7 +12661,8 @@
    }
   },
   {
-   "agente": "esp-engenharia_software",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-engenharia_software",
    "area": "engenharia_software_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12575,8 +12702,11 @@
    }
   },
   {
-   "agente": "esp-gestao_escolar",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_escolar",
    "area": "gestao_escolar_rec1",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 40130,
@@ -12619,7 +12749,8 @@
    }
   },
   {
-   "agente": "esp-gestao_processos_qualidade",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_processos_qualidade",
    "area": "gestao_processos_qualidade_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12663,7 +12794,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12707,7 +12839,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti_rec2",
    "checkpoint": null,
    "consumo": {
@@ -12751,7 +12884,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_especifica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_especifica",
    "area": "legislacao_especifica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12791,7 +12925,8 @@
    }
   },
   {
-   "agente": "esp-logistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-logistica",
    "area": "logistica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12835,7 +12970,8 @@
    }
   },
   {
-   "agente": "esp-politicas_publicas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politicas_publicas",
    "area": "politicas_publicas_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12879,7 +13015,8 @@
    }
   },
   {
-   "agente": "esp-psicologia_educacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-psicologia_educacao",
    "area": "psicologia_educacao_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12919,7 +13056,8 @@
    }
   },
   {
-   "agente": "esp-saude_publica_sus",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-saude_publica_sus",
    "area": "saude_publica_sus_rec1",
    "checkpoint": null,
    "consumo": {
@@ -12959,7 +13097,8 @@
    }
   },
   {
-   "agente": "esp-sistemas_operacionais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sistemas_operacionais",
    "area": "sistemas_operacionais_rec1",
    "checkpoint": null,
    "consumo": {
@@ -14990,7 +15129,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia_a",
    "checkpoint": {
     "em": "2026-11-27T18:15:25",
@@ -15053,7 +15193,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia_b",
    "checkpoint": {
     "em": "2026-11-27T18:36:57",
@@ -15116,7 +15257,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia",
    "checkpoint": {
     "em": "2026-11-27T18:58:52",
@@ -15179,7 +15321,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira_a",
    "checkpoint": {
     "em": "2026-11-27T18:29:11",
@@ -15242,7 +15385,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira_b",
    "checkpoint": {
     "em": "2026-11-27T18:51:52",
@@ -15305,7 +15449,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira",
    "checkpoint": {
     "em": "2026-11-27T19:00:48",
@@ -15441,7 +15586,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental_a",
    "checkpoint": {
     "em": "2026-11-27T18:15:33",
@@ -15506,7 +15652,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental_b",
    "checkpoint": {
     "em": "2026-11-27T18:57:32",
@@ -15571,7 +15718,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental",
    "checkpoint": {
     "em": "2026-11-27T18:59:41",
@@ -15697,7 +15845,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos_a",
    "checkpoint": {
     "em": "2026-11-27T18:35:50",
@@ -15762,7 +15911,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos_b",
    "checkpoint": {
     "em": "2026-11-27T18:57:57",
@@ -15827,7 +15977,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos",
    "checkpoint": {
     "em": "2026-11-27T19:00:06",
@@ -15953,7 +16104,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor_a",
    "checkpoint": {
     "em": "2026-11-27T18:32:53",
@@ -16018,7 +16170,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor_b",
    "checkpoint": {
     "em": "2026-11-27T18:56:42",
@@ -16083,7 +16236,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor",
    "checkpoint": {
     "em": "2026-11-27T18:59:46",
@@ -16146,7 +16300,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_a",
    "checkpoint": {
     "em": "2026-11-27T18:32:08",
@@ -16209,7 +16364,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_b",
    "checkpoint": {
     "em": "2026-11-27T18:38:59",
@@ -16272,7 +16428,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes",
    "checkpoint": {
     "em": "2026-11-27T18:58:29",
@@ -16335,7 +16492,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_a",
    "checkpoint": {
     "em": "2026-11-27T18:26:44",
@@ -16398,7 +16556,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_b",
    "checkpoint": {
     "em": "2026-11-27T18:48:17",
@@ -16461,7 +16620,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica",
    "checkpoint": {
     "em": "2026-11-27T19:00:56",
@@ -16524,7 +16684,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia_a",
    "checkpoint": {
     "em": "2026-11-27T18:19:24",
@@ -16587,7 +16748,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia_b",
    "checkpoint": {
     "em": "2026-11-27T18:47:43",
@@ -16650,7 +16812,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia",
    "checkpoint": {
     "em": "2026-11-27T19:00:56",
@@ -16733,7 +16896,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia_a",
    "checkpoint": {
     "em": "2026-11-27T18:23:27",
@@ -16796,7 +16960,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia_b",
    "checkpoint": {
     "em": "2026-11-27T18:42:32",
@@ -16859,7 +17024,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia",
    "checkpoint": {
     "em": "2026-11-27T19:02:55",
@@ -16922,7 +17088,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_a",
    "checkpoint": {
     "em": "2026-11-27T18:21:51",
@@ -16985,7 +17152,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_b",
    "checkpoint": {
     "em": "2026-11-27T18:42:57",
@@ -17048,7 +17216,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura",
    "checkpoint": {
     "em": "2026-11-27T19:03:06",
@@ -17111,7 +17280,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_a",
    "checkpoint": {
     "em": "2026-11-27T18:35:31",
@@ -17174,7 +17344,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_b",
    "checkpoint": {
     "em": "2026-11-27T18:53:51",
@@ -17237,7 +17408,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle",
    "checkpoint": {
     "em": "2026-11-27T19:02:07",
@@ -17300,7 +17472,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_a",
    "checkpoint": {
     "em": "2026-11-27T18:19:20",
@@ -17363,7 +17536,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_b",
    "checkpoint": {
     "em": "2026-11-27T18:43:20",
@@ -17426,7 +17600,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
    "checkpoint": {
     "em": "2026-11-27T19:01:39",
@@ -17489,7 +17664,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_a",
    "checkpoint": {
     "em": "2026-11-27T18:23:43",
@@ -17552,7 +17728,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_b",
    "checkpoint": {
     "em": "2026-11-27T18:46:24",
@@ -17615,7 +17792,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos",
    "checkpoint": {
     "em": "2026-11-27T19:02:20",
@@ -17678,7 +17856,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_a",
    "checkpoint": {
     "em": "2026-11-27T18:15:01",
@@ -17741,7 +17920,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_b",
    "checkpoint": {
     "em": "2026-11-27T18:39:38",
@@ -17804,7 +17984,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica",
    "checkpoint": {
     "em": "2026-11-27T18:59:13",
@@ -17867,7 +18048,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica_a",
    "checkpoint": {
     "em": "2026-11-27T18:27:56",
@@ -17930,7 +18112,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica_b",
    "checkpoint": {
     "em": "2026-11-27T18:51:25",
@@ -17993,7 +18176,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica",
    "checkpoint": {
     "em": "2026-11-27T18:57:42",
@@ -23158,7 +23342,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia",
    "checkpoint": {
     "em": "2026-11-27T20:30:09",
@@ -23221,7 +23406,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia",
    "checkpoint": {
     "em": "2026-11-27T21:42:28",
@@ -23284,7 +23470,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira",
    "checkpoint": {
     "em": "2026-11-27T20:31:18",
@@ -23347,7 +23534,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira",
    "checkpoint": {
     "em": "2026-11-27T21:42:28",
@@ -23410,7 +23598,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental",
    "checkpoint": {
     "em": "2026-11-27T20:36:24",
@@ -23473,7 +23662,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental",
    "checkpoint": {
     "em": "2026-11-27T21:42:28",
@@ -23536,7 +23726,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos",
    "checkpoint": {
     "em": "2026-11-27T20:34:55",
@@ -23599,7 +23790,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -23662,7 +23854,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -23725,7 +23918,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -23788,7 +23982,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes",
    "checkpoint": {
     "em": "2026-11-27T21:30:44",
@@ -23851,7 +24046,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -23914,7 +24110,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica",
    "checkpoint": {
     "em": "2026-11-27T21:37:14",
@@ -23977,7 +24174,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -24040,7 +24238,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia",
    "checkpoint": {
     "em": "2026-11-27T21:30:46",
@@ -24103,7 +24302,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -24166,7 +24366,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia",
    "checkpoint": {
     "em": "2026-11-27T21:30:47",
@@ -24229,7 +24430,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -24292,7 +24494,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura",
    "checkpoint": {
     "em": "2026-11-27T21:30:47",
@@ -24355,7 +24558,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura",
    "checkpoint": {
     "em": "2026-11-27T21:42:29",
@@ -24418,7 +24622,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -24481,7 +24686,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle",
    "checkpoint": {
     "em": "2026-11-27T21:42:30",
@@ -24544,7 +24750,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -24607,7 +24814,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
    "checkpoint": {
     "em": "2026-11-27T21:42:30",
@@ -24670,7 +24878,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -24733,7 +24942,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos",
    "checkpoint": {
     "em": "2026-11-27T21:42:30",
@@ -24796,7 +25006,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -24859,7 +25070,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica",
    "checkpoint": {
     "em": "2026-11-27T21:42:30",
@@ -24922,7 +25134,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica",
    "checkpoint": {
     "em": "2026-11-27T21:37:15",
@@ -24985,7 +25198,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica",
    "checkpoint": {
     "em": "2026-11-27T21:42:30",
@@ -25048,7 +25262,8 @@
    }
   },
   {
-   "agente": "esp-adm_materiais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_materiais",
    "area": "adm_materiais_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25087,7 +25302,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25130,7 +25346,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_custos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_custos",
    "area": "contabilidade_custos_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25173,7 +25390,8 @@
    }
   },
   {
-   "agente": "esp-dir_previdenciario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_previdenciario",
    "area": "dir_previdenciario_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25212,7 +25430,8 @@
    }
   },
   {
-   "agente": "esp-educacao_inclusiva",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_inclusiva",
    "area": "educacao_inclusiva_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25251,7 +25470,8 @@
    }
   },
   {
-   "agente": "esp-gestao_processos_qualidade",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_processos_qualidade",
    "area": "gestao_processos_qualidade_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25290,7 +25510,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti_rec2",
    "checkpoint": null,
    "consumo": {
@@ -25329,8 +25550,11 @@
    }
   },
   {
-   "agente": "esp-gestao_escolar",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_escolar",
    "area": "gestao_escolar_rec1",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": null,
    "consumo": {
     "cache_create": 17171,
@@ -25368,7 +25592,8 @@
    }
   },
   {
-   "agente": "esp-logistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-logistica",
    "area": "logistica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25407,7 +25632,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25446,7 +25672,8 @@
    }
   },
   {
-   "agente": "esp-politicas_publicas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politicas_publicas",
    "area": "politicas_publicas_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25485,7 +25712,8 @@
    }
   },
   {
-   "agente": "esp-arquivologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquivologia",
    "area": "arquivologia_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25524,7 +25752,8 @@
    }
   },
   {
-   "agente": "esp-dir_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_trabalho",
    "area": "dir_trabalho_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25563,7 +25792,8 @@
    }
   },
   {
-   "agente": "esp-dir_tributario",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_tributario",
    "area": "dir_tributario_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25602,7 +25832,8 @@
    }
   },
   {
-   "agente": "esp-estatistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-estatistica",
    "area": "estatistica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25641,7 +25872,8 @@
    }
   },
   {
-   "agente": "esp-fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-fisica",
    "area": "fisica_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25680,7 +25912,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25719,7 +25952,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_educacional",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_educacional",
    "area": "legislacao_educacional_rec1",
    "checkpoint": null,
    "consumo": {
@@ -25758,7 +25992,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:35:56",
@@ -25825,7 +26060,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:10:32",
@@ -25891,7 +26127,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:09:52",
@@ -25957,7 +26194,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:11:51",
@@ -26024,7 +26262,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:10:48",
@@ -26090,7 +26329,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:07:27",
@@ -26157,7 +26397,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:08:32",
@@ -26224,7 +26465,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:01:46",
@@ -26291,7 +26533,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:01:09",
@@ -26358,7 +26601,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:07:15",
@@ -26424,7 +26668,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:05:51",
@@ -26491,7 +26736,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:14:05",
@@ -26557,7 +26803,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:14:19",
@@ -26624,7 +26871,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:22:33",
@@ -26690,7 +26938,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:15:11",
@@ -26756,7 +27005,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:17:47",
@@ -26822,7 +27072,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:19:16",
@@ -26888,7 +27139,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:19:33",
@@ -26954,7 +27206,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:23:04",
@@ -27020,7 +27273,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:20:12",
@@ -27087,7 +27341,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:24:29",
@@ -27154,7 +27409,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_rec2",
    "checkpoint": {
     "em": "2026-11-27T20:26:30",
@@ -27220,7 +27476,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:27:27",
@@ -27287,7 +27544,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia_rec1",
    "checkpoint": {
     "em": "2026-11-27T20:27:22",
@@ -29925,7 +30183,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica_rb1",
    "checkpoint": {
     "em": "2026-11-27T20:56:23",
@@ -29991,7 +30250,8 @@
    }
   },
   {
-   "agente": "esp-artes",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-artes",
    "area": "artes_rb1",
    "checkpoint": {
     "em": "2026-11-27T20:57:20",
@@ -30057,7 +30317,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica_rb1",
    "checkpoint": {
     "em": "2026-11-27T20:56:08",
@@ -30123,7 +30384,8 @@
    }
   },
   {
-   "agente": "esp-dir_ambiental",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_ambiental",
    "area": "dir_ambiental_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:02:28",
@@ -30190,7 +30452,8 @@
    }
   },
   {
-   "agente": "esp-dir_consumidor",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_consumidor",
    "area": "dir_consumidor_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:02:28",
@@ -30256,7 +30519,8 @@
    }
   },
   {
-   "agente": "esp-direitos_humanos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-direitos_humanos",
    "area": "direitos_humanos_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:02:28",
@@ -30323,7 +30587,8 @@
    }
   },
   {
-   "agente": "esp-economia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-economia",
    "area": "economia_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30389,7 +30654,8 @@
    }
   },
   {
-   "agente": "esp-educacao_financeira",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_financeira",
    "area": "educacao_financeira_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30455,7 +30721,8 @@
    }
   },
   {
-   "agente": "esp-educacao_fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-educacao_fisica",
    "area": "educacao_fisica_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30521,7 +30788,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30587,7 +30855,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30653,7 +30922,8 @@
    }
   },
   {
-   "agente": "esp-gestao_projetos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_projetos",
    "area": "gestao_projetos_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30720,7 +30990,8 @@
    }
   },
   {
-   "agente": "esp-governanca_controle",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_controle",
    "area": "governanca_controle_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:15",
@@ -30786,7 +31057,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:16",
@@ -30852,7 +31124,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia_rb1",
    "checkpoint": {
     "em": "2026-11-27T21:09:16",
@@ -32140,7 +32413,8 @@
    }
   },
   {
-   "agente": "esp-adm_materiais",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_materiais",
    "area": "rc9_g1",
    "checkpoint": {
     "em": "2026-11-27T22:56:17",
@@ -32207,7 +32481,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_trabalho",
    "area": "rc9_g2",
    "checkpoint": {
     "em": "2026-11-27T22:56:59",
@@ -32273,7 +32548,8 @@
    }
   },
   {
-   "agente": "esp-redacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redacao",
    "area": "rc9_g3",
    "checkpoint": {
     "em": "2026-11-27T22:54:34",
@@ -32730,7 +33006,8 @@
    }
   },
   {
-   "agente": "esp-afo",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-afo",
    "area": "rc10_g1",
    "checkpoint": {
     "em": "2026-11-27T23:10:21",
@@ -32797,7 +33074,8 @@
    }
   },
   {
-   "agente": "esp-afo",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-afo",
    "area": "rc10_g1",
    "checkpoint": {
     "em": "2026-11-27T23:12:07",
@@ -32864,7 +33142,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "rc10_g1",
    "checkpoint": {
     "em": "2026-11-27T23:09:57",
@@ -32931,7 +33210,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "rc10_g1",
    "checkpoint": {
     "em": "2026-11-28T00:39:57",
@@ -33453,7 +33733,8 @@
    }
   },
   {
-   "agente": "esp-dir_internacional_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_internacional_publico",
    "area": "dir_internacional_publico",
    "checkpoint": {
     "em": "2026-11-29T18:18:42",
@@ -33537,7 +33818,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_trabalho",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_trabalho",
    "area": "dir_proc_trabalho",
    "checkpoint": {
     "em": "2026-11-29T18:17:49",
@@ -33600,8 +33882,11 @@
    }
   },
   {
-   "agente": "esp-redacao_oficial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-redacao_oficial",
    "area": "redacao_oficial",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": {
     "em": "2026-11-29T14:49:38",
     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
@@ -33663,7 +33948,8 @@
    }
   },
   {
-   "agente": "esp-arquivologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquivologia",
    "area": "arquivologia",
    "checkpoint": {
     "em": "2026-11-29T14:55:48",
@@ -33726,7 +34012,8 @@
    }
   },
   {
-   "agente": "esp-legislacao_educacional",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-legislacao_educacional",
    "area": "legislacao_educacional",
    "checkpoint": {
     "em": "2026-11-29T15:01:03",
@@ -33789,7 +34076,8 @@
    }
   },
   {
-   "agente": "esp-etica_servico_publico",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-etica_servico_publico",
    "area": "etica_servico_publico",
    "checkpoint": {
     "em": "2026-11-29T14:55:39",
@@ -33852,7 +34140,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_publica",
    "area": "contabilidade_publica",
    "checkpoint": {
     "em": "2026-11-29T22:07:29",
@@ -33935,7 +34224,8 @@
    }
   },
   {
-   "agente": "esp-afo",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-afo",
    "area": "afo",
    "checkpoint": {
     "em": "2026-11-29T18:18:42",
@@ -33998,7 +34288,8 @@
    }
   },
   {
-   "agente": "esp-atualidades",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-atualidades",
    "area": "atualidades",
    "checkpoint": {
     "em": "2026-11-29T18:30:26",
@@ -34061,7 +34352,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_penal",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_penal",
    "area": "dir_proc_penal",
    "checkpoint": {
     "em": "2026-11-29T15:04:38",
@@ -34124,7 +34416,8 @@
    }
   },
   {
-   "agente": "esp-dir_proc_civil",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_proc_civil",
    "area": "dir_proc_civil",
    "checkpoint": {
     "em": "2026-11-29T14:57:28",
@@ -34187,7 +34480,8 @@
    }
   },
   {
-   "agente": "esp-pedagogia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-pedagogia",
    "area": "pedagogia",
    "checkpoint": {
     "em": "2026-11-29T14:48:33",
@@ -35507,7 +35801,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-adm_geral",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_geral",
    "area": "adm_geral",
    "checkpoint": {
     "em": "2026-11-29T22:02:40",
@@ -35570,7 +35865,8 @@
    }
   },
   {
-   "agente": "esp-seguranca_informacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-seguranca_informacao",
    "area": "seguranca_informacao",
    "checkpoint": {
     "em": "2026-11-29T22:04:18",
@@ -35633,7 +35929,8 @@
    }
   },
   {
-   "agente": "esp-engenharia_software",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-engenharia_software",
    "area": "engenharia_software",
    "checkpoint": {
     "em": "2026-11-29T22:08:21",
@@ -35696,7 +35993,8 @@
    }
   },
   {
-   "agente": "esp-pedagogia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-pedagogia",
    "area": "pedagogia",
    "checkpoint": {
     "em": "2026-11-29T22:12:09",
@@ -35759,7 +36057,8 @@
    }
   },
   {
-   "agente": "esp-conhecimentos_bancarios",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios",
    "checkpoint": {
     "em": "2026-11-29T22:19:14",
@@ -35822,7 +36121,8 @@
    }
   },
   {
-   "agente": "esp-governanca_ti",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-governanca_ti",
    "area": "governanca_ti",
    "checkpoint": {
     "em": "2026-11-29T22:15:32",
@@ -35885,7 +36185,8 @@
    }
   },
   {
-   "agente": "esp-auditoria",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-auditoria",
    "area": "auditoria",
    "checkpoint": {
     "em": "2026-11-29T22:19:25",
@@ -35948,7 +36249,8 @@
    }
   },
   {
-   "agente": "esp-adm_publica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-adm_publica",
    "area": "adm_publica",
    "checkpoint": {
     "em": "2026-11-29T22:21:56",
@@ -36011,7 +36313,8 @@
    }
   },
   {
-   "agente": "esp-contabilidade_custos",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-contabilidade_custos",
    "area": "contabilidade_custos",
    "checkpoint": {
     "em": "2026-11-29T22:27:08",
@@ -36074,7 +36377,8 @@
    }
   },
   {
-   "agente": "esp-ciencia_dados_ia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ciencia_dados_ia",
    "area": "ciencia_dados_ia",
    "checkpoint": {
     "em": "2026-11-29T22:26:17",
@@ -36137,7 +36441,8 @@
    }
   },
   {
-   "agente": "esp-politicas_publicas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politicas_publicas",
    "area": "politicas_publicas",
    "checkpoint": {
     "em": "2026-11-29T22:29:16",
@@ -36200,7 +36505,8 @@
    }
   },
   {
-   "agente": "esp-gestao_pessoas",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
    "checkpoint": {
     "em": "2026-11-29T22:32:28",
@@ -36263,7 +36569,8 @@
    }
   },
   {
-   "agente": "esp-psicologia_educacao",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-psicologia_educacao",
    "area": "psicologia_educacao",
    "checkpoint": {
     "em": "2026-11-29T22:34:44",
@@ -36326,7 +36633,8 @@
    }
   },
   {
-   "agente": "esp-didatica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-didatica",
    "area": "didatica",
    "checkpoint": {
     "em": "2026-11-29T22:35:47",
@@ -36389,7 +36697,8 @@
    }
   },
   {
-   "agente": "esp-arquivologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-arquivologia",
    "area": "arquivologia",
    "checkpoint": {
     "em": "2026-11-29T22:42:53",
@@ -38951,7 +39260,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-portugues",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-portugues",
    "area": "portugues",
    "checkpoint": {
     "em": "2026-11-30T00:37:00",
@@ -39014,7 +39324,8 @@
    }
   },
   {
-   "agente": "esp-matematica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-matematica",
    "area": "matematica",
    "checkpoint": {
     "em": "2026-11-30T00:48:10",
@@ -39077,7 +39388,8 @@
    }
   },
   {
-   "agente": "esp-fisica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-fisica",
    "area": "fisica",
    "checkpoint": {
     "em": "2026-11-30T00:44:15",
@@ -39140,7 +39452,8 @@
    }
   },
   {
-   "agente": "esp-quimica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-quimica",
    "area": "quimica",
    "checkpoint": {
     "em": "2026-11-30T00:51:14",
@@ -39203,7 +39516,8 @@
    }
   },
   {
-   "agente": "esp-biologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-biologia",
    "area": "biologia",
    "checkpoint": {
     "em": "2026-11-30T00:59:54",
@@ -39266,7 +39580,8 @@
    }
   },
   {
-   "agente": "esp-historia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-historia",
    "area": "historia",
    "checkpoint": {
     "em": "2026-11-30T00:59:29",
@@ -39329,7 +39644,8 @@
    }
   },
   {
-   "agente": "esp-geografia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-geografia",
    "area": "geografia",
    "checkpoint": {
     "em": "2026-11-30T01:02:25",
@@ -39392,7 +39708,8 @@
    }
   },
   {
-   "agente": "esp-criminologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-criminologia",
    "area": "criminologia",
    "checkpoint": {
     "em": "2026-11-30T00:28:08",
@@ -39455,8 +39772,11 @@
    }
   },
   {
-   "agente": "esp-dir_militar",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_militar",
    "area": "dir_militar",
+   "categoria": "concurso",
+   "categoria_via_e6": true,
    "checkpoint": {
     "em": "2026-11-30T00:35:01",
     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
@@ -39518,7 +39838,8 @@
    }
   },
   {
-   "agente": "esp-dir_financeiro",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-dir_financeiro",
    "area": "dir_financeiro",
    "checkpoint": {
     "em": "2026-11-30T00:32:53",
@@ -41210,7 +41531,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-marketing",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-marketing",
    "area": "marketing",
    "checkpoint": {
     "em": "2026-11-30T01:54:26",
@@ -41273,7 +41595,8 @@
    }
   },
   {
-   "agente": "esp-psicologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-psicologia",
    "area": "psicologia",
    "checkpoint": {
     "em": "2026-11-30T01:56:50",
@@ -41336,7 +41659,8 @@
    }
   },
   {
-   "agente": "esp-etica_empresarial",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-etica_empresarial",
    "area": "etica_empresarial",
    "checkpoint": {
     "em": "2026-11-30T02:01:20",
@@ -41399,7 +41723,8 @@
    }
   },
   {
-   "agente": "esp-politica_comparada",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-politica_comparada",
    "area": "politica_comparada",
    "checkpoint": {
     "em": "2026-11-30T02:06:10",
@@ -41462,7 +41787,8 @@
    }
   },
   {
-   "agente": "esp-sociologia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-sociologia",
    "area": "sociologia",
    "checkpoint": {
     "em": "2026-11-30T02:08:12",
@@ -41525,7 +41851,8 @@
    }
   },
   {
-   "agente": "esp-filosofia",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-filosofia",
    "area": "filosofia",
    "checkpoint": {
     "em": "2026-11-30T02:11:41",
@@ -41588,7 +41915,8 @@
    }
   },
   {
-   "agente": "esp-literatura",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-literatura",
    "area": "literatura",
    "checkpoint": null,
    "consumo": {
@@ -41620,7 +41948,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-ingles",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-ingles",
    "area": "ingles",
    "checkpoint": null,
    "consumo": {
@@ -41652,7 +41981,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-estatistica",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-estatistica",
    "area": "estatistica",
    "checkpoint": null,
    "consumo": {
@@ -41684,7 +42014,8 @@
    "validacao": null
   },
   {
-   "agente": "esp-espanhol",
+   "agente": "aura-conteudo",
+   "agente_legado": "esp-espanhol",
    "area": "espanhol",
    "checkpoint": null,
    "consumo": {

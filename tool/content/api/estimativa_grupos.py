@@ -6,7 +6,7 @@ def grupo(t):
     i, tp = t["id"], t["tipo"]
     if TIPO_LOCAL(t): return "0. locais (ingest/dedupe/herdar/blind/relatório) — sem custo"
     if i.startswith("rc") and tp == "revisao_fontes": return "1. verificação de fontes por WebFetch (recuperação)"
-    if i.startswith("rc") and tp == "recuperacao": return "2. recuperação por reescrita (esp-* ou aura-conteudo)"
+    if i.startswith("rc") and tp == "recuperacao": return "2. recuperação por reescrita (aura-conteudo)"
     if i.startswith("rc"): return "3. validação das recuperadas (cega + revisão pedagógica)"
     if i.startswith("T-") and tp == "trilha": return "8. trilhas de aprendizagem"
     if tp == "revisao_teoria": return "7a. revisão independente das 117 fichas existentes"

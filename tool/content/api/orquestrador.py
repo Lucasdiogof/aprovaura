@@ -36,8 +36,8 @@ CFG_PADRAO = {
 }
 # tipo -> (agente padrão, perfil de custo de estimar.TAREFAS, local?, ferramentas web)
 TIPOS = {
-    "producao": ("esp-{slug}", "autoral", False, True), "teoria": ("esp-{slug}", "autoral", False, True),
-    "trilha": ("esp-{slug}", "autoral", False, False), "reparo": ("esp-{slug}", "autoral", False, True),
+    "producao": ("aura-conteudo", "autoral", False, True), "teoria": ("aura-conteudo", "autoral", False, True),
+    "trilha": ("aura-conteudo", "autoral", False, False), "reparo": ("aura-conteudo", "autoral", False, True),
     "resolucao_cega": ("valida-gabaritos", "validacao", False, False), "ambiguidade": ("valida-gabaritos", "validacao", False, False),
     "revisao_pedagogica": ("revisor-pedagogico", "revisao_explicacao", False, False),
     "revisao_distratores": ("revisor-pedagogico", "revisao_explicacao", False, False),
@@ -45,7 +45,7 @@ TIPOS = {
     "classificacao": ("revisor-pedagogico", "classificacao", False, False),
     "revisao_normativa": ("auditor-legislacao", "validacao", False, True),
     "revisao_fontes": ("auditor-fontes-licencas", "validacao", False, True),
-    "recuperacao": ("esp-{slug}", "autoral", False, True), "teoria_compl": ("esp-{slug}", "autoral", False, True),
+    "recuperacao": ("aura-conteudo", "autoral", False, True), "teoria_compl": ("aura-conteudo", "autoral", False, True),
     "revisao_teoria": ("revisor-pedagogico", "revisao_explicacao", False, True), "fontes_dossie": ("auditor-legislacao", "validacao", False, True),
     "ingest_fontes": (None, None, True, False), "herdar_resolucao": (None, None, True, False),
     "ingest": (None, None, True, False), "dedupe": (None, None, True, False), "blind_export": (None, None, True, False),
@@ -100,13 +100,13 @@ DISCIPLINAS = os.path.join(AQUI, "..", "curriculum", "disciplinas.json")  # fixo
 
 
 def e_agente_autor(a):
-    """Agente de autoria: `esp-<slug>` (transitório, até a E6) ou `aura-conteudo` (disciplina e categoria vão na tarefa)."""
-    return bool(a) and (a == AGENTE_CONTEUDO or a.startswith("esp-"))
+    """Agente de autoria: `aura-conteudo` (disciplina e categoria vão na tarefa)."""
+    return a == AGENTE_CONTEUDO
 
 
 def slug_do_agente(t):
     """Disciplina que o agente de autoria da tarefa atende."""
-    return t["materia"] if t.get("agente") == AGENTE_CONTEUDO else (t.get("agente") or "")[4:]
+    return t["materia"]
 
 
 def validar_conteudo(materia, categoria):
@@ -119,20 +119,15 @@ def validar_conteudo(materia, categoria):
     return categoria
 
 
-def agente_da_materia(padrao, materia):
-    """Agente `esp-<slug>`; matéria agrupada (ex.: dir_financeiro) usa a associação explícita de agents/mapa_materia_agente.json."""
-    try:
-        m = json.load(open(os.path.join(CONTENT, "agents", "mapa_materia_agente.json"), encoding="utf-8")).get(materia)
-    except OSError:
-        m = None
-    r = padrao.replace(f"esp-{materia}", m) if m and padrao.startswith("esp-") else padrao
-    # disciplina sem `esp-*` (as 38 novas do catálogo) cai no agente único de conteúdo
-    return AGENTE_CONTEUDO if r.startswith("esp-") and not agente_existe(r) and agente_existe(AGENTE_CONTEUDO) else r
+def cat_legado(materia):
+    """Categoria das tarefas criadas pelos scripts preparar_* dos lotes antigos (todos de concurso): a única da disciplina, senão `concurso`. shortcut: lote novo passa a categoria explícita."""
+    cs = json.load(open(DISCIPLINAS, encoding="utf-8"))["disciplinas"][materia]["categorias"]
+    return cs[0] if len(cs) == 1 else ("concurso" if "concurso" in cs else None)
 
 
 def nova_tarefa(id, tipo, lote, materia=None, area=None, qtd=0, objetivo="", entradas=(), saidas=(), depende_de=(), prioridade=3, agente=None, **extra):
     ag, perfil, local, _ = TIPOS[tipo]
-    agente = agente or (agente_da_materia(ag.format(slug=materia), materia) if ag else None)
+    agente = agente or ag
     if agente == AGENTE_CONTEUDO: extra["categoria"] = validar_conteudo(materia, extra.get("categoria"))
     t = {"id": id, "tipo": tipo, "materia": materia, "area": area or materia, "agente": agente, "lote": lote, "objetivo": objetivo or tipo,
          "qtd": qtd, "orcamento_usd": 0.0, "estimativa_usd": 0.0, "estado": "pendente", "entradas": list(entradas), "saidas": list(saidas),
@@ -195,7 +190,7 @@ def prompt(t):
             f"Scripts temporários só em `{tmp}/` (não compartilhe com outros agentes). NÃO rode run.py nem edite estado, COBERTURA, roadmap, registro compartilhado, banco ou produção; o coordenador consolida. "
             f"Sem copiar bancos de questões/provas; sem inventar lei, artigo, julgado, autor ou referência (na dúvida, descarte/marque). Revisão de IA não é revisão humana: itens que exijam especialista humano ficam sinalizados. "
             f"Entradas: {e or '(nenhuma)'}\nSaídas (únicas permitidas): {s}\n")
-    if t.get("agente") == AGENTE_CONTEUDO:
+    if t.get("agente") == AGENTE_CONTEUDO and t.get("categoria"):  # tarefas migradas da E6 (esp-*) podem não ter categoria
         base += (f"PARÂMETROS DO AGENTE DE CONTEÚDO: disciplina={t['materia']} · categoria={t['categoria']} · tarefa={t['tipo']}. "
                  f"Rode `python tool/content/agents/ctx.py {t['materia']} --categoria {t['categoria']}` e leia `docs/content/categorias/{t['categoria']}.md`; "
                  f"questão da categoria `enade` não pode ter outra categoria.\n")

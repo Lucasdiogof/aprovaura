@@ -19,7 +19,7 @@ Antes de mexer numa pasta, delegue (ou siga as regras) do agente dono. Cada agen
 | `supabase/migrations/`, `supabase/rollbacks/`, `supabase/tests/`, `tool/db/` | agente global `supabase-postgres-engineer` |
 | `tool/content/`, `docs/content/` | `aura-conteudo` + validadores independentes |
 
-Conteúdo: todo pedido traz `disciplina` (código do catálogo, ver `tool/content/curriculum/disciplinas.json`), `categoria` (`enem|vestibular|concurso|enade`) e `tarefa`. Regras por categoria em `docs/content/categorias/`. Contexto vivo: `python tool/content/agents/ctx.py <disciplina> --categoria <categoria>`. Quem escreve não valida: `valida-gabaritos`, `revisor-pedagogico`, `revisor-enem`, `revisor-vestibulares`, `revisor-concursos`, `revisor-enade`, `auditor-duplicidades`, `auditor-fontes-licencas`, `auditor-legislacao`; coordenação por `coordenador-pedagogico`. Os `esp-*` (um por matéria) seguem existindo; a aposentadoria depende de autorização do dono.
+Conteúdo: todo pedido traz `disciplina` (código do catálogo, ver `tool/content/curriculum/disciplinas.json`), `categoria` (`enem|vestibular|concurso|enade`) e `tarefa`. Regras por categoria em `docs/content/categorias/`. Contexto vivo: `python tool/content/agents/ctx.py <disciplina> --categoria <categoria>`. Quem escreve não valida: `valida-gabaritos`, `revisor-pedagogico`, `revisor-enem`, `revisor-vestibulares`, `revisor-concursos`, `revisor-enade`, `auditor-duplicidades`, `auditor-fontes-licencas`, `auditor-legislacao`; coordenação por `coordenador-pedagogico`. Os 82 `esp-*` foram aposentados na E6: `aura-conteudo` atende as 120 disciplinas.
 
 Mudança que cruza dois escopos: o dono do contrato (RPC, tabela) decide; o outro só consome.
 

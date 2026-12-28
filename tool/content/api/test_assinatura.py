@@ -10,16 +10,16 @@ AUTORIZ = {"creditos_promocionais_cobrem_claude_p_com_api_key": True, "saldo_nao
 class T(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp(); o.ROOT = self.d; o.CONTENT = os.path.join(self.d, "content"); o.ORQ = os.path.join(self.d, "orq")
-        os.makedirs(os.path.join(self.d, ".claude", "agents")); open(os.path.join(self.d, ".claude", "agents", "esp-x.md"), "w").write("a")
+        os.makedirs(os.path.join(self.d, ".claude", "agents")); open(os.path.join(self.d, ".claude", "agents", "aura-conteudo.md"), "w").write("a")
         os.environ.pop("ANTHROPIC_API_KEY", None)  # o modo assinatura nunca depende de chave
         o.gravar_json(o.F("orcamento.json"), {"consumo_externo_usd": 0.0, "teto_global_usd": 10.0, "teto_lote_usd": {"padrao": 5.0}})
         o.gravar_json(o.F("AUTORIZADO"), AUTORIZ)
-        self.uso = o.F("uso.jsonl"); open(self.uso, "w").write(json.dumps({"em": "2026-11-27T10:00:00", "tarefa": "antiga", "lote": "lote-9001", "materia": "x", "agente": "esp-x", "custo_usd": 1.2345}) + "\n")
+        self.uso = o.F("uso.jsonl"); open(self.uso, "w").write(json.dumps({"em": "2026-11-27T10:00:00", "tarefa": "antiga", "lote": "lote-9001", "materia": "x", "agente": "aura-conteudo", "custo_usd": 1.2345}) + "\n")
         self.uso_antes = open(self.uso, encoding="utf-8").read()
 
     def fila(self, n=2):
-        ts = [o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="x", area="x", qtd=2, saidas=[f"out/t{i}.jsonl"]) for i in range(n)]
-        ts.append(o.nova_tarefa("dep", "producao", "lote-9001", materia="x", area="x", qtd=1, saidas=["out/dep.jsonl"], depende_de=["t0"]))
+        ts = [o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="raciocinio_logico", area="x", qtd=2, saidas=[f"out/t{i}.jsonl"]) for i in range(n)]
+        ts.append(o.nova_tarefa("dep", "producao", "lote-9001", materia="raciocinio_logico", area="x", qtd=1, saidas=["out/dep.jsonl"], depende_de=["t0"]))
         o.salvar_fila(ts); return ts
 
     def entrega(self, i, linhas=2):
@@ -64,7 +64,7 @@ class T(unittest.TestCase):
         self.assertEqual(self.t("t0")["estado"], "pendente")
 
     def test_saida_em_uso_nao_reserva_duas_vezes(self):
-        ts = [o.nova_tarefa(i, "producao", "lote-9001", materia="x", area="x", qtd=1, saidas=["out/mesma.jsonl"]) for i in ("a", "b")]
+        ts = [o.nova_tarefa(i, "producao", "lote-9001", materia="raciocinio_logico", area="x", qtd=1, saidas=["out/mesma.jsonl"]) for i in ("a", "b")]
         o.salvar_fila(ts); self.assertEqual(a.reservar(["a", "b"]), ["a"])
 
     def test_soltar_volta_pendente_sem_perder_tentativa(self):
@@ -80,7 +80,7 @@ class T(unittest.TestCase):
         with self.assertRaises(SystemExit): a.gates()
 
     def test_recuperacao_descartes_nao_conta_como_producao(self):
-        t = o.nova_tarefa("r", "recuperacao", "lote-9001", materia="x", area="x", qtd=3, saidas=["out/r.jsonl", "out/r_descartes.jsonl"])
+        t = o.nova_tarefa("r", "recuperacao", "lote-9001", materia="raciocinio_logico", area="x", qtd=3, saidas=["out/r.jsonl", "out/r_descartes.jsonl"])
         os.makedirs(os.path.join(o.ROOT, "out"), exist_ok=True)
         open(os.path.join(o.ROOT, "out/r.jsonl"), "w").write(""); open(os.path.join(o.ROOT, "out/r_descartes.jsonl"), "w").write('{"id":"1","motivo":"m"}\n{"id":"2","motivo":"m"}\n')
         v = o.validar_saida(t); self.assertTrue(v["ok"]); self.assertEqual((v["linhas"], v["descartes"]), (0, 2)); self.assertNotIn("parcial", v)
@@ -88,7 +88,7 @@ class T(unittest.TestCase):
         self.assertFalse(o.validar_saida(t)["ok"])
 
     def test_saida_json_unica_valida_e_vazia_falha(self):
-        t = o.nova_tarefa("d", "fontes_dossie", "lote-9001", materia="x", area="x", qtd=0, saidas=["out/d.json"])
+        t = o.nova_tarefa("d", "fontes_dossie", "lote-9001", materia="raciocinio_logico", area="x", qtd=0, saidas=["out/d.json"])
         os.makedirs(os.path.join(o.ROOT, "out"), exist_ok=True); p = os.path.join(o.ROOT, "out/d.json")
         open(p, "w").write('{"fontes": [1]}'); self.assertTrue(o.validar_saida(t)["ok"])
         open(p, "w").write('{}'); self.assertFalse(o.validar_saida(t)["ok"])

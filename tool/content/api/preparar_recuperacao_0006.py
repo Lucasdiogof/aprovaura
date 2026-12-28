@@ -35,7 +35,7 @@ def main():
         if q["estado"] == "rejeitada" and (not PASSE2 or (q.get("reparo_de") and str(q["id"]).startswith("L6-rc0006-"))): por[q["materia"]].append(q)
     faltam = set(); recs = []; areas = {}
     for m, qs in sorted(por.items()):
-        a = f"esp-{m}"
+        a = O.AGENTE_CONTEUDO
         if not O.agente_existe(a): faltam.add(a)
         qs.sort(key=lambda q: q["id"])
         for k in range(0, len(qs), PORGRUPO):
@@ -45,7 +45,7 @@ def main():
                 g, nota = grupo(q)
                 rows.append({**{x: q.get(x) for x in CAMPOS}, "motivos": (q.get("motivos") or []) + ((q.get("revisao") or {}).get("motivos") or []), "grupo": g, "acao_sugerida": nota})
             if GRAVAR: wjl(pend, rows)
-            recs.append(add(O.nova_tarefa(f"{P}-{area}", "recuperacao", LOTE, materia=m, area=area, qtd=len(ch), prioridade=2, agente=a,
+            recs.append(add(O.nova_tarefa(f"{P}-{area}", "recuperacao", LOTE, materia=m, area=area, qtd=len(ch), prioridade=2, agente=a, categoria=O.cat_legado(m),
                            objetivo=f"recuperar {len(ch)} questões rejeitadas de {m} (parte {n}) sem regenerar do zero; dificuldade por mérito, distratores = erros plausíveis, explicação por conteúdo",
                            entradas=[rel(pend)], saidas=[rel(B(LOTE, "autoria", f"{area}.jsonl")), rel(B(LOTE, "recuperacao", f"{area}_descartes.jsonl"))])))
             areas[area] = (m, len(ch))

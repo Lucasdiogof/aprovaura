@@ -28,18 +28,18 @@ class T(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp(); o.ROOT = self.d; o.CONTENT = os.path.join(self.d, 'content'); o.ORQ = os.path.join(self.d, "orq")
         os.makedirs(os.path.join(self.d, ".claude", "agents"))
-        open(os.path.join(self.d, ".claude", "agents", "esp-x.md"), "w").write("a")
+        open(os.path.join(self.d, ".claude", "agents", "aura-conteudo.md"), "w").write("a")
         os.environ["ANTHROPIC_API_KEY"] = CHAVE
         o.gravar_json(o.F("orcamento.json"), {"consumo_externo_usd": 0.0, "teto_global_usd": 10.0, "teto_lote_usd": {"padrao": 5.0}})
         o.gravar_json(o.F("AUTORIZADO"), AUTORIZ)
 
     def tarefas(self, n=2, qtd=2):
-        ts = [o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="x", area="x", qtd=qtd, saidas=[f"out/t{i}.jsonl"]) for i in range(n)]
+        ts = [o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="raciocinio_logico", area="x", qtd=qtd, saidas=[f"out/t{i}.jsonl"]) for i in range(n)]
         o.salvar_fila(ts); o.dry_run(); return ts
 
     def test_cmd_parametros_obrigatorios(self):
-        c = o.montar_cmd(o.nova_tarefa("a", "producao", "l", materia="x"), 1.0, True)
-        for k, v in (("--agent", "esp-x"), ("--model", "claude-sonnet-5-5"), ("--effort", "medium"), ("--max-budget-usd", "1.00"), ("--output-format", "json")):
+        c = o.montar_cmd(o.nova_tarefa("a", "producao", "l", materia="raciocinio_logico"), 1.0, True)
+        for k, v in (("--agent", "aura-conteudo"), ("--model", "claude-sonnet-5-5"), ("--effort", "medium"), ("--max-budget-usd", "1.00"), ("--output-format", "json")):
             self.assertEqual(c[c.index(k) + 1], v)
         self.assertIn("-p", c); self.assertNotIn("bypassPermissions", c)
 
@@ -57,7 +57,7 @@ class T(unittest.TestCase):
             for n in fs: self.assertNotIn(CHAVE, open(os.path.join(r, n), encoding="utf-8", errors="ignore").read())
 
     def test_sem_dryrun_ou_sem_autorizacao_ou_sem_chave(self):
-        o.salvar_fila([o.nova_tarefa("t", "producao", "lote-9001", materia="x", qtd=5, saidas=["o.jsonl"])])
+        o.salvar_fila([o.nova_tarefa("t", "producao", "lote-9001", materia="raciocinio_logico", qtd=5, saidas=["o.jsonl"])])
         f = Falso()
         with self.assertRaises(SystemExit): o.executar(runner=f)  # sem dry-run
         o.dry_run(); os.remove(o.F("AUTORIZADO"))
@@ -95,7 +95,7 @@ class T(unittest.TestCase):
         self.assertEqual(o.fila()[0]["estado"], "concluida")
 
     def test_saidas_exclusivas(self):
-        o.salvar_fila([o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="x", qtd=2, saidas=["mesma.jsonl"]) for i in range(2)])
+        o.salvar_fila([o.nova_tarefa(f"t{i}", "producao", "lote-9001", materia="raciocinio_logico", qtd=2, saidas=["mesma.jsonl"]) for i in range(2)])
         o.dry_run(); f = Falso(); o.executar(runner=f)
         self.assertEqual(len(f.chamadas), 1)  # a 2ª reconhece a entrega da 1ª sem chamar
         self.assertTrue(all(t["estado"] == "concluida" for t in o.fila()))
@@ -106,15 +106,15 @@ class T(unittest.TestCase):
                 with o.Coordenador(): pass
 
     def test_dependencias_e_retomar(self):
-        a = o.nova_tarefa("a", "producao", "lote-9001", materia="x", qtd=5, saidas=["a.jsonl"])
-        b = o.nova_tarefa("b", "producao", "lote-9001", materia="x", qtd=5, saidas=["b.jsonl"], depende_de=["a"]); b["estado"] = "interrompida"
+        a = o.nova_tarefa("a", "producao", "lote-9001", materia="raciocinio_logico", qtd=5, saidas=["a.jsonl"])
+        b = o.nova_tarefa("b", "producao", "lote-9001", materia="raciocinio_logico", qtd=5, saidas=["b.jsonl"], depende_de=["a"]); b["estado"] = "interrompida"
         o.salvar_fila([a, b])
         self.assertEqual([t["id"] for t in o.elegiveis(o.fila())], ["a"])
         with self.assertRaises(SystemExit): o.liberar("b")
         o.liberar("b", retomar=True); self.assertEqual(o.fila()[1]["estado"], "pendente")
 
     def test_estimativa(self):
-        self.assertGreater(o.nova_tarefa("a", "producao", "l", materia="x", qtd=40)["orcamento_usd"], 0.5)
+        self.assertGreater(o.nova_tarefa("a", "producao", "l", materia="raciocinio_logico", qtd=40)["orcamento_usd"], 0.5)
         self.assertEqual(o.nova_tarefa("b", "ingest", "l")["orcamento_usd"], 0)
 
     # ---- recuperação (lote-0005): produção ≠ teoria, entrega parcial, sem itens elegíveis, preservação ----
@@ -126,7 +126,7 @@ class T(unittest.TestCase):
         self.escreve(f"content/batches/{lote}/estado/questoes.jsonl", rows)
 
     def test_questoes_sem_teoria_sao_reconhecidas_e_teoria_vira_tarefa_independente(self):
-        t = o.nova_tarefa("0005-x-prod", "producao", "lote-9001", materia="x", qtd=2, saidas=["a/x.jsonl", "a/x_teoria.jsonl"])
+        t = o.nova_tarefa("0005-x-prod", "producao", "lote-9001", materia="raciocinio_logico", qtd=2, saidas=["a/x.jsonl", "a/x_teoria.jsonl"])
         t["estado"] = "falha"; t["tentativas"] = 1; t["consumo"]["custo_usd"] = 0.47; t["validacao"] = {"ok": False, "motivo": "saida ausente: a/x_teoria.jsonl"}
         ing = o.nova_tarefa("ing", "ingest", "lote-9001", depende_de=["0005-x-prod"])
         self.escreve("a/x.jsonl", [{"id": "1"}, {"id": "2"}]); ts = [t, ing]
@@ -140,7 +140,7 @@ class T(unittest.TestCase):
         self.assertEqual(o.reconciliar(ts), 0)  # idempotente
 
     def test_entrega_parcial_gera_complemento_sem_sobrescrever(self):
-        t = o.nova_tarefa("p", "producao", "lote-9001", materia="x", qtd=5, saidas=["a/p.jsonl"]); dep = o.nova_tarefa("ing", "ingest", "lote-9001", depende_de=["p"])
+        t = o.nova_tarefa("p", "producao", "lote-9001", materia="raciocinio_logico", qtd=5, saidas=["a/p.jsonl"]); dep = o.nova_tarefa("ing", "ingest", "lote-9001", depende_de=["p"])
         self.escreve("a/p.jsonl", [{"id": "1"}, {"id": "2"}]); antes = open(os.path.join(self.d, "a/p.jsonl")).read(); ts = [t, dep]
         o.reconciliar(ts)
         c = next(x for x in ts if x["id"] == "p-compl")

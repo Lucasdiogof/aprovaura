@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """Auditoria matéria × especialista (só leitura, zero tokens). Cruza TODAS as fontes de matéria com .claude/agents/.
   python auditoria_agentes.py [--md]   imprime lacunas; --md grava docs/content/agentes/MAPA_MATERIA_ESPECIALISTA.md e agents/mapa_materia_agente.json
-Sai com código 1 se existir matéria sem especialista (próprio ou associação explícita agrupar:<slug> do currículo).
-Regra permanente: matéria nova (currículo, lote, família geradora, app, plano ou fila) exige esp-<slug> ou decisão `agrupar:<slug-com-agente>`."""
+Sai com código 1 se existir matéria fora do catálogo de 120 disciplinas (atendido pelo agente único `aura-conteudo`) ou tarefa da fila com agente inexistente.
+Regra permanente (E6): matéria nova (currículo, lote, família geradora, app, plano ou fila) exige entrada no catálogo `curriculum/disciplinas.json`."""
 import glob, json, os, re, sys
 D = os.path.dirname(os.path.abspath(__file__)); C = os.path.abspath(os.path.join(D, "..")); ROOT = os.path.abspath(os.path.join(C, "..", ".."))
 AG = os.path.join(ROOT, ".claude", "agents")
-# Agrupamentos só com autorização EXPRESSA do usuário: {matéria: agente}. Vazio = um especialista próprio por matéria.
-AGRUPAMENTOS_AUTORIZADOS = {}
-TRANSVERSAIS_MIN, TOTAL_MIN = 10, 88
+AGENTE = "aura-conteudo"
+TRANSVERSAIS_MIN, TOTAL_MIN = 10, 21  # 10 transversais + 9 aura-* funcionais + aura-conteudo + revisor-enade
 TAMANHO_MAX = 7500  # bytes por agente: contexto reduzido (economia de tokens). Era 6500; subiu com o protocolo de revisão R1/R2/R3 (79aa48f), máx atual 7372
 
 
@@ -46,42 +45,36 @@ def fontes():
     return f
 
 
-try: CATALOGO = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"])
+try: CATALOGO = set(json.load(open(os.path.join(C, "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"])
 except OSError: CATALOGO = set()
 
 
 def mapa(f=None):
-    f = f or fontes(); tem = {os.path.basename(p)[4:-3] for p in glob.glob(os.path.join(AG, "esp-*.md"))}
+    f = f or fontes(); tem = os.path.exists(os.path.join(AG, AGENTE + ".md"))
     todas = set().union(*[v for k, v in f.items() if k != "_assoc"])
-    m, falta = {}, []
-    for s in sorted(todas):
-        if s in tem: m[s] = f"esp-{s}"
-        elif AGRUPAMENTOS_AUTORIZADOS.get(s) in tem and f["_assoc"].get(s) == AGRUPAMENTOS_AUTORIZADOS[s]: m[s] = f"esp-{f['_assoc'][s]}"  # associação explícita
-        elif s in CATALOGO and os.path.exists(os.path.join(AG, "aura-conteudo.md")): m[s] = "aura-conteudo"  # disciplina só do catálogo (E5h): coberta pelo agente único
-        else: falta.append(s)
-    return m, falta, f, tem
+    m = {s: AGENTE for s in sorted(todas) if s in CATALOGO and tem}
+    return m, [s for s in sorted(todas) if s not in m], f
 
 
 def problemas():
-    m, falta, f, tem = mapa(); p = [f"matéria sem especialista: {s} (fontes: {', '.join(k for k, v in f.items() if k != '_assoc' and s in v)})" for s in falta]
-    p += [f"agente órfão (matéria inexistente): esp-{a}" for a in sorted(tem - set(m))]
+    m, falta, f = mapa(); p = [f"matéria fora do catálogo ou sem {AGENTE}: {s} (fontes: {', '.join(k for k, v in f.items() if k != '_assoc' and s in v)})" for s in falta]
     fila = os.path.join(C, "api", "orq", "fila.json")
     if os.path.exists(fila):
         for t in json.load(open(fila, encoding="utf-8"))["tarefas"]:
             if t.get("agente") and not os.path.exists(os.path.join(AG, t["agente"] + ".md")): p.append(f"tarefa {t['id']} usa agente inexistente: {t['agente']}")
-    for a in glob.glob(os.path.join(AG, "esp-*.md")):
-        if os.path.getsize(a) > TAMANHO_MAX: p.append(f"agente grande demais ({os.path.getsize(a)} bytes): {os.path.basename(a)}")
+    a = os.path.join(AG, AGENTE + ".md")
+    if os.path.exists(a) and os.path.getsize(a) > TAMANHO_MAX: p.append(f"agente grande demais ({os.path.getsize(a)} bytes): {AGENTE}.md")
     return p
 
 
 if __name__ == "__main__":
-    m, falta, f, tem = mapa(); pr = problemas()
-    print(f"matérias: {len(m) + len(falta)} · com especialista: {len(m)} · associadas: {sum(1 for s, a in m.items() if a != 'esp-' + s)} · lacunas: {len(falta)}")
+    m, falta, f = mapa(); pr = problemas()
+    print(f"matérias: {len(m) + len(falta)} · atendidas por {AGENTE}: {len(m)} · lacunas: {len(falta)}")
     for x in pr: print(" -", x)
     if "--md" in sys.argv:
         cur = json.load(open(os.path.join(C, "curriculum", "curriculum.json"), encoding="utf-8"))
-        L = ["# Mapeamento matéria → especialista\n", "Gerado por `python tool/content/agents/auditoria_agentes.py --md`. Fontes cruzadas: currículo, lotes, legado, famílias geradoras, app (`Subject`), planos e fila do orquestrador. Teste permanente: `python -m unittest discover -s tool/content/agents`.\n",
-             f"Matérias: **{len(m)}** · lacunas: **{len(falta)}** · associações explícitas: {', '.join(f'`{s}`→`{a}`' for s, a in m.items() if a != 'esp-' + s) or 'nenhuma'}.\n",
+        L = ["# Mapeamento matéria → agente\n", "Gerado por `python tool/content/agents/auditoria_agentes.py --md`. Fontes cruzadas: currículo, lotes, legado, famílias geradoras, app (`Subject`), planos e fila do orquestrador. Teste permanente: `python -m unittest discover -s tool/content/agents`.\n",
+             f"Matérias: **{len(m)}** · lacunas: **{len(falta)}** · todas atendidas pelo agente único `{AGENTE}` (disciplina + categoria + tarefa; os 82 `esp-*` foram aposentados na E6).\n",
              "| Matéria | Agente | Currículo | Lotes | Legado | Geradores | App | Plano |", "|---|---|:-:|:-:|:-:|:-:|:-:|:-:|"]
         for s, a in m.items():
             L.append(f"| `{s}` | `{a}` | " + " | ".join("x" if s in f[k] else "" for k in ("curriculo", "lotes", "legado", "geradores", "app")) + f" | {'x' if s in f['planos'] or s in f['fila'] else ''} |")

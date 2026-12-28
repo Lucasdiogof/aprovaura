@@ -20,10 +20,11 @@ for m in mats:
     if m not in cur: pulou[m] = "fora do currículo"; continue
     tops = sorted(cur[m]["topicos"], key=lambda t: (cont[t], t))[:max(8, qtd // 4)]
     if not tops: pulou[m] = "sem tópicos"; continue
-    if not O.agente_existe(f"esp-{m}"): pulou[m] = "sem agente esp-"; continue
+    if not O.agente_existe(O.AGENTE_CONTEUDO): pulou[m] = "sem aura-conteudo"; continue
+    if not O.cat_legado(m): pulou[m] = "disciplina sem categoria concurso: informe a categoria"; continue
     tid = f"{L}-{m}-prod"
     if tid in ex: continue
-    novas.append(O.nova_tarefa(tid, "producao", lote, materia=m, area=m, qtd=qtd, prioridade=5, agente=f"esp-{m}", saidas=[f"tool/content/batches/{lote}/autoria/{m}.jsonl"],
+    novas.append(O.nova_tarefa(tid, "producao", lote, materia=m, area=m, qtd=qtd, prioridade=5, agente=O.AGENTE_CONTEUDO, categoria=O.cat_legado(m), saidas=[f"tool/content/batches/{lote}/autoria/{m}.jsonl"],
         objetivo=f"{qtd} questões inéditas de {m}. Tópicos MENOS cobertos primeiro (ids exatos): {', '.join(tops)}. Distribua pelos tópicos (>=2 questões cada, sem passar de {max(3, qtd // 8)}), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo {L}-{m}-."))
     areas[m] = qtd
 if areas:

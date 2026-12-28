@@ -1,4 +1,4 @@
-"""E5b: o orquestrador e a assinatura aceitam `aura-conteudo` (disciplina, categoria, tarefa) e mantêm os `esp-*` e a fila existente. ZERO rede/API."""
+"""E5b/E6: o orquestrador e a assinatura usam só `aura-conteudo` (disciplina, categoria, tarefa); a fila antiga guarda o agente original em `agente_legado`. ZERO rede/API."""
 import json, os, sys, tempfile, unittest
 AQUI = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(AQUI, "..", "..", ".."))
 sys.path.insert(0, AQUI)
@@ -10,7 +10,7 @@ class T(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp(); o.ROOT = self.d; o.CONTENT = os.path.join(self.d, "content"); o.ORQ = os.path.join(self.d, "orq")
         ag = os.path.join(self.d, ".claude", "agents"); os.makedirs(ag)
-        for n in ("esp-x", "aura-conteudo"): open(os.path.join(ag, n + ".md"), "w").write("a")
+        for n in ("aura-conteudo",): open(os.path.join(ag, n + ".md"), "w").write("a")
 
     def test_tres_parametros_no_prompt_e_no_comando(self):
         t = o.nova_tarefa("m1", "producao", "lote-9001", materia="medicina", agente="aura-conteudo", categoria="enade", qtd=5, saidas=["out/m1.jsonl"])
@@ -30,18 +30,16 @@ class T(unittest.TestCase):
         unica = next(k for k, v in d.items() if len(v["categorias"]) == 1)
         self.assertEqual(o.nova_tarefa("u", "producao", "lote-9001", materia=unica, agente="aura-conteudo")["categoria"], d[unica]["categorias"][0])
 
-    def test_disciplina_sem_esp_cai_no_aura_conteudo_e_esp_continua(self):
+    def test_autoria_e_sempre_aura_conteudo_e_validador_nao_vira_autor(self):
         t = o.nova_tarefa("m2", "producao", "lote-9001", materia="medicina", categoria="concurso")
         self.assertEqual(t["agente"], "aura-conteudo")
-        self.assertEqual(o.nova_tarefa("x1", "producao", "lote-9001", materia="x")["agente"], "esp-x")  # compatibilidade transitória
-        self.assertEqual(o.nova_tarefa("v1", "resolucao_cega", "lote-9001", materia="medicina")["agente"], "valida-gabaritos")  # validador não vira autor
+        self.assertEqual(o.nova_tarefa("v1", "resolucao_cega", "lote-9001", materia="medicina")["agente"], "valida-gabaritos")
+        self.assertFalse(o.e_agente_autor("esp-x")); self.assertTrue(o.e_agente_autor("aura-conteudo"))
 
     def test_assinatura_usa_a_disciplina_e_a_categoria(self):
         t = o.nova_tarefa("m3", "producao", "lote-9001", materia="medicina", agente="aura-conteudo", categoria="enade", saidas=["out/m3.jsonl"])
         self.assertIn("ctx.py medicina --categoria enade", a._prompt_completo(t))
         self.assertEqual(a.bloqueio_fonte(t), [])  # medicina não tem exigência normativa de fontes
-        e = o.nova_tarefa("x2", "producao", "lote-9001", materia="x", saidas=["out/x2.jsonl"])
-        self.assertIn("ctx.py x`", a._prompt_completo(e))  # esp-*: comportamento antigo
 
     def test_estimativa_agrupa_tarefa_com_aura_conteudo(self):
         import estimativa_grupos as g
@@ -50,14 +48,15 @@ class T(unittest.TestCase):
 
     def test_fila_existente_continua_legivel(self):
         ts = json.load(open(os.path.join(AQUI, "orq", "fila.json"), encoding="utf-8"))["tarefas"]
-        self.assertEqual(sum(1 for t in ts if (t["agente"] or "").startswith("esp-")), 309)  # 309 tarefas com esp-*, no total da fila
+        self.assertEqual(sum(1 for t in ts if (t["agente"] or "").startswith("esp-")), 0)
+        self.assertEqual(sum(1 for t in ts if str(t.get("agente_legado") or "").startswith("esp-")), 309)  # migradas na E6
         agentes = os.path.join(REPO, ".claude", "agents")
         for t in ts:
             self.assertIn(t["tipo"], o.TIPOS, t["id"])
             if t["agente"]:
                 self.assertTrue(os.path.exists(os.path.join(agentes, t["agente"] + ".md")), t["id"])
             if o.e_agente_autor(t["agente"]):
-                self.assertEqual(o.slug_do_agente(t), t["agente"][4:] if t["agente"].startswith("esp-") else t["materia"])
-
+                self.assertEqual(o.slug_do_agente(t), t["materia"])
+                self.assertTrue(t.get("categoria") or "agente_legado" in t, t["id"])  # só as migradas ficam sem categoria
 
 if __name__ == "__main__": unittest.main()

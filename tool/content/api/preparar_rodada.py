@@ -56,7 +56,7 @@ def main():
     estado = {l: {q["id"]: q for q in jl(B(l, "estado", "questoes.jsonl"))} for l in ("lote-0002", "lote-0005")}
     faltam = set()
     def ag(m):
-        a = f"esp-{m}"
+        a = O.AGENTE_CONTEUDO
         if not O.agente_existe(a): faltam.add(a)
         return a
 
@@ -99,7 +99,7 @@ def main():
                     rows.append({**{x: q.get(x) for x in ("id", "materia", "topico", "categorias", "dificuldade", "enunciado", "alternativas", "gabarito", "explicacao", "referencias", "data_referencia", "verificacao", "resolucao")},
                                  "motivos": (q.get("motivos") or []) + ((q.get("revisao") or {}).get("motivos") or []), "grupo": i["grupo"], "categoria_rejeicao": i["categoria"], "acao_sugerida": i["nota"]})
                 if GRAVAR: wjl(pend, rows)
-                r = O.nova_tarefa(f"{P}-{area}", "recuperacao", lote, materia=m, area=area, qtd=len(ch), prioridade=2, agente=ag(m),
+                r = O.nova_tarefa(f"{P}-{area}", "recuperacao", lote, materia=m, area=area, qtd=len(ch), prioridade=2, agente=ag(m), categoria=O.cat_legado(m),
                                   objetivo=f"recuperar {len(ch)} questões rejeitadas de {m} (parte {n}) sem regenerar do zero",
                                   entradas=[rel(pend)], saidas=[rel(B(lote, "autoria", f"{area}.jsonl")), rel(B(lote, "recuperacao", f"{area}_descartes.jsonl"))])
                 recs.append(add(r)); areas[area] = (m, len(ch))
@@ -137,7 +137,7 @@ def main():
                                        objetivo=f"dossiê verificado de fontes oficiais de {m}"))
         for suf, tp in (("a", tops[:metade]), ("b", tops[metade:])):
             area = f"{m}_{suf}"; calc = " Inclua `verificacao` python em toda questão de cálculo." if m in ("economia", "educacao_financeira") else ""
-            add(O.nova_tarefa(f"0006-{area}-prod", "producao", lote, materia=m, area=area, qtd=30, prioridade=5, depende_de=[dos[m]] if m in dos else [], agente=ag(m),
+            add(O.nova_tarefa(f"0006-{area}-prod", "producao", lote, materia=m, area=area, qtd=30, prioridade=5, depende_de=[dos[m]] if m in dos else [], agente=ag(m), categoria=O.cat_legado(m),
                               saidas=[f"tool/content/batches/{lote}/autoria/{area}.jsonl"],
                               objetivo=f"30 questões inéditas de {m} (parte {suf.upper()}) nestes tópicos: {', '.join(tops_ for tops_ in tp)}. Distribua dificuldade sem forçar; estruturas variadas; ids novos.{calc}"))
             areas6[area] = (m, 30)
@@ -165,9 +165,9 @@ def main():
                           objetivo=f"revisão independente de {len(ch)} arquivos de fichas teóricas", entradas=[f"tool/content/batches/{l}/autoria/{f}" for l, f in ch],
                           saidas=[f"tool/content/batches/{ch[0][0]}/revisao_reforcada/teoria_rev{n}.jsonl"]))
     for m in LOTE6:
-        add(O.nova_tarefa(f"T-{m}-compl", "teoria_compl", "lote-0006", materia=m, area=m, qtd=6, prioridade=8, agente=ag(m),
+        add(O.nova_tarefa(f"T-{m}-compl", "teoria_compl", "lote-0006", materia=m, area=m, qtd=6, prioridade=8, agente=ag(m), categoria=O.cat_legado(m),
                           saidas=[f"tool/content/batches/lote-0006/autoria/{m}_teoria_compl.jsonl"], objetivo=f"2 exemplos resolvidos, 2 resumos e 2 erros comuns de {m}"))
-        add(O.nova_tarefa(f"T-{m}-trilha", "trilha", "lote-0006", materia=m, area=m, qtd=1, prioridade=8, agente=ag(m),
+        add(O.nova_tarefa(f"T-{m}-trilha", "trilha", "lote-0006", materia=m, area=m, qtd=1, prioridade=8, agente=ag(m), categoria=O.cat_legado(m),
                           saidas=[f"tool/content/curriculum/trilhas/{m}.json"], objetivo=f"trilha de aprendizagem de {m} (ordem, pré-requisitos, tópicos da matriz)"))
     cont = collections.Counter(t["tipo"] for t in novas)
     print(f"{len(novas)} tarefas novas ({dict(cont)}); agentes ausentes: {sorted(faltam) or 'nenhum'}; fichas existentes: {len(fich)} arquivos")

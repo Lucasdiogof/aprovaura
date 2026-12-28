@@ -1,4 +1,4 @@
-"""Especialização de cada agente de matéria. Fonte única: o gerador monta .claude/agents/esp-<slug>.md a partir daqui + curriculum.json.
+"""Especialização de cada disciplina (cuidados + como validar). Fonte: `gen_disciplinas.py` gera `curriculum/disciplinas.json` a partir daqui (os `esp-*` foram aposentados na E6).
 Cada entrada: (cuidados_da_disciplina, como_validar). Texto próprio por matéria — não é cópia genérica.
 Ao adicionar matéria ao curriculum, adicione a entrada aqui (o teste test_agents.py falha se faltar)."""
 

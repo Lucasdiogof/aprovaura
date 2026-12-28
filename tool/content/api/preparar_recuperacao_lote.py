@@ -55,7 +55,7 @@ def main():
         tid = f"{PRE}-{LOTE[-4:]}-g{j}-recup"
         if tid in ex: continue
         rel = lambda p: os.path.relpath(p, os.path.join(O.CONTENT, "..", "..")).replace("\\", "/")
-        novas.append(O.nova_tarefa(tid, "recuperacao", LOTE, materia=gr[0][1]["materia"], area=area, qtd=len(gr), prioridade=2, agente="esp-" + gr[0][1]["materia"],
+        novas.append(O.nova_tarefa(tid, "recuperacao", LOTE, materia=gr[0][1]["materia"], area=area, qtd=len(gr), prioridade=2, agente=O.AGENTE_CONTEUDO, categoria=O.cat_legado(gr[0][1]["materia"]),
                     objetivo=f"recuperar {len(gr)} rejeitadas atuais (grupo {j}) sem regenerar do zero",
                     entradas=[rel(pend)], saidas=[rel(os.path.join(O.CONTENT, "batches", LOTE, "autoria", f"{area}.jsonl")), rel(os.path.join(O.CONTENT, "batches", LOTE, "recuperacao", f"{area}_descartes.jsonl"))]))
     O.salvar_fila(ts + novas) if not isinstance(ts, dict) else (ts["tarefas"].extend(novas), O.salvar_fila(ts))
