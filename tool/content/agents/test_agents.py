@@ -57,6 +57,31 @@ class Agentes(unittest.TestCase):
         for s, c, rc in (("medicina", "enade", 0), ("turismo", "concurso", 0), ("dir_penal", "enade", 0), ("medicina", "enem", 1), ("medicina", "xx", 1)):
             r = subprocess.run([sys.executable, os.path.join(D, "ctx.py"), s, "--categoria", c], capture_output=True, text=True, encoding="utf-8", env=env)
             self.assertEqual(r.returncode, rc, f"{s} {c}: {r.stderr[-200:]}")
+    def test_agentes_aura_e_roteamento(self):
+        """9 agentes funcionais + aura-conteudo + revisor-enade; acesso/pagamentos sem Edit/Write; CLAUDE.md roteia todos; caminhos citados existem."""
+        import glob
+        funcionais = ["aura-nucleo", "aura-conta", "aura-acesso-pagamentos", "aura-estudo", "aura-aprendizagem", "aura-redacao", "aura-aurudo", "aura-portal", "aura-release-web"]
+        claude = open(os.path.join(ROOT, "CLAUDE.md"), encoding="utf-8").read()
+        for n in funcionais + ["aura-conteudo", "revisor-enade"]:
+            t = open(os.path.join(AG, n + ".md"), encoding="utf-8").read()
+            m = re.match(r"---\nname: (.+)\ndescription: (.+)\ntools: (.+)\n---\n", t)
+            self.assertTrue(m and m.group(2).startswith(("Escopo: ", "Revisor")) , n)
+            self.assertIn(f"`{n}`", claude, f"CLAUDE.md não roteia {n}")
+            ferr = {x.strip() for x in m.group(3).split(",")}
+            if n == "aura-acesso-pagamentos": self.assertFalse(ferr & {"Edit", "Write", "NotebookEdit"}, "acesso/pagamentos deve ser somente leitura")
+            for tok in re.findall(r"`([^`\s]+)`", t if n.startswith("aura-") else "") + (re.findall(r"`([^`\s]+)`", claude) if n == "aura-nucleo" else []):
+                self.check_caminho(tok)
+        for cat in ("enem", "vestibular", "concurso", "enade"):
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "docs", "content", "categorias", cat + ".md")), cat)
+    def check_caminho(self, tok):
+        import glob
+        if not re.search(r"/|\.(py|md|json|sql|dart|ts|mjs|toml|yml|sh)$", tok) or any(c in tok for c in "<$|") or tok.startswith(("--", "http", "python", "x-aura")): return
+        b = re.match(r"(.*)\{([^}]*)\}(.*)", tok)
+        alts = [b.group(1) + x + b.group(3) for x in b.group(2).split(",")] if b else [tok]
+        roots = ["", "lib/features/", "supabase/functions/", "supabase/functions/_shared/", "supabase/migrations/", "supabase/tests/local/", "tool/db/", "lib/", "test/features/", "tool/qa/", "docs/", "docs/content/", ".github/workflows/", "lib/features/portal/"]
+        for a in alts:
+            a = a.rstrip("/")
+            self.assertTrue(any(glob.glob(os.path.join(ROOT, r + a)) for r in roots), f"caminho inexistente: {tok}")
     def test_ctx_funciona(self):
         import subprocess, sys
         for s in ("matematica", "dir_penal", "redes"):
