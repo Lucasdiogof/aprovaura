@@ -25,6 +25,12 @@ ESPECIALISTA = NORMATIVAS - {"arquivologia"}  # Redação Oficial: manual só co
 MUTAVEIS = NORMATIVAS | {"atualidades", "economia", "conhecimentos_bancarios"}  # mat. financeira/educação financeira usam taxas hipotéticas
 
 
+def carregar_topicos_servidor():
+    """curriculum/topicos_servidor.json: matriz COMPLETA de tópicos lida do servidor (por leitura autorizada) para disciplinas só do catálogo. {} se não existir."""
+    try: return {c: set(v["topicos"]) for c, v in json.load(open(os.path.join(CONTENT, "curriculum", "topicos_servidor.json"), encoding="utf-8"))["disciplinas"].items()}
+    except OSError: return {}
+
+
 def carregar_catalogo():
     """As 120 disciplinas do catálogo (tool/content/curriculum/disciplinas.json): {código: {nome, area, categorias, modulo_validacao, origem_cuidados, ...}}. {} se o arquivo não existir."""
     try: return json.load(open(os.path.join(CONTENT, "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"]
@@ -107,8 +113,9 @@ def estrutura(q, mats=None, fontes=None):
     if e: return e, w
     cat_srv = carregar_catalogo().get(q["materia"])  # catálogo do servidor (120 disciplinas, com ENADE)
     m = mats.get(q["materia"])
-    if not m and cat_srv:  # disciplina só do catálogo: sem matriz de tópicos em arquivo (ficam no servidor)
-        m = dict(categorias=set(cat_srv["categorias"]), topicos=None, existente=False)
+    if not m and cat_srv:  # disciplina só do catálogo: matriz de tópicos vem do servidor (topicos_servidor.json) ou fica sem conferência
+        tops = carregar_topicos_servidor().get(q["materia"])
+        m = dict(categorias=set(cat_srv["categorias"]), topicos={f"{q['materia']}.{t}" for t in tops} if tops else None, existente=False)
     elif m and cat_srv and "enade" in cat_srv["categorias"]:
         m = dict(m, categorias=set(m["categorias"]) | {"enade"})  # curriculum.json não conhece ENADE
     if not m: return [f"materia_desconhecida:{q['materia']}"], w

@@ -10,8 +10,13 @@ EXP = ("Paciente com dor torácica. A alternativa A) está errada porque ignora 
        "inadequada ao caso apresentado. Explicação longa o bastante para passar de duzentos caracteres, sem enchimento, só contextualizando o raciocínio clínico adotado.")
 
 
+def _topico(disc):
+    t = sorted(qc.carregar_topicos_servidor().get(disc, []))
+    return f"{disc}.{t[0]}" if t else f"{disc}.tema"
+
+
 def _qc(disc, cat, n):
-    q = dict(id="p-001", materia=disc, topico=f"{disc}.tema", categorias=[cat], dificuldade="medio", gabarito=1, explicacao=EXP, origem="autoral", data_referencia="2026-12-28",
+    q = dict(id="p-001", materia=disc, topico=_topico(disc), categorias=[cat], dificuldade="medio", gabarito=1, explicacao=EXP, origem="autoral", data_referencia="2026-12-28",
              enunciado="Homem de 58 anos, hipertenso e tabagista, procura a unidade com dor torácica opressiva ao esforço. Qual a conduta inicial mais adequada neste cenário?",
              alternativas=[f"Conduta clínica número {i} com descrição própria {i * 13}" for i in range(n)])
     return [e for e in qc.estrutura(q)[0] if not e.startswith("sem_referencia")]
@@ -46,8 +51,10 @@ def avaliar(disc="medicina", cat="enade"):
     except Exception as x: add("orquestrador monta autoria→cega→revisão (dry-run)", False, repr(x))
     tp = json.load(open(os.path.join(RAIZ, "tool", "content", "curriculum", "topicos_novas_local.json"), encoding="utf-8"))
     if cat_d and cat_d["origem_cuidados"] == "perfil_da_area":
+        srv = qc.carregar_topicos_servidor().get(disc)
         n = len(tp["disciplinas"].get(disc, []))
-        add("matriz de tópicos da disciplina em arquivo", n > 0, f"{n} tópicos locais (foto parcial); a matriz completa está no servidor")
+        add("matriz de tópicos da disciplina em arquivo", bool(srv) or n > 0,
+            f"{len(srv)} tópicos completos (leitura do servidor, topicos_servidor.json)" if srv else f"{n} tópicos locais (foto parcial); a matriz completa está no servidor")
     human = disc in qc.ESPECIALISTA
     add("revisão humana especializada prevista", True, "obrigatória (conselho profissional) antes de 'publicavel'" if human else "não exigida pelo qc")
     add("decisão do dono para gastar API neste lote", False, "orq/AUTORIZADO existe (créditos promocionais), mas cada lote pago precisa do OK explícito do dono")

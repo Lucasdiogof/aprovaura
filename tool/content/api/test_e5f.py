@@ -7,11 +7,11 @@ import prontidao_lote as P  # noqa: E402
 
 
 class Prontidao(unittest.TestCase):
-    def test_medicina_enade_pronto_tecnicamente_com_bloqueios_conhecidos(self):
+    def test_medicina_enade_pronto_tecnicamente_so_falta_o_ok_de_gasto(self):
         it = {n: ok for n, ok, _ in P.avaliar("medicina", "enade")}
         for n in ("disciplina e categoria no catálogo", "agentes do lote existem", "qc aceita 4 e 5 alternativas", "orquestrador monta autoria→cega→revisão (dry-run)"):
             self.assertTrue(it[n], n)
-        self.assertFalse(it["matriz de tópicos da disciplina em arquivo"])  # medicina não tem tópico local
+        self.assertTrue(it["matriz de tópicos da disciplina em arquivo"])  # E5g: matriz de medicina lida do servidor
         self.assertFalse(it["decisão do dono para gastar API neste lote"])
 
     def test_disciplina_com_topico_local_passa_na_matriz(self):

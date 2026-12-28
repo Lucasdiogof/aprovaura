@@ -10,7 +10,7 @@ EXP = ("Paciente com dor torácica. A alternativa A) está errada porque ignora 
 
 
 def q(mat="medicina", cats=("enade",), n=4, **k):
-    d = dict(id="x-001", materia=mat, topico=mat + ".tema", categorias=list(cats), dificuldade="medio", gabarito=1, explicacao=EXP, origem="autoral",
+    d = dict(id="x-001", materia=mat, topico=mat + (".Pediatria" if mat == "medicina" else ".tema"), categorias=list(cats), dificuldade="medio", gabarito=1, explicacao=EXP, origem="autoral",
              enunciado="Homem de 58 anos, hipertenso e tabagista, procura a unidade de saúde com dor torácica opressiva ao esforço. Qual a conduta inicial mais adequada?",
              alternativas=[f"Conduta clínica número {i} com descrição própria {i * 13}" for i in range(n)], data_referencia="2026-12-28")
     d.update(k); return d
@@ -25,8 +25,8 @@ class QcE5c(unittest.TestCase):
         self.assertIn("enade", qc.CATEGORIAS)
 
     def test_medicina_enade_4_e_5_alternativas(self):
-        self.assertEqual(erros(q(n=4)), [])
-        self.assertEqual(erros(q(n=5, gabarito=4, explicacao=EXP.replace("B) está correta", "E) está correta"))), [])
+        self.assertEqual(erros(q(n=4, topico="medicina.Pediatria")), [])
+        self.assertEqual(erros(q(n=5, topico="medicina.Pediatria", gabarito=4, explicacao=EXP.replace("B) está correta", "E) está correta"))), [])
 
     def test_alternativas_fora_de_4_ou_5(self):
         self.assertIn("alternativas_nao_4_ou_5", erros(q(n=6)))
@@ -41,8 +41,8 @@ class QcE5c(unittest.TestCase):
         self.assertIn("materia_desconhecida:inexistente", erros(q("inexistente")))
 
     def test_topico_de_disciplina_nova(self):
-        self.assertIn("topico_nao_conferido:matriz_no_servidor", qc.estrutura(q())[1])
-        self.assertTrue(any(e.startswith("topico_desconhecido") for e in erros(q(topico="medicina."))))
+        self.assertIn("topico_nao_conferido:matriz_no_servidor", qc.estrutura(q("odontologia", topico="odontologia.tema"))[1])  # sem matriz em arquivo
+        self.assertTrue(any(e.startswith("topico_desconhecido") for e in erros(q("odontologia", topico="odontologia."))))
 
     def test_materia_antiga_continua_exigindo_referencia(self):
         self.assertIn("sem_referencia_normativa", erros(q("dir_penal")))

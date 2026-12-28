@@ -25,6 +25,10 @@ def main(slug, categoria=None):
         print(f"Catálogo · {dc['nome']} · área {dc['area']} · categorias {dc['categorias']} · validação `{dc['modulo_validacao']}`\nCuidados: {dc['cuidados']}")
         try: sn = ld("curriculum/categorias_snapshot.json"); print(f"Vínculos questão-categoria no servidor (foto de {sn['fonte'].split(', ')[-1]}): {sn['porDisciplina'].get(slug, {})}")
         except OSError: pass
+        try:
+            ts = ld("curriculum/topicos_servidor.json")["disciplinas"].get(slug)
+            if ts: print("Tópicos (matriz completa do servidor; use `<disciplina>.<tópico>` exatamente assim, sem criar outros): " + "; ".join(ts["topicos"]))
+        except OSError: pass
         if categoria:
             rf = os.path.join(C, "..", "..", "docs", "content", "categorias", categoria + ".md")
             print(f"Categoria pedida: {categoria}" + (f" · regras em docs/content/categorias/{categoria}.md" if os.path.exists(rf) else ""))
