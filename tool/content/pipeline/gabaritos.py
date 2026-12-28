@@ -8,7 +8,9 @@ import collections, glob, json, math, os, sys
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 import embaralhar as E
 C = os.path.join(D, ".."); DOCS = os.path.join(D, "..", "..", "..", "docs", "content")
-CHI_P01, CHI_P001 = 11.34, 16.27  # gl=3
+CHI_P01, CHI_P001 = 11.34, 16.27  # gl=3 (4 alternativas)
+CHI_5 = {CHI_P01: 13.28, CHI_P001: 18.47}  # mesmos níveis com gl=4 (5 alternativas)
+LETRAS = "ABCDE"
 RUIDO_MIN = 40
 
 
@@ -53,17 +55,17 @@ def zscore(obs, n, p):
     return (obs - n * p) / math.sqrt(n * p * (1 - p)) if n else 0.0
 
 
-def alertas(seq4, mais_longa_n, limiar):
-    n4 = len(seq4); a = []
+def alertas(seq4, mais_longa_n, limiar, k=4):
+    n4 = len(seq4); a = []; limiar = limiar if k == 4 else CHI_5[limiar]
     if n4 < RUIDO_MIN: return a
     cont = collections.Counter(seq4)
-    if chi2(cont) > limiar: a.append(f"desvio χ²={chi2(cont):.1f}")
-    lim = max(7, math.ceil(math.log(n4, 4)) + 3)
+    if chi2(cont, k) > limiar: a.append(f"desvio χ²={chi2(cont, k):.1f}")
+    lim = max(7, math.ceil(math.log(n4, k)) + 3)
     if maior_corrida(seq4) >= lim: a.append(f"corrida {maior_corrida(seq4)}")
-    ciclo = sum(1 for x, y in zip(seq4, seq4[1:]) if y == (x + 1) % 4); rep = sum(1 for x, y in zip(seq4, seq4[1:]) if x == y)
-    if abs(zscore(ciclo, n4 - 1, .25)) > 3.3: a.append(f"ciclo ABCD z={zscore(ciclo, n4 - 1, .25):.1f}")
-    if abs(zscore(rep, n4 - 1, .25)) > 3.3: a.append(f"repetição z={zscore(rep, n4 - 1, .25):.1f}")
-    if zscore(mais_longa_n, n4, .25) > 3.3: a.append(f"correta+longa {100 * mais_longa_n / n4:.0f}%")
+    ciclo = sum(1 for x, y in zip(seq4, seq4[1:]) if y == (x + 1) % k); rep = sum(1 for x, y in zip(seq4, seq4[1:]) if x == y)
+    if abs(zscore(ciclo, n4 - 1, 1 / k)) > 3.3: a.append(f"ciclo ABCD z={zscore(ciclo, n4 - 1, 1 / k):.1f}")
+    if abs(zscore(rep, n4 - 1, 1 / k)) > 3.3: a.append(f"repetição z={zscore(rep, n4 - 1, 1 / k):.1f}")
+    if zscore(mais_longa_n, n4, 1 / k) > 3.3: a.append(f"correta+longa {100 * mais_longa_n / n4:.0f}%")
     return a
 
 
@@ -72,26 +74,27 @@ def tabela(rows, chave, titulo, limiar, min_linha=1):
     for r in rows:
         k = chave(r)
         for kk in (k if isinstance(k, list) else [k]): g[kk or "(vazio)"].append(r)
-    L = [f"### {titulo}\n", "| Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |", "|---|--:|--:|--:|--:|--:|--:|--:|---|---|"]
+    L = [f"### {titulo}\n", "| Grupo | alt. | n | A | B | C | D | E | χ² | correta+longa | alertas (bruto) | alertas (exportada) |", "|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|---|"]
     n_alerta = n_longa = 0
     for k, v in sorted(g.items(), key=lambda kv: -len(kv[1])):
-        v4 = sorted((r for r in v if len(r["alt"]) == 4), key=lambda r: r["id"])
-        if len(v4) < min_linha: continue
+      for na in (4, 5):  # 4 e 5 alternativas têm distribuição esperada diferente: nunca misturar
+        v4 = sorted((r for r in v if len(r["alt"]) == na), key=lambda r: r["id"])
+        if len(v4) < min_linha or not v4: continue
         bruto = [r["g"] for r in v4]; exp = [exportada(r) for r in v4]
-        ml = sum(1 for r in v4 if max(range(4), key=lambda i: len(r["alt"][i])) == r["g"])
-        ab, ae = alertas(bruto, ml, limiar), alertas(exp, ml, limiar)
+        ml = sum(1 for r in v4 if max(range(na), key=lambda i: len(r["alt"][i])) == r["g"])
+        ab, ae = alertas(bruto, ml, limiar, na), alertas(exp, ml, limiar, na)
         n_alerta += any(not x.startswith('correta+longa') for x in ae); n_longa += any(x.startswith('correta+longa') for x in ae)
         c = collections.Counter(exp); n = len(v4)
-        pc = lambda i: f"{100 * c.get(i, 0) / n:.0f}%"
+        pc = lambda i: f"{100 * c.get(i, 0) / n:.0f}%" if i < na else "-"
         peq = " _(amostra pequena)_" if n < RUIDO_MIN else ""
-        L.append(f"| {k}{peq} | {n} | {pc(0)} | {pc(1)} | {pc(2)} | {pc(3)} | {chi2(c):.1f} | {100 * ml / n:.0f}% | {', '.join(ab) or '-'} | {', '.join(ae) or '-'} |")
+        L.append(f"| {k}{peq} | {na} | {n} | {pc(0)} | {pc(1)} | {pc(2)} | {pc(3)} | {pc(4)} | {chi2(c, na):.1f} | {100 * ml / n:.0f}% | {', '.join(ab) or '-'} | {', '.join(ae) or '-'} |")
     return L, n_alerta, n_longa
 
 
 def main():
     rows = carregar(); tot = tl = 0
     L = ["# Distribuição dos gabaritos\n",
-         "Gerado por `python tool/content/pipeline/gabaritos.py`. Colunas A–D = % de respostas corretas na **visão exportada** (após `embaralhar.py`); \"alertas (bruto)\" mostra o estado autorado/gerado antes do embaralhamento. Esperado em amostras grandes: ≈25% cada. Grupos com n<40 só informam (sem alerta). Só questões com 4 alternativas entram nas tabelas; outras quantidades são tratadas por `embaralhar.py`.\n"]
+         "Gerado por `python tool/content/pipeline/gabaritos.py`. Colunas A–E (E só nas de 5 alternativas; as de 4 e 5 ficam em linhas separadas) = % de respostas corretas na **visão exportada** (após `embaralhar.py`); \"alertas (bruto)\" mostra o estado autorado/gerado antes do embaralhamento. Esperado em amostras grandes: ≈25% cada. Grupos com n<40 só informam (sem alerta). Só questões com 4 alternativas entram nas tabelas; outras quantidades são tratadas por `embaralhar.py`.\n"]
     x = collections.Counter(len(r["alt"]) for r in rows)
     L.append(f"Questões analisadas: **{len(rows):,}** (legado {sum(1 for r in rows if r['raw']):,} + novas {sum(1 for r in rows if not r['raw']):,}); por nº de alternativas: {dict(sorted(x.items()))}.")
     L.append(f"Questões dependentes de posição (não embaralhadas, sinalizadas): **{sum(1 for r in rows if E.dependente_de_posicao(r['alt']))}**.\n")

@@ -10,7 +10,7 @@ VERSAO = "qc-conteudo-1"
 TIPOS = ("alternativas_repetidas", "alternativas_quase_repetidas", "alternativa_contida_em_outra", "explicacao_contradiz_gabarito", "gabarito_suspeito",
          "explicacao_superficial", "enunciado_truncado", "dependente_de_imagem", "dependente_de_texto", "placeholder", "desatualizada",
          "pista_de_formato", "todas_as_anteriores", "ambiguidade_possivel")
-LETRAS = "ABCD"
+LETRAS = "ABCDE"  # 4 ou 5 alternativas; letras além do total da questão são ignoradas
 LINGUA = {"portugues", "redacao", "literatura", "ingles", "espanhol", "redacao_oficial"}  # pares mínimos de pontuação/crase/acentuação são o conteúdo
 STOP = {"de", "da", "do", "das", "dos", "a", "o", "as", "os", "e", "ou", "que", "com", "para", "por", "em", "no", "na", "nos", "nas", "um", "uma", "ao", "à",
         "se", "é", "são", "foi", "ser", "como", "entre", "sobre", "pelo", "pela", "seu", "sua", "qual", "quais", "of", "the", "to", "in", "and", "el", "la", "los", "las", "y"}
@@ -58,17 +58,19 @@ def alternativas_repetidas(q):
 
 
 # ---- (b)/(c) gabarito x explicação ---------------------------------------------------------------------------------------------------
-_REF_OK = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item|gabarito)\s*(?:correta\s*)?(?:[ée]\s*)?(?:a\s+)?(?:letra\s+)?\(?([A-D])\)?\b(?:\s*[ée]\s*a?\s*(?:correta|certa|verdadeira))", re.I)
-_CORRETA_LETRA = re.compile(r"(?:resposta|gabarito|alternativa|op[cç][aã]o)\s+(?:correta|certa)\s*(?:[ée]|:)?\s*(?:a\s+)?(?:alternativa\s+|letra\s+)?\(?([A-D])\)?(?![A-Za-zÀ-ÿ])", re.I)
-_LETRA_INCORRETA = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item)\s+\(?([A-D])\)?\s+(?:[ée]|est[aá]|fica|seria)?\s*(?:a\s+)?(?:incorreta|errada|falsa|inv[aá]lida)", re.I)
-_LETRA_CORRETA = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item)\s+\(?([A-D])\)?\s+(?:[ée]|est[aá])\s*(?:a\s+)?(?:correta|certa|verdadeira)", re.I)
-_PAREN_INC = re.compile(r"(?<![A-Za-z])\(([A-D])\)\s*(?:[ée]|est[aá])?\s*(?:incorreta|errada|falsa)", re.I)
+_REF_OK = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item|gabarito)\s*(?:correta\s*)?(?:[ée]\s*)?(?:a\s+)?(?:letra\s+)?\(?([A-E])\)?\b(?:\s*[ée]\s*a?\s*(?:correta|certa|verdadeira))", re.I)
+_CORRETA_LETRA = re.compile(r"(?:resposta|gabarito|alternativa|op[cç][aã]o)\s+(?:correta|certa)\s*(?:[ée]|:)?\s*(?:a\s+)?(?:alternativa\s+|letra\s+)?\(?([A-E])\)?(?![A-Za-zÀ-ÿ])", re.I)
+_LETRA_INCORRETA = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item)\s+\(?([A-E])\)?\s+(?:[ée]|est[aá]|fica|seria)?\s*(?:a\s+)?(?:incorreta|errada|falsa|inv[aá]lida)", re.I)
+_LETRA_CORRETA = re.compile(r"(?:alternativa|letra|op[cç][aã]o|item)\s+\(?([A-E])\)?\s+(?:[ée]|est[aá])\s*(?:a\s+)?(?:correta|certa|verdadeira)", re.I)
+_PAREN_INC = re.compile(r"(?<![A-Za-z])\(([A-E])\)\s*(?:[ée]|est[aá])?\s*(?:incorreta|errada|falsa)", re.I)
 
 
 def gabarito_vs_explicacao(q):
     out = []; e = q.get("explicacao") or ""; g = q["gabarito"]; L = LETRAS[g]
+    ok = set(LETRAS[:len(q.get("alternativas") or LETRAS[:4])])
     inc = {m.upper() for m in _LETRA_INCORRETA.findall(e)} | {m.upper() for m in _PAREN_INC.findall(e)}
     cor = {m.upper() for m in _LETRA_CORRETA.findall(e)} | {m.upper() for m in _CORRETA_LETRA.findall(e)}
+    inc &= ok; cor &= ok
     if L in inc and L not in cor:
         out.append(_f("explicacao_contradiz_gabarito", "alta", f"a explicação chama a alternativa {L} (gabarito) de incorreta"))
     outras = cor - {L}
@@ -172,17 +174,17 @@ def pistas_de_formato(q):
     alts = q["alternativas"]; g = q["gabarito"]; out = []; pistas = []
     for a in alts:
         if _TODAS.search(a): out.append(_f("todas_as_anteriores", "media", f"alternativa dependente de posição/outras: {a[:70]!r}")); break
-    L = [len(a) for a in alts]; outros = [L[i] for i in range(4) if i != g]; m = sum(outros) / 3
+    n = len(alts); L = [len(a) for a in alts]; outros = [L[i] for i in range(n) if i != g]; m = sum(outros) / (n - 1)
     if L[g] == max(L) and L.count(max(L)) == 1 and L[g] >= 1.35 * m and L[g] - max(outros) >= 12: pistas.append(f"correta {L[g]/m:.1f}x mais longa que a média das demais")
     ab = [len(_ABS.findall(a)) > 0 for a in alts]
-    if not ab[g] and sum(ab[i] for i in range(4) if i != g) >= 2: pistas.append("absolutos em >=2 distratores e na correta não")
+    if not ab[g] and sum(ab[i] for i in range(n) if i != g) >= 2: pistas.append("absolutos em >=2 distratores e na correta não")
     pf = [a.rstrip().endswith(".") for a in alts]
-    if pf[g] and not any(pf[i] for i in range(4) if i != g): pistas.append("só a correta termina com ponto final")
-    if (not pf[g]) and all(pf[i] for i in range(4) if i != g): pistas.append("só a correta sem ponto final")
+    if pf[g] and not any(pf[i] for i in range(n) if i != g): pistas.append("só a correta termina com ponto final")
+    if (not pf[g]) and all(pf[i] for i in range(n) if i != g): pistas.append("só a correta sem ponto final")
     pw = [(norm(a).split() or [""])[0] for a in alts]
-    if len({pw[i] for i in range(4) if i != g}) == 1 and pw[g] != pw[(g + 1) % 4] and len(pw[(g + 1) % 4]) > 2: pistas.append(f"paralelismo quebrado: distratores iniciam com {pw[(g+1)%4]!r}, correta com {pw[g]!r}")
+    if len({pw[i] for i in range(n) if i != g}) == 1 and pw[g] != pw[(g + 1) % n] and len(pw[(g + 1) % n]) > 2: pistas.append(f"paralelismo quebrado: distratores iniciam com {pw[(g+1)%n]!r}, correta com {pw[g]!r}")
     vg = [a.count(",") + a.count(";") for a in alts]
-    if vg[g] >= 2 and vg[g] == max(vg) and vg.count(max(vg)) == 1 and max(vg[i] for i in range(4) if i != g) == 0: pistas.append("só a correta tem vírgulas/enumeração")
+    if vg[g] >= 2 and vg[g] == max(vg) and vg.count(max(vg)) == 1 and max(vg[i] for i in range(n) if i != g) == 0: pistas.append("só a correta tem vírgulas/enumeração")
     if len(pistas) >= 2: out.append(_f("pista_de_formato", "baixa", "; ".join(pistas)))
     return out
 
@@ -229,7 +231,7 @@ def desatualizada(q):
 # ---- ambiguidade (sinais: duas alternativas muito próximas entre si e ambas longas) -----------------------------------------------
 def ambiguidade_possivel(q):
     alts = q["alternativas"]; g = q["gabarito"]; out = []
-    for i in range(4):
+    for i in range(len(alts)):
         if i == g: continue
         a, b = norm(alts[g]), norm(alts[i])
         if len(a) >= 40 and len(b) >= 40 and _nums(alts[g]) == _nums(alts[i]):
@@ -240,9 +242,9 @@ def ambiguidade_possivel(q):
 
 
 def avaliar(q):
-    """Todas as flags de conteúdo de uma questão (ordem estável). `q` precisa de enunciado, alternativas (4), gabarito, explicacao."""
+    """Todas as flags de conteúdo de uma questão (ordem estável). `q` precisa de enunciado, alternativas (4 ou 5), gabarito, explicacao."""
     alts = q.get("alternativas")
-    if not isinstance(alts, list) or len(alts) != 4 or not isinstance(q.get("gabarito"), int) or not 0 <= q["gabarito"] < 4: return []
+    if not isinstance(alts, list) or len(alts) not in (4, 5) or not isinstance(q.get("gabarito"), int) or not 0 <= q["gabarito"] < len(alts): return []
     f = []
     for fn in (alternativas_repetidas, gabarito_vs_explicacao, valor_correto_diverge, gabarito_lexical, explicacao_superficial, enunciado_incompleto, pistas_de_formato, desatualizada, ambiguidade_possivel):
         f += fn(q)

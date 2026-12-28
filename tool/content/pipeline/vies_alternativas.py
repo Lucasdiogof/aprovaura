@@ -29,22 +29,23 @@ def tem_unica_maior(vals):
 
 
 def medir(rows):
-    """Taxas por questão (4 alternativas) com base esperada sob ausência de viés."""
+    """Taxas por questão (4 ou 5 alternativas; a base esperada usa 1/n de cada questão) com base esperada sob ausência de viés."""
     r = collections.Counter(); r["n"] = 0
     for x in rows:
         alt, c = x["alt"], x["g"]
-        if len(alt) != 4: continue
+        k = len(alt)
+        if k not in (4, 5): continue
         r["n"] += 1; L = [len(a) for a in alt]; dist = [a for i, a in enumerate(alt) if i != c]
         for nome, vals in (("len", L), ("pal", [long_pal(a) for a in alt]), ("virg", [a.count(",") + a.count(";") for a in alt])):
-            r[f"base_{nome}"] += (1 / 4) if tem_unica_maior(vals) else 0  # P(correta = única maior) sob aleatoriedade
+            r[f"base_{nome}"] += (1 / k) if tem_unica_maior(vals) else 0  # P(correta = única maior) sob aleatoriedade
             r[f"obs_{nome}"] += 1 if unica_maior(vals, c) else 0
         enun = set(palavras(x["q"].get("enunciado", ""))); ov = [len(enun & set(palavras(a))) / (len(set(palavras(a))) or 1) for a in alt]
-        r["base_ov"] += (1 / 4) if tem_unica_maior(ov) else 0; r["obs_ov"] += 1 if unica_maior(ov, c) else 0
+        r["base_ov"] += (1 / k) if tem_unica_maior(ov) else 0; r["obs_ov"] += 1 if unica_maior(ov, c) else 0
         # absolutos/hedge/caricatura: taxa por alternativa, correta x distratores
         for chave, rx in (("abs", ABS), ("hedge", HEDGE), ("caric", CARIC)):
             r[f"{chave}_c"] += 1 if rx.search(alt[c]) else 0; r[f"{chave}_d"] += sum(1 for a in dist if rx.search(a))
         # abertura diferente: todos os distratores começam com a mesma palavra e a correta não (ou vice-versa)
-        ab = [(palavras(a) or [""])[0] for a in alt]; r["abert_dif"] += 1 if len({ab[i] for i in range(4) if i != c}) == 1 and ab[c] not in {ab[i] for i in range(4) if i != c} else 0
+        ab = [(palavras(a) or [""])[0] for a in alt]; r["abert_dif"] += 1 if len({ab[i] for i in range(k) if i != c}) == 1 and ab[c] not in {ab[i] for i in range(k) if i != c} else 0
     return r
 
 
@@ -101,15 +102,16 @@ def ranks_numericos(rows):
     """Por família geradora: distribuição do posto da correta na ordem numérica das alternativas (0=menor..3=maior). Posto fixo = pista que o embaralhamento NÃO remove."""
     g = collections.defaultdict(collections.Counter)
     for x in rows:
-        if not x["familia"] or len(x["alt"]) != 4: continue
+        k = len(x["alt"])
+        if not x["familia"] or k not in (4, 5): continue
         v = [valor(a) for a in x["alt"]]
-        if None in v or len(set(v)) < 4: continue
-        g[x["familia"]][sorted(v).index(v[x["g"]])] += 1
+        if None in v or len(set(v)) < k: continue
+        g[(x["familia"], k)][sorted(v).index(v[x["g"]])] += 1
     out = []
-    for f, c in g.items():
+    for (f, k), c in g.items():
         n = sum(c.values())
         if n < MIN_N: continue
-        chi = G.chi2(c); out.append((f, n, [c.get(i, 0) for i in range(4)], chi))
+        chi = G.chi2(c, k); out.append((f if k == 4 else f"{f} (5 alt.)", n, [c.get(i, 0) for i in range(k)], chi, k))
     return sorted(out, key=lambda t: -t[3])
 
 
@@ -121,16 +123,16 @@ def main():
          "*absolutos* = sempre/nunca/apenas/somente… (taxa por distrator × por correta); hedge, caricatura, enchimento repetido, estrutura e sobreposição com o enunciado. "
          "Alerta: n≥40, z>3,3 e efeito ≥ 8 p.p. **Não** se corrige igualando comprimentos nem acrescentando palavras inúteis: corrige-se a causa (template/protocolo).\n"]
     tot = medir(rows); n = tot["n"]; al = alertas(tot)
-    L.append(f"Questões analisadas (4 alternativas): **{n:,}**. Acervo: correta+longa {100 * tot['obs_len'] / n:.0f}% (esperado {100 * tot['base_len'] / n:.0f}%); correta+técnica {100 * tot['obs_pal'] / n:.0f}% (esperado {100 * tot['base_pal'] / n:.0f}%); alertas: {'; '.join(al) or '-'}.\n")
+    L.append(f"Questões analisadas (4 ou 5 alternativas): **{n:,}**. Acervo: correta+longa {100 * tot['obs_len'] / n:.0f}% (esperado {100 * tot['base_len'] / n:.0f}%); correta+técnica {100 * tot['obs_pal'] / n:.0f}% (esperado {100 * tot['base_pal'] / n:.0f}%); alertas: {'; '.join(al) or '-'}.\n")
     secoes = [("Legado × novas", lambda x: "legado" if x["raw"] else "novas", False), ("Origem", lambda x: x["origem"], False), ("Matéria (todas)", lambda x: x["materia"], False),
               ("Lote", lambda x: x["lote"], False), ("Família geradora (só com alerta)", lambda x: x["familia"] or None, True), ("Dificuldade", lambda x: x["dif"], False)]
     nal = 0
     for t, ch, so in secoes:
         sub = [x for x in rows if ch(x) is not None]; tb, na, _ = tabela(sub, ch, t, so); L += tb + [""]; nal += na; res[t] = na
-    rk = ranks_numericos(rows); ruins = [t for t in rk if t[3] > G.CHI_P001]
-    L.append("### Posto numérico da correta (famílias geradoras; menor→maior; χ² gl=3, p<0,001 = 16,3)\n"); L.append("| Família | n | menor | 2º | 3º | maior | χ² |\n|---|--:|--:|--:|--:|--:|--:|")
-    for f, n_, c, chi in ruins[:40]: L.append(f"| {f} | {n_} | " + " | ".join(f"{100 * k / n_:.0f}%" for k in c) + f" | {chi:.0f} |")
-    if not ruins: L.append("| (nenhuma com posto fixo) | - | - | - | - | - | - |")
+    rk = ranks_numericos(rows); ruins = [t for t in rk if t[3] > (G.CHI_P001 if t[4] == 4 else G.CHI_5[G.CHI_P001])]
+    L.append("### Posto numérico da correta (famílias geradoras; menor→maior; χ² p<0,001: 16,3 com 4 alternativas, 18,5 com 5)\n"); L.append("| Família | n | menor | 2º | 3º | 4º | maior | χ² |\n|---|--:|--:|--:|--:|--:|--:|--:|")
+    for f, n_, c, chi, k_ in ruins[:40]: L.append(f"| {f} | {n_} | " + " | ".join(f"{100 * v / n_:.0f}%" for v in c[:-1]) + (" | -" if k_ == 4 else "") + f" | {100 * c[-1] / n_:.0f}% | {chi:.0f} |")
+    if not ruins: L.append("| (nenhuma com posto fixo) | - | - | - | - | - | - | - |")
     L.append(f"\n{len(ruins)} de {len(rk)} famílias com posto numérico previsível (o embaralhamento corrige a letra, não o posto: corrigir no `distratores` da família).\n")
     ench = enchimento([x for x in rows if not x["raw"]]); L.append("### Enchimento repetido (sufixo de 5 palavras em ≥8 alternativas de questões diferentes; apenas questões novas)\n")
     L.append("| Sufixo | nos distratores | na correta |\n|---|--:|--:|")

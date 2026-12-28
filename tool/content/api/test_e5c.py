@@ -26,7 +26,7 @@ class QcE5c(unittest.TestCase):
 
     def test_medicina_enade_4_e_5_alternativas(self):
         self.assertEqual(erros(q(n=4)), [])
-        self.assertEqual(erros(q(n=5, gabarito=4)), [])
+        self.assertEqual(erros(q(n=5, gabarito=4, explicacao=EXP.replace("B) está correta", "E) está correta"))), [])
 
     def test_alternativas_fora_de_4_ou_5(self):
         self.assertIn("alternativas_nao_4_ou_5", erros(q(n=6)))

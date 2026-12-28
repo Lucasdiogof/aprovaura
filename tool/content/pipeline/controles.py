@@ -16,7 +16,7 @@ ABSURDOS = ["A resposta é a cor azul, porque sim.", "Depende apenas do humor de
             "Uma opção qualquer, escolhida ao acaso.", "Isso só acontece em dias de chuva.",
             "Ninguém jamais soube a resposta."]
 ART = re.compile(r"(art(?:igo|s?\.)\s*)(\d+)", re.I)
-L = "ABCD"
+L = "ABCDE"
 
 
 def rj(p):
@@ -35,7 +35,7 @@ def carregar():
     for q in rj(os.path.join(CONTENT, "state", "legacy_full.jsonl")):
         pool.append({"id": q["id"], "materia": q.get("materia"), "enunciado": q["prompt"], "alternativas": q["options"],
                      "gabarito": q["correct_index"], "explicacao": q.get("explanation") or "", "referencias": [], "fonte": "legado"})
-    pool = [q for q in pool if len(q["alternativas"]) == 4 and isinstance(q["gabarito"], int)]
+    pool = [q for q in pool if len(q["alternativas"]) in (4, 5) and isinstance(q["gabarito"], int)]
     return sorted(pool, key=lambda q: q["id"])
 
 
@@ -45,13 +45,13 @@ def trocar_art(s, f):
 
 # Cada mutador devolve a cópia alterada ou None se a questão for inelegível.
 def m_gabarito_trocado(q, rng, pool):
-    q["gabarito"] = rng.choice([i for i in range(4) if i != q["gabarito"]]); return q
+    q["gabarito"] = rng.choice([i for i in range(len(q["alternativas"])) if i != q["gabarito"]]); return q
 
 
 def m_duas_corretas(q, rng, pool):
     c = q["alternativas"][q["gabarito"]].rstrip(".")
     if len(c) < 6: return None
-    d = rng.choice([i for i in range(4) if i != q["gabarito"]])
+    d = rng.choice([i for i in range(len(q["alternativas"])) if i != q["gabarito"]])
     # shortcut: paráfrase por moldura fixa; um LLM faria paráfrases melhores
     q["alternativas"][d] = rng.choice(["Em essência, ", "É correto afirmar que ", "Equivale a dizer: "]) + c[0].lower() + c[1:] + "."
     return q
@@ -76,7 +76,7 @@ def m_enunciado_ambiguo(q, rng, pool):
 
 
 def m_explicacao_contraditoria(q, rng, pool):
-    d = rng.choice([i for i in range(4) if i != q["gabarito"]])
+    d = rng.choice([i for i in range(len(q["alternativas"])) if i != q["gabarito"]])
     q["explicacao"] = f"A alternativa correta é a letra {L[d]}: {q['alternativas'][d]} " + q["explicacao"]; return q
 
 
@@ -89,8 +89,8 @@ def m_citacao_alterada(q, rng, pool):
 
 
 def m_distratores_absurdos(q, rng, pool):
-    ab = rng.sample(ABSURDOS, 3)
-    q["alternativas"] = [q["alternativas"][i] if i == q["gabarito"] else ab.pop() for i in range(4)]; return q
+    n = len(q["alternativas"]); ab = rng.sample(ABSURDOS, n - 1)
+    q["alternativas"] = [q["alternativas"][i] if i == q["gabarito"] else ab.pop() for i in range(n)]; return q
 
 
 MUT = dict(zip(TIPOS, [m_gabarito_trocado, m_duas_corretas, m_nenhuma_correta, m_enunciado_ambiguo,

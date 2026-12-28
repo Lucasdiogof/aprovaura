@@ -80,7 +80,7 @@ def preparar():
         for x in xs:
             md += [f"## {x['id']} · {x['materia']} / {x['topico']} · prioridade {x['prioridade']} · {x['dificuldade']}", "", "**Motivo da exigência:** " + "; ".join(x["motivo_exigencia"]),
                    "**Dispositivos:** " + (", ".join(f"{r.get('citacao')} [{r.get('fonte')}]" for r in x["dispositivos"]) or "(sem referência registrada)"), "", x["enunciado"], ""]
-            md += [f"{'ABCD'[i]}) {a}" for i, a in enumerate(x["alternativas"])] + ["", f"**Gabarito:** {'ABCD'[x['gabarito']]}", "", "**Explicação:** " + (x["explicacao"] or ""), "",
+            md += [f"{'ABCDE'[i]}) {a}" for i, a in enumerate(x["alternativas"])] + ["", f"**Gabarito:** {'ABCDE'[x['gabarito']]}", "", "**Explicação:** " + (x["explicacao"] or ""), "",
                    f"**Parecer IA:** {(x['pareceres_anteriores']['revisao_pedagogica_ia'] or {}).get('parecer')} · cega: {x['pareceres_anteriores']['resolucao_cega'].get('resposta')} · versões anteriores: {len(x['historico_versoes'])}", "", "---", ""]
         open(os.path.join(RAIZ, "export", esp + ".md"), "w", encoding="utf-8", newline="\n").write("\n".join(md))
     rel = ["# Fila de revisão humana especializada", "", f"Gerada em {time.strftime('%Y-%m-%d')} por `revisao_humana.py preparar` (fonte: contagem canônica). **Nenhuma questão aqui foi aprovada por humano; nada publicado.**", "",

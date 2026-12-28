@@ -31,6 +31,7 @@ def carregar_catalogo():
     except OSError: return {}
 
 
+NORMATIVAS_LEGADO, ESPECIALISTA_LEGADO, MUTAVEIS_LEGADO = frozenset(NORMATIVAS), frozenset(ESPECIALISTA), frozenset(MUTAVEIS)  # antes do catálogo: referência para auditar o impacto
 # Disciplinas só do catálogo (as 38 sem `esp-*` nem matriz em curriculum.json) entram nas mesmas regras de rigor das existentes:
 # módulo normativo => referência verificável, data e revisão humana; saúde => data de referência e revisão humana por conselho profissional.
 for _c, _d in carregar_catalogo().items():
