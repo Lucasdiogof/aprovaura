@@ -126,8 +126,9 @@ Contagem final: 92 → **21** arquivos de agente (82 `esp-*` saem; entram 9 `aur
 | E5c | `qc.py` aceita as 120 disciplinas, `enade`, 4 ou 5 alternativas e `preserve_option_order`; `SCHEMA.md` alinhado; `revisao_enade` no orquestrador; relatório em `docs/content/agentes/PILOTO_E5C.md` | feito (sem lote real) | commit "E5c" |
 | E5d | métricas/viés/qualidade/controles com 4 ou 5 alternativas e auditoria do impacto das 38 disciplinas nos conjuntos NORMATIVAS/ESPECIALISTA/MUTAVEIS; relatório em `docs/content/agentes/PILOTO_E5D.md` | feito (sem lote real) | commit "E5d" |
 | E5e | `traduzir.py` e `vies.py` com 4 ou 5 alternativas e `preserve_option_order`; relatório em `docs/content/agentes/PILOTO_E5E.md` | feito | commit "E5e" |
-| E5f | **Nova**: lote real pequeno medicina/ENADE (exige `orq/AUTORIZADO`) e matriz de tópicos das 38 novas | pendente | —
-| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5f, de um lote real validado e da autorização do dono | — |
+| E5f | verificador de prontidão do lote (`prontidao_lote.py`), foto local de tópicos das 38 novas e veredito em `docs/content/agentes/PILOTO_E5F.md` | feito (lote real NÃO executado: faltam tópicos de medicina e o OK do dono) | commit "E5f" |
+| E5g | **Nova**: lote real de 5 questões medicina/ENADE, depois da matriz de tópicos de medicina e do OK do dono | pendente | —
+| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5g, de um lote real validado e da autorização do dono | — |
 | E7 | Fechamento: rodar o conjunto e atualizar `docs/content/agentes/` | pendente | — |
 
 Contagem de agentes: hoje 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). Depois de E6: 21.
