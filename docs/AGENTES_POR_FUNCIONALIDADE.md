@@ -128,8 +128,9 @@ Contagem final: 92 → **21** arquivos de agente (82 `esp-*` saem; entram 9 `aur
 | E5e | `traduzir.py` e `vies.py` com 4 ou 5 alternativas e `preserve_option_order`; relatório em `docs/content/agentes/PILOTO_E5E.md` | feito | commit "E5e" |
 | E5f | verificador de prontidão do lote (`prontidao_lote.py`), foto local de tópicos das 38 novas e veredito em `docs/content/agentes/PILOTO_E5F.md` | feito (lote real NÃO executado: faltam tópicos de medicina e o OK do dono) | commit "E5f" |
 | E5g | leitura única e autorizada dos tópicos de medicina (8 nós), ligada a `qc`, `ctx` e `prontidao_lote`; relatório em `docs/content/agentes/PILOTO_E5G.md` | feito (lote real NÃO executado: falta só o OK de gasto; achado: nós de medicina sem vínculo com `enade`) | commit "E5g" |
-| E5h | **Nova**: lote real de 5 questões medicina/ENADE, depois do OK de gasto do dono e da decisão sobre o vínculo dos nós com `enade` | pendente | —
-| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5h, de um lote real validado e da autorização do dono | — |
+| E5h | piloto isolado de 5 questões medicina/ENADE (`lote-9010`, modo assinatura, US$ 0 de API) e migration + rollback + checkup do vínculo ENADE dos nós de medicina (não aplicada); relatório em `docs/content/agentes/PILOTO_E5H.md` | feito (3 aprovadas aguardam revisão humana; 2 a reescrever) | commit "E5h" |
+| E5i | **Nova**: revisão humana de saúde das 3 aprovadas, reescrita das 2 ajustes, decisão do dono sobre aplicar a migration do vínculo ENADE | pendente | —
+| E6 | **Aposentar os 82 `esp-*`** (`gen_agents.py` deixa de gerar; `auditoria_agentes.py`/`test_agents.py` exigem "todo código do catálogo está em `disciplinas.json`"; `coordenador-pedagogico` troca `Agent(esp-*, …)` por `aura-conteudo`; regerar `INDICE_AGENTES.md`; `git rm`) | **bloqueada**: precisa de E5i (lote real validado por humano) e da autorização do dono | — |
 | E7 | Fechamento: rodar o conjunto e atualizar `docs/content/agentes/` | pendente | — |
 
 Contagem de agentes: hoje 92 + `aura-conteudo`, `revisor-enade` e 9 `aura-*` = 103 (convivência). Depois de E6: 21.

@@ -1,0 +1,473 @@
+{
+ "atualizado_em": "2026-12-28T18:12:06",
+ "tarefas": [
+  {
+   "agente": "aura-conteudo",
+   "area": "medicina",
+   "categoria": "enade",
+   "checkpoint": {
+    "em": "2026-12-28T18:08:54",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.415,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:06:21",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-12-28T18:08:54",
+     "evento": "entregue",
+     "linhas": 5,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-12-28T18:08:54",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "9010-med-prod",
+   "lote": "lote-9010",
+   "materia": "medicina",
+   "modo": "assinatura",
+   "objetivo": "5 questões inéditas de medicina/ENADE (piloto E5h; categoria enade; tópicos só os 8 de topicos_servidor.json; 4 ou 5 alternativas; sem promover)",
+   "orcamento_usd": 0.5,
+   "prioridade": 1,
+   "qtd": 5,
+   "saidas": [
+    "tool/content/batches/lote-9010/autoria/medicina.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-12-28T18:08:54",
+    "linhas": 5,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:08:54",
+    "rc": 0,
+    "saida": "AVISO preflight: sandbox (Docker) indisponível; questões novas ficam em 'bloqueado_infra' (nada é rejeitado por isso)\ningest: 5 novas, 0 alteradas; total 5\nretomar-infra: sandbox ainda indisponível; 5 questões preservadas em 'bloqueado_infra'\nestados: {'bloqueado_infra': 5}\n  medicina: bloqueado_infra=5\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-med-prod"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:08:54",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-ingest",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "ingest",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 1,
+   "tipo": "ingest",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:09:40",
+    "rc": 0,
+    "saida": "dedupe: 0 duplicatas rejeitadas (nada foi apagado do acervo)\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-ingest"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:09:02",
+     "modo": "local",
+     "ok": true
+    },
+    {
+     "em": "2026-12-28T18:09:40",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-dedupe",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "dedupe",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 2,
+   "tipo": "dedupe",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:09:40",
+    "rc": 0,
+    "saida": "blind-export: {'medicina': 5}\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-dedupe"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:09:02",
+     "modo": "local",
+     "ok": true
+    },
+    {
+     "em": "2026-12-28T18:09:40",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-blind",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "blind_export",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 2,
+   "tipo": "blind_export",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "medicina",
+   "checkpoint": {
+    "em": "2026-12-28T18:10:50",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-9010/resolucao/medicina_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.056,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:09:44",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-12-28T18:10:50",
+     "evento": "entregue",
+     "linhas": 5,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-12-28T18:09:06",
+     "nota": "nenhuma questão elegível em medicina (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-12-28T18:10:50",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "9010-med-cega",
+   "lote": "lote-9010",
+   "materia": "medicina",
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente 5 questões de medicina",
+   "orcamento_usd": 0.5,
+   "prioridade": 1,
+   "qtd": 5,
+   "saidas": [
+    "tool/content/batches/lote-9010/resolucao/medicina_9010c_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-12-28T18:10:50",
+    "linhas": 5,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:10:51",
+    "rc": 0,
+    "saida": "ingest-resolution: 5 concordam, 0 rejeitadas, 0 sem evidência suficiente (permanecem em revisão; ver *_reabrir.jsonl)\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-med-cega"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:10:51",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-ingres",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "ingest_resolution",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 1,
+   "tipo": "ingest_resolution",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-enade",
+   "area": "medicina",
+   "checkpoint": {
+    "em": "2026-12-28T18:12:05",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-9010/autoria/medicina.jsonl",
+    "tool/content/batches/lote-9010/estado/questoes.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.158,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:10:54",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-12-28T18:12:05",
+     "evento": "entregue",
+     "linhas": 5,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-12-28T18:12:05",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "9010-med-rev",
+   "lote": "lote-9010",
+   "materia": "medicina",
+   "modo": "assinatura",
+   "objetivo": "revisão ENADE independente de medicina",
+   "orcamento_usd": 0.5,
+   "prioridade": 1,
+   "qtd": 5,
+   "saidas": [
+    "tool/content/batches/lote-9010/revisao/medicina_9010r_revisao.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "revisao_enade",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-12-28T18:12:05",
+    "linhas": 5,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:12:05",
+    "rc": 0,
+    "saida": "ingest-review: {'rejeitada': 2, 'especialista': 3}\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-med-rev"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:12:05",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-ingrev",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "ingest_review",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 1,
+   "tipo": "ingest_review",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": {
+    "em": "2026-12-28T18:12:06",
+    "rc": 0,
+    "saida": "report: docs/content/COBERTURA.md\n"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "9010-ingrev"
+   ],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-12-28T18:12:06",
+     "modo": "local",
+     "ok": true
+    }
+   ],
+   "id": "9010-rel",
+   "lote": "lote-9010",
+   "materia": null,
+   "objetivo": "relatorio",
+   "orcamento_usd": 0.0,
+   "prioridade": 1,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 1,
+   "tipo": "relatorio",
+   "validacao": null
+  }
+ ]
+}

@@ -1,15 +1,15 @@
 # Cobertura do acervo (atualizável)
 
-Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planejado ≠ concluído**: só `publicavel` conta como aprovada; nada foi publicado a usuários.
+Gerado por `python tool/content/pipeline/run.py report` em 2026-12-28. **Planejado ≠ concluído**: só `publicavel` conta como aprovada; nada foi publicado a usuários.
 
 ## Totais únicos
 
 - Acervo ativo hoje (produção, 2026-11-27): **2609** questões (legado; sem classificação por categoria; origem 'legado não registrado').
-- Questões novas produzidas nos lotes: **19186** (únicas por id).
+- Questões novas produzidas nos lotes: **19191** (únicas por id).
 - Aprovadas e publicáveis (todos os gates, ficam em staging): **7142**.
-- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **944**.
-- Rejeitadas: **10214** · em andamento (rascunho/aguardando/em revisão): **106** · desatualizadas: 780.
-- Total único potencial no catálogo se tudo for autorizado: 2609 + 7142 (+ 944 após revisão humana).
+- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **947**.
+- Rejeitadas: **10216** · em andamento (rascunho/aguardando/em revisão): **106** · desatualizadas: 780.
+- Total único potencial no catálogo se tudo for autorizado: 2609 + 7142 (+ 947 após revisão humana).
 
 ## Por matéria (novas, estado atual)
 
@@ -83,6 +83,7 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | marketing | 58 | 0 | 31 | 11 |
 | matematica | 691 | 0 | 758 | 31 |
 | matematica_financeira | 223 | 0 | 882 | 30 |
+| medicina | 0 | 3 | 2 | 0 |
 | pedagogia | 93 | 0 | 29 | 0 |
 | politica_comparada | 71 | 0 | 28 | 1 |
 | politicas_publicas | 87 | 0 | 32 | 0 |
@@ -106,13 +107,14 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | enem | 2974 | 44 |
 | vestibular | 3072 | 0 |
 | concurso | 5218 | 944 |
+| enade | 0 | 3 |
 
 ## Por dificuldade (publicável + espec. pendente)
 
 | Dificuldade | n |
 |---|---:|
 | facil | 2611 |
-| medio | 4750 |
+| medio | 4753 |
 | dificil | 725 |
 
 ## Por origem
@@ -120,16 +122,17 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | Origem | n |
 |---|---:|
 | legado_nao_registrado | 2609 |
-| autoral | 17129 |
+| autoral | 17134 |
 | autoral_baseada_em_referencias | 2038 |
 | oficial_autorizada | 0 |
+| licenciada_aberta | 0 |
 
 ## Motivos de rejeição (etapa)
 
 | Etapa | n |
 |---|---:|
 | deduplicacao | 7268 |
-| revisao_pedagogica | 1627 |
+| revisao_pedagogica | 1629 |
 | validacao_estrutural | 974 |
 | verificacao_fontes | 228 |
 | resolucao_independente | 117 |

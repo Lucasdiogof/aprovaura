@@ -46,6 +46,10 @@ def fontes():
     return f
 
 
+try: CATALOGO = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "curriculum", "disciplinas.json"), encoding="utf-8"))["disciplinas"])
+except OSError: CATALOGO = set()
+
+
 def mapa(f=None):
     f = f or fontes(); tem = {os.path.basename(p)[4:-3] for p in glob.glob(os.path.join(AG, "esp-*.md"))}
     todas = set().union(*[v for k, v in f.items() if k != "_assoc"])
@@ -53,6 +57,7 @@ def mapa(f=None):
     for s in sorted(todas):
         if s in tem: m[s] = f"esp-{s}"
         elif AGRUPAMENTOS_AUTORIZADOS.get(s) in tem and f["_assoc"].get(s) == AGRUPAMENTOS_AUTORIZADOS[s]: m[s] = f"esp-{f['_assoc'][s]}"  # associação explícita
+        elif s in CATALOGO and os.path.exists(os.path.join(AG, "aura-conteudo.md")): m[s] = "aura-conteudo"  # disciplina só do catálogo (E5h): coberta pelo agente único
         else: falta.append(s)
     return m, falta, f, tem
 
