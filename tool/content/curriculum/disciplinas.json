@@ -1,0 +1,1359 @@
+{
+ "gerado_de": "supabase/migrations/20270120000200_f14_catalog_subjects.sql + especializacoes.py + categorias_snapshot.json",
+ "disciplinas": {
+  "matematica": {
+   "nome": "Matemática",
+   "area": "matematica_raciocinio",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Álgebra, funções, geometria, trigonometria, probabilidade. Resolução independente computacional (sympy), arredondamentos explícitos, domínio das funções, uma única resposta; dificuldade coerente (não rotular 'difícil' o que é aplicação direta).",
+   "origem_cuidados": "especializacoes"
+  },
+  "geografia": {
+   "nome": "Geografia",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Território, climas, biomas, hidrografia, relevo, geopolítica, demografia; nós de mapa interativo têm 1.499 regiões (não confundir com lacuna de questão). Dados IBGE exigem fonte e data; sem figuras.",
+   "origem_cuidados": "especializacoes"
+  },
+  "historia": {
+   "nome": "História",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Cronologia, contextualização, historiografia e fontes históricas; Brasil e geral. Datas e nomes conferidos; evite anacronismo; atente a visões historiográficas em disputa (questão deve ter uma resposta defensável).",
+   "origem_cuidados": "especializacoes"
+  },
+  "portugues": {
+   "nome": "Português",
+   "area": "portugues_idiomas",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "texto",
+   "cuidados": "Gramática normativa (concordância, regência, crase, pontuação, colocação), interpretação, coesão/coerência, semântica e ambiguidades. Cuidado com questões em que duas alternativas são defensáveis pela gramática tradicional e pelo uso; o acervo atual tem 227 explicações curtas e viés de resposta mais longa — priorize revisão de distratores e explicações.",
+   "origem_cuidados": "especializacoes"
+  },
+  "biologia": {
+   "nome": "Biologia",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Citologia, genética, ecologia, evolução, fisiologia, taxonomia. Precisão científica e nomenclatura; genética/probabilidade com `verificacao`; evitar afirmações absolutas falsas ('sempre', 'nunca').",
+   "origem_cuidados": "especializacoes"
+  },
+  "fisica": {
+   "nome": "Física",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Cinemática, dinâmica, energia, termologia, ondas, óptica, eletricidade. Unidades SI, coerência dimensional, constantes explícitas (g, c), fenômeno correto; toda conta com `verificacao`.",
+   "origem_cuidados": "especializacoes"
+  },
+  "quimica": {
+   "nome": "Química",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Estequiometria, balanceamento, soluções, equilíbrio, termoquímica, orgânica, nomenclatura IUPAC. Massas molares explícitas, balanceamento conferido por código, nomenclatura validada; evitar valores tabelados divergentes entre fontes.",
+   "origem_cuidados": "especializacoes"
+  },
+  "filosofia": {
+   "nome": "Filosofia",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Filósofos, escolas, conceitos, lógica e ética. Atribuição correta de ideias; evitar paráfrases ambíguas de autores; definir o conceito no enunciado.",
+   "origem_cuidados": "especializacoes"
+  },
+  "sociologia": {
+   "nome": "Sociologia",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Clássicos (Durkheim, Weber, Marx), cultura, estratificação, instituições, movimentos sociais. Precisão na teoria atribuída a cada autor; dados sociais com fonte e data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "literatura": {
+   "nome": "Literatura",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso"
+   ],
+   "modulo_validacao": "texto",
+   "cuidados": "Escolas literárias brasileiras e portuguesas, autores, obras, figuras de linguagem, versificação. Atribuição correta de obra/autor/período; evitar fragmentos protegidos (use trechos de domínio público ou texto autoral descritivo).",
+   "origem_cuidados": "especializacoes"
+  },
+  "ingles": {
+   "nome": "Inglês",
+   "area": "portugues_idiomas",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "texto",
+   "cuidados": "Interpretação de textos em inglês, vocabulário em contexto, tempos verbais, phrasal verbs. Textos originais curtos; enunciado em inglês, explicação em pt-BR; não traduzir para avaliar a língua.",
+   "origem_cuidados": "especializacoes"
+  },
+  "espanhol": {
+   "nome": "Espanhol",
+   "area": "portugues_idiomas",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso"
+   ],
+   "modulo_validacao": "texto",
+   "cuidados": "Interpretação em espanhol, falsos amigos, perífrases, verbos, usos regionais. Textos autorais; enunciado em espanhol, explicação em pt-BR; cuidado com variantes (Espanha/América).",
+   "origem_cuidados": "especializacoes"
+  },
+  "artes": {
+   "nome": "Artes",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Linguagens artísticas, movimentos, artistas, arte brasileira e contemporânea. Atribuição precisa de obra/artista/período; sem depender de imagem (o app não usa figuras).",
+   "origem_cuidados": "especializacoes"
+  },
+  "educacao_fisica": {
+   "nome": "Educação Física",
+   "area": "educacao",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Esportes, ginástica, dança, jogos, lutas, saúde e corpo. Regras esportivas mudam: registre `data_referencia` para regras oficiais; evite números de recordes.",
+   "origem_cuidados": "especializacoes"
+  },
+  "atualidades": {
+   "nome": "Atualidades",
+   "area": "gerais",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Dossiês por área (Brasil, Mundo, Economia, Ciência, Meio ambiente, Saúde, Sociedade). Todo fato com `data_referencia` e expiração curta (180 dias); preferir fatos estruturais; fonte oficial para números; atualidades vencidas viram `desatualizada`.",
+   "origem_cuidados": "especializacoes"
+  },
+  "redacao": {
+   "nome": "Redação",
+   "area": "portugues_idiomas",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso"
+   ],
+   "modulo_validacao": "texto",
+   "cuidados": "Propostas de redação por modalidade (ENEM dissertativo-argumentativo, vestibular por gênero, concurso discursiva/parecer/ofício). Critérios próprios por modalidade; as 5 competências do ENEM só na modalidade ENEM; textos de apoio autorais ou licenciados; sem dados inventados apresentados como reais.",
+   "origem_cuidados": "especializacoes"
+  },
+  "afo": {
+   "nome": "Administração Financeira e Orçamentária",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Lei 4.320/64, LRF (LC 101/2000), CF arts. 165-169, PPA/LDO/LOA, receitas/despesas, créditos. Limites e prazos conferidos no texto vigente; Direito Financeiro tem especialista próprio (esp-dir_financeiro); aqui só orçamento e finanças públicas (AFO).",
+   "origem_cuidados": "especializacoes"
+  },
+  "adm_geral": {
+   "nome": "Administração Geral",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Teorias da administração, funções, estrutura, liderança, cultura. Atribuição correta autor/teoria; evitar modismos sem base; conceitos estáveis.",
+   "origem_cuidados": "especializacoes"
+  },
+  "adm_publica": {
+   "nome": "Administração Pública",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Modelos de gestão, reforma gerencial (1995), governança, transparência. Distinguir modelos; conferir marcos legais citados.",
+   "origem_cuidados": "especializacoes"
+  },
+  "adm_materiais": {
+   "nome": "Administração de Materiais",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Curva ABC, lote econômico, ponto de pedido, estoque de segurança, patrimônio. Fórmulas validadas por código; unidades explícitas.",
+   "origem_cuidados": "especializacoes"
+  },
+  "agronomia": {
+   "nome": "Agronomia",
+   "area": "agrarias_ambientais",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos técnicos de fonte oficial (Embrapa, MAPA, órgãos ambientais); legislação ambiental com data_referencia; cálculos com verificacao.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "arquitetura_computadores": {
+   "nome": "Arquitetura de Computadores",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Numeração e conversão de bases, CPU, memória, E/S. Conversões e desempenho validados por código.",
+   "origem_cuidados": "especializacoes"
+  },
+  "arquitetura": {
+   "nome": "Arquitetura e Urbanismo",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "arquivologia": {
+   "nome": "Arquivologia",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Princípios, gestão documental, três idades, classificação, Lei 8.159/91, conceitos CONARQ. Terminologia arquivística exata.",
+   "origem_cuidados": "especializacoes"
+  },
+  "auditoria": {
+   "nome": "Auditoria",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Auditoria governamental/independente, risco, materialidade, evidências, relatórios, controles internos. Terminologia de normas (NBC TA/INTOSAI) como referência, sem reproduzir texto.",
+   "origem_cuidados": "especializacoes"
+  },
+  "banco_dados": {
+   "nome": "Banco de Dados",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Modelagem ER, SQL, normalização, transações, índices, NoSQL. Toda consulta SQL executada em sqlite3 em memória para validar a resposta; dialetos explícitos.",
+   "origem_cuidados": "especializacoes"
+  },
+  "biblioteconomia": {
+   "nome": "Biblioteconomia",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "biomedicina": {
+   "nome": "Biomedicina e Análises Clínicas",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "politica_comparada": {
+   "nome": "Ciência Política",
+   "area": "gerais",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Ciência política e política comparada: Estado, regimes, partidos, eleições, mídia/opinião, grupos de interesse e instituições dos EUA (federalismo, Congresso, Presidência, tribunais, direitos civis). Sempre identificar o país; NÃO confundir com dir_constitucional brasileiro; dados eleitorais com ano-base.",
+   "origem_cuidados": "especializacoes"
+  },
+  "ciencia_dados_ia": {
+   "nome": "Ciência de Dados e IA",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Mineração, aprendizado de máquina, métricas, ética em IA. Métricas (precisão/recall) validadas por código; sem hype nem afirmações não verificáveis.",
+   "origem_cuidados": "especializacoes"
+  },
+  "computacao_nuvem": {
+   "nome": "Computação em Nuvem",
+   "area": "tecnologia",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "IaaS/PaaS/SaaS, virtualização, contêineres; NIST SP 800-145 como referência. Evitar serviços/produtos de fornecedor específico.",
+   "origem_cuidados": "especializacoes"
+  },
+  "comunicacao": {
+   "nome": "Comunicação Social",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "comercio_exterior": {
+   "nome": "Comércio Exterior",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "conhecimentos_bancarios": {
+   "nome": "Conhecimentos Bancários",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "SFN, CMN/BCB, produtos, mercado de capitais e câmbio, PLD/FT. Normas do BCB mudam (resoluções): `data_referencia`; sem taxas atuais sem fonte; sem recomendação de produto.",
+   "origem_cuidados": "especializacoes"
+  },
+  "seguros": {
+   "nome": "Conhecimentos de Seguros",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Cálculos atuariais/financeiros com verificacao; premissas e taxas hipotéticas declaradas; normas SUSEP citadas com número e data.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "contabilidade_geral": {
+   "nome": "Contabilidade Geral",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Equação patrimonial, débito/crédito, estoques, depreciação, demonstrações, análise. Lançamentos e índices validados por código; normas CPC/IFRS só como referência (sem reproduzir texto).",
+   "origem_cuidados": "especializacoes"
+  },
+  "contabilidade_publica": {
+   "nome": "Contabilidade Pública",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "MCASP/NBC TSP, regimes orçamentário e patrimonial, VPA/VPD, demonstrações. Normas mudam por edição do MCASP: registrar edição e data; classificações validadas.",
+   "origem_cuidados": "especializacoes"
+  },
+  "contabilidade_custos": {
+   "nome": "Contabilidade de Custos",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Classificação de custos, absorção/variável, ponto de equilíbrio, ABC, custo-padrão. Todos os cálculos validados por código.",
+   "origem_cuidados": "especializacoes"
+  },
+  "criminologia": {
+   "nome": "Criminologia",
+   "area": "direito",
+   "categorias": [
+    "vestibular",
+    "concurso"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Escolas criminológicas, teorias do desvio (anomia, associação diferencial, rotulação), vitimologia, prevenção e política criminal. Matéria ATIVA: atribuir teorias a autores só com fonte; sem doutrina inventada; indicadores só com ano-base (Atlas da Violência/Anuário FBSP no cache); tópicos em `ctx.py criminologia`.",
+   "origem_cuidados": "especializacoes"
+  },
+  "didatica": {
+   "nome": "Didática",
+   "area": "educacao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Planejamento, métodos, recursos, mediação. Terminologia precisa; evitar generalizações sem base.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_administrativo": {
+   "nome": "Direito Administrativo",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Princípios, atos, poderes, serviços, agentes, responsabilidade, improbidade (Lei 8.429 com redação da Lei 14.230/2021), processo (Lei 9.784). Distinguir Lei 8.112 federal de estatutos locais.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_agrario": {
+   "nome": "Direito Agrário",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "dir_ambiental": {
+   "nome": "Direito Ambiental",
+   "area": "direito",
+   "categorias": [
+    "enem",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CF art. 225, Lei 6.938, licenciamento, áreas protegidas. Legislação ambiental muda (licenciamento): conferir vigência e diferenciar normas federais/estaduais.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_civil": {
+   "nome": "Direito Civil",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CC/2002: parte geral, obrigações, contratos, responsabilidade, coisas, família, sucessões. Prazos prescricionais/decadenciais e alterações posteriores conferidos; distinguir CC de legislação esparsa.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_constitucional": {
+   "nome": "Direito Constitucional",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CF/88: princípios, direitos e garantias, organização, controle de constitucionalidade. Texto vigente com emendas; jurisprudência do STF só se conferida no portal oficial (número, data, vigência/cancelamento).",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_digital": {
+   "nome": "Direito Digital",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "dir_economico": {
+   "nome": "Direito Econômico",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "dir_eleitoral": {
+   "nome": "Direito Eleitoral",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Código Eleitoral, Lei das Eleições, partidos, inelegibilidades (LC 64/90). Resoluções do TSE mudam a cada eleição: registrar data e edição; evitar prazos de calendário específico.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_empresarial": {
+   "nome": "Direito Empresarial",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CC (empresa), sociedades, títulos de crédito, recuperação e falência (Lei 11.101 com alterações). Conferir redação vigente.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_financeiro": {
+   "nome": "Direito Financeiro",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Direito Financeiro: CF arts. 163-169 (normas gerais, orçamentos, tributação x finanças), Lei 4.320/64 (aspectos jurídicos), LRF (LC 101/2000: responsabilidade fiscal, limites, transparência), Lei 10.180/2001 e controle. Separado de AFO: foco jurídico-normativo. Conferir texto vigente; sem números de limites sem artigo.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_internacional_publico": {
+   "nome": "Direito Internacional Público",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Fontes, tratados (Convenção de Viena), sujeitos, responsabilidade. Citar tratado e artigo; sem tradução que altere o sentido.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_militar": {
+   "nome": "Direito Militar",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Direito Penal Militar e Processual Penal Militar (CPM e CPPM), hierarquia e disciplina, estatutos e regulamentos disciplinares por ente (federal, PM/CBM estaduais). Matéria ATIVA (base federal: CF, CPM, CPPM, Lei 6.880/80); normas estaduais de PM/CBM só com dossiê de fontes por ente e `data_referencia`. Preflight de fontes obrigatório; topicos em `ctx.py dir_militar`.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_notarial_registral": {
+   "nome": "Direito Notarial e Registral",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "dir_penal": {
+   "nome": "Direito Penal",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Parte geral e especial do CP; alterações legislativas frequentes (conferir redação vigente de cada tipo/pena); evitar jurisprudência não conferida; distinguir doutrina majoritária de texto legal.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_previdenciario": {
+   "nome": "Direito Previdenciário",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Seguridade, RGPS, benefícios, custeio, RPPS. EC 103/2019 alterou regras: conferir regras de transição e valores; evitar valores monetários sem data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_proc_civil": {
+   "nome": "Direito Processual Civil",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CPC/2015: prazos (dias úteis), tutelas, recursos, execução. Conferir redações alteradas; prazos em dias úteis explícitos no enunciado.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_proc_penal": {
+   "nome": "Direito Processual Penal",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CPP: inquérito, ação, provas, prisões, nulidades, recursos. Atenção ao pacote anticrime (Lei 13.964/2019: dispositivos suspensos/alterados) — conferir vigência artigo a artigo.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_proc_trabalho": {
+   "nome": "Direito Processual do Trabalho",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CLT processual, competência da Justiça do Trabalho, recursos, execução. Prazos e procedimentos conferidos na redação vigente.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_tributario": {
+   "nome": "Direito Tributário",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CF + CTN: limitações, competência, obrigação, crédito, impostos. Alíquotas e regras de tributos mudam (reforma tributária): `data_referencia` obrigatória; evitar números de alíquota sem fonte.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_consumidor": {
+   "nome": "Direito do Consumidor",
+   "area": "direito",
+   "categorias": [
+    "enem",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CDC (Lei 8.078/90): relação de consumo, responsabilidade, práticas abusivas. Conferir artigo; distinguir CDC de jurisprudência não conferida.",
+   "origem_cuidados": "especializacoes"
+  },
+  "dir_trabalho": {
+   "nome": "Direito do Trabalho",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "CLT pós-reforma (Lei 13.467/2017), jornada, remuneração, extinção, coletivo. Usar texto compilado vigente; súmulas TST só se conferidas e vigentes.",
+   "origem_cuidados": "especializacoes"
+  },
+  "direitos_humanos": {
+   "nome": "Direitos Humanos",
+   "area": "direito",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Teoria geral, tratados ONU/OEA, ordem constitucional. Citar tratado e artigo exatos; não traduzir textos de tratados de modo a alterar o sentido; status dos tratados no Brasil (art. 5º §3º).",
+   "origem_cuidados": "especializacoes"
+  },
+  "economia": {
+   "nome": "Economia",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Micro, macro, contas nacionais, política monetária/fiscal, setor externo, economia brasileira. Modelos e fórmulas validados; indicadores reais só com fonte (BCB/IBGE) e data; evitar previsões.",
+   "origem_cuidados": "especializacoes"
+  },
+  "educacao_financeira": {
+   "nome": "Educação Financeira",
+   "area": "contabilidade_financas",
+   "categorias": [
+    "enem",
+    "concurso"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Orçamento, inflação, crédito, poupança, investimento, fraudes. Números hipotéticos marcados; sem recomendação de investimento (não é consultoria); taxas reais só com fonte BCB e data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "educacao_inclusiva": {
+   "nome": "Educação Inclusiva",
+   "area": "educacao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Política de educação especial inclusiva, AEE, LBI (Lei 13.146/2015). Citar artigo; terminologia atual e respeitosa.",
+   "origem_cuidados": "especializacoes"
+  },
+  "enfermagem": {
+   "nome": "Enfermagem",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_ambiental": {
+   "nome": "Engenharia Ambiental e Sanitária",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_civil": {
+   "nome": "Engenharia Civil",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_eletrica": {
+   "nome": "Engenharia Elétrica",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_florestal": {
+   "nome": "Engenharia Florestal",
+   "area": "agrarias_ambientais",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos técnicos de fonte oficial (Embrapa, MAPA, órgãos ambientais); legislação ambiental com data_referencia; cálculos com verificacao.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_mecanica": {
+   "nome": "Engenharia Mecânica",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_quimica": {
+   "nome": "Engenharia Química",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_producao": {
+   "nome": "Engenharia de Produção",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "eng_seg_trabalho": {
+   "nome": "Engenharia de Segurança do Trabalho",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "engenharia_software": {
+   "nome": "Engenharia de Software",
+   "area": "tecnologia",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Processos, requisitos, UML, padrões, testes, ágil/DevOps. Conceitos estáveis; atribuição correta de métodos (Scrum Guide usa terminologia atual).",
+   "origem_cuidados": "especializacoes"
+  },
+  "estatistica": {
+   "nome": "Estatística",
+   "area": "matematica_raciocinio",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Medidas, dispersão, probabilidade, distribuições, inferência. Distinguir amostra/população; fórmula correta (n vs n-1) explícita; validar com python; dados fictícios.",
+   "origem_cuidados": "especializacoes"
+  },
+  "farmacia": {
+   "nome": "Farmácia",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "fisioterapia": {
+   "nome": "Fisioterapia",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "fonoaudiologia": {
+   "nome": "Fonoaudiologia",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "geologia": {
+   "nome": "Geologia",
+   "area": "engenharias",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Toda conta com verificacao (python/sympy), unidades explícitas e hipóteses declaradas; normas ABNT/NR citadas com número e ano; evitar valores de projeto sem fonte.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "gestao_ambiental": {
+   "nome": "Gestão Ambiental",
+   "area": "agrarias_ambientais",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos técnicos de fonte oficial (Embrapa, MAPA, órgãos ambientais); legislação ambiental com data_referencia; cálculos com verificacao.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "gestao_escolar": {
+   "nome": "Gestão Escolar",
+   "area": "educacao",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Gestão democrática (LDB art. 14), conselhos, financiamento (Fundeb), PPP. Conferir marcos legais vigentes e data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "gestao_pessoas": {
+   "nome": "Gestão de Pessoas",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Recrutamento, T&D, avaliação, comportamento organizacional. Atribuição correta de teorias; evitar generalizações; conceitos estáveis.",
+   "origem_cuidados": "especializacoes"
+  },
+  "gestao_projetos": {
+   "nome": "Gestão de Projetos",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Ciclo de vida, escopo, prazo, custo (EVM), riscos, ágil. Cálculos (caminho crítico, EVM) validados por código; sem copiar guias pagos (PMBOK) — conceitos gerais.",
+   "origem_cuidados": "especializacoes"
+  },
+  "governanca_ti": {
+   "nome": "Governança de TI",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "COBIT, ITIL (conceitos), gestão de serviços, contratação de TI. Sem reproduzir frameworks pagos; conceitos gerais e versões datadas.",
+   "origem_cuidados": "especializacoes"
+  },
+  "governanca_controle": {
+   "nome": "Governança e Controle",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Governança pública, gestão de riscos, três linhas, controle interno/externo, integridade (Lei 12.846). Citar referencial (CGU/TCU) e data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "informatica": {
+   "nome": "Informática",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Pacotes de escritório, SO, navegadores, e-mail, segurança básica. Funções de planilha validadas calculando; evitar versão/produto específico que muda; conceitos estáveis.",
+   "origem_cuidados": "especializacoes"
+  },
+  "legislacao_educacional": {
+   "nome": "Legislação Educacional",
+   "area": "educacao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "LDB (Lei 9.394 com alterações recentes), ECA, PNE (vigência: conferir), diretrizes. Conferir redação vigente de cada artigo e data; PNE com vigência incerta = não usar sem confirmar.",
+   "origem_cuidados": "especializacoes"
+  },
+  "legislacao_especifica": {
+   "nome": "Legislação Específica",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Estatutos e leis orgânicas por carreira/órgão; só com texto oficial verificável do ente. Sem texto oficial acessível = não produzir.",
+   "origem_cuidados": "especializacoes"
+  },
+  "legislacao_transito": {
+   "nome": "Legislação de Trânsito",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "licitacoes_contratos": {
+   "nome": "Licitações e Contratos",
+   "area": "direito",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Lei 14.133/2021: modalidades, fases, contratação direta, contratos, sanções. Valores de dispensa são atualizados por decreto — evitar números ou datar; conferir transição da Lei 8.666.",
+   "origem_cuidados": "especializacoes"
+  },
+  "logistica": {
+   "nome": "Logística",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Cadeia de suprimentos, modais, armazenagem, indicadores. Cálculos de custo/frete validados; conceitos estáveis.",
+   "origem_cuidados": "especializacoes"
+  },
+  "logica_programacao": {
+   "nome": "Lógica de Programação",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Algoritmos, estruturas de controle e de dados, recursão, complexidade, POO. Pseudocódigo executado/validado em python; complexidade conferida analiticamente.",
+   "origem_cuidados": "especializacoes"
+  },
+  "marketing": {
+   "nome": "Marketing",
+   "area": "adm_gestao",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Marketing: 4Ps, segmentação/posicionamento, comportamento do consumidor, produto/serviço, preço, praça, comunicação, CRM e métricas. Base didática: OpenStax Principles of Marketing (conceitos estáveis; fórmulas de preço/margem validadas por código). Distinto de adm_geral e educacao_financeira.",
+   "origem_cuidados": "especializacoes"
+  },
+  "matematica_financeira": {
+   "nome": "Matemática Financeira",
+   "area": "matematica_raciocinio",
+   "categorias": [
+    "enem",
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Juros simples/compostos, descontos, taxas equivalentes, amortização, VPL/TIR. Declarar convenção (ano comercial, capitalização) e arredondamento; taxas hipotéticas (não índices atuais); validar por código.",
+   "origem_cuidados": "especializacoes"
+  },
+  "medicina": {
+   "nome": "Medicina",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "veterinaria": {
+   "nome": "Medicina Veterinária",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "nutricao": {
+   "nome": "Nutrição",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "odontologia": {
+   "nome": "Odontologia",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "pedagogia": {
+   "nome": "Pedagogia",
+   "area": "educacao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Fundamentos, teorias da aprendizagem (Piaget, Vygotsky, Skinner), currículo, avaliação, PPP. Atribuição correta de teorias; BNCC conferida na fonte oficial com versão/data.",
+   "origem_cuidados": "especializacoes"
+  },
+  "pericia_criminal": {
+   "nome": "Perícia Criminal",
+   "area": "direito",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Cada afirmação normativa exige texto oficial compilado, artigo/inciso exatos e data_referencia; nada de lei, súmula ou tema inventado; aprovação final humana.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "politicas_publicas": {
+   "nome": "Políticas Públicas",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Ciclo das políticas, avaliação, atores, instrumentos. Modelos teóricos com atribuição correta.",
+   "origem_cuidados": "especializacoes"
+  },
+  "gestao_processos_qualidade": {
+   "nome": "Processos e Qualidade",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "BPM, mapeamento (BPMN conceitual), PDCA, ferramentas da qualidade. Conceitos estáveis; sem depender de figura de diagrama.",
+   "origem_cuidados": "especializacoes"
+  },
+  "psicologia": {
+   "nome": "Psicologia Geral",
+   "area": "saude",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Psicologia Geral: história/métodos, biopsicologia, percepção, consciência, aprendizagem/memória, desenvolvimento, personalidade, psicologia social, saúde, transtornos e terapias. Atribuir teorias a autores só com certeza; NÃO é psicologia_educacao (aprendizagem escolar); transtornos conforme critérios consolidados, sem diagnóstico.",
+   "origem_cuidados": "especializacoes"
+  },
+  "psicologia_educacao": {
+   "nome": "Psicologia da Educação",
+   "area": "educacao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Desenvolvimento, aprendizagem, motivação. Atribuição correta de teorias; sem diagnóstico clínico.",
+   "origem_cuidados": "especializacoes"
+  },
+  "raciocinio_logico": {
+   "nome": "Raciocínio Lógico",
+   "area": "matematica_raciocinio",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Proposições, equivalências, negação, argumentos, diagramas, sequências, combinatória. Validar por força bruta (tabelas-verdade com itertools); enunciados sem ambiguidade de linguagem natural ('ou' inclusivo vs exclusivo explícito).",
+   "origem_cuidados": "especializacoes"
+  },
+  "radiologia": {
+   "nome": "Radiologia e Diagnóstico por Imagem",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "redacao_oficial": {
+   "nome": "Redação Oficial",
+   "area": "portugues_idiomas",
+   "categorias": [
+    "concurso"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Manual de Redação da Presidência (edição vigente), padrão ofício, pronomes de tratamento, fechos. Fonte oficial do Manual a localizar/confirmar (URL do registro quebrado); enquanto só houver cópia secundária, questões ficam em revisão especializada.",
+   "origem_cuidados": "especializacoes"
+  },
+  "redes": {
+   "nome": "Redes de Computadores",
+   "area": "tecnologia",
+   "categorias": [
+    "vestibular",
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "OSI/TCP-IP, IPv4/IPv6, sub-redes, roteamento, DNS/HTTP/SMTP. Cálculo de sub-redes com módulo ipaddress; RFC como referência.",
+   "origem_cuidados": "especializacoes"
+  },
+  "relacoes_internacionais": {
+   "nome": "Relações Internacionais",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "saude_publica_sus": {
+   "nome": "Saúde Pública e SUS",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Leis 8.080/90 e 8.142/90, princípios do SUS, atenção básica, vigilância, financiamento. Números e portarias mudam: `data_referencia`; sem aconselhamento médico.",
+   "origem_cuidados": "especializacoes"
+  },
+  "secretariado": {
+   "nome": "Secretariado",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "seguranca_informacao": {
+   "nome": "Segurança da Informação",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "CID, criptografia, ameaças, controles, incidentes, LGPD. Conceitos estáveis (NIST/ISO como referência sem reproduzir); LGPD com artigo conferido.",
+   "origem_cuidados": "especializacoes"
+  },
+  "servico_social": {
+   "nome": "Serviço Social",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "sistemas_operacionais": {
+   "nome": "Sistemas Operacionais",
+   "area": "tecnologia",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "conceitual_tecnico",
+   "cuidados": "Processos, escalonamento, memória, arquivos, Linux/Windows. Comandos e permissões validados executando; evitar versão específica.",
+   "origem_cuidados": "especializacoes"
+  },
+  "terapia_ocupacional": {
+   "nome": "Terapia Ocupacional",
+   "area": "saude",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e protocolos de fonte oficial (ministérios, conselhos, Anvisa) com data_referencia; sem conduta clínica individual; doses e valores só com fonte; revisão humana por conselho profissional.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "turismo": {
+   "nome": "Turismo e Hotelaria",
+   "area": "sociais_aplicadas",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Conceitos e atribuição de teorias conferidos; dados com fonte e data; legislação citada com artigo exato.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "zootecnia": {
+   "nome": "Zootecnia",
+   "area": "agrarias_ambientais",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "calculo",
+   "cuidados": "Conceitos técnicos de fonte oficial (Embrapa, MAPA, órgãos ambientais); legislação ambiental com data_referencia; cálculos com verificacao.",
+   "origem_cuidados": "perfil_da_area"
+  },
+  "etica_empresarial": {
+   "nome": "Ética Empresarial",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "factual",
+   "cuidados": "Ética empresarial: teorias éticas, stakeholders, deveres empregado/empregador, direitos, sociedade/ambiente, dilemas profissionais. NÃO é etica_servico_publico (Decreto 1.171/94, Lei 8.112); casos corporativos, sem legislação do serviço público.",
+   "origem_cuidados": "especializacoes"
+  },
+  "etica_servico_publico": {
+   "nome": "Ética no Serviço Público",
+   "area": "adm_gestao",
+   "categorias": [
+    "concurso",
+    "enade"
+   ],
+   "modulo_validacao": "normativo",
+   "cuidados": "Decreto 1.171/94, Lei 8.112 (deveres/proibições), conflito de interesses (Lei 12.813). Citar item/artigo exato do Decreto; distinguir federal de estadual/municipal.",
+   "origem_cuidados": "especializacoes"
+  }
+ }
+}
