@@ -127,8 +127,10 @@ def cat_legado(materia):
 
 def nova_tarefa(id, tipo, lote, materia=None, area=None, qtd=0, objetivo="", entradas=(), saidas=(), depende_de=(), prioridade=3, agente=None, **extra):
     ag, perfil, local, _ = TIPOS[tipo]
+    padrao = agente is None
     agente = agente or ag
-    if agente == AGENTE_CONTEUDO: extra["categoria"] = validar_conteudo(materia, extra.get("categoria"))
+    if agente == AGENTE_CONTEUDO:  # agente explícito exige categoria; só o caminho legado (agente padrão do tipo) cai em cat_legado
+        extra["categoria"] = validar_conteudo(materia, extra.get("categoria") or (cat_legado(materia) if padrao and materia else None))
     t = {"id": id, "tipo": tipo, "materia": materia, "area": area or materia, "agente": agente, "lote": lote, "objetivo": objetivo or tipo,
          "qtd": qtd, "orcamento_usd": 0.0, "estimativa_usd": 0.0, "estado": "pendente", "entradas": list(entradas), "saidas": list(saidas),
          "depende_de": list(depende_de), "prioridade": prioridade, "tentativas": 0,

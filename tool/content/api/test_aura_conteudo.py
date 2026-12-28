@@ -36,6 +36,11 @@ class T(unittest.TestCase):
         self.assertEqual(o.nova_tarefa("v1", "resolucao_cega", "lote-9001", materia="medicina")["agente"], "valida-gabaritos")
         self.assertFalse(o.e_agente_autor("esp-x")); self.assertTrue(o.e_agente_autor("aura-conteudo"))
 
+    def test_caminho_legado_sem_agente_cai_em_concurso_mas_agente_explicito_exige_categoria(self):
+        t = o.nova_tarefa("l1", "producao", "lote-9001", materia="economia")  # expandir/semear/preparar_*: agente padrão do tipo
+        self.assertEqual((t["agente"], t["categoria"]), ("aura-conteudo", "concurso"))
+        with self.assertRaises(ValueError): o.nova_tarefa("l2", "producao", "lote-9001", materia="economia", agente="aura-conteudo")
+
     def test_assinatura_usa_a_disciplina_e_a_categoria(self):
         t = o.nova_tarefa("m3", "producao", "lote-9001", materia="medicina", agente="aura-conteudo", categoria="enade", saidas=["out/m3.jsonl"])
         self.assertIn("ctx.py medicina --categoria enade", a._prompt_completo(t))
